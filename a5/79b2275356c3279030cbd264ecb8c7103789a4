@@ -1,0 +1,35 @@
+src/renderer/src/components/dots/connections/DotsConnectedApps.test.tsx
+  s_671be3cb184baf::t_7d185d1314a6b3 5-7,11-19
+src/renderer/src/components/dots/DotsWorklineCreateDialog.tsx
+  s_671be3cb184baf::t_2d754ee24f938e 76,99-101,113,185-187,213-215
+src/renderer/src/components/dots/connections/DotsAppIcon.tsx
+  s_671be3cb184baf::t_84c071bc4d67b5 20,24
+src/renderer/src/components/dots/connections/DotsConnectedApps.tsx
+  s_671be3cb184baf::t_e22be62c663d69 89-91,125-127,132-138,145,147-151,153,196,199,212-213,243,247,262,279,288,290,295,298,303,306,321-324,329,331-332,335,337-338,341-344,354,356-357,369,377,379-380,391
+src/renderer/src/components/dots/connections/dots-connected-apps.css
+  s_671be3cb184baf::t_4c0621019c6957 1,9,27,36,60,69,72,78,85,95,103,109,122,128,137,143,153,165,168,177
+src/renderer/src/components/dots/sidebar/DotsAccountMenu.tsx
+  s_671be3cb184baf::t_de14d9dcb9f6a9 68,144
+src/renderer/src/components/dots/sidebar/DotsSidebar.tsx
+  s_671be3cb184baf::t_4b3087369d7885 134
+src/renderer/src/i18n/locales/en.json
+  s_671be3cb184baf::t_4af854ba557c52 31565-31634
+src/renderer/src/i18n/locales/zh.json
+  s_671be3cb184baf::t_e784007cf5e6d8 24391-24459
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a579b2275356c3279030cbd264ecb8c7103789a4",
+  "prompts": {},
+  "sessions": {
+    "s_671be3cb184baf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0f-b02c-7532-b1de-f4794fa9a10b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

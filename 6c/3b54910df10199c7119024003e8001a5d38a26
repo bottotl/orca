@@ -1,0 +1,91 @@
+src/renderer/src/components/dots/CloudDotsChat.tsx
+  s_79eaa41f755940::t_2652bd43d99305 32-33,39,203-208,238,247-267
+src/renderer/src/components/dots/DotsPrivateRoleConversation.tsx
+  s_79eaa41f755940::t_a3e5b0e94ac5d1 7,15
+src/renderer/src/components/dots/DotsWorklineCreateDialog.test.tsx
+  s_79eaa41f755940::t_22d6b3070e6518 9,62-64,87-115
+src/renderer/src/components/dots/DotsWorklineCreateDialog.tsx
+  s_79eaa41f755940::t_c3fc2927613b5c 164-165,168
+src/renderer/src/components/dots/avatar/DotsAvatar.tsx
+  s_79eaa41f755940::t_63f23df61ed3c8 17-18,25,32,40
+src/renderer/src/components/dots/avatar/avatar-motion.test.tsx
+  s_79eaa41f755940::t_9e70cdc62058e5 177-273
+src/renderer/src/components/dots/avatar/use-dots-avatar-motion.ts
+  s_79eaa41f755940::t_2a3d606d12d6d7 3-10,43-53,58,73-78,81,88-96,98-104,109,111,114-140,148-150,161,168-172,179-183,188
+src/renderer/src/components/dots/dots-workline-appearance.ts
+  s_79eaa41f755940::t_5143b1e0fcafe8 9,33,39-41,65
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_79eaa41f755940::t_ffa1117c3c13a2 22581,22587-22588,22593
+src/main/dots-local/dots-local-conversation.ts
+  s_baebd4aaa78535::t_1cb52a1da34082 1,9-14,19-20,96-113
+src/main/runtime/multica/role-store.ts
+  s_baebd4aaa78535::t_bdeaa44b84d6e1 301,304,308
+src/main/runtime/rpc/methods/role-private-sessions.test.ts
+  s_baebd4aaa78535::t_034ee7bde607cc 211-213
+src/main/runtime/rpc/methods/role-status.ts
+  s_baebd4aaa78535::t_121d3f985eded8 52-54,56-60,67,91
+src/packages/dots-runtime/UPSTREAM.json
+  s_baebd4aaa78535::t_da5083b15462d3 5,65,73,120
+src/packages/dots-runtime/upstream
+  s_baebd4aaa78535::t_6ba81e93f8ef85 1
+src/renderer/src/components/dots/CloudDotsChat.test.tsx
+  s_baebd4aaa78535::t_046232de125854 111,127-130
+src/renderer/src/components/dots/DotsLocalWorklines.tsx
+  s_baebd4aaa78535::t_c47beab632b9b9 7,9-10,24-27,29-32,55-67,70,73,78-79
+src/renderer/src/components/dots/avatar/dots-avatar-preview-pose.test.ts
+  s_baebd4aaa78535::t_95391c2f07ca31 1-74
+src/renderer/src/components/dots/avatar/dots-avatar-preview-pose.ts
+  s_baebd4aaa78535::t_d6502543e27d32 1-74
+src/renderer/src/components/dots/connections/DotsConnectedApps.tsx
+  s_baebd4aaa78535::t_34bc2e3db6ba11 215
+src/renderer/src/components/dots/connections/dots-app-source-frame.test.ts
+  s_baebd4aaa78535::t_b6005f566dc53c 1-35
+src/renderer/src/components/dots/connections/dots-app-source-frame.ts
+  s_baebd4aaa78535::t_245e63f356b14d 1-71
+src/renderer/src/components/dots/dots-private-role-session.test.ts
+  s_baebd4aaa78535::t_786936e732c285 1-84
+src/renderer/src/components/dots/dots-private-role-session.ts
+  s_baebd4aaa78535::t_1011e27810fda7 12-19,23,32,54,56-58,60-61,69,79-127
+src/renderer/src/components/dots/sidebar/DotsWorklineSidebarRows.tsx
+  s_baebd4aaa78535::t_b0c61efdb566a3 7,10-34,45-47,61-63,67-71,74-91,94,105,109,111-114,116,119,121-124
+src/renderer/src/dabai-dots.tsx
+  s_baebd4aaa78535::t_6912a19a39ccf9 18-20,25,76-81,88-99,177-185,197-200,202-208,210-216,232-233,261,273-284,288,294,361-363,365-380,382
+src/renderer/src/i18n/locales/en.json
+  s_baebd4aaa78535::t_0678c82e2c2b15 31600,31616-31617,31651
+src/renderer/src/i18n/locales/zh.json
+  s_baebd4aaa78535::t_2e96fa6363314c 24430,24446-24447,24465
+src/renderer/src/web/dots-product-sidebar.tsx
+  s_baebd4aaa78535::t_80b2cd95b72e37 2,7-16,29-60,68-94,98-167
+src/shared/dots-history-native-chat-projection.test.ts
+  s_baebd4aaa78535::t_8ee8a4e6a56bbb 133-174
+src/shared/dots-history-native-chat-projection.ts
+  s_baebd4aaa78535::t_4379f12e0136ef 12,19-42,44-47,58-63,66,68,86,89
+src/shared/dots-local-conversation-client.ts
+  s_baebd4aaa78535::t_6d62fd3160dbf6 3,23-26
+src/shared/multica/role-status.ts
+  s_baebd4aaa78535::t_348ba4ea651518 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6c3b54910df10199c7119024003e8001a5d38a26",
+  "prompts": {},
+  "sessions": {
+    "s_79eaa41f755940": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a202e2-d685-7bb1-b9a4-d21084620bfc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_baebd4aaa78535": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20280-fd39-7c20-9e38-d670c719e4c9",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

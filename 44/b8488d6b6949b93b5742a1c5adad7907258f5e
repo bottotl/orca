@@ -1,0 +1,120 @@
+resources/skills/current-manifest.json
+  h_851b282587dcc2 55,59,62-64
+resources/skills/released-digests.json
+  h_851b282587dcc2 48,50-51
+skill-guides/dots-from-issue.md
+  h_851b282587dcc2 27-30,45,55-56
+skills/dots-from-issue/SKILL.md
+  h_851b282587dcc2 27-30,45,55-56
+src/cli/bundled-skill-guides.ts
+  h_851b282587dcc2 2685-2688,2703,2713-2714
+src/cli/core-handler-groups.ts
+  h_851b282587dcc2 12-13
+src/cli/handlers/from-issue-cli-auth.ts
+  h_851b282587dcc2 17,38-40
+src/cli/handlers/session-squad-task.ts
+  h_851b282587dcc2 1-34
+src/cli/handlers/session.test.ts
+  h_851b282587dcc2 501-564
+src/cli/handlers/session.ts
+  h_851b282587dcc2 1,59-60
+src/cli/specs/session.ts
+  h_851b282587dcc2 143-172
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  h_851b282587dcc2 25,176
+src/main/runtime/group-chat/group-conversation-squad-task.test.ts
+  h_851b282587dcc2 1-123
+src/main/runtime/group-chat/group-conversation-squad-task.ts
+  h_851b282587dcc2 1-62
+src/main/runtime/multica/builtin-jd-onex-delivery.test.ts
+  h_851b282587dcc2 7,24-28,33-35
+src/main/runtime/multica/builtin-jd-roles/mission-profile-pack.json
+  h_851b282587dcc2 810,814
+src/main/runtime/multica/builtin-jd-roles/roles/jd-onex.json
+  h_851b282587dcc2 6
+src/main/runtime/rpc/methods/group-chat.ts
+  h_851b282587dcc2 10-12,25-29,31-42
+src/main/runtime/rpc/session-host-identity-method.ts
+  h_851b282587dcc2 13-14
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  h_851b282587dcc2 17
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  h_851b282587dcc2 14,111-113,196-203,217
+src/packages/dots-runtime/test/from-issue-bridge.test.ts
+  h_851b282587dcc2 7,33-36,39,100-163
+src/renderer/src/components/dots/CloudDotsChat.test.tsx
+  h_851b282587dcc2 128-185
+src/renderer/src/components/dots/CloudDotsChat.tsx
+  h_851b282587dcc2 10,14,40,48,119,141,216-234
+src/renderer/src/components/group-chat/GroupConversationMessages.test.tsx
+  h_851b282587dcc2 225-257
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  h_851b282587dcc2 15,148-151
+src/renderer/src/components/group-chat/GroupThreadCardActions.test.tsx
+  h_851b282587dcc2 84-106
+src/renderer/src/components/group-chat/GroupThreadCardActions.tsx
+  h_851b282587dcc2 26,31,94-104
+src/renderer/src/components/group-chat/GroupThreadNavigation.test.tsx
+  h_851b282587dcc2 4,6,106-191
+src/renderer/src/components/group-chat/GroupThreadNavigation.tsx
+  h_851b282587dcc2 1,3-6,35-38,170,173,181
+src/renderer/src/components/group-chat/group-jme-message-markdown.ts
+  h_851b282587dcc2 1-12
+src/renderer/src/components/multica/my-issues/issue-scopes.ts
+  h_851b282587dcc2 1-28
+src/renderer/src/components/multica/my-issues/issue-surface.tsx
+  h_851b282587dcc2 23-24,34-35,47,49-50
+src/renderer/src/components/multica/my-issues/my-issues-header.tsx
+  h_851b282587dcc2 26-27,66-68,78-79,108-111,125-129,131-132,134-137,140,142-164,354
+src/renderer/src/components/sidebar/comment-markdown-element-renderers.tsx
+  h_851b282587dcc2 86-87,172-175
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackDialog.tsx
+  h_851b282587dcc2 1,158-159,249-280
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackList.test.tsx
+  h_851b282587dcc2 1-45
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackList.tsx
+  h_851b282587dcc2 1-104
+src/renderer/src/components/sidebar/sidebar-feedback/SidebarFeedbackDialog.test.tsx
+  h_851b282587dcc2 84,120,125
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 24937-24940
+src/shared/agent-session-caller-method.ts
+  h_851b282587dcc2 12-13
+src/shared/bundled-skill-install-projections.ts
+  h_851b282587dcc2 19
+src/shared/from-issue/from-issue-confirmation.ts
+  h_851b282587dcc2 1-23
+src/shared/from-issue/from-issue-turn-directive.ts
+  h_851b282587dcc2 47-49
+src/shared/group-chat/group-squad-task-command.ts
+  h_851b282587dcc2 1-32
+src/shared/group-chat/group-thread-rename.test.ts
+  h_851b282587dcc2 4,84-100
+src/shared/group-chat/group-thread-rename.ts
+  h_851b282587dcc2 9,12-26,36
+src/shared/group-chat/squad-captain-dispatch-prompt.test.ts
+  h_851b282587dcc2 1-25
+src/shared/group-chat/squad-captain-dispatch-prompt.ts
+  h_851b282587dcc2 1-29
+src/shared/group-chat/squad-leader-decision.ts
+  h_851b282587dcc2 118-119,122
+src/shared/rpc-contract/group-chat-params.ts
+  h_851b282587dcc2 17-18
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  h_851b282587dcc2 647-649,1600-1601
+src/shared/xingyun/xingyun-o2-cli-invoke.test.ts
+  h_851b282587dcc2 1-6,8-34
+src/shared/xingyun/xingyun-o2-cli-invoke.ts
+  h_851b282587dcc2 41-42,44-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "44b8488d6b6949b93b5742a1c5adad7907258f5e",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

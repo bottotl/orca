@@ -1,0 +1,36 @@
+src/main/dots-memory/memory-database-snapshot.ts
+  h_3e97fd1e211a54 18,124-133
+src/main/dots-memory/memory-database-worker-dispatch.ts
+  h_3e97fd1e211a54 13,58-59
+src/main/dots-memory/memory-database-worker-entry.ts
+  h_3e97fd1e211a54 9,61,83-87
+src/main/dots-memory/memory-database.ts
+  h_3e97fd1e211a54 50-66
+src/main/dots-memory/memory-file-read.ts
+  h_3e97fd1e211a54 1,16,22
+src/main/dots-memory/memory-owner-archive.ts
+  h_3e97fd1e211a54 1-4,6-7,18-70
+src/main/dots-memory/memory-read-snapshot-protocol.ts
+  h_3e97fd1e211a54 13-17
+src/main/dots-memory/memory-read-snapshot.ts
+  h_3e97fd1e211a54 1,4,7,10,20,26-44
+src/main/dots-memory/memory-search-snapshot.ts
+  h_3e97fd1e211a54 3,6,22-32,34,36-37,42,47,55,62,76,87,105,107
+src/main/dots-memory/memory-state-worker-entry.ts
+  h_3e97fd1e211a54 46
+src/main/dots-memory/memory-state-worker-protocol.ts
+  h_3e97fd1e211a54 8,97
+src/main/dots-memory/memory-state-worker.ts
+  h_3e97fd1e211a54 118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "880ce84c1b93281b2ebf851f52a408b274c9964a",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+config/i18next.config.ts
+  s_67019f5776c9c5::t_91b5c26ee71757 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a2e0d0d0b24a0b57f6bc9f90fa15413e00ad2fa3",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

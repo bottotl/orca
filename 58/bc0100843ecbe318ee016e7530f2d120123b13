@@ -1,0 +1,28 @@
+src/packages/dots-runtime/src/plugin-channel-command.ts
+  s_67019f5776c9c5::t_fbc0863d4b5c11 50-55
+  s_67019f5776c9c5::t_6b7f147fc0b393 48-49
+src/packages/dots-runtime/test/plugin-channel-routing.test.mjs
+  s_67019f5776c9c5::t_682b0973d7d9d1 9,27-31,97-136
+  s_67019f5776c9c5::t_6573136793876a 137-152
+src/packages/dots-runtime/src/plugin-channel-client.ts
+  s_67019f5776c9c5::t_fbc0863d4b5c11 1-2,14-15,29,64-73,219-224
+  s_67019f5776c9c5::t_23cc297f82ea6c 225
+src/packages/dots-runtime/src/plugin-channel-main.ts
+  s_67019f5776c9c5::t_fbc0863d4b5c11 5-9,28-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "58bc0100843ecbe318ee016e7530f2d120123b13",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

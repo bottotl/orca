@@ -1,0 +1,19 @@
+src/main/runtime/runtime-rpc-mobile-issue-session-admission.test.ts
+  s_5cc4f9aee4bf45::t_bf01e2860083f6 68,71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c69af3a9a084e5ae2c70052cf0ebce3ecaf0c6bb",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+src/preload/api/cloud-dots-api.ts
+  s_b9cfc254862292::t_6f5363e196b899 9
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_b9cfc254862292::t_27200d67635f42 22542
+src/renderer/src/i18n/locales/de.json
+  s_b9cfc254862292::t_27200d67635f42 22877
+src/preload/cloud-dots.ts
+  s_b9cfc254862292::t_2ecd284f3dd0ed 5-8
+src/renderer/src/cloud-dots.tsx
+  s_c63f6233285050::t_fd97e487d0fd82 58
+  s_b9cfc254862292::t_5ca890a564492e 64-67
+  s_b9cfc254862292::t_fc1c7b21c9d437 1-57,59-63,68-101
+src/renderer/src/i18n/locales/fr.json
+  s_b9cfc254862292::t_27200d67635f42 23433
+src/main/jdme-sandbox-slots/jdme-dots-conversation.test.ts
+  s_b9cfc254862292::t_eafaec21abd6b1 36-44
+src/renderer/src/i18n/locales/tr.json
+  s_b9cfc254862292::t_27200d67635f42 22858
+src/renderer/cloud-dots.html
+  s_b9cfc254862292::t_6b2afffa130a08 1-12
+src/renderer/src/i18n/locales/es.json
+  s_b9cfc254862292::t_27200d67635f42 23433
+src/renderer/src/i18n/locales/ja.json
+  s_b9cfc254862292::t_27200d67635f42 22751
+src/renderer/src/i18n/locales/ko.json
+  s_b9cfc254862292::t_27200d67635f42 22752
+src/renderer/src/i18n/locales/pt.json
+  s_b9cfc254862292::t_27200d67635f42 23254
+src/renderer/src/components/dots/DotsFirstConfigurationGate.tsx
+  s_c63f6233285050::t_fd97e487d0fd82 24,53-57
+src/renderer/src/i18n/locales/en.json
+  s_b9cfc254862292::t_27200d67635f42 31522
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_b9cfc254862292::t_2ecd284f3dd0ed 8
+src/renderer/src/components/dots/DotsPage.tsx
+  s_b9cfc254862292::t_6b2afffa130a08 53-55,57-60,65,67-71
+src/renderer/src/components/sidebar/SidebarNav.tsx
+  s_b9cfc254862292::t_27200d67635f42 181
+  s_b9cfc254862292::t_6b2afffa130a08 27,179-180,182-183,185
+src/main/window/cloud-dots-window.ts
+  s_b9cfc254862292::t_6b2afffa130a08 1-8,12-15,34-36,38,40-41,46,49,56-60,62,74-77
+src/renderer/src/i18n/locales/zh.json
+  s_b9cfc254862292::t_27200d67635f42 24348
+src/renderer/src/components/dots/IndependentDotsConversation.tsx
+  s_c63f6233285050::t_fd97e487d0fd82 25,57,128-132
+src/renderer/src/components/dots/DotsFirstConfiguration.tsx
+  s_c63f6233285050::t_fd97e487d0fd82 41,364-368
+src/renderer/src/components/sidebar/CloudDotsSidebarEntry.tsx
+  s_b9cfc254862292::t_6b2afffa130a08 2,5,7-9,11-13,33-35
+src/renderer/src/i18n/locales/ru.json
+  s_b9cfc254862292::t_27200d67635f42 23621
+electron.vite.config.ts
+  s_b9cfc254862292::t_6b2afffa130a08 273-276
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "6e9d2b36f11a4411b8ecd98624e6919202d69704",
+  "prompts": {},
+  "sessions": {
+    "s_b9cfc254862292": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f76c-f10c-78f3-a9d8-874a7118748a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_c63f6233285050": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f77a-e088-7083-9609-54f3b4c46b0a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

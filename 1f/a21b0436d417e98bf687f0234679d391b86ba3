@@ -1,0 +1,27 @@
+src/renderer/src/web/CloudWorkbench.tsx
+  s_a27b5a35a5f26d::t_1ff7bb437a82d0 76-83,208
+src/renderer/src/i18n/locales/en.json
+  s_a27b5a35a5f26d::t_1ff7bb437a82d0 28862,28871-28879
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_a27b5a35a5f26d::t_1ff7bb437a82d0 22830,22839-22847
+src/renderer/src/components/sidebar/JdSsoIdentityRow.tsx
+  s_a27b5a35a5f26d::t_1ff7bb437a82d0 33,73,94,100,112,114,116-117,163
+src/renderer/src/i18n/locales/zh.json
+  s_a27b5a35a5f26d::t_1ff7bb437a82d0 23946,23955-23963
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1fa21b0436d417e98bf687f0234679d391b86ba3",
+  "prompts": {},
+  "sessions": {
+    "s_a27b5a35a5f26d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b194-65e8-7422-87ae-e3fb6532b099",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

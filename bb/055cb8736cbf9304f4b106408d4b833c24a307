@@ -1,0 +1,24 @@
+src/renderer/src/components/group-chat/GroupMyHostsRolePanel.tsx
+  s_76dce24488ce82::t_29a904e0342f48 10,23-26,38-40,54-64
+src/renderer/src/components/group-chat/GroupRoleField.tsx
+  s_76dce24488ce82::t_58a9c5134c685c 277-279
+  s_76dce24488ce82::t_1d644af5870494 157-165
+  s_76dce24488ce82::t_c36a2e3da1c978 55-56,62-71
+  s_76dce24488ce82::t_dcece24d1b9287 136,141-142,153-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bb055cb8736cbf9304f4b106408d4b833c24a307",
+  "prompts": {},
+  "sessions": {
+    "s_76dce24488ce82": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d82c4ec3-066f-4081-9ebb-6f7fb487a8c4",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

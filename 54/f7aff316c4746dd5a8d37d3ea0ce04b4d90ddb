@@ -1,0 +1,33 @@
+src/renderer/src/components/dots/avatar/dabai-launcher.test.tsx
+  s_c4f79bf207df0f::t_c549924262e714 7,21,37,199-212
+src/renderer/src/components/dots/avatar/use-dabai-launcher.ts
+  s_c4f79bf207df0f::t_6218429691dc28 20,25
+src/renderer/src/components/floating-terminal/trigger/FloatingTerminalToggleButton.tsx
+  s_c4f79bf207df0f::t_b44b57b96c3304 80,253
+src/renderer/src/components/dots/avatar/DabaiLauncherAvatar.tsx
+  s_c4f79bf207df0f::t_bcf7835ce0c26b 2,10-19,23-25
+src/renderer/src/components/dots/avatar/DotsAvatar.tsx
+  s_c4f79bf207df0f::t_37865ffec590d0 3,8,11-13,15-21,30-37
+src/renderer/src/components/dots/avatar/avatar-motion.test.tsx
+  s_c4f79bf207df0f::t_03d250cd574505 7-9,71-78,95,106,130-143,145-148,153,165,168-172
+src/renderer/src/components/dots/avatar/avatar-states.test.tsx
+  s_c4f79bf207df0f::t_8db3cd76a1a27c 1-99
+src/shared/cloud-dots-activity.ts
+  s_c4f79bf207df0f::t_972f441a4299ee 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "54f7aff316c4746dd5a8d37d3ea0ce04b4d90ddb",
+  "prompts": {},
+  "sessions": {
+    "s_c4f79bf207df0f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fe72-d9b6-77d3-bd47-fd1030026919",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

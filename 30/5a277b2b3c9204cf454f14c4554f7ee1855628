@@ -1,0 +1,30 @@
+src/main/runtime/multica/feedback-link-command.test.ts
+  s_b287b36cdcfda0::t_566c5766d36ff8 6,89-104
+  s_b287b36cdcfda0::t_d384681b870d27 105
+src/main/runtime/multica/feedback-link-executor.test.ts
+  s_b287b36cdcfda0::t_566c5766d36ff8 41,47,49,57-61,71,80-89,111
+src/main/runtime/multica/feedback-link-executor.ts
+  s_b287b36cdcfda0::t_d99e6e9862e83a 13,20-28,31,47,51-69,72
+src/main/runtime/multica/feedback-link-command.ts
+  s_b287b36cdcfda0::t_d99e6e9862e83a 17-20,33-36,51-76
+src/main/runtime/multica/feedback-link-host.test.ts
+  s_b287b36cdcfda0::t_566c5766d36ff8 8-11,64
+src/main/runtime/multica/feedback-link-host.ts
+  s_b287b36cdcfda0::t_d99e6e9862e83a 9,70-73,75,78-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "305a277b2b3c9204cf454f14c4554f7ee1855628",
+  "prompts": {},
+  "sessions": {
+    "s_b287b36cdcfda0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf24-76c2-7533-bc3e-6759cc0a7d38",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

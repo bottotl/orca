@@ -1,0 +1,29 @@
+src/main/runtime/from-issue/run-from-issue-on-host.ts
+  s_babce78d5a5167::t_311cea2342b885 1-240
+src/main/runtime/rpc/methods/external-cli-integrations.ts
+  s_babce78d5a5167::t_75e571c14d0bed 5,11-12
+src/main/runtime/rpc/methods/from-issue-run.ts
+  s_babce78d5a5167::t_a03a71e99f5d7b 1-15
+src/shared/from-issue/from-issue-run-contract.ts
+  s_babce78d5a5167::t_c9d98bcf9ad2d0 1-35
+src/shared/protocol-version.ts
+  s_babce78d5a5167::t_dd000a809d80cc 57,219
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_babce78d5a5167::t_df2f4f3ecbc234 68,1467
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d5c34538d1685f16bd1a32b69d731c4a4d918681",
+  "prompts": {},
+  "sessions": {
+    "s_babce78d5a5167": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "03ba9699-75bf-4c63-bf0d-25aa4c5b591e",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+src/packages/dots-runtime/src/builtin-plugin-profile.ts
+  s_67019f5776c9c5::t_1b7d376bb70467 29-32
+src/packages/dots-runtime/test/profile.test.mjs
+  s_67019f5776c9c5::t_c32831bdeb255e 103-115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8e708b49c37c864903e9d308db6e59638b916a86",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

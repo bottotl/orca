@@ -1,0 +1,24 @@
+docs/dots-memory-worker-boundary.md
+  h_3e97fd1e211a54 348-412
+src/main/dots-memory/memory-entry-exclusion-rpc.test.ts
+  h_3e97fd1e211a54 141-142
+src/main/dots-memory/memory-entry-source-exclusion.test.ts
+  h_3e97fd1e211a54 319-320,400-401
+src/main/dots-memory/memory-file-entry-source.ts
+  h_3e97fd1e211a54 1-2,37-46,59,65,68,110-111,116,119,213,242
+src/main/dots-memory/memory-file-write-invocation.ts
+  h_3e97fd1e211a54 125,127,171
+src/main/dots-memory/memory-store.ts
+  h_3e97fd1e211a54 1,29-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ce7997b7003dc759e28cf3247b641e429a97aa1f",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

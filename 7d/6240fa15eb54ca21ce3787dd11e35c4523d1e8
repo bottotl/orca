@@ -1,0 +1,21 @@
+src/renderer/src/components/dots/DotsFirstConfiguration.test.tsx
+  s_7214689506e001::t_9a4d88a00f4794 61
+src/renderer/src/components/dots/DotsFirstConfiguration.tsx
+  s_7214689506e001::t_0b1a3e204111c8 291
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7d6240fa15eb54ca21ce3787dd11e35c4523d1e8",
+  "prompts": {},
+  "sessions": {
+    "s_7214689506e001": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "facd588f-b252-4eb8-b5af-097aebfaa0ea",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

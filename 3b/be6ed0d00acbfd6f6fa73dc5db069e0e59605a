@@ -1,0 +1,26 @@
+src/main/dots-memory/openclaw/file-write-validation.ts
+  s_5cc4f9aee4bf45::t_f9db313e021e8a 71
+src/main/runtime/multica/issue-workspace-material-manifest.ts
+  s_5cc4f9aee4bf45::t_f9db313e021e8a 2,41-44,55,98
+src/main/dots-memory/openclaw/file-tool-path.ts
+  s_5cc4f9aee4bf45::t_f9db313e021e8a 3,12-15,45-46,82-87
+  s_5cc4f9aee4bf45::t_a225d6d5abcd3c 88
+src/main/dots-memory/memory-recall-host-events.ts
+  s_5cc4f9aee4bf45::t_6b576a4dba55e3 2,113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3bbe6ed0d00acbfd6f6fa73dc5db069e0e59605a",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

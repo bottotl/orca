@@ -1,0 +1,33 @@
+config/scripts/orcad-distribution/template/build-orcad-template.mjs
+  s_67019f5776c9c5::t_48d1032eba059e 236-237
+config/scripts/orcad-distribution/template/verify-packaged-orcad-template.cjs
+  s_67019f5776c9c5::t_2d9ce3c1013032 2,10,195-204,206-207
+src/main/managed-server/install/remote-install-model.ts
+  s_67019f5776c9c5::t_18a1c6f14feb7a 50-54
+src/main/orcad/artifact-slots/orcad-artifact-identity.ts
+  s_67019f5776c9c5::t_babafd5598309a 10,48-51
+src/main/orcad/artifact-slots/orcad-artifact-materializer.test.ts
+  s_67019f5776c9c5::t_35fba8ec9f536d 153-167
+src/main/orcad/artifact-slots/orcad-artifact-materializer.ts
+  s_67019f5776c9c5::t_d647c04c756e2d 13,29,32-37,93-108
+src/main/orcad/artifact-slots/orcad-template-artifact-inventory.ts
+  s_67019f5776c9c5::t_c6531c98723fcd 1-134
+src/shared/remote-runtime/orcad-distribution/orcad-artifacts.ts
+  s_67019f5776c9c5::t_7644c53fcebedf 135,139,337-338,340-344,363-366,372-373
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c877212caab50544dc62f920f68e190652244614",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+src/renderer/src/components/multica/issue-detail-header.tsx
+  s_8d72c15822336d::t_4d4a2a332c29bf 58-61
+src/renderer/src/components/multica/issue-joyspace-binding.tsx
+  s_8d72c15822336d::t_1bcd92a97b5178 95
+src/renderer/src/components/multica/issue-source-context-panel.tsx
+  s_8d72c15822336d::t_0b4ba0d98d6d2c 40
+src/renderer/src/components/multica/issue-work-method-attachments.tsx
+  s_8d72c15822336d::t_bc4063faf6f95e 38
+src/renderer/src/components/multica/roles/role-delete-dialog.tsx
+  s_8d72c15822336d::t_4b7e0f6848f614 54
+src/renderer/src/components/multica/roles/role-loan-confirmation.tsx
+  s_8d72c15822336d::t_796dbdf3d0b7e2 38
+src/renderer/src/components/multica/roles/role-plugin-install.tsx
+  s_8d72c15822336d::t_60f986a014955e 93-94
+src/renderer/src/components/multica/roles/role-project-access.tsx
+  s_8d72c15822336d::t_933db07d89053d 129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e88bd59888391d3b0e1503f443ff8477aff08a8b",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+src/main/ipc/o2-skill-ipc.ts
+  s_5cc4f9aee4bf45::t_ba2e2993fba316 48-51,53-69,72-73,76-77
+src/main/orcad/orcad-multica-daemon-runtime.test.ts
+  s_5cc4f9aee4bf45::t_1c772c1ce8929c 6
+src/main/orcad/orcad-multica-daemon-runtime.ts
+  s_5cc4f9aee4bf45::t_1a3ccfd0fabd6e 75-79,86,88,92-96,129,137,139-143,157-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7ff677f0ca2f26ae48f3d37b5844ccaa74a851bc",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

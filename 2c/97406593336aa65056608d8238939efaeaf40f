@@ -1,0 +1,18 @@
+src/main/dots-memory/memory-file-publication-dispatch.ts
+  h_3e97fd1e211a54 14,17,54-79
+src/main/dots-memory/memory-read-snapshot-protocol.ts
+  h_3e97fd1e211a54 38-45
+src/main/dots-memory/memory-write-replay-worker.ts
+  h_3e97fd1e211a54 5,26-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2c97406593336aa65056608d8238939efaeaf40f",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

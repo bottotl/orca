@@ -1,0 +1,22 @@
+src/main/runtime/agent-session/structured-agent-session-held-identity-start-failure.test.ts
+  s_ed8f9f6ceb6dc6::t_13ed3d1befe73e 13,63,118,123-125,127-132
+  s_ed8f9f6ceb6dc6::t_290e856af91fca 71-72
+config/scripts/development/launch/run-electron-vite-dev.test.ts
+  s_ed8f9f6ceb6dc6::t_290e856af91fca 340-343,345-358
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "51da730cbff3178bdec7897793fe477ef10e9f5a",
+  "prompts": {},
+  "sessions": {
+    "s_ed8f9f6ceb6dc6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fc7b-22f6-77b3-83a7-7ef9bbc44d18",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

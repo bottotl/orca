@@ -1,0 +1,39 @@
+src/cli/specs/tasks.ts
+  s_67019f5776c9c5::t_d412edf65c06b6 40
+  s_67019f5776c9c5::t_fc2e67266385a7 29,35
+src/main/runtime/multica/issue-cloud-squad-target.test.ts
+  s_67019f5776c9c5::t_4f5ff429799bee 1-43,45-127
+  s_67019f5776c9c5::t_8cdd1495d76d2d 44
+src/main/runtime/multica/issue-cloud-squad-target.ts
+  s_67019f5776c9c5::t_8cdd1495d76d2d 36,40
+  s_67019f5776c9c5::t_7e45dbf9487353 1-14,18-35,37-39,41-78,89-99
+  s_67019f5776c9c5::t_eba9c54cbb8505 15-17,79-88
+src/shared/multica/issue-cloud-host-contract.ts
+  s_67019f5776c9c5::t_fc2e67266385a7 16,34
+src/cli/workspaces/tasks-cloud-host.ts
+  s_67019f5776c9c5::t_fc2e67266385a7 20
+src/cli/workspaces/tasks-cloud-host.test.ts
+  s_67019f5776c9c5::t_d098b1f30dbf3e 69-89
+src/main/runtime/rpc/methods/issue-cloud-host.test.ts
+  s_67019f5776c9c5::t_8cdd1495d76d2d 23-45
+src/main/runtime/rpc/methods/issue-cloud-host.ts
+  s_67019f5776c9c5::t_fc2e67266385a7 19-25
+src/main/runtime/multica/issue-cloud-host-service.ts
+  s_67019f5776c9c5::t_7e45dbf9487353 22,176-183,212
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "35670ffc769f65415427226bbc67e0bb68ddb26c",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+src/renderer/src/components/group-chat/GroupExecutionErrorNotice.tsx
+  s_e6b036e08c673e::t_91652031ba49b5 3,7-13,18-38,77
+  s_e6b036e08c673e::t_0195d14a20e557 2,42-59,65
+src/renderer/src/i18n/locales/en.json
+  s_e6b036e08c673e::t_91652031ba49b5 29574-29575,29577
+  s_e6b036e08c673e::t_65bfc7899ad837 2859-2860,29576
+src/renderer/src/i18n/locales/zh.json
+  s_e6b036e08c673e::t_13ab0e81ea12ab 24513
+  s_e6b036e08c673e::t_91652031ba49b5 24511-24512,24514
+  s_e6b036e08c673e::t_2f40af38e05b7e 2145-2146
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_e6b036e08c673e::t_edbbab3d792452 209-212
+src/renderer/src/components/group-chat/use-group-execution.ts
+  s_e6b036e08c673e::t_d656b1dc97cdc6 81-98,100-101,257
+src/renderer/src/components/missions/MissionDelegationCard.tsx
+  s_e6b036e08c673e::t_f31265763d7083 113
+src/renderer/src/components/tab-bar/TabBarItemRow.tsx
+  s_e6b036e08c673e::t_d8f74fe2bf3c5f 91
+src/renderer/src/components/tab-bar/tab-bar-item-model.ts
+  s_e6b036e08c673e::t_15006255a0edbe 139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ca0eda6628a082aeecac2501beb64b36042a3002",
+  "prompts": {},
+  "sessions": {
+    "s_e6b036e08c673e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8a1-6620-79e3-a13e-a5152e5741b4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

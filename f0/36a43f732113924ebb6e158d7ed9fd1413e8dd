@@ -1,0 +1,61 @@
+src/renderer/src/components/delegation/DelegationConversationFrame.tsx
+  s_5cc4f9aee4bf45::t_f8f95c3b873d8c 82-90,177-179,194-196
+src/renderer/src/components/dots/use-native-assistant.ts
+  s_5cc4f9aee4bf45::t_80130327fb160b 275-277
+src/renderer/src/components/group-chat/GroupConversationDissolveControls.tsx
+  s_5cc4f9aee4bf45::t_ed12cedb00c3b3 99-101
+src/renderer/src/components/missions/MissionActions.tsx
+  s_5cc4f9aee4bf45::t_3aa1ee29d1d968 36-44
+src/renderer/src/components/missions/MissionDelegationCard.tsx
+  s_5cc4f9aee4bf45::t_1340068bceccac 55-57
+src/renderer/src/components/missions/MissionDraftEditor.tsx
+  s_5cc4f9aee4bf45::t_66be7456298e45 33-40
+src/renderer/src/components/missions/MissionExecutionTargetPanel.tsx
+  s_5cc4f9aee4bf45::t_4d875435a341c7 82-85,87-96
+src/renderer/src/components/missions/MissionOpenSpecCard.tsx
+  s_5cc4f9aee4bf45::t_8a7c5ec01738e1 92-99
+src/renderer/src/components/missions/MissionSedimentationPanel.tsx
+  s_5cc4f9aee4bf45::t_d237af7c808d8b 82-88
+src/renderer/src/components/multica/issue-detail-menu.tsx
+  s_5cc4f9aee4bf45::t_98bf0d5feae28a 53-55
+src/renderer/src/components/multica/roles/role-builder-workspace.tsx
+  s_5cc4f9aee4bf45::t_31363923fc04a5 109-115
+src/renderer/src/components/multica/roles/role-editor.tsx
+  s_5cc4f9aee4bf45::t_be7c25a2257e9e 162-164,229-231
+src/renderer/src/components/multica/roles/role-lark-dots-bind.tsx
+  s_5cc4f9aee4bf45::t_cd6a02eef1c477 34-42
+src/renderer/src/components/multica/roles/use-role-builder-draft.ts
+  s_5cc4f9aee4bf45::t_e63ab5f1bad2b7 46-54
+src/renderer/src/components/multica/use-host-issue-remote-actions.ts
+  s_5cc4f9aee4bf45::t_a7d6a6dc3ab51c 86-98
+src/renderer/src/components/multica/use-host-issue.ts
+  s_5cc4f9aee4bf45::t_9f2aed69886ade 202-211
+src/renderer/src/components/multica/use-issue-comment-actions.ts
+  s_5cc4f9aee4bf45::t_1205d9d6c33670 58-66
+src/renderer/src/components/multica/use-issue-comment-edit.ts
+  s_5cc4f9aee4bf45::t_4e2133a037c232 56-64
+src/renderer/src/components/multica/use-issue-delete.ts
+  s_5cc4f9aee4bf45::t_0ff0123158ea4a 63-69
+src/renderer/src/components/multica/use-issue-source.ts
+  s_5cc4f9aee4bf45::t_3f528dcedda0c7 31-33
+src/renderer/src/components/native-chat/native-chat-inference-source.ts
+  s_5cc4f9aee4bf45::t_a7a427205ad9bc 14-16
+src/renderer/src/components/native-chat/use-multica-chat-session.ts
+  s_5cc4f9aee4bf45::t_95224efc01daff 80-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f036a43f732113924ebb6e158d7ed9fd1413e8dd",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

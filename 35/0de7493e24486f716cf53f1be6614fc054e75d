@@ -1,0 +1,25 @@
+src/main/runtime/group-chat/group-routed-issue-inputs.test.ts
+  s_67019f5776c9c5::t_34e7b86fc3a12e 26-33,47-57,68,78-80,86,98
+src/main/runtime/group-chat/group-routed-issue-inputs.ts
+  s_67019f5776c9c5::t_819c0c547b41c5 15,17-21,39-43,123,161-166,193-196,230-234,239-258,275,277,280-304,306-307
+src/main/runtime/group-chat/group-routed-issue-questions.ts
+  s_67019f5776c9c5::t_26622410189628 1-72
+src/main/runtime/group-chat/group-session-context.ts
+  s_67019f5776c9c5::t_4781010baba2c4 197-200
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "350de7493e24486f716cf53f1be6614fc054e75d",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

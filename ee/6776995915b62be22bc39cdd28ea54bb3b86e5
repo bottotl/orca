@@ -1,0 +1,86 @@
+src/renderer/src/lib/right-sidebar-visibility.test.ts
+  s_0a7b6d02409b66::t_b5bc40fdc7ea86 36-37
+src/main/node-runtime/jd-npm-update.ts
+  s_1bc971dd2ae94e::t_9161bfd328293b 27-30,62,71-72
+resources/plugins/declarative/orca.d.ts
+  s_1bc971dd2ae94e::t_357ada7c4270df 83,112-113,115-117,121,127-129,149,157,159,161,169,171,173,175,226-228
+src/shared/plugins/workers/plugin-host-local-methods.ts
+  s_1bc971dd2ae94e::t_9161bfd328293b 14,34,110
+  s_1bc971dd2ae94e::t_3d9ca12d86e32b 15-16,35,113-122
+src/main/runtime/workspaces/workspace-selectors.ts
+  s_ccb6f7debfa55a::t_9bb892b36c5fc7 1,260
+src/main/plugins/workers/plugin-host-local-bindings.ts
+  s_1bc971dd2ae94e::t_3d9ca12d86e32b 15,51,74-81
+  s_1bc971dd2ae94e::t_9161bfd328293b 14,21,47,52-54
+src/renderer/src/runtime/runtime-managed-tool-install.ts
+  s_1bc971dd2ae94e::t_3d9ca12d86e32b 1-37
+src/cli/handlers/from-issue-apply-folder-members.ts
+  s_ccb6f7debfa55a::t_c8eb8c04fe607a 1,139-141
+  s_1bc971dd2ae94e::t_a87699c01de9aa 5
+src/renderer/src/components/right-sidebar/plugin-panel-native-actions.ts
+  s_1bc971dd2ae94e::t_1a42df39324bb2 84-99
+src/renderer/src/components/right-sidebar/use-plugin-panel-actions.tsx
+  s_1bc971dd2ae94e::t_1a42df39324bb2 92-94
+src/cli/specs/skills.ts
+  s_ccb6f7debfa55a::t_9bb892b36c5fc7 8-9,12
+src/main/runtime/structured-agent-launch-sources.ts
+  s_ccb6f7debfa55a::t_2e2f7c40f920e6 49-56
+src/shared/from-issue/repo-selection.ts
+  s_ccb6f7debfa55a::t_9bb892b36c5fc7 1,67-69
+src/cli/skills/skill-sharing.ts
+  s_ccb6f7debfa55a::t_9bb892b36c5fc7 28-30,84-109,112,117-126,176
+src/shared/repository/repo-selector.ts
+  s_ccb6f7debfa55a::t_9bb892b36c5fc7 1-26
+src/shared/plugins/plugin-native-action-contract.ts
+  s_1bc971dd2ae94e::t_3d9ca12d86e32b 68-76
+  s_1bc971dd2ae94e::t_9161bfd328293b 64-67
+src/shared/plugins/plugin-native-api-specs.ts
+  s_1bc971dd2ae94e::t_9161bfd328293b 13,71,76
+  s_1bc971dd2ae94e::t_3d9ca12d86e32b 14-15,77,98-107
+src/renderer/src/components/settings/ManagedToolInstallButton.tsx
+  s_1bc971dd2ae94e::t_3d9ca12d86e32b 5,10,39
+src/renderer/src/components/right-sidebar/visibility/right-sidebar-visibility.ts
+  s_0a7b6d02409b66::t_b5bc40fdc7ea86 12-13
+src/renderer/src/components/worktree-jump/WorktreeJumpPalette.test.tsx
+  s_58a8accfb9e0ea::t_6e65c73865a642 9-10,24-27,29,203,221-262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "ee6776995915b62be22bc39cdd28ea54bb3b86e5",
+  "prompts": {},
+  "sessions": {
+    "s_0a7b6d02409b66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f3bc-d347-7c81-99fa-b42a3490dc59",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_1bc971dd2ae94e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f25e-671b-7bd1-b6df-59419bbc32d6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_58a8accfb9e0ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f19f-90ae-7913-91f2-322dac0f2d4b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_ccb6f7debfa55a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f31b-3a0e-70f1-b4fc-b0023a3a1f02",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+src/renderer/src/components/new-workspace/FolderWorkspaceNameSuggestion.tsx
+  s_38d887bcd9134a::t_7681381d42467c 28-29,31
+  s_38d887bcd9134a::t_db0a25fa7aad5d 63
+  s_38d887bcd9134a::t_07da7ff125409e 1,7-9,27,30,33,37-38,67-69,71-72
+  s_38d887bcd9134a::t_5d35c8c600878c 39-50,54-61
+src/renderer/src/i18n/locales/en.json
+  s_38d887bcd9134a::t_84db9988e030af 3
+src/renderer/src/components/new-workspace/FolderWorkspaceNameSuggestion.test.tsx
+  s_38d887bcd9134a::t_84db9988e030af 70-74,76-84,87-95,103-107,109-117,120-122,131-135,137-145,148-156,163-167,169-177,180-181,183-188
+  s_38d887bcd9134a::t_7681381d42467c 129,158
+  s_38d887bcd9134a::t_a2e2550570a879 10,68-69,75,85-86,96-102,108,118-119,123-128,130,136,146-147,157,159-160,162,168,178-179,190-191
+  s_38d887bcd9134a::t_3e5bd42eb84556 161,182,189
+src/renderer/src/i18n/locales/zh.json
+  s_38d887bcd9134a::t_84db9988e030af 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0de639344e3ca164ea51ca78bd8f323d99611f62",
+  "prompts": {},
+  "sessions": {
+    "s_38d887bcd9134a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1778a-a10f-7e21-a364-dc69951eb75e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

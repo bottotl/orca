@@ -1,0 +1,55 @@
+src/renderer/src/components/tab-bar/tab-bar-surface.tsx
+  s_1365607d81a923::t_57d2b81b82050e 1,81-82,284-287,293-299
+src/renderer/src/components/tab-bar/tab-bar-create-menu-controller.ts
+  s_1365607d81a923::t_57d2b81b82050e 11-12
+src/renderer/src/components/tab-bar/TabRoleSessionMenuItem.tsx
+  s_0e9ac87e9f2cbb::t_694e4944ef7536 84
+  s_1365607d81a923::t_130966b4847bc8 93-95
+  s_1365607d81a923::t_57d2b81b82050e 1-57,61-62,65,67-69,152
+  s_0e9ac87e9f2cbb::t_d3376ef63d78ac 58-60,63-64,66,70-83,85-92,96-151
+src/renderer/src/components/tab-bar/TabRoleSessionMenuItem.test.tsx
+  s_1365607d81a923::t_440afa99f463e7 2,6,63-77,80-83,85-86,88-90,94-95,129-135
+  s_1365607d81a923::t_130966b4847bc8 1,3-5,7-10,12-62,78-79,84,87,91-93,96-128,136-165
+  s_1365607d81a923::t_5cb4ad8857c373 11
+src/renderer/src/components/new-workspace/WorkspaceRolePicker.tsx
+  s_0e9ac87e9f2cbb::t_694e4944ef7536 2,4-5,14-15,18,30-32,42-49,53-64,77-82
+src/renderer/src/components/tab-bar/use-tab-bar-create-menu-controller.ts
+  s_1365607d81a923::t_57d2b81b82050e 71,277-278
+src/renderer/src/components/new-workspace/use-workspace-role-session.test.tsx
+  s_1365607d81a923::t_15d7d02262ae27 10,23-24
+  s_1365607d81a923::t_c0187437ce61ec 251-287
+  s_1365607d81a923::t_dd2d622dd1fe12 25
+src/renderer/src/components/new-workspace/use-workspace-role-session.ts
+  s_0e9ac87e9f2cbb::t_694e4944ef7536 29-30,38,50-53,55-56
+  s_1365607d81a923::t_15d7d02262ae27 5,28,37,47,125,127-132,148-154,176-177,189,238-239
+  s_1365607d81a923::t_9689adc052d648 61
+  s_0e9ac87e9f2cbb::t_d33c9ba5d809f7 54
+src/renderer/src/i18n/locales/en.json
+  s_0e9ac87e9f2cbb::t_07692e73ab3c4f 21871-21880
+src/renderer/src/i18n/locales/zh.json
+  s_0e9ac87e9f2cbb::t_4581694a771ad1 21489-21498
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "65e437be838392207e45ce13ea6f850bfb9cd18c",
+  "prompts": {},
+  "sessions": {
+    "s_0e9ac87e9f2cbb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18209-e950-7ea1-85af-9b0fb6ec33c5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1365607d81a923": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18192-5e9f-72f2-a3d4-99187b577f50",
+        "model": "gpt-6"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

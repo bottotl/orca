@@ -1,0 +1,22 @@
+src/main/dots-memory/memory-file-entry-source-records.ts
+  h_3e97fd1e211a54 28,30,32-45
+src/main/dots-memory/memory-file-publication-worker.ts
+  h_3e97fd1e211a54 15,154-159
+src/main/dots-memory/memory-file-source-publication.ts
+  h_3e97fd1e211a54 4,40
+src/main/dots-memory/memory-state-worker-artifact.ts
+  h_3e97fd1e211a54 5,167-184,187,218,225
+src/main/dots-memory/memory-state-worker-entry.ts
+  h_3e97fd1e211a54 150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1cf4fff202aed3d38a8c675ece763888df0a274d",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

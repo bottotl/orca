@@ -1,0 +1,199 @@
+.gitignore
+  s_ee04f76e4548e6::t_91a3bfb43262a0 234-239
+docs/design/jdme-summary-source.md
+  s_ee04f76e4548e6::t_4b472986ee0e9d 1-217
+src/cli/workspaces/from-issue-dots.test.ts
+  s_ee04f76e4548e6::t_e99d0c71e54a1a 10-12,137-192
+src/cli/workspaces/from-issue-dots.ts
+  s_ee04f76e4548e6::t_eb35645141f95f 12-16,61-62,71-80,97-115,185-195
+src/main/jdme-sandbox-slots/jdme-dots-owner-execution.ts
+  s_ee04f76e4548e6::t_5bf88d8f6da941 1-4,26,74-79,87
+src/main/jdme-sandbox-slots/owner-task-service.ts
+  s_ee04f76e4548e6::t_566d0ff18426ad 14-19,59-63,91-103
+src/main/jdme-sandbox-slots/owner-workspace-disk-probe.test.ts
+  s_ee04f76e4548e6::t_084d44dfe99a6f 1-98
+src/main/jdme-sandbox-slots/owner-workspace-disk-probe.ts
+  s_ee04f76e4548e6::t_db20e2ef6fc8db 1-150
+src/main/runtime/dots-router-accept-host.ts
+  s_ee04f76e4548e6::t_52c5a646e499b6 1,35-38
+src/main/runtime/dots-router-confirmed-apply.ts
+  s_ee04f76e4548e6::t_e2afb9edea087e 1-3,23-27,29,43,72-85
+src/main/runtime/dots-router-eval-decision-host.ts
+  s_ee04f76e4548e6::t_dac181d7fa0fcb 1-4,21-23,41-45
+src/main/runtime/dots-router-from-issue-host.ts
+  s_ee04f76e4548e6::t_cbdafaafa0b144 1-12
+src/main/runtime/dots-router-host-ports.test.ts
+  s_ee04f76e4548e6::t_0d4b21d0f21e59 54,96,147,164-222
+src/main/runtime/dots-router-host-ports.ts
+  s_ee04f76e4548e6::t_4d735149d07d42 7,50-53,59,75-76,83-84,112-115,121
+src/main/runtime/dots-router-issue-agent.ts
+  s_ee04f76e4548e6::t_17f07ce6acd8a7 28-30,70-74
+src/main/runtime/dots-router-local-machine.test.ts
+  s_ee04f76e4548e6::t_3bc5f9fa9e0228 1-53
+src/main/runtime/dots-router-local-machine.ts
+  s_ee04f76e4548e6::t_40fd363d53194c 1-29
+src/main/runtime/dots-router-local-workspace-disk.test.ts
+  s_ee04f76e4548e6::t_a62fae9948015f 1-78
+src/main/runtime/dots-router-native-bridge.test.ts
+  s_ee04f76e4548e6::t_b956cce3c256ee 1-114
+src/main/runtime/dots-router-native-bridge.ts
+  s_ee04f76e4548e6::t_2311360c320c71 1-282
+src/main/runtime/dots-router-native-confirmation.test.ts
+  s_ee04f76e4548e6::t_467399ef245caf 1-110
+src/main/runtime/dots-router-native-confirmation.ts
+  s_ee04f76e4548e6::t_2c2e972316c2e9 1-229
+src/main/runtime/dots-router-native-issue-executor.ts
+  s_ee04f76e4548e6::t_4d45cea6f9938b 1-132
+src/main/runtime/dots-router-native-receipts.ts
+  s_ee04f76e4548e6::t_764f8381d7df3d 1-90
+src/main/runtime/dots-router-native-resume.test.ts
+  s_ee04f76e4548e6::t_15fa52141f5337 1-226
+src/main/runtime/dots-router-native-resume.ts
+  s_ee04f76e4548e6::t_ca499019d35d65 1-160
+src/main/runtime/dots-router-native-source-claims.ts
+  s_ee04f76e4548e6::t_7248369957eb9d 1-73
+src/main/runtime/dots-router-native-ticket.test.ts
+  s_ee04f76e4548e6::t_9747eaefb06df1 1-62
+src/main/runtime/dots-router-native-ticket.ts
+  s_ee04f76e4548e6::t_1e7334eeddf66f 1-52
+src/main/runtime/dots-router-new-demand-loop.test.ts
+  s_ee04f76e4548e6::t_dd14861fbbff55 182-183
+src/main/runtime/dots-router-paired-boundary.test.ts
+  s_ee04f76e4548e6::t_02085d26b1a92d 1-69
+src/main/runtime/dots-router-pending-gate-lock.ts
+  s_ee04f76e4548e6::t_c731e42f085642 1-17
+src/main/runtime/dots-router-pending-owner.ts
+  s_ee04f76e4548e6::t_7325fc1866d924 1-10
+src/main/runtime/dots-router-pending-poll-host-ports.ts
+  s_ee04f76e4548e6::t_7752fbfefbb3ae 5-6,114,116-117,119-126,128-137
+src/main/runtime/dots-router-pending-poll-host.test.ts
+  s_ee04f76e4548e6::t_04679695bca1ef 16-22
+src/main/runtime/dots-router-pending-poll-host.ts
+  s_ee04f76e4548e6::t_7b073815246098 1-2,216-217,232-238,270-274,293
+src/main/runtime/dots-router-pending-poll.ts
+  s_ee04f76e4548e6::t_58374225c884dc 1-2,15,38-39,55,120-125,127-188
+src/main/runtime/dots-router-pending-store.ts
+  s_ee04f76e4548e6::t_e4af336e0fd8ba 1-63
+src/main/runtime/from-issue/run-from-issue-on-host.test.ts
+  s_ee04f76e4548e6::t_90954ae4ada006 36,42,50,53,56,74,263-290
+src/main/runtime/from-issue/run-from-issue-on-host.ts
+  s_ee04f76e4548e6::t_bd2cfe9c1e369a 65-70,75,138-142,237,256
+src/main/runtime/rpc/methods/assistant-lifecycle-methods.ts
+  s_ee04f76e4548e6::t_afc17203cc05dc 1,14
+src/main/runtime/rpc/methods/dots-native-confirmation-context.ts
+  s_ee04f76e4548e6::t_b60ee9defbcfc0 1-37
+src/main/runtime/rpc/methods/dots-native-issue.ts
+  s_ee04f76e4548e6::t_51e05cb5cf2afb 1-131
+src/main/runtime/rpc/methods/dots-native-run-control.ts
+  s_ee04f76e4548e6::t_d74111a4971385 1-79
+src/main/runtime/runtime-assistant-pending-poll.ts
+  s_ee04f76e4548e6::t_7dc7bafbaf26ff 1,46
+src/packages/dots-runtime/scripts/build.mjs
+  s_ee04f76e4548e6::t_0e028012c5e68a 1,19,25-27,38-40,44-45,74-76,113,147-153
+src/packages/dots-runtime/scripts/native-issue-extension.mjs
+  s_ee04f76e4548e6::t_f24fb5c486652a 1-103
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_ee04f76e4548e6::t_8bfd5990458714 19,179-180
+src/packages/dots-runtime/src/jdme-summary-profile.ts
+  s_ee04f76e4548e6::t_28514201c4b24b 1-61
+src/packages/dots-runtime/src/jdme-summary-state.ts
+  s_ee04f76e4548e6::t_8602f6ca3b693f 1-91
+src/packages/dots-runtime/src/jdme-summary-watch.ts
+  s_ee04f76e4548e6::t_37bcb3271c8ad1 1-260
+src/packages/dots-runtime/src/native-issue-bridge.ts
+  s_ee04f76e4548e6::t_b6f0d1945f79ba 1-65
+src/packages/dots-runtime/src/native-issue-executors.ts
+  s_ee04f76e4548e6::t_e9af36ace1a270 1-104
+src/packages/dots-runtime/src/native-issue-host-path.ts
+  s_ee04f76e4548e6::t_573734280245d6 1-9
+src/packages/dots-runtime/src/native-issue-inputs.ts
+  s_ee04f76e4548e6::t_1a1b1aa60e2524 1-43
+src/packages/dots-runtime/src/native-issue-queue.ts
+  s_ee04f76e4548e6::t_fb65b8c7ec145c 1-298
+src/packages/dots-runtime/src/native-issue-status.ts
+  s_ee04f76e4548e6::t_9982dadab3cc33 1-95
+src/packages/dots-runtime/src/native-owner-completion.ts
+  s_ee04f76e4548e6::t_e359225c23ba04 1-117
+src/packages/dots-runtime/src/owner-execution-queue.ts
+  s_ee04f76e4548e6::t_1fd0c7aa538ef6 14,31-36,112,129,138-140,155-160,289-290,299
+src/packages/dots-runtime/src/owner-task-completion.ts
+  s_ee04f76e4548e6::t_66d020ecc5b7ec 2-6,21-22,27-47
+src/packages/dots-runtime/src/profile.ts
+  s_ee04f76e4548e6::t_0db2034a97fdc2 1,37,54,201-206,239,277-278
+src/packages/dots-runtime/test/jdme-summary-profile.test.mjs
+  s_ee04f76e4548e6::t_795666b2425621 1-62
+src/packages/dots-runtime/test/jdme-summary-state.test.mjs
+  s_ee04f76e4548e6::t_68d21f8507dec1 1-84
+src/packages/dots-runtime/test/jdme-summary-watch.test.mjs
+  s_ee04f76e4548e6::t_5f2d2fcbb36303 1-269
+src/packages/dots-runtime/test/native-issue-decision-worker.test.mjs
+  s_ee04f76e4548e6::t_7629fc307cb44a 1-97
+src/packages/dots-runtime/test/native-issue-executors.test.mjs
+  s_ee04f76e4548e6::t_b3bb11a451f229 1-118
+src/packages/dots-runtime/test/native-issue-host-path.test.mjs
+  s_ee04f76e4548e6::t_ee64bbc1ad2568 1-13
+src/packages/dots-runtime/test/native-issue-isolation.test.mjs
+  s_ee04f76e4548e6::t_94338b55efc9a5 1-121
+src/packages/dots-runtime/test/native-issue-queue.test.mjs
+  s_ee04f76e4548e6::t_3c13a622ec6c71 1-205
+src/packages/dots-runtime/test/native-issue-status.test.mjs
+  s_ee04f76e4548e6::t_9db37f8e9d2d55 1-89
+src/packages/dots-runtime/test/native-owner-completion.test.mjs
+  s_ee04f76e4548e6::t_27aa88d9680ab0 1-182
+src/packages/dots-runtime/test/native-owner-queue.test.ts
+  s_ee04f76e4548e6::t_d82b809194c729 1-97
+src/shared/dots-router/__fixtures__/native-owner-result.ts
+  s_ee04f76e4548e6::t_1b8ce1f69bd21b 1-64
+src/shared/dots-router/accept-orchestration.test.ts
+  s_ee04f76e4548e6::t_b8fd2ef1929898 64-67
+src/shared/dots-router/accept-orchestration.ts
+  s_ee04f76e4548e6::t_8cb855791d27df 1,53-56,216-218,226
+src/shared/dots-router/native-bridge-contract.ts
+  s_ee04f76e4548e6::t_21a4cdc779a616 1-76
+src/shared/dots-router/native-owner-execution-result.ts
+  s_ee04f76e4548e6::t_86c1f9cf4e7a6b 1-73
+src/shared/dots-router/pending-poll-snapshot.ts
+  s_ee04f76e4548e6::t_9d1476b38b63a5 16,24-28,33-35
+src/shared/from-issue/from-issue-run-contract.ts
+  s_ee04f76e4548e6::t_1b30eb2ff39bb4 19-27
+src/shared/from-issue/owner-execution-contract.ts
+  s_ee04f76e4548e6::t_ed0af92f0f65e8 2-5,13,18-32,49,51,54-55
+src/shared/from-issue/owner-execution-queue-store.ts
+  s_ee04f76e4548e6::t_34d8af07c06501 4-7,39-40,49
+src/shared/from-issue/owner-workspace-disk-contract.ts
+  s_ee04f76e4548e6::t_b0f7a88c2d8e02 1-36
+src/shared/from-issue/owner-workspace-disk-query.test.ts
+  s_ee04f76e4548e6::t_b06ad760105282 1-193
+src/shared/from-issue/owner-workspace-disk-query.ts
+  s_ee04f76e4548e6::t_68c3f56d4fc0ef 1-141
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_ee04f76e4548e6::t_790265e550ffd9 4,34,40,42-44,53-56,120,269,286-291,316,322-332,342,438,607-622,696,718-723,772,805,833-892,899-900,910-919,922,934,962-963,977,1008,1016-1022,1037,1062-1066,1068,1074,1142-1143,1178,1202,1220,1307,1313,1383,1436-1440,1528,1918,1920,1951,1965-1968,1983,2045,2212,2232,2301,2317,2347-2356
+src/main/runtime/rpc/methods/dots-native-run-control.test.ts
+  s_ee04f76e4548e6::t_356fcb2531cc67 1-99
+tools/joyme-bridge/collect-summary.py
+  s_ee04f76e4548e6::t_bc29187335027e 1-94
+tools/joyme-bridge/scripts/_gateway.py
+  s_ee04f76e4548e6::t_b058cbd3beb24a 844,858-861
+tools/joyme-bridge/summary_auth.py
+  s_ee04f76e4548e6::t_b518917b3406ed 1-69
+tools/joyme-bridge/test-collect-summary.py
+  s_ee04f76e4548e6::t_64db43bfe680b7 1-76
+tools/joyme-bridge/test-summary-auth.py
+  s_ee04f76e4548e6::t_5a9407dc73c2e3 1-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d7014e41a4987307fc0e0ae5189699b7c8330835",
+  "prompts": {},
+  "sessions": {
+    "s_ee04f76e4548e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3ba-c7bc-73b0-9e73-014152cc410d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  h_3e97fd1e211a54 106-115,124-128,151-158,181-201,222-223,237-238,249-268
+src/renderer/src/components/group-chat/JmePrivateConversationsAction.test.tsx
+  h_3e97fd1e211a54 1-44
+src/renderer/src/components/group-chat/JmePrivateConversationsAction.tsx
+  h_3e97fd1e211a54 1-207
+src/renderer/src/components/group-chat/group-chat-display.ts
+  h_3e97fd1e211a54 24
+src/renderer/src/components/group-chat/group-conversation-messages-props.ts
+  h_3e97fd1e211a54 17,28
+src/renderer/src/components/team/TeamPage.tsx
+  h_3e97fd1e211a54 1,329
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 31118-31123
+src/renderer/src/i18n/locales/zh-Hant.json
+  h_3e97fd1e211a54 22470-22475
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 23972-23977
+src/renderer/src/runtime/group-conversation-jme-client.ts
+  h_3e97fd1e211a54 1-2,16-23
+src/shared/group-chat/group-conversation-request.ts
+  h_3e97fd1e211a54 1,5,55-57,175
+src/shared/group-chat/group-conversation.ts
+  h_3e97fd1e211a54 1,157
+src/shared/group-chat/group-jme-binding-request.ts
+  h_3e97fd1e211a54 1-38
+src/shared/group-chat/jme-private-conversation-request.ts
+  h_3e97fd1e211a54 1-37
+src/shared/group-chat/jme-private-conversation.ts
+  h_3e97fd1e211a54 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e32b0de2a21f43292f9c5f682d2203f1aff9abcf",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

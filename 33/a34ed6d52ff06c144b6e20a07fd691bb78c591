@@ -1,0 +1,49 @@
+src/main/runtime/multica/issue-run-usage-batch.ts
+  s_68428ab6e71be3::t_9e3ba19051c395 1-126
+src/main/runtime/multica/issue-run-usage-proof.ts
+  s_b73c58ac09486c::t_61f549b6d022c2 1-141
+src/main/runtime/multica/issue-run-usage-real-cli.test.ts
+  s_50f3b54e5c3dab::t_695d3715e79a8e 1-319
+src/main/runtime/multica/issue-run-usage.test.ts
+  s_b73c58ac09486c::t_4798117a2bd1d0 1-512
+src/main/runtime/multica/issue-run-usage.ts
+  s_b73c58ac09486c::t_1140dc608cdad1 1-190
+src/main/usage/issue-usage-source.test.ts
+  s_68428ab6e71be3::t_bd89f5e6ae2b23 1-75
+src/main/usage/issue-usage-source.ts
+  s_b73c58ac09486c::t_0a918c53d61dac 1-106
+src/shared/multica/issue-run-usage.ts
+  s_50f3b54e5c3dab::t_fd4c9403ffafcd 1-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "33a34ed6d52ff06c144b6e20a07fd691bb78c591",
+  "prompts": {},
+  "sessions": {
+    "s_50f3b54e5c3dab": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "def11014-7865-4c71-a107-cbb642d4f98a",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_68428ab6e71be3": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "6bd78d42-0e4f-409a-b0c6-37daf83f9ff8",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b73c58ac09486c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1789c-f514-7841-8163-934c8ca14736",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

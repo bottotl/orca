@@ -1,0 +1,32 @@
+src/renderer/src/web/CloudWorkbench.test.tsx
+  s_ebc98ca85387f2::t_3ef7ad6e14fa7d 57-62
+  s_ebc98ca85387f2::t_c04449ea887b86 216,220,222-223,256,258
+  s_ebc98ca85387f2::t_776659951b2568 221,257
+src/renderer/src/web/CloudGroupChatShell.test.tsx
+  s_ebc98ca85387f2::t_a13d2d9e8830be 1-17,19,21,24-25,27-77,79-100
+  s_ebc98ca85387f2::t_65bd80c2310f5f 18,20,22-23,26
+  s_ebc98ca85387f2::t_138474d529526b 78
+src/renderer/src/web/CloudGroupChatShell.tsx
+  s_ebc98ca85387f2::t_f12de306e15b06 83
+  s_ebc98ca85387f2::t_4f0587842d70bb 1,40-43,45
+  s_ebc98ca85387f2::t_397c22f79615b9 2-39,44,46-82,84-105
+src/renderer/src/web/CloudWorkbench.tsx
+  s_ebc98ca85387f2::t_57dda60301c6cd 19
+  s_ebc98ca85387f2::t_54103508abb4a9 152-176,183-184,195-200,203-205,218-221,223-224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4a48124388ddad6c1f60d17ce24ce83b60b2d708",
+  "prompts": {},
+  "sessions": {
+    "s_ebc98ca85387f2": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "4b096f15-5867-4715-ab7d-3b2f09759fc8",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

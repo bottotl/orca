@@ -1,0 +1,31 @@
+src/renderer/src/components/expert-teams/ExpertTeamsPage.tsx
+  s_efd977ee097d73::t_6956239ef33215 288,356
+  s_efd977ee097d73::t_88924814da14e1 20,373-382
+  s_efd977ee097d73::t_ff971222053c6e 24,40,43-55,152,156,158,264,266-269,345-346,353
+src/renderer/src/components/expert-teams/ExpertTeamMemberMessageDialog.tsx
+  s_efd977ee097d73::t_408d3e9ce0cd15 98-99
+  s_efd977ee097d73::t_fc6e4b7ca1ec26 1-97,100-155
+src/renderer/src/components/expert-teams/ExpertTeamMemberMessageLauncher.tsx
+  s_efd977ee097d73::t_88924814da14e1 1-57
+src/renderer/src/components/expert-teams/ExpertTeamGraph.tsx
+  s_efd977ee097d73::t_5fe6a3475c86ef 1,3,8-16,23-29,42-54,60,71-81,92-94,99-100,114-119,141-147
+src/renderer/src/components/expert-teams/use-expert-team-member-states.ts
+  s_efd977ee097d73::t_ee63546bd79e74 20-21,25-27,31-32
+  s_efd977ee097d73::t_9332fbbcdbc157 1-19,22-24,28-30,33-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c0228aae13b932d3d5c3a4c73a12867340e75003",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

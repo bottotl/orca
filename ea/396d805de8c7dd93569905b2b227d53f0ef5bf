@@ -1,0 +1,39 @@
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_0bcb0e458aa445::t_84c868ee28ed3c 1,5,38-39,135,168,175,218-224,227,251-254
+src/main/runtime/group-chat/group-delivery-session-id.ts
+  s_0bcb0e458aa445::t_3ccc8bc0807b1c 1-21
+src/main/runtime/group-chat/group-routed-issue-inputs.ts
+  s_0bcb0e458aa445::t_412c749dc06c63 1,222-242
+src/main/runtime/multica/chat-task-native-bridge.ts
+  s_0bcb0e458aa445::t_4444bf4d2db700 1,180,185-186,188-192,220
+src/main/runtime/multica/chat-task-native-followup.ts
+  s_0bcb0e458aa445::t_0929ea6ab63c2b 1-104
+src/main/runtime/multica/issue-execution-routed-inputs.ts
+  s_0bcb0e458aa445::t_c576260de521a7 1-56
+src/main/runtime/multica/issue-execution-runtime-client.ts
+  s_0bcb0e458aa445::t_f79875354153ed 1,259-264
+src/packages/dots-runtime/src/profile-issue-plugins.ts
+  s_0bcb0e458aa445::t_a2ec520a6dca78 1-111
+src/packages/dots-runtime/src/profile.ts
+  s_0bcb0e458aa445::t_989698e100a360 1,14,204-206,252
+src/packages/dots-runtime/test/xingyun-desktop-involvement.test.mjs
+  s_0bcb0e458aa445::t_cb9b2c8a38080c 1-91
+src/packages/dots-runtime/test/xingyun-issue-publication.test.mjs
+  s_0bcb0e458aa445::t_3d644e2d19f512 1-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ea396d805de8c7dd93569905b2b227d53f0ef5bf",
+  "prompts": {},
+  "sessions": {
+    "s_0bcb0e458aa445": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f14f-0d0b-7fe0-8c79-f72a5e9e2143",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@zbmac-kw4fxwh96j.0.40.255.10.in-addr.arpa>"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+src/main/xingyun/xingyun-read-cache.ts
+  s_8b278c224f6e87::t_0a5c0f3072d4f1 4,17-18
+src/shared/xingyun/tasks-page-xingyun-read.ts
+  s_8b278c224f6e87::t_4df2e3644b6767 1-25
+src/packages/dots-runtime/test/xingyun-collection-loop.test.mjs
+  s_8b278c224f6e87::t_3fff6ce4b02296 50-67
+src/packages/dots-runtime/src/xingyun-collection/collect.ts
+  s_8b278c224f6e87::t_659d758d6474b6 33
+src/shared/xingyun/xingyun-account-scope.test.ts
+  s_8b278c224f6e87::t_40458b24bd87a0 1-26
+src/shared/xingyun/tasks-page-xingyun-read.test.ts
+  s_8b278c224f6e87::t_cc3934ada40013 1-26
+src/shared/xingyun/xingyun-account-scope.ts
+  s_8b278c224f6e87::t_c64c64c618cf89 1-58
+src/main/runtime/dots-source-collection/xingyun-item-source.ts
+  s_8b278c224f6e87::t_35bbaf410c98c2 36
+src/packages/dots-runtime/src/xingyun-watch.ts
+  s_8b278c224f6e87::t_8f63b07f2423da 10-13,44-60,63,68-69
+  s_8b278c224f6e87::t_58516c7a36f70b 4
+src/packages/dots-runtime/src/xingyun-collection-loop.ts
+  s_8b278c224f6e87::t_3ad8aa4c4427cf 35
+src/packages/dots-runtime/README.md
+  s_8b278c224f6e87::t_c96d7ec9a0ead0 356-359
+src/main/daemon/daemon-xingyun-service.ts
+  s_8b278c224f6e87::t_9f02c91c64c7d3 3,6,15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f8b5f253b040d77de80ffe94eaf024994b4a4602",
+  "prompts": {},
+  "sessions": {
+    "s_8b278c224f6e87": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "aff45fbd-0721-4ae8-91d0-3badf7403f16",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

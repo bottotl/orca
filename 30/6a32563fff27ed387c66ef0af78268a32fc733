@@ -1,0 +1,28 @@
+src/shared/remote-runtime/requests/remote-runtime-request-socket.ts
+  s_9f87ee339ae146::t_92feac500a0fbd 250
+  s_9f87ee339ae146::t_dd2ad3b926d30d 235-237,247,251-252,257-259,261-263,270-272,274
+  s_9f87ee339ae146::t_1c0aaa544d71b2 5,87,100,229-232,241,246,266-269,316
+  s_9f87ee339ae146::t_432c1575e32473 248-249,260,264-265,273
+src/main/runtime/runtime-rpc-account-relay-transport.test.ts
+  s_9f87ee339ae146::t_6f4897bd16a1fe 287-289
+  s_9f87ee339ae146::t_dd2ad3b926d30d 71-72,78-80,298-300,310-324,327-330
+  s_9f87ee339ae146::t_e0000d047c3e72 73-77,81,281,286,290
+  s_9f87ee339ae146::t_75f140416cef61 291-297
+  s_9f87ee339ae146::t_7e64204b1c6dbb 70,82,277,282-285,301-309,325-326,331
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "306a32563fff27ed387c66ef0af78268a32fc733",
+  "prompts": {},
+  "sessions": {
+    "s_9f87ee339ae146": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1af05-9f1b-7dc3-bc07-d051b9d0f0a4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

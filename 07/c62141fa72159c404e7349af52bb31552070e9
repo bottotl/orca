@@ -1,0 +1,19 @@
+src/main/ipc/pty/pty-spawn-cwd-fallback.test.ts
+  s_5cc4f9aee4bf45::t_c8475108b758f5 331
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "07c62141fa72159c404e7349af52bb31552070e9",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+src/main/magpie/gateway-plugin-source.test.ts
+  s_57036027f2cbbd::t_48b49a974c2b22 19,24-56,61,63-64,66-70,83-85,142-174
+src/main/magpie/gateway-plugin-source.ts
+  s_57036027f2cbbd::t_43b0e7f5cad3ee 3,6,10,21-61,70-71,74-79,85-90,94,122-187,189
+src/main/magpie/gateway-service.ts
+  s_57036027f2cbbd::t_5e5626773eea83 23-24,136-142,279-281
+src/main/magpie/gateway-state.ts
+  s_57036027f2cbbd::t_5ba8cc10c1f2d3 15-16
+src/main/magpie/inference-launch.ts
+  s_57036027f2cbbd::t_60d4295a7e2bad 1-5,8,29-31
+src/main/magpie/joycode-catalog.test.ts
+  s_57036027f2cbbd::t_7888dc7aaec525 1-58
+src/main/magpie/joycode-catalog.ts
+  s_57036027f2cbbd::t_ad1daa2ecb6dd9 1-69
+src/main/magpie/joycode-credential.test.ts
+  s_57036027f2cbbd::t_5749c5d3475fc1 1-101
+src/main/magpie/joycode-credential.ts
+  s_57036027f2cbbd::t_a1beded9901889 1-245
+src/main/magpie/joycode-gateway-sync.ts
+  s_57036027f2cbbd::t_cee99c4151fc02 1-68
+src/main/magpie/joycode-model-connection.ts
+  s_57036027f2cbbd::t_7400c296340983 1-101
+src/main/runtime/rpc/methods/magpie-gateways.ts
+  s_57036027f2cbbd::t_21a950cd7ee3b6 4,25-33
+src/renderer/src/components/magpie/JoyCodeModelConnectButton.tsx
+  s_57036027f2cbbd::t_16fe3e5da573f7 1-108
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.tsx
+  s_57036027f2cbbd::t_682c07d4ed03e4 7,10-14,64-66,115-142
+src/renderer/src/components/native-chat/magpie-model-presentation.ts
+  s_57036027f2cbbd::t_54fedb8a20cf3d 1-5,27-29
+src/renderer/src/components/native-chat/session/options/controls/NativeChatModelCombobox.tsx
+  s_57036027f2cbbd::t_a7ca3f3ee926d3 1-5,67-71,77
+src/renderer/src/components/settings/MagpieGatewaySettings.tsx
+  s_57036027f2cbbd::t_0caf813254aa6c 25,169-191,227
+src/shared/magpie-gateways.ts
+  s_57036027f2cbbd::t_075d7cadb58539 5-6,24-29
+src/shared/magpie-inference.ts
+  s_57036027f2cbbd::t_5fc92ef4fb59ba 12-14
+src/shared/protocol-version.ts
+  s_57036027f2cbbd::t_19f2d0c67e2030 7-11,181-182
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_57036027f2cbbd::t_db4bb7077a838e 1798
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "eec8f97041c17621478abd4b20d0a36da95f9f8c",
+  "prompts": {},
+  "sessions": {
+    "s_57036027f2cbbd": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "79a59ece-93da-498f-bb34-071eed42eea3",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+src/renderer/src/components/workbench/workbench-layout.tsx
+  s_d3e20974ef1c8c::t_6b677f8a41ca89 10-11,18,28-30,40-45
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  s_d3e20974ef1c8c::t_6b677f8a41ca89 1,32-34,58,62,72-77,84,96
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_d3e20974ef1c8c::t_6b677f8a41ca89 7,38,50,67-72,216-217
+src/renderer/src/components/team/TeamPage.tsx
+  s_d3e20974ef1c8c::t_6b677f8a41ca89 1-2,188,220-224,268-281
+src/renderer/src/web/cloud-workbench-client.ts
+  s_d3e20974ef1c8c::t_6b677f8a41ca89 203-206
+src/renderer/src/components/group-chat/group-conversation-thread-column.tsx
+  s_d3e20974ef1c8c::t_6b677f8a41ca89 24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "06ea0765c65bc921802dd2db8c2f0b46e6dc5d89",
+  "prompts": {},
+  "sessions": {
+    "s_d3e20974ef1c8c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f3c5-fcfe-7d21-8649-64b8ab57f1c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

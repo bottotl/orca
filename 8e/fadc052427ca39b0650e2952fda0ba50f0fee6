@@ -1,0 +1,91 @@
+src/renderer/src/components/right-sidebar/ai-vault-host-scope.ts
+  s_0dbbb747af1761::t_09867c0384a1a9 157,160-163
+  s_0dbbb747af1761::t_3fe5f4bdcd921a 17
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-os-version-action.ts
+  s_0dbbb747af1761::t_09867c0384a1a9 8-10
+  s_0dbbb747af1761::t_2e472d5c7c790e 1-2,4-7,11-49,80
+  s_0dbbb747af1761::t_d579b2c0b4dc9d 3,50-79
+src/renderer/src/components/jdme-sandbox-slots/use-jdme-sandbox-slots.ts
+  s_0dbbb747af1761::t_2e472d5c7c790e 40,199-201,290-291,313-314
+  s_0dbbb747af1761::t_883117a0f628ae 15,17,287-289,292-294
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_0dbbb747af1761::t_d23d37bf7d16cb 42-47,71,120-129
+  s_0dbbb747af1761::t_81ecb060e7e150 130-131
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_0dbbb747af1761::t_d23d37bf7d16cb 12
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_0dbbb747af1761::t_d23d37bf7d16cb 35-41
+src/renderer/src/components/jdme-sandbox-slots/JdmeDockerfileEditor.tsx
+  s_0dbbb747af1761::t_7a8f56520cf802 14-15,41,166,168-170
+  s_0dbbb747af1761::t_09867c0384a1a9 48-49
+  s_0dbbb747af1761::t_40040af88808a2 167
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_0dbbb747af1761::t_d23d37bf7d16cb 112-113
+  s_0dbbb747af1761::t_cac556048e43e4 108-110
+  s_0dbbb747af1761::t_135da02cb2a22a 111
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotsPage.tsx
+  s_0dbbb747af1761::t_7a8f56520cf802 181-182
+  s_0dbbb747af1761::t_fc3b1150bdb060 11-14,174,198,220-222,240-242
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-os-version-request.ts
+  s_0dbbb747af1761::t_d5082ac6baafe1 1-21,29-30,32-34,36-37,41-44
+  s_0dbbb747af1761::t_7e785df5f3be32 22-28,31,35,38-40
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCard.tsx
+  s_0dbbb747af1761::t_09867c0384a1a9 106,146-150
+  s_0dbbb747af1761::t_f2a9cb5cdc33b8 15-22,25-30,49,54-58,70,95-105,107-139,151-155
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-workspace.test.ts
+  s_0dbbb747af1761::t_09867c0384a1a9 97
+  s_0dbbb747af1761::t_fdd57823ed640e 5-6,18,78,109-121
+src/renderer/src/components/jdme-sandbox-slots/use-jdme-sandbox-os-version.ts
+  s_0dbbb747af1761::t_efb37436511cfa 1,3-25,27-30
+  s_0dbbb747af1761::t_cac556048e43e4 2,26
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-os-version-action.test.ts
+  s_0dbbb747af1761::t_a987e2608d6d4b 1-65
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.ts
+  s_0dbbb747af1761::t_cac556048e43e4 166
+  s_0dbbb747af1761::t_e4140888e91d55 19-22,165
+  s_0dbbb747af1761::t_dd3b46b4a17099 167-168
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.test.ts
+  s_0dbbb747af1761::t_1a1aa938986b61 22-24,133-153
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-entry-lifecycle.test.ts
+  s_0dbbb747af1761::t_f035822647b0ef 24-26
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-runtime-verification.test.ts
+  s_0dbbb747af1761::t_0f5bc699173712 60-62
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.test.ts
+  s_0dbbb747af1761::t_f769332b6cf1e0 28-30
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxContainerCreationCard.test.tsx
+  s_0dbbb747af1761::t_07e212d03e36a2 15,18-20
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-error-message.ts
+  s_0dbbb747af1761::t_1c4d79f49999d1 62-66
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-workspace.ts
+  s_0dbbb747af1761::t_69dbb355d6e79a 20,23-24
+src/shared/execution-host-registry.test.ts
+  s_0dbbb747af1761::t_19a28578b843ec 208,224-225
+src/shared/jdme-sandbox-slots.ts
+  s_0dbbb747af1761::t_c2fe17a8614611 4-25,89-93,141-145,154-155,212-214
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCard.test.tsx
+  s_c03b3116b2933c::t_99550f54f506be 7-11,20,23-25,59,93,124,150,160-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8efadc052427ca39b0650e2952fda0ba50f0fee6",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_c03b3116b2933c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17723-a3bb-79a3-ab0c-2e03b19ffe2c",
+        "model": "unknown"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+docs/dots-native-plugin-delivery.md
+  h_3e97fd1e211a54 75-80
+src/packages/dots-runtime/scripts/build.mjs
+  h_3e97fd1e211a54 58-86,97,111
+src/renderer/src/components/dots/DesktopIndependentDots.tsx
+  h_3e97fd1e211a54 2-5,77-83,101-115
+src/renderer/src/components/sidebar/SidebarNav.tsx
+  h_3e97fd1e211a54 10,31-32,279-290
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 51,23140-23142
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 31,24295-24297
+src/renderer/src/web/CloudWorkbench.tsx
+  h_3e97fd1e211a54 4,22-23,25,50-52,168-177,183,198,282
+src/renderer/src/web/CloudWorkbenchDotsPanel.tsx
+  h_3e97fd1e211a54 1-76
+src/renderer/src/web/cloud-workbench-route.test.ts
+  h_3e97fd1e211a54 3,92-112
+src/renderer/src/web/cloud-workbench-route.ts
+  h_3e97fd1e211a54 5-6,21-24,26-31,43,60-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "99f807a01baafad96d739c7f2c7732efa1d600aa",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

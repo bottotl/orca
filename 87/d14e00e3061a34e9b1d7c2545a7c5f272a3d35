@@ -1,0 +1,21 @@
+src/main/runtime/group-chat/group-codex-context.ts
+  s_82190654fae5fe::t_f0942cbbf460b4 31
+src/main/runtime/structured-agent-launch-context.test.ts
+  s_82190654fae5fe::t_9e7f5d6087acdc 319,331-333,336
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "87d14e00e3061a34e9b1d7c2545a7c5f272a3d35",
+  "prompts": {},
+  "sessions": {
+    "s_82190654fae5fe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d084-fe2b-7411-93f2-f78a42d77cdf",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

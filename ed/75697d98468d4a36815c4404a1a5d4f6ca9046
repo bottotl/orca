@@ -1,0 +1,21 @@
+src/renderer/src/web/cloud-workbench-route.test.ts
+  s_894b7350c0ac63::t_d61d6d5ac87584 8,13
+src/renderer/src/web/cloud-workbench-route.ts
+  s_894b7350c0ac63::t_d61d6d5ac87584 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ed75697d98468d4a36815c4404a1a5d4f6ca9046",
+  "prompts": {},
+  "sessions": {
+    "s_894b7350c0ac63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1af06-61d9-7982-b967-5b48b3ca7556",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

@@ -1,0 +1,269 @@
+src/cli/specs/index.ts
+  s_2b3698b48a9f85::t_a2f6b4cb019c2d 1,29
+src/preload/api/repository-api.ts
+  s_2b3698b48a9f85::t_b74d8710754dc1 2,35
+  s_2b3698b48a9f85::t_1344987ae73f31 1,34
+src/main/runtime/rpc/methods/onex-import.ts
+  s_2b3698b48a9f85::t_5a095b4a3ef63f 7,14-20
+  s_2b3698b48a9f85::t_1344987ae73f31 1-2
+  s_2b3698b48a9f85::t_b74d8710754dc1 3,5-6
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 8-13
+  s_2b3698b48a9f85::t_1ee884716327d2 4
+src/renderer/src/web/preload-api/web-repositories-api.ts
+  s_2b3698b48a9f85::t_ca03a0c11c1d8b 18
+  s_2b3698b48a9f85::t_bf168718bb76f7 1,17
+src/cli/index.ts
+  s_2b3698b48a9f85::t_a2f6b4cb019c2d 36,74-82
+src/cli/handler-group-manifest.ts
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 17-21
+src/shared/onex-import.test.ts
+  s_2b3698b48a9f85::t_5a095b4a3ef63f 5-12,26-34,37-39,42-50
+  s_2b3698b48a9f85::t_8b7c85c54eda59 23
+  s_2b3698b48a9f85::t_8c5379c0572598 1-4,13-22,24-25,35-36,40-41,51-52
+src/renderer/src/components/onex/onex-import-client.test.ts
+  s_2b3698b48a9f85::t_410a81ec230522 7-59
+  s_2b3698b48a9f85::t_8286c4e9c56532 1-6,60-63
+src/shared/onex-import.ts
+  s_2b3698b48a9f85::t_9eee369ac485b3 1-2,4-9,21-25,47,49-53,57-58,63-65,80-84,88-89,97-99,103
+  s_2b3698b48a9f85::t_5a095b4a3ef63f 10-20,26-46,54-56,59-62,66-79,90-93,100-102
+  s_2b3698b48a9f85::t_8b7c85c54eda59 85-87,94-96
+  s_2b3698b48a9f85::t_bec6708f44d014 3
+  s_2b3698b48a9f85::t_6d3e03a6f288f8 48
+src/cli/handlers/browser-extension.ts
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 3-6,9-12
+  s_2b3698b48a9f85::t_a2f6b4cb019c2d 1-2,7-8,13-18
+chrome-extension/onex-task-import/content.js
+  s_2b3698b48a9f85::t_cf8c5847abf767 84-89
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 124-125,128-134,144
+  s_2b3698b48a9f85::t_ca03a0c11c1d8b 32,38-39,44,62,72,74,76,91-92,111,117,137,153,165
+  s_2b3698b48a9f85::t_4ee4ffbf27f2ed 120,123,140,142,146-147
+  s_2b3698b48a9f85::t_7fe23ad4646992 2-4,155-157
+  s_2b3698b48a9f85::t_0c03daefbd6c28 5,63,90,118,154,158-163
+  s_2b3698b48a9f85::t_6875ed0f6a6066 7-27,126,136
+  s_2b3698b48a9f85::t_93fc6ab1024261 121-122,127,141,143,145
+  s_2b3698b48a9f85::t_8b7c85c54eda59 1,6,28-31,33-37,40-43,45-61,64-71,73,75,77-83,93-110,112-116,138-139,148-152,164,166-176
+  s_2b3698b48a9f85::t_9da8b1dc7e07d1 119
+  s_2b3698b48a9f85::t_0ca687bf0e0dab 135
+chrome-extension/onex-task-import/manifest.json
+  s_2b3698b48a9f85::t_0c03daefbd6c28 15-16,18-20,23,32-34
+  s_2b3698b48a9f85::t_cf8c5847abf767 17
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 8-9,14
+  s_2b3698b48a9f85::t_ca03a0c11c1d8b 1-3,5-7,10-13,21-22,46
+  s_2b3698b48a9f85::t_4ee4ffbf27f2ed 4,24-31,35-45
+src/renderer/src/components/onex/OnexImportDialog.tsx
+  s_2b3698b48a9f85::t_d248f8e62e9b11 1-2,5,37-39,44-45,48-49,51-55,104-106,129,131-135
+  s_2b3698b48a9f85::t_8c5379c0572598 6,62-63,67-69,96,101
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 130
+  s_2b3698b48a9f85::t_0ca687bf0e0dab 183-190
+  s_2b3698b48a9f85::t_f6931105118055 305
+  s_2b3698b48a9f85::t_8b7c85c54eda59 64-66,77-79,87-89,92-94,112-114,167,169,239-241
+  s_2b3698b48a9f85::t_5a095b4a3ef63f 11-35,40-41,46,50,56,70-76,80-86,90-91,95,97-100,103,107-110,120-125,136,147-166,170-180,192-238,242-304,306-320,323-338,342
+  s_2b3698b48a9f85::t_9382c5fff92299 3-4,7-10,36,42-43,47,57-61,102,111,115-119,126-128,137-146,168,181-182,191,321-322,339-341,343
+src/preload/api/ui-command-event-api.ts
+  s_2b3698b48a9f85::t_9eee369ac485b3 1,64-65
+src/main/onex/onex-import-git.test.ts
+  s_2b3698b48a9f85::t_8b7c85c54eda59 16-104
+  s_2b3698b48a9f85::t_e3d9cd478147e9 1-15,105
+src/shared/project-group-types.ts
+  s_2b3698b48a9f85::t_bec6708f44d014 63-70
+  s_2b3698b48a9f85::t_9eee369ac485b3 1,5
+src/main/startup/main-process-state.ts
+  s_2b3698b48a9f85::t_9eee369ac485b3 1,117
+src/shared/protocol-version.ts
+  s_2b3698b48a9f85::t_bec6708f44d014 1-2,353
+chrome-extension/onex-task-import/delivery-summary-core.js
+  s_2b3698b48a9f85::t_8b7c85c54eda59 1-6,10-17,20-24,28-32,34,36-50,52-53,55-63,65-66,69-74,76-84,86,88-91,93-106,118,120,123-124
+  s_2b3698b48a9f85::t_eec41d8a180a74 75
+  s_2b3698b48a9f85::t_ca03a0c11c1d8b 7-9,18-19,25-27,33,35,51,54,64,67-68,85,87,92,107-117,119,121-122
+chrome-extension/onex-task-import/delivery-meta-core.js
+  s_2b3698b48a9f85::t_7fe23ad4646992 19-21,35-37,51-55
+  s_2b3698b48a9f85::t_cf8c5847abf767 1-18,22-34,38-50,56
+src/cli/browser-extension/native-host.test.ts
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 24-56
+  s_2b3698b48a9f85::t_62c86a526261d8 1-23,57-58
+src/main/startup/onex-import-link-state.test.ts
+  s_2b3698b48a9f85::t_5a095b4a3ef63f 3-12
+  s_2b3698b48a9f85::t_8c5379c0572598 1-2,13-22
+chrome-extension/onex-task-import/background.js
+  s_2b3698b48a9f85::t_6875ed0f6a6066 25-31
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 9-13,17-19,38-47,55-57,62-64,69-78,81-82,84-86,95-99,102-108,128-136,144-146,149-151
+  s_2b3698b48a9f85::t_4ee4ffbf27f2ed 1-8,14-16,20-24,32-37,48-54,58-61,65-68,79,83,87-94,100-101,109-112,118-127,137-143,147-148,152-153
+  s_2b3698b48a9f85::t_0ca687bf0e0dab 113-117
+  s_2b3698b48a9f85::t_a590969b5d7df0 80
+src/main/index.ts
+  s_2b3698b48a9f85::t_9eee369ac485b3 1,42-44,102,121
+src/main/runtime/runtime-project-group-controller.ts
+  s_2b3698b48a9f85::t_9eee369ac485b3 121
+  s_2b3698b48a9f85::t_bec6708f44d014 12,114
+src/shared/project-groups.ts
+  s_2b3698b48a9f85::t_9eee369ac485b3 1,21,27,56,61
+src/main/ipc/onex-import.ts
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 16-18
+  s_2b3698b48a9f85::t_1344987ae73f31 1-2,15
+  s_2b3698b48a9f85::t_b74d8710754dc1 3-9,19-25
+  s_2b3698b48a9f85::t_5a095b4a3ef63f 10-14
+chrome-extension/onex-task-import/import-link-core.js
+  s_2b3698b48a9f85::t_8b7c85c54eda59 1,3-6,9-17,29-34,36-41
+  s_2b3698b48a9f85::t_ca03a0c11c1d8b 2,8
+  s_2b3698b48a9f85::t_f6931105118055 7,19-24
+  s_2b3698b48a9f85::t_9da8b1dc7e07d1 18,25-28,35
+src/renderer/src/components/onex/onex-import-client.ts
+  s_2b3698b48a9f85::t_5a095b4a3ef63f 2-12,18-33
+  s_2b3698b48a9f85::t_8b7c85c54eda59 14-16
+  s_2b3698b48a9f85::t_b636631f11fb82 1,13,17,34
+src/main/persistence/tracking-repos/project-group-operations.ts
+  s_2b3698b48a9f85::t_9eee369ac485b3 45
+chrome-extension/onex-task-import/background.test.cjs
+  s_2b3698b48a9f85::t_93fc6ab1024261 1-80,82-84,94-113
+  s_2b3698b48a9f85::t_4e0fc69ce90c3c 81
+  s_2b3698b48a9f85::t_c853ea577bd48c 85-93
+src/main/onex/onex-inbox.ts
+  s_2b3698b48a9f85::t_1344987ae73f31 1-5,7-13,16-22,26-31,36-39,43-49,58,88-91,97-108
+  s_2b3698b48a9f85::t_4e0fc69ce90c3c 70-72
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 6,14-15,23-25,40-42,50-57,59-61
+  s_2b3698b48a9f85::t_21852311140225 68-69,73-74,76-87
+  s_2b3698b48a9f85::t_d248f8e62e9b11 32,34
+  s_2b3698b48a9f85::t_6a30280ff6ad07 33,35,62-67,75,92-96
+src/renderer/src/web/onex-extension-receiver.ts
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 5-47
+  s_2b3698b48a9f85::t_d3ba46a657c85c 1-4,48-53
+src/main/onex/onex-import-host.ts
+  s_2b3698b48a9f85::t_8b7c85c54eda59 33-35,73-75,102-108
+  s_2b3698b48a9f85::t_b74d8710754dc1 1-23,28-32,41-58,67,76-80,88,101,109-116
+  s_2b3698b48a9f85::t_5a095b4a3ef63f 24-27,36-40,59-63,68,71-72,84-87,89-93,95-100
+  s_2b3698b48a9f85::t_6938f045f98aa3 64-66,69-70,81-83,94
+src/shared/onex-inbox.ts
+  s_2b3698b48a9f85::t_110291273dcf86 17
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 30-31,33,37,39-43,46-49
+  s_2b3698b48a9f85::t_bec6708f44d014 4
+  s_2b3698b48a9f85::t_4e0fc69ce90c3c 9-13
+  s_2b3698b48a9f85::t_1344987ae73f31 1-3,5-7,16,18,22-29,50-52
+  s_2b3698b48a9f85::t_d248f8e62e9b11 20-21,44-45,53-61
+  s_2b3698b48a9f85::t_b0e8f7efa0580e 8,14-15,19,32,34-36,38
+src/main/startup/main-process-ipc-bootstrap.ts
+  s_2b3698b48a9f85::t_9eee369ac485b3 59
+chrome-extension/onex-task-import/import-link-core.test.cjs
+  s_2b3698b48a9f85::t_8c5379c0572598 5
+  s_2b3698b48a9f85::t_f6931105118055 37-57
+  s_2b3698b48a9f85::t_8b7c85c54eda59 1-4,6-36
+src/main/onex/onex-import-service.test.ts
+  s_2b3698b48a9f85::t_8c5379c0572598 1-7,25-28,44,51-52,55-70,75-76,81-88,93-99,104,108,113-121
+  s_2b3698b48a9f85::t_5a095b4a3ef63f 8-24,29-43,45-50,53-54,71-74,77-80,89-92,100-103,105-107,109-112
+src/main/onex/onex-inbox.test.ts
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 9-105,107
+  s_2b3698b48a9f85::t_7b670e30b9f646 1-8,106
+chrome-extension/onex-task-import/README.md
+  s_2b3698b48a9f85::t_cf8c5847abf767 15-17,19,21-23
+  s_2b3698b48a9f85::t_ca03a0c11c1d8b 1-2,4,6-8,10
+  s_2b3698b48a9f85::t_21852311140225 32
+  s_2b3698b48a9f85::t_db68531c3befee 3,5,9,11-14,18,20,24-31,33-40
+src/cli/browser-extension/native-registration.test.ts
+  s_2b3698b48a9f85::t_bd8ebcd9364529 1-45
+chrome-extension/onex-task-import/options.html
+  s_2b3698b48a9f85::t_4ee4ffbf27f2ed 1
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 2-22,24-34
+  s_2b3698b48a9f85::t_21852311140225 23
+src/renderer/src/web/preload-api/web-ui-api.ts
+  s_2b3698b48a9f85::t_9eee369ac485b3 205-206
+src/main/runtime/rpc/methods/index.ts
+  s_2b3698b48a9f85::t_b74d8710754dc1 1,81
+src/renderer/src/web/preload-api/web-onex-inbox.test.ts
+  s_2b3698b48a9f85::t_d248f8e62e9b11 19
+  s_2b3698b48a9f85::t_6593de9a0788fb 1-18,20-25
+chrome-extension/onex-task-import/web-bridge.js
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 2-4,7-9,12-19,29-32
+  s_2b3698b48a9f85::t_4ee4ffbf27f2ed 1,5-6,10-11,20-28,33-35
+src/preload/api/repos-bridge.ts
+  s_2b3698b48a9f85::t_1344987ae73f31 11
+  s_2b3698b48a9f85::t_b74d8710754dc1 12
+src/preload/api/ui-bridge-state-and-menu-commands.ts
+  s_2b3698b48a9f85::t_9eee369ac485b3 29-34
+chrome-extension/onex-task-import/delivery-branch-core.js
+  s_2b3698b48a9f85::t_8b7c85c54eda59 1-6,9-12,14-21,33,35,38-39
+  s_2b3698b48a9f85::t_ca03a0c11c1d8b 7-8,13,22-32,34,36-37
+chrome-extension/onex-task-import/options.js
+  s_2b3698b48a9f85::t_4ee4ffbf27f2ed 1-3,6-14,25-27,31-34,38,48
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 4-5,15-24,28-30,35-37
+  s_2b3698b48a9f85::t_21852311140225 46-47
+  s_2b3698b48a9f85::t_28e9aa24fc3c72 39-45
+chrome-extension/onex-task-import/page-api-bridge.js
+  s_2b3698b48a9f85::t_8b7c85c54eda59 1-5,7-18,20-37
+  s_2b3698b48a9f85::t_ca03a0c11c1d8b 6,19
+chrome-extension/onex-task-import/popup.html
+  s_2b3698b48a9f85::t_cf8c5847abf767 4-5
+  s_2b3698b48a9f85::t_0c03daefbd6c28 1-3,6-30
+src/cli/specs/browser-extension.ts
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 4-6,8-15
+  s_2b3698b48a9f85::t_a2f6b4cb019c2d 1-3,7,16
+src/main/startup/onex-import-link-state.ts
+  s_2b3698b48a9f85::t_8b7c85c54eda59 9-11,15-19,22-24
+  s_2b3698b48a9f85::t_5a095b4a3ef63f 12-14,27-29
+  s_2b3698b48a9f85::t_9eee369ac485b3 1-8,20-21,25-26,30
+src/renderer/src/components/onex/OnexImportDialog.test.tsx
+  s_2b3698b48a9f85::t_8b7c85c54eda59 10-84
+  s_2b3698b48a9f85::t_9da8b1dc7e07d1 86,90-127
+  s_2b3698b48a9f85::t_6605bebe3256bf 1-9,85,87-89
+src/shared/task-runtime-capabilities.ts
+  s_2b3698b48a9f85::t_bec6708f44d014 1-8
+src/renderer/src/components/onex/OnexImportEntry.tsx
+  s_2b3698b48a9f85::t_8c5379c0572598 1,13-14,18,36,40,45,55-58,69,92
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 15-17,26,28-35,41-44,48-52,60-61,65,67,77-84,88,95-97,99-102
+  s_2b3698b48a9f85::t_5a095b4a3ef63f 93-94,103-104
+  s_2b3698b48a9f85::t_d248f8e62e9b11 3-4,7,53-54,62,70-76,85-87,89-91,98
+  s_2b3698b48a9f85::t_45de1585e922c3 2,5-6,8-12,19-25,27,37-39,46-47,59,63-64,66,68,105
+src/cli/browser-extension/native-registration.ts
+  s_2b3698b48a9f85::t_bd8ebcd9364529 55-65,69,73,100
+  s_2b3698b48a9f85::t_a2f6b4cb019c2d 1-8,17-19,25,35-36,47-50,54,66,71-72,74,78-87,99,117-119
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 9-16,20-24,26-34,37-46,51-53,67-68,70,75-77,88-98,101-116
+src/main/ipc/repos.ts
+  s_2b3698b48a9f85::t_b74d8710754dc1 1,73
+src/main/onex/onex-import-service.ts
+  s_2b3698b48a9f85::t_b74d8710754dc1 1,7-17,22-29,33-34,38-39,47-53,60-63,70,74-75,82-85,90-91,96-102,107-113,126,130-137,141-151
+  s_2b3698b48a9f85::t_5a095b4a3ef63f 2-6,18-21,40-41,45-46,54-59,64-69,86-89,92-95,103-106
+  s_2b3698b48a9f85::t_8b7c85c54eda59 30-32,35-37,42-44,71-73,76-81,114-125,127-129,138-140
+src/cli/browser-extension/native-host.ts
+  s_2b3698b48a9f85::t_93fc6ab1024261 8,45-48,50-67,69-86
+  s_2b3698b48a9f85::t_a2f6b4cb019c2d 1-7,29-32,36-40,44,49,92-105,112,114,118,123-125,132-134
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 9-28,33-35,41-43,68,87-91,106-111,115-117,119-122,126-131
+  s_2b3698b48a9f85::t_98e0b18fc031f9 113
+chrome-extension/onex-task-import/popup.js
+  s_2b3698b48a9f85::t_7fe23ad4646992 136-138,158-160,172-174,181-183
+  s_2b3698b48a9f85::t_0c03daefbd6c28 2,10,12-13,15-17,19-25,27-29,33-34,38-39,41-43,46-50,52-53,57-58,62-75,79-81,86-88,91-93,95-97,103-109,111-112,120-122,125-126,130-131,133,135,142-144,148-149,152-154,157,162-165,170-171,179-180,186-187
+  s_2b3698b48a9f85::t_cf8c5847abf767 1,3-9,11,14,18,26,30-32,35-37,40,44-45,51,54-56,59-61,76-78,82-85,89-90,94,98-102,110,113-119,123-124,127-129,132,134,139-141,145-147,150-151,155-156,161,166-169,175-178,184-185,188-190
+chrome-extension/onex-task-import/content.test.cjs
+  s_2b3698b48a9f85::t_b369332ec7df9e 1-11,14-20,22-25,47-48,52-57,68-72
+  s_2b3698b48a9f85::t_7202a4781e072d 12-13,28,35,40-46,49-51,65-67
+  s_2b3698b48a9f85::t_65522fb1c6a2f0 29-34
+  s_2b3698b48a9f85::t_f6c241586f0095 21,26-27,36-39,58-64
+src/renderer/src/i18n/locales/en.json
+  s_2b3698b48a9f85::t_0ca687bf0e0dab 19777-19778
+  s_2b3698b48a9f85::t_8526e882090bf6 19762-19776
+src/renderer/src/i18n/locales/zh.json
+  s_2b3698b48a9f85::t_0ca687bf0e0dab 17927,19659-19675
+src/renderer/src/App.tsx
+  s_2b3698b48a9f85::t_beafefdde5ae64 1,107
+src/renderer/src/web/main.tsx
+  s_2b3698b48a9f85::t_8fb3bb42376214 1,25-26
+src/renderer/src/web/onex-extension-receiver.test.ts
+  s_2b3698b48a9f85::t_7e4d08b52d85c5 1-63
+src/renderer/src/web/preload-api/web-onex-inbox.ts
+  s_2b3698b48a9f85::t_ed50edee550af6 1-22
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_2b3698b48a9f85::t_f2a09428340c03 61-62,1114-1115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e4713139f8d83c0feae55cbffb51f6b04e9f67c8",
+  "prompts": {},
+  "sessions": {
+    "s_2b3698b48a9f85": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12470-837a-7712-8c40-805daddf6c49",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

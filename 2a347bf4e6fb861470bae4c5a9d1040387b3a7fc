@@ -1,0 +1,43 @@
+src/renderer/src/components/settings/PluginMarketplaceBrowser.tsx
+  s_d0bcaf1992c52a::t_f01ba01c12aebb 52-55,129-132,158,169-171,366-367
+  s_d0bcaf1992c52a::t_3495c696ce71ff 177-179
+src/renderer/src/i18n/locales/en.json
+  s_d0bcaf1992c52a::t_f01ba01c12aebb 12196-12198,12207-12216
+  s_d0bcaf1992c52a::t_5c458103b8697d 12217
+src/renderer/src/components/settings/PluginMarketplaceListingRow.tsx
+  s_d0bcaf1992c52a::t_f01ba01c12aebb 4,8,17-18,27-28,33-35,81-87,125-143
+src/renderer/src/i18n/locales/zh.json
+  s_d0bcaf1992c52a::t_f01ba01c12aebb 11951-11953,11962-11971
+  s_d0bcaf1992c52a::t_bcad3e5811ca57 11972
+src/renderer/src/components/settings/PluginMarketplaceVersionStatus.tsx
+  s_d0bcaf1992c52a::t_f01ba01c12aebb 1-19,23-84
+  s_d0bcaf1992c52a::t_3495c696ce71ff 20-22
+src/renderer/src/components/missions/use-mission-board.ts
+  s_d0bcaf1992c52a::t_8c1d6aaf01bf0a 2,4,22
+src/renderer/src/components/settings/JdToolInstallGuides.tsx
+  s_d0bcaf1992c52a::t_3481d616edfbc4 52-54
+src/renderer/src/components/settings/MissionProfilePackageSettings.test.tsx
+  s_d0bcaf1992c52a::t_7a581149a48074 17-40,83-96
+src/renderer/src/components/settings/MissionProfilePackageSettings.tsx
+  s_d0bcaf1992c52a::t_e1003187a487a5 1-2,5-6,9-13,37-46,49-55
+src/renderer/src/components/settings/PluginMarketplaceBrowser.test.tsx
+  s_d0bcaf1992c52a::t_3bbc8aa07f5e89 229-231,245-298
+src/renderer/src/hooks/use-execution-host-registry.ts
+  s_d0bcaf1992c52a::t_6fb56c208f118c 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2a347bf4e6fb861470bae4c5a9d1040387b3a7fc",
+  "prompts": {},
+  "sessions": {
+    "s_d0bcaf1992c52a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13993-e65f-7c01-93a3-c11dad43e2c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

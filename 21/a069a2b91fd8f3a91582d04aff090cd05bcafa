@@ -1,0 +1,41 @@
+config/patches/openclaw-consolidation-replay.json
+  s_a08a49d5cd10d0::t_929ad0a8454afc 181
+  s_a08a49d5cd10d0::t_0d769a47e9a841 1-179,182-185,188-200,206-224,234-249,252-262,269-281
+  s_a08a49d5cd10d0::t_ba8a4481408770 180,186-187,201-205,225-233,250-251,263-268
+config/patches/openclaw-consolidation-replay.md
+  s_a08a49d5cd10d0::t_a004a24b2e0449 1-2,5-9
+  s_a08a49d5cd10d0::t_d77cf686cc6fc6 3-4,10-28
+config/scripts/openclaw-consolidation-projection.mjs
+  s_a08a49d5cd10d0::t_6e22e3ee0f8a56 69-71,144-148
+  s_a08a49d5cd10d0::t_ba8a4481408770 31-36,73-77,79-80,150-157,162-166
+  s_a08a49d5cd10d0::t_6c89ad96e0ba35 78,83
+  s_a08a49d5cd10d0::t_3b3fd414d1d4bc 1-4,8,12-17,21-30,37-49,53-68,72,81-82,84-85,89-118,122-143,149,161,170,174-177
+  s_a08a49d5cd10d0::t_a1ddb6af19b974 5-7,9-11,18-20,50-52,86-88,119-121,158-160,167-169,171-173
+config/patches/openclaw-consolidation.src.patch
+  s_a08a49d5cd10d0::t_3f5dbd94adf9ea 1-39
+config/scripts/replay-openclaw-consolidation.test.mjs
+  s_a08a49d5cd10d0::t_3dc55032e44c44 1-128,137-154
+  s_a08a49d5cd10d0::t_4fcf3b603d23ad 129-136
+config/scripts/replay-openclaw-consolidation.mjs
+  s_a08a49d5cd10d0::t_3b3fd414d1d4bc 1-11,13-19,24-41,45-53,72,74-89,93-97,101,105-116,120-141,147-149,159-166,170-171
+  s_a08a49d5cd10d0::t_7d749fe6303f91 12
+  s_a08a49d5cd10d0::t_6e22e3ee0f8a56 20-23
+  s_a08a49d5cd10d0::t_ba8a4481408770 54-58,62-71,73,98-100,102-104,142-146,153-158
+  s_a08a49d5cd10d0::t_a1ddb6af19b974 42-44,59-61,90-92,117-119,150-152,167-169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "21a069a2b91fd8f3a91582d04aff090cd05bcafa",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

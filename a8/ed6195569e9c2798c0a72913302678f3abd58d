@@ -1,0 +1,21 @@
+src/main/ipc/register-core-handlers/register-core-handlers.test.ts
+  s_5484d124e94e89::t_fdd3c3dca69215 31,103,318,638-647
+src/main/ipc/register-core-handlers/register-core-handlers.ts
+  s_5484d124e94e89::t_c4c9ef1258bc84 253,255
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a8ed6195569e9c2798c0a72913302678f3abd58d",
+  "prompts": {},
+  "sessions": {
+    "s_5484d124e94e89": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15702-85ec-7660-85b3-9d68e76f245d",
+        "model": "unknown"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

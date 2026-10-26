@@ -1,0 +1,51 @@
+docs/multica-task-collaboration-architecture.md
+  s_eff1de31608172::t_28022e56f2fe7d 15,257
+docs/openai-dots-experience-baseline.md
+  s_eff1de31608172::t_28022e56f2fe7d 6,21-31
+  s_eff1de31608172::t_2356b9955194e2 114
+  s_0894189eddc417::t_74f49010763967 32-36,46-52,76-78,80-83,95-98,106-113,115-116
+docs/multica-agent-platform-product-decision.md
+  s_eff1de31608172::t_28022e56f2fe7d 87,119
+docs/audits/grok-bot-harness-dots-research-2026-10-23.md
+  s_eff1de31608172::t_63ba7b371c5bff 1-61,78-82,92-381
+  s_eff1de31608172::t_6ef49584c3b319 62-77,382
+  s_eff1de31608172::t_5a5379dfe9a4b5 83-91
+docs/assistant-architecture.md
+  s_eff1de31608172::t_28022e56f2fe7d 8,20,127-129,139,153,277
+  s_eff1de31608172::t_59fab78b9c3254 62,137,155,251
+  s_eff1de31608172::t_63ba7b371c5bff 292
+  s_0894189eddc417::t_578387bc25ec5b 272-276,278-281
+docs/audits/dots-architecture-constraints-2026-10-23.md
+  s_eff1de31608172::t_28022e56f2fe7d 5,9-15,43,68,74
+  s_eff1de31608172::t_4ec7ba17de8713 1-4,6-8,16-42,44-67,69-73
+docs/audits/grok-bot-harness-dots-research-2026-10-23.sources.json
+  s_0894189eddc417::t_a236108910c5f1 1-433
+docs/dots-iteration-history-2026-10-23.md
+  s_0894189eddc417::t_b0130494170d69 1-160
+docs/dots-iteration-plan.md
+  s_0894189eddc417::t_7256b4e2126411 3,5,7,11-18,20,22,24-28,30,32,34,36,38-41,43,45,47,49,51-54,56,58,60,62,64-67,69,71,73,75,77-78,80,82,84,86-87,89,91,93,95,97,99,101,103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fff192bff7b37a7020693a89c837f1aec7d2d103",
+  "prompts": {},
+  "sessions": {
+    "s_0894189eddc417": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17640-0ee7-78b2-b996-26a5b53c6404",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_eff1de31608172": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167bc-7fc0-70a0-8000-edc73ef0c470",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

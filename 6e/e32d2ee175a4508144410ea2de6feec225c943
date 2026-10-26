@@ -1,0 +1,55 @@
+src/main/runtime/multica/issue-run-history-followup.test.ts
+  s_8b44dd27738f62::t_733bcb21a6a135 126-131,179
+src/main/runtime/multica/issue-run-history-page.test.ts
+  s_8b44dd27738f62::t_361721319b94ca 241-324
+src/main/runtime/multica/issue-run-history-summary.test.ts
+  s_8b44dd27738f62::t_ed9eea8bd51c72 1-143
+src/main/runtime/multica/issue-run-history-summary.ts
+  s_8b44dd27738f62::t_f249258c03c412 1-84
+src/renderer/src/components/multica/issue-comment-work-details.test.tsx
+  s_ddfc0d6d95149b::t_f46353e5d5060a 97-154,167-198
+src/renderer/src/components/multica/issue-execution-progress.test.tsx
+  s_ddfc0d6d95149b::t_2888b08616003c 2,5-6,10-11,17,24,26-38,40-46,49-55,59,64-65,70-76,78-101
+src/renderer/src/components/multica/issue-run-summary-header.test.tsx
+  s_ddfc0d6d95149b::t_1bdf20d86b52ea 1-81
+src/renderer/src/components/multica/issue-run-summary-header.tsx
+  s_ddfc0d6d95149b::t_85ec38536627eb 1-92
+src/renderer/src/components/multica/use-issue-run-history.ts
+  s_ddfc0d6d95149b::t_e37f0ef429f7c5 11,46-50,53-65,73,80-81,86-89,91,103-110,134-151,155-156,164-193,203-205,217-220,278-280,282-283,289-290
+src/main/runtime/multica/issue-run-history-binding.test.ts
+  s_ddfc0d6d95149b::t_7377e8f622d60e 1-57
+src/main/runtime/multica/issue-run-history-binding.ts
+  s_ddfc0d6d95149b::t_a9cab00f867069 25
+src/main/runtime/multica/issue-run-history-page.ts
+  s_ddfc0d6d95149b::t_c94d6abe9826bb 18,69,81-87
+src/renderer/src/components/multica/issue-comment-work-details.tsx
+  s_ddfc0d6d95149b::t_6c7d0a6d1dc887 20-21,44,80,82
+src/renderer/src/components/multica/issue-execution-progress.tsx
+  s_ddfc0d6d95149b::t_eb14b6b8d58b97 1,12-14,25-34,39-41,44-56
+src/shared/multica/issue-run-history.ts
+  s_ddfc0d6d95149b::t_d1f61de9c98e45 5,37-46,48-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6ee32d2ee175a4508144410ea2de6feec225c943",
+  "prompts": {},
+  "sessions": {
+    "s_8b44dd27738f62": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "30338c43-121e-4811-9b17-b2f5d5a74375",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_ddfc0d6d95149b": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "c461231a-640c-492e-b29e-cf178f6fb32e",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

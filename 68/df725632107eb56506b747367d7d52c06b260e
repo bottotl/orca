@@ -1,0 +1,21 @@
+src/main/runtime/multica/issue-remote-native-input.test.ts
+  s_36332682512c88::t_8cc7aa1b95e0a0 5,451-466,468-471,475-491,514,521
+src/main/runtime/multica/issue-remote-agent-status-wire.test.ts
+  s_36332682512c88::t_0aaa215c342b50 58-63,170-173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "68df725632107eb56506b747367d7d52c06b260e",
+  "prompts": {},
+  "sessions": {
+    "s_36332682512c88": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "f6a2b490-41c3-4823-bf1e-6c1ff601ce4b",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

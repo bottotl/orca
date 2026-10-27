@@ -1,0 +1,24 @@
+src/renderer/src/components/dots/DotsPage.test.tsx
+  s_56bbeacb91e707::t_83a873cfe6e245 3,11,29-41
+  s_56bbeacb91e707::t_dc583775e29baf 42-44
+src/renderer/src/components/dots/NativeAssistantProfile.tsx
+  s_56bbeacb91e707::t_132376e3100b20 1,68-75,77-81
+src/renderer/src/components/multica/roles/role-avatar-field.tsx
+  s_56bbeacb91e707::t_898fada39eb3e5 18,25,124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "527efcaf5a8c63ce8b7f8a8b5f99023416e38156",
+  "prompts": {},
+  "sessions": {
+    "s_56bbeacb91e707": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c67-7b3b-7c40-9c56-a70c954c2faa",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

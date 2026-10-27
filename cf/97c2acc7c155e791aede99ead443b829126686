@@ -1,0 +1,125 @@
+src/renderer/src/components/new-workspace/IsolatedWorkspaceToggle.tsx
+  s_38d887bcd9134a::t_677850baf97c90 1-34
+src/shared/sidebar-list/project-group-sections.ts
+  s_38d887bcd9134a::t_0afc0367fd8671 124
+  s_38d887bcd9134a::t_3659f9d2329955 19,37,125-137
+src/main/runtime/rpc/methods/isolated-workspace-name.ts
+  s_38d887bcd9134a::t_677850baf97c90 21-23,25-27,29-31,35-37,47-49
+  s_38d887bcd9134a::t_674851cbffdf64 1-2,7-14,18-20,24,28,32-34,50-52
+  s_38d887bcd9134a::t_697a8a6976726f 3-6,15-17,38-46
+src/shared/sidebar-list/sidebar-row-plan.ts
+  s_38d887bcd9134a::t_3659f9d2329955 159-162
+src/main/persistence/loading-store/isolated-workspace-project-groups.test.ts
+  s_38d887bcd9134a::t_2d7721f44e0d50 1-2,4-13,24-42,44-51
+  s_38d887bcd9134a::t_7a9f32dfdd640a 3,14-23,43
+src/renderer/src/components/NewWorkspaceComposerCard.tsx
+  s_38d887bcd9134a::t_3659f9d2329955 321-341
+  s_38d887bcd9134a::t_697a8a6976726f 315-320
+src/main/runtime/isolated-folder-workspace-creation.ts
+  s_38d887bcd9134a::t_3659f9d2329955 273-274
+  s_38d887bcd9134a::t_a08a645ace4907 5-8
+  s_38d887bcd9134a::t_fcd6377e14a3b5 100
+  s_38d887bcd9134a::t_01e09c1d672661 1-4,169
+  s_38d887bcd9134a::t_928aeca0f4e07a 140
+  s_38d887bcd9134a::t_9e3eabad68e289 63
+src/renderer/src/components/new-workspace/use-isolated-workspace-composer.test.tsx
+  s_38d887bcd9134a::t_697a8a6976726f 9,43-44,93,141
+src/renderer/src/components/new-workspace/FolderWorkspaceNameSuggestion.test.tsx
+  s_38d887bcd9134a::t_a62a8556222f9f 1-84
+src/main/runtime/isolated-workspace-project-group.test.ts
+  s_38d887bcd9134a::t_2d7721f44e0d50 1-49,51-74
+  s_38d887bcd9134a::t_a61083ee6cf423 50
+src/renderer/src/components/new-workspace/new-workspace-composer-card-props.ts
+  s_38d887bcd9134a::t_697a8a6976726f 34
+  s_38d887bcd9134a::t_52692cff686819 35
+src/renderer/src/components/sidebar/AddRepoDialog.tsx
+  s_38d887bcd9134a::t_928aeca0f4e07a 61
+src/main/runtime/isolated-workspace-project-group.ts
+  s_38d887bcd9134a::t_fcd6377e14a3b5 30-31,33-35,45
+  s_38d887bcd9134a::t_a08a645ace4907 1-29,32,36-44,46
+src/main/runtime/rpc/methods/folder-workspace.ts
+  s_38d887bcd9134a::t_674851cbffdf64 1,18
+src/renderer/src/components/new-workspace/use-isolated-workspace-composer.tsx
+  s_38d887bcd9134a::t_697a8a6976726f 8,53,377-385
+  s_38d887bcd9134a::t_fcd6377e14a3b5 129-131
+  s_38d887bcd9134a::t_0afc0367fd8671 63,351
+  s_38d887bcd9134a::t_3659f9d2329955 315-317,329,331-339,341-348,350,352-374
+  s_38d887bcd9134a::t_677850baf97c90 7,318-328
+  s_38d887bcd9134a::t_52692cff686819 171,194,226
+  s_38d887bcd9134a::t_182b5bacf5e7ca 34,103
+src/renderer/src/components/new-workspace/use-folder-workspace-host.tsx
+  s_38d887bcd9134a::t_3659f9d2329955 6-10,25-27,31-33,44-50,53-54,56-63,65-78,82-91
+  s_38d887bcd9134a::t_70779588ed8b65 1,23,34-42
+  s_38d887bcd9134a::t_38da247360637b 2-5,11-13,21-22,24,28-30,79-80,92-93
+  s_38d887bcd9134a::t_0afc0367fd8671 14-20
+  s_38d887bcd9134a::t_182b5bacf5e7ca 81
+  s_38d887bcd9134a::t_5668b914b64301 43,51-52,55,64
+src/shared/baymax-runtime-capabilities.ts
+  s_38d887bcd9134a::t_182b5bacf5e7ca 9,26
+src/renderer/src/i18n/locales/zh.json
+  s_38d887bcd9134a::t_668d86780f4f17 14-20
+src/renderer/src/components/new-workspace/IsolatedWorkspaceRepositoryPicker.tsx
+  s_38d887bcd9134a::t_0afc0367fd8671 2,14-15,21,33-50
+src/renderer/src/components/NewWorkspaceComposerModal.tsx
+  s_38d887bcd9134a::t_52692cff686819 25,137,166,170,172-174,399
+  s_38d887bcd9134a::t_01e09c1d672661 129,226,332
+  s_38d887bcd9134a::t_928aeca0f4e07a 252-254,256
+  s_38d887bcd9134a::t_3659f9d2329955 381,442
+  s_38d887bcd9134a::t_697a8a6976726f 398
+  s_38d887bcd9134a::t_0afc0367fd8671 246-251,262
+  s_38d887bcd9134a::t_b65e0cf2957868 255
+src/renderer/src/components/sidebar/use-add-repo-hosted-controller.ts
+  s_38d887bcd9134a::t_928aeca0f4e07a 10
+src/main/runtime/isolated-workspace-member-names.ts
+  s_38d887bcd9134a::t_01e09c1d672661 1,17-30
+  s_38d887bcd9134a::t_928aeca0f4e07a 2-16,31
+src/shared/isolated-folder-workspace.ts
+  s_38d887bcd9134a::t_674851cbffdf64 86
+  s_38d887bcd9134a::t_697a8a6976726f 87-89
+  s_38d887bcd9134a::t_182b5bacf5e7ca 5,46
+src/shared/sidebar-list/worktree-group-entry.ts
+  s_38d887bcd9134a::t_3659f9d2329955 8
+src/renderer/src/i18n/locales/en.json
+  s_38d887bcd9134a::t_668d86780f4f17 14-20
+src/shared/sidebar-list/worktree-grouping.ts
+  s_38d887bcd9134a::t_3659f9d2329955 1,63-68,70-76,78-91,95,115-116,118-131,135-138
+  s_38d887bcd9134a::t_c73149cedb2c18 69,77,117,132-134
+src/main/runtime/isolated-workspace-persistence.ts
+  s_38d887bcd9134a::t_182b5bacf5e7ca 15
+src/renderer/src/components/new-workspace/use-composer-add-project.ts
+  s_38d887bcd9134a::t_928aeca0f4e07a 1,7-8,29,35
+src/renderer/src/components/new-workspace/FolderWorkspaceNameSuggestion.tsx
+  s_38d887bcd9134a::t_677850baf97c90 27-29,44,46
+  s_38d887bcd9134a::t_697a8a6976726f 1-26,30-43,45,47-82
+src/renderer/src/components/new-workspace/IsolatedWorkspaceLocation.tsx
+  s_38d887bcd9134a::t_fcd6377e14a3b5 19-22
+src/renderer/src/components/new-workspace/WorkspaceKindPicker.tsx
+  s_38d887bcd9134a::t_6473e2f4e816c3 58-63
+  s_38d887bcd9134a::t_e5c82f72d8636b 1,11
+src/main/persistence/loading-store/isolated-workspace-project-groups.ts
+  s_38d887bcd9134a::t_8840905e23edea 1-45
+src/main/persistence/loading-store/normalize-loaded-profile-state.ts
+  s_38d887bcd9134a::t_e6714014d858a1 1,46-52,64
+src/main/runtime/isolated-workspace-recovery.ts
+  s_38d887bcd9134a::t_b6332b70759ef1 116-120,147-154,156-157,159,167,169
+src/renderer/src/components/sidebar/worktree-list/grouping/isolated-workspace-grouping.test.ts
+  s_38d887bcd9134a::t_0f8a756cb5e4e1 1-105
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_38d887bcd9134a::t_ff33fe007651a7 54-55,1198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cf97c2acc7c155e791aede99ead443b829126686",
+  "prompts": {},
+  "sessions": {
+    "s_38d887bcd9134a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1778a-a10f-7e21-a364-dc69951eb75e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

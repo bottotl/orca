@@ -1,0 +1,42 @@
+src/main/agent-hooks/first-work-branch-rename.ts
+  s_57adfa1021a24b::t_aa40b2f0188de0 16,259,265
+src/main/agent-hooks/first-work-branch-rename-wsl-move.test.ts
+  s_57adfa1021a24b::t_aa40b2f0188de0 94,153,177
+src/main/runtime/isolated-workspace-member-names.ts
+  s_57adfa1021a24b::t_cc7728470ae5af 2,21-22,24-25,32-34,37
+  s_57adfa1021a24b::t_aa40b2f0188de0 20,23,36
+src/shared/task-branch-name.test.ts
+  s_57adfa1021a24b::t_aa40b2f0188de0 18-19,23-24,28-29
+src/shared/task-branch-name.ts
+  s_57adfa1021a24b::t_aa40b2f0188de0 46,48
+src/main/runtime/isolated-workspace-project-group.test.ts
+  s_57adfa1021a24b::t_aa40b2f0188de0 48-50
+src/main/runtime/isolated-workspace-recovery.test.ts
+  s_57adfa1021a24b::t_05bd61784ecab4 7,30-56
+src/main/agent-hooks/first-work-branch-rename.test.ts
+  s_57adfa1021a24b::t_aa40b2f0188de0 186,254,270,277,300,315,326,337,351,485,498,600,618,624,630,654,684
+src/main/runtime/isolated-workspace-recovery.ts
+  s_57adfa1021a24b::t_aa40b2f0188de0 125
+  s_57adfa1021a24b::t_cc7728470ae5af 21-22,119-124,126-131
+src/main/runtime/isolated-workspace-member-names.test.ts
+  s_57adfa1021a24b::t_05bd61784ecab4 1-4,11
+  s_57adfa1021a24b::t_aa40b2f0188de0 5-10
+src/main/git/task-branch-name-real-git.test.ts
+  s_57adfa1021a24b::t_aa40b2f0188de0 37-41,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1eec73d939e37953a76b5bf56202f8b3597f0c21",
+  "prompts": {},
+  "sessions": {
+    "s_57adfa1021a24b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a181af-8328-7a01-a885-52719bc3bf22",
+        "model": "gpt-6"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotsPage.tsx
+  s_efd977ee097d73::t_0eb1af047b4f47 206
+  s_efd977ee097d73::t_b974b940a0e07f 59-62,124,126,169,293-295,333
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBaseImagesView.tsx
+  s_efd977ee097d73::t_0b9d55ddbb8a51 22-23,34,41,59-60,67,101,104
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBaseImagesView.test.tsx
+  s_efd977ee097d73::t_ab6c1da9409e49 103
+  s_efd977ee097d73::t_0b9d55ddbb8a51 4,96-102
+  s_efd977ee097d73::t_18ad202d7a2932 104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c8d75c10d1f08c07449e047ac62ba0ac3cf561c5",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

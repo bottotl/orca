@@ -1,0 +1,43 @@
+src/renderer/src/store/slices/worktrees/teardown/purge-stale-runtime-host-state.ts
+  s_efd977ee097d73::t_a503109c37471c 23-24,149-152,250-252,264,299
+  s_efd977ee097d73::t_fba46f0a777843 253
+src/renderer/src/store/slices/runtime-status-stale-active-host.ts
+  s_efd977ee097d73::t_fba46f0a777843 1-2,5-12,14-19
+  s_efd977ee097d73::t_d7a269780312f8 4
+  s_efd977ee097d73::t_1cffd5397a682f 3,13
+src/renderer/src/store/slices/runtime-status.ts
+  s_efd977ee097d73::t_1353a5c7b9d609 56
+  s_efd977ee097d73::t_1c8fb7e0a0b167 9,25
+src/renderer/src/store/slices/worktrees/teardown/removed-worktree-target-adder.ts
+  s_efd977ee097d73::t_a503109c37471c 1-16
+src/renderer/src/store/slices/worktrees/teardown/removed-active-runtime-workspace.ts
+  s_efd977ee097d73::t_d7a269780312f8 4
+  s_efd977ee097d73::t_fba46f0a777843 1-3,5-10
+src/renderer/src/store/slices/runtime-status-types.ts
+  s_efd977ee097d73::t_4f90136a523d44 50
+src/renderer/src/store/slices/runtime-status-stale-active-host.test.ts
+  s_efd977ee097d73::t_d7a269780312f8 7
+  s_efd977ee097d73::t_ae49e398bcc821 1-6,8-25
+src/renderer/src/store/slices/purge-stale-runtime-host-state.test.ts
+  s_efd977ee097d73::t_8c3735ffa0bef3 202-218
+src/renderer/src/store/slices/runtime-status-catalog.ts
+  s_efd977ee097d73::t_bbffa066d27cdd 1-5,8-121
+  s_efd977ee097d73::t_a7a59c40fed611 6
+  s_efd977ee097d73::t_1353a5c7b9d609 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b3e60b7ec3cc04f479c73818b21ab482bae73232",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

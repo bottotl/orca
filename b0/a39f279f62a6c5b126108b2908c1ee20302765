@@ -1,0 +1,39 @@
+src/main/dots-memory/memory-search-schema.ts
+  s_0851cb218bf1d7::t_4db0b3b8392310 1,24-25,27-29,32,54-55,58-65
+src/main/dots-memory/memory-index-publication.ts
+  s_0851cb218bf1d7::t_283bb8d46f3728 1,15,17-18,27,30,32
+  s_0851cb218bf1d7::t_c34c1405cdcb83 31,33
+src/main/dots-memory/memory-search-service.ts
+  s_0851cb218bf1d7::t_64333345cc71a5 38-40,49-52
+  s_0851cb218bf1d7::t_283bb8d46f3728 1,35-36,48,53,55
+src/main/dots-memory/memory-database.ts
+  s_0851cb218bf1d7::t_283bb8d46f3728 1,57,84,86,97,107
+src/main/dots-memory/memory-file-edit-tool.test.ts
+  s_0851cb218bf1d7::t_3090e781950117 1,249-253,259-260,266-270
+  s_0851cb218bf1d7::t_f0464eb36ad22f 254-258,261-265,271-287
+  s_0851cb218bf1d7::t_d291c6d80cb80e 288
+src/main/dots-memory/memory-search-schema-concurrency.test.ts
+  s_0851cb218bf1d7::t_f0464eb36ad22f 24
+  s_0851cb218bf1d7::t_64333345cc71a5 1-22,25-45,47-79,81-87
+  s_0851cb218bf1d7::t_f470db84c0937b 23,46,80
+src/main/dots-memory/memory-sqlite-diagnostics.ts
+  s_0851cb218bf1d7::t_64333345cc71a5 16-19
+  s_0851cb218bf1d7::t_283bb8d46f3728 1-3,5-15,20-22
+  s_0851cb218bf1d7::t_c9be6242c0e967 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b0a39f279f62a6c5b126108b2908c1ee20302765",
+  "prompts": {},
+  "sessions": {
+    "s_0851cb218bf1d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a05d-93a6-79f3-91ee-5a1f05b2072c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

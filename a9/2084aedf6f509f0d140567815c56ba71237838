@@ -1,0 +1,84 @@
+src/renderer/src/components/expert-teams/expert-team-task-launcher.ts
+  s_efd977ee097d73::t_0cee3366d1281d 66
+  s_efd977ee097d73::t_71d53df901935a 61,63
+  s_efd977ee097d73::t_f0acf80cefb69b 27,34-35,38,58-60,79-80,82-91,94,106,114-117,125-126,128,131-133,177,196,207-211,217-219,265-266
+src/renderer/src/components/expert-teams/expert-team-member-message-send.ts
+  s_efd977ee097d73::t_0cee3366d1281d 44-45,87-88
+  s_efd977ee097d73::t_1f4a2ad4b6a847 102
+  s_efd977ee097d73::t_ea32785699d32e 15,21,35,40-43,52-53,62
+src/renderer/src/components/expert-teams/ExpertTeamsPageHeader.tsx
+  s_efd977ee097d73::t_9e205f88515eae 1-33
+src/renderer/src/components/expert-teams/expert-team-store.ts
+  s_efd977ee097d73::t_1adea900c295a7 11-14,16,19,22,30,34-38
+  s_efd977ee097d73::t_a3a40d38c40ff5 15,17-18,20-21,23-29,31-33,39-41,48-51
+src/renderer/src/components/expert-teams/ExpertTeamEditor.tsx
+  s_efd977ee097d73::t_c9f556f54b5074 29,376
+  s_efd977ee097d73::t_0cee3366d1281d 25,82-83,89-90,229-233
+  s_efd977ee097d73::t_3a2ac980e48953 212-213,215,280
+  s_efd977ee097d73::t_218f7a407d13e1 20,23,28,35-36,44-49,58,66,76-81,84-88,91-92,95-96,104,112,116-118,124-134,143-145,148,158,208,214,216,227,246,263
+  s_efd977ee097d73::t_3f240b4fdac34c 281,292,307-319,328,332,350,352
+src/renderer/src/components/expert-teams/expert-team-task-launcher.test.ts
+  s_efd977ee097d73::t_2320fb6c3db377 1-48
+src/renderer/src/components/expert-teams/ExpertTeamEditorSidebar.tsx
+  s_efd977ee097d73::t_9f47bc1833ab8b 1-55
+src/renderer/src/components/expert-teams/expert-team-validation.ts
+  s_efd977ee097d73::t_801e47364eed55 1,7-14,20,25-32,40-44,47
+src/renderer/src/components/expert-teams/ExpertTeamGraph.tsx
+  s_efd977ee097d73::t_0cee3366d1281d 1-9,14-15,30-31,75-79,81,106,113,119-126,131-138,143-162,178,184-201
+src/renderer/src/components/expert-teams/use-expert-team-host-data.ts
+  s_efd977ee097d73::t_527ccf05b05be6 9-11,21-26,33,56-57,111-124,131
+src/shared/expert-team.ts
+  s_efd977ee097d73::t_314903c727b2be 9,12-27,40,65
+  s_efd977ee097d73::t_801e47364eed55 28-33
+src/renderer/src/components/expert-teams/expert-team-task-plan.ts
+  s_efd977ee097d73::t_0cee3366d1281d 34-35,37,39-42
+  s_efd977ee097d73::t_5edc4dd9f93c76 1-2,10-11,28-33,36,38,49,58,60-64,70-72,75-77,90,109-110,119-120
+src/renderer/src/components/expert-teams/ExpertTeamTaskDialog.tsx
+  s_efd977ee097d73::t_0cee3366d1281d 26,39,51,62-64,66-76,210,212-213
+  s_efd977ee097d73::t_5c9a7bad11d1bb 17-21,208,211
+  s_efd977ee097d73::t_6d24f55e1c2149 2,77-86,95,101,122,204,214-219,222,227,236
+src/renderer/src/components/expert-teams/ExpertTeamWorkerEditor.tsx
+  s_efd977ee097d73::t_46652b9d303405 13,15,22,24,33,35,39-53,55,68,71,90-97
+  s_efd977ee097d73::t_3a2ac980e48953 67
+  s_efd977ee097d73::t_0cee3366d1281d 14
+src/renderer/src/components/expert-teams/ExpertTeamExecutionEditor.tsx
+  s_efd977ee097d73::t_5cab87de9a9cde 1-12,14-49,55-103,105-106,108-114,116-150
+  s_efd977ee097d73::t_0cee3366d1281d 13,50-54,104
+  s_efd977ee097d73::t_902cb7ae57c3e2 115
+  s_efd977ee097d73::t_ca410d0f1667be 107
+src/renderer/src/components/expert-teams/expert-team-task-plan.test.ts
+  s_efd977ee097d73::t_0cee3366d1281d 11-14,21,28,44-46,54,71-72,80
+src/renderer/src/components/expert-teams/ExpertTeamMemberMessageDialog.tsx
+  s_efd977ee097d73::t_8b05e8851dde00 32,35,48,51,90,115
+  s_efd977ee097d73::t_0cee3366d1281d 19
+src/renderer/src/components/expert-teams/ExpertTeamMemberMessageLauncher.tsx
+  s_efd977ee097d73::t_0cee3366d1281d 7
+  s_efd977ee097d73::t_8b05e8851dde00 13,24,38-44,60,63
+src/renderer/src/components/expert-teams/ExpertTeamsPage.tsx
+  s_efd977ee097d73::t_9e205f88515eae 15,152-156
+  s_efd977ee097d73::t_0cee3366d1281d 111-112,245-251,254-258
+  s_efd977ee097d73::t_b2c7c3ddd00d4c 26,106,121-134,144,169-171,180,337,359,370
+  s_efd977ee097d73::t_7c25a620024f3a 2,242-244,259-260,385
+src/renderer/src/components/expert-teams/expert-team-member-message-send.test.ts
+  s_efd977ee097d73::t_1c59fe6fe3d264 37,43,69-70,109-111,142-143
+src/renderer/src/components/expert-teams/expert-team-store.test.ts
+  s_efd977ee097d73::t_05a281507304a5 17,23,53-82
+src/renderer/src/components/expert-teams/expert-team-validation.test.ts
+  s_efd977ee097d73::t_ae3c4af71b805f 11,17,25,36-41,44-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a92084aedf6f509f0d140567815c56ba71237838",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

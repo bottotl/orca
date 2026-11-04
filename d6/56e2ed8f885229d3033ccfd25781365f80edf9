@@ -1,0 +1,26 @@
+src/renderer/src/components/expert-teams/use-expert-team-pending-delivery.ts
+  s_efd977ee097d73::t_656380a18893cc 11-12,49-50,59,61-72,74,76-77
+  s_efd977ee097d73::t_ffc2776b747eff 1,6-10,73,75,78,97-105
+src/renderer/src/components/expert-teams/use-expert-team-pending-delivery.test.ts
+  s_efd977ee097d73::t_656380a18893cc 4
+  s_efd977ee097d73::t_82568b5a77b8a9 70-74
+  s_efd977ee097d73::t_446fd1828f26f1 67-69,75-78
+docs/report-baymax-orca/expert-team-e2e-2026-11-04.md
+  s_efd977ee097d73::t_0a3d2cc43ed14e 86-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d656e2ed8f885229d3033ccfd25781365f80edf9",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

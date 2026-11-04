@@ -1,0 +1,51 @@
+src/shared/task-branch-name.ts
+  s_98ed5789292bf2::t_83b7b516b3d441 1-37
+  s_98ed5789292bf2::t_9e96172220d346 38-51
+src/main/git/task-branch-name-real-git.test.ts
+  s_98ed5789292bf2::t_153dea9938f457 1-20,34-39,46-51,55-58
+  s_98ed5789292bf2::t_ad29948cb9f186 21-33,40-45,52-54
+src/main/git/branch-rename.ts
+  s_98ed5789292bf2::t_a488566d6c66f7 6,44,57
+src/shared/task-branch-name.test.ts
+  s_98ed5789292bf2::t_9458c3a0b4c0ee 6-13,19-21,30-34
+  s_98ed5789292bf2::t_81a420b03b97b4 1-5,14-18,22-29,35-37
+src/main/agent-hooks/first-work-branch-rename.ts
+  s_98ed5789292bf2::t_9458c3a0b4c0ee 27,226-230,255-258,268
+  s_98ed5789292bf2::t_26f1c7feb4c891 14-15,225,235-236,259-261,264,286-287
+  s_98ed5789292bf2::t_4ac66b68f9ac88 11
+src/main/agent-hooks/first-work-branch-rename-wsl-move.test.ts
+  s_98ed5789292bf2::t_022df15c83bdab 95,154,178
+src/shared/branch-name-from-work.ts
+  s_98ed5789292bf2::t_9a96b8fb2e648c 104,121-129
+src/main/agent-hooks/first-work-branch-naming.ts
+  s_98ed5789292bf2::t_83b7b516b3d441 1-43
+src/main/agent-hooks/first-work-branch-rename.test.ts
+  s_98ed5789292bf2::t_918274673438b6 330-331
+  s_98ed5789292bf2::t_683e8a635af3c5 167-171,183,185,259,282,305,320,490,493-494,498-506,509,540,659
+  s_98ed5789292bf2::t_5b710922664e8a 184,191,275,326,334-335,342,356,484,514,516-518,541-545,548,605,623,629,635,689
+src/main/agent-hooks/first-work-branch-rename-test-harness.ts
+  s_98ed5789292bf2::t_9a96b8fb2e648c 32-37,40-42,47
+  s_98ed5789292bf2::t_0ec842992232f2 43-46,48
+src/main/git/branch-rename.test.ts
+  s_98ed5789292bf2::t_b3968348242173 127-149
+  s_98ed5789292bf2::t_022df15c83bdab 103,111-112,114
+  s_98ed5789292bf2::t_0bbd98d7eea92a 150-151
+src/shared/branch-name-from-work.test.ts
+  s_98ed5789292bf2::t_022df15c83bdab 103,107-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "249a13f10a91d08261ffde8f60127266f94a8b7c",
+  "prompts": {},
+  "sessions": {
+    "s_98ed5789292bf2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c9b-6dae-7173-8029-eaf2dfe84e09",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

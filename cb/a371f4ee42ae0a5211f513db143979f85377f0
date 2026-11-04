@@ -1,0 +1,360 @@
+src/renderer/src/components/settings/JdBusinessSkillSetup.tsx
+  s_0dbbb747af1761::t_8229461540162a 1-121
+src/renderer/src/components/stats/StatsPane.test.tsx
+  s_0dbbb747af1761::t_8229461540162a 1-43
+src/cli/bundled-skill-guides.ts
+  s_0dbbb747af1761::t_8229461540162a 60-61,171-175
+  s_0dbbb747af1761::t_1c42a2da105b55 59,176-178
+src/main/runtime/runtime-rpc/runtime-rpc-mobile-issue-methods.ts
+  s_0dbbb747af1761::t_8229461540162a 1-50
+src/main/runtime/rpc/methods/issue-run-usage-loopback.test-support.ts
+  s_0dbbb747af1761::t_8229461540162a 1-138
+src/renderer/src/components/multica/use-issue-run-history-scope.ts
+  s_0dbbb747af1761::t_8229461540162a 1-43
+src/shared/bundled-skill-install-projections.ts
+  s_0dbbb747af1761::t_8229461540162a 22-24
+  s_0dbbb747af1761::t_7aa099e62444be 21
+tests/e2e/issue-run-usage.spec.ts
+  s_0dbbb747af1761::t_8229461540162a 1-80
+src/shared/multica/issue-analytics.ts
+  s_0dbbb747af1761::t_8229461540162a 1-62
+src/main/codex-usage/codex-rollout-resume-state.ts
+  s_0dbbb747af1761::t_8229461540162a 32-34
+skills/jd-business-tools/SKILL.md
+  s_0dbbb747af1761::t_8229461540162a 1-58
+src/shared/multica/issue-run-history.ts
+  s_0dbbb747af1761::t_8229461540162a 5,37-46,48-49
+tests/e2e/issue-attribution-recovery.spec.ts
+  s_0dbbb747af1761::t_8229461540162a 1-221
+src/renderer/src/components/multica/issue-run-usage-panel.test.tsx
+  s_0dbbb747af1761::t_8229461540162a 1-103
+tests/e2e/issue-real-attribution.spec.ts
+  s_0dbbb747af1761::t_8229461540162a 1-207
+src/renderer/src/components/settings/jd-setup-steps.ts
+  s_0dbbb747af1761::t_8229461540162a 19,57
+src/main/runtime/rpc/methods/issue-run-usage.ts
+  s_0dbbb747af1761::t_8229461540162a 1-55
+src/renderer/src/store/slices/repos-project-groups.test.ts
+  s_0dbbb747af1761::t_8229461540162a 879
+src/main/codex-usage/fixtures/native-token-count.scrubbed.jsonl
+  s_0dbbb747af1761::t_8229461540162a 1-4
+src/main/preflight/jd-tool-status.ts
+  s_0dbbb747af1761::t_8229461540162a 26,30
+tests/e2e/helpers/issue-loopback-ssh-host.ts
+  s_0dbbb747af1761::t_8229461540162a 1-220
+src/main/claude-usage/types.ts
+  s_0dbbb747af1761::t_8229461540162a 77-78,122-137
+  s_0dbbb747af1761::t_a41c4eac16f25e 138
+src/main/runtime/multica/issue-analytics.ts
+  s_0dbbb747af1761::t_8229461540162a 1-222
+src/main/runtime/multica/issue-run-terminal-followup.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-237
+src/main/runtime/multica/issue-run-result-recovery.ts
+  s_0dbbb747af1761::t_8229461540162a 51-57
+src/main/codex-usage/codex-source-fixture-scanner.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-82
+src/main/codex-usage/types.ts
+  s_0dbbb747af1761::t_8229461540162a 41-43,128-129,159-165
+src/renderer/src/components/multica/use-issue-run-usage.test.tsx
+  s_0dbbb747af1761::t_8229461540162a 1-289
+src/renderer/src/components/multica/issue-comment-work-details.test.tsx
+  s_0dbbb747af1761::t_8229461540162a 97-159,172-203,273-287
+src/renderer/src/i18n/locales/en.json
+  s_0dbbb747af1761::t_8229461540162a 5031-5033,6150-6151,15748,21314,21414,21834-21844
+src/main/codex-usage/scanner.ts
+  s_0dbbb747af1761::t_8229461540162a 31-32,38,42-45
+README.md
+  s_0dbbb747af1761::t_8229461540162a 178-244,366-435
+  s_0dbbb747af1761::t_1134be1e5de7c8 436
+src/main/runtime/multica/issue-run-terminal-followup.test-fixture.ts
+  s_0dbbb747af1761::t_8229461540162a 1-112
+src/main/ipc/usage-provider-handlers-readiness.test.ts
+  s_0dbbb747af1761::t_8229461540162a 114-115
+src/main/runtime/multica/issue-run-history-binding.ts
+  s_0dbbb747af1761::t_8229461540162a 25
+src/main/runtime/multica/issue-run-usage-proof.ts
+  s_0dbbb747af1761::t_8229461540162a 1-141
+src/renderer/src/components/dots/NativeAssistantProfile.tsx
+  s_0dbbb747af1761::t_8229461540162a 1,68-75,77-81
+src/main/runtime/multica/issue-analytics-boundaries.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-172
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_0dbbb747af1761::t_8229461540162a 31,76-77
+src/renderer/src/components/multica/issue-run-observations-panel.tsx
+  s_0dbbb747af1761::t_8229461540162a 1-105
+src/main/runtime/multica/issue-run-history-summary.ts
+  s_0dbbb747af1761::t_8229461540162a 1-84
+src/main/runtime/multica/issue-run-terminal-proof.ts
+  s_0dbbb747af1761::t_8229461540162a 5,7-10,16-18,24-74,76-81,84-85,89-92
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  s_0dbbb747af1761::t_8229461540162a 118-119,309-310
+src/renderer/src/components/multica/issue-run-observations.ts
+  s_0dbbb747af1761::t_8229461540162a 1-243
+src/renderer/src/components/multica/issue-execution-progress.test.tsx
+  s_0dbbb747af1761::t_8229461540162a 2,5-6,10-11,17,24,26-38,40-46,49-55,59,64-65,70-76,78-101
+tests/e2e/helpers/issue-run-exploration-fixture.ts
+  s_0dbbb747af1761::t_8229461540162a 1-243
+src/renderer/src/components/feature-wall/AgentCapabilitiesSetupAction.tsx
+  s_0dbbb747af1761::t_8229461540162a 25-26,34,149-154,245
+src/renderer/src/components/settings/JdSetupChecklist.test.tsx
+  s_0dbbb747af1761::t_8229461540162a 67
+tests/e2e/helpers/issue-attribution-recovery-history.ts
+  s_0dbbb747af1761::t_8229461540162a 1-28
+src/main/claude-usage/persisted-projection-validation.ts
+  s_0dbbb747af1761::t_8229461540162a 10,91-103
+src/main/ipc/desktop-renderer-runtime-capabilities.ts
+  s_0dbbb747af1761::t_8229461540162a 1-2,169-170
+src/renderer/src/components/stats/IssueAnalyticsSelect.tsx
+  s_0dbbb747af1761::t_8229461540162a 1-31
+src/main/runtime/runtime-rpc/runtime-rpc-mobile-method-routing.test.ts
+  s_0dbbb747af1761::t_8229461540162a 48-52
+src/renderer/src/i18n/locales/zh.json
+  s_0dbbb747af1761::t_8229461540162a 15399,20913,21002,21452-21462
+tests/e2e/issue-analytics.spec.ts
+  s_0dbbb747af1761::t_8229461540162a 1-127
+src/main/codex-usage/codex-source-identity.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-150
+mobile/src/transport/mobile-runtime-client-capabilities.ts
+  s_0dbbb747af1761::t_8229461540162a 1,125
+src/main/claude-usage/store.test.ts
+  s_0dbbb747af1761::t_8229461540162a 95
+tests/e2e/helpers/issue-analytics-journal.ts
+  s_0dbbb747af1761::t_8229461540162a 1-36
+src/renderer/src/components/stats/stats-search.ts
+  s_0dbbb747af1761::t_8229461540162a 12-13
+src/main/runtime/rpc/methods/registered-rpc-method.ts
+  s_0dbbb747af1761::t_8229461540162a 1-2,209-210
+src/renderer/src/components/multica/use-issue-run-history.ts
+  s_0dbbb747af1761::t_8229461540162a 1,11,27,35,40-41,48,55-56,61-64,66,73-74,76-83,107-124,128-129,134-138,142-171,181-183,195-198,256-258,260-261,267-268
+src/main/claude-usage/transcript-tuple-append.test.ts
+  s_0dbbb747af1761::t_8229461540162a 210,226-230,243-244
+src/main/codex-usage/codex-session-file-discovery.ts
+  s_0dbbb747af1761::t_8229461540162a 85,87,90-93
+src/main/codex-usage/store-persistence.test.ts
+  s_0dbbb747af1761::t_8229461540162a 91,105,125
+src/main/claude-usage/transcript-projection-integrity.ts
+  s_0dbbb747af1761::t_8229461540162a 75-84
+src/main/runtime/multica/issue-analytics.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-182
+tests/e2e/helpers/issue-run-exploration-journal.ts
+  s_0dbbb747af1761::t_8229461540162a 1-251
+src/main/runtime/multica/issue-remote-native-input.test.ts
+  s_0dbbb747af1761::t_8229461540162a 5,451-466,468-471,475-491,514,521
+tests/e2e/helpers/issue-attribution-recovery-journal.ts
+  s_0dbbb747af1761::t_8229461540162a 1-34
+src/renderer/src/components/dots/DotsPage.test.tsx
+  s_0dbbb747af1761::t_8229461540162a 3,11,29-43
+  s_0dbbb747af1761::t_46a893bec7930e 44
+src/main/runtime/multica/issue-run-history-page.ts
+  s_0dbbb747af1761::t_8229461540162a 18,69,81-87
+src/renderer/src/components/multica/issue-run-transcript-toolbar.tsx
+  s_0dbbb747af1761::t_8229461540162a 1-153
+tests/e2e/helpers/headless-paired-runtime-host.ts
+  s_0dbbb747af1761::t_8229461540162a 154-158,160-161,163,165,168,209,212,222-223,226-227,232-233
+src/main/codex-usage/codex-usage-provider.ts
+  s_0dbbb747af1761::t_8229461540162a 9-10
+src/renderer/src/components/multica/issue-execution-progress.tsx
+  s_0dbbb747af1761::t_8229461540162a 1,12-14,25-34,39-41,44-56
+src/shared/multica/issue-run-usage-query.ts
+  s_0dbbb747af1761::t_8229461540162a 1-57
+src/renderer/src/components/multica/roles/role-avatar-field.tsx
+  s_0dbbb747af1761::t_8229461540162a 18,25,124
+src/main/usage/issue-usage-tracking-preference-headless.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-48
+src/main/runtime/rpc/methods/issue-analytics-population.ts
+  s_0dbbb747af1761::t_8229461540162a 1-114
+tests/e2e/issue-ssh-attribution.spec.ts
+  s_0dbbb747af1761::t_8229461540162a 1-306
+src/main/runtime/multica/issue-remote-agent-status-wire.test.ts
+  s_0dbbb747af1761::t_8229461540162a 58-63,170-173
+src/main/usage/issue-usage-tracking-preference.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-46
+src/renderer/src/components/stats/StatsPane.tsx
+  s_0dbbb747af1761::t_8229461540162a 11,110,164-181,186-200,202-203,205-225,232-234
+src/renderer/src/components/stats/use-issue-analytics.test.tsx
+  s_0dbbb747af1761::t_8229461540162a 1-138
+src/renderer/src/components/multica/issue-run-summary-header.tsx
+  s_0dbbb747af1761::t_8229461540162a 1-92
+tests/e2e/helpers/orca-app.ts
+  s_0dbbb747af1761::t_8229461540162a 66-67,117-119,183,206-213,242,285
+tests/e2e/issue-run-exploration.spec.ts
+  s_0dbbb747af1761::t_8229461540162a 1-114
+src/main/claude-usage/transcript-usage-projection.ts
+  s_0dbbb747af1761::t_8229461540162a 6,26-27,129-134,153-156,168-189,211
+src/main/runtime/multica/issue-run-usage.ts
+  s_0dbbb747af1761::t_8229461540162a 1-190
+src/main/runtime/multica/issue-run-history-page.test.ts
+  s_0dbbb747af1761::t_8229461540162a 241-324
+src/renderer/src/components/multica/issue-run-transcript-filter.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-48
+src/renderer/src/components/settings/JdToolInstallGuides.tsx
+  s_0dbbb747af1761::t_8229461540162a 5,99
+src/main/claude-usage/fixtures/readiness-provenance.json
+  s_0dbbb747af1761::t_8229461540162a 1-11
+src/main/ai-vault/session-delete-orchestration.ts
+  s_0dbbb747af1761::t_8229461540162a 1
+src/main/runtime/multica/issue-run-usage-real-cli.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-349
+src/renderer/src/components/settings/JdBusinessSkillSetup.test.tsx
+  s_0dbbb747af1761::t_8229461540162a 1-134
+src/renderer/src/lib/agent-feature-install-commands.ts
+  s_0dbbb747af1761::t_8229461540162a 11
+src/renderer/src/components/settings/jd-setup-probes.tsx
+  s_0dbbb747af1761::t_8229461540162a 7-14,68-69,71-72,75,78,81,105-106
+src/renderer/src/components/stats/issue-analytics-presentation.ts
+  s_0dbbb747af1761::t_8229461540162a 1-64
+src/renderer/src/components/multica/issue-run-usage-panel.tsx
+  s_0dbbb747af1761::t_8229461540162a 1-104
+src/main/runtime/rpc/methods/issue-authorized-run.ts
+  s_0dbbb747af1761::t_8229461540162a 1-71
+src/main/runtime/multica/issue-run-usage-batch.ts
+  s_0dbbb747af1761::t_8229461540162a 1-126
+src/main/runtime/rpc/methods/issue-run-history.ts
+  s_0dbbb747af1761::t_8229461540162a 1,43-44
+src/main/runtime/rpc/methods/issue-run-usage.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-207
+src/renderer/src/components/settings/JdIosCliCard.tsx
+  s_0dbbb747af1761::t_8229461540162a 58,86
+src/renderer/src/components/stats/IssueAnalyticsPane.test.tsx
+  s_0dbbb747af1761::t_8229461540162a 1-103
+src/main/preflight/jd-tool-status.test.ts
+  s_0dbbb747af1761::t_8229461540162a 23,28,31
+src/renderer/src/store/project-groups/project-group-host-mismatch.ts
+  s_0dbbb747af1761::t_8229461540162a 1-14
+src/shared/electron-remote-runtime-client-capabilities.ts
+  s_0dbbb747af1761::t_8229461540162a 1-2,164-165
+src/renderer/src/store/project-groups/project-group-mutations.ts
+  s_0dbbb747af1761::t_8229461540162a 25
+src/shared/multica/issue-analytics-query.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-87
+src/main/runtime/multica/issue-run-history-binding.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-57
+src/main/runtime/rpc/methods/issue-analytics.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-236
+skill-guides/jd-business-tools.md
+  s_0dbbb747af1761::t_8229461540162a 1-58
+src/main/runtime/rpc/methods/index.ts
+  s_0dbbb747af1761::t_8229461540162a 1-2,198-199
+src/main/runtime/multica/issue-run-history-followup.test.ts
+  s_0dbbb747af1761::t_8229461540162a 126-131,179
+src/main/usage/issue-usage-host-source.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-280
+src/main/runtime/multica/issue-remote-result.test-fixture.ts
+  s_0dbbb747af1761::t_8229461540162a 20,22-25,30-47,49-69,71-79,81-84,86-95,97-141,144-148
+src/main/codex-usage/codex-rollout-file-parse.ts
+  s_0dbbb747af1761::t_8229461540162a 19,81-83,121,155,198
+src/main/runtime/runtime-rpc/runtime-rpc-mobile-method-routing.ts
+  s_0dbbb747af1761::t_8229461540162a 1,15
+src/renderer/src/components/multica/issue-run-transcript-filter.ts
+  s_0dbbb747af1761::t_8229461540162a 1-39
+src/main/runtime/multica/issue-run-usage.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-512
+src/main/runtime/rpc/methods/issue-run-usage-loopback.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-174
+src/renderer/src/components/settings/jd-setup-probes.test.ts
+  s_0dbbb747af1761::t_8229461540162a 78-88
+src/shared/multica/issue-run-usage-contract.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-38
+src/shared/multica/issue-run-usage-query.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-111
+src/renderer/src/components/stats/IssueAnalyticsPane.tsx
+  s_0dbbb747af1761::t_8229461540162a 1-173
+src/main/startup/main-process-observers.ts
+  s_0dbbb747af1761::t_8229461540162a 25,153
+src/shared/multica/issue-run-usage-reply.ts
+  s_0dbbb747af1761::t_8229461540162a 1-52
+src/main/claude-usage/claude-source-identity.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-200
+src/renderer/src/components/settings/jd-tools-agent-install-prompt.ts
+  s_0dbbb747af1761::t_8229461540162a 10-12,26
+tests/e2e/helpers/issue-run-usage-journal.ts
+  s_0dbbb747af1761::t_8229461540162a 1-276
+src/renderer/src/components/stats/use-issue-analytics.ts
+  s_0dbbb747af1761::t_8229461540162a 1-101
+src/main/claude-usage/persisted-usage-test-fixture.ts
+  s_0dbbb747af1761::t_8229461540162a 36
+src/renderer/src/components/multica/issue-run-observations.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-320
+src/main/codex-usage/store-test-harness.ts
+  s_0dbbb747af1761::t_8229461540162a 100
+src/main/codex-usage/codex-usage-record-parser.ts
+  s_0dbbb747af1761::t_8229461540162a 23-25,83-87,96-97,104-121,182-185
+src/main/runtime/rpc/methods/issue-analytics.ts
+  s_0dbbb747af1761::t_8229461540162a 1-111
+src/main/claude-usage/transcript-record-parser.ts
+  s_0dbbb747af1761::t_8229461540162a 8-9,49-52,158-163
+src/main/usage/issue-usage-source.ts
+  s_0dbbb747af1761::t_8229461540162a 1-106
+src/main/claude-usage/transcript-file-discovery.ts
+  s_0dbbb747af1761::t_8229461540162a 47-48,50-54
+src/main/codex-usage/scanner.test.ts
+  s_0dbbb747af1761::t_8229461540162a 103-106
+src/shared/multica/issue-analytics-query.ts
+  s_0dbbb747af1761::t_8229461540162a 1-130
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-format.test.ts
+  s_0dbbb747af1761::t_8229461540162a 43-46
+src/renderer/src/components/stats/IssueAnalyticsResults.tsx
+  s_0dbbb747af1761::t_8229461540162a 1-208
+src/shared/agent-feature-install-commands.ts
+  s_0dbbb747af1761::t_8229461540162a 14
+config/scripts/generate-bundled-skill-guides.mjs
+  s_0dbbb747af1761::t_8229461540162a 22,43
+src/main/codex-usage/fixtures/README.md
+  s_0dbbb747af1761::t_8229461540162a 1-13
+src/main/claude-usage/store.ts
+  s_0dbbb747af1761::t_8229461540162a 2,70-71,76
+src/main/claude-usage/scanner.ts
+  s_0dbbb747af1761::t_8229461540162a 79-80,86
+src/main/claude-usage/fixtures/readiness-assistant.jsonl
+  s_0dbbb747af1761::t_8229461540162a 1
+src/main/usage/issue-usage-source.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-75
+src/renderer/src/components/multica/issue-comment-work-details.tsx
+  s_0dbbb747af1761::t_8229461540162a 1,20-31,44-50,52-59,62-65,71-83,102-105,112-114,118-144,148
+src/renderer/src/components/multica/use-issue-run-usage.ts
+  s_0dbbb747af1761::t_8229461540162a 1-110
+src/main/runtime/multica/issue-run-history-summary.test.ts
+  s_0dbbb747af1761::t_8229461540162a 1-143
+src/main/codex-usage/store.ts
+  s_0dbbb747af1761::t_8229461540162a 2,71-72,77
+src/main/claude-usage/store-checkpoint-persistence.test.ts
+  s_0dbbb747af1761::t_8229461540162a 6,46-47,52,65-67
+src/main/usage/issue-usage-host-source.ts
+  s_0dbbb747af1761::t_8229461540162a 1-108
+src/renderer/src/components/settings/JdSetupChecklist.tsx
+  s_0dbbb747af1761::t_8229461540162a 63
+src/shared/multica/issue-run-usage.ts
+  s_0dbbb747af1761::t_8229461540162a 1-55
+tests/e2e/helpers/issue-run-usage-fixture.ts
+  s_0dbbb747af1761::t_8229461540162a 1-222
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-workspace-visibility.test.ts
+  s_0dbbb747af1761::t_8229461540162a 45-49
+src/main/usage/issue-usage-tracking-preference.ts
+  s_0dbbb747af1761::t_8229461540162a 1-26
+src/renderer/src/components/multica/issue-run-summary-header.test.tsx
+  s_0dbbb747af1761::t_8229461540162a 1-81
+src/shared/multica/issue-runtime-capabilities.ts
+  s_0dbbb747af1761::t_8229461540162a 1-2,103-104
+resources/skills/current-manifest.json
+  s_0dbbb747af1761::t_ff88be0a669004 68-83
+src/renderer/src/i18n/en-runtime-required.json
+  s_0dbbb747af1761::t_43a30a11554f07 1660,1808,2084,2103,2647,2649,3779-3784,3786
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_0dbbb747af1761::t_5cb941458e879c 103,152,1335,1381
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cba371f4ee42ae0a5211f513db143979f85377f0",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

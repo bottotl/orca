@@ -1,0 +1,87 @@
+docs/readme/team-knowledge.md
+  s_4048263cebef76::t_6fddfbfbf2a918 1-76
+src/cli/handler-group-manifest.ts
+  s_4048263cebef76::t_a12a06ba3703bb 1,11
+src/cli/handlers/knowledge.ts
+  s_4048263cebef76::t_ca0931bb28d7fd 1-105
+src/cli/knowledge-handler-group.ts
+  s_4048263cebef76::t_53e11f2c39ff78 1-22
+src/cli/specs/index.ts
+  s_4048263cebef76::t_a89e73c819057a 3,31
+src/cli/specs/knowledge.ts
+  s_4048263cebef76::t_bd3100415dcae9 1-60
+src/main/knowledge/knowledge-catalog.test.ts
+  s_4048263cebef76::t_a49fa2828c7d99 1-54
+src/main/knowledge/knowledge-catalog.ts
+  s_4048263cebef76::t_ef5d1e32471cb0 1-46
+src/main/knowledge/knowledge-download.ts
+  s_4048263cebef76::t_a45a91456cfbeb 1-87
+src/main/knowledge/knowledge-files.ts
+  s_4048263cebef76::t_a611d8f222f91e 1-103
+src/main/knowledge/knowledge-generation-principles.ts
+  s_4048263cebef76::t_0bc14680fec90d 1-82
+src/main/knowledge/knowledge-generation.ts
+  s_4048263cebef76::t_94ca44544cc98f 1-275
+src/main/knowledge/knowledge-library-contract.ts
+  s_4048263cebef76::t_b2a8e70f3c99cc 1-188
+src/main/knowledge/knowledge-profile-contract.ts
+  s_4048263cebef76::t_f20c8dcc98839f 1-46
+src/main/knowledge/knowledge-registry.ts
+  s_4048263cebef76::t_0c1f8a207dbe6c 1-54
+src/main/knowledge/knowledge-service.test.ts
+  s_4048263cebef76::t_bd0e05d73e7646 1-244
+src/main/knowledge/knowledge-service.ts
+  s_4048263cebef76::t_2e457c27aec57f 1-94
+src/main/knowledge/knowledge-test-fixture.ts
+  s_4048263cebef76::t_9dbb23c5d61345 1-245
+src/main/knowledge/knowledge-update.ts
+  s_4048263cebef76::t_fcca091cffdc9c 1-220
+src/main/knowledge/knowledge-validation.ts
+  s_4048263cebef76::t_96e925252a344f 1-267
+src/main/runtime/rpc/methods/index.ts
+  s_4048263cebef76::t_5c4f78ad8a8ed5 2,83
+src/main/runtime/rpc/methods/knowledge.ts
+  s_4048263cebef76::t_db982b666cd9f8 1-19
+src/renderer/src/components/settings/IntegrationsPane.tsx
+  s_4048263cebef76::t_6f38b3effbb9e7 5,12
+src/renderer/src/components/settings/KnowledgeCatalogList.tsx
+  s_4048263cebef76::t_b8c7d3348561b3 1-29
+src/renderer/src/components/settings/KnowledgeDownloadForm.tsx
+  s_4048263cebef76::t_158e46516b1d7f 1-60
+src/renderer/src/components/settings/KnowledgeGenerationForm.tsx
+  s_4048263cebef76::t_40d494ae465259 1-207
+src/renderer/src/components/settings/KnowledgeSettingsSection.tsx
+  s_4048263cebef76::t_8bb54c6a965cdc 1-290
+src/renderer/src/components/settings/integrations-search.ts
+  s_4048263cebef76::t_602b7fb4ec3a58 5-9
+src/renderer/src/components/sidebar/KnowledgeSidebarEntry.test.tsx
+  s_4048263cebef76::t_75b01c788591b2 1-67
+src/renderer/src/components/sidebar/KnowledgeSidebarEntry.tsx
+  s_4048263cebef76::t_fdd381a5975549 1-87
+src/renderer/src/components/sidebar/SidebarNav.tsx
+  s_4048263cebef76::t_f2eb60d43efeab 1,183
+src/renderer/src/runtime/runtime-knowledge-client.ts
+  s_4048263cebef76::t_3dd82728febfea 1-39
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_4048263cebef76::t_c20570240de28a 645,1061-1062
+src/shared/skill-package-manifest.ts
+  s_4048263cebef76::t_61c65f13244be1 1,53,68,80-90
+src/shared/team-knowledge.ts
+  s_4048263cebef76::t_214d2a85368471 1-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6346e370e199025e511803d11fddb235dd674c15",
+  "prompts": {},
+  "sessions": {
+    "s_4048263cebef76": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13314-0049-7770-88f3-ff1f6fd30d35",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

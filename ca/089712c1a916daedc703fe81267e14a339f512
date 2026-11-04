@@ -1,0 +1,31 @@
+src/main/dots-memory/memory-public-workflow.test-support.ts
+  s_a08a49d5cd10d0::t_a7e9c00215347b 1-13,18-25,28-31,33-44,65,67-79,86-90,95-108,116-124,129,133-158
+  s_a08a49d5cd10d0::t_c28db36f07eb29 32
+  s_a08a49d5cd10d0::t_c1f05ef8d0bd93 14-17,26-27,45-64,66,80-85,91-94,109-115,125-128,130-132
+src/main/dots-memory/memory-public-workflow.test.ts
+  s_a08a49d5cd10d0::t_4218d6ec8e72df 12-15,28-34,40-42,49-51,54-57,67-68,73-75,77-78,85-90,92-94,97-102,105-107,109-110,116-119,125-136,148-149,152-153,158-164,167-177,179-186,190-196,199-200,219-221,225-226,228-235,238-248,256-260,266-268
+  s_a08a49d5cd10d0::t_b5eddf66ffb204 1-11,16-27,35-39,43-48,52-53,58-66,69-72,76,79-84,91,95-96,103-104,108,111-115,120-124,137-147,150-151,154-157,165-166,178,187-189,197-198,201-218,222-224,227,236-237,249-255,261-265,269-270
+docs/audits/dots-memory-public-workflow-validation-2026-10-21.md
+  s_a08a49d5cd10d0::t_b2b545bb0b22b7 1-22
+src/main/dots-memory/memory-owner-turn.test-support.ts
+  s_a08a49d5cd10d0::t_e57ec8a0e059a7 11-14,34,76-85
+  s_a08a49d5cd10d0::t_3f2e68e151a9da 87-90,100-101,121-122
+  s_a08a49d5cd10d0::t_580147ec068cab 45-63
+  s_a08a49d5cd10d0::t_a5921a646cfd57 38-44,64,70,111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ca089712c1a916daedc703fe81267e14a339f512",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

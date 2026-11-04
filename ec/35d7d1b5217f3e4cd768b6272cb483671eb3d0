@@ -1,0 +1,87 @@
+src/main/jdme-sandbox-slots/jdme-sandbox-relay-endpoint.ts
+  s_0dbbb747af1761::t_ea0d85b5a9e2ae 1-72
+src/main/ipc/runtime-environments/runtime-environments.ts
+  s_0dbbb747af1761::t_941a112643a758 52,205
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_0dbbb747af1761::t_afea733baece34 10-11
+  s_0dbbb747af1761::t_baec039ea000ab 228,242-247
+  s_0dbbb747af1761::t_5ca871cd33d2ec 2,60-68,220,229,235,239-241,250
+  s_0dbbb747af1761::t_ea0d85b5a9e2ae 13-15
+  s_0dbbb747af1761::t_9771287aaf1d7e 16-19,44
+  s_0dbbb747af1761::t_79a539cc6001e2 48-49,51,55
+src/main/ipc/jd-sso-handlers.ts
+  s_0dbbb747af1761::t_e6464c5fc3fed4 3,9,15-17
+src/main/jdme-sandbox-slots/jdme-sandbox-runtime-contract.ts
+  s_0dbbb747af1761::t_9771287aaf1d7e 1-11
+src/main/jd-sso/jd-sso-service.ts
+  s_0dbbb747af1761::t_7064899a936265 98
+  s_0dbbb747af1761::t_e6464c5fc3fed4 287-289
+  s_0dbbb747af1761::t_08213e654b365a 23
+  s_0dbbb747af1761::t_d887839dc06597 3-9,265
+  s_0dbbb747af1761::t_f15786cb59c75f 10-13
+  s_0dbbb747af1761::t_109213d7a4d65c 53,57,63,91-97,99-106,116,130-132,137-140,142,144,146-147,150-153,155-160,168-172,174,176,179,184,187,191,193,201-264,266-268,274,280,292,302
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_0dbbb747af1761::t_941a112643a758 8
+src/main/ipc/register-core-handlers/register-core-handlers.ts
+  s_0dbbb747af1761::t_e6464c5fc3fed4 67,230
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.test.ts
+  s_0dbbb747af1761::t_06b59e336fbe0a 105
+  s_0dbbb747af1761::t_58349c0c04c570 120
+  s_0dbbb747af1761::t_e140ed1f833a44 9,49-55,96-104,106-119,121-125
+  s_0dbbb747af1761::t_2166a4a96f62fd 126-127
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-runtime-verification.test.ts
+  s_0dbbb747af1761::t_bfd66a42005cae 63-65
+  s_0dbbb747af1761::t_c83b6cbd5f5b64 26-62,66-106,134,168-189
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_0dbbb747af1761::t_08213e654b365a 4-10
+  s_0dbbb747af1761::t_941a112643a758 23-29,68,72,81,105-115
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.test.ts
+  s_0dbbb747af1761::t_9575e9f1443209 68-87,94,119-121,149-156,160-187
+src/shared/jdme-sandbox-slots.ts
+  s_0dbbb747af1761::t_79a539cc6001e2 116-120
+  s_0dbbb747af1761::t_61c3b81a065983 169-172,175-180,227-229
+src/main/jd-sso/jd-sso-memory-session-store.ts
+  s_0dbbb747af1761::t_f15786cb59c75f 1-31
+src/main/jd-sso/jdme-orca-session-store.ts
+  s_0dbbb747af1761::t_42b098680053be 3,10-15,17-23,49-50,53-56,59-60,74,83,88
+  s_0dbbb747af1761::t_3a0d91b7de74d8 1-2,4-9,16,24-48,51-52,57-58,61-73,75-82,84-87,89-108
+src/main/jd-sso/jd-sso-service.test.ts
+  s_0dbbb747af1761::t_002bd26406b5a6 2,10-28,41-46,48-49,52-64,72-76,82,84,94,100-108,111,113-114,119,124,128-143,145,153-154,159,165,170-173,175-178,180-188,191,195-198,200-215
+src/main/jd-sso/jd-sso-device-protocol.ts
+  s_0dbbb747af1761::t_d887839dc06597 3-12,28-29,31-33,35-37,39-49
+  s_0dbbb747af1761::t_42b098680053be 1-2,13-27,30,34,38
+src/main/jdme-sandbox-slots/jdme-sandbox-api-error.ts
+  s_0dbbb747af1761::t_ea0d85b5a9e2ae 1-12
+src/main/jd-sso/jdme-orca-session-store.test.ts
+  s_0dbbb747af1761::t_109213d7a4d65c 15
+  s_0dbbb747af1761::t_3a0d91b7de74d8 1-14,16-48
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client-contract.ts
+  s_0dbbb747af1761::t_ea0d85b5a9e2ae 3
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_0dbbb747af1761::t_79a539cc6001e2 7-8,12
+  s_0dbbb747af1761::t_941a112643a758 17-19,21
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.ts
+  s_0dbbb747af1761::t_61c3b81a065983 53-54,72-73,80-85,122-131,211-212,237
+  s_0dbbb747af1761::t_59c8576ea3355d 226,238
+  s_0dbbb747af1761::t_ea0d85b5a9e2ae 19-20
+  s_0dbbb747af1761::t_79a539cc6001e2 16-17,58,61-64
+  s_0dbbb747af1761::t_08213e654b365a 40-47
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-runtime-verification.ts
+  s_0dbbb747af1761::t_fc351580bd7abb 41-45,65-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ec35d7d1b5217f3e4cd768b6272cb483671eb3d0",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

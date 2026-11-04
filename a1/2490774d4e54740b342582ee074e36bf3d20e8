@@ -1,0 +1,34 @@
+docs/jdme-remote-development.md
+  h_cf22a3ce03466f 3,27,50-51
+src/main/ipc/jdme-remote-development.ts
+  h_cf22a3ce03466f 55-58,75,126-134
+src/main/jdme-remote-development/jdme-direct-docker-test-client.ts
+  h_cf22a3ce03466f 7-10,12-15,183-194,259,265,311-315
+src/main/jdme-remote-development/jdme-docker-workspace-browser.test.ts
+  h_cf22a3ce03466f 1-44
+src/main/jdme-remote-development/jdme-docker-workspace-browser.ts
+  h_cf22a3ce03466f 1-69
+src/preload/api/jdme-remote-development-api.ts
+  h_cf22a3ce03466f 1-5,23-26
+src/preload/api/jdme-remote-development-bridge.ts
+  h_cf22a3ce03466f 13-14
+src/renderer/src/components/remote-development/DirectDockerTestCard.tsx
+  h_cf22a3ce03466f 5-16,18,23,26,64-74,91-95,97-99,148,150-151,189,191,194-204,215,234-236,312-318
+src/renderer/src/components/remote-development/DirectDockerWorkspaceBrowser.tsx
+  h_cf22a3ce03466f 1-198
+src/shared/jdme-remote-development.ts
+  h_cf22a3ce03466f 55-65
+tests/e2e/jdme-direct-docker-test1020.spec.ts
+  h_cf22a3ce03466f 1-120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a12490774d4e54740b342582ee074e36bf3d20e8",
+  "prompts": {},
+  "humans": {
+    "h_cf22a3ce03466f": {
+      "author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

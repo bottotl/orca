@@ -1,0 +1,25 @@
+src/renderer/src/components/expert-teams/SharedTeamParticipantsSection.tsx
+  s_a8334d9bd3ac52::t_d3a95c66520b52 4,212,214-218
+src/renderer/src/components/expert-teams/SharedTeamParticipantCard.tsx
+  s_a8334d9bd3ac52::t_d3a95c66520b52 5,121,123,126-128,130
+src/renderer/src/components/settings/JdToolInstallGuides.tsx
+  s_a8334d9bd3ac52::t_d3a95c66520b52 43,53,57,63,70
+src/renderer/src/i18n/en-runtime-required.json
+  s_a8334d9bd3ac52::t_0b1566d07bf07d 2040
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "18945b744b1a9740449278c4536ca4d50a2553b3",
+  "prompts": {},
+  "sessions": {
+    "s_a8334d9bd3ac52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa88-eb1a-78e3-87be-e65cf3c43e95",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

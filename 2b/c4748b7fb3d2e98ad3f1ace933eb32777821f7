@@ -1,0 +1,44 @@
+docs/jdme-remote-development.md
+  h_cf22a3ce03466f 5,7,9,13,25,29,31,35,42-47,49,51
+src/main/ipc/jdme-remote-development.ts
+  h_cf22a3ce03466f 21-25,42,46,61-64
+src/main/jdme-remote-development/jdme-control-client.test.ts
+  h_cf22a3ce03466f 1,16,23,36,75-122,187,204
+src/main/jdme-remote-development/jdme-control-client.ts
+  h_cf22a3ce03466f 87-119,247
+src/preload/api/jdme-remote-development-api.ts
+  h_cf22a3ce03466f 11-15
+src/preload/api/jdme-remote-development-bridge.ts
+  h_cf22a3ce03466f 7
+src/renderer/src/components/remote-development/JdmeRemoteDevelopmentPage.test.tsx
+  h_cf22a3ce03466f 1-113
+src/renderer/src/components/remote-development/JdmeRemoteDevelopmentPage.tsx
+  h_cf22a3ce03466f 7,13,33-54,59,63,66,89-104,124,126-127,133,157,240,270-271,309
+src/renderer/src/components/remote-development/JdmeRemoteTaskWorkspacePanel.test.tsx
+  h_cf22a3ce03466f 27,43,65-69,111,157
+src/renderer/src/components/remote-development/JdmeRemoteTaskWorkspacePanel.tsx
+  h_cf22a3ce03466f 50,71,205-210,212,214-215
+src/renderer/src/components/remote-development/jdme-remote-sandbox-lifecycle.ts
+  h_cf22a3ce03466f 1-76
+src/shared/jdme-relay-auth.test.ts
+  h_cf22a3ce03466f 1-2,4-5,10,14,17,20-25,27
+src/shared/jdme-relay-auth.ts
+  h_cf22a3ce03466f 20,22,24
+src/shared/jdme-remote-development-env.ts
+  h_cf22a3ce03466f 1-7
+src/shared/jdme-remote-development.test.ts
+  h_cf22a3ce03466f 2,7-19
+src/shared/jdme-remote-development.ts
+  h_cf22a3ce03466f 3-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2bc4748b7fb3d2e98ad3f1ace933eb32777821f7",
+  "prompts": {},
+  "humans": {
+    "h_cf22a3ce03466f": {
+      "author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

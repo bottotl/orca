@@ -1,0 +1,55 @@
+src/renderer/src/components/jdme-sandbox-slots/JdmeDockerfileEditor.tsx
+  s_0dbbb747af1761::t_f384cc3008fd2b 164-165,173,179
+  s_0dbbb747af1761::t_fd786186c4efd8 31-33,45-47,135-136,140-147
+  s_0dbbb747af1761::t_95deb7fbd9583e 2,17-18,23,148-152,158,161,189,192,205-245
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-entry-lifecycle.ts
+  s_0dbbb747af1761::t_fa81058f74a8fc 38
+  s_0dbbb747af1761::t_f384cc3008fd2b 66
+  s_0dbbb747af1761::t_74fc89fbe747d2 40
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-format.ts
+  s_0dbbb747af1761::t_4891e5c0ab1d4e 15
+  s_0dbbb747af1761::t_fd786186c4efd8 10
+src/renderer/src/components/jdme-sandbox-slots/use-jdme-sandbox-slots.ts
+  s_0dbbb747af1761::t_4891e5c0ab1d4e 217
+  s_0dbbb747af1761::t_4a19a6944abb43 9-10,28,105,218-233
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCard.tsx
+  s_0dbbb747af1761::t_fd786186c4efd8 95-105
+  s_0dbbb747af1761::t_4891e5c0ab1d4e 26
+  s_0dbbb747af1761::t_6deef446142c11 180,186-187
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotsPage.tsx
+  s_0dbbb747af1761::t_3f683791eb8f60 188-190
+  s_0dbbb747af1761::t_d5213e0be20bbe 42,54-68,172-173
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.test.ts
+  s_0c55c1b41ae798::t_5487c2602e1602 112-127
+  s_0dbbb747af1761::t_3d3c56e387206d 128-129
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-slot-action.ts
+  s_0dbbb747af1761::t_1f28af450fa322 1-6,9-125
+  s_0dbbb747af1761::t_f5922cd1441862 7-8
+src/shared/jdme-sandbox-slots.ts
+  s_0dbbb747af1761::t_fa81058f74a8fc 9
+  s_0dbbb747af1761::t_4891e5c0ab1d4e 14,145-152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f03ec64b568baf50f828043ad4165da0cc0d6f3b",
+  "prompts": {},
+  "sessions": {
+    "s_0c55c1b41ae798": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1770d-60dc-7963-b574-6ec0d9c0c01c",
+        "model": "GPT-6-Luna-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "GPT-6-Luna-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

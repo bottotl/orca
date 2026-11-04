@@ -1,0 +1,19 @@
+package.json
+  s_fc5bf82f1a81e0::t_96eee3dd5e8d01 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7a9a6d3e0b9ba4aa101de2c6e4ce7bb1294b7bc8",
+  "prompts": {},
+  "sessions": {
+    "s_fc5bf82f1a81e0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15350-5df2-7090-8001-c114a10b77ef",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

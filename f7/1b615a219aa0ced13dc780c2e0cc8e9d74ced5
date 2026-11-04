@@ -1,0 +1,27 @@
+config/tsconfig.node.json
+  s_0dbbb747af1761::t_593cbca72d6f04 17
+config/tsconfig.tc.web.json
+  s_0dbbb747af1761::t_d20ae2b0dd315f 56
+src/main/runtime/rpc/methods/xteam-spaces.test.ts
+  s_0dbbb747af1761::t_85f20675275dc3 28-33,43
+src/main/shared-context/unbound-account-boundary.test.ts
+  s_0dbbb747af1761::t_6c61ae3f6689bd 48
+src/renderer/src/components/multica/issue-execution-receipts.test.tsx
+  s_0dbbb747af1761::t_3e3bc1d4b2354f 111-118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f71b615a219aa0ced13dc780c2e0cc8e9d74ced5",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

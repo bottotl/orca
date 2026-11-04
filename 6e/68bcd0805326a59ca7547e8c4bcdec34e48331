@@ -1,0 +1,80 @@
+src/main/runtime/multica/issue-comment-work-method-delivery.ts
+  s_4d2a9bc3805546::t_0012f361ebcafa 18-21,37-40,42,58
+  s_4d2a9bc3805546::t_63643686e1c79d 36
+src/main/runtime/multica/issue-work-method-delivery.test.ts
+  s_4d2a9bc3805546::t_3076a1c410a1db 464-467
+  s_da2ceb8e227dfa::t_deee8bee67c766 468-469
+src/main/runtime/multica/issue-comment-work-method-delivery.test.ts
+  s_4d2a9bc3805546::t_cf0f5793fcd176 121
+  s_4d2a9bc3805546::t_f6c01d312fa03a 22-28
+  s_4d2a9bc3805546::t_5671e86b7b887f 1-21,29-77,79,81-85,113-120,122-123,126-127,129-141,143-144,147-149
+  s_4d2a9bc3805546::t_15d6360fa49c1a 78,80,86-112,124-125,128,142,145-146
+  s_da2ceb8e227dfa::t_3171642f717ce8 150-153
+src/main/runtime/rpc/methods/issue-start-execution.ts
+  s_20b62fd5cfa112::t_c2b658c9d52db7 133,135
+src/main/runtime/multica/role-work-method-historical-source.test.ts
+  s_4d2a9bc3805546::t_5e7296984a9440 220,251,265,290,299
+  s_4d2a9bc3805546::t_0b178266e0dc5b 183
+  s_4d2a9bc3805546::t_f3eeb0a0642e95 31,39
+  s_4d2a9bc3805546::t_c61626673df6ba 176,178-182,184-189,194-195
+  s_4d2a9bc3805546::t_5ea112a9184689 1-12,14-30,32-38,40-175,177,190-193,196-219,221-250,252-264,266-289,291-298,300-307
+  s_4d2a9bc3805546::t_97f2867abd844e 13
+  s_da2ceb8e227dfa::t_24c70e2d4c338e 308-311
+src/main/runtime/multica/issue-agent-instructions.ts
+  s_4d2a9bc3805546::t_299bd50f5feda8 8
+  s_20b62fd5cfa112::t_c2b658c9d52db7 6-7,9,21
+src/main/runtime/multica/issue-work-method-prompt.test.ts
+  s_4d2a9bc3805546::t_12b799dff3f4d4 92-93
+  s_4d2a9bc3805546::t_f4296fac7924c3 148,156,158,160-163,170-175
+  s_20b62fd5cfa112::t_c2b658c9d52db7 89,91,94-147,149-155,157,159,164-169,176-186,191-196
+  s_da2ceb8e227dfa::t_9decdb631be282 197,205,207
+src/main/runtime/multica/issue-work-method-gates.ts
+  s_20b62fd5cfa112::t_c2b658c9d52db7 6-13,16-17,20-32,37-51,80-86,89
+src/main/runtime/multica/issue-agent-instructions.test.ts
+  s_4d2a9bc3805546::t_b1f9353fa93a57 1-24,26-43
+  s_4d2a9bc3805546::t_ed39c757c9e705 25
+  s_da2ceb8e227dfa::t_b6b37061933aab 44-47
+src/main/runtime/multica/issue-work-method-prompt.ts
+  s_4d2a9bc3805546::t_638dbc3cc6a402 87
+  s_4d2a9bc3805546::t_e52305b0537f55 14-16
+  s_4d2a9bc3805546::t_95def07e50d811 83
+  s_20b62fd5cfa112::t_c2b658c9d52db7 3,17,81
+src/main/runtime/multica/role-work-method-historical-source.ts
+  s_4d2a9bc3805546::t_d4d047281a78a7 1-20,23-125
+  s_4d2a9bc3805546::t_33883c496ced24 21-22
+  s_da2ceb8e227dfa::t_90d6b86b5b1b63 126-127
+src/main/runtime/multica/issue-work-method-gates.test.ts
+  s_4d2a9bc3805546::t_d6f940028d963a 40-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6e68bcd0805326a59ca7547e8c4bcdec34e48331",
+  "prompts": {},
+  "sessions": {
+    "s_20b62fd5cfa112": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "532b4c8c-ffb8-446b-b352-5ddc5a67662e",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_4d2a9bc3805546": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "64a67f8a-f1f7-4ba1-9d60-e6729337cb49",
+        "model": "glm-5.3"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_da2ceb8e227dfa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a0d2-2235-7d32-ac02-805c2b10a128",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

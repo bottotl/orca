@@ -1,0 +1,23 @@
+docs/oxygense-integration-research.md
+  s_a8334d9bd3ac52::t_25af3cb9e72017 228-229
+src/main/runtime/multica/role-plugin-source.ts
+  s_a8334d9bd3ac52::t_99d38d8d2dee53 54-56
+src/main/runtime/rpc/methods/oxygense.ts
+  s_a8334d9bd3ac52::t_88f286c8b2ac07 6,36-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a967829a563d8cd15e9886e51fb8fb90bb0fce9c",
+  "prompts": {},
+  "sessions": {
+    "s_a8334d9bd3ac52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa88-eb1a-78e3-87be-e65cf3c43e95",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

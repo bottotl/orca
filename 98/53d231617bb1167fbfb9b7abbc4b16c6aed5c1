@@ -1,0 +1,26 @@
+docs/dots-general-architecture.md
+  s_4937023feae624::t_8659e1e0d0888e 3,71
+  s_4937023feae624::t_0fedee29018298 72
+docs/dots-v5-cloud-release.md
+  s_4937023feae624::t_2147cd8964feb8 120-152,155-158,160-161
+  s_4937023feae624::t_ff0f9ddb125e06 153-154,159
+docs/dots-general-implementation.md
+  s_4937023feae624::t_8659e1e0d0888e 1,5,9-19
+  s_4937023feae624::t_f23eb318a474c7 20,39,41,43,54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9853d231617bb1167fbfb9b7abbc4b16c6aed5c1",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

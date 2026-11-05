@@ -1,0 +1,56 @@
+src/main/runtime/multica/role-store.ts
+  s_a8334d9bd3ac52::t_5ad5ce6b4e7353 1,105
+  s_a8334d9bd3ac52::t_6e4cffc8035237 103-104,106-107
+  s_4937023feae624::t_303aa5c98a26e3 96,125,229,246,264
+src/renderer/src/i18n/locales/zh.json
+  s_a8334d9bd3ac52::t_4a4184cf903b77 23827-23828
+src/main/runtime/multica/role-record-write.ts
+  s_4937023feae624::t_303aa5c98a26e3 2-16,45
+  s_a8334d9bd3ac52::t_5ad5ce6b4e7353 1,17-44
+src/main/runtime/multica/role-default-installation.test.ts
+  s_a8334d9bd3ac52::t_6e4cffc8035237 182-187
+src/renderer/src/components/oxygense/OxygenSeConnection.tsx
+  s_a8334d9bd3ac52::t_4a4184cf903b77 48-51,54-55,156-157,167,192-195
+src/renderer/src/components/oxygense/OxygenSeRoleSelection.tsx
+  s_a8334d9bd3ac52::t_4a4184cf903b77 9,15,22,50-53
+src/main/runtime/multica/role-default-installation.ts
+  s_4937023feae624::t_303aa5c98a26e3 32-34
+  s_a8334d9bd3ac52::t_6e4cffc8035237 25-31,35-36
+docs/oxygense-integration-probe-20261105.json
+  s_a8334d9bd3ac52::t_f209724b133559 259-272
+docs/oxygense-integration-research.md
+  s_a8334d9bd3ac52::t_f209724b133559 230-237
+src/main/runtime/multica/role-plugin-source.ts
+  s_a8334d9bd3ac52::t_f209724b133559 55
+src/renderer/src/i18n/locales/en.json
+  s_a8334d9bd3ac52::t_4a4184cf903b77 28701
+  s_a8334d9bd3ac52::t_9bcdacc5d32fd2 28702
+src/main/runtime/multica/role-plugin-refresh.test.ts
+  s_a8334d9bd3ac52::t_fe7400588f132b 1-69
+src/renderer/src/i18n/en-runtime-required.json
+  s_a8334d9bd3ac52::t_13e22f358b03e2 2528-2533
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b1c32c6a31e2c47cd83aa9b3c5630fb37362ed1b",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a8334d9bd3ac52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa88-eb1a-78e3-87be-e65cf3c43e95",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

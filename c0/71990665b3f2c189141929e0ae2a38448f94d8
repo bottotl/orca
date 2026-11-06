@@ -1,0 +1,19 @@
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  s_5a28582bf7224a::t_61d19ba91ca6d0 100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c071990665b3f2c189141929e0ae2a38448f94d8",
+  "prompts": {},
+  "sessions": {
+    "s_5a28582bf7224a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aaed-c30f-7811-b3c2-79225216b460",
+        "model": "unknown"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+tests/component-fixtures/group-chat-demo.spec.ts
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 1-87
+src/renderer/src/components/group-chat-demo/GroupChatDemoNavigation.tsx
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 1-123
+src/renderer/src/components/group-chat-demo/GroupChatDemoMessages.tsx
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 1-346
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 101-103
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 128
+src/renderer/src/i18n/locales/en.json
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 28475,28497-28522,28594-28701
+src/renderer/src/components/group-chat-demo/group-chat-demo-files.ts
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 1-10
+src/renderer/src/web/cloud-workbench-team-command.ts
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 9-11,41-54
+src/renderer/src/components/group-chat-demo/GroupChatDemoDialog.tsx
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 1-94
+src/renderer/src/components/team/TeamPage.tsx
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 1-2,8-9,14,19-40,42-51,59,62-82
+src/renderer/src/runtime/shared-team-client.ts
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 15-17,53-58,75-93
+  s_a8334d9bd3ac52::t_7baf4a249a4c80 94
+src/renderer/src/components/group-chat-demo/GroupChatDemoInspector.tsx
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 1-271
+src/shared/top-level-view.ts
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 13
+src/shared/ui-chrome-types.ts
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 129
+src/main/runtime/multica/issue-cloud-browser-command.ts
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 30-32,49-66
+src/renderer/src/components/multica/roles/role-nav.tsx
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 8-11
+src/renderer/src/components/group-chat-demo/use-group-chat-demo.ts
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 1-44
+src/renderer/src/components/team/TeamPage.fixture.tsx
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 1-16
+src/renderer/src/components/group-chat-demo/group-chat-demo-state.ts
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 1-166
+src/renderer/src/components/group-chat-demo/GroupChatDemo.fixture.tsx
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 1-15
+src/shared/jdme-sandbox-slots.ts
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 121-129,163-164
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.test.ts
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 245-260
+src/shared/multica/shared-team-commands.ts
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 34-44,54-68
+src/renderer/src/components/group-chat-demo/GroupChatDemo.tsx
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 1-382
+src/shared/rpc-contract/client-ui-params.ts
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 119
+src/renderer/src/i18n/locales/zh.json
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 23621-23647,23720-23802
+  s_a8334d9bd3ac52::t_b3079b011a8cfb 23803-23827
+src/renderer/src/components/expert-teams/SharedTeamsPanel.tsx
+  s_a8334d9bd3ac52::t_4300c70a8eeab3 2,19,21-22,34,48,96-97,152-180,232-266
+docs/group-chat-demo.md
+  s_a8334d9bd3ac52::t_436d5daad0256f 1-42
+docs/group-chat-xteam-design.md
+  s_a8334d9bd3ac52::t_b68bad123743f5 1-152
+src/renderer/src/i18n/en-runtime-required.json
+  s_a8334d9bd3ac52::t_07582e80d1b42e 2040-2045
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b47a4cbb24a0cf218f9c527723f27b784e064ec6",
+  "prompts": {},
+  "sessions": {
+    "s_a8334d9bd3ac52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa88-eb1a-78e3-87be-e65cf3c43e95",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

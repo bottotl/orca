@@ -1,0 +1,55 @@
+resources/licenses/codex/LICENSE
+  s_4937023feae624::t_c2df38546623a5 1-201
+resources/licenses/codex/NOTICE
+  s_4937023feae624::t_a6ee5f3482a84c 1-6
+resources/licenses/codex/UPSTREAM.json
+  s_4937023feae624::t_e429583eb54b86 1-9
+src/main/codex/codex-isolated-thread.ts
+  s_4937023feae624::t_7bd0f09d7a6e3d 21,37,61,66-68,71-85,93,99-105,163-165
+src/main/codex/codex-router-model-catalog.ts
+  s_4937023feae624::t_3dc46694aaf4a8 1-76
+src/main/runtime/dots-router-codex-native.test.ts
+  s_4937023feae624::t_c8c0e82b252982 1-208
+src/main/runtime/structured-agent-runtime-registrations.ts
+  s_4937023feae624::t_7c238dc549360a 7-8,93-99
+config/electron-builder.config.cjs
+  s_4937023feae624::t_2704456d83414c 148
+config/scripts/build-orcad.mjs
+  s_4937023feae624::t_dbf655b4d17731 230-232
+docs/dots-general-implementation.md
+  s_4937023feae624::t_5b0ecdc909deb1 15-23
+src/main/codex/codex-isolated-launch.ts
+  s_4937023feae624::t_c0d237f5d2b424 14-17,23,47-54,93-97,106-109,117-118,135,154-156
+src/main/codex/codex-isolated-model-catalog.ts
+  s_4937023feae624::t_a1af1e8bd74646 79-85
+src/main/codex/codex-isolated-tool-policy.test.ts
+  s_4937023feae624::t_2e88258a0146aa 29-30,44-45
+src/main/codex/structured/threads/codex-structured-thread-open.ts
+  s_4937023feae624::t_414855176024c8 80,97-106,116
+src/main/dots-memory/memory-consolidation-codex-wire.test-support.ts
+  s_4937023feae624::t_e14d03f8fedffd 7
+src/main/runtime/dots-router-codex-launch.ts
+  s_4937023feae624::t_93eba2967b189e 1-81
+src/main/runtime/dots-router-mcp-launch.ts
+  s_4937023feae624::t_3397583f628f97 27
+src/main/runtime/structured-agent-mcp-launch.ts
+  s_4937023feae624::t_5954adc09f1aba 33,77-92
+src/shared/orcad-artifacts.ts
+  s_4937023feae624::t_b908691055b013 38-40,320
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "049bf08a1e2d8037e5536995c887b8b831d16e14",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

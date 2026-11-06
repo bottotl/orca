@@ -1,0 +1,21 @@
+src/main/managed-server/docker/docker-orcad-bootstrap.test.ts
+  s_ec26399a868038::t_f2011588011090 1-56
+src/main/managed-server/docker/docker-orcad-deploy.ts
+  s_ec26399a868038::t_e0025d5cb36eb2 143-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6d1a1e51ac57adc9bbc48fca9f4c7881be5eabf1",
+  "prompts": {},
+  "sessions": {
+    "s_ec26399a868038": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b00a-c97e-7472-a28d-c17ba0a72743",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

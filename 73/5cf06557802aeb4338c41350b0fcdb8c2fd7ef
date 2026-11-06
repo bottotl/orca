@@ -1,0 +1,82 @@
+src/shared/plugins/languages/protected-copy-keys.json
+  s_4937023feae624::t_a0b727d4c49330 97-104,168,1008-1009,1126,1137,1145
+src/main/ssh/orcad-initial-activation-admission.ts
+  s_4937023feae624::t_521c11c96f7c0d 20-21,51-52
+src/main/managed-server/lifecycle/orcad-managed-wake.ts
+  s_4937023feae624::t_f3af1fd63c0f01 152-153
+src/main/orcad/main.ts
+  s_4937023feae624::t_131ff9c8bfc294 48-64
+src/shared/jdme-sandbox-actions.ts
+  s_4937023feae624::t_45bc9f9f43216f 5,16
+src/main/ssh/orcad-host-transport.ts
+  s_4937023feae624::t_f4c7d22752b4e8 5,8,16-18
+src/main/managed-server/docker/docker-orcad-host-transport.ts
+  s_4937023feae624::t_69bbf500d68228 1-133
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCard.fixture.tsx
+  s_4937023feae624::t_d1af80a8de21b9 1-66
+docs/readme/baymax-updates.md
+  s_4937023feae624::t_5d7e89f705991c 15-39
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCard.tsx
+  s_4937023feae624::t_b0a25d347a6fa6 32,84-85,158-170,221,282-283
+src/main/managed-server/lifecycle/orcad-incumbent.ts
+  s_4937023feae624::t_e1a2d7347efa17 1-136
+src/main/managed-server/install/orcad-remote-launch.ts
+  s_4937023feae624::t_076fa1f542b1f4 82-83,137
+config/scripts/publish-baymax-release.mjs
+  s_4937023feae624::t_13547e4fb60417 3,18,40-47
+config/scripts/build-orcad.mjs
+  s_4937023feae624::t_7a7e9dc8c27499 278
+src/main/ssh/orcad-initial-activation-admission.test.ts
+  s_4937023feae624::t_16bf75fe475490 1-45
+src/main/wsl/execution/wsl-command-channel.ts
+  s_4937023feae624::t_35fe4bf23b6816 1-5
+src/renderer/src/i18n/locales/en.json
+  s_4937023feae624::t_81875af2ab1ccd 21371-21382,25119-25121
+config/scripts/baymax-runtime-update-artifacts.mjs
+  s_4937023feae624::t_04babd410625db 1-102
+src/main/ssh/orcad-installed-activation.ts
+  s_4937023feae624::t_d7d791a4dfa8a7 172-173,308-309
+src/shared/jdme-sandbox-slots.ts
+  s_4937023feae624::t_c421444d2e02d0 150
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-format.ts
+  s_4937023feae624::t_bf481f8c4de02a 157
+  s_4937023feae624::t_b0a25d347a6fa6 1,26-28,30-32,120-156
+src/main/managed-server/install/process-command-channel.ts
+  s_4937023feae624::t_0cf45238a863fc 1-101
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_4937023feae624::t_a472213be84bc0 89
+src/renderer/src/components/jdme-sandbox-slots/use-jdme-sandbox-slot-commands.ts
+  s_4937023feae624::t_c6ebb21abcfe12 44
+src/main/managed-server/docker/docker-orcad-deploy.ts
+  s_4937023feae624::t_e1a2d7347efa17 1-211
+src/main/wsl/orcad/wsl-orcad-incumbent.ts
+  s_4937023feae624::t_a681e1740377df 1,4-5,7-11,14-15,21-22,27-29,33-34,37
+src/main/managed-server/install/orcad-remote-runtime-control.ts
+  s_4937023feae624::t_ec46c88dafa89d 129-130
+src/main/managed-server/docker/docker-orcad-bootstrap-plan.ts
+  s_4937023feae624::t_1c4c136b811644 1-192
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-slot-action.ts
+  s_4937023feae624::t_63fe2dc85fd219 56,134
+src/main/ssh/orcad-recovery-slot.ts
+  s_4937023feae624::t_e99adcd12ddd01 171-172
+src/renderer/src/components/jdme-sandbox-slots/use-jdme-sandbox-slots.ts
+  s_4937023feae624::t_e24b284a04b95a 48
+src/main/managed-server/docker/docker-orcad-update-command.ts
+  s_4937023feae624::t_3fd7375434991e 1-114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "735cf06557802aeb4338c41350b0fcdb8c2fd7ef",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

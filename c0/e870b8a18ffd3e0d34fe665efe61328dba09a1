@@ -1,0 +1,27 @@
+src/renderer/src/components/dots/DotsPlanTarget.tsx
+  s_14ce6e44274e30::t_fb33a88df0a67d 126
+src/shared/plugins/languages/protected-copy-keys.json
+  s_14ce6e44274e30::t_3da927be29c2d4 1079
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_14ce6e44274e30::t_3da927be29c2d4 22894-22895
+src/renderer/src/i18n/locales/en.json
+  s_14ce6e44274e30::t_70136f479f1949 28899-28900
+src/renderer/src/i18n/locales/zh.json
+  s_14ce6e44274e30::t_bca568a4502e11 23988-23989
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c0e870b8a18ffd3e0d34fe665efe61328dba09a1",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

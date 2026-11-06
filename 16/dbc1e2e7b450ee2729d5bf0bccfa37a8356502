@@ -1,0 +1,79 @@
+src/renderer/src/components/settings/settings-capability-section-renderers.tsx
+  s_75bd3633b678a3::t_ccd5ed0c55653e 96
+  s_75bd3633b678a3::t_d44fb01f2a7be0 1
+src/renderer/src/components/new-workspace/use-linear-source-connection.test.tsx
+  s_75bd3633b678a3::t_0efd7da37b3caa 11-14
+  s_75bd3633b678a3::t_b8c7832ae0525c 53,61-63,67-68
+  s_75bd3633b678a3::t_e4888189d10c40 64-66
+  s_75bd3633b678a3::t_469890b7ae10a2 69-70
+src/main/linear/linear-sdk.ts
+  s_75bd3633b678a3::t_4cb02df07ec0fd 34-36
+  s_75bd3633b678a3::t_560326c2413270 3-6
+src/renderer/src/components/new-workspace/use-smart-workspace-field-availability.ts
+  s_75bd3633b678a3::t_ccd5ed0c55653e 3,105
+src/renderer/src/components/new-workspace/use-work-item-source-search.ts
+  s_75bd3633b678a3::t_560326c2413270 1,61-63
+src/renderer/src/components/new-workspace/use-linear-source-connection.ts
+  s_75bd3633b678a3::t_ccd5ed0c55653e 3,48
+src/renderer/src/components/new-workspace/smart-workspace-localized-options.tsx
+  s_75bd3633b678a3::t_ccd5ed0c55653e 6,47,91
+src/renderer/src/components/new-workspace/use-smart-workspace-secondary-searches.ts
+  s_75bd3633b678a3::t_ccd5ed0c55653e 2,152
+src/main/linear/client.ts
+  s_75bd3633b678a3::t_4cb02df07ec0fd 195
+  s_75bd3633b678a3::t_560326c2413270 190-194
+  s_75bd3633b678a3::t_01a2d6d048b69b 1
+  s_75bd3633b678a3::t_ff2c02447f9524 2-4,51-53,68-70,132-134,161-163,168-170,196-198,237-239,279-281
+src/shared/task-providers.test.ts
+  s_75bd3633b678a3::t_b8c7832ae0525c 13-14,24,27,32,43,60,69,82,85,95,108
+  s_75bd3633b678a3::t_e4888189d10c40 7-9,15-23
+src/renderer/src/runtime/runtime-linear-client.ts
+  s_75bd3633b678a3::t_560326c2413270 2-5,89-95
+  s_75bd3633b678a3::t_ccd5ed0c55653e 59-61,88,96
+src/main/linear/linear-token-store.ts
+  s_75bd3633b678a3::t_4cb02df07ec0fd 53-55,72-74
+  s_75bd3633b678a3::t_560326c2413270 2-5
+src/shared/task-providers.ts
+  s_75bd3633b678a3::t_560326c2413270 28-31,145-147
+  s_75bd3633b678a3::t_4cb02df07ec0fd 1-2,15-17,50,58-60,68,113-115,137-138,141
+  s_75bd3633b678a3::t_a5eeb0d8ea6548 18
+src/renderer/src/components/task-page-localized-options.tsx
+  s_75bd3633b678a3::t_560326c2413270 1,117-137
+  s_75bd3633b678a3::t_5f2427ecf4c8d3 115-116,138-140
+src/shared/linear-integration-policy.ts
+  s_75bd3633b678a3::t_4cb02df07ec0fd 1-5
+src/renderer/src/runtime/runtime-linear-disabled.test.ts
+  s_75bd3633b678a3::t_e4888189d10c40 2-7,30-32
+  s_75bd3633b678a3::t_01a2d6d048b69b 1,8,19-20,26
+  s_75bd3633b678a3::t_0efd7da37b3caa 9-18,21-25,27-29,33-41
+src/renderer/src/runtime/runtime-linear-client.test.ts
+  s_75bd3633b678a3::t_0efd7da37b3caa 2-5
+src/renderer/src/hooks/settings-navigation-capability-sections.ts
+  s_75bd3633b678a3::t_ccd5ed0c55653e 82
+  s_75bd3633b678a3::t_d44fb01f2a7be0 1
+src/main/linear/linear-integration-disabled.test.ts
+  s_75bd3633b678a3::t_01a2d6d048b69b 1-37
+  s_75bd3633b678a3::t_2fb72e233e9114 38-66
+src/main/linear/client.test.ts
+  s_75bd3633b678a3::t_eb5480b33fcc22 1-5
+src/renderer/src/components/new-workspace/smart-workspace-localized-options.test.ts
+  s_75bd3633b678a3::t_0cd5d594143b55 15-16,28-29,41-42
+src/shared/xingyun-contract.test.ts
+  s_75bd3633b678a3::t_9c4597788626b3 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "16dbc1e2e7b450ee2729d5bf0bccfa37a8356502",
+  "prompts": {},
+  "sessions": {
+    "s_75bd3633b678a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13428-f0b7-70b3-aec6-76e48dedf588",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,265 @@
+src/shared/mission-runtime-capabilities.ts
+  s_6fc60cf665b51d::t_2197572d0f824d 1,12
+src/main/runtime/mission/mission-store.test.ts
+  s_6fc60cf665b51d::t_7d39cf60e21b50 48-49
+  s_6fc60cf665b51d::t_cb5b5319db0369 1,46-47,50-54
+src/main/runtime/mission/xingyun-mission-creation.test.ts
+  s_6fc60cf665b51d::t_97cac4385ca569 118-120
+  s_6fc60cf665b51d::t_b806c2a6c178ac 1-101,104-117,121-202
+  s_6fc60cf665b51d::t_8e17be5c5664b9 102-103
+src/main/runtime/mission/mission-profile-capture.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 1-13,21-67
+  s_6fc60cf665b51d::t_7d39cf60e21b50 14-20
+src/main/runtime/mission/xingyun-mission-routing.test.ts
+  s_6fc60cf665b51d::t_6c8853ac577d3b 1-43,45-58,64-77
+  s_6fc60cf665b51d::t_97cac4385ca569 44,59-63
+src/main/runtime/mission/mission-execution-package.test.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 269
+  s_6fc60cf665b51d::t_cb5b5319db0369 44-45,48-52
+  s_6fc60cf665b51d::t_7d39cf60e21b50 46-47,259-268
+src/main/runtime/mission/xingyun-mission-scheduler.ts
+  s_6fc60cf665b51d::t_bcaa3bfd8b8d74 50-65
+  s_6fc60cf665b51d::t_6c8853ac577d3b 30,37,79-83,160-165,167-170,174,178-185,187,189-194,197-203,211-212
+  s_6fc60cf665b51d::t_b806c2a6c178ac 27,85-91,93,95-102,116-117,121-123,132-136,166,213,217
+  s_6fc60cf665b51d::t_67db720b6c877b 1-26,28-29,34-36,38-40,44-49,66-67,71-73,77-78,84,107,109-111,115,124-126,130-131,137-140,145-159,218-219
+  s_6fc60cf665b51d::t_97cac4385ca569 31-33,41-43,68-70,74-76,92,94,103-106,108,112-114,118-120,127-129,141-143,171-173,175-177,186,188,214-216
+  s_6fc60cf665b51d::t_f332977edbcc98 144,195-196,204-210
+src/main/runtime/mission/mission-profiles.ts
+  s_6fc60cf665b51d::t_9b0af5ecd9d568 1-4,66,96,177
+  s_6fc60cf665b51d::t_ce3c35765c1484 5,15-20,75,178-179,187,193,196,199,201-227
+  s_6fc60cf665b51d::t_594e47e21315d2 7,51,64,78,87,92,94-95,105,121,129-132,136-144,150-152,154,157-158,166-167,174-175,182-185,190-191,194
+  s_6fc60cf665b51d::t_595a2e9937dcae 6,8,10,65,67,97,104,176,186,188-189,192,195,197-198,200
+src/shared/mission-profile-pack.ts
+  s_6fc60cf665b51d::t_9b0af5ecd9d568 15
+  s_6fc60cf665b51d::t_ce3c35765c1484 114-118,182-187
+config/scripts/vitest-sqlite-database-runtime-files.mjs
+  s_6fc60cf665b51d::t_b806c2a6c178ac 5
+src/main/runtime/rpc/methods/index.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 1,101
+src/renderer/src/components/xingyun/use-xingyun-workspace.test.tsx
+  s_1b0acf53420d6d::t_b794aa1daad4b8 108,172-175,181-187,196-203
+  s_1b0acf53420d6d::t_0041b43bc873db 1-13,15,17-44,55-56,70-107,109-127,140-150,153-171,204
+  s_1b0acf53420d6d::t_e769cb95822c5f 176-180,188-195
+  s_1b0acf53420d6d::t_b14159b5841f18 45-54,57-69,128-139,151-152
+  s_1b0acf53420d6d::t_3202cd48687de7 14,16
+src/renderer/src/components/missions/MissionPlanningStage.tsx
+  s_6fc60cf665b51d::t_b806c2a6c178ac 1,45,52-54,180-182
+src/main/runtime/mission/mission-transitions.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 1,47
+src/main/runtime/mission/README.md
+  s_6fc60cf665b51d::t_7d39cf60e21b50 27-31
+  s_6fc60cf665b51d::t_2406a440522fd8 96-122,124-127
+  s_6fc60cf665b51d::t_2c897eeb97137b 26,32
+  s_6fc60cf665b51d::t_f332977edbcc98 123
+src/renderer/src/components/xingyun/use-xingyun-workspace.ts
+  s_1b0acf53420d6d::t_f34e15faf23eb8 127-129,132-134,170
+  s_1b0acf53420d6d::t_e769cb95822c5f 161-165
+  s_1b0acf53420d6d::t_fa1c4d98eec91b 33-34,63-64,108,110,115-117,121,124-126,130-131,135,138,150,155,243-244
+  s_1b0acf53420d6d::t_b14159b5841f18 118-120,159
+  s_1b0acf53420d6d::t_7113515b2c9eae 122-123
+  s_1b0acf53420d6d::t_b794aa1daad4b8 145-148
+  s_6fc60cf665b51d::t_0c5605f88041b0 158,160
+src/main/runtime/rpc/methods/xingyun-dispatch.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 2-25,27-31,41-55
+  s_6fc60cf665b51d::t_8fcf34f69b89f1 1,26,39
+  s_6fc60cf665b51d::t_97cac4385ca569 32-38,40
+src/shared/xingyun-mission-dispatch.ts
+  s_6fc60cf665b51d::t_8fcf34f69b89f1 21-25
+  s_6fc60cf665b51d::t_cc57333f5d521f 1,3-13,16-20
+  s_6fc60cf665b51d::t_b806c2a6c178ac 2,14-15
+src/main/runtime/rpc/methods/mission.ts
+  s_6fc60cf665b51d::t_2197572d0f824d 1-2
+  s_6fc60cf665b51d::t_3d46c8f41aaa5f 3-6,51,53,69-72,118
+src/main/runtime/mission/xingyun-mission-creation.ts
+  s_6fc60cf665b51d::t_86b44b96462eef 1-22,26-29,44-61,68-99,103-117
+  s_6fc60cf665b51d::t_2197572d0f824d 23-25,62-67
+  s_6fc60cf665b51d::t_97cac4385ca569 30-32,100-102
+  s_6fc60cf665b51d::t_8e17be5c5664b9 33-43
+src/renderer/src/components/xingyun/xingyun-delegation-dispatch.ts
+  s_1b0acf53420d6d::t_ef7d1460e75daa 1-44
+src/main/runtime/mission/builtin-mission-delivery-gates.ts
+  s_6fc60cf665b51d::t_bc2cafa50582bc 1-4,12-13,21-22
+  s_6fc60cf665b51d::t_9b0af5ecd9d568 5-11,14-20
+src/main/automations/runtime-automation-service.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 1,42
+src/main/runtime/mission/mission-profile-readiness.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 1-22
+src/main/runtime/mission/mission-delivery-gates.test.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 154-161,170-173,177-179,183-224
+  s_6fc60cf665b51d::t_7d39cf60e21b50 162-169,174-176
+  s_6fc60cf665b51d::t_97cac4385ca569 180-182
+  s_6fc60cf665b51d::t_7ae0c9a2ec6e84 1-2
+src/shared/mission-profile.ts
+  s_6fc60cf665b51d::t_c1bd62b4ff2825 1,129-130
+  s_6fc60cf665b51d::t_9b0af5ecd9d568 106,109,123-124
+  s_6fc60cf665b51d::t_c33756d8d65a08 56-58
+src/main/runtime/mission/mission-execution.ts
+  s_6fc60cf665b51d::t_7d39cf60e21b50 41,43
+src/shared/xingyun-requirement.ts
+  s_6fc60cf665b51d::t_c1bd62b4ff2825 1-18
+  s_6fc60cf665b51d::t_b806c2a6c178ac 19-28
+src/main/runtime/rpc/methods/mission-delegation.ts
+  s_6fc60cf665b51d::t_9b0af5ecd9d568 19
+  s_6fc60cf665b51d::t_cff2ff5b99a6c6 1-3,33,61-69,71
+src/main/runtime/mission/xingyun-mission-routing.ts
+  s_6fc60cf665b51d::t_cc57333f5d521f 1-3,5-73
+  s_6fc60cf665b51d::t_b806c2a6c178ac 4
+src/renderer/src/components/xingyun/XingyunWorkspaceDialog.tsx
+  s_1b0acf53420d6d::t_7113515b2c9eae 107-109
+  s_1b0acf53420d6d::t_e9edb10614be2d 159
+  s_1b0acf53420d6d::t_fa1c4d98eec91b 106,110-114,152,163-167
+src/renderer/src/components/xingyun/import-xingyun-delegation.test.ts
+  s_1b0acf53420d6d::t_97bddd2752c0ec 163-164,228
+  s_1b0acf53420d6d::t_ef7d1460e75daa 19,23-25,67,134
+  s_1b0acf53420d6d::t_5823817d892fa8 135-144
+config/scripts/vitest-sqlite-runtime-files.mjs
+  s_6fc60cf665b51d::t_8e17be5c5664b9 6
+  s_6fc60cf665b51d::t_c7eb740e584a03 7
+src/main/runtime/mission/mission-project-scope.ts
+  s_6fc60cf665b51d::t_c1bd62b4ff2825 12
+src/main/runtime/mission/mission-installed-profiles.ts
+  s_6fc60cf665b51d::t_9b0af5ecd9d568 1,79
+src/renderer/src/components/xingyun/xingyun-delegation-draft.ts
+  s_1b0acf53420d6d::t_ef7d1460e75daa 25
+src/main/runtime/mission/mission-profile-fragments.ts
+  s_6fc60cf665b51d::t_d85554bf0cea0a 10
+  s_6fc60cf665b51d::t_ce3c35765c1484 17-19
+  s_6fc60cf665b51d::t_b806c2a6c178ac 1-9,11-16,20-26
+src/main/runtime/rpc/methods/mission-edit.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 1-9,39
+  s_6fc60cf665b51d::t_7d39cf60e21b50 10-20,22-38,40-42,61-63
+  s_6fc60cf665b51d::t_2c897eeb97137b 21,43-60
+src/renderer/src/components/xingyun/import-xingyun-delegation.ts
+  s_1b0acf53420d6d::t_ef7d1460e75daa 23,144-146
+src/shared/xingyun/xingyun-cli-service.ts
+  s_6fc60cf665b51d::t_8fcf34f69b89f1 148-154,162
+  s_6fc60cf665b51d::t_c1bd62b4ff2825 1,107-117,121,125-127,131-135,155-156,163-165,214
+  s_6fc60cf665b51d::t_97cac4385ca569 118-120,122-124,128-130
+  s_6fc60cf665b51d::t_b537525e969a71 157-161,199-213
+src/main/runtime/mission/mission-record.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 1-43
+src/main/runtime/mission/mission-profile-resolution.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 1-2,13-138
+  s_6fc60cf665b51d::t_ce3c35765c1484 3-12
+src/shared/xingyun/xingyun-cli-service.test.ts
+  s_6fc60cf665b51d::t_97cac4385ca569 238,240-246,263-268
+  s_6fc60cf665b51d::t_b806c2a6c178ac 234-237,239,247-262,269-282
+src/main/runtime/mission/mission-profile-store.ts
+  s_6fc60cf665b51d::t_c1bd62b4ff2825 26-31,54-62
+src/main/runtime/mission/mission-execution-package.ts
+  s_6fc60cf665b51d::t_594e47e21315d2 126-127,131,146,166
+  s_6fc60cf665b51d::t_7d39cf60e21b50 133,165
+  s_6fc60cf665b51d::t_3d1e4a31a3362d 1,9,93,95-96,100,104
+  s_6fc60cf665b51d::t_f6f1950d778103 174
+src/main/runtime/mission/builtin-mission-execution-profile.ts
+  s_6fc60cf665b51d::t_594e47e21315d2 1-50,56
+  s_6fc60cf665b51d::t_b806c2a6c178ac 51-55,57-75
+src/main/runtime/mission/mission-profiles.test.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 172,174,178-180,212,223,234,253
+  s_6fc60cf665b51d::t_7d39cf60e21b50 158-160,181-211,213-222,224-233
+  s_6fc60cf665b51d::t_ce3c35765c1484 9,235-252
+  s_6fc60cf665b51d::t_cb5b5319db0369 98,104,154-157,161-171,173,175-177
+  s_6fc60cf665b51d::t_947ad2f8ee3f91 1
+src/shared/mission-profile-contract.ts
+  s_6fc60cf665b51d::t_9b0af5ecd9d568 1-2,5-20,27
+  s_6fc60cf665b51d::t_b806c2a6c178ac 3-4,21-26
+src/main/runtime/rpc/methods/mission-profile.test.ts
+  s_6fc60cf665b51d::t_8e17be5c5664b9 1-222
+src/shared/xingyun/xingyun-cli-output.ts
+  s_6fc60cf665b51d::t_c1bd62b4ff2825 33
+src/main/automations/service.ts
+  s_6fc60cf665b51d::t_8e17be5c5664b9 66
+  s_6fc60cf665b51d::t_499e50f79e8f62 43,68,78,120,136-139,141
+src/main/runtime/mission/mission-chain-resources.ts
+  s_6fc60cf665b51d::t_594e47e21315d2 48-50,57
+  s_6fc60cf665b51d::t_b806c2a6c178ac 58-59
+  s_6fc60cf665b51d::t_ce3c35765c1484 1-4
+src/main/runtime/mission/xingyun-mission-scheduler.test.ts
+  s_6fc60cf665b51d::t_bcaa3bfd8b8d74 246-269
+  s_6fc60cf665b51d::t_b806c2a6c178ac 163-200
+  s_6fc60cf665b51d::t_6c8853ac577d3b 1-162
+  s_6fc60cf665b51d::t_f332977edbcc98 201-245
+src/renderer/src/components/xingyun/XingyunDelegationDialog.tsx
+  s_1b0acf53420d6d::t_5823817d892fa8 64-66,279-281
+  s_1b0acf53420d6d::t_ef7d1460e75daa 206,282,285
+src/main/runtime/rpc/methods/mission-delegation-message.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 25-32
+src/main/runtime/mission/mission-skill-inputs.ts
+  s_6fc60cf665b51d::t_9b0af5ecd9d568 1,106
+src/main/runtime/mission/xingyun-mission-progression.ts
+  s_6fc60cf665b51d::t_86b44b96462eef 2-19,23-26,30-40,44-69,74-86
+  s_6fc60cf665b51d::t_97cac4385ca569 20-22,27-29,41-43
+  s_6fc60cf665b51d::t_2197572d0f824d 1,70-73
+src/cli/handlers/mission.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 1,74-79
+src/main/runtime/mission/xingyun-dispatch-store.ts
+  s_6fc60cf665b51d::t_97cac4385ca569 8,12,29-31
+  s_6fc60cf665b51d::t_cc57333f5d521f 1-7,9-11,13-28,32-43
+src/main/runtime/mission/mission-delivery-gates.ts
+  s_6fc60cf665b51d::t_7efcb1ee9391d1 5-8
+  s_6fc60cf665b51d::t_bc2cafa50582bc 55,94-96
+  s_6fc60cf665b51d::t_b806c2a6c178ac 97,99,102
+  s_6fc60cf665b51d::t_3d1e4a31a3362d 2,9-12,98,100
+  s_6fc60cf665b51d::t_9b0af5ecd9d568 1,33-36,101
+  s_6fc60cf665b51d::t_9c82909f7df9d4 14-16,22,25-28
+src/main/runtime/mission/mission-start.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 1-37
+src/main/runtime/rpc/methods/mission-profile-capture.ts
+  s_6fc60cf665b51d::t_7d39cf60e21b50 10-15,20-23,25-26
+  s_6fc60cf665b51d::t_b806c2a6c178ac 1-9,16-19,24,27
+src/main/runtime/mission/mission-skill-inputs.test.ts
+  s_6fc60cf665b51d::t_7d39cf60e21b50 230
+  s_6fc60cf665b51d::t_ef73e020dfa7b3 160,172
+src/main/orcad/orcad-automations.ts
+  s_6fc60cf665b51d::t_b806c2a6c178ac 12,22,36
+src/shared/mission.ts
+  s_6fc60cf665b51d::t_594e47e21315d2 2,110,123-124,142
+  s_6fc60cf665b51d::t_cc57333f5d521f 104-105
+  s_6fc60cf665b51d::t_d402ec1f72a766 1,106,143
+src/main/runtime/mission/mission-profile-snapshot.ts
+  s_6fc60cf665b51d::t_594e47e21315d2 1-4,6-9,14
+  s_6fc60cf665b51d::t_3d1e4a31a3362d 5,10-13
+src/renderer/src/components/xingyun/xingyun-delegation-dispatch.test.ts
+  s_1b0acf53420d6d::t_5823817d892fa8 13-18,21-23,36-38,45-47,56-64,69-71,81-83,91-98,105-109
+  s_1b0acf53420d6d::t_8295ed52023790 1-12,19-20,24-35,39-44,48-55,65-68,72-80,84-90,99-104,110-111
+src/shared/xingyun-contract.ts
+  s_6fc60cf665b51d::t_c1bd62b4ff2825 1,56-57
+src/main/runtime/mission/mission-workspace-cleanup.test.ts
+  s_6fc60cf665b51d::t_7d39cf60e21b50 53-56
+  s_6fc60cf665b51d::t_cb5b5319db0369 1
+src/main/runtime/mission/runtime-xingyun-scheduler.ts
+  s_6fc60cf665b51d::t_67db720b6c877b 1-17,19-24,28-32,36-50,59-60,62,64-67
+  s_6fc60cf665b51d::t_b806c2a6c178ac 18,51-58,61,63
+  s_6fc60cf665b51d::t_97cac4385ca569 25-27,33-35
+src/cli/specs/mission.ts
+  s_6fc60cf665b51d::t_97cac4385ca569 47
+  s_6fc60cf665b51d::t_43d7dddfb8d089 23,43-46,48
+docs/mission-jft0m-migration.md
+  s_6fc60cf665b51d::t_766395d04f0642 5-22,26,28,42,52
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_6fc60cf665b51d::t_30adc9595fe80c 645,1140-1141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "456dc4c56dc6b0c883f9b9ee401bdaf0b32995f9",
+  "prompts": {},
+  "sessions": {
+    "s_1b0acf53420d6d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13049-a6c7-7e82-8ca9-69c31539e8b8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
+    "s_6fc60cf665b51d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13030-cd6e-7ad0-bc9e-a5edfb1a8489",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

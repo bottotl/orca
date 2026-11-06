@@ -1,0 +1,70 @@
+src/main/dots-memory/memory-consolidation-completion.test-support.ts
+  s_a08a49d5cd10d0::t_ed5dd4ef8c3e51 21,23,25-26,29-30,37-43,50
+  s_a08a49d5cd10d0::t_aceffaacc47524 10-11,24
+  s_a08a49d5cd10d0::t_ee5e385a2db651 90-92
+  s_a08a49d5cd10d0::t_bde2076215e65b 36
+  s_a08a49d5cd10d0::t_5bb77c9003115d 18,22
+src/main/claude/claude-stream-json-connection.test.ts
+  s_a08a49d5cd10d0::t_c8e6b9e4740dbf 162-177,179-200
+  s_a08a49d5cd10d0::t_a9590bd28a934a 178,201
+src/main/claude/claude-stream-json-connection-types.ts
+  s_a08a49d5cd10d0::t_2d24226e13de5b 49-50
+src/main/dots-memory/memory-consolidation-runner.test-support.ts
+  s_a08a49d5cd10d0::t_ed5dd4ef8c3e51 3-6,28-32,34
+  s_a08a49d5cd10d0::t_649c76bcf50cc0 35
+src/main/dots-memory/memory-consolidation-bare-auth.test.ts
+  s_a08a49d5cd10d0::t_9ff84893a890b2 54,84-88,93-94,99-104,119,125-130,140,177-180,185,189-191,197,201,215-217
+  s_a08a49d5cd10d0::t_08718a2df22ead 23-26,108-109,114-117,135-138,143-145,148-150
+  s_a08a49d5cd10d0::t_b12a39102081f2 170-172,202-203,205-206
+  s_a08a49d5cd10d0::t_82e122ea295d1b 1,110,157-169,173-176,192-196,198-200,204,207-211,213-214,218-225
+  s_a08a49d5cd10d0::t_968effffbafb84 2-22,27-53,55-83,105-107,111-113,118,120-124,131-134,139,141-142,146-147,151-156,212,226-230
+  s_a08a49d5cd10d0::t_ce80abc6e6d068 89-92,95-98,181-184,186-188
+src/main/claude/claude-structured-session-startup.ts
+  s_a08a49d5cd10d0::t_2d24226e13de5b 83-87
+src/main/dots-memory/memory-consolidation-real-cli.test-support.ts
+  s_a08a49d5cd10d0::t_1404bdbfac4a00 5-8,20-26,78
+  s_a08a49d5cd10d0::t_2d935121ce7e44 117-127
+  s_a08a49d5cd10d0::t_03228e907288fc 18,213-214
+  s_a08a49d5cd10d0::t_cb8841be239c67 16,71,73,77,79,90-91,95,98,101,210-212
+  s_a08a49d5cd10d0::t_7f8423d2df407b 105,107,129-130,179,185,198,222-223
+  s_a08a49d5cd10d0::t_4918498f897f14 50-54,131,186-189,197
+  s_a08a49d5cd10d0::t_98ea33f8e22112 10,60-66,190,194-195,228,230,236,238
+  s_a08a49d5cd10d0::t_2da52c2298726f 33-35,164
+  s_a08a49d5cd10d0::t_649c76bcf50cc0 59,227,229,231,235,237,239
+  s_a08a49d5cd10d0::t_403fe5a0b97605 72,74-76,80-89,92-94,96-97,99-100,102-104,169,174,199-205,207-209
+  s_a08a49d5cd10d0::t_0ea5b1f9eee1af 206
+  s_a08a49d5cd10d0::t_2484a0ca391186 30-32,36-38,106,224
+  s_a08a49d5cd10d0::t_6772dbe0e5425d 132-163,165-167,170-173,175,177,191-193,196
+  s_a08a49d5cd10d0::t_c2c08e76c6f29c 43-49,55,108-114,168,178,180-184
+  s_a08a49d5cd10d0::t_b67b69bdf106da 2-4,9,11-15,17,19,27-29,39-41,56-58,67-70,176,215-220,225-226,232-234,240-242
+  s_a08a49d5cd10d0::t_cbb60bb31f45b4 1,42,115-116,128,221
+src/main/claude/claude-structured-init-proof.ts
+  s_a08a49d5cd10d0::t_2d24226e13de5b 5,74-75,82-83
+src/main/dots-memory/memory-core-claude-wire.test-support.ts
+  s_a08a49d5cd10d0::t_08718a2df22ead 74-77
+  s_a08a49d5cd10d0::t_a3b8518eaf4afd 24-30,40,72-73,78,108-120,140
+docs/audits/dots-memory-bare-bearer-startup-review-2026-10-21.md
+  s_a08a49d5cd10d0::t_dfbb37ab6e0bd0 1-13
+src/main/claude/claude-stream-json-connection.ts
+  s_a08a49d5cd10d0::t_2d24226e13de5b 111-118,297
+src/main/native-chat/agent-session-wire/structured-agent-session-rest-test-rig.ts
+  s_a08a49d5cd10d0::t_aceffaacc47524 80-85,144-145,200
+src/main/dots-memory/memory-consolidation-native-parent.test-support.ts
+  s_a08a49d5cd10d0::t_03228e907288fc 1-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ac28a4a571572827f544237b10ea0cace281b134",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

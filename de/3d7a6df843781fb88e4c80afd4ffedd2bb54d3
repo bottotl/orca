@@ -1,0 +1,69 @@
+src/main/runtime/multica/issue-cloud-browser-command.ts
+  s_5a76b34ff46362::t_51ecc6fa042320 25-27
+src/main/runtime/multica/issue-cloud-request.ts
+  s_5a76b34ff46362::t_2de0a9168d852b 63-68
+src/main/runtime/multica/native-issue-cloud-command.ts
+  s_5a76b34ff46362::t_4e950c210d8ad7 3,14-29
+src/main/runtime/multica/native-issue-cloud-sync.ts
+  s_5a76b34ff46362::t_13493ed0f9dcf2 32-37,89-94
+src/main/runtime/multica/native-issue-cloud.test.ts
+  s_5a76b34ff46362::t_b82c628486737d 257-321
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_5a76b34ff46362::t_3da2391561ecad 1-5,44-45,47-55
+src/renderer/src/components/missions/task-status-label.ts
+  s_5a76b34ff46362::t_5c46f16ea59426 1-12
+src/renderer/src/components/missions/use-native-cloud-board.ts
+  s_5a76b34ff46362::t_4353716be05658 18-20,74-79
+src/renderer/src/components/multica/connected-host-issue-detail.tsx
+  s_5a76b34ff46362::t_c6977587239074 1,218
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_5a76b34ff46362::t_d0130cd0ea7c94 329
+src/renderer/src/components/multica/host-issue-detail.test.tsx
+  s_5a76b34ff46362::t_841441606f1478 4-6,99-100,192-193,195-196,455-485
+src/renderer/src/components/multica/host-issue-followers.tsx
+  s_5a76b34ff46362::t_f8c3c68b67dfe9 1-45
+src/renderer/src/components/multica/issue-detail-contract.ts
+  s_5a76b34ff46362::t_ef2cfc6a02f606 65
+src/renderer/src/components/multica/issue-detail.test.tsx
+  s_5a76b34ff46362::t_4913dfb6ba7cbf 344-367
+src/renderer/src/components/multica/issue-detail.tsx
+  s_5a76b34ff46362::t_bb35e40b6a70cb 61,82,95,110,181,193-200
+src/renderer/src/components/multica/issue-followers.test.tsx
+  s_5a76b34ff46362::t_8178caa7951ed6 1-152
+src/renderer/src/components/multica/issue-followers.tsx
+  s_5a76b34ff46362::t_8a46171d3a96b6 1-155
+src/renderer/src/components/multica/native-cloud-issue-detail.tsx
+  s_5a76b34ff46362::t_65564c6debec77 1,36-53,56-58
+src/renderer/src/components/multica/use-native-cloud-issue.test.tsx
+  s_5a76b34ff46362::t_b1275b98780a71 3-11,14-15,22-25,39-40,51-55,99-153
+src/renderer/src/components/multica/use-native-cloud-issue.ts
+  s_5a76b34ff46362::t_51e3dc7ee94558 18,22,31-37,43-48,51-53,68-69
+src/renderer/src/runtime/native-issue-cloud-client.ts
+  s_5a76b34ff46362::t_033dda99d99a24 2,23-36
+src/renderer/src/runtime/native-issue-data-context.tsx
+  s_5a76b34ff46362::t_ff1e1e2faaae7c 14-20
+src/renderer/src/web/cloud-workbench-client.test.ts
+  s_5a76b34ff46362::t_ddb0fc3df06446 208-223
+src/renderer/src/web/cloud-workbench-client.ts
+  s_5a76b34ff46362::t_4c37469e51cb29 153,156-158,160-162
+src/renderer/src/web/cloud-workbench-issue-api.ts
+  s_5a76b34ff46362::t_f3838a690ffd88 2,46-64
+src/shared/multica/native-issue-cloud.ts
+  s_5a76b34ff46362::t_44c883c7a380d2 91-92,113-115,117-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "de3d7a6df843781fb88e4c80afd4ffedd2bb54d3",
+  "prompts": {},
+  "sessions": {
+    "s_5a76b34ff46362": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19130-879b-7c51-90d1-c9807796c9da",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

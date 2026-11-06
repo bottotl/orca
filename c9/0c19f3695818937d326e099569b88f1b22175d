@@ -1,0 +1,39 @@
+src/renderer/src/components/multica/comment-input.tsx
+  s_efd977ee097d73::t_7230511c187eb4 256-269
+src/shared/expert-team.ts
+  s_efd977ee097d73::t_aa0b40fa00695c 15
+src/renderer/src/components/expert-teams/ExpertTeamWorkerEditor.tsx
+  s_efd977ee097d73::t_aa0b40fa00695c 107-114
+  s_efd977ee097d73::t_d470994539a255 106
+src/renderer/src/components/expert-teams/ExpertTeamEditor.tsx
+  s_efd977ee097d73::t_aa0b40fa00695c 117
+config/scripts/expert-team-comment-only-ui-acceptance.mjs
+  s_efd977ee097d73::t_d2b528b15bb063 1-51
+src/renderer/src/components/multica/comment-input.test.tsx
+  s_efd977ee097d73::t_0f8ceba22734a9 24-30,151,153-154
+  s_efd977ee097d73::t_7230511c187eb4 6-10,12-15,137-150,152,155-159
+src/renderer/src/components/expert-teams/expert-team-task-plan.test.ts
+  s_efd977ee097d73::t_aa0b40fa00695c 16,23,62
+config/scripts/expert-team-four-repo-ui-acceptance.mjs
+  s_efd977ee097d73::t_23a6497cad6de8 1-49
+src/renderer/src/components/expert-teams/expert-team-task-plan.ts
+  s_efd977ee097d73::t_aa0b40fa00695c 8,54,95,101
+src/renderer/src/components/expert-teams/ExpertTeamGraph.tsx
+  s_efd977ee097d73::t_aa0b40fa00695c 1,12-13,28-34,92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c90c19f3695818937d326e099569b88f1b22175d",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

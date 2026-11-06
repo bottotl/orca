@@ -1,0 +1,277 @@
+src/preload/api/skills-bridge.ts
+  s_8d7f8e6e7c9b40::t_a04f459afa8972 42-43,45
+src/renderer/src/i18n/locales/es.json
+  s_8d7f8e6e7c9b40::t_d0be061ffb7656 4-16
+  s_8d7f8e6e7c9b40::t_01dd71a1920aec 2-3,17
+src/main/skills/skill-client-mediated-transfer.ts
+  s_f921eb432c761f::t_c86ae7b6041c13 15
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 70-78,87-98,123-135,149-157,163-174,179-189
+  s_8d7f8e6e7c9b40::t_0b8818e1c8cd6b 8-11,49-56,64-69
+src/renderer/src/components/right-sidebar/plugin-panel-native-actions.ts
+  s_f921eb432c761f::t_fdc82e31e0283f 8,52-55,59-61
+  s_f921eb432c761f::t_dbf1ce2b0e92e7 30-31,38,56-58
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 32-37,47-49
+  s_8d7f8e6e7c9b40::t_03ca21c0fbe612 10
+  s_8d7f8e6e7c9b40::t_f0f2d61889c219 9,44-46,50-51
+src/main/o2/o2-skill-service.test.ts
+  s_8d7f8e6e7c9b40::t_1aba9b1b0b1a97 8,23
+  s_8d7f8e6e7c9b40::t_0e1a5830d39409 135-164,166-171,175,177-195
+  s_8d7f8e6e7c9b40::t_a965e5bc262d9f 2-7,9-10,16-18,22,24,28-41,51-59,66-83,93-110,124-125,128-129,133-134
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 11-15,19-21,25-27,42-50,61-65,84-92,111-123,126-127,130-132
+  s_8d7f8e6e7c9b40::t_2f9c2b07b18b66 172-174
+  s_8d7f8e6e7c9b40::t_3c139bd16518fc 1,60,165,176
+src/renderer/src/components/skills/skill-share-version-summary.ts
+  s_8d7f8e6e7c9b40::t_5c1a6c9dd46113 6
+  s_8d7f8e6e7c9b40::t_5d8752ccf9ea52 1-2,13-22
+  s_8d7f8e6e7c9b40::t_7bcef96e8fbe9a 23
+src/shared/plugins/plugin-native-api-specs.ts
+  s_f921eb432c761f::t_fdc82e31e0283f 8,26-27,39-47
+  s_8d7f8e6e7c9b40::t_01dd71a1920aec 1
+  s_8d7f8e6e7c9b40::t_f0f2d61889c219 9-10,28-38,60
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 16-19,21-24
+  s_8d7f8e6e7c9b40::t_cbcbc9f675e82d 11-12,15,25
+  s_8d7f8e6e7c9b40::t_2b62106bff88bf 20
+src/main/o2/o2-skill-inspector.ts
+  s_8d7f8e6e7c9b40::t_03ca21c0fbe612 1-8,14-16,20-21
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 9-13,17-19
+src/renderer/src/App.tsx
+  s_8d7f8e6e7c9b40::t_e1d66b53fb592b 105
+  s_8d7f8e6e7c9b40::t_ba3937ebc6e43e 10-11,112
+src/main/skills/skill-o2-provenance.test.ts
+  s_8d7f8e6e7c9b40::t_0e1a5830d39409 1-51
+src/main/o2/o2-skill-live.test.ts
+  s_8d7f8e6e7c9b40::t_cec7ffc1df500b 1-32
+src/main/plugins/plugin-host-method-bindings.ts
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 39-43
+  s_f921eb432c761f::t_fdc82e31e0283f 19,109
+  s_8d7f8e6e7c9b40::t_7ec8e16a1a3128 2,20,107-108
+  s_8d7f8e6e7c9b40::t_f0f2d61889c219 127
+  s_8d7f8e6e7c9b40::t_03ca21c0fbe612 28
+src/main/o2/o2-skill-package.ts
+  s_8d7f8e6e7c9b40::t_c89f5e0a139f98 1,3,8-9,18-23,25-32,36-40
+  s_8d7f8e6e7c9b40::t_74ce4b91af6d7d 2,24
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 4-7,10-17,33-35
+src/main/ipc/skills.ts
+  s_8d7f8e6e7c9b40::t_a04f459afa8972 24,65
+src/renderer/src/i18n/locales/zh.json
+  s_8d7f8e6e7c9b40::t_d0be061ffb7656 15
+  s_8d7f8e6e7c9b40::t_01dd71a1920aec 2-14,16-17
+  s_f921eb432c761f::t_c86ae7b6041c13 5079
+src/main/plugins/plugin-skillhub-method-bindings.ts
+  s_8d7f8e6e7c9b40::t_7ec8e16a1a3128 5-6,33-36,44
+  s_8d7f8e6e7c9b40::t_0e1a5830d39409 1-4,7-32,37-43
+src/renderer/src/components/skills/skill-install-cancellation.ts
+  s_8d7f8e6e7c9b40::t_e1b8d2e75ca22c 6-13
+  s_8d7f8e6e7c9b40::t_0e1a5830d39409 1-5
+src/renderer/src/components/skills/O2SkillUpdateNudge.tsx
+  s_8d7f8e6e7c9b40::t_ba3937ebc6e43e 1-4,6-10,14-15,17,70,86,105-107
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 11-13,18-20,22-36,40-42,44-67,69,73-75,77-84,87-90,96-99
+  s_8d7f8e6e7c9b40::t_d0be061ffb7656 43
+  s_8d7f8e6e7c9b40::t_7c58cf2230a71a 93,103
+  s_8d7f8e6e7c9b40::t_102538afe6921e 5,16,21,37-39,68,71-72,76,85,91-92,94-95,100-102,104
+src/preload/api/o2-skill-bridge.ts
+  s_8d7f8e6e7c9b40::t_a04f459afa8972 1-4,6-7,9-17
+  s_8d7f8e6e7c9b40::t_fa645cacb8d42c 8
+  s_8d7f8e6e7c9b40::t_cbcbc9f675e82d 5
+src/renderer/src/components/skills/SkillInstallDialog.tsx
+  s_8d7f8e6e7c9b40::t_ba3937ebc6e43e 111-112,145,229
+  s_8d7f8e6e7c9b40::t_5d8752ccf9ea52 198,277-281
+  s_8d7f8e6e7c9b40::t_5c1a6c9dd46113 39,44,52,65
+  s_8d7f8e6e7c9b40::t_c9e06af5f4b09d 1,14-18,23,187-192
+  s_8d7f8e6e7c9b40::t_e1b8d2e75ca22c 2
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 24-26,69-76,78-80,130-133,149-154,224-228,260-265
+  s_8d7f8e6e7c9b40::t_e1d66b53fb592b 45-47,53-54,66,113-116
+  s_8d7f8e6e7c9b40::t_824c018b2a27bc 342,417
+src/main/skills/skill-install-transaction.ts
+  s_8d7f8e6e7c9b40::t_0cc6d0551b52a1 4
+  s_8d7f8e6e7c9b40::t_b08a84f3db5a45 45,130,180,238
+src/renderer/src/i18n/locales/en.json
+  s_8d7f8e6e7c9b40::t_01dd71a1920aec 2-14,16-17
+  s_8d7f8e6e7c9b40::t_d0be061ffb7656 15
+src/main/o2/o2-skill-recommendations.ts
+  s_8d7f8e6e7c9b40::t_5d8752ccf9ea52 1-21,23-34,37-52,54-68
+  s_8d7f8e6e7c9b40::t_1fef9ea1ea39d0 22,35-36,53,69-71
+src/renderer/src/i18n/locales/ko.json
+  s_8d7f8e6e7c9b40::t_01dd71a1920aec 2-3,17
+  s_8d7f8e6e7c9b40::t_d0be061ffb7656 4-16
+src/main/skills/skill-install-planner.ts
+  s_8d7f8e6e7c9b40::t_ba3937ebc6e43e 55-56
+  s_8d7f8e6e7c9b40::t_b08a84f3db5a45 1,23,50-54
+src/main/o2/o2-skill-client.test.ts
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 5-11,19-21,23-29,37-45,64-68
+  s_8d7f8e6e7c9b40::t_f3706fe42e2964 1-4,12-18,22,30-36,46-63,69-71
+src/shared/skill-install-capability.ts
+  s_8d7f8e6e7c9b40::t_b08a84f3db5a45 1,25
+src/main/o2/o2-skill-session.test.ts
+  s_8d7f8e6e7c9b40::t_f3706fe42e2964 1-5,27
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 6-26
+src/preload/api/agent-skill-api.ts
+  s_8d7f8e6e7c9b40::t_a04f459afa8972 2,43
+src/main/runtime/runtime-skill-install-commands.ts
+  s_f921eb432c761f::t_c86ae7b6041c13 5,76,136
+src/main/o2/o2-skill-session.ts
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 29-31
+  s_8d7f8e6e7c9b40::t_78e56bd0261c68 1-28,32-39
+src/main/skills/skill-install-transaction-result.ts
+  s_8d7f8e6e7c9b40::t_b08a84f3db5a45 98
+src/renderer/src/components/skills/skill-install-destination.ts
+  s_8d7f8e6e7c9b40::t_c9e06af5f4b09d 1-27
+src/main/skills/skill-install-request-service.test.ts
+  s_8d7f8e6e7c9b40::t_d265571e4fec0f 197-210
+src/main/o2/o2-skill-release-check.ts
+  s_8d7f8e6e7c9b40::t_f4f47c58a6d70a 1-2,12-24,63,68,85-86,89-92,95,101
+  s_8d7f8e6e7c9b40::t_0e1a5830d39409 3-7,25-28,31-34,54-62,66-67,69-84,87-88,96-100,102-107,109,145
+  s_8d7f8e6e7c9b40::t_2f9c2b07b18b66 8-11,29-30,35-53,64,93-94,108,110-144
+  s_8d7f8e6e7c9b40::t_04e78f6ad35004 65
+src/main/skills/skill-download-origins.test.ts
+  s_f921eb432c761f::t_fe71dbedb4f7bc 1,4-7
+  s_f921eb432c761f::t_e601696f128aef 2-3,8-37
+src/renderer/src/components/skills/O2SkillBrowser.tsx
+  s_8d7f8e6e7c9b40::t_e1b8d2e75ca22c 66-67,211
+  s_8d7f8e6e7c9b40::t_ba3937ebc6e43e 1-4,12-14,21-23,25-26,29-31,33-34,38-40,46,50,54-55,62,127,235-240
+  s_8d7f8e6e7c9b40::t_7c58cf2230a71a 24,32,41
+  s_8d7f8e6e7c9b40::t_102538afe6921e 27-28
+  s_8d7f8e6e7c9b40::t_0e1a5830d39409 68-126,128-179,181-189,191,193-194,196,198-200,202,204-205,207,210
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 5-11,15-20,35-37,42-45,47-49,51-53,56-61,63-65,180,190,192,195,197,201,203,206,208-209,212-234
+src/main/skills/skill-zip-contents.test.ts
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 45-50,52-53,56-61,63-65,69-76
+  s_8d7f8e6e7c9b40::t_f3706fe42e2964 1-44,51,54-55,62,66-68,77-89
+src/main/skills/skill-install-request-service.ts
+  s_8d7f8e6e7c9b40::t_b08a84f3db5a45 80-86,126
+src/renderer/src/components/skills/SkillsPageHeader.tsx
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 1-11,103-108
+  s_8d7f8e6e7c9b40::t_f0f2d61889c219 39-40,57
+src/main/skills/skill-install-service.ts
+  s_8d7f8e6e7c9b40::t_b08a84f3db5a45 65
+src/shared/skill-install-contract.ts
+  s_8d7f8e6e7c9b40::t_b08a84f3db5a45 60-67,73,84,128,145
+  s_8d7f8e6e7c9b40::t_2f9c2b07b18b66 126-127,143-144
+  s_8d7f8e6e7c9b40::t_d265571e4fec0f 59
+src/shared/plugins/plugin-skill-share.test.ts
+  s_f921eb432c761f::t_39c0f258189ab5 1-5,9-16
+  s_f921eb432c761f::t_dbf1ce2b0e92e7 6-8
+src/main/skills/skill-download-origins.ts
+  s_f921eb432c761f::t_c86ae7b6041c13 1-16
+src/main/skills/skill-prepared-package-install.ts
+  s_8d7f8e6e7c9b40::t_74ce4b91af6d7d 36
+  s_8d7f8e6e7c9b40::t_4618e9149b1188 3,24
+  s_8d7f8e6e7c9b40::t_e1771582165d29 1-2,4-5,20-22,31,34-35,37-41,52-62,65-72,83-87,92-96,113-114,124-126
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 6-11,13-19,23,25-30,42-43,45-51,73-82,97,99-112
+  s_8d7f8e6e7c9b40::t_b08a84f3db5a45 12,44,88-91
+  s_8d7f8e6e7c9b40::t_fa645cacb8d42c 32-33,63-64,98,115-123
+src/main/o2/o2-skill-service.ts
+  s_8d7f8e6e7c9b40::t_5d8752ccf9ea52 2,7,62-63,253-259
+  s_8d7f8e6e7c9b40::t_e396ccf3bc38e9 99,103
+  s_8d7f8e6e7c9b40::t_139ae062302dbf 93,116-118,122-123,145-147,154,170,223
+  s_8d7f8e6e7c9b40::t_fa645cacb8d42c 4,39,148-151,157-161,166-168,174-175,177-179,187,194-196,244-248
+  s_8d7f8e6e7c9b40::t_f4f47c58a6d70a 3,5,21
+  s_8d7f8e6e7c9b40::t_4618e9149b1188 16,25
+  s_8d7f8e6e7c9b40::t_f1d4a9ea1ed111 43,176,180-186,213-214,231-242,262-268
+  s_8d7f8e6e7c9b40::t_cbcbc9f675e82d 61,64
+  s_8d7f8e6e7c9b40::t_e1771582165d29 14-15,17-20,22-23,33-34,41-42,44,48,57,65-66,73-74,82-84,86-87,91-92,94-98,104,108-110,124-129,155-156,165,169,171-173,227-230,260,272-274,281-283,286,294-296
+  s_8d7f8e6e7c9b40::t_011dc79b966dd9 1,45,55,85,285
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 8-13,24,26-32,35-38,49-54,56,58-60,67-72,75-81,88-90,100-102,105-107,111-115,119-121,130-144,162-164,188-193,197-212,215-222,224-226,243,249-252,261,269-271,275-280,291-293
+  s_8d7f8e6e7c9b40::t_4d370359e0339c 6,46-47,284
+  s_8d7f8e6e7c9b40::t_edbeef177115fb 40,152-153,287-290
+src/shared/plugins/plugin-native-action-contract.ts
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 33-52
+  s_8d7f8e6e7c9b40::t_f0f2d61889c219 3,30-32
+src/main/plugins/plugin-host-service-bindings.ts
+  s_8d7f8e6e7c9b40::t_03ca21c0fbe612 9,53
+src/renderer/src/i18n/locales/fr.json
+  s_8d7f8e6e7c9b40::t_d0be061ffb7656 4-16
+  s_8d7f8e6e7c9b40::t_01dd71a1920aec 2-3,17
+src/renderer/src/components/right-sidebar/plugin-panel-native-actions.test.ts
+  s_f921eb432c761f::t_39c0f258189ab5 9-10,13-18,37-38
+  s_f921eb432c761f::t_c1329172acfaf8 39-48
+src/main/o2/o2-skill-tracking.ts
+  s_8d7f8e6e7c9b40::t_4d370359e0339c 1-15,18-32,43-44,59-61,72-75
+  s_8d7f8e6e7c9b40::t_4d44856d349f48 65-70
+  s_8d7f8e6e7c9b40::t_f1d4a9ea1ed111 16-17,45-58
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 33-42,62-64,71
+src/renderer/src/components/skills/SkillsPage.tsx
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 304-312
+  s_8d7f8e6e7c9b40::t_f0f2d61889c219 57
+src/shared/o2-skill-contract.ts
+  s_8d7f8e6e7c9b40::t_a04f459afa8972 37-39,45-46,48-51
+  s_8d7f8e6e7c9b40::t_4d370359e0339c 7,34-36
+  s_8d7f8e6e7c9b40::t_74ce4b91af6d7d 54-62
+  s_8d7f8e6e7c9b40::t_5c1a6c9dd46113 68-70,81-82,86-87
+  s_8d7f8e6e7c9b40::t_78e56bd0261c68 1,8-33,63-67,88-93,97-99
+  s_8d7f8e6e7c9b40::t_cbcbc9f675e82d 52-53
+  s_8d7f8e6e7c9b40::t_fa645cacb8d42c 47
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 2-6,40-44,71-80,83-85,94-96
+src/main/ipc/o2-skill-ipc.ts
+  s_8d7f8e6e7c9b40::t_03ca21c0fbe612 10,14,60
+  s_8d7f8e6e7c9b40::t_a04f459afa8972 1-9,11-13,30,33-34,37,47,54-59,61-65
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 15-29,31-32,35-36,41-46,48-53
+  s_8d7f8e6e7c9b40::t_fa645cacb8d42c 38-40
+src/main/o2/o2-skill-client.ts
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 6-8,38-44,50-55,57-59,70-72,74-78,81-85,87-89,91-106,109-113,115-117,122-131,136-141,146-152,154-158,160-165,168-172
+  s_8d7f8e6e7c9b40::t_5e19fab7f53c06 107-108,114
+  s_8d7f8e6e7c9b40::t_78e56bd0261c68 1-5,9-37,45-49,56,60-69,73,79-80,86,90,118-121,132-135,142-145,159,166-167,173-175
+  s_8d7f8e6e7c9b40::t_494039cfc417e7 153
+src/renderer/src/components/skills/o2-skill-browser-request.ts
+  s_8d7f8e6e7c9b40::t_102538afe6921e 2,10
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 18-20,24-26,28-30
+  s_8d7f8e6e7c9b40::t_ba3937ebc6e43e 4-7,11-17,21-23,27,31-34
+  s_8d7f8e6e7c9b40::t_e1d66b53fb592b 1,3,8-9
+src/main/skills/skill-client-mediated-transfer.test.ts
+  s_f921eb432c761f::t_e601696f128aef 22,65-70
+  s_f921eb432c761f::t_fe71dbedb4f7bc 17-19
+src/main/skills/skill-install-source-identity.test.ts
+  s_8d7f8e6e7c9b40::t_90b618a4624ada 6
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 16-23,26-35,39-44,47-49
+  s_8d7f8e6e7c9b40::t_f650c17f61872c 1-5,7-15,24-25,36-38,45-46,50
+src/main/o2/o2-skill-review-cache.ts
+  s_8d7f8e6e7c9b40::t_011dc79b966dd9 1-11
+src/main/skills/skill-zip-contents.ts
+  s_8d7f8e6e7c9b40::t_f3706fe42e2964 28,30
+  s_8d7f8e6e7c9b40::t_d980c5b33722c6 3-6,25-27,31-36,38-40,44-52,59-61,72-80,87-89,92-102,105-113,116-136,138-140,143-145,150-157,160-162
+  s_8d7f8e6e7c9b40::t_c89f5e0a139f98 1-2,7-24,29,37,41-43,53-58,62-71,81-86,90-91,103-104,114-115,137,141-142,146-149,158-159,163-165
+src/renderer/src/i18n/locales/ja.json
+  s_8d7f8e6e7c9b40::t_d0be061ffb7656 4-16
+  s_8d7f8e6e7c9b40::t_01dd71a1920aec 2-3,17
+src/main/skills/skill-install-provenance.ts
+  s_8d7f8e6e7c9b40::t_0bb8a98ded31ce 3-5
+  s_8d7f8e6e7c9b40::t_2f9c2b07b18b66 121-129
+  s_8d7f8e6e7c9b40::t_b08a84f3db5a45 1-2,6,15,71
+src/main/ipc/skill-install-management-ipc-handlers.ts
+  s_8d7f8e6e7c9b40::t_8f185bf6391c21 4-7,15,26-29,38,130-135,146-151
+src/main/plugins/plugin-skillhub-permission.test.ts
+  s_8d7f8e6e7c9b40::t_174cb732d72ea5 1-20
+src/main/skills/skill-install-management-service.ts
+  s_8d7f8e6e7c9b40::t_eacd778e98de07 93
+src/renderer/src/components/skills/O2SkillUpdateNudge.test.tsx
+  s_8d7f8e6e7c9b40::t_33552c73a0e210 1-75
+src/renderer/src/components/skills/SkillInstallO2.test.tsx
+  s_8d7f8e6e7c9b40::t_c0380a3589e267 1-112
+src/shared/plugins/plugin-capabilities.ts
+  s_8d7f8e6e7c9b40::t_88793f5b5d45ed 17,51-52
+src/shared/skill-sharing-contract.ts
+  s_8d7f8e6e7c9b40::t_ba2209badded5d 7,141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b83fe2082fa9a3918946c9a65822ce964b8ca57c",
+  "prompts": {},
+  "sessions": {
+    "s_8d7f8e6e7c9b40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13da0-7cf3-7c02-81b2-c79d04ceed02",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_f921eb432c761f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13e6a-b45c-7cd0-918b-e0a9f6d264da",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

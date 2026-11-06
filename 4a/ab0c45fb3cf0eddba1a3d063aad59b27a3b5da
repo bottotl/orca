@@ -1,0 +1,89 @@
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-error-message.ts
+  s_0c55c1b41ae798::t_cbb0d7d126bc9d 18-19,24,26-28,30,43,45
+  s_0c55c1b41ae798::t_ee871530634fa7 1-9,52,54-74
+  s_0c55c1b41ae798::t_94b84f1494f799 10-17,20-23,25,29,31,44,46-51
+  s_0c55c1b41ae798::t_896bbab8be74f5 53
+  s_0c55c1b41ae798::t_4f4d767c1e5852 32-42
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-sso-refresh.test.ts
+  s_0c55c1b41ae798::t_ddb28b99b31934 10-12,14-16,18,24-27,29-30,33
+  s_0c55c1b41ae798::t_a22e4efcaf2834 1-9,13,17,19-23,28,31-32,34-38
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.ts
+  s_0c55c1b41ae798::t_ee871530634fa7 251,253
+  s_0c55c1b41ae798::t_896bbab8be74f5 252
+  s_0dbbb747af1761::t_491368ee210554 32-33,35,254
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.test.ts
+  s_0dbbb747af1761::t_31835adb12b2d2 55,57-64,86,93-94
+  s_0dbbb747af1761::t_ceeb5b1517df3c 56
+  s_0dbbb747af1761::t_fa8c6cb0994e99 85
+  s_0c55c1b41ae798::t_e01cdbd09f2675 13,24,78-84,87-92,95
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_0c55c1b41ae798::t_afa2eab6caa7ab 175-179,183-187
+  s_0c55c1b41ae798::t_267c33fcbbdc5c 197-200
+  s_0c55c1b41ae798::t_da1c23a23cae88 123-127,225-226,229,238-239,242
+  s_0c55c1b41ae798::t_8cb8a0f59a5e36 201,206,211,227-228,234,240-241
+src/shared/remote-runtime-client-capabilities.test.ts
+  s_0c55c1b41ae798::t_b94b62ef4bcd96 51
+  s_0c55c1b41ae798::t_33b2d45ddf98b8 13-14,17,22,27-35,41-45,49
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-error-message.test.ts
+  s_0c55c1b41ae798::t_54f0019ae50a75 22-23,25-26,28,35-36
+  s_0dbbb747af1761::t_31835adb12b2d2 1,3-21,37-43
+  s_0c55c1b41ae798::t_5794a68a46e285 24,27,29-34
+  s_0c55c1b41ae798::t_896bbab8be74f5 2
+src/shared/jdme-sandbox-slots.ts
+  s_0c55c1b41ae798::t_ee871530634fa7 158
+  s_c03b3116b2933c::t_5544e7d6371d3e 65-66,143
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotsPage.tsx
+  s_0c55c1b41ae798::t_896bbab8be74f5 6,73-74,120
+  s_0c55c1b41ae798::t_2c649b74445bf6 1,7,14-17
+  s_0c55c1b41ae798::t_ee871530634fa7 21,54-58,117-119,135
+  s_0c55c1b41ae798::t_781e9e643c2607 122-134,173-174
+  s_0c55c1b41ae798::t_731b4c0cbaee77 59-60,121
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-sso-refresh.ts
+  s_0c55c1b41ae798::t_a22e4efcaf2834 1-12
+src/shared/remote-runtime-client-capabilities.ts
+  s_0c55c1b41ae798::t_b94b62ef4bcd96 23,25,31,60
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.test.ts
+  s_0c55c1b41ae798::t_afa2eab6caa7ab 9,87-89,92-108,110-111
+  s_0c55c1b41ae798::t_5794a68a46e285 90-91,109
+  s_0c55c1b41ae798::t_d7cb214adebf3d 112-113
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_0dbbb747af1761::t_b8de2a829fe6ba 131
+src/main/ipc/runtime-environments/runtime-environment-pairing-verification.ts
+  s_0c55c1b41ae798::t_9bd91acb058e83 71,206-211,222-227
+src/shared/remote-pairing-verification.test.ts
+  s_0c55c1b41ae798::t_126360d7c37d81 22-23
+src/shared/remote-pairing-verification.ts
+  s_0c55c1b41ae798::t_22c9b295536a51 16-24,29,75,101,109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4aab0c45fb3cf0eddba1a3d063aad59b27a3b5da",
+  "prompts": {},
+  "sessions": {
+    "s_0c55c1b41ae798": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1770d-60dc-7963-b574-6ec0d9c0c01c",
+        "model": "GPT-6-Luna-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "GPT-6-Luna-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_c03b3116b2933c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17723-a3bb-79a3-ab0c-2e03b19ffe2c",
+        "model": "unknown"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

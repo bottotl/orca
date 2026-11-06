@@ -1,0 +1,159 @@
+src/renderer/src/components/sidebar/useAddRepoCloneFlow.test.ts
+  s_1365607d81a923::t_8a97d61347d13d 19-21,147-151
+  s_1365607d81a923::t_bd1001ca8ff28e 132-146,152-156
+  s_1365607d81a923::t_9c5c1339226a70 190
+  s_0e9ac87e9f2cbb::t_aed78415f92287 157-158
+src/main/runtime/runtime-repository-command-surface.ts
+  s_1365607d81a923::t_1065b62b9cc1bc 57,141
+src/renderer/src/components/new-workspace/AddFolderWorkspaceProjectsDialog.tsx
+  s_1365607d81a923::t_744ec2605e7717 6,28,51,64,119-121,165-166,246
+  s_1365607d81a923::t_4304a936ce4646 122
+  s_1365607d81a923::t_94bf4046d75720 1,3-4,41-44,82-105,160,164,270,275-279,281-287
+  s_1365607d81a923::t_8955c968027c79 7-14,16-22,29-36,45-49,58-60,66-81,106-117,126-134,136-149,159,161-163,167-175,178-216,232,239-245,247-250,255-269,271-274,288
+  s_1365607d81a923::t_c451c0a3d30d7f 5,15,23-25,37-40,50,52-53,55-57,61-63,118,123-125,135,150-158,289
+  s_1365607d81a923::t_c74c7f6db1a305 2,54,217-231,251-254,280
+  s_1365607d81a923::t_5958ca6a3d4328 26-27,65,176-177,233-238
+src/main/ipc/repos-local-clone-lifecycle.test.ts
+  s_1365607d81a923::t_8a97d61347d13d 111-113,116-123,125-128,131-134
+  s_1365607d81a923::t_bd1001ca8ff28e 106-110,114-115,124,129-130,135-136
+src/main/runtime/runtime-rpc-mobile-role-configuration.test.ts
+  s_0e9ac87e9f2cbb::t_187c303a29ad9f 295,322,324
+  s_1365607d81a923::t_c0187437ce61ec 287-294,296-321,323
+  s_0e9ac87e9f2cbb::t_72d7c081a7523d 8
+src/renderer/src/components/sidebar/CloneExecutionProgress.test.tsx
+  s_1365607d81a923::t_9c5c1339226a70 1-57
+src/renderer/src/components/sidebar/use-add-repo-hosted-controller.ts
+  s_1365607d81a923::t_07234afcdda3cd 24-25
+  s_1365607d81a923::t_c74c7f6db1a305 10
+src/renderer/src/components/sidebar/AddRepoDialogStepContent.tsx
+  s_1365607d81a923::t_c52e89674f20f8 1,31
+src/shared/repo-clone-progress.ts
+  s_1365607d81a923::t_c52e89674f20f8 1-8
+src/renderer/src/components/sidebar/AddRepoCloneStep.tsx
+  s_1365607d81a923::t_303eae1b88f51b 1,204-209
+  s_1365607d81a923::t_c52e89674f20f8 2,16
+  s_0e9ac87e9f2cbb::t_d0820a0246b03f 104-114
+src/main/runtime/runtime-project-group-controller.ts
+  s_1365607d81a923::t_1065b62b9cc1bc 9,105-106
+  s_0e9ac87e9f2cbb::t_8a889e62f4756d 107
+src/main/runtime/isolated-workspace-member-names.ts
+  s_1365607d81a923::t_1065b62b9cc1bc 10
+  s_1365607d81a923::t_8955c968027c79 6-9
+src/main/ipc/repos/repo-clone-progress.test.ts
+  s_1365607d81a923::t_8dca4cac8a6f86 1-45,49-51,64-72
+  s_1365607d81a923::t_9c5c1339226a70 52-63
+  s_1365607d81a923::t_5972cfcf6110fa 46-48
+src/renderer/src/components/sidebar/useAddRepoCloneFlow.ts
+  s_1365607d81a923::t_c52e89674f20f8 2,45,58,68,95,137,145,161,163-165,191
+  s_1365607d81a923::t_8dca4cac8a6f86 69-75,138-144
+  s_1365607d81a923::t_5972cfcf6110fa 1,136
+src/main/runtime/isolated-workspace-add-projects.ts
+  s_1365607d81a923::t_8955c968027c79 3-10,12-18,23-25,28-30,36-47
+  s_1365607d81a923::t_1065b62b9cc1bc 1-2,11,19-22,26-27,31-35,48-52
+src/renderer/src/components/sidebar/use-hosted-clone-selection.ts
+  s_1365607d81a923::t_c74c7f6db1a305 1-34
+src/main/runtime/runtime-isolated-workspace-controller.ts
+  s_1365607d81a923::t_1065b62b9cc1bc 1,107
+  s_1365607d81a923::t_8955c968027c79 8-11,97-103,108
+  s_1365607d81a923::t_744ec2605e7717 104-106
+  s_0e9ac87e9f2cbb::t_087546785df98a 109-111
+src/main/ipc/repos/repo-clone-lifecycle.ts
+  s_1365607d81a923::t_c52e89674f20f8 1,112-116,157,200,252
+  s_1365607d81a923::t_8dca4cac8a6f86 108-111
+  s_1365607d81a923::t_bd1001ca8ff28e 212
+src/renderer/src/components/new-workspace/AddFolderWorkspaceProjectsDialog.test.tsx
+  s_1365607d81a923::t_94bf4046d75720 1-59,97-354
+  s_1365607d81a923::t_ee0c085b48ddfc 66
+  s_1365607d81a923::t_37e36b1fc1d1b8 60-65,67-96
+src/renderer/src/i18n/locales/en.json
+  s_1365607d81a923::t_8dca4cac8a6f86 21884-21892
+  s_0e9ac87e9f2cbb::t_748db263480f74 21893
+  s_1365607d81a923::t_303eae1b88f51b 21883
+  s_1365607d81a923::t_4304a936ce4646 2,5-12
+  s_1365607d81a923::t_94bf4046d75720 3-4
+src/renderer/src/components/sidebar/AddRepoDialog.tsx
+  s_1365607d81a923::t_07234afcdda3cd 19,25
+  s_1365607d81a923::t_dc73dc179ac9c3 256-258
+src/preload/api/repository-api.ts
+  s_1365607d81a923::t_c52e89674f20f8 1,91,101
+src/main/runtime/isolated-folder-workspace-plan.ts
+  s_1365607d81a923::t_48ab6059a5c27b 1-166
+src/main/runtime/isolated-folder-workspace-creation.ts
+  s_1365607d81a923::t_48ab6059a5c27b 1,5,15,17
+src/renderer/src/i18n/locales/zh.json
+  s_1365607d81a923::t_8dca4cac8a6f86 21502-21510
+  s_0e9ac87e9f2cbb::t_748db263480f74 21511
+  s_1365607d81a923::t_4304a936ce4646 2,5-12
+  s_1365607d81a923::t_94bf4046d75720 3-4
+  s_1365607d81a923::t_303eae1b88f51b 21501
+src/shared/isolated-folder-workspace.ts
+  s_1365607d81a923::t_8955c968027c79 72-77
+  s_1365607d81a923::t_1065b62b9cc1bc 78
+  s_1365607d81a923::t_c451c0a3d30d7f 5
+  s_0e9ac87e9f2cbb::t_f583ecf0eccf9e 79
+src/main/runtime/isolated-workspace-add-projects.test.ts
+  s_1365607d81a923::t_8955c968027c79 12-72
+  s_1365607d81a923::t_2e651b79463a45 1-11,73-75
+src/shared/baymax-runtime-capabilities.ts
+  s_1365607d81a923::t_c451c0a3d30d7f 11,30
+src/renderer/src/components/sidebar/AddRepoDialogStepContent.test.tsx
+  s_1365607d81a923::t_88e4d1521ace0d 9-13
+src/main/runtime/rpc/methods/roles.ts
+  s_1365607d81a923::t_15d7d02262ae27 1,209-210
+  s_0e9ac87e9f2cbb::t_28b420e386319e 211
+src/renderer/src/components/sidebar/CloneExecutionProgress.tsx
+  s_1365607d81a923::t_303eae1b88f51b 1-19,23-27,37-38,43-59,63-65,70-73
+  s_1365607d81a923::t_8dca4cac8a6f86 28-36,39-42,66-69
+  s_1365607d81a923::t_5972cfcf6110fa 20-22,60-62
+src/main/runtime/runtime-rpc-mobile-role-configuration.test-fixture.ts
+  s_1365607d81a923::t_d6f2c2bdea57a6 1,73
+  s_1365607d81a923::t_c0187437ce61ec 72
+src/main/ipc/repos/repo-clone-progress.ts
+  s_1365607d81a923::t_5972cfcf6110fa 39-41,73-75
+  s_1365607d81a923::t_bd1001ca8ff28e 13,18,36-38,42-45,47-53,69-72,76-77
+  s_1365607d81a923::t_c52e89674f20f8 1-12,14-16,19-24,32-35,60-61,67-68,79-86
+  s_1365607d81a923::t_8dca4cac8a6f86 17,25-31,46,54-59,62-66,78
+src/renderer/src/components/sidebar/worktree-list/rows/project-group-header-actions.tsx
+  s_1365607d81a923::t_744ec2605e7717 155-159
+  s_1365607d81a923::t_4304a936ce4646 1-5,114-117,132,178
+  s_1365607d81a923::t_8955c968027c79 118-122,124-130,133-154,160-177
+src/renderer/src/components/new-workspace/WorkspaceKindPicker.tsx
+  s_1365607d81a923::t_1065b62b9cc1bc 39
+src/main/runtime/rpc/methods/folder-workspace.ts
+  s_1365607d81a923::t_1065b62b9cc1bc 5,20-28
+src/renderer/src/components/sidebar/AddRepoDialogChrome.tsx
+  s_0e9ac87e9f2cbb::t_187c303a29ad9f 1,31,34-38
+src/preload/api/repos-bridge.ts
+  s_1365607d81a923::t_c52e89674f20f8 1,43
+  s_1365607d81a923::t_8dca4cac8a6f86 44
+src/renderer/src/components/sidebar/use-add-repo-host-change-reset.ts
+  s_1365607d81a923::t_89a6b86719045e 1-4,10-12,17-20,42-49
+src/renderer/src/components/sidebar/use-hosted-clone-selection.test.ts
+  s_1365607d81a923::t_d3e179fec652b0 1-29
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_1365607d81a923::t_80025f8d3a67e8 52,1216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d1d8831bb6a75aa640cfe86cd1c83fe97a58e0b3",
+  "prompts": {},
+  "sessions": {
+    "s_0e9ac87e9f2cbb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18209-e950-7ea1-85af-9b0fb6ec33c5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1365607d81a923": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18192-5e9f-72f2-a3d4-99187b577f50",
+        "model": "gpt-6"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

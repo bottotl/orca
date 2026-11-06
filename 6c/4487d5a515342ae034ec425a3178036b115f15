@@ -1,0 +1,73 @@
+src/main/ipc/ai-vault-delete.ts
+  s_166f32e6ddddf5::t_3d5ab567ad2f9f 9-12,14,41-43,56,61-171
+src/main/ipc/ai-vault.test.ts
+  s_166f32e6ddddf5::t_c6c527d78a5a5c 16-19,40-51,59,91,470-607
+src/main/native-chat/agent-session-journal/agent-session-deletion.ts
+  s_2360be814c000a::t_cb8b4c46afacd3 1-22
+src/main/native-chat/agent-session-wire/structured-agent-session-host-deletion.test.ts
+  s_166f32e6ddddf5::t_b24ce21f508aad 1-111
+src/main/native-chat/agent-session-wire/structured-agent-session-host-deletion.ts
+  s_166f32e6ddddf5::t_7017640bd9d6fd 1-73
+src/main/runtime/agent-session-record-deletion.ts
+  s_2360be814c000a::t_0f0959f66d5c13 1-38
+src/main/runtime/agent-session-record-store-tab-table.test.ts
+  s_166f32e6ddddf5::t_97f7d39a6c1374 9,18-19,161-220
+src/main/runtime/agent-session-record-store.ts
+  s_166f32e6ddddf5::t_9a826b5967487f 78-81,138,253-254,366-367,369
+src/main/runtime/agent-session-store-transactions.ts
+  s_2360be814c000a::t_2f789749ab0408 12,91-98,147,149-151,199-203,210-216
+src/renderer/src/components/right-sidebar/AiVaultSessionRow.test.tsx
+  s_166f32e6ddddf5::t_45d479f2df9782 168,171,174,176,179,181
+src/renderer/src/components/right-sidebar/AiVaultSessionRow.tsx
+  s_166f32e6ddddf5::t_7996cc46d0d4cd 109
+src/renderer/src/components/right-sidebar/AiVaultVirtualRow.test.tsx
+  s_166f32e6ddddf5::t_804e598157656a 43,85,89,174-206
+src/renderer/src/components/right-sidebar/AiVaultVirtualRow.tsx
+  s_2360be814c000a::t_de1d911e46dfd3 272-274
+src/renderer/src/components/right-sidebar/ai-vault-session-deletability.test.ts
+  s_166f32e6ddddf5::t_dcfddb6972ed51 30-42
+src/renderer/src/components/right-sidebar/ai-vault-session-deletability.ts
+  s_166f32e6ddddf5::t_003e8daf1820ce 22,24-28
+src/renderer/src/components/right-sidebar/ai-vault-session-delete-action.test.tsx
+  s_166f32e6ddddf5::t_8ab56c2a8c274e 1-111
+src/renderer/src/components/right-sidebar/ai-vault-session-delete-action.ts
+  s_2360be814c000a::t_37f76b355ab9b1 28-38,53-54
+src/renderer/src/i18n/locales/en.json
+  s_2360be814c000a::t_0efb400e9cbd25 14569
+src/renderer/src/i18n/locales/es.json
+  s_2360be814c000a::t_2b67cc8952b282 14051
+src/renderer/src/i18n/locales/fr.json
+  s_2360be814c000a::t_a3ed323fa10c0b 14164
+src/renderer/src/i18n/locales/ja.json
+  s_2360be814c000a::t_8ae52d8ac4e567 14056
+src/renderer/src/i18n/locales/ko.json
+  s_2360be814c000a::t_aaa4a94b3ca31d 14056
+src/renderer/src/i18n/locales/zh.json
+  s_2360be814c000a::t_1dbd154d21c8a5 14296
+src/shared/ai-vault-session-deletion.ts
+  s_166f32e6ddddf5::t_1e70b25367bc11 13-14,70-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6c4487d5a515342ae034ec425a3178036b115f15",
+  "prompts": {},
+  "sessions": {
+    "s_166f32e6ddddf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a16700-0488-7f72-ade6-9989a58e7aa9",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_2360be814c000a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a166ff-b8c7-72c3-9c2d-5045f4572461",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

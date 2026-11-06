@@ -1,0 +1,25 @@
+src/main/runtime/rpc/methods/assistant-event-subscription.ts
+  s_4937023feae624::t_fa396d75f04bec 62-63
+src/main/automations/assistant-event-terminal-rpc.test.ts
+  s_4937023feae624::t_1f42109c241036 116-122,154-156
+  s_4937023feae624::t_c4f01142343576 85-86
+  s_4937023feae624::t_2fa021282f41ca 83-84,87-96
+  s_4937023feae624::t_82dd7c4c214df0 1-82,97-98,111-115,123-147,152-153,157-158
+  s_4937023feae624::t_7c41ad5cfad680 99-110,148-151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2cc373b97f8c015836ecfd5bd0c11784a19542be",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

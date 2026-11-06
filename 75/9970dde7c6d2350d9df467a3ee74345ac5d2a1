@@ -1,0 +1,25 @@
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCard.tsx
+  s_2360be814c000a::t_889a5526d2fae0 145-157,164-167,170-174,177-181,187-191
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-format.test.ts
+  s_2360be814c000a::t_36814c109ef074 5-8,11-14,17-23,27
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-format.ts
+  s_2360be814c000a::t_5cf6749ca9cf55 49-53,55-70
+src/shared/jdme-sandbox-slots.ts
+  s_2360be814c000a::t_89a7f4eb183a05 28-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "759970dde7c6d2350d9df467a3ee74345ac5d2a1",
+  "prompts": {},
+  "sessions": {
+    "s_2360be814c000a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a166ff-b8c7-72c3-9c2d-5045f4572461",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

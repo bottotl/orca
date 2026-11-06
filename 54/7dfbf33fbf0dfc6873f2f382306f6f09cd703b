@@ -1,0 +1,36 @@
+src/packages/dots-runtime/src/magpie.ts
+  s_14ce6e44274e30::t_d5e3d53593e2d7 59-60
+src/packages/dots-runtime/UPSTREAM.json
+  s_14ce6e44274e30::t_addb3fa86d3ce9 5,9,26,59,67-68,79,142,202
+src/packages/dots-runtime/src/main.ts
+  s_14ce6e44274e30::t_9d8e9baac1043f 9,18-19,41,55-79
+src/packages/dots-runtime/src/profile.ts
+  s_14ce6e44274e30::t_d5e3d53593e2d7 15-16,45-46,87-89
+src/packages/dots-runtime/src/idle-wake.ts
+  s_14ce6e44274e30::t_0517bed94cf1d3 39-50
+  s_14ce6e44274e30::t_9d8e9baac1043f 1-38,51-96
+src/packages/dots-runtime/test/runtime.test.mjs
+  s_14ce6e44274e30::t_41be2ef275391f 521
+  s_14ce6e44274e30::t_02f37561a9c032 467-488,494
+  s_14ce6e44274e30::t_44ada8511f2325 5,15-16,30,457,459-466,489-493,495-520,522-533
+src/packages/dots-runtime/README.md
+  s_14ce6e44274e30::t_cba9e7518e1572 17-19
+src/packages/dots-runtime/upstream
+  s_14ce6e44274e30::t_6d334d15057f92 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "547dfbf33fbf0dfc6873f2f382306f6f09cd703b",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

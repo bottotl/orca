@@ -1,0 +1,38 @@
+src/renderer/src/components/group-chat/GroupChatLayout.tsx
+  s_fd528823e8d35d::t_ff30183bfc10f5 19,27
+  s_fd528823e8d35d::t_e24beebda26be4 9-15
+src/renderer/src/components/group-chat/group-conversation-thread-column.tsx
+  s_fd528823e8d35d::t_1c2e59d7da9a9b 1-40
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_fd528823e8d35d::t_7c43822cd909de 36-38,46-47
+  s_fd528823e8d35d::t_6d652b4c558926 269-270,272-273,275-296,298-306,308-347
+  s_fd528823e8d35d::t_217c8eb8bd57a3 156-165,178-179
+  s_fd528823e8d35d::t_b695c5f52261a5 110
+  s_fd528823e8d35d::t_2996a65307b25b 1-2
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  s_fd528823e8d35d::t_478479d1632a68 7
+  s_fd528823e8d35d::t_240bf800db446e 28
+  s_fd528823e8d35d::t_c3622b0b985896 46-48
+  s_fd528823e8d35d::t_aefd320c9fd71f 3,6,29-30,35-39,44-45,49,51,60-61
+src/renderer/src/components/group-chat/GroupConversationDetailsHeader.tsx
+  s_fd528823e8d35d::t_f457bcc33abcc7 1,10-11,21-22,32-35,38-41,52-61,75-76,78,80-89,92-93,95-96,101
+src/renderer/src/components/group-chat/group-conversation-side-panel.tsx
+  s_fd528823e8d35d::t_68c6c861b86e8c 29
+  s_fd528823e8d35d::t_87a21068f285ca 1-28,30-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7f91c3ddb668c2e61ee08720d36c2ed912b33318",
+  "prompts": {},
+  "sessions": {
+    "s_fd528823e8d35d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

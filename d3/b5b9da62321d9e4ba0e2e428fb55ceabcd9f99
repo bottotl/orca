@@ -1,0 +1,27 @@
+src/shared/assistant-owner-archive.ts
+  s_14ce6e44274e30::t_d2eae5b65117da 2-4,18-27
+docs/dots-independent-runtime-progress.md
+  s_14ce6e44274e30::t_e9cca0cad162de 524
+config/tsconfig.web.json
+  s_14ce6e44274e30::t_02aead4fd9725b 11-12
+src/renderer/src/components/dots/DotsOwnerArchive.tsx
+  s_14ce6e44274e30::t_d2eae5b65117da 73
+config/tsconfig.tc.web.json
+  s_14ce6e44274e30::t_ae76e47c40c6dc 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d3b5b9da62321d9e4ba0e2e428fb55ceabcd9f99",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

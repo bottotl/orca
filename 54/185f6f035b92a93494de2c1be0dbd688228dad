@@ -1,0 +1,23 @@
+mobile/src/dots/DotsInstanceProvider.tsx
+  s_fd528823e8d35d::t_9f8fe791f9b118 48-52,59,105
+src/renderer/src/components/dots/DesktopIndependentDots.tsx
+  s_fd528823e8d35d::t_79bd677460f658 8-14,59,80
+src/renderer/src/components/dots/DotsPage.tsx
+  s_fd528823e8d35d::t_c61cb6181f3706 37-40,54-60,64,66-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "54185f6f035b92a93494de2c1be0dbd688228dad",
+  "prompts": {},
+  "sessions": {
+    "s_fd528823e8d35d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

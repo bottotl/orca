@@ -1,0 +1,63 @@
+src/shared/group-chat/group-attachment.ts
+  s_33b07f620bbb4d::t_9faae812226bf1 96-100
+src/shared/rpc-contract/group-chat-params.ts
+  s_33b07f620bbb4d::t_9faae812226bf1 6-7
+src/main/runtime/group-chat/group-conversation-binding.ts
+  s_79850bb44cf52a::t_cef94e1de2c77b 64-65
+  s_33b07f620bbb4d::t_9faae812226bf1 5,13-14,29-52,66,73,80
+src/cli/specs/session.ts
+  s_33b07f620bbb4d::t_9faae812226bf1 31,40,44,63,67,91,95
+src/cli/handlers/session.ts
+  s_33b07f620bbb4d::t_9faae812226bf1 80-84,95-96
+src/main/runtime/group-chat/group-conversation-delivery.test.ts
+  s_11052d107c3764::t_a09c1ae2f3fcd2 26,62-70
+  s_11052d107c3764::t_374d6310a62abb 1-25,27-61,71-95
+src/main/runtime/group-chat/group-conversation-files.ts
+  s_33b07f620bbb4d::t_9faae812226bf1 20,38-39,43,50,56-57,63
+src/cli/handlers/session-files.ts
+  s_33b07f620bbb4d::t_9faae812226bf1 8,29-33,43-48,50
+src/main/runtime/group-chat/group-conversation-binding.test.ts
+  s_79850bb44cf52a::t_cef94e1de2c77b 1-39,43-65,69-78
+  s_11052d107c3764::t_a09c1ae2f3fcd2 40-42,66-68
+src/main/runtime/group-chat/group-conversation-history.ts
+  s_33b07f620bbb4d::t_9faae812226bf1 11-15,17
+src/shared/protocol-version.ts
+  s_33b07f620bbb4d::t_9faae812226bf1 143
+src/cli/handlers/session.test.ts
+  s_33b07f620bbb4d::t_9faae812226bf1 389-437
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_33b07f620bbb4d::t_9faae812226bf1 4,12,57,65,68-71,74,117,121-127,129-139,150,170,173-174,219-223
+  s_79850bb44cf52a::t_cef94e1de2c77b 93-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "51bf926398c311381a1cd5a7b423c9cf583d474a",
+  "prompts": {},
+  "sessions": {
+    "s_11052d107c3764": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b3b8-29fd-7db2-9be7-9b7d32813acd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_33b07f620bbb4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a5-6729-7872-b721-e71c21073ccc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_79850bb44cf52a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b3b2-4b05-7681-89c7-fc8baa181764",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

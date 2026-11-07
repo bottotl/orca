@@ -1,0 +1,26 @@
+src/renderer/src/components/team/use-team-conversation-route.test.ts
+  s_fd528823e8d35d::t_a5f82980d27497 58
+src/renderer/src/components/team/team-navigation-store.test.ts
+  s_fd528823e8d35d::t_69672f21275a33 8-9
+src/renderer/src/components/team/team-navigation-store.ts
+  s_fd528823e8d35d::t_d34b0d16345d16 23-27,29,32
+src/renderer/src/components/team/use-team-conversation-route.ts
+  s_fd528823e8d35d::t_12bd92c0f4711f 38
+  s_fd528823e8d35d::t_29809ce867dfd8 39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "077d125a27ac6d61d94da4bf512888fa2a5dff8c",
+  "prompts": {},
+  "sessions": {
+    "s_fd528823e8d35d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

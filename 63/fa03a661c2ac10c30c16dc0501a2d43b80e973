@@ -1,0 +1,21 @@
+src/packages/dots-runtime/UPSTREAM.json
+  s_79d6b5fc0ccafe::t_b6c6d58a9ed9b6 5,256
+src/packages/dots-runtime/upstream
+  s_79d6b5fc0ccafe::t_0e7546acc80295 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "63fa03a661c2ac10c30c16dc0501a2d43b80e973",
+  "prompts": {},
+  "sessions": {
+    "s_79d6b5fc0ccafe": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "94388c0f-63e5-4483-8b05-e53fa5e42f02",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

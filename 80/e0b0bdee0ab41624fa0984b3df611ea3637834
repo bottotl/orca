@@ -1,0 +1,22 @@
+src/main/automations/automation-wsl-move-refusal.test.ts
+  h_851b282587dcc2 116-117,138-141,213,217
+src/main/claude/structured/claude-structured-session-state.ts
+  h_851b282587dcc2 27-30
+src/main/codex/structured/session-lifecycle/codex-structured-session-state.ts
+  h_851b282587dcc2 36-39
+src/main/runtime/rpc/dispatcher.ts
+  h_851b282587dcc2 159,161-167
+src/renderer/src/components/plugins/list/PluginsSettingsSection.lifecycle.test.tsx
+  h_851b282587dcc2 215-224,256,267,340-341,364,366-367,411-412,473-474,560-561
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "80e0b0bdee0ab41624fa0984b3df611ea3637834",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

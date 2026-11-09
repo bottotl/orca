@@ -1,0 +1,42 @@
+src/renderer/src/components/group-chat/GroupThreadTitleActions.tsx
+  s_fd528823e8d35d::t_51625fe5057141 1-63
+src/renderer/src/runtime/group-conversation-client.ts
+  s_fd528823e8d35d::t_ebe9f956944376 52-67
+src/shared/group-chat/group-thread-rename.test.ts
+  s_fd528823e8d35d::t_3880d1b0f6bc6f 1-69
+  s_fd528823e8d35d::t_49abb040515883 70-73
+src/renderer/src/components/group-chat/GroupConversationDetailsHeader.tsx
+  s_fd528823e8d35d::t_d05803fdbfeb39 1-90
+src/shared/group-chat/group-conversation-request.test.ts
+  s_fd528823e8d35d::t_98c49935835d2e 168-190
+src/shared/group-chat/group-thread-rename.ts
+  s_fd528823e8d35d::t_c3797485f4ce74 1-20
+src/renderer/src/components/group-chat/GroupThreadRenameDialog.test.tsx
+  s_fd528823e8d35d::t_1602725926e4e6 1-22
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_fd528823e8d35d::t_3e4483f08bacb7 26
+  s_fd528823e8d35d::t_05584a6eb93206 7
+  s_fd528823e8d35d::t_f7deb60df42be8 27
+  s_fd528823e8d35d::t_51c3694f926a61 45,50
+  s_fd528823e8d35d::t_902482f51aa93f 154-165
+src/renderer/src/components/group-chat/GroupThreadRenameDialog.tsx
+  s_fd528823e8d35d::t_05125305b0769a 1-78
+src/renderer/src/components/group-chat/use-group-thread.ts
+  s_fd528823e8d35d::t_e6e602a78c08e5 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1a7e1b30601499dd9db5a41816240e8aa9d72932",
+  "prompts": {},
+  "sessions": {
+    "s_fd528823e8d35d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

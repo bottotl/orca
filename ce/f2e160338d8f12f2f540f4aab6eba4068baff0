@@ -1,0 +1,19 @@
+docs/reference/group-chat-session-behavior.md
+  s_33b07f620bbb4d::t_b701dde8c856ce 150-152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cef2e160338d8f12f2f540f4aab6eba4068baff0",
+  "prompts": {},
+  "sessions": {
+    "s_33b07f620bbb4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a5-6729-7872-b721-e71c21073ccc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

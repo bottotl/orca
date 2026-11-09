@@ -1,0 +1,36 @@
+src/packages/dots-runtime/test/jdme-ticket-client-fixture.mjs
+  s_79d6b5fc0ccafe::t_c883c836e0585e 153-156
+src/packages/dots-runtime/README.md
+  s_79d6b5fc0ccafe::t_255fc4a777d2dd 19
+src/packages/dots-runtime/test/runtime.test.mjs
+  s_79d6b5fc0ccafe::t_59916025fb2850 464
+  s_79d6b5fc0ccafe::t_0d4dc7c1ffcfe3 7
+  s_79d6b5fc0ccafe::t_25858db231b4ad 413-414,418,420
+  s_79d6b5fc0ccafe::t_2cb95b7b257306 415-417,431
+src/packages/dots-runtime/test/jdme-source.test.mjs
+  s_79d6b5fc0ccafe::t_5116cb357c47f3 466,476-480
+src/packages/dots-runtime/test/native-usage-assertions.mjs
+  s_79d6b5fc0ccafe::t_f867fdf5e037b5 1-21
+docs/dots-independent-runtime-plan.md
+  s_79d6b5fc0ccafe::t_9cb3f811424ee2 94
+src/packages/dots-runtime/upstream
+  s_79d6b5fc0ccafe::t_e0b2435c0d555d 1
+src/packages/dots-runtime/UPSTREAM.json
+  s_79d6b5fc0ccafe::t_e96e606b148a49 5,9,67-68,80,94,215-216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "227c8b34a5877de2f7d528d49e23c6d1d2b012b2",
+  "prompts": {},
+  "sessions": {
+    "s_79d6b5fc0ccafe": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "94388c0f-63e5-4483-8b05-e53fa5e42f02",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

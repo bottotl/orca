@@ -1,0 +1,75 @@
+mobile/src/dots/MobileDotsApiConfiguration.tsx
+  s_b7ecde3d172382::t_6f5abc85160ae1 1-206
+mobile/src/dots/MobileDotsFirstConfiguration.tsx
+  s_b7ecde3d172382::t_eda309a1fc6d81 10-11,49,53,116-117,122,124-137,146-148,173-186,191-192,224-255,270,312,318-335
+mobile/src/dots/MobileDotsFirstConfiguration.web.test.tsx
+  s_b7ecde3d172382::t_f15cb6648dd715 25,54-63,67-73,75,120-129,131,274-459
+mobile/src/dots/MobileDotsPersonalSource.web.test.tsx
+  s_b7ecde3d172382::t_4bdc6b07a0d22d 1-59
+mobile/src/dots/MobileIndependentDotsConversation.tsx
+  s_b7ecde3d172382::t_5ebc2c4a49d695 1,166-172
+src/main/jdme-sandbox-slots/jdme-dots-conversation.test.ts
+  s_76ed623280475f::t_282fa89383d9fc 40,60-69,108-124,132
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_b7ecde3d172382::t_5ff624a1812716 55-75,83-85
+src/packages/dots-runtime/src/main.ts
+  s_b7ecde3d172382::t_3acd83fe384ff3 2,22-23,47,58-63,67-71,246-253
+src/packages/dots-runtime/src/personal-api-credential.ts
+  s_76ed623280475f::t_1bfa3f4aab9300 1-38
+src/packages/dots-runtime/src/personal-api-discovery.ts
+  s_b7ecde3d172382::t_c3179c8319b7fd 1-35
+src/packages/dots-runtime/src/profile.ts
+  s_76ed623280475f::t_279735d620f43a 1,29
+src/packages/dots-runtime/test/native-model-configuration.mjs
+  s_14ce6e44274e30::t_5fb79f927fb835 2,39,42-44,51-57,59-151,186-211,239-263
+src/packages/dots-runtime/test/runtime.test.mjs
+  s_76ed623280475f::t_724aaf9022d1da 3-5,60,139-141,412,480-483
+src/renderer/src/components/dots/DotsApiModelDiscovery.tsx
+  s_b7ecde3d172382::t_adda9217a41244 1-112
+src/renderer/src/components/dots/DotsFirstConfiguration.tsx
+  s_b7ecde3d172382::t_c30f2a94af480e 1-3,37-40,85-86,123-131,158,164-170,197-290,325-337
+src/renderer/src/components/dots/DotsPersonalSource.tsx
+  s_b7ecde3d172382::t_690c6740a3896a 1-87
+src/renderer/src/components/dots/IndependentDotsConversation.tsx
+  s_b7ecde3d172382::t_52e1816dc96349 1,173-179
+src/renderer/src/web/cloud-dots-conversation-client.ts
+  s_b7ecde3d172382::t_ddac2fb2f57567 1-2,39,43-44,60-62
+src/shared/dots-backend-migration.ts
+  s_b7ecde3d172382::t_05a1d90568ce32 144
+src/shared/dots-desktop-conversation-client.ts
+  s_b7ecde3d172382::t_276b84f593950d 1-2,33-36,55-62
+src/shared/dots-localization/configuration-view.ts
+  s_76ed623280475f::t_0b475ab7697105 51-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "52124ab6cf83ea7d30899f2700cfeb541499b01d",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_76ed623280475f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b34d-56b0-7151-8799-be2e2a711842",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_b7ecde3d172382": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b3e7-dccb-7b20-a4d9-092a36274579",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

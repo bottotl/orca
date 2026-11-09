@@ -1,0 +1,29 @@
+src/renderer/src/runtime/group-conversation-client.ts
+  s_fd528823e8d35d::t_d21b96181ee137 173-186
+src/shared/group-chat/group-conversation.ts
+  s_fd528823e8d35d::t_717ca5bb6d637a 30-42,48-49,239-244
+  s_fd528823e8d35d::t_91163d5003b401 245-246
+src/shared/group-chat/group-agent-membership.test.ts
+  s_fd528823e8d35d::t_91295a6a4617e3 1-57
+src/shared/group-chat/group-conversation-request.ts
+  s_fd528823e8d35d::t_ededa9e1929d67 223-232
+src/shared/group-chat/group-conversation-request.test.ts
+  s_fd528823e8d35d::t_d192ab4b74a2d2 222-223,225,227-228,230-234,236-237,250,252-253,255-260,263-266
+  s_fd528823e8d35d::t_d7abc1ce54a66e 224,226,229,235,238-249,251,254,261-262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2758276a87c935b17aad2825f0dd6332177f9b7e",
+  "prompts": {},
+  "sessions": {
+    "s_fd528823e8d35d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

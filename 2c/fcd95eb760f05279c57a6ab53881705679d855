@@ -1,0 +1,18 @@
+src/main/ipc/pty/pty-daemon-spawn-session-identity.test.ts
+  h_851b282587dcc2 65-66
+src/main/ipc/pty/pty-ipc-test-harness.ts
+  h_851b282587dcc2 3-6,15-20,34-45
+src/main/ipc/pty/pty-spawn-cwd-fallback.test.ts
+  h_851b282587dcc2 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2cfcd95eb760f05279c57a6ab53881705679d855",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

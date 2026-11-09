@@ -1,0 +1,22 @@
+src/cli/format-recovery.test.ts
+  h_851b282587dcc2 15-23
+src/cli/specs/account.test.ts
+  h_851b282587dcc2 4-12,15-22
+src/main/native-chat/agent-session-wire/structured-agent-session-conditional-completion.test.ts
+  h_851b282587dcc2 8-9
+src/main/runtime/rpc/methods/orchestration/messaging/check.test.ts
+  h_851b282587dcc2 13,48-85
+src/renderer/src/lib/ai-vault-resume-shell.test.ts
+  h_851b282587dcc2 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1e3ab9fb7461c2c3827943c7e6e333cd34f8eabe",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

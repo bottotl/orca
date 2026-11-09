@@ -1,0 +1,21 @@
+config/scripts/desktop-distribution/macos/verify-macos-release-env.mjs
+  s_d4733a5095010c::t_0b83a3b2a2f365 4
+config/scripts/native-build/macos/build-computer-macos.mjs
+  s_d4733a5095010c::t_9eafb7695d1970 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e53049751880d8859737930d36887cb8f6c2f537",
+  "prompts": {},
+  "sessions": {
+    "s_d4733a5095010c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "5bf102ae-f539-4f38-9c04-8144125e4c4e",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

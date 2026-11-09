@@ -1,0 +1,105 @@
+src/shared/session-wait/session-wait-condition.ts
+  s_54a59336f6a146::t_fddb5fc58f602f 1-156
+src/cli/bundled-skill-guides.ts
+  s_54a59336f6a146::t_135ac82695c547 372,381-386,6365-6374
+src/cli/runtime/client.ts
+  s_54a59336f6a146::t_c114df2909e314 230
+  s_54a59336f6a146::t_57dba76c586495 46
+src/shared/session-wait/session-wait-contract.ts
+  s_54a59336f6a146::t_f801d8c22fd2d9 2-6,11-17,21-22
+  s_54a59336f6a146::t_f2265af06ac158 1,7-10,18-20,23-52
+src/main/runtime/session-wait/session-wait-observation.ts
+  s_54a59336f6a146::t_f48267cde03272 1-10,12-16,19-23,25-26,28-88
+  s_54a59336f6a146::t_6ed79b5710ceae 18,24,27
+  s_54a59336f6a146::t_d6e27c53b7aa7f 11,17
+src/shared/session-wait/session-wait-condition.test.ts
+  s_54a59336f6a146::t_5b4a45ab153546 1-121
+src/main/runtime/session-wait/session-wait-runtime-readers.ts
+  s_54a59336f6a146::t_f9233b83681c77 1-4,6-38,46-53,56-89
+  s_272eb548205c95::t_86ce6b6e3bd858 54-55
+  s_54a59336f6a146::t_3b35218f5de99e 5
+  s_54a59336f6a146::t_d6ebc675eba318 39-45
+src/main/runtime/session-wait/session-wait-auth.ts
+  s_54a59336f6a146::t_3e8d4687ef2849 1-88
+src/main/runtime/session-wait/session-wait-loop.ts
+  s_54a59336f6a146::t_f44b52024b9e3a 1-115
+  s_54a59336f6a146::t_e8439cf3eb436e 116-118
+  s_425d8543e8eac8::t_510bf91a9104d9 119-120
+src/main/runtime/session-wait/session-wait-loop.test.ts
+  s_54a59336f6a146::t_5b4e1a5c1e406a 1-73
+skill-guides/baymax-cli.md
+  s_54a59336f6a146::t_80d1ef115f66bf 355,364-369
+src/main/runtime/rpc/methods/session-wait/session-wait-methods.ts
+  s_54a59336f6a146::t_06b6b951411bf2 1-36
+src/main/runtime/rpc/methods/rpc-method-registry.ts
+  s_cefe1c086c059d::t_e80674d03daa10 14
+  s_54a59336f6a146::t_3168427c061715 99
+src/cli/root-help-text-primary.ts
+  s_54a59336f6a146::t_52c50c567766a2 26
+src/cli/handlers/session.ts
+  s_272eb548205c95::t_613a9706280649 21-23
+  s_54a59336f6a146::t_419702cab1c77a 118-157
+src/main/runtime/session-wait/session-wait-observation.test.ts
+  s_272eb548205c95::t_d08b0dd5110d2b 1-42
+src/cli/specs/session.ts
+  s_48ecef610fafe0::t_1edfbc09f52dcf 56-72
+src/main/runtime/rpc/server/runtime-rpc-long-poll.ts
+  s_54a59336f6a146::t_30b5dc4f797da3 61
+src/cli/core-handler-groups.ts
+  s_54a59336f6a146::t_ba86092e63f3da 9
+skill-guides/orchestration.md
+  s_425d8543e8eac8::t_4adc88e1caf2cf 125-129
+  s_54a59336f6a146::t_ccce382327cbe1 119-124
+src/cli/runtime/runtime-request-timeout.ts
+  s_54a59336f6a146::t_6221d43dd0b387 10-18
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_54a59336f6a146::t_787e64ab07269e 1052,2068
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9062abc387c1c8276d386e19bc0c4b3b8b37540d",
+  "prompts": {},
+  "sessions": {
+    "s_272eb548205c95": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "163ddb30-78da-4d6c-b00d-447c2f5e5f5e",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_425d8543e8eac8": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "03a4d6fa-c4dd-4f9a-ba0b-5e47dd840fe6",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_48ecef610fafe0": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "17056ea7-3046-4ed1-ae2d-7cb4d724ef3a",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_54a59336f6a146": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "c3cb0397-0aea-462e-b57b-d443e302e9e5",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_cefe1c086c059d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "682cebfb-dbe9-4ba1-8b3f-67ff6677224b",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

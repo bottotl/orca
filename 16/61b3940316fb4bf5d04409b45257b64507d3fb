@@ -1,0 +1,43 @@
+src/main/automations/automation-skip-coalescing.test.ts
+  s_e4e346695d7553::t_52f769d3e1358e 19,34-46,134,136-139,156-157,159-164,167
+src/main/automations/service.test.ts
+  s_e4e346695d7553::t_c36bd805fe2101 317,329-331,335,349-350,353
+src/main/claude/claude-agent-sdk-contract-pins.test.ts
+  s_e4e346695d7553::t_0136c89d74ad62 29-43,194-208,371-372
+src/renderer/src/components/new-workspace/use-smart-workspace-name-field-foundation.source.test.tsx
+  s_e4e346695d7553::t_0232657b6a1582 19,40-43,106,118,249
+src/renderer/src/components/right-sidebar/ai-vault/session-list/AiVaultSessionRow.test.tsx
+  s_e4e346695d7553::t_a79872aeef38d4 198,209-214
+src/renderer/src/components/sidebar/worktree-list/grouping/host-section-reveal.test.tsx
+  s_e4e346695d7553::t_9096916b641f86 192-194,212,229
+src/renderer/src/components/sidebar/worktree-list/navigation/folder-reveal.ts
+  s_e4e346695d7553::t_8fa9710efd2c88 153-155
+src/renderer/src/components/sidebar/worktree-list/navigation/pending-reveal-inputs.ts
+  s_e4e346695d7553::t_8370d5252c9a48 23,78-100,109,113-118
+src/renderer/src/components/tab-bar/cli-chat-resume-run-close.test.ts
+  s_e4e346695d7553::t_9bb8745bb4daff 163,166
+src/renderer/src/web/web-preload-api-runtime-environment.test.ts
+  s_e4e346695d7553::t_83094a0d5d7a32 5,64-66,90-92,196-199,240-243,267,282
+src/renderer/src/web/web-preload-api-settings.test.ts
+  s_e4e346695d7553::t_f502d5cb7b7f73 4,40-43,90-92,182-184
+src/renderer/src/web/web-preload-api-test-harness.ts
+  s_e4e346695d7553::t_f6628fad39c460 3,96-107
+src/renderer/src/web/web-preload-api-workspace-catalog.test.ts
+  s_e4e346695d7553::t_ff0f9da28ac3be 5,27-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1661b3940316fb4bf5d04409b45257b64507d3fb",
+  "prompts": {},
+  "sessions": {
+    "s_e4e346695d7553": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "03f2936d-b722-4910-b0cb-386d8e58a234",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

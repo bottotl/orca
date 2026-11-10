@@ -1,0 +1,56 @@
+src/main/runtime/assistant-agent-switch-context.test.ts
+  h_851b282587dcc2 8
+src/main/runtime/assistant-event-worker-input.ts
+  h_851b282587dcc2 3
+src/main/runtime/assistant-task-projection.test.ts
+  h_851b282587dcc2 6
+src/main/runtime/dots-source-collection/dots-source-observations.test.ts
+  h_851b282587dcc2 20
+src/main/runtime/dots-source-collection/native-task-facts.ts
+  h_851b282587dcc2 1
+src/main/runtime/dots-source-collection/native-task-source.test.ts
+  h_851b282587dcc2 7
+src/main/runtime/federation-structured-worker-lifecycle.test.ts
+  h_851b282587dcc2 7,11,13
+src/main/runtime/multica/issue-agent-reply-authorization.test.ts
+  h_851b282587dcc2 14
+src/main/runtime/plugin-assistant-native.test.ts
+  h_851b282587dcc2 23
+src/main/runtime/plugin-assistant-outputs.ts
+  h_851b282587dcc2 14
+src/main/runtime/plugin-assistant-profile-tasks.test.ts
+  h_851b282587dcc2 2
+src/main/runtime/plugin-assistant-remote-task-open.ts
+  h_851b282587dcc2 3
+src/main/runtime/plugin-assistant-task-conversation.test.ts
+  h_851b282587dcc2 13
+src/main/runtime/plugin-assistant-task-session-status.test.ts
+  h_851b282587dcc2 10
+src/main/runtime/plugin-assistant-task-session-status.ts
+  h_851b282587dcc2 6
+src/main/runtime/plugin-assistant-tasks.ts
+  h_851b282587dcc2 6
+src/main/runtime/role-federated-custody.test.ts
+  h_851b282587dcc2 2
+src/main/runtime/role-lending-runtime.test-fixture.ts
+  h_851b282587dcc2 14
+src/main/runtime/rpc/issue-sedimentation-mission-admission.test.ts
+  h_851b282587dcc2 4,6
+src/main/runtime/rpc/methods/issue-agent-status.test.ts
+  h_851b282587dcc2 9
+src/main/runtime/rpc/orchestration-current-worker-recovery.test.ts
+  h_851b282587dcc2 9,15
+src/renderer/src/components/terminal-pane/pty-transport/remote-runtime/remote-runtime-pty-transport-create-outcome-recovery.test.ts
+  h_851b282587dcc2 56-60,77-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1d0954352d91984f42aac8f6ac168e01533fab25",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+src/renderer/src/components/group-chat/use-group-execution.ts
+  s_b73cfd9fae4d13::t_b624cbd3681a16 225,228
+src/renderer/src/components/group-chat/GroupMessageLiveStatus.tsx
+  s_b73cfd9fae4d13::t_4d5fab64a24ab7 70
+  s_b73cfd9fae4d13::t_90dd5bfa842ebb 1-18,20-69,71-85
+  s_b73cfd9fae4d13::t_aadc172239d320 19
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_cdcf7a3c1bf879::t_0c070cf0d8df11 15
+  s_b73cfd9fae4d13::t_cef0e57e098284 19
+  s_b73cfd9fae4d13::t_8e8664f2e20f8d 193-202
+  s_b73cfd9fae4d13::t_abd6896d55f5e4 32
+src/renderer/src/components/group-chat/group-conversation-messages-props.ts
+  s_b73cfd9fae4d13::t_aadc172239d320 2-6
+  s_b73cfd9fae4d13::t_9c8991cf65810c 1,31-32
+src/renderer/src/components/group-chat/group-message-live-status-slots.ts
+  s_b73cfd9fae4d13::t_7593be85f73180 1-116
+src/renderer/src/components/group-chat/use-group-message-live-status.ts
+  s_b73cfd9fae4d13::t_2c44a95ecead8e 30-55,99-101,105-106,114-121,132,140-143,148,163-164,171,176-191,197-201,204-205,214,216-224,232-235,237-238,241-245,249-252,259,265
+  s_b73cfd9fae4d13::t_5e731db0006443 1-29,56-98,102-104,107-113,122-131,133-139,144-147,149-162,165-170,172-175,192-196,202-203,206-213,215,225-231,236,239-240,246-248,253-258,260-264,266-282
+src/renderer/src/components/group-chat/group-message-live-status-summary.ts
+  s_b73cfd9fae4d13::t_a53be42b1af710 1-41
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_b73cfd9fae4d13::t_88442d05e8c35c 31
+  s_b73cfd9fae4d13::t_8dc820198aeb67 201
+src/renderer/src/components/group-chat/group-message-live-status-slots.test.ts
+  s_b73cfd9fae4d13::t_aadc172239d320 36
+  s_b73cfd9fae4d13::t_f335dfe4c5a5fc 1-35,37-115
+src/renderer/src/components/group-chat/group-message-live-status-summary.test.ts
+  s_b73cfd9fae4d13::t_ee26725b636750 12
+  s_b73cfd9fae4d13::t_87c223d58ccbf4 32-38
+  s_9ac50d870f4630::t_057b58edb5d6d3 1-11,13-31,39-54
+src/renderer/src/components/group-chat/GroupMessageLiveStatus.test.tsx
+  s_cdcf7a3c1bf879::t_eac81f185e9ae8 1-77
+src/renderer/src/components/group-chat/GroupConversationLiveFeed.tsx
+  s_b73cfd9fae4d13::t_fbaf6a7e844e55 1-48,52-138
+  s_b73cfd9fae4d13::t_a97c30a8483dcd 49-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "987ad8006e01fa38cca53140c0f163788e48be4c",
+  "prompts": {},
+  "sessions": {
+    "s_9ac50d870f4630": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1dcdf1f1-68c1-4ff1-983b-a9cf531171ee",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_b73cfd9fae4d13": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "f341e791-5ec6-480b-b7a7-905452e88d33",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_cdcf7a3c1bf879": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ec80eda7-0e03-459a-827d-23cf3263846b",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+config/scripts/export-xteam-waker-roles.mjs
+  s_bfd788c54b464f::t_7859aed0f19dd1 101-107,110-114,116-120,123,154-167,175-177,217-224,229-244,252
+src/main/runtime/multica/builtin-jd-role-installation.ts
+  s_bfd788c54b464f::t_6e273edf84ec87 11-14,33,38-40,44,53
+src/main/runtime/multica/builtin-jd-role-pack.ts
+  s_bfd788c54b464f::t_a344124b075d3f 13-16,71-79
+src/main/runtime/multica/builtin-jd-roles/manifest.json
+  s_bfd788c54b464f::t_08df601b6e2469 3-4
+src/main/runtime/multica/builtin-jd-roles/roles/jd-onex.json
+  s_bfd788c54b464f::t_8b540cafd2069c 6
+src/main/runtime/multica/builtin-jd-roles/roles/server-dev.json
+  s_bfd788c54b464f::t_cf610be62138e3 6
+src/main/runtime/multica/builtin-xteam-waker-role-installation.ts
+  s_bfd788c54b464f::t_dee4ba74af94e3 5,27,32
+src/main/runtime/multica/builtin-xteam-waker-role-pack.test.ts
+  s_bfd788c54b464f::t_c665aa893e8174 17-18,20
+src/main/runtime/multica/builtin-xteam-waker-role-pack.ts
+  s_bfd788c54b464f::t_d88f3e86585d6a 5,8-11,76-83,88-89
+src/main/runtime/multica/builtin-xteam-waker-roles/manifest.json
+  s_bfd788c54b464f::t_5c2d99dddc9e16 3-4
+src/main/runtime/multica/builtin-xteam-waker-roles/roles/xteam-pm.json
+  s_bfd788c54b464f::t_cc44b93adafae7 6,8
+src/main/runtime/multica/role-default-installation.test.ts
+  s_bfd788c54b464f::t_6001d313962637 37,39-43,47-48,91,93-94,96
+src/shared/multica/role-space-context-instructions.test.ts
+  s_bfd788c54b464f::t_c7c7f9b7524235 1-41
+src/shared/multica/role-space-context-instructions.ts
+  s_bfd788c54b464f::t_2f3dd9b04362fd 1-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d9e8ec32732a179c3d19be7203442802bcb0d31e",
+  "prompts": {},
+  "sessions": {
+    "s_bfd788c54b464f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "57ad9ca4-1a19-47fd-8682-41fbde234e00",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

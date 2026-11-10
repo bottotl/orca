@@ -1,0 +1,65 @@
+src/renderer/src/runtime/my-host-roles-client.ts
+  s_a3d15b02e2720a::t_e477779d5d9693 1-10
+src/main/runtime/multica/issue-cloud-browser-command.ts
+  s_a3d15b02e2720a::t_398bb8553129e2 23
+  s_a3d15b02e2720a::t_59adac536e6412 43-44
+src/renderer/src/components/group-chat/GroupRoleField.tsx
+  s_a3d15b02e2720a::t_98890396112623 231-245
+  s_a3d15b02e2720a::t_af091d092d03bb 108,120-136,138-146
+  s_a3d15b02e2720a::t_4523b1de82b084 137,147
+  s_a3d15b02e2720a::t_750a3245b7426a 7,12
+  s_a3d15b02e2720a::t_a8142a14dd43b6 22
+  s_a3d15b02e2720a::t_d72d34cc6f6ee8 276,293-297,301-312
+  s_a3d15b02e2720a::t_1d57de8f1d41a2 21
+  s_a3d15b02e2720a::t_59105aee28f014 278,282-283,290-291,300
+  s_a3d15b02e2720a::t_c0171844f8190a 174-175,194-195,197-209,218-227,229
+  s_a3d15b02e2720a::t_4cb307250466c3 23
+  s_a3d15b02e2720a::t_baf59bd9759fc7 71-75
+  s_a3d15b02e2720a::t_d49a9b7d581dff 176-178,196,228,246
+  s_a3d15b02e2720a::t_3156025d6cce30 248-259
+  s_a3d15b02e2720a::t_6e11ffb831fb11 45-47,55-59
+  s_a3d15b02e2720a::t_d3d018922c68a0 247
+src/renderer/src/components/group-chat/GroupMyHostsRolePanel.tsx
+  s_a3d15b02e2720a::t_a9dc703948ab40 1-119
+src/main/runtime/multica/host-role-cloud-sync.ts
+  s_a3d15b02e2720a::t_b2a07aeb1f5991 2-33,37,41-84,86-120,122-133
+  s_a3d15b02e2720a::t_28f7f7d398eb95 85
+  s_a3d15b02e2720a::t_3493b3eb0d7f0a 121
+  s_a3d15b02e2720a::t_910f7f357c9901 1,35
+  s_a3d15b02e2720a::t_c3067a96fa378a 34,36,38-40
+src/renderer/src/components/group-chat/GroupOwnedRolePanel.tsx
+  s_a3d15b02e2720a::t_96703894d87478 1-2,4-14,17-33,35-100
+  s_a3d15b02e2720a::t_18cd859f8bee40 3,15-16,34
+src/shared/multica/my-host-roles.ts
+  s_a3d15b02e2720a::t_ae48d83299f07d 1-34,36-75
+  s_a3d15b02e2720a::t_8118b73e2521e6 35
+src/main/runtime/multica/issue-cloud-host-service.ts
+  s_a3d15b02e2720a::t_a09511783775b1 20
+  s_a3d15b02e2720a::t_d9e7dc2218a8cc 87-91
+src/shared/multica/issue-cloud-browser.ts
+  s_685817c0fb362d::t_ddc3b1a208db58 75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8292fb51e6ab312749f1c0bfe63841e5d5353af2",
+  "prompts": {},
+  "sessions": {
+    "s_685817c0fb362d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "c7eb5165-dcef-49cb-a64b-d1d9f874e7a8",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_a3d15b02e2720a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "dec83e7f-0757-4563-94da-251b9ddf1376",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

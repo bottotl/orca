@@ -1,0 +1,31 @@
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-path-policy-control.tsx
+  s_186a39d72d86cb::t_97a08071166df7 51,53-58
+src/shared/remote-runtime/host-catalog/runtime-environments.ts
+  s_186a39d72d86cb::t_b34fd22ef3cf26 3,17-22,30
+src/shared/remote-runtime/host-store/runtime-environment-account-relay.test.ts
+  s_186a39d72d86cb::t_e0184b028e4a56 6-10,54-74
+src/shared/remote-runtime/host-store/runtime-environment-store.ts
+  s_186a39d72d86cb::t_b56c8e65dcb35d 291-297
+src/shared/remote-runtime/requests/remote-runtime-dial-url.test.ts
+  s_186a39d72d86cb::t_4c499ae1a4614d 48-53
+src/shared/remote-runtime/requests/remote-runtime-dial-url.ts
+  s_186a39d72d86cb::t_aca4b983126d1c 13-22,30,37-39
+src/shared/remote-runtime/requests/remote-runtime-request-websocket.ts
+  s_186a39d72d86cb::t_017409a4df54dc 131-140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c48195d9a9e12d8e562a863f3b34e152ab8ee8ad",
+  "prompts": {},
+  "sessions": {
+    "s_186a39d72d86cb": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8bc190b5-18e2-41ba-96ac-507cc033a85a",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

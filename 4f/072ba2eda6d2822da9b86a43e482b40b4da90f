@@ -1,0 +1,38 @@
+src/main/acp/joycode-custom-channel-home.ts
+  s_a8d0656d338cee::t_ea51027e3d772e 1-27,29-35,37-58,63-66
+  s_a8d0656d338cee::t_1cdb446a69b720 28,36
+  s_a8d0656d338cee::t_e9b40bcb4a2cf3 59-62
+src/main/acp/joycode-app-server-launch.test.ts
+  s_a8d0656d338cee::t_83c028761a2329 58
+src/main/acp/joycode-acp-account-binding.test.ts
+  s_a8d0656d338cee::t_41a80ebab5b045 89-107,109
+  s_a8d0656d338cee::t_8db407b441eebd 1-4,8-21
+  s_a8d0656d338cee::t_1cdb446a69b720 108
+  s_a8d0656d338cee::t_70964bc4ffb319 22
+src/main/acp/launch/acp-structured-launch-resolution.ts
+  s_a8d0656d338cee::t_37d50c00e4ca60 37
+  s_a8d0656d338cee::t_961b482ab86e82 202-205,216
+src/main/acp/joycode-acp-account-binding.ts
+  s_a8d0656d338cee::t_a319d342ca1998 1,8,25,30-38,44-45,49-55
+src/main/acp/joycode-app-server-launch.ts
+  s_a8d0656d338cee::t_e6b44658e00dcb 14
+  s_a8d0656d338cee::t_26a16ff4be481c 87-88
+src/main/acp/joycode-custom-channel-home.test.ts
+  s_a8d0656d338cee::t_1adcd5754a19ac 1-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4f072ba2eda6d2822da9b86a43e482b40b4da90f",
+  "prompts": {},
+  "sessions": {
+    "s_a8d0656d338cee": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "01f7d219-49f6-4645-a9f3-d128312041ab",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

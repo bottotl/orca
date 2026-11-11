@@ -1,0 +1,19 @@
+src/renderer/src/components/group-chat/use-group-message-live-status.test.tsx
+  s_bc81ea575c0e64::t_1ce0391780b545 6,26-27,39,43-50,54,66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4a3a149df722df43bef0c97efb2567270a9ff48f",
+  "prompts": {},
+  "sessions": {
+    "s_bc81ea575c0e64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca69-c2dc-7c51-8ff0-a8d56b5dbe30",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

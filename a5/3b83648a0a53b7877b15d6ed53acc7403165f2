@@ -1,0 +1,22 @@
+src/renderer/src/components/multica/roles/role-skill-market-dialog.tsx
+  s_bc81ea575c0e64::t_95ca7d2e62c2d3 1,103,105,115-117,123,135,143,166,173,178,189,203,206,283,288,292,303,310,318,329,336
+  s_bc81ea575c0e64::t_a1c8a98cb4407e 97-98
+src/renderer/src/components/multica/roles/role-host-role-list-view.tsx
+  s_bc81ea575c0e64::t_95ca7d2e62c2d3 1,84,103,106,109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a53b83648a0a53b7877b15d6ed53acc7403165f2",
+  "prompts": {},
+  "sessions": {
+    "s_bc81ea575c0e64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca69-c2dc-7c51-8ff0-a8d56b5dbe30",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

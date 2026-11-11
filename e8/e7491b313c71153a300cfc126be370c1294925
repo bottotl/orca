@@ -1,0 +1,89 @@
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  s_7990be529998ac::t_3566303e9e3af3 276,363,365
+  s_7990be529998ac::t_65a6126b5c36c7 286
+  s_7990be529998ac::t_c9dc1217fd5f7b 45
+  s_7990be529998ac::t_436e332c5b98fe 1,118
+  s_7990be529998ac::t_b4c0d66a8b419b 119-120
+  s_7990be529998ac::t_ae6dce69b8a349 254,256
+  s_7990be529998ac::t_09fbcf86296fd1 2,117,219,387
+  s_7990be529998ac::t_6ba3af9b3b5c70 306,311
+  s_7990be529998ac::t_ff61218102ac15 222,375,382
+src/renderer/src/components/multica/issue-create-execution.tsx
+  s_7990be529998ac::t_3200221f3494a4 103
+  s_7990be529998ac::t_6ba3af9b3b5c70 35-36,49,99-102,104-111,149-151
+src/renderer/src/components/multica/create-issue-property-toolbar.tsx
+  s_7990be529998ac::t_3566303e9e3af3 86-88,103
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_7990be529998ac::t_3566303e9e3af3 301-307,309-314
+  s_7990be529998ac::t_0d9b36bd2c8b14 158,191,308
+src/renderer/src/web/CloudIssuesShell.tsx
+  s_7990be529998ac::t_367a42382c7a31 16,55-63,68-69,76-79
+  s_7990be529998ac::t_ae6dce69b8a349 64-67
+  s_7990be529998ac::t_3200221f3494a4 43,70-75,124,126
+  s_7990be529998ac::t_56a183cad9cfd3 80-81
+src/renderer/src/components/missions/use-issue-board.ts
+  s_7990be529998ac::t_d88874bb40b837 1,20,59
+src/renderer/src/components/multica/use-issue-squad-candidates.ts
+  s_7990be529998ac::t_436e332c5b98fe 1-66
+src/renderer/src/components/missions/mission-board-detail.tsx
+  s_7990be529998ac::t_3200221f3494a4 63-82
+src/renderer/src/components/multica/connected-host-issue-detail.tsx
+  s_7990be529998ac::t_436e332c5b98fe 3,92-94
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_7990be529998ac::t_65a6126b5c36c7 7-13,52,76,96,138-139,203-214,293-313,324-326
+  s_7990be529998ac::t_b4c0d66a8b419b 186,199-202,351,382
+  s_7990be529998ac::t_6ba3af9b3b5c70 83,338
+  s_7990be529998ac::t_3566303e9e3af3 87-91,172-173,349-350,352-354
+src/renderer/src/components/missions/use-native-cloud-board.ts
+  s_7990be529998ac::t_0ea113d8e14f21 31,35,39,106-107
+  s_7990be529998ac::t_b4c0d66a8b419b 32-34
+src/renderer/src/components/multica/native-cloud-issue-detail.tsx
+  s_7990be529998ac::t_3200221f3494a4 120-128
+  s_7990be529998ac::t_436e332c5b98fe 1,54
+src/renderer/src/components/multica/use-created-issue-squad-dispatch.ts
+  s_7990be529998ac::t_09fbcf86296fd1 1-29
+src/renderer/src/components/multica/issue-activity-block.tsx
+  s_7990be529998ac::t_436e332c5b98fe 62
+src/renderer/src/components/missions/issue-board-host-availability.ts
+  s_fdae727ec18147::t_665b96b9023dca 1
+src/renderer/src/components/missions/use-oxygense-board.ts
+  s_fdae727ec18147::t_1855fffb24e64b 3
+src/renderer/src/components/multica/issue-cloud-conflicts.tsx
+  s_fdae727ec18147::t_c1ca55523fe843 1-2,148-153,159
+src/renderer/src/components/multica/use-created-issue-squad-dispatch.test.tsx
+  s_7990be529998ac::t_181811ee93766b 2-10,12,14-18,20-39
+src/renderer/src/components/multica/issue-project-picker.tsx
+  s_e27121d140c53a::t_3bccfc6ce55bd0 48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e8e7491b313c71153a300cfc126be370c1294925",
+  "prompts": {},
+  "sessions": {
+    "s_7990be529998ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca50-7721-7c32-b6a1-c634ebe60093",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e27121d140c53a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca5d-a078-7272-84eb-5b6fe0ac9922",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_fdae727ec18147": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca67-17bd-7af0-9c88-05f59187c164",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+src/renderer/src/i18n/locales/en.json
+  s_572fcc263e449b::t_807b5ca3132d25 26926-26930
+src/renderer/src/lib/workspace-create-error-format.ts
+  s_572fcc263e449b::t_807b5ca3132d25 13-28
+src/renderer/src/i18n/locales/zh.json
+  s_572fcc263e449b::t_807b5ca3132d25 21756-21760
+feedback-salvage-evidence/REPORT.md
+  s_572fcc263e449b::t_7c4b3ae00a2d5e 3,20-21
+  s_572fcc263e449b::t_90f998ac57d9eb 1-2,4-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5879472b38dcf492ef4185198b89b1f0e221e4f1",
+  "prompts": {},
+  "sessions": {
+    "s_572fcc263e449b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca4d-4148-7a00-b459-3bca5550ba74",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

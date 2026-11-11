@@ -1,0 +1,19 @@
+src/packages/dots-runtime/src/owner-execution-queue.ts
+  s_aed63d3caedfe9::t_fff8c775c6af5c 1,21-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "82a3379f58a8ffe6af8c3ab8bb84e9e3ab031791",
+  "prompts": {},
+  "sessions": {
+    "s_aed63d3caedfe9": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "caf01180-efb4-461b-bf88-d844c9122c9a",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

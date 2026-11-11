@@ -1,0 +1,57 @@
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-environment.ts
+  s_c8ab66f8d909ca::t_35cf305540000e 5-8,11,30-43
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-row-details.tsx
+  s_c8ab66f8d909ca::t_f874b22af30622 5,57,94-103
+src/shared/jdme-sandbox-client/jdme-sandbox-direct-candidate.test.ts
+  s_c8ab66f8d909ca::t_a99ca6db3bce17 1-58
+src/shared/jdme-sandbox-client/jdme-sandbox-direct-candidate.ts
+  s_c8ab66f8d909ca::t_7af332eba08d63 1-74
+src/shared/jdme-sandbox-client/jdme-sandbox-relay-endpoint.ts
+  s_c8ab66f8d909ca::t_f43f7953909035 54,59,61-81
+src/shared/remote-runtime/host-catalog/runtime-access-endpoint.test.ts
+  s_c8ab66f8d909ca::t_50a459651765ee 1-45
+src/shared/remote-runtime/host-catalog/runtime-access-endpoint.ts
+  s_c8ab66f8d909ca::t_af28fa7ca550f2 3,5-12,20-23,33
+src/shared/remote-runtime/requests/remote-runtime-dial-log.ts
+  s_c8ab66f8d909ca::t_65933782e188e1 1-25
+src/shared/remote-runtime/requests/remote-runtime-dial-url.test.ts
+  s_c8ab66f8d909ca::t_3c1bb041cb03bd 1-55
+src/shared/remote-runtime/requests/remote-runtime-dial-url.ts
+  s_c8ab66f8d909ca::t_cd2b978ce80fa6 1-46
+src/shared/remote-runtime/requests/remote-runtime-direct-upgrade.ts
+  s_c8ab66f8d909ca::t_08846a650e5dd9 1-85
+src/shared/remote-runtime/requests/remote-runtime-path-connector.ts
+  s_c8ab66f8d909ca::t_4b9e787ab8735c 1-205
+src/shared/remote-runtime/requests/remote-runtime-request-connection-direct-upgrade.ts
+  s_c8ab66f8d909ca::t_3e6cbb0bb6ec24 1-99
+src/shared/remote-runtime/requests/remote-runtime-request-connection-frames.ts
+  s_c8ab66f8d909ca::t_113ecdabc34f02 1-53
+src/shared/remote-runtime/requests/remote-runtime-request-connection-open.ts
+  s_c8ab66f8d909ca::t_6735fdb20dc421 1-50
+src/shared/remote-runtime/requests/remote-runtime-request-connection.ts
+  s_c8ab66f8d909ca::t_230916a52633f9 20,27-30,45-46,67-69,194-199,205-208,212-238,241-249
+src/shared/remote-runtime/requests/remote-runtime-request-socket.ts
+  s_c8ab66f8d909ca::t_d72712f0ea5e23 2-3,215,220,230
+src/shared/remote-runtime/requests/remote-runtime-request-websocket.ts
+  s_c8ab66f8d909ca::t_39ed361b98d976 2,4-11,27,46-47,49,53-61,65,112,119-120,122-128,130-131,136,153,159-161
+src/shared/remote-runtime/requests/remote-runtime-subscription-dial.ts
+  s_c8ab66f8d909ca::t_9fa68da0161c3f 1-51
+src/shared/remote-runtime/requests/remote-runtime-subscription-transport.ts
+  s_c8ab66f8d909ca::t_632304d3f64009 3,14,204,206-209,211-217
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "abc8a757b5a85a4070b7ee579928b27e86f5125f",
+  "prompts": {},
+  "sessions": {
+    "s_c8ab66f8d909ca": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "bb459831-d7bd-43db-94e1-ce2b663f62cd",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

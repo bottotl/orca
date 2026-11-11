@@ -1,0 +1,23 @@
+docs/dots-independent-runtime-progress.md
+  s_30429c100cec99::t_cf3244bc773f58 626,649
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_30429c100cec99::t_538422c5d72cf1 43,188-189,191,197-202
+src/packages/dots-runtime/test/from-issue-bridge.test.ts
+  s_30429c100cec99::t_f0a4d91c25bb9d 13,34-37,87-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f77fc339e25764fc82bb4afd693c48e8e2dd9ca4",
+  "prompts": {},
+  "sessions": {
+    "s_30429c100cec99": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca2c-ec70-79a2-a682-bd488b2911e1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

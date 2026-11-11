@@ -1,0 +1,37 @@
+src/main/codex/structured/launch/codex-minimum-version.test.ts
+  s_d0d0b9975fccd9::t_fff833c2dc8df4 76
+src/main/codex/structured/launch/codex-structured-launch-args.test.ts
+  s_d0d0b9975fccd9::t_b0e3d62718198d 2-6,63-75
+src/main/codex/structured/launch/codex-structured-launch-args.ts
+  s_d0d0b9975fccd9::t_79e7efa47e0306 113-122,128-131
+src/main/codex/structured/launch/codex-structured-launch-resolution.test.ts
+  s_d0d0b9975fccd9::t_4bbbc1d93afb26 118,174,201,218,283
+src/renderer/src/app-shell/AppBackgroundServices.tsx
+  s_d0d0b9975fccd9::t_95fec76040bc22 28
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_d0d0b9975fccd9::t_426af3dfa01cfb 375
+src/renderer/src/components/multica/roles/cloud-digital-employee-browse.tsx
+  s_d0d0b9975fccd9::t_404d7b9cb177fb 42
+src/renderer/src/components/multica/roles/role-digital-employee-toolbar.tsx
+  s_d0d0b9975fccd9::t_a912170e70cde4 50,79-81
+src/renderer/src/components/multica/roles/role-host-manager.tsx
+  s_d0d0b9975fccd9::t_8bb53777392047 124
+src/renderer/src/components/multica/roles/role-list.test.tsx
+  s_d0d0b9975fccd9::t_151d0dc123da11 109-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f58b89d4159ea4cb6e54c5a135b75ca7d1bac06a",
+  "prompts": {},
+  "sessions": {
+    "s_d0d0b9975fccd9": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "cbf4df6d-b232-463c-9381-f1cf0e7056d3",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

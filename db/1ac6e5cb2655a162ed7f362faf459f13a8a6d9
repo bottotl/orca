@@ -1,0 +1,37 @@
+src/packages/agent-cli-sdk/test/command-handler.test.mjs
+  s_bc81ea575c0e64::t_c25a6d3f1a3a91 1-26
+pnpm-lock.yaml
+  s_c1ea3b6e8bf197::t_cbcead9005f2cf 766-768
+src/main/orcad/orcad-multica-repocache.ts
+  s_bc81ea575c0e64::t_f5d74f87fdfe94 9,29,33-34
+src/packages/agent-cli-sdk/package.json
+  s_bc81ea575c0e64::t_f7be32c117fcbf 28
+src/packages/agent-cli-sdk/scripts/build.mjs
+  s_bc81ea575c0e64::t_c3dd3f1b0859bc 19
+src/packages/agent-cli-sdk/src/daemon.ts
+  s_bc81ea575c0e64::t_24e3fe15ca6e9f 2-5,52-60,68-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "db1ac6e5cb2655a162ed7f362faf459f13a8a6d9",
+  "prompts": {},
+  "sessions": {
+    "s_bc81ea575c0e64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca69-c2dc-7c51-8ff0-a8d56b5dbe30",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_c1ea3b6e8bf197": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca77-5a7b-7073-b27b-7dd8468d58d9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

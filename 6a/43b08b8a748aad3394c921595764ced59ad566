@@ -1,0 +1,23 @@
+src/main/orcad/orcad-plugins.ts
+  s_5cc4f9aee4bf45::t_c71f10dcd9c2ea 42
+src/main/plugins/plugin-host-entry-path.ts
+  s_5cc4f9aee4bf45::t_c8c237d5edfa9d 1,5-8,11-12,14-15
+src/main/startup/main-process-plugins.ts
+  s_5cc4f9aee4bf45::t_310131d3e7e590 114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6a43b08b8a748aad3394c921595764ced59ad566",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  h_851b282587dcc2 24,26,47,56,60-72,81-86,111,114-115,197,206
+src/renderer/src/components/group-chat/use-group-conversation-list.ts
+  h_851b282587dcc2 1-86
+src/renderer/src/components/team/TeamPage.tsx
+  h_851b282587dcc2 42,100,110-116,137,227,275-278
+src/renderer/src/components/team/team-created-conversation.test.tsx
+  h_851b282587dcc2 1-247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5c0dce4cbd427a200e2849757dff85639c3c9f91",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

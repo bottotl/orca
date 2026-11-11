@@ -1,0 +1,29 @@
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-error-message.ts
+  s_88f6e49a5c0d34::t_7fc23894f76f47 53
+src/renderer/src/web/cloud-workbench-sandbox-api.ts
+  s_88f6e49a5c0d34::t_9630bf0c640ee3 6,56-63
+src/renderer/src/web/cloud-workbench-sandbox-enter.test.ts
+  s_88f6e49a5c0d34::t_1b7f599953ca71 1-146
+src/renderer/src/web/cloud-workbench-sandbox-enter.ts
+  s_88f6e49a5c0d34::t_bcc72c533cea31 1-130
+src/shared/jdme-sandbox-slots.ts
+  s_88f6e49a5c0d34::t_45058bb81605f6 281-282
+src/shared/remote-runtime/pairing/pairing.ts
+  s_88f6e49a5c0d34::t_a843fa87159aa2 11-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bf4e62d40caa8d0f77f389bed33137c1e36182d2",
+  "prompts": {},
+  "sessions": {
+    "s_88f6e49a5c0d34": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e36f9cb3-a611-4b94-8d15-f144079ec202",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

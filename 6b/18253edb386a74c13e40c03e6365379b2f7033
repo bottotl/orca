@@ -1,0 +1,64 @@
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  h_3e97fd1e211a54 1,40,50,57-67,254-264
+src/renderer/src/components/group-chat/GroupConversationDissolveControls.tsx
+  h_3e97fd1e211a54 11,64-66,71-72,81-85,88,101,106,108-116,191,195,204-224,227-228,232,265-281
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  h_3e97fd1e211a54 33,318-324,326-343
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  h_3e97fd1e211a54 74-75,92
+src/renderer/src/components/group-chat/GroupManagementActions.fixture.tsx
+  h_3e97fd1e211a54 1-107
+src/renderer/src/components/group-chat/GroupSquadDissolveAction.test.tsx
+  h_3e97fd1e211a54 1-67
+src/renderer/src/components/group-chat/GroupSquadDissolveAction.tsx
+  h_3e97fd1e211a54 1-61
+src/renderer/src/components/group-chat/GroupSquadRenameAction.test.tsx
+  h_3e97fd1e211a54 1-66
+src/renderer/src/components/group-chat/GroupSquadRenameAction.tsx
+  h_3e97fd1e211a54 1-75
+src/renderer/src/components/group-chat/GroupThreadCardActions.test.tsx
+  h_3e97fd1e211a54 1-83
+src/renderer/src/components/group-chat/GroupThreadCardActions.tsx
+  h_3e97fd1e211a54 1-149
+src/renderer/src/components/group-chat/GroupThreadNavigation.test.tsx
+  h_3e97fd1e211a54 16,18
+src/renderer/src/components/group-chat/GroupThreadNavigation.tsx
+  h_3e97fd1e211a54 1-4,18-20,23-24,31,37-41,79,131-154,156-177
+src/renderer/src/components/group-chat/GroupThreadRenameDialog.tsx
+  h_3e97fd1e211a54 1,10,17,37-39,52-54,58,63-65
+src/renderer/src/components/group-chat/group-conversation-side-panel.tsx
+  h_3e97fd1e211a54 13-14,21,45,56
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 24184,24186,24188-24190,24193-24195,24403,24407,24410-24411
+src/renderer/src/runtime/group-conversation-client.ts
+  h_3e97fd1e211a54 3,20,25,76-86,272,277-279,299-305
+src/renderer/src/runtime/group-conversation-dissolve-client.test.ts
+  h_3e97fd1e211a54 1-46
+src/renderer/src/runtime/group-conversation-dissolve-client.ts
+  h_3e97fd1e211a54 1-36
+src/shared/group-chat/group-conversation-request.test.ts
+  h_3e97fd1e211a54 1,267-290
+src/shared/group-chat/group-conversation-request.ts
+  h_3e97fd1e211a54 20,41-47
+src/shared/group-chat/group-conversation-thread.ts
+  h_3e97fd1e211a54 31-36
+src/shared/group-chat/group-conversation.ts
+  h_3e97fd1e211a54 300
+src/shared/group-chat/group-deletion-command.ts
+  h_3e97fd1e211a54 1-37
+src/shared/group-chat/group-thread-command.ts
+  h_3e97fd1e211a54 17-27
+src/shared/group-chat/group-thread-rename.ts
+  h_3e97fd1e211a54 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6b18253edb386a74c13e40c03e6365379b2f7033",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

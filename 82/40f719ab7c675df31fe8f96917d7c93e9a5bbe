@@ -1,0 +1,35 @@
+src/cli/handlers/core.ts
+  s_d438d88ed3f79d::t_6d96e3a4c3de38 17
+src/cli/index.ts
+  s_d438d88ed3f79d::t_c27744320d77e7 102-106,250-265
+src/main/plugins/plugin-assistant-profile-binding.test.ts
+  s_d438d88ed3f79d::t_6defb4f2d97a1e 76,80-84
+src/main/plugins/plugin-assistant-profile-binding.ts
+  s_d438d88ed3f79d::t_3da36bf345224f 78-80,92-98
+src/main/tray/system-tray.test.ts
+  s_d438d88ed3f79d::t_922d7e26efa1d8 67,83,94,210,292,300,304-306,311-314,415,421,426-429,436,446-447,470,476,480-481,490,498-499,508,516,525,532,535,546-547,552,652-653
+src/main/tray/system-tray.ts
+  s_d438d88ed3f79d::t_6fe9e7e8878bb8 1,8,43-44,63,66-74,125
+src/shared/remote-runtime/control/remote-runtime-shared-control-open.ts
+  s_d438d88ed3f79d::t_5b4b6d19b98e6a 88,126
+src/shared/remote-runtime/requests/remote-runtime-request-connection-direct-upgrade.ts
+  s_d438d88ed3f79d::t_b478ae9ede87cf 4,16-20
+src/shared/remote-runtime/requests/remote-runtime-request-websocket.ts
+  s_d438d88ed3f79d::t_e295467c288a1d 53,58,60,128,163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8240f719ab7c675df31fe8f96917d7c93e9a5bbe",
+  "prompts": {},
+  "sessions": {
+    "s_d438d88ed3f79d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "4fe06733-b29b-488e-8223-a101cf622e82",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

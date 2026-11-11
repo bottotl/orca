@@ -1,0 +1,27 @@
+src/main/plugins/plugin-assistant-profile-binding.test.ts
+  s_d438d88ed3f79d::t_264f80f23ad6ef 1-84
+src/main/plugins/plugin-assistant-profile-binding.ts
+  s_d438d88ed3f79d::t_7ecc03496231a5 1-102
+src/main/runtime/agent-session/agent-session-launch-directory.test.ts
+  s_d438d88ed3f79d::t_026adc30ff82d3 9-12,142-173
+src/main/runtime/agent-session/agent-session-launch-directory.ts
+  s_d438d88ed3f79d::t_55205cdfa2f201 1-2,9,25-26,41-65,74-90,93
+src/main/runtime/plugin-assistant-native.ts
+  s_d438d88ed3f79d::t_e8e12579589b58 18,81-83,85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d76063cb1e259ebe967ea97494b28051243587db",
+  "prompts": {},
+  "sessions": {
+    "s_d438d88ed3f79d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "4fe06733-b29b-488e-8223-a101cf622e82",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

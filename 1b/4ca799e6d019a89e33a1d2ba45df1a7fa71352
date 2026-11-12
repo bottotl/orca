@@ -1,0 +1,43 @@
+src/main/runtime/from-issue/run-from-issue-on-host.ts
+  s_2cf2aa8f4dc998::t_d147816095bf38 142
+  s_2cf2aa8f4dc998::t_c5526006965abd 1-4,136-140,198-203
+src/packages/dots-runtime/src/from-issue-submission.ts
+  s_2cf2aa8f4dc998::t_c5526006965abd 1,52-54
+src/shared/from-issue/from-issue-confirmation-grant.ts
+  s_2cf2aa8f4dc998::t_c5526006965abd 1-38,40-50,52-72,74-106
+  s_2cf2aa8f4dc998::t_d4df3ed4a7bf79 39,51,73
+src/shared/from-issue/from-issue-run-contract.ts
+  s_2cf2aa8f4dc998::t_c5526006965abd 29-33
+  s_2cf2aa8f4dc998::t_d147816095bf38 25-28
+src/cli/handlers/from-issue.ts
+  s_2cf2aa8f4dc998::t_c5526006965abd 1-4,146-150,185-189
+src/packages/dots-runtime/src/from-issue-paired-cli.ts
+  s_2cf2aa8f4dc998::t_c5526006965abd 2-4,7-8,112-122,150-158
+  s_2cf2aa8f4dc998::t_d147816095bf38 107
+  s_2cf2aa8f4dc998::t_0f0a731b257c1e 5-6,15,75-82,98-99
+src/shared/from-issue/from-issue-confirmation-grant.test.ts
+  s_2cf2aa8f4dc998::t_d147816095bf38 6-27
+  s_2cf2aa8f4dc998::t_f55273ae54bd43 1-5,28-110
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_2cf2aa8f4dc998::t_c5526006965abd 1-5,196-206,295-300
+src/main/native-chat/agent-session-wire/operations/structured-agent-session-host-mutations.ts
+  s_2cf2aa8f4dc998::t_6e6b04f9b4b4b2 1-2,140-149
+src/packages/dots-runtime/test/from-issue-bridge.test.ts
+  s_2cf2aa8f4dc998::t_f14b4045ad5455 1,144,153-158,172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1b4ca799e6d019a89e33a1d2ba45df1a7fa71352",
+  "prompts": {},
+  "sessions": {
+    "s_2cf2aa8f4dc998": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf0e-a5fe-78c2-9c64-c877debad251",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

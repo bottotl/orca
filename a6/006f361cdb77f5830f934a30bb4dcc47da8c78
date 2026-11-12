@@ -1,0 +1,24 @@
+src/main/runtime/terminal/artifacts/local-artifact-read.test.ts
+  s_5cc4f9aee4bf45::t_3910e173843995 28
+  s_5cc4f9aee4bf45::t_cad33f843e5bfd 27
+src/main/runtime/terminal/artifacts/file-grants.test.ts
+  s_5cc4f9aee4bf45::t_ea69e4a5f5d4ed 14
+src/main/runtime/terminal/artifacts/terminal-artifacts.ts
+  s_5cc4f9aee4bf45::t_b3217de215ab04 82-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a6006f361cdb77f5830f934a30bb4dcc47da8c78",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

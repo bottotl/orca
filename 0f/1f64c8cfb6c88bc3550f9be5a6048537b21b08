@@ -1,0 +1,28 @@
+main-gate-evidence/REPORT.md
+  s_321c364e2a7b88::t_b31b9ec0c8901c 1-2
+  s_bc81ea575c0e64::t_1b46bbe4d197ef 3-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0f1f64c8cfb6c88bc3550f9be5a6048537b21b08",
+  "prompts": {},
+  "sessions": {
+    "s_321c364e2a7b88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca5e-8adf-7e31-bcf7-d3d506e95fa1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bc81ea575c0e64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca69-c2dc-7c51-8ff0-a8d56b5dbe30",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

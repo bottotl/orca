@@ -1,0 +1,43 @@
+src/main/cli/xingyun-cli-sso-shim.ts
+  s_5cc4f9aee4bf45::t_1ea0f87396dc89 1,27,30-32
+src/main/codex/structured/launch/codex-structured-child-environment.test.ts
+  s_5cc4f9aee4bf45::t_4e6526af349626 49-57,83,92,94,104,122,207
+src/main/orcad/orcad-cli-launcher.integration.test.ts
+  s_5cc4f9aee4bf45::t_73f860fe1324f0 102
+src/main/pi/rpc-launch.test.ts
+  s_5cc4f9aee4bf45::t_02662cf1097d20 85,103,108
+src/main/runtime/agent-session/environment/structured-session-child-env.test-support.ts
+  s_5cc4f9aee4bf45::t_ef464d124e003d 6,9-17
+src/main/runtime/agent-session/environment/structured-session-child-env.ts
+  s_5cc4f9aee4bf45::t_99ef09c750f368 45,51,56,74,77,85,95,113
+src/main/runtime/agent-session/environment/structured-session-cli-login-shell.live-shell.test.ts
+  s_5cc4f9aee4bf45::t_9d096a17d3631d 15-16
+src/main/runtime/agent-session/environment/structured-session-cli-login-shell.test.ts
+  s_5cc4f9aee4bf45::t_ba5eded3b12d1b 12-13
+src/main/runtime/agent-session/environment/structured-session-login-shell-test-harness.ts
+  s_5cc4f9aee4bf45::t_7613b86d7ed7b2 23,39
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  s_5cc4f9aee4bf45::t_85e3cbb7730244 306,313
+src/main/runtime/multica/issue-agent-reply-authorization.test.ts
+  s_5cc4f9aee4bf45::t_f794cb68707815 348,350
+src/main/runtime/orchestration/terminal-authority/structured-sessions/structured-worker-cleared-session.test.ts
+  s_5cc4f9aee4bf45::t_972bebba88a6d5 439,441
+src/main/runtime/orchestration/terminal-authority/structured-sessions/structured-worker-identity.test.ts
+  s_5cc4f9aee4bf45::t_532d3474ca3e33 125,138,140-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "42f703cb20d8594ab7a13ac81902be6a188e73ec",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+src/renderer/src/components/NewWorkspaceComposerModal.retention.test.tsx
+  s_8d72c15822336d::t_ad7c3e13db8235 244
+src/renderer/src/components/automations/AutomationListLocalRowMenus.tsx
+  s_8d72c15822336d::t_e104a4b5ba94d0 37
+src/renderer/src/components/automations/automation-orca-save-inputs.ts
+  s_8d72c15822336d::t_1742aaf4779e70 14,24
+src/renderer/src/components/automations/automations-page-child-props.test-fixture.ts
+  s_8d72c15822336d::t_4b61390eee86a1 39
+src/renderer/src/components/right-sidebar/assistant-remote-workspace.ts
+  s_8d72c15822336d::t_cb71a5b04b08fc 21
+src/renderer/src/components/right-sidebar/plugin-panel-assistant-task-open.test.ts
+  s_8d72c15822336d::t_96c920b90e0d88 32
+src/renderer/src/components/terminal-pane/pty-transport/remote-runtime/remote-runtime-pty-transport-create-outcome-recovery.test.ts
+  s_8d72c15822336d::t_35933e535d3e02 103
+src/renderer/src/runtime/hosted-terminals/creation/agent-launch/web-runtime-agent-launch-options.test-fixture.ts
+  s_8d72c15822336d::t_eeaadbb944a234 142
+src/renderer/src/store/slices/worktrees/create/worktrees-remote-runtime-create.test.ts
+  s_8d72c15822336d::t_19cee6f062f4c3 47
+src/shared/group-chat/squad-shared-containers.ts
+  s_8d72c15822336d::t_0795ffd6bfe409 81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e28a1bbb376bc85821bf37c5974e7e6dddcb177d",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

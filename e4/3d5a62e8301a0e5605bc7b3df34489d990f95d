@@ -1,0 +1,165 @@
+src/wsl-guest/xingyun-handler.ts
+  s_bb136521f9bac0::t_93706ce7f8d99c 1,10
+src/shared/xingyun/joytest-o2-sso.ts
+  s_bb136521f9bac0::t_604fcaab411433 1,5-8
+  s_bb136521f9bac0::t_4b1f067d1bb442 9
+src/cli/bundled-skill-guides.ts
+  s_bb136521f9bac0::t_5619a136d490f5 1571-1572,1576-1580,2631,2681-2682,2723
+src/cli/handlers/from-issue.ts
+  s_bb136521f9bac0::t_2b7370ce49dc4a 80,87
+src/cli/task-source-read.ts
+  s_bb136521f9bac0::t_8e015059d97682 33-38
+  s_bb136521f9bac0::t_93706ce7f8d99c 3,22
+  s_bb136521f9bac0::t_093790b08fd0bf 39-40
+src/main/xingyun/joytest-create.ts
+  s_bb136521f9bac0::t_604fcaab411433 9,47
+  s_bb136521f9bac0::t_158767eda470cd 32-33,44
+src/renderer/src/components/status-bar/O2AuthStatusSegment.test.tsx
+  s_bb136521f9bac0::t_1e5f82c774e8f6 75-76
+src/main/runtime/rpc/methods/xingyun.ts
+  s_bb136521f9bac0::t_93706ce7f8d99c 7,29
+src/cli/handlers/from-issue-read.ts
+  s_bb136521f9bac0::t_2b7370ce49dc4a 24,30,76,190-198,227-228,234-237,240-259
+  s_bb136521f9bac0::t_8e015059d97682 25-29,81
+  s_bb136521f9bac0::t_69cfc72853e2b0 23
+src/cli/handlers/core.ts
+  s_bb136521f9bac0::t_158767eda470cd 100
+src/shared/xingyun-contract.ts
+  s_bb136521f9bac0::t_8e015059d97682 8
+  s_bb136521f9bac0::t_1c69b9cb2c590f 17,77-89,104-112
+  s_bb136521f9bac0::t_93706ce7f8d99c 10-15,40-48
+skill-guides/dots-from-issue.md
+  s_bb136521f9bac0::t_5619a136d490f5 17-18
+src/renderer/src/i18n/locales/en.json
+  s_8d72c15822336d::t_4d0a3ce4815848 28497,28651-28652,28658
+  s_8d72c15822336d::t_bfa962638fa925 22722,28659
+src/renderer/src/components/status-bar/LocalXingyunBusinessStatus.tsx
+  s_bb136521f9bac0::t_1e5f82c774e8f6 1-49
+src/renderer/src/components/settings/XingyunO2SignIn.tsx
+  s_bb136521f9bac0::t_7e2b3033f0ca02 1-7,9,23-63,67,71
+  s_bb136521f9bac0::t_0416e938902cf5 8,10-22,64-66,68-69,72-76
+  s_8d72c15822336d::t_a72021de68edf5 70
+src/shared/xingyun/xingyun-cli-service.ts
+  s_bb136521f9bac0::t_604fcaab411433 55-56,60-61,87,93
+  s_bb136521f9bac0::t_1c69b9cb2c590f 1,7-14,128-129
+  s_bb136521f9bac0::t_10c75033762de3 130
+src/renderer/src/components/settings/JoytestCliSetup.tsx
+  s_bb136521f9bac0::t_0416e938902cf5 12,30-32,39,60
+  s_8d72c15822336d::t_e890a258ccf71a 79
+src/cli/handlers/from-issue-read.test.ts
+  s_bb136521f9bac0::t_1b2f0532d22f1c 31,37-38,41,47-48,50-51,127,133,147-151,186-208,245,263-269,275,330,338
+  s_bb136521f9bac0::t_5619a136d490f5 9,13-17,20-29,39-40,42-46,59-69,80-91,106-109,113-114,117,163-166,170,172-174,179,221,228,233-236,252,254-256,286-329,331-337,339-354
+  s_8d72c15822336d::t_9a15e17739e856 30,146
+src/main/xingyun/ssh-xingyun-cli.ts
+  s_bb136521f9bac0::t_93706ce7f8d99c 4,12
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_8d72c15822336d::t_d4b1a973f58464 16
+src/shared/xingyun/xingyun-o2-cli-invoke.test.ts
+  s_bb136521f9bac0::t_8e015059d97682 13,15,22
+  s_bb136521f9bac0::t_158767eda470cd 28
+src/shared/bundled-skill-install-projections.ts
+  s_bb136521f9bac0::t_5619a136d490f5 15
+src/cli/specs/from-issue.ts
+  s_bb136521f9bac0::t_5619a136d490f5 35
+skill-guides/dots-from-issue/references/operations.md
+  s_bb136521f9bac0::t_5619a136d490f5 19
+src/renderer/src/components/xingyun/XingyunTaskContent.tsx
+  s_bb136521f9bac0::t_0416e938902cf5 330
+  s_bb136521f9bac0::t_5de9c473566f51 326
+src/main/runtime/from-issue/run-from-issue-on-host.ts
+  s_bb136521f9bac0::t_2b7370ce49dc4a 74,81
+docs/readme/jd-coding.md
+  s_bb136521f9bac0::t_1b2f0532d22f1c 29
+src/cli/handlers/domain-org-read.ts
+  s_bb136521f9bac0::t_43057a3c6c6afe 13,17-21
+src/cli/handlers/domain-org.ts
+  s_bb136521f9bac0::t_8e015059d97682 13,18,91-94
+src/shared/xingyun/xingyun-cli-output.ts
+  s_bb136521f9bac0::t_1c69b9cb2c590f 33-57
+src/shared/xingyun/xingyun-source-guidance.ts
+  s_bb136521f9bac0::t_7875f046305581 1-2
+src/main/runtime/dots-source-collection/xingyun-item-source.ts
+  s_bb136521f9bac0::t_7875f046305581 1,36
+src/packages/dots-runtime/src/xingyun-collection/collect.ts
+  s_bb136521f9bac0::t_7875f046305581 1,33
+src/shared/xingyun/joytest-defect-source.ts
+  s_bb136521f9bac0::t_1c69b9cb2c590f 14,157-158,193-194
+  s_bb136521f9bac0::t_604fcaab411433 15-16,61,69-70
+skill-guides/dots-domain-org.md
+  s_bb136521f9bac0::t_5619a136d490f5 22
+src/shared/xingyun/external-xingyun-host.ts
+  s_bb136521f9bac0::t_158767eda470cd 40
+src/shared/xingyun/xingyun-o2-cli-invoke.ts
+  s_bb136521f9bac0::t_2b7370ce49dc4a 30,35,37-39
+  s_bb136521f9bac0::t_158767eda470cd 5,34,36,47,53
+src/shared/from-issue/from-issue-turn-directive.ts
+  s_bb136521f9bac0::t_7875f046305581 35,41
+skills/dots-domain-org/SKILL.md
+  s_bb136521f9bac0::t_5619a136d490f5 22
+src/renderer/src/components/settings/ExternalCliSetup.tsx
+  s_bb136521f9bac0::t_1e5f82c774e8f6 43-44
+  s_bb136521f9bac0::t_0416e938902cf5 13,64-66,69,118,122,140-141,143
+src/renderer/src/components/status-bar/O2AuthStatusSegment.tsx
+  s_bb136521f9bac0::t_1e5f82c774e8f6 10-11,43-47,100,112-114,119,143,150,152
+skill-guides/baymax-cli/references/integrations.md
+  s_bb136521f9bac0::t_5619a136d490f5 269-270,274-278
+src/main/runtime/runtime-rpc-mobile-xingyun.test.ts
+  s_bb136521f9bac0::t_604fcaab411433 74-75
+  s_bb136521f9bac0::t_2a32933f99c590 80-82,132-143
+src/renderer/src/i18n/locales/zh.json
+  s_8d72c15822336d::t_4d0a3ce4815848 23356,23509-23510,23516-23517
+src/main/runtime/rpc/methods/o2.ts
+  s_bb136521f9bac0::t_7e2b3033f0ca02 7-8,23-36
+  s_bb136521f9bac0::t_6259bef16aeab3 37
+src/main/xingyun/xingyun-read-cache.ts
+  s_bb136521f9bac0::t_1c69b9cb2c590f 25
+src/shared/from-issue/work-item.ts
+  s_bb136521f9bac0::t_1c69b9cb2c590f 140,167-182
+  s_bb136521f9bac0::t_91b7588d81053b 132,188
+config/flaky-test-pattern-baseline.txt
+  s_8d72c15822336d::t_a65fe7ece79998 8-9,11-12,44,66,75,128,139,147,155,161,169-170,181,185,200,220,237,243,250,254,264,278,290,300,375,410,418,448,461,474,476,478,482,501,524,531-532,534,537-539,547-548,550,552,554,557,560,562,568,571,575,578,581-585,593-595,601,605,615,617,631,656,659-660,665-666,677,690,692,708,724-727,740,748,750,756,764,776,783,794-795,893,935,1000
+resources/skills/current-manifest.json
+  s_8d72c15822336d::t_c85f567f33b77e 39,43,46-48
+resources/skills/released-digests.json
+  s_8d72c15822336d::t_d5f67286a97e3b 45
+src/cli/specs/domain-org.ts
+  s_bb136521f9bac0::t_727dca6204106e 10
+src/main/native-chat/agent-session-wire/structured-agent-session-queued-drain-deps.ts
+  s_8d72c15822336d::t_7067e5d0674f9c 1-4
+src/main/runtime/multica/issue-managed-ssh-codex-acceptance.ts
+  s_8d72c15822336d::t_526059f1ce65c4 16-19
+src/main/xingyun/joytest-create.test.ts
+  s_8d72c15822336d::t_47d8dab2425044 6,12-15
+src/renderer/src/components/settings/JoytestCliSetup.test.tsx
+  s_bb136521f9bac0::t_a5b10e7c232dde 41
+src/renderer/src/components/xingyun/XingyunTaskContent.test.tsx
+  s_bb136521f9bac0::t_7e14b38feb653c 279
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_bb136521f9bac0::t_d43430f01ddf08 1877
+src/shared/xingyun/xingyun-cli-service.test.ts
+  s_bb136521f9bac0::t_7502df0a979f0c 55,76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e43d5a62e8301a0e5605bc7b3df34489d990f95d",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bb136521f9bac0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce83-c0bb-7b81-a9c8-8110d8bbd0f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

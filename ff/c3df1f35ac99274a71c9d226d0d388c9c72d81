@@ -1,0 +1,40 @@
+src/main/git/create-branch.ts
+  h_851b282587dcc2 28
+src/renderer/src/components/browser-pane/remote-host-control/remote-host-browser-control-notice.ts
+  h_851b282587dcc2 24,53
+src/renderer/src/components/editor/git-graph/git-graph-commit-action-copy.ts
+  h_851b282587dcc2 16,20
+src/renderer/src/components/editor/git-graph/git-graph-filter.tsx
+  h_851b282587dcc2 218
+src/renderer/src/components/macos-update-requirement/MacosUpdateRequirementDialog.tsx
+  h_851b282587dcc2 65,72,85,113
+src/renderer/src/components/maintenance/update-card/UpdateCardStateContent.tsx
+  h_851b282587dcc2 72
+src/renderer/src/components/native-chat/messages/actions/native-chat-rewind-copy.ts
+  h_851b282587dcc2 66
+src/renderer/src/components/right-sidebar/ai-vault/search/AiVaultPanelSearch.tsx
+  h_851b282587dcc2 104
+src/renderer/src/lib/git-graph-tab.ts
+  h_851b282587dcc2 117
+src/renderer/src/runtime/source-control/git/git-commit-actions-capability.ts
+  h_851b282587dcc2 33
+src/renderer/src/ssh/ssh-host-setup-remedy-copy.ts
+  h_851b282587dcc2 14,19,24,29
+src/renderer/src/web/CloudGroupChatShell.tsx
+  h_851b282587dcc2 80
+src/renderer/src/web/web-runtime-client-error.ts
+  h_851b282587dcc2 72
+src/shared/dots-configuration-target-view.ts
+  h_851b282587dcc2 74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ffc3df1f35ac99274a71c9d226d0d388c9c72d81",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+src/main/runtime/rpc/server/runtime-rpc-state.ts
+  s_1506f69eb88553::t_bdfe9157b31236 47-48,138-146
+  s_1506f69eb88553::t_ebcb997e12b930 147
+src/main/runtime/rpc/server/runtime-rpc-lifecycle.ts
+  s_1506f69eb88553::t_ccc14d8353d6df 291-296,298-299,301-303,305-307,309-314
+  s_1506f69eb88553::t_ba46712b3d7cce 289,297,300,304,308
+src/main/runtime/rpc/server/runtime-rpc-mobile-pairing.ts
+  s_1506f69eb88553::t_ba46712b3d7cce 62,86,94,97,100,103,106,109
+  s_1506f69eb88553::t_d8ed676190f192 87-93,95-96,98-99,101-102,104-105,107-108,110-113
+src/main/runtime/rpc/server/runtime-rpc-mobile-socket-wiring-construct.ts
+  s_1506f69eb88553::t_ccc14d8353d6df 1,26,28,31
+src/main/runtime/rpc/server/runtime-rpc-pairing-offer-build.ts
+  s_1506f69eb88553::t_bdfe9157b31236 1,23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8051eee302087ca6540864570a20682a63e43ba9",
+  "prompts": {},
+  "sessions": {
+    "s_1506f69eb88553": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cacb-c10c-7f30-9109-7d5a2ff75d98",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

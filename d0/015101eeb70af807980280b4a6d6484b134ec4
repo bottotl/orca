@@ -1,0 +1,79 @@
+src/main/dots-memory/memory-capabilities.ts
+  s_a08a49d5cd10d0::t_79765d8d306297 2,72
+src/main/dots-memory/memory-forget-rpc.test.ts
+  s_a08a49d5cd10d0::t_0968657e3621a1 21,138-139,142,169,182,195,221,237
+  s_a08a49d5cd10d0::t_6ecb763db71a77 223-234,236,238
+  s_a08a49d5cd10d0::t_f55eca8a191670 1-18,20,22-24,28-34,38-43,47-65,70-79,87,91,96-101,104-106,111-117,121-127,131-137,140-141,153-161,166-168,178-181,196-200,208-211,215-220,222,239-245,251-256
+  s_a08a49d5cd10d0::t_3e4c5e9d02fcd2 19,95
+  s_a08a49d5cd10d0::t_87d516cb32004c 143-152,185-194
+  s_a08a49d5cd10d0::t_af10263707819b 35-37,88,90,205,207
+  s_a08a49d5cd10d0::t_da021e82ee97d5 25-27,44-46,66-69,80-86,89,92-94,102-103,107-110,118-120,128-130,162-165,170-177,183-184,201-204,206,212-214,235,246-250
+src/main/runtime/rpc/methods/assistant-memory.ts
+  s_a08a49d5cd10d0::t_79765d8d306297 2-6,33-36,48-52,79-83,92,102
+  s_a08a49d5cd10d0::t_e53cbfc0c25025 84-91,93-101
+src/cli/assistant-memory-handler-group.ts
+  s_a08a49d5cd10d0::t_79765d8d306297 4
+src/main/dots-memory/openclaw/cli-forget-output.ts
+  s_a08a49d5cd10d0::t_f53a5b626e0016 1-13,27,29-30,32-34,37-38,40-41,43-45,48-49,51-52,54,56
+  s_a08a49d5cd10d0::t_244ea3e582fa9b 14-17,19-26,28,31,35-36,39,42,46-47,50,53,55
+  s_a08a49d5cd10d0::t_9841d4a82a13bf 18
+src/main/dots-memory/memory-forget-invocation.ts
+  s_a08a49d5cd10d0::t_7acb5ec9ad7f32 1-26,40,53-58,60-68,72-102,106-110,119-134
+  s_a08a49d5cd10d0::t_244ea3e582fa9b 27-39,41-52,59,70-71,103-105,111-118
+  s_a08a49d5cd10d0::t_093f64d3a41b3f 69
+src/shared/orchestration-rpc-contract.ts
+  s_a08a49d5cd10d0::t_79765d8d306297 88-89
+src/main/dots-memory/memory-file-admission.ts
+  s_a08a49d5cd10d0::t_065789839da9a3 10-11,48-59
+src/cli/handlers/assistant-memory-forget.test.ts
+  s_a08a49d5cd10d0::t_244ea3e582fa9b 45-63,84-86,109
+  s_a08a49d5cd10d0::t_c1bbad1d82a80b 1-44,64-83,87-108,110
+src/cli/handlers/assistant-memory-forget.ts
+  s_a08a49d5cd10d0::t_244ea3e582fa9b 32
+  s_a08a49d5cd10d0::t_62317535b28850 1-31,33-34
+docs/audits/dots-memory-public-forget-review-2026-10-21.md
+  s_a08a49d5cd10d0::t_1c80e6db00a0b4 1-27
+src/cli/specs/assistant-memory.ts
+  s_a08a49d5cd10d0::t_79765d8d306297 4-8,16-24
+  s_a08a49d5cd10d0::t_e53cbfc0c25025 9-15
+  s_a08a49d5cd10d0::t_1b383cb7712f65 3
+src/shared/agent-session-caller-method.ts
+  s_a08a49d5cd10d0::t_79765d8d306297 15
+src/cli/handlers/assistant-memory.ts
+  s_a08a49d5cd10d0::t_79765d8d306297 6,104
+src/shared/openclaw/memory-forget-contract.ts
+  s_a08a49d5cd10d0::t_305fe391a5f3e1 1-21
+  s_a08a49d5cd10d0::t_244ea3e582fa9b 22
+src/cli/command-scoped-flag-help.ts
+  s_a08a49d5cd10d0::t_79765d8d306297 7-14
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_a08a49d5cd10d0::t_77ead1abd4e9b5 98,838
+docs/dots-openclaw-memory-implementation.md
+  s_872ff15cd4f87b::t_e9c8b2a1606b29 648-654
+src/main/dots-memory/openclaw/UPSTREAM.json
+  s_872ff15cd4f87b::t_dfd6f683570f27 1499,1834-1840
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d0015101eeb70af807980280b4a6d6484b134ec4",
+  "prompts": {},
+  "sessions": {
+    "s_872ff15cd4f87b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15955-cc2f-7a20-a3ab-8ba4374963d6",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

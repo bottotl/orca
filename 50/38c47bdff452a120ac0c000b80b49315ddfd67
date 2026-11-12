@@ -1,0 +1,71 @@
+src/cli/handlers/session.ts
+  s_54a59336f6a146::t_7b09dd04ae6eb3 5,25-29
+  s_54a59336f6a146::t_03a8b496c8f5b9 6-8
+  s_54a59336f6a146::t_1e488e60098654 1,58-74
+src/shared/group-chat/squad-leader-decision.ts
+  s_54a59336f6a146::t_af37cf34234c73 1-53,75,78-124
+  s_272eb548205c95::t_f3e7b295aeb72b 54-74,76-77
+src/shared/group-chat/group-conversation.ts
+  s_272eb548205c95::t_b568f18b0047dd 286,288
+  s_272eb548205c95::t_eb9add1dc57cd5 7
+  s_272eb548205c95::t_8b1019db4793a6 289-290
+  s_272eb548205c95::t_3dbabfb3b829c6 8
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_54a59336f6a146::t_753ec332ec75b1 57-61,644,1021,1589,2086
+resources/licenses/multica/squad-leader-ledger-source-manifest.json
+  s_54a59336f6a146::t_90a9f31313cf49 1-52
+src/cli/core-handler-groups.ts
+  s_54a59336f6a146::t_809004c23d77a9 11
+src/cli/specs/session.ts
+  s_54a59336f6a146::t_813735b7813956 127-142
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_54a59336f6a146::t_9b07edd6cf714c 23-24,114-118,201-205,247,257-288
+src/main/runtime/group-chat/group-conversation-squad-activity.ts
+  s_54a59336f6a146::t_9752c088ac3333 1-47
+src/main/runtime/rpc/methods/group-chat.ts
+  s_54a59336f6a146::t_35b3bae08a570d 9-10,21,72-77
+src/main/runtime/rpc/session-host-identity-method.ts
+  s_54a59336f6a146::t_73d374db680fbc 12
+src/renderer/src/components/group-chat/GroupConversationLeaderDecisions.tsx
+  s_54a59336f6a146::t_10d5d409c76253 1-79
+src/renderer/src/components/group-chat/GroupConversationSquadTasks.tsx
+  s_54a59336f6a146::t_f9ef752485b86e 18,356-357
+src/shared/agent-session-caller-method.ts
+  s_54a59336f6a146::t_ce11e6b2935989 11
+src/shared/group-chat/group-conversation-request.ts
+  s_54a59336f6a146::t_ab95db88e000c2 21,37-39
+src/shared/group-chat/squad-leader-decision.test.ts
+  s_54a59336f6a146::t_7fa2d2c5edac72 1-33
+src/shared/group-chat/squad-leader-wake.test.ts
+  s_54a59336f6a146::t_e31c3eba47b36b 1-61
+src/shared/group-chat/squad-leader-wake.ts
+  s_54a59336f6a146::t_e29b22e41e5962 1-54
+src/shared/multica/issue-activity-label.ts
+  s_54a59336f6a146::t_8ae89e5ad89f38 67-80
+src/shared/rpc-contract/group-chat-params.ts
+  s_54a59336f6a146::t_d7c347bd93f1d5 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5038c47bdff452a120ac0c000b80b49315ddfd67",
+  "prompts": {},
+  "sessions": {
+    "s_272eb548205c95": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "163ddb30-78da-4d6c-b00d-447c2f5e5f5e",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_54a59336f6a146": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "c3cb0397-0aea-462e-b57b-d443e302e9e5",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

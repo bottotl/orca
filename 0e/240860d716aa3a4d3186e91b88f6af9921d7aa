@@ -1,0 +1,58 @@
+src/renderer/src/components/multica/roles/role-nav.tsx
+  s_e27a3f2407cc0b::t_ce1b5a260b1481 2,19-23,31
+src/renderer/src/components/group-chat/GroupChatLayout.fixture.tsx
+  s_e27a3f2407cc0b::t_5747307874f3d1 72-73
+src/renderer/src/components/group-chat-demo/GroupChatDemoNavigation.tsx
+  s_e27a3f2407cc0b::t_eaa52d858aac27 64-65
+src/renderer/src/components/group-chat/group-conversation-nav-helpers.ts
+  s_e27a3f2407cc0b::t_61d948b0d4684e 1-39
+src/renderer/src/components/team/team-navigation-store.test.ts
+  s_e27a3f2407cc0b::t_eff55edbe14dd7 3-7,18-62,98-99,102,106-107,117,121-147
+src/renderer/src/components/group-chat-demo/GroupChatDemoDialog.tsx
+  s_e27a3f2407cc0b::t_a9dd3d3ceef9d3 22-23
+src/renderer/src/components/team/TeamPage.tsx
+  s_e27a3f2407cc0b::t_78e8a63807f4ef 23-24,28,34,37,108,110,115,119-120,128-131,143-144,148,162,173
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  s_e27a3f2407cc0b::t_55ede59a8fd1f5 15,24,32
+  s_e27a3f2407cc0b::t_e501eecf6d5256 101,105-108
+src/renderer/src/components/group-chat/group-conversation-nav-helpers.test.ts
+  s_e27a3f2407cc0b::t_5068b0c8e2417d 1-45
+src/renderer/src/components/multica/roles/role-nav.test.tsx
+  s_e27a3f2407cc0b::t_b3dedb162f04f4 16,22,27,30,33,51,57
+docs/group-chat.md
+  s_e27a3f2407cc0b::t_e6c97ddfdc4cdb 93
+  s_e27a3f2407cc0b::t_a1b11e4a88c734 5-6,9-11
+src/renderer/src/components/team/team-navigation-store.ts
+  s_e27a3f2407cc0b::t_6d5e91e0db35b7 12-30,33-34,43-56,68,71,83-84,91,96,107-110,117,119-120,126-127
+src/renderer/src/components/team/use-team-conversation-route.ts
+  s_e27a3f2407cc0b::t_440cf17443ccd6 57
+src/renderer/src/components/team/use-team-conversation-route.test.ts
+  s_e27a3f2407cc0b::t_0b649c07b61679 81,85,90-91,97-101
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_e27a3f2407cc0b::t_a96e10331b6ad8 66-67
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_e27a3f2407cc0b::t_5eb25cd7f30316 1,9-15,17-21,25-26,33-34,38,47-51,91-107,110-125,128-129,134-156,158-170,172-174,176
+  s_e27a3f2407cc0b::t_e00520e85a0eca 175,177
+src/renderer/src/i18n/locales/en.json
+  s_e27a3f2407cc0b::t_be74d3e457ac44 28518-28519,28817-28818,28886-28898,28968-28970
+src/renderer/src/i18n/locales/zh.json
+  s_e27a3f2407cc0b::t_051b4368221d72 23630-23631,23909,23978-23990,24012-24014
+src/shared/plugins/languages/protected-copy-keys.json
+  s_e27a3f2407cc0b::t_b0e616fd08ea6d 1236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0e240860d716aa3a4d3186e91b88f6af9921d7aa",
+  "prompts": {},
+  "sessions": {
+    "s_e27a3f2407cc0b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "80901543-cfff-4b34-a285-240cc14bfffb",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

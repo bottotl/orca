@@ -1,0 +1,21 @@
+src/main/plugins/plugin-assistant-journal-session-remap.ts
+  s_5cc4f9aee4bf45::t_4face9fa7cd097 76-79
+src/main/plugins/plugin-assistant-profile-binding.test.ts
+  s_5cc4f9aee4bf45::t_17e163f7a8717b 178-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fed8adf5741d0f0ea0f032ccaeb6e0f3bc1d919e",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

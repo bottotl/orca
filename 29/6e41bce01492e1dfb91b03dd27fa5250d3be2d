@@ -1,0 +1,25 @@
+docs/audits/dots-openclaw-memory-stage5-claude-review-2026-10-21.md
+  s_a08a49d5cd10d0::t_678d742ef7763f 1-90
+docs/dots-openclaw-memory-implementation.md
+  s_a08a49d5cd10d0::t_2e611ec333c261 521-526
+src/main/runtime/assistant-memory-instructions.test.ts
+  s_a08a49d5cd10d0::t_bf6e9028083a1c 8-11,33-34,70-87
+src/main/runtime/assistant-memory-instructions.ts
+  s_a08a49d5cd10d0::t_7d111f11375543 6-9,19,29-32,36-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "296e41bce01492e1dfb91b03dd27fa5250d3be2d",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

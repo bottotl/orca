@@ -1,0 +1,57 @@
+src/renderer/src/components/group-chat/GroupRoleField.test.tsx
+  s_6e80e8c894f77f::t_7f953af3539547 1-59
+src/renderer/src/components/group-chat/GroupCloudBorrowedRolePanel.tsx
+  s_6e80e8c894f77f::t_7f953af3539547 33-34,37-45
+src/renderer/src/components/multica/roles/role-digital-employee-card.tsx
+  s_6e80e8c894f77f::t_7f953af3539547 141-143,190,194,204
+src/shared/composer-branch-selection.ts
+  s_6e80e8c894f77f::t_7f953af3539547 67,78
+src/renderer/src/components/skills/SkillUpdateRow.fixture.tsx
+  s_6e80e8c894f77f::t_7f953af3539547 1-36
+src/renderer/src/i18n/locales/zh.json
+  s_6e80e8c894f77f::t_7f953af3539547 24302-24305
+src/renderer/src/components/missions/native-cloud-issue-projection.test.ts
+  s_6e80e8c894f77f::t_7f953af3539547 76-88
+src/renderer/src/components/skills/SkillFreshnessUpdateDialog.test.tsx
+  s_6e80e8c894f77f::t_7f953af3539547 293-295,304-337
+  s_6e80e8c894f77f::t_ddf1673fc5ddb5 338-339
+src/renderer/src/components/group-chat/GroupRoleField.tsx
+  s_6e80e8c894f77f::t_7f953af3539547 49,51,105,147,149,170,314,325-329,339
+src/renderer/src/components/multica/my-issues/issue-list-projection.ts
+  s_6e80e8c894f77f::t_7f953af3539547 31-35,40-41,43-70,85,108
+src/renderer/src/components/skills/SkillUpdateRow.tsx
+  s_6e80e8c894f77f::t_7f953af3539547 49-50
+src/renderer/src/components/missions/use-native-cloud-board.ts
+  s_6e80e8c894f77f::t_7f953af3539547 7,16,24-57,59,118,120,129-131
+src/renderer/src/lib/workspace-create-error-format.test.ts
+  s_6e80e8c894f77f::t_7f953af3539547 1-30
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_6e80e8c894f77f::t_7f953af3539547 3,7,59-64,224-227
+src/renderer/src/components/group-chat/GroupMyHostsRolePanel.tsx
+  s_6e80e8c894f77f::t_7f953af3539547 183,185-188
+src/renderer/src/components/multica/my-issues/issue-list-projection.test.ts
+  s_6e80e8c894f77f::t_7f953af3539547 128,191-214
+src/renderer/src/components/multica/roles/cloud-digital-employee-browse.tsx
+  s_6e80e8c894f77f::t_7f953af3539547 254
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_6e80e8c894f77f::t_7f953af3539547 95-100
+src/renderer/src/hooks/composer-branch-selection.test.ts
+  s_6e80e8c894f77f::t_7f953af3539547 6,250,257,260-283
+  s_6e80e8c894f77f::t_918b70fb10df6c 284
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "96c2aa7cc1f966404e7babb3be3844593d31d246",
+  "prompts": {},
+  "sessions": {
+    "s_6e80e8c894f77f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca61-f15b-7963-8e56-74534103f8f4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/main/runtime/runtime-rpc-account-relay-transport.test.ts
+  s_5a28582bf7224a::t_9c733caa23067e 146,149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7ac586f44f4af8bbb6bcfcf7d9d5ad7758dbd8df",
+  "prompts": {},
+  "sessions": {
+    "s_5a28582bf7224a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aaed-c30f-7811-b3c2-79225216b460",
+        "model": "unknown"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

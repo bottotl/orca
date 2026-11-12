@@ -1,0 +1,27 @@
+src/main/dots-memory/memory-consolidation-maintenance-real-cli.test.ts
+  s_a08a49d5cd10d0::t_2dfd43e695792e 1-5,7-27,29-31,33-79,81,87-93,103-112,118-134,140-154,156-164,166-169,182-190,201-213,217-229,231-238,242-245,275-279,283-286,291-293,305,310-314,316-324,333-335,345-346,382-386,392,399-402
+  s_a08a49d5cd10d0::t_77a710294fbe9f 94-102,171-173,175-181,368-371
+  s_a08a49d5cd10d0::t_60d0cd9c418738 191-200,214-216,239-241,246-274,280-282,287-290,296-304,306,309,336-344,347-351,353-367,372-381,387-391,393-398
+  s_a08a49d5cd10d0::t_4a7faefcfd7e70 6,28,32,80,113-117,135-139,170,174,294-295,307-308,315,325-332
+  s_a08a49d5cd10d0::t_d0804bbc8f97d1 82-86,155,165,230,352
+docs/audits/dots-openclaw-memory-reuse-review-2026-10-21.md
+  s_a08a49d5cd10d0::t_4831ac26238769 41,43-45
+docs/dots-openclaw-memory-implementation.md
+  s_a08a49d5cd10d0::t_18d8b9d2a069fb 755-760
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c6a9fa21ce72e2f753a84bf5da51986be0f09c3a",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

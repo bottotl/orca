@@ -1,0 +1,46 @@
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_fd528823e8d35d::t_2952f614f0ade6 71
+  s_fd528823e8d35d::t_ca35a930154ac2 163-171
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  s_fd528823e8d35d::t_0233758e6b608f 79-81,83-87,91
+  s_fd528823e8d35d::t_507120658cdf6c 156-157
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_fd528823e8d35d::t_e2de942b0e903d 283,285-315,319,321-322,324-325
+  s_fd528823e8d35d::t_a9ea74b6bf9393 8
+src/renderer/src/components/group-chat/GroupConversationDetailsHeader.tsx
+  s_fd528823e8d35d::t_4bc4727a65d34b 88
+src/renderer/src/i18n/locales/en.json
+  s_fd528823e8d35d::t_8f4d6edeea8f5f 28675-28677
+  s_fd528823e8d35d::t_3987d64b30c9c6 28671-28673
+  s_fd528823e8d35d::t_8be08db9555edd 28659-28662
+  s_fd528823e8d35d::t_94147a12521f46 28799
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_fd528823e8d35d::t_d29c6c1b84dc39 22818-22828
+src/renderer/src/components/group-chat/GroupConversationCreateForm.tsx
+  s_fd528823e8d35d::t_f8a376ebc7b1e1 97-103,110
+  s_fd528823e8d35d::t_5799608b397459 55
+src/renderer/src/i18n/locales/zh.json
+  s_fd528823e8d35d::t_98df2baee104f1 23751-23754
+  s_fd528823e8d35d::t_d6e84a58bbeeff 23767-23769
+  s_fd528823e8d35d::t_eaf31a4091f1e6 23763-23765
+docs/group-chat.md
+  s_fd528823e8d35d::t_d49eee9bbe5f7c 14-33
+src/shared/plugins/languages/protected-copy-keys.json
+  s_fd528823e8d35d::t_217d9e492fa296 1115,1150-1151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c9e7bcc845677bc7da4f48e25e7d848e5ba14c64",
+  "prompts": {},
+  "sessions": {
+    "s_fd528823e8d35d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

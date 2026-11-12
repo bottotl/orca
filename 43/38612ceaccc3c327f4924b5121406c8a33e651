@@ -1,0 +1,24 @@
+src/main/runtime/delegation-session-context-store.ts
+  s_5cc4f9aee4bf45::t_e4af03fe704bcc 1,111-114,116-122,124,126,128,174-220
+  s_5cc4f9aee4bf45::t_d10f4931571fb7 221
+src/main/runtime/delegation-session-context-store.test.ts
+  s_5cc4f9aee4bf45::t_e4af03fe704bcc 44,48,60,70-71,76-79,88,91,104-108,112,115-117,120,142,149,151,155-157,162
+src/main/runtime/rpc/methods/delegation-session.ts
+  s_5cc4f9aee4bf45::t_e4af03fe704bcc 88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4338612ceaccc3c327f4924b5121406c8a33e651",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+src/main/orcad/orcad-multica-daemon-task-exec.test.ts
+  s_bc8ea95c221637::t_6ce15473b9b698 2-6,8-13
+src/main/orcad/orcad-multica-daemon-task-exec.ts
+  s_bc8ea95c221637::t_bb691e3deb5558 3-4,6-9,12-16
+src/main/orcad/orcad-multica-daemon-runtime.test.ts
+  s_bc8ea95c221637::t_137415965caee7 6-7,17,30,35-36,38-40,60-62
+src/main/orcad/orcad-multica-daemon-runtime.ts
+  s_bc8ea95c221637::t_76bc96410af2b6 92-93
+  s_bc8ea95c221637::t_6bf8ffa96cdee9 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4b52db426e9c67d557f6cac3f9a2ea58fa9fc87d",
+  "prompts": {},
+  "sessions": {
+    "s_bc8ea95c221637": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "bf08016b-f26b-4f9d-93a6-1d36a0a1f881",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

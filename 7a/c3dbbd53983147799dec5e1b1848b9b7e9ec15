@@ -1,0 +1,40 @@
+src/main/runtime/role-provider-configuration.test.ts
+  s_85fa891e81838f::t_5e7303ec3e41f5 1-134,136-191
+  s_85fa891e81838f::t_d149f5dbf14e6d 135
+src/renderer/src/components/multica/roles/use-role-builder-draft.ts
+  s_85fa891e81838f::t_5e7303ec3e41f5 139
+docs/multica-role-implementation-progress.md
+  s_85fa891e81838f::t_5e7303ec3e41f5 756-771
+resources/licenses/multica/role-ui-source-manifest.json
+  s_85fa891e81838f::t_5e7303ec3e41f5 40
+resources/licenses/multica/role-backend-source-manifest.json
+  s_85fa891e81838f::t_5e7303ec3e41f5 10
+src/main/runtime/runtime-rpc-mobile-role-configuration.test.ts
+  s_85fa891e81838f::t_5e7303ec3e41f5 19
+src/renderer/src/components/multica/roles/role-builder-workspace.test.tsx
+  s_85fa891e81838f::t_5e7303ec3e41f5 174-234
+src/renderer/src/components/multica/roles/role-builder-workspace.tsx
+  s_85fa891e81838f::t_5e7303ec3e41f5 95-101
+src/main/runtime/runtime-rpc-mobile-role-builder.test.ts
+  s_85fa891e81838f::t_5e7303ec3e41f5 186-262
+src/main/runtime/rpc/methods/role-builder.ts
+  s_85fa891e81838f::t_5e7303ec3e41f5 102-109
+config/scripts/vitest-node-runtime-files.mjs
+  s_85fa891e81838f::t_b5c9e34ecfc139 5-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7ac3dbbd53983147799dec5e1b1848b9b7e9ec15",
+  "prompts": {},
+  "sessions": {
+    "s_85fa891e81838f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a163b8-ef69-7b73-91b5-0f4d84f29929",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

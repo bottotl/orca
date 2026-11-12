@@ -1,0 +1,37 @@
+src/main/jd-sso/jdme-orca-session-store.test.ts
+  s_5cc4f9aee4bf45::t_9f66b49fe0f686 36,38,42,44-46,49,54-55,59,65,71
+src/main/ipc/jd-sso-handlers.ts
+  s_5cc4f9aee4bf45::t_0f53ce86bcd094 29-30,37,50,53,57
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_5cc4f9aee4bf45::t_ad3ad713ecc7f4 87,91
+src/main/jd-sso/jd-sso-service.ts
+  s_5cc4f9aee4bf45::t_7ca80e63736637 5,34-36
+src/main/jd-sso/jdme-erp-silent-o2-refresh.ts
+  s_5cc4f9aee4bf45::t_5646418298e2cb 26,42,48,67
+src/main/jd-sso/jdme-orca-session-store.ts
+  s_5cc4f9aee4bf45::t_276f9c172f2be8 1-2,35,45-51,58,86-93,96,107,121-128,131-138,142,144
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.test.ts
+  s_5cc4f9aee4bf45::t_17d5a133101f50 1-2,12-13,80-87
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-fetcher.ts
+  s_5cc4f9aee4bf45::t_45b12ff6c30eb8 3,8-10
+src/shared/jdme-sandbox-client/jdme-sandbox-slot-client.ts
+  s_5cc4f9aee4bf45::t_947d8f319bf776 57
+src/shared/jdme-sandbox-client/jdme-sandbox-slot-transport.ts
+  s_5cc4f9aee4bf45::t_76a981a94550e8 16,29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8f4477c82f5363b0a5336929e252247b4e7d1d6a",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

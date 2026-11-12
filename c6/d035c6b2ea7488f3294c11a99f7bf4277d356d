@@ -1,0 +1,36 @@
+src/renderer/src/runtime/group-conversation-client.ts
+  s_9f87ee339ae146::t_36388e3c7c3661 48-50
+src/renderer/src/components/group-chat/use-group-execution.ts
+  s_9f87ee339ae146::t_61e74a4837f4d7 20-25,59-73,115
+  s_9f87ee339ae146::t_1551f49f4c5cb8 55-58
+  s_9f87ee339ae146::t_36388e3c7c3661 17
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_9f87ee339ae146::t_36388e3c7c3661 22-25,62,92-95,97-99,202
+  s_9f87ee339ae146::t_2d3df6cb3455ac 96
+src/renderer/src/components/group-chat/use-group-execution.test.ts
+  s_9f87ee339ae146::t_1551f49f4c5cb8 13-17,84,173-194
+  s_9f87ee339ae146::t_df28379a7d6c51 195
+src/main/runtime/group-chat/group-conversation-reply.test.ts
+  s_9f87ee339ae146::t_1551f49f4c5cb8 189-190,196-197,201-214,217-218,373,387,406-425
+  s_9f87ee339ae146::t_804d60726204de 426
+src/renderer/src/i18n/locales/en.json
+  s_9f87ee339ae146::t_11c133c65298bf 28661
+src/renderer/src/i18n/locales/zh.json
+  s_9f87ee339ae146::t_61594c7b3a843e 23744
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c6d035c6b2ea7488f3294c11a99f7bf4277d356d",
+  "prompts": {},
+  "sessions": {
+    "s_9f87ee339ae146": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1af05-9f1b-7dc3-bc07-d051b9d0f0a4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

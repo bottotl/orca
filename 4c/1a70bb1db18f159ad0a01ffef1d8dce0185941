@@ -1,0 +1,53 @@
+src/main/dots-memory/memory-consolidation-proposal.test.ts
+  s_a08a49d5cd10d0::t_7c715f317d10d9 1-5,81-84,89,91,97,185,191,203,207-211,250-258,262-350,354-404,408,410-411,415-432
+  s_a08a49d5cd10d0::t_73d88fc45585b3 106,111-184,259-261,351-353,406-407,412-414
+  s_a08a49d5cd10d0::t_6a14ed05776236 186-190,196,212-249
+  s_a08a49d5cd10d0::t_3f4e84a1f5f50c 405,409
+  s_a08a49d5cd10d0::t_3266d5fb4fd052 14-80
+  s_a08a49d5cd10d0::t_8ce5a4adee98fa 6-8,11-13
+  s_a08a49d5cd10d0::t_a260809550a716 85-88
+  s_a08a49d5cd10d0::t_bf85e09616b10f 90
+  s_a08a49d5cd10d0::t_55d057f950b8db 92-96
+  s_a08a49d5cd10d0::t_7c088828c15470 98-100,103-105
+  s_a08a49d5cd10d0::t_c7c92c42791cc8 107-110
+  s_a08a49d5cd10d0::t_a4f2cf3360a884 192-195
+  s_a08a49d5cd10d0::t_927bdbfb32b5f7 197-202
+  s_a08a49d5cd10d0::t_d0f927fdc8fdfc 204-206
+  s_5f375c6768d916::t_0f91c54744c7f4 9-10,101-102
+src/main/dots-memory/memory-consolidation-proposal.test-support.ts
+  s_a08a49d5cd10d0::t_3266d5fb4fd052 24-26,44
+  s_a08a49d5cd10d0::t_6207af7604dce2 1-23,27-43,45
+src/main/dots-memory/memory-consolidation-proposal.ts
+  s_a08a49d5cd10d0::t_c7ae0265dd2c77 16-38,139,149-154,162
+  s_a08a49d5cd10d0::t_e4c5bf0ac15f08 110-116,120
+  s_a08a49d5cd10d0::t_3266d5fb4fd052 50-102,107,117-119,121,141-143,148,170,174,176,211-214
+  s_a08a49d5cd10d0::t_31d072d17ced71 1-15,39-49,103-106,108-109,122-138,140,144-147,155-161,163-169,171-173,175,177-210,215-216
+docs/dots-openclaw-memory-plan.md
+  s_a08a49d5cd10d0::t_f334d0b6e52207 259-260
+docs/audits/dots-memory-consolidation-proposal-review-2026-10-21.md
+  s_a08a49d5cd10d0::t_5161e39786ec81 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4c1a70bb1db18f159ad0a01ffef1d8dce0185941",
+  "prompts": {},
+  "sessions": {
+    "s_5f375c6768d916": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15752-65cb-7150-8980-30682f511e99",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

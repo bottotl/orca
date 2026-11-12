@@ -1,0 +1,24 @@
+src/main/runtime/session-tabs/structured-agent-session-tab-restore-promises.ts
+  s_8d72c15822336d::t_e2979b2eec5727 34-38
+  s_8d72c15822336d::t_9fd7b8140ae3b9 7-9,11-14,16-21,25-26,28-31
+src/main/runtime/session-tabs/structured-session-create-support.ts
+  s_8d72c15822336d::t_42e651c685d9bc 300
+  s_8d72c15822336d::t_e2979b2eec5727 296-299,301
+  s_8d72c15822336d::t_9fd7b8140ae3b9 305-311,315-319
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a817f803ae3d06f1ccc6c977999fc812e2b9adb9",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

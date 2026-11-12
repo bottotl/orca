@@ -1,0 +1,53 @@
+docs/readme/jd-coding.md
+  s_38d887bcd9134a::t_3aab7f9db587b1 45-47
+src/shared/coding/coding-output.test.ts
+  s_38d887bcd9134a::t_3aab7f9db587b1 53
+src/shared/coding/coding-process.ts
+  s_38d887bcd9134a::t_34a91ec97b085e 3,14,18,31,51-57
+  s_38d887bcd9134a::t_cc6d757353fd14 62
+src/main/source-control/hosted-review-creation.ts
+  s_38d887bcd9134a::t_c0ebf89af95271 26-30,99-102
+src/shared/xingyun/joytest-o2-sso.ts
+  s_38d887bcd9134a::t_2900dea10eec90 1,6-9
+src/main/source-control/hosted-review-creation-provider.ts
+  s_38d887bcd9134a::t_c0ebf89af95271 8,27-28,90,149-155
+  s_38d887bcd9134a::t_34a91ec97b085e 91
+src/shared/coding/coding-o2-sso.ts
+  s_38d887bcd9134a::t_2900dea10eec90 1-39
+src/shared/coding/coding-o2-sso.test.ts
+  s_38d887bcd9134a::t_3aab7f9db587b1 1-125
+  s_38d887bcd9134a::t_3c2bdab063e9e2 126-127
+src/shared/o2-sso-credential.ts
+  s_38d887bcd9134a::t_b220ea26782b31 1-43
+src/shared/coding/coding-review-service.test.ts
+  s_38d887bcd9134a::t_34a91ec97b085e 13
+  s_38d887bcd9134a::t_8c1dfd7107623f 10,63-76
+  s_38d887bcd9134a::t_78237f1c98dd59 146,148
+  s_38d887bcd9134a::t_11031b563b2ba9 2-6
+src/shared/coding/coding-output.ts
+  s_38d887bcd9134a::t_34a91ec97b085e 65-67
+src/main/source-control/hosted-review-creation-coding.test.ts
+  s_38d887bcd9134a::t_dec0787d210fcc 1-149
+src/shared/coding/coding-process.test.ts
+  s_38d887bcd9134a::t_34a91ec97b085e 6
+src/shared/coding/coding-review-service.ts
+  s_38d887bcd9134a::t_8c1dfd7107623f 107-109
+  s_38d887bcd9134a::t_34a91ec97b085e 7,80-81,92,111,142-144,163-164,169,173,178
+  s_38d887bcd9134a::t_40431bd7400301 145-162,165-168,186
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9ded239c264f6f030c0473ab482a5d1403018676",
+  "prompts": {},
+  "sessions": {
+    "s_38d887bcd9134a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1778a-a10f-7e21-a364-dc69951eb75e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

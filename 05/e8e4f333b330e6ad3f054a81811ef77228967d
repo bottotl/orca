@@ -1,0 +1,47 @@
+src/shared/group-chat/group-conversation-request.test.ts
+  s_79850bb44cf52a::t_da59ff96c6158b 1-111
+src/shared/group-chat/group-conversation-request.ts
+  s_33b07f620bbb4d::t_9faae812226bf1 6-9,35-67,69,72-84,89-98,100,134
+  s_33b07f620bbb4d::t_28bacb3702bd9e 5
+  s_33b07f620bbb4d::t_bd8a4c39a53fbf 68
+  s_33b07f620bbb4d::t_eb606038734270 70-71
+  s_33b07f620bbb4d::t_7a79d5245a9349 133
+  s_33b07f620bbb4d::t_e0ca1652d6784f 135
+src/shared/group-chat/group-conversation.ts
+  s_33b07f620bbb4d::t_9faae812226bf1 4-5,57,72,83-90,113-115,119,121-126,157,182,247
+src/main/runtime/multica/issue-cloud-request.ts
+  s_33b07f620bbb4d::t_9faae812226bf1 84-99
+docs/reference/xteam-squad-conversation-design.md
+  s_33b07f620bbb4d::t_9faae812226bf1 5-12
+  s_33b07f620bbb4d::t_4da4e104b60af4 1-4,13-83
+src/shared/group-chat/group-conversation-thread.ts
+  s_33b07f620bbb4d::t_9eb6d2a976db15 1-30
+src/shared/group-chat/group-thread-command.ts
+  s_33b07f620bbb4d::t_6ea489403d943b 1-66
+src/shared/group-chat/group-thread-session.ts
+  s_33b07f620bbb4d::t_d5e130e2d19645 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "05e8e4f333b330e6ad3f054a81811ef77228967d",
+  "prompts": {},
+  "sessions": {
+    "s_33b07f620bbb4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a5-6729-7872-b721-e71c21073ccc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_79850bb44cf52a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b3b2-4b05-7681-89c7-fc8baa181764",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

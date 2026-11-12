@@ -1,0 +1,31 @@
+src/main/computer/macos-native-provider-client.test.ts
+  s_5cc4f9aee4bf45::t_542e8eb3d73ce3 3-4,98,100-103,108,121,135,182-187,189
+src/main/computer/macos-native-provider-client.ts
+  s_5cc4f9aee4bf45::t_da9a6335fdf5ea 2,194-200,203
+src/main/computer/macos-native-provider-launch.integration.test.ts
+  s_5cc4f9aee4bf45::t_582eb96c72f528 2,25-30
+src/main/computer/macos-native-provider-launch.test.ts
+  s_5cc4f9aee4bf45::t_68c073ab1062c6 32-33,36,60,71-72
+src/main/computer/macos-native-provider-launch.ts
+  s_5cc4f9aee4bf45::t_adf385c6c80d66 9-10
+src/main/computer/macos-native-provider-startup-cleanup.test.ts
+  s_5cc4f9aee4bf45::t_be43460d57b595 62
+src/main/computer/macos-native-provider-transport.ts
+  s_5cc4f9aee4bf45::t_c075a854526798 93,98,108-113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "00620f5a22f4f5ded1144dac598941678ef81959",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  s_1a9239a9775343::t_9e6091b6dc196d 11-17,27-29,40-42,78-80,120,128-146
+  s_1a9239a9775343::t_b8c43f3ea7393b 1,147-155
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_1a9239a9775343::t_7d7fa49a772baf 96-109,305-311
+src/renderer/src/i18n/locales/en.json
+  s_1a9239a9775343::t_7d572393500ba0 28656-28659
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_1a9239a9775343::t_a80c14612d36c3 22816-22819
+src/renderer/src/i18n/locales/zh.json
+  s_1a9239a9775343::t_bf14a3dfd6d316 23739-23742
+src/shared/group-chat/group-conversation.ts
+  s_1a9239a9775343::t_cb3d8844d4b8c7 48,187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f772b504e6fd5791e61a657732b8d570df8be906",
+  "prompts": {},
+  "sessions": {
+    "s_1a9239a9775343": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1afdf-8cb5-7d50-a6fb-3a4a587d4e16",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

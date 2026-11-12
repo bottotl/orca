@@ -1,0 +1,29 @@
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_76ed623280475f::t_5bf1b4237a2d1d 1
+src/shared/plugins/languages/protected-copy-keys.json
+  s_adf80fb507ab34::t_a39a9e6ee6fc65 1156,1173,1183,1204,1219,1229-1231,1240
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "97945be92c148331933cb4dfed2f816823a39811",
+  "prompts": {},
+  "sessions": {
+    "s_76ed623280475f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b34d-56b0-7151-8799-be2e2a711842",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_adf80fb507ab34": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b3c9-d11e-7a22-986f-b5605906873b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

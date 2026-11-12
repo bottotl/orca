@@ -1,0 +1,23 @@
+src/renderer/src/components/native-chat/composer/controls/NativeChatComposerWorkspace.tsx
+  s_8d72c15822336d::t_12aff2ecf74c50 38,47
+src/renderer/src/components/terminal-pane/controller/TerminalPaneSurface.tsx
+  s_8d72c15822336d::t_12aff2ecf74c50 251
+src/renderer/src/components/dots/NativeAssistantOverview.fixture.tsx
+  s_8d72c15822336d::t_fcf4b838a490ac 131-142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9e78920e007431926a32f5b3f15ad8ab086dab95",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

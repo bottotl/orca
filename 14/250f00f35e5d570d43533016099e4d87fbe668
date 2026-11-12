@@ -1,0 +1,34 @@
+src/main/acp/joycode-app-server-launch.test.ts
+  h_851b282587dcc2 7
+src/main/native-chat/agent-session-wire/structured-agent-session-journal-activity.test.ts
+  h_851b282587dcc2 6
+src/main/native-chat/agent-session-wire/structured-agent-session-provider-exit-continuation.test.ts
+  h_851b282587dcc2 9
+src/main/native-chat/agent-session-wire/structured-agent-session-reserve-admission.test.ts
+  h_851b282587dcc2 8
+src/main/native-chat/agent-session-wire/structured-agent-session-selected-start-stop.test.ts
+  h_851b282587dcc2 12
+src/main/runtime/cloud-workspace-managed.integration.test.ts
+  h_851b282587dcc2 2,8
+src/main/runtime/multica/issue-agent-reply-authorization.test.ts
+  h_851b282587dcc2 17
+src/main/runtime/runtime-rpc-mobile-issues.test.ts
+  h_851b282587dcc2 7-8
+src/main/runtime/runtime-rpc-mobile-role-lark.test.ts
+  h_851b282587dcc2 16,21-22
+src/main/runtime/session-share-delivery.test.ts
+  h_851b282587dcc2 7-8,15
+src/packages/dots-runtime/test/paired-execution.test.ts
+  h_851b282587dcc2 19,35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "14250f00f35e5d570d43533016099e4d87fbe668",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

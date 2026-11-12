@@ -1,0 +1,19 @@
+src/main/runtime/group-chat/group-conversation-delivery.test.ts
+  s_1c47a76a8d32ae::t_85379aa7e6b362 60,68,75,98,148-153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "62f90baeefa6606068c28eabcb4fc6489e33c279",
+  "prompts": {},
+  "sessions": {
+    "s_1c47a76a8d32ae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf50-08ff-7380-a0d6-fc335ea4916d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+src/shared/multica/my-host-roles-display.test.ts
+  s_f2eefd9f628404::t_fc8bcaf1f18a25 85,106-108
+src/shared/multica/my-host-roles-display.ts
+  s_f2eefd9f628404::t_2441b35cf41c55 103-105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "efaa4aa66ea9513f0496512fcaeb233a1ef505e2",
+  "prompts": {},
+  "sessions": {
+    "s_f2eefd9f628404": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2a6f41bb-82fd-483d-b535-9add84181ce2",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

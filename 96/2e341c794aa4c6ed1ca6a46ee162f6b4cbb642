@@ -1,0 +1,25 @@
+src/renderer/src/components/multica/IssueCloudReadNotice.tsx
+  s_2e0c2fdf6a31fd::t_4df50f86c6304b 16-17,21
+src/renderer/src/runtime/issue-cloud-read-error.test.ts
+  s_2e0c2fdf6a31fd::t_1ff9c2114cf649 64
+  s_2e0c2fdf6a31fd::t_213310e6962d4c 20,32,36-60,65,68,72-77
+src/renderer/src/runtime/issue-cloud-read-error.ts
+  s_2e0c2fdf6a31fd::t_d191a610e24199 43
+  s_2e0c2fdf6a31fd::t_12443106f424c7 4-17,23,35,44-52,55,63-97,99,101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "962e341c794aa4c6ed1ca6a46ee162f6b4cbb642",
+  "prompts": {},
+  "sessions": {
+    "s_2e0c2fdf6a31fd": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "b55231ac-5d5a-40f4-bec9-cddec599628d",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

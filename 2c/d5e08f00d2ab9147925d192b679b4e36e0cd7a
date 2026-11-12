@@ -1,0 +1,49 @@
+src/main/orcad/orcad-entry.ts
+  s_5cc4f9aee4bf45::t_34b582212b1104 346,348
+src/main/runtime/multica/issue-cloud-host-drain-recovery.test.ts
+  s_5cc4f9aee4bf45::t_3a03391c515e4c 307,320,331,340
+src/main/orcad/orcad-managed-idle-exit.ts
+  s_5cc4f9aee4bf45::t_34b582212b1104 50
+src/main/runtime/multica/issue-cloud-host-service.ts
+  s_5cc4f9aee4bf45::t_34b582212b1104 161-165
+src/main/runtime/multica/issue-cloud-execution-occupancy.test.ts
+  s_5cc4f9aee4bf45::t_34b582212b1104 49,60,67,76
+  s_5cc4f9aee4bf45::t_823c043aa442bf 51,54,57,63-64,73,84,87
+src/main/runtime/rpc/server/runtime-rpc-lifecycle.ts
+  s_5cc4f9aee4bf45::t_34b582212b1104 52
+  s_5cc4f9aee4bf45::t_a30db2292db103 53
+src/main/runtime/multica/issue-cloud-host-lifecycle.ts
+  s_5cc4f9aee4bf45::t_34b582212b1104 41,43,54,57
+  s_5cc4f9aee4bf45::t_67cc8b7c6bcdd4 59
+src/main/orcad/orcad-managed-idle-exit-host.ts
+  s_5cc4f9aee4bf45::t_67cc8b7c6bcdd4 99
+  s_5cc4f9aee4bf45::t_34b582212b1104 39,45,96-97
+src/main/runtime/multica/issue-cloud-execution-occupancy.ts
+  s_5cc4f9aee4bf45::t_34b582212b1104 1,12,19,28,30,34,36,66,70
+src/main/runtime/multica/issue-cloud-host-service.test.ts
+  s_5cc4f9aee4bf45::t_34b582212b1104 188
+  s_5cc4f9aee4bf45::t_3a03391c515e4c 324,328,330,346,348,351,360,362,388,399,405,409,414,447,483,499,523,526,568,580,583
+src/main/runtime/multica/chat-task-runtime-store.test.ts
+  s_5cc4f9aee4bf45::t_34b582212b1104 69,109,223,252,271,317
+  s_5cc4f9aee4bf45::t_2203cc440e15cd 85,112,114,118,231,262,265,287,334,336
+src/main/runtime/multica/issue-cloud-native-accepted.test.ts
+  s_5cc4f9aee4bf45::t_0db66071aa3282 31,62,79,89
+src/main/runtime/multica/issue-cloud-native-execution.test.ts
+  s_5cc4f9aee4bf45::t_55936913a3ba42 17,29,39,77,80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2cd5e08f00d2ab9147925d192b679b4e36e0cd7a",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

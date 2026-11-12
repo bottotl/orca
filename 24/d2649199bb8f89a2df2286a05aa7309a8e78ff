@@ -1,0 +1,38 @@
+src/renderer/src/components/group-chat/GroupConversationCreateForm.tsx
+  h_3e97fd1e211a54 131,134-138,140,143
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  h_3e97fd1e211a54 1,124-127,145-153
+src/renderer/src/components/group-chat/GroupConversationDialog.test.tsx
+  h_3e97fd1e211a54 48,84
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  h_3e97fd1e211a54 105-109
+src/renderer/src/components/group-chat/GroupConversationMember.fixture.tsx
+  h_3e97fd1e211a54 64-65,106,155-171
+src/renderer/src/components/group-chat/GroupConversationMember.test.tsx
+  h_3e97fd1e211a54 10,99-182
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  h_3e97fd1e211a54 53-54,120,122,128,130-137
+src/renderer/src/components/group-chat/GroupConversationMembersList.tsx
+  h_3e97fd1e211a54 1,41,56-67,97-101,104
+src/renderer/src/components/group-chat/group-conversation-role-selection.test.ts
+  h_3e97fd1e211a54 5,62,67,98-118
+src/renderer/src/components/group-chat/group-conversation-role-selection.ts
+  h_3e97fd1e211a54 3-4,46-47,50,67-70
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 29456-29459,29474,29476
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 24171-24174,24189,24191
+src/shared/plugins/languages/protected-copy-keys.json
+  h_3e97fd1e211a54 1159-1161,1163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "24d2649199bb8f89a2df2286a05aa7309a8e78ff",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

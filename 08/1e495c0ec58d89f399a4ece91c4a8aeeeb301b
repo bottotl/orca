@@ -1,0 +1,23 @@
+src/main/dots-memory/memory-artifact-write-store.test.ts
+  s_5cc4f9aee4bf45::t_91d758392dd5a6 1-4
+src/main/runtime/multica/issue-source-context-store.ts
+  s_5cc4f9aee4bf45::t_96c57706ecbf49 1-5
+src/main/runtime/multica/issue-work-method-start.test.ts
+  s_5cc4f9aee4bf45::t_68f9709d59518b 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "081e495c0ec58d89f399a4ece91c4a8aeeeb301b",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

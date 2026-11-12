@@ -1,0 +1,19 @@
+src/renderer/src/components/multica/roles/role-properties-panel.tsx
+  s_bb136521f9bac0::t_f302d5282fce11 3-4,37,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "60f71863396bdc42ea5dd43603d0e1d46adfd31a",
+  "prompts": {},
+  "sessions": {
+    "s_bb136521f9bac0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce83-c0bb-7b81-a9c8-8110d8bbd0f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

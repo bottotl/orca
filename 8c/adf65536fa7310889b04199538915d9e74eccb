@@ -1,0 +1,86 @@
+src/renderer/src/i18n/locales/en.json
+  s_bb136521f9bac0::t_1732d668b39e7d 8-10,25
+config/vitest.config.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 1,71
+docs/jdme-sandbox-base-images.md
+  s_bb136521f9bac0::t_1732d668b39e7d 13
+src/renderer/src/components/group-chat/GroupManagementActions.fixture.tsx
+  s_bb136521f9bac0::t_1732d668b39e7d 1,109-124
+  s_bb136521f9bac0::t_050c807a60c8df 125-126
+src/main/runtime/multica/feedback-link-host.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 1-83
+config/build-plugins/source-resolve-extensions.mjs
+  s_bb136521f9bac0::t_1732d668b39e7d 1-2
+src/shared/feedback-link-execution.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 1-36
+tests/component-fixtures/group-thread-menu.spec.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 1-18
+src/renderer/src/components/sidebar/sidebar-feedback/SidebarFeedbackDialog.test.tsx
+  s_bb136521f9bac0::t_1732d668b39e7d 83
+src/main/runtime/multica/feedback-link-executor.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 1-70
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSharedContainersView.tsx
+  s_bb136521f9bac0::t_1732d668b39e7d 3-6,112-113
+src/shared/jdme-sandbox-os.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 3
+src/shared/multica/issue-cloud-execution-contract.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 21
+electron.vite.config.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 1,281
+src/main/runtime/rpc/session-host-identity-method.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 5
+src/main/runtime/rpc/methods/external-cli-integrations.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 1-3,11-16
+src/main/runtime/multica/feedback-link-host.test.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 1-73
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-placeholder-slots.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 26-27,50
+src/main/runtime/multica/feedback-link-command.test.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 1-88
+src/renderer/src/components/group-chat/GroupThreadNavigation.tsx
+  s_bb136521f9bac0::t_1732d668b39e7d 143
+config/scripts/component-fixtures/source-resolve-extensions.test.mjs
+  s_bb136521f9bac0::t_1732d668b39e7d 1-34
+src/shared/public-feedback-contract.test.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 1-39
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackList.tsx
+  s_bb136521f9bac0::t_1732d668b39e7d 26-34,40-41,52,60-63,77,90,109-118
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackDialog.tsx
+  s_bb136521f9bac0::t_1732d668b39e7d 241-244
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackList.test.tsx
+  s_bb136521f9bac0::t_1732d668b39e7d 46-80
+src/shared/public-feedback-contract.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 3-34,42
+src/main/runtime/multica/feedback-link-executor.test.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 1-111
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxContainerCreationCard.tsx
+  s_bb136521f9bac0::t_1732d668b39e7d 19,193
+src/renderer/src/i18n/locales/zh.json
+  s_bb136521f9bac0::t_1732d668b39e7d 8-10,25
+src/main/runtime/multica/feedback-link-command.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 1-94
+vite.web.config.ts
+  s_bb136521f9bac0::t_1732d668b39e7d 1,27
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxOwnedContainersView.tsx
+  s_bb136521f9bac0::t_1732d668b39e7d 2-5,122-123
+src/renderer/src/i18n/en-runtime-required.json
+  s_bb136521f9bac0::t_36e8a41146968e 2189-2193
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_bb136521f9bac0::t_5ad9423bcf3b86 68,1416
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8cadf65536fa7310889b04199538915d9e74eccb",
+  "prompts": {},
+  "sessions": {
+    "s_bb136521f9bac0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce83-c0bb-7b81-a9c8-8110d8bbd0f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

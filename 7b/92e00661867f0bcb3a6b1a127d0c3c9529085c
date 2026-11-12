@@ -1,0 +1,49 @@
+src/shared/dots-configuration-target-view.ts
+  s_8d72c15822336d::t_7aa66b8cd5a177 74
+src/renderer/src/components/group-chat/GroupConversationSquadTaskCreateDialog.tsx
+  s_bb136521f9bac0::t_cd3ec6511ed20f 181
+src/renderer/src/components/group-chat/GroupConversationSquadTasks.tsx
+  s_bb136521f9bac0::t_64fd54ea6612e9 175,210
+src/renderer/src/components/multica/roles/role-avatar-gallery.tsx
+  s_bb136521f9bac0::t_b729670c24ae45 41-44
+src/renderer/src/components/multica/roles/role-custom-args.tsx
+  s_bb136521f9bac0::t_d6302f93721bb5 56
+src/renderer/src/components/multica/roles/role-integrations.tsx
+  s_bb136521f9bac0::t_166d6ce55d26f3 128,143
+src/renderer/src/components/multica/roles/role-plugin-install.tsx
+  s_bb136521f9bac0::t_088b7ac521be3f 124
+src/renderer/src/components/multica/roles/role-project-access.tsx
+  s_bb136521f9bac0::t_41bd40676942d5 209
+src/renderer/src/components/multica/roles/role-xteam-skills.tsx
+  s_bb136521f9bac0::t_f5d6fbac1e4283 181
+src/renderer/src/i18n/en-runtime-required.json
+  s_8d72c15822336d::t_5b9b29af1d0f47 815,1286,2129
+src/renderer/src/i18n/locales/en.json
+  s_8d72c15822336d::t_e86825d9ac541c 6337,12996
+src/renderer/src/ssh/ssh-host-setup-remedy-copy.ts
+  s_8d72c15822336d::t_d420b91ef26eed 24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7b92e00661867f0bcb3a6b1a127d0c3c9529085c",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bb136521f9bac0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce83-c0bb-7b81-a9c8-8110d8bbd0f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

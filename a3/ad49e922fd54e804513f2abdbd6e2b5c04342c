@@ -1,0 +1,21 @@
+src/main/runtime/group-chat/group-conversation-delivery.test.ts
+  s_9909412bf3f943::t_cd827706d74479 93
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_9909412bf3f943::t_612c4a000cb578 187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a3ad49e922fd54e804513f2abdbd6e2b5c04342c",
+  "prompts": {},
+  "sessions": {
+    "s_9909412bf3f943": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-f026-7c71-b8d6-76925d13ae12",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

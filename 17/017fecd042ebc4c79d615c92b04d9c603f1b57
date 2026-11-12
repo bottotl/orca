@@ -1,0 +1,60 @@
+src/renderer/src/components/multica/issue-detail.tsx
+  s_fd528823e8d35d::t_ba4402fe01fa9e 5
+  s_fd528823e8d35d::t_cb492baa5e5679 272-276
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_fd528823e8d35d::t_3f2d53f9dfeb43 265-278
+  s_fd528823e8d35d::t_ce3fe9a9d94516 88
+  s_fd528823e8d35d::t_9844c18ae61ace 11
+  s_fd528823e8d35d::t_4d3bc8fbc75a26 151
+  s_fd528823e8d35d::t_a40cef74d191ed 17,20
+src/main/runtime/multica/issue-create.ts
+  s_fd528823e8d35d::t_cb7c53a6f2b624 96
+src/shared/multica/issue-bridge.ts
+  s_fd528823e8d35d::t_c4c66213c8e540 68
+resources/licenses/multica/source-manifest.json
+  s_fd528823e8d35d::t_c260b082581c5e 173
+  s_fd528823e8d35d::t_b5ccecde69fbbd 371-376
+  s_fd528823e8d35d::t_74944fe8aeac98 377
+src/renderer/src/components/multica/stage-picker.tsx
+  s_fd528823e8d35d::t_9fa4a1a7f6b971 60-62
+  s_fd528823e8d35d::t_cb492baa5e5679 11-14
+  s_fd528823e8d35d::t_ed5f66e27bff6a 1-10,15-59,63-124
+src/shared/multica/issue-menu-properties.ts
+  s_fd528823e8d35d::t_857a5cf352d3e3 8
+src/renderer/src/components/multica/create-issue-stage-field.tsx
+  s_fd528823e8d35d::t_98f6a9e08b86d7 1-27
+src/renderer/src/components/multica/issue-property-picker.tsx
+  s_fd528823e8d35d::t_e420a8ea0fe8c6 13-14
+src/main/runtime/multica/issue-property-activities.ts
+  s_fd528823e8d35d::t_98853885a05879 40
+src/renderer/src/components/multica/issue-stage-property-row.tsx
+  s_fd528823e8d35d::t_cb492baa5e5679 16-19
+  s_fd528823e8d35d::t_6a2a939bb0d504 1-15,20-35
+src/renderer/src/components/multica/create-issue-property-toolbar.tsx
+  s_fd528823e8d35d::t_0582c966b2987e 1-13,15-18,20-110
+  s_fd528823e8d35d::t_cb492baa5e5679 14
+  s_fd528823e8d35d::t_5a3c93083109c6 19
+src/shared/multica/issue-update.ts
+  s_fd528823e8d35d::t_2cfba772dc019e 18-19
+resources/licenses/multica/issue-property-ui-source-manifest.json
+  s_fd528823e8d35d::t_7ec300afcec96d 43-45
+  s_fd528823e8d35d::t_a4c4fba9591718 29-33,42,46
+src/shared/multica/issue-create.ts
+  s_fd528823e8d35d::t_05343d1182445a 68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "17017fecd042ebc4c79d615c92b04d9c603f1b57",
+  "prompts": {},
+  "sessions": {
+    "s_fd528823e8d35d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

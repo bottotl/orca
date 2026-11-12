@@ -1,0 +1,21 @@
+src/shared/dots-history-native-chat-projection.test.ts
+  s_c60763b06e0546::t_8f52721592143a 47-86
+src/shared/dots-history-native-chat-projection.ts
+  s_c60763b06e0546::t_733b94868254e6 9-47,56-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "57241bcf00c8c2e821aa4a1bf8b9dcc4933f663e",
+  "prompts": {},
+  "sessions": {
+    "s_c60763b06e0546": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1687a741-5941-42db-8565-c5efe1800af8",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

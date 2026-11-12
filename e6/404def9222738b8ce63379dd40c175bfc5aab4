@@ -1,0 +1,59 @@
+src/packages/dots-runtime/src/xingyun-collection/item-helpers.ts
+  s_718ca3e8a16962::t_5bb3eebb756a33 1-73
+src/main/runtime/runtime-assistant-automations.ts
+  s_718ca3e8a16962::t_2a3670d88fc319 15-18
+  s_718ca3e8a16962::t_6e92a948152d39 71
+  s_718ca3e8a16962::t_501bec9b5b9719 203-207
+src/packages/dots-runtime/src/xingyun-collection/state-store.ts
+  s_718ca3e8a16962::t_cbbeb61f87ddfa 1-2,10-17
+  s_718ca3e8a16962::t_5757b7ecf08dcd 125
+  s_718ca3e8a16962::t_cf4b1a47bed0f2 3-9,18-124,126-231
+  s_718ca3e8a16962::t_828b353fb6f676 232-235
+src/packages/dots-runtime/src/xingyun-collection/observation-cursor.ts
+  s_718ca3e8a16962::t_2b43567c6394cd 31-33,38-40,96-98
+  s_718ca3e8a16962::t_cefae9c5ecca9b 1-30,34-37,41-95
+src/main/runtime/cloud-dots-defaults.test.ts
+  s_718ca3e8a16962::t_262a2a15d2c16d 34
+  s_718ca3e8a16962::t_be690ba0f5a8f7 565-591
+src/main/runtime/legacy-cloud-dots.ts
+  s_718ca3e8a16962::t_63f1be74509030 1-8,10-17
+  s_718ca3e8a16962::t_e3696e47f89110 9
+src/packages/dots-runtime/src/xingyun-collection-api.ts
+  s_718ca3e8a16962::t_36f660b0d46200 1-5
+src/packages/dots-runtime/src/xingyun-collection/collect.ts
+  s_718ca3e8a16962::t_144629dbe17e02 3-8,18-27,31-35,41-89,91-155,157-172,174-219,231-247,251,255-264
+  s_718ca3e8a16962::t_21f2a1bd610fcf 9-17,29-30
+  s_718ca3e8a16962::t_92190df86c2166 1-2
+  s_718ca3e8a16962::t_1e3b234c30a893 28,36-40,90,156,173,220-230,248-250,252-254
+src/packages/dots-runtime/scripts/build.mjs
+  s_718ca3e8a16962::t_e5742ed64b4c57 75-76
+src/packages/dots-runtime/src/xingyun-collection/time-events.ts
+  s_718ca3e8a16962::t_d88dcbab77beb2 1-119
+src/packages/dots-runtime/src/xingyun-collection/index.ts
+  s_718ca3e8a16962::t_4c506a25ffadb4 1-23
+src/packages/dots-runtime/README.md
+  s_718ca3e8a16962::t_9dbfc6dbe4d091 346-358
+src/packages/dots-runtime/src/xingyun-collection/source-read.ts
+  s_718ca3e8a16962::t_4517d9aac7a454 1-46
+src/main/runtime/legacy-cloud-dots.test.ts
+  s_718ca3e8a16962::t_a472b51106b21b 1-31
+src/packages/dots-runtime/test/xingyun-collection.test.mjs
+  s_718ca3e8a16962::t_c39f2e91646f5c 1-137
+  s_718ca3e8a16962::t_fc01f623f90167 138-140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e6404def9222738b8ce63379dd40c175bfc5aab4",
+  "prompts": {},
+  "sessions": {
+    "s_718ca3e8a16962": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "83dce4a5-825e-429b-9192-8e5c772a16ab",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+src/renderer/src/components/task-page/use-task-page-source-display.test-fixture.tsx
+  s_299ff71b07d1cb::t_a8d21c73a8e0e6 1-197
+src/main/dots-memory/memory-public-workflow.test-support.ts
+  s_299ff71b07d1cb::t_a70316684a7a9d 117,122
+src/main/dots-memory/memory-owner-turn.test-support.ts
+  s_299ff71b07d1cb::t_25ed0d5ead044c 35,144-149,165-167,172-177
+tests/e2e/smart-workspace-linear-read-test-fixtures.tsx
+  s_299ff71b07d1cb::t_8350fc15760d74 1,57-60,71-72,83-85,89,91,93-94,99,116-117
+src/main/runtime/runtime-rpc-mobile-role-configuration.test.ts
+  s_299ff71b07d1cb::t_0ab12e1962ed2f 77,79-80,85,96,125-130,304-305
+src/renderer/src/components/terminal-pane/pty-transport/remote-runtime/remote-runtime-pty-transport.ts
+  s_299ff71b07d1cb::t_514e08db1f9330 3663-3685,4044-4048
+src/main/runtime/orchestration/mailbox/structured-pointer/structured-mailbox-pointer-delivery.test.ts
+  s_299ff71b07d1cb::t_867f220dcc6f71 140,356,359-360,565,569,582-586
+src/renderer/src/runtime/hosted-terminals/creation/agent-launch/remote-agent-session-launch.ts
+  s_299ff71b07d1cb::t_f80b63c8844bbc 6-9,30-33
+src/renderer/src/components/native-chat/structured-agent-session-knowledge-send.test.ts
+  s_299ff71b07d1cb::t_ab85c29ad09092 10,20-21,26-29,33-40,50,58,73,81-88,125,129-135,140-141,144-149,155-156,165,195,211,225,243,245-251,253-254,256-265,270,308-323,334-335,344,347,350,352-358,360,362-366,370-384,401
+src/renderer/src/components/right-sidebar/PluginCommandReviewDialog.test.tsx
+  s_299ff71b07d1cb::t_c3a112e7df79b8 7,28
+src/renderer/src/components/xingyun/XingyunIssueDialog.test.tsx
+  s_299ff71b07d1cb::t_e880300078c158 137,145
+tests/e2e/cross-version-wire/agent-session-newer-chat-refusal.unit.test.ts
+  s_299ff71b07d1cb::t_3676744fe26c75 146,150,167,169,171
+tests/e2e/cross-version-wire/agent-session-interrupted-tool-downgrade.unit.test.ts
+  s_299ff71b07d1cb::t_b25b0d783861b8 27-30,137-138,145-146,154-157
+src/renderer/src/components/settings/ManagedDataAccountsSection.test.tsx
+  s_299ff71b07d1cb::t_163a978dd2abfa 5,8-10,19,26-28,50,59,68-70
+src/renderer/src/runtime/hosted-terminals/creation/agent-launch/web-runtime-agent-launch-options.test-fixture.ts
+  s_299ff71b07d1cb::t_e555e6e6896def 15-16,141-142,144,146,167,197
+src/renderer/src/components/NewWorkspaceComposerModal.retention.test.tsx
+  s_299ff71b07d1cb::t_22849450c378d7 16-17,28-46,236-262,273,435,450-453,455-457,465,467
+tests/e2e/assistant-owner-archive.unit.test.ts
+  s_299ff71b07d1cb::t_0eb1bc73e74f03 24-28,48-50,52,54-60,64-70,83-106,120-125,187,201-203,259-262
+src/renderer/src/components/multica/roles/role-project-access.test.tsx
+  s_299ff71b07d1cb::t_a7ad3ae57edd14 78,119
+tests/e2e/cross-version-wire/released-chat-upgrade.unit.test.ts
+  s_299ff71b07d1cb::t_21177cd8bc27f5 23-24,56-67,242
+src/renderer/src/components/settings/accounts/providers/ManagedDataAccountsSection.tsx
+  s_299ff71b07d1cb::t_2c498790cd2967 114-117
+src/main/runtime/orchestration/mailbox/structured-pointer/structured-mailbox-pointer-delivery.ts
+  s_299ff71b07d1cb::t_07de3f0a06e0fe 218-225
+src/renderer/src/web/web-preload-api-test-harness.ts
+  s_299ff71b07d1cb::t_4c589b3afebde3 42
+tests/e2e/cross-version-wire/agent-session-stop-event-downgrade.unit.test.ts
+  s_299ff71b07d1cb::t_53c125430b61c9 143-155,197-213,218-221,235-245,249-251,253,263
+src/renderer/src/components/multica/roles/role-manager.test.tsx
+  s_299ff71b07d1cb::t_50a9e34ad2fb53 48-83,163,168,518-520,530,546,552,575,586-592
+src/renderer/src/components/multica/session-issue-knowledge-send.test.tsx
+  s_299ff71b07d1cb::t_342bf7658978eb 40-46
+tests/e2e/cross-version-wire/agent-session-handle-replacement-downgrade.unit.test.ts
+  s_299ff71b07d1cb::t_ee2d7e0050fc55 21-22,130,136,145-152
+tests/e2e/task-page-linear-refresh-transport.test.tsx
+  s_299ff71b07d1cb::t_ba314f5e9ffa54 1
+src/renderer/src/components/multica/task-role-configuration-form.test.tsx
+  s_299ff71b07d1cb::t_0c653a1d141264 10,13-29,31-51,75-97,102-106,112,114-138,140,147-149,162,165-171,173,175-176,183-184,188,192-197,199,209,215-220
+src/main/runtime/runtime-forge-task-cache.test.ts
+  s_299ff71b07d1cb::t_eaeb53f84ba315 19-23
+src/main/runtime/runtime-rpc-mobile-role-builder.test.ts
+  s_299ff71b07d1cb::t_400ca39de21386 21-27,81,123,246,268
+src/renderer/src/components/terminal-pane/pty-transport/remote-runtime/remote-runtime-pty-transport-create-outcome-recovery.test.ts
+  s_299ff71b07d1cb::t_529f3db634e929 9-20,52-72,74-81,85-111,113,129,183,214,239,267,282,358
+src/renderer/src/components/multica/create-issue-dialog.test.tsx
+  s_299ff71b07d1cb::t_8037de382cb2f8 228-231
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f6552ed6994f9293b4c44847f2a061bbd3c3fef2",
+  "prompts": {},
+  "sessions": {
+    "s_299ff71b07d1cb": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8db1a99e-f0fc-481e-88fe-cbf1184d2c76",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

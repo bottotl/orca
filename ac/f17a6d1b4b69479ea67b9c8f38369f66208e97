@@ -1,0 +1,138 @@
+src/main/runtime/cloud-dots-defaults.test.ts
+  s_33b07f620bbb4d::t_481df480b165a0 172,196-197,260,263-264,330,356-358,360-361,363-367,379
+  s_33b07f620bbb4d::t_2a4a5a9c21243e 44-49,56-59,62-67,80,91-92,383-419,421-428,436-455,460-502,504-506
+  s_14ce6e44274e30::t_b32bce7a1624fb 21-24,70-71,73,94-104,111,146-150,254,256-259,265-267,269,287-292,300-308,315-318,328-329,331-335,347-348,352-355
+  s_9941faca03b29f::t_bf7ac19ea347bf 31-38,40,105-110,271-286,293-298,309-314,319-327,337-340,342-344,349-351
+  s_33b07f620bbb4d::t_42ddf71c76b40b 262,345
+  s_33b07f620bbb4d::t_d3dfaea8b432bd 255,261,268,270,336,341,359,362
+  s_33b07f620bbb4d::t_dd49eb0b721145 368-378,380
+  s_33b07f620bbb4d::t_9672e6198d60b1 1-8,39,42-43,50-55,60-61,68,74-76,93,144,163,381-382,420,503
+  s_bc94baed5c408a::t_8dddf6a1256f42 299,346
+  s_14ce6e44274e30::t_8f28a367990b7a 430-435,456-459
+  s_14ce6e44274e30::t_1a9f089a297c9a 9,77-79,81-90,171,173,183-185,198,429
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_14ce6e44274e30::t_2f24866e0b3770 5
+src/main/plugins/plugin-assistant-profile.ts
+  s_33b07f620bbb4d::t_0c241f7d6ed241 73-75
+src/main/runtime/cloud-dots-defaults.ts
+  s_33b07f620bbb4d::t_0ba9829fc9858f 246-249
+  s_33b07f620bbb4d::t_dd49eb0b721145 267
+  s_33b07f620bbb4d::t_7faeefa02f53b8 19,37-44,46-48,59-60,62-68,242-245,250-255
+  s_33b07f620bbb4d::t_3bee1392ac85c7 1,45,61,256-266,268-280
+src/main/jme/cloud-dots-backend-selection.ts
+  s_33b07f620bbb4d::t_2b2a196edc2daa 3-5
+  s_33b07f620bbb4d::t_cfa6b6913f72b5 7-11
+  s_33b07f620bbb4d::t_0c241f7d6ed241 1-2,6,12-13
+src/renderer/src/runtime/runtime-assistant-client.ts
+  s_33b07f620bbb4d::t_956247048ab983 99-108
+  s_14ce6e44274e30::t_2f24866e0b3770 1
+src/main/plugins/cloud-dots-migration-inspection.ts
+  s_33b07f620bbb4d::t_dd49eb0b721145 145-156
+  s_33b07f620bbb4d::t_42ddf71c76b40b 46
+  s_33b07f620bbb4d::t_5380cf95fab1b6 66-67,120-122
+  s_33b07f620bbb4d::t_2b2a196edc2daa 1-45,47-65,68-119,123-144,157-158
+src/main/runtime/cloud-dots-migration-http-fixture.ts
+  s_33b07f620bbb4d::t_2a4a5a9c21243e 6-11,18-20
+  s_33b07f620bbb4d::t_9672e6198d60b1 1-5,12-17,21-39
+src/shared/dots-migration-session.ts
+  s_33b07f620bbb4d::t_e8194627432aca 2-17,22-25,27-35,39-46,50-52,56-79,81-83,87-92,121-124,129-144,148-154,159-160,164-166
+  s_33b07f620bbb4d::t_42ddf71c76b40b 1
+  s_33b07f620bbb4d::t_5380cf95fab1b6 36-38,47-49,53-55,102-104,126-128,145-147,156-158,161-163
+  s_33b07f620bbb4d::t_dd49eb0b721145 18-21,26,80,84-86,93-101,105-120,125,155
+src/main/plugins/cloud-dots-retirement.ts
+  s_33b07f620bbb4d::t_e464e84526da9a 69
+  s_33b07f620bbb4d::t_0ba9829fc9858f 8,53-54,70,81,94-96
+  s_33b07f620bbb4d::t_753143ff06a4b6 42-48,62-65
+  s_33b07f620bbb4d::t_dd49eb0b721145 5,16-19,21-28,30-32
+  s_33b07f620bbb4d::t_3bee1392ac85c7 20,29,38-39,87
+  s_14ce6e44274e30::t_2f24866e0b3770 1-4,56-61,66-68,83-85
+  s_33b07f620bbb4d::t_0c241f7d6ed241 6-7,9-15,33-37,40-41,49-52,55,82,86,88-93,97-99
+  s_9941faca03b29f::t_bf7ac19ea347bf 71-80
+src/renderer/src/components/dots/NativeAssistantProfile.tsx
+  s_33b07f620bbb4d::t_e8194627432aca 1,97
+src/main/runtime/runtime-rpc/runtime-rpc-mobile-method-routing.ts
+  s_33b07f620bbb4d::t_79530f7d91a1a5 82
+src/renderer/src/components/dots/DotsBackendMigration.fixture.tsx
+  s_14ce6e44274e30::t_8f28a367990b7a 4-86
+  s_33b07f620bbb4d::t_a04539db1d4f74 1-3,87-91
+src/shared/dots-backend-migration.ts
+  s_33b07f620bbb4d::t_dd49eb0b721145 37-40,42
+  s_33b07f620bbb4d::t_2b2a196edc2daa 1-36,41,43-46,49-50,54-76
+  s_33b07f620bbb4d::t_3bee1392ac85c7 47-48,51-53
+src/main/plugins/plugin-assistant-record.ts
+  s_33b07f620bbb4d::t_0c241f7d6ed241 11,57
+src/main/jme/cloud-dots-channel.ts
+  s_33b07f620bbb4d::t_0c241f7d6ed241 9,16-17
+src/main/orcad/orcad-automations.ts
+  s_33b07f620bbb4d::t_cfa6b6913f72b5 33-48
+src/main/runtime/runtime-assistant-automations.ts
+  s_33b07f620bbb4d::t_cfa6b6913f72b5 66-70,183
+  s_33b07f620bbb4d::t_7faeefa02f53b8 76,186,192-194
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_14ce6e44274e30::t_2f24866e0b3770 1,22
+src/main/plugins/plugin-assistant-service.ts
+  s_bc94baed5c408a::t_0eaced431de2c7 86,134
+  s_33b07f620bbb4d::t_12f152f13b34c9 8,135
+src/renderer/src/components/dots/DotsBackendMigration.tsx
+  s_33b07f620bbb4d::t_dd49eb0b721145 103,109,117,126,130,132-133,137,139,196-197,201-202,211,233
+  s_33b07f620bbb4d::t_42ddf71c76b40b 28,39,53,65
+  s_33b07f620bbb4d::t_7845345c1bf09c 16
+  s_33b07f620bbb4d::t_5380cf95fab1b6 18-27,36-38,42-44,57-61,246-247,250-253,256-259,262-263
+  s_33b07f620bbb4d::t_bfd0697cb7e977 4,81,184
+  s_33b07f620bbb4d::t_e8194627432aca 1-3,5-15,17,29-35,40-41,45-46,52,54-56,62-64,66-80,82-102,104-108,110-111,118-119,121-125,127-129,131,134-136,138,149-183,185-186,195,198-200,203-210,212-232,234-245,248-249,254-255,260-261,264-267,317
+  s_33b07f620bbb4d::t_d9f22a638028ea 112-116,120,140-148,268-316
+  s_14ce6e44274e30::t_8f28a367990b7a 48-50,188-193
+  s_33b07f620bbb4d::t_85d03792b8a671 47,51,187,194
+src/main/jdme-sandbox-slots/jdme-dots-migration.ts
+  s_33b07f620bbb4d::t_5380cf95fab1b6 30-31,37-38,44-46
+  s_14ce6e44274e30::t_2f24866e0b3770 1-29,47-48
+  s_33b07f620bbb4d::t_d9f22a638028ea 39-43
+  s_bc94baed5c408a::t_82285127e24ef3 32-36
+src/main/runtime/rpc/methods/assistant.ts
+  s_33b07f620bbb4d::t_5380cf95fab1b6 56-58
+  s_14ce6e44274e30::t_2f24866e0b3770 1-13,49-55,59-85
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_14ce6e44274e30::t_2f24866e0b3770 1,105,125-127
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_33b07f620bbb4d::t_46616840f78539 1150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "acf17a6d1b4b69479ea67b9c8f38369f66208e97",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_33b07f620bbb4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a5-6729-7872-b721-e71c21073ccc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_9941faca03b29f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b194-01bd-70a3-b78a-4f7f5489387b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_bc94baed5c408a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a6-09cc-7140-a939-17da26e248cd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

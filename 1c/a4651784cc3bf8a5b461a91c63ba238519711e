@@ -1,0 +1,35 @@
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_e1ebdade64745f::t_cb78fa5530d79f 7,114-127
+src/main/jdme-sandbox-slots/jdme-dots-owner-execution.test.ts
+  s_e1ebdade64745f::t_2870153d2cbdc9 1-48
+src/main/jdme-sandbox-slots/jdme-dots-owner-execution.ts
+  s_e1ebdade64745f::t_6be7fc0c61ba1f 1-79
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_e1ebdade64745f::t_ced74f87b9cf8d 2-3,8,10-11,13-17,19-25,35,49-65,86,97-99,103-115,131-173,175,178,228-314
+src/packages/dots-runtime/src/from-issue-paired-cli.ts
+  s_e1ebdade64745f::t_2698f2039dd608 3-5,8,10,18,41-46,97-113,115-127,129-130
+src/packages/dots-runtime/src/owner-execution-queue.ts
+  s_e1ebdade64745f::t_2262ab7061ab4f 1-92
+src/packages/dots-runtime/src/profile.ts
+  s_e1ebdade64745f::t_59be1bd603221e 215,234-235,240-242,245
+src/packages/dots-runtime/test/owner-execution-queue.test.ts
+  s_e1ebdade64745f::t_25ddec94b4fb00 1-35
+src/shared/from-issue/owner-execution-contract.ts
+  s_e1ebdade64745f::t_f0b05fc7c9a5ba 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1ca4651784cc3bf8a5b461a91c63ba238519711e",
+  "prompts": {},
+  "sessions": {
+    "s_e1ebdade64745f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "033dedce-f190-465b-a86a-e5762f38daae",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

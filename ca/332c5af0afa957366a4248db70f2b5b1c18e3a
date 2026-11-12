@@ -1,0 +1,16 @@
+config/scripts/desktop-distribution/macos/adhoc-mac-manifests.test.mjs
+  h_851b282587dcc2 13-14
+src/main/native-chat/agent-session-wire/structured-agent-session-entry-delegates.ts
+  h_851b282587dcc2 4,8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ca332c5af0afa957366a4248db70f2b5b1c18e3a",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

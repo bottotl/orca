@@ -1,0 +1,28 @@
+src/cli/handlers/tasks-issue-foundation.test.ts
+  s_af69a8fcb5bc8e::t_cebd31b64528a1 270-272,274-329,336-337,341,344
+  s_af69a8fcb5bc8e::t_dfc1b2d458f9b2 1-2,267-269,273,330-335,338-340,342-343,345-352
+src/main/runtime/multica/role-default-installation.test.ts
+  s_af69a8fcb5bc8e::t_3d7a30a7022854 293-323
+src/main/runtime/multica/role-default-installation.ts
+  s_af69a8fcb5bc8e::t_eccf23dae9d0d2 6-24,31
+src/main/runtime/multica/role-store.ts
+  s_af69a8fcb5bc8e::t_3ab5fd97a89e99 54-55,86,102-107,120-122,127-131,152,179-180
+src/main/runtime/rpc/methods/issue-dots-context.ts
+  s_af69a8fcb5bc8e::t_73c1460e413d33 1,79-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8a768aa64951db4f5aeecd281a10d11c78d539d0",
+  "prompts": {},
+  "sessions": {
+    "s_af69a8fcb5bc8e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a0a6-fce5-7530-a6a6-08b3ff1574ef",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

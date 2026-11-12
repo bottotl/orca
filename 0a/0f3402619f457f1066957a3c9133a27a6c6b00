@@ -1,0 +1,202 @@
+src/renderer/src/i18n/locales/zh.json
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 27-28,30
+  s_e518161476a40f::t_ff8164efceb4f4 29,14993
+  s_e518161476a40f::t_6c10b4d46b63be 32,60,70,80,87-88,91,95
+  s_e518161476a40f::t_2194418a8cbb3f 19898,19910
+src/shared/xingyun/xingyun-cli-service.ts
+  s_e518161476a40f::t_adccb50a7e886f 2-3,29-33,155-159,163,169,178,182
+  s_e518161476a40f::t_7880b088328471 160-162,170-176,179-181,183-190
+config/patches/jd-opencli-defect-comments.patch
+  s_e518161476a40f::t_e9d8f223118835 1-35
+src/renderer/src/components/missions/MissionProfilePicker.tsx
+  s_e518161476a40f::t_35f3af4f548754 84,95
+src/renderer/src/components/missions/MissionDetail.tsx
+  s_e518161476a40f::t_35f3af4f548754 54
+  s_e518161476a40f::t_8a501be43a39ed 55-57,203
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_e518161476a40f::t_35f3af4f548754 74,81-82,143,188
+  s_e518161476a40f::t_d878a86cb2ea17 189-191
+src/renderer/src/components/xingyun/XingyunArtifactDetails.tsx
+  s_e518161476a40f::t_e8d74f9eb82613 45
+src/renderer/src/components/feature-wall/ConnectIntegrationsList.tsx
+  s_e518161476a40f::t_35f3af4f548754 144
+src/renderer/src/hooks/settings-navigation-capability-sections.ts
+  s_e518161476a40f::t_35f3af4f548754 198
+src/renderer/src/components/feature-wall/feature-wall-setup-checklist-localized-copy.ts
+  s_e518161476a40f::t_35f3af4f548754 69
+src/renderer/src/components/missions/MissionNav.tsx
+  s_e518161476a40f::t_35f3af4f548754 21
+src/renderer/src/components/xingyun/xingyun-delegation-targets.ts
+  s_e518161476a40f::t_54091c46d9f0c4 95-115
+src/renderer/src/components/xingyun/import-xingyun-delegation.ts
+  s_e518161476a40f::t_b0619244dad11d 34-36
+  s_e518161476a40f::t_ab2b3ec14668e1 100
+src/renderer/src/i18n/locales/en.json
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 27-28,30,32,52,54,81,88-89,91-92,96,15275
+  s_e518161476a40f::t_673c43c66a17e5 20134,20148
+src/renderer/src/components/missions/MissionProfileEditor.tsx
+  s_e518161476a40f::t_35f3af4f548754 78,80
+src/renderer/src/components/xingyun/use-xingyun-project-profiles.test.tsx
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-80
+config/scripts/mission-rework-ui-acceptance.mjs
+  s_75bd3633b678a3::t_d679238af9d796 112-113
+src/renderer/src/components/missions/use-mission-board.ts
+  s_e518161476a40f::t_35f3af4f548754 72
+src/shared/xingyun/external-xingyun-host.ts
+  s_e518161476a40f::t_adccb50a7e886f 5,24-26
+src/renderer/src/components/missions/mission-detail-tab.ts
+  s_e518161476a40f::t_35f3af4f548754 21
+src/renderer/src/components/xingyun/xingyun-delegation-draft.test.ts
+  s_e518161476a40f::t_257413eed3e9ba 1-32
+docs/readme/jd-coding.md
+  s_e518161476a40f::t_e9d8f223118835 44
+src/shared/xingyun/xingyun-defect-comments.ts
+  s_e518161476a40f::t_7880b088328471 33-37,39-50,58-62,66-69
+  s_e518161476a40f::t_adccb50a7e886f 1-7,16-18,22-30,32,51,53-57,63-65,70-71,73-74,76-77,79-81
+  s_e518161476a40f::t_d4b98b306f1d04 8-11,13-15,19-21,31,38,52,72,75,78
+  s_e518161476a40f::t_f722910de8a7a8 12
+src/renderer/src/components/missions/MissionConversationFrame.tsx
+  s_e518161476a40f::t_35f3af4f548754 112
+src/renderer/src/components/xingyun/use-xingyun-delegation.test.tsx
+  s_6fc60cf665b51d::t_433a516901ed8e 2-6,8,11-14,17,19-25,37,39-109,114-120,126-211
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 212
+src/renderer/src/components/automations/automation-templates.ts
+  s_e518161476a40f::t_35f3af4f548754 30-31,36
+  s_e518161476a40f::t_ff8164efceb4f4 37
+src/renderer/src/components/xingyun/XingyunTaskContent.test.tsx
+  s_e518161476a40f::t_35f3af4f548754 61,190
+src/renderer/src/components/xingyun/use-xingyun-delegation.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 296
+  s_e518161476a40f::t_d33bf0036dcde7 229-231
+  s_e518161476a40f::t_3c183af69f8f3d 3,18,132
+  s_e518161476a40f::t_6c10b4d46b63be 107,200,203-204,297-299
+  s_e518161476a40f::t_e8d74f9eb82613 89-93,95-103,191,207,258-259,295
+  s_6fc60cf665b51d::t_433a516901ed8e 27,108-114
+  s_e518161476a40f::t_f82d496c32673b 4,94,188,286
+  s_e518161476a40f::t_54091c46d9f0c4 26,79-83
+  s_e518161476a40f::t_35f3af4f548754 185-186,223,235-236,264
+  s_e518161476a40f::t_7a6866e00ad19b 13-14,193-199
+  s_97c523e2502010::t_850b0dbc5a9fb7 1-2,104-106,189-190,220-222,224,234,262-263,265-274,277,285
+src/renderer/src/components/missions/MissionOpenSpecCard.tsx
+  s_e518161476a40f::t_ff8164efceb4f4 171
+src/renderer/src/components/xingyun/use-xingyun-processing-agent-choice.ts
+  s_6fc60cf665b51d::t_433a516901ed8e 1-57
+src/renderer/src/components/xingyun/xingyun-delegation-workspace-choice.ts
+  s_e518161476a40f::t_7a6866e00ad19b 49-70
+src/shared/xingyun/xingyun-cli-service.test.ts
+  s_e518161476a40f::t_cd843e8550f35e 285-317
+  s_e518161476a40f::t_adccb50a7e886f 6,41-42
+src/renderer/src/components/settings/settings-setup-workflow-section-renderers.tsx
+  s_e518161476a40f::t_ff8164efceb4f4 93
+src/shared/xingyun/xingyun-defect-comments.test.ts
+  s_e518161476a40f::t_e9d8f223118835 72-73
+  s_e518161476a40f::t_cd843e8550f35e 1-12,14-19,22-25,27-39,42-71,74-78
+  s_e518161476a40f::t_d4b98b306f1d04 13,26,40-41
+  s_e518161476a40f::t_f15810bb17b7c0 20-21
+src/renderer/src/components/xingyun/XingyunDelegationModal.tsx
+  s_e518161476a40f::t_e8d74f9eb82613 19
+src/main/runtime/rpc/methods/mission-profile.test.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 223-270
+src/renderer/src/components/xingyun/xingyun-delegation-draft.ts
+  s_e518161476a40f::t_ab2b3ec14668e1 15
+  s_e518161476a40f::t_adccb50a7e886f 49-51
+src/main/runtime/rpc/methods/mission-profile-project-read.ts
+  s_e518161476a40f::t_e8d74f9eb82613 14-17
+  s_e518161476a40f::t_ab2b3ec14668e1 1-13,18-29
+src/renderer/src/components/xingyun/xingyun-direct-processing.test.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-75
+src/renderer/src/components/xingyun/XingyunDelegationDialog.tsx
+  s_e518161476a40f::t_e8d74f9eb82613 3,65,68,87,89-100,155-165,168-169,206,208-211,218,245,250-259,289-290,308-312
+  s_e518161476a40f::t_6c10b4d46b63be 58,288
+  s_e518161476a40f::t_5cd5f94e530bb7 1-2
+src/shared/mission-runtime-capabilities.ts
+  s_e518161476a40f::t_ab2b3ec14668e1 10-11,14
+src/renderer/src/components/missions/MissionDraftEditor.tsx
+  s_e518161476a40f::t_35f3af4f548754 58
+src/renderer/src/components/xingyun/xingyun-project-selection.ts
+  s_e518161476a40f::t_35f3af4f548754 14-16
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-13,17-46
+src/renderer/src/components/xingyun/xingyun-workspace-composer.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-31
+src/renderer/src/components/xingyun/import-xingyun-delegation.test.ts
+  s_e518161476a40f::t_b0619244dad11d 122,124,135-136,156,160,183,214,227,244
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 274-296
+  s_6fc60cf665b51d::t_591e2a1057eec9 271-273
+src/renderer/src/components/missions/mission-session-reveal.ts
+  s_e518161476a40f::t_35f3af4f548754 16,22
+src/renderer/src/components/settings/integrations-search.ts
+  s_e518161476a40f::t_ff8164efceb4f4 14
+src/renderer/src/components/xingyun/XingyunWorkspaceDialog.tsx
+  s_e518161476a40f::t_35f3af4f548754 47-52,55-57,63-64,78-79
+  s_e518161476a40f::t_e8d74f9eb82613 1,10-12,14-18,25-46,53-54,58-62,65-77,81-82,84,87-88,90,92-98
+src/renderer/src/components/xingyun/xingyun-direct-processing.ts
+  s_e518161476a40f::t_f82d496c32673b 1-14,18-20,24-27,38,46-50,53-68
+  s_e518161476a40f::t_35f3af4f548754 15,35-37,39-44
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 16-17
+  s_e518161476a40f::t_e8d74f9eb82613 21-23,28-34,45,51-52
+src/renderer/src/components/xingyun/use-xingyun-project-profiles.ts
+  s_e518161476a40f::t_06f5d46d5eac1e 1-15,25-26,32,36,40-41,52-53,61,65-68,77-78
+  s_e518161476a40f::t_35f3af4f548754 33-35,42-43,50-51,54-55,59-60
+  s_e518161476a40f::t_e8d74f9eb82613 16-24,27-31,44-49,56-58,62-64,69-76
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 37-39
+src/renderer/src/components/settings/MissionProfilePackageSettings.tsx
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 76,117,138,164-165,171,175,183,198,250,267
+src/renderer/src/components/delegation/DelegationAgentField.tsx
+  s_6fc60cf665b51d::t_433a516901ed8e 41,51
+src/renderer/src/components/xingyun/XingyunWorkspaceDialog.test.tsx
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-56
+src/renderer/src/components/xingyun/prepare-xingyun-task.ts
+  s_e518161476a40f::t_3c183af69f8f3d 1-28
+src/main/runtime/rpc/methods/mission-resources.ts
+  s_e518161476a40f::t_ab2b3ec14668e1 1,21
+src/renderer/src/components/missions/DelegationProfileSelect.tsx
+  s_e518161476a40f::t_0c3a32cb173944 57-59
+  s_e518161476a40f::t_06f5d46d5eac1e 1,9-10,19-29,38-39,54-55,71-73
+  s_e518161476a40f::t_e8d74f9eb82613 2-8,11-18,30-37,40-53,56,60-70
+src/shared/mission-delegation-params.ts
+  s_e518161476a40f::t_e8d74f9eb82613 50-55
+src/renderer/src/i18n/en-runtime-required.json
+  s_e518161476a40f::t_ce3055ba061f12 515-527,3333,3356,3358-3359,3366,3368
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_e518161476a40f::t_9dc24937d4b6bf 45,1137,1223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0a0f3402619f457f1066957a3c9133a27a6c6b00",
+  "prompts": {},
+  "sessions": {
+    "s_6fc60cf665b51d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13030-cd6e-7ad0-bc9e-a5edfb1a8489",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_75bd3633b678a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13428-f0b7-70b3-aec6-76e48dedf588",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_97c523e2502010": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1330a-f216-7f93-bdb3-6e9b61eb355e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e518161476a40f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a133e9-3bdc-70a2-8b54-a30ae9c6e73b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

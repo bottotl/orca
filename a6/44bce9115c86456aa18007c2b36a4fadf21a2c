@@ -1,0 +1,74 @@
+src/main/runtime/orca-runtime-tests/mobile-session-tabs-part-04.spec.ts
+  h_851b282587dcc2 9-11,17-18,22-25,31
+src/main/runtime/orca-runtime-tests/repository-project-operations.spec.ts
+  h_851b282587dcc2 1-2,4,6-7,9-13,15-16,107,186,238,326,525,588
+src/main/runtime/orca-runtime-tests/terminal-creation-and-readiness-part-02.spec.ts
+  h_851b282587dcc2 9,11-12,14,19,24-27,32-36
+src/main/runtime/orca-runtime-tests/terminal-creation-and-readiness-part-03.spec.ts
+  h_851b282587dcc2 1,3,5,7,13,16-18,20,22-24,26
+src/main/runtime/orca-runtime-tests/terminal-creation-and-readiness-part-04.spec.ts
+  h_851b282587dcc2 1-3,7,12-14
+src/main/runtime/orca-runtime-tests/terminal-creation-and-readiness-part-05.spec.ts
+  h_851b282587dcc2 2,6,8-9,12-14,17-20
+src/main/runtime/orca-runtime-tests/terminal-creation-and-readiness.spec.ts
+  h_851b282587dcc2 18-19,24-28
+src/main/runtime/orca-runtime-tests/terminal-output-and-worker-recovery-part-02.spec.ts
+  h_851b282587dcc2 22-23
+src/main/runtime/orca-runtime-tests/terminal-output-and-worker-recovery-part-05.spec.ts
+  h_851b282587dcc2 1,17-18,24
+src/main/runtime/orca-runtime-tests/worktree-setup-and-startup-part-03.spec.ts
+  h_851b282587dcc2 9
+src/main/runtime/orca-runtime-tests/worktree-setup-and-startup-part-04.spec.ts
+  h_851b282587dcc2 8-9,14-26,30-36
+src/main/runtime/rpc/methods/agent-launch/agent-launch-cwd-resources.test.ts
+  h_851b282587dcc2 2-5,513,536,647
+src/main/runtime/rpc/methods/orchestration/worker/workers-new-worktree.test.ts
+  h_851b282587dcc2 6-8
+src/main/runtime/session-tabs/structured-agent-session-tab-restore-promises.ts
+  h_851b282587dcc2 12,51
+src/main/runtime/terminal/launch/terminal-workspace-scope.ts
+  h_851b282587dcc2 41
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-workspace-visibility.ts
+  h_851b282587dcc2 6-11,45
+src/renderer/src/components/multica/session-issue-knowledge-send.test.tsx
+  h_851b282587dcc2 13-14
+src/renderer/src/components/native-chat/NativeChatAssistantCards.test.tsx
+  h_851b282587dcc2 9,21-24
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.test.tsx
+  h_851b282587dcc2 14
+src/renderer/src/components/settings/accounts/usage/usage-credential-host-sections.test.tsx
+  h_851b282587dcc2 9,27-28
+src/renderer/src/components/settings/agents/launch/HostAgentLaunchSettings.test.tsx
+  h_851b282587dcc2 13,53-58
+src/renderer/src/components/sidebar/HostRemoveDialog.test.tsx
+  h_851b282587dcc2 2-7,141,145,149,179,192,196,210,221,224,235,244
+src/renderer/src/components/sidebar/workspace-card/metadata/WorktreeMetaDialog.test.tsx
+  h_851b282587dcc2 7
+src/renderer/src/components/terminal-pane/pty-connection/host-ownership/pty-connection-runtime-pane-transport-routing.spec.ts
+  h_851b282587dcc2 6,10,13-14,20-23,39-43
+src/renderer/src/components/terminal-pane/pty-connection/reattach/pty-connection-remote-runtime-attach.spec.ts
+  h_851b282587dcc2 293-297
+src/renderer/src/lib/jdme-sandbox-last-runtime-environment.ts
+  h_851b282587dcc2 1-18
+src/renderer/src/lib/jdme-sandbox-project-root.ts
+  h_851b282587dcc2 3
+src/renderer/src/store/slices/worktrees-slice-test-fixtures.ts
+  h_851b282587dcc2 1-2
+tests/e2e/assistant-owner-archive.unit.test.ts
+  h_851b282587dcc2 15,58
+tests/e2e/crew-recipient-real-command.unit.test.ts
+  h_851b282587dcc2 7,21-22,24
+tests/e2e/structured-agent-session-launch-continuation.unit.test.ts
+  h_851b282587dcc2 15,17-19,22-28,37-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a644bce9115c86456aa18007c2b36a4fadf21a2c",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

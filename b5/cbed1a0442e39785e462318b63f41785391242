@@ -1,0 +1,64 @@
+src/renderer/src/components/native-chat/native-chat-inference-source.ts
+  s_aa2f29a433746f::t_0cb7210938936d 29-30,32
+  s_aa2f29a433746f::t_0ec7ab3cc60a2e 8,17
+  s_aa2f29a433746f::t_9aa3c8f6a14e5d 4,7,9,16,18-19,25,31
+src/shared/native-chat-session-options.ts
+  s_aa2f29a433746f::t_ba4eae2ca8de23 35
+src/renderer/src/i18n/locales/en.json
+  s_aa2f29a433746f::t_88d1c354d0efd5 20903
+  s_aa2f29a433746f::t_ba4eae2ca8de23 20902
+src/renderer/src/components/native-chat/use-structured-agent-session-option-state.ts
+  s_aa2f29a433746f::t_7ce9c677389252 83,176
+src/renderer/src/components/native-chat/use-structured-agent-session-options.ts
+  s_aa2f29a433746f::t_9aa3c8f6a14e5d 3,236,239,247-248
+  s_aa2f29a433746f::t_0ec7ab3cc60a2e 240
+src/shared/agent-session-wire.ts
+  s_aa2f29a433746f::t_7ce9c677389252 463-464
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.tsx
+  s_aa2f29a433746f::t_0cb7210938936d 55-58,95-98,100-102
+  s_aa2f29a433746f::t_ba4eae2ca8de23 54,94,99
+  s_aa2f29a433746f::t_88d1c354d0efd5 111
+src/main/native-chat/agent-session-wire/structured-agent-session-options-read.ts
+  s_aa2f29a433746f::t_7ce9c677389252 280
+src/main/native-chat/agent-session-wire/structured-agent-session-message-options.ts
+  s_aa2f29a433746f::t_0cb7210938936d 27-29,60-71,74-78
+  s_aa2f29a433746f::t_dbfe16238ba41f 24,34,83
+  s_aa2f29a433746f::t_7ce9c677389252 1-2,72-73,79,81-82,84-87
+  s_aa2f29a433746f::t_2f1fd58e4c910b 59
+src/main/native-chat/agent-session-wire/structured-agent-session-inference-switch.test.ts
+  s_aa2f29a433746f::t_0cb7210938936d 6-35
+  s_aa2f29a433746f::t_d444cfe59c726a 1-5,36-70
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.test.tsx
+  s_aa2f29a433746f::t_88d1c354d0efd5 136
+  s_06566f48b62093::t_552eac7dc6c4f7 225-235
+src/renderer/src/i18n/locales/zh.json
+  s_aa2f29a433746f::t_88d1c354d0efd5 20789
+  s_aa2f29a433746f::t_ba4eae2ca8de23 20788
+src/renderer/src/components/native-chat/use-structured-agent-session-options.permission-mode.test.tsx
+  s_aa2f29a433746f::t_dbfe16238ba41f 161
+  s_aa2f29a433746f::t_0cb7210938936d 162-183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b5cbed1a0442e39785e462318b63f41785391242",
+  "prompts": {},
+  "sessions": {
+    "s_06566f48b62093": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1624b-1c0c-7292-ad2f-466e08049f28",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_aa2f29a433746f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a16248-3976-74f0-914f-0f77a5d8a101",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

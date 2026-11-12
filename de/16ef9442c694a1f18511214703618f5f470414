@@ -1,0 +1,19 @@
+src/shared/xingyun/xingyun-cli-process.ts
+  s_b1b7fdbdde951c::t_a505a6c30aa147 54-55,61-62,65,78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "de16ef9442c694a1f18511214703618f5f470414",
+  "prompts": {},
+  "sessions": {
+    "s_b1b7fdbdde951c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca1b-7060-7610-8b31-31ccb2ad1096",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

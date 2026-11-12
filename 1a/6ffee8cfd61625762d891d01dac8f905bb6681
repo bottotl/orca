@@ -1,0 +1,24 @@
+src/main/claude/structured/launch/claude-structured-spawn-options.ts
+  s_4937023feae624::t_7d8bcf8cd64b1e 53,57
+src/main/claude/structured/launch/claude-structured-message-options.ts
+  s_4937023feae624::t_7d8bcf8cd64b1e 2,32
+src/main/claude/structured/launch/claude-structured-message-options.test.ts
+  s_4937023feae624::t_7d8bcf8cd64b1e 39-51,53-55
+  s_4937023feae624::t_a32dd5dbdd2d2e 52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1a6ffee8cfd61625762d891d01dac8f905bb6681",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

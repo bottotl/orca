@@ -1,0 +1,36 @@
+src/shared/persisted-ui-state-types.ts
+  s_f8d244c95fa735::t_70e9f4ba22269c 104-105
+src/main/persistence/applying-settings/ui-state-read.ts
+  s_f8d244c95fa735::t_70e9f4ba22269c 35,46
+src/main/persistence/applying-settings/ui-state-update.ts
+  s_f8d244c95fa735::t_70e9f4ba22269c 30,82-83
+src/main/runtime/rpc/methods/ui-state-schema-parity-checks.ts
+  s_f8d244c95fa735::t_fceabb8006a0d3 12
+src/main/persistence-project-collapse-defaults.test.ts
+  s_f8d244c95fa735::t_b3d6f9933404b7 70,75,104
+  s_f8d244c95fa735::t_b3da91ce0504fb 8,45-49,53-59,91-95
+  s_f8d244c95fa735::t_e964a68654aa46 1-7,9-44,50-52,60-69,71-74,76-90,96-99,101-103,105-108
+  s_f8d244c95fa735::t_fceabb8006a0d3 100
+src/main/persistence/applying-settings/project-collapse-defaults.ts
+  s_f8d244c95fa735::t_70e9f4ba22269c 1-37
+src/main/persistence/loading-store/write-scheduling.ts
+  s_f8d244c95fa735::t_70e9f4ba22269c 12-13,39,108-117
+src/shared/wsl-move/wsl-move-ui-dispositions.ts
+  s_f8d244c95fa735::t_fceabb8006a0d3 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ca66bcc3cab2efa8ad20dcb319bf978fa3b7b213",
+  "prompts": {},
+  "sessions": {
+    "s_f8d244c95fa735": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a181a6-85da-7c83-a5a3-ff274497c1fe",
+        "model": "gpt-6"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

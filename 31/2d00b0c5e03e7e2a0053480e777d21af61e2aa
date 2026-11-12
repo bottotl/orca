@@ -1,0 +1,36 @@
+src/main/runtime/dots-source-collection/dots-source-resource.ts
+  s_4937023feae624::t_5755565465ae31 68-71,74-79
+  s_4937023feae624::t_d30583e29510f5 66,87-92
+  s_4937023feae624::t_40b02cc4855f42 23,49-65,67,72-73,80-86,93-96
+  s_4937023feae624::t_34661ce3a9d299 97-98
+src/main/runtime/dots-source-collection/native-task-source.test.ts
+  s_4937023feae624::t_94e657727eacad 131-165,169-177
+  s_4937023feae624::t_d30583e29510f5 166-168
+src/main/runtime/assistant-event-worker-input.ts
+  s_4937023feae624::t_30160088fb1683 2,21
+  s_4937023feae624::t_d30583e29510f5 63-65
+src/main/automations/assistant-event-task-delivery.test.ts
+  s_4937023feae624::t_d30583e29510f5 217-277,279
+src/main/runtime/dots-source-collection/dots-source-collection-entry.ts
+  s_4937023feae624::t_40b02cc4855f42 16,36,68-82
+src/main/runtime/rpc/methods/assistant-event-subscription.ts
+  s_4937023feae624::t_30160088fb1683 8,10,23-24,36,46,49-50,55-67,69-85
+  s_4937023feae624::t_40b02cc4855f42 68
+  s_4937023feae624::t_d30583e29510f5 25-27,51-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "312d00b0c5e03e7e2a0053480e777d21af61e2aa",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+src/shared/top-level-view.ts
+  s_efd977ee097d73::t_bf2e2680cffa56 12
+src/renderer/src/components/expert-teams/ExpertTeamGraph.tsx
+  s_efd977ee097d73::t_fdc44f93bc0b39 18
+  s_efd977ee097d73::t_88701c3f5ae05a 78
+  s_efd977ee097d73::t_caa1c03913f528 1-17,19-77,79-92
+src/renderer/src/components/sidebar/SidebarNav.tsx
+  s_efd977ee097d73::t_4974272218f62f 2,229
+src/renderer/src/components/expert-teams/ExpertTeamWorkerEditor.tsx
+  s_efd977ee097d73::t_806a51c52b46f4 1-117
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-format.ts
+  s_efd977ee097d73::t_fa9caa3dce74b2 104-107
+src/main/ipc/runtime-environments/runtime-environment-runtime-pinned-send.ts
+  s_efd977ee097d73::t_a2c72bd34b7400 23,49
+src/main/runtime/rpc/methods/issue-remote-role-context.ts
+  s_efd977ee097d73::t_42f5ba4f2b697d 1-7,10-30,32-33,35
+  s_efd977ee097d73::t_d83d3c3f0a9970 9,31,34
+  s_efd977ee097d73::t_c11bd63106467a 8
+src/main/ipc/runtime-environments/runtime-environment-call-policy.ts
+  s_efd977ee097d73::t_723388ad934fb5 1,9-10
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  s_efd977ee097d73::t_2713391da806f4 29,101
+src/renderer/src/components/expert-teams/expert-team-store.ts
+  s_efd977ee097d73::t_bf524783bede68 1-61
+src/main/runtime/multica/issue-remote-execution.test.ts
+  s_efd977ee097d73::t_f3c139ba067647 73,78-83
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCollection.tsx
+  s_efd977ee097d73::t_0ee5bdcf7aa3cc 30,56
+  s_efd977ee097d73::t_fa9caa3dce74b2 121-122,146,172
+src/renderer/src/lib/worktree-nav-view-history-replay.ts
+  s_efd977ee097d73::t_90faa9cebb4fee 11-12
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_efd977ee097d73::t_90faa9cebb4fee 127
+  s_efd977ee097d73::t_3fcdbe366f65e0 170
+src/main/runtime/multica/issue-remote-connection.test.ts
+  s_efd977ee097d73::t_44e9cc49f716cd 6,70-73,160
+  s_efd977ee097d73::t_17f18e2ab7c81a 78-104
+  s_efd977ee097d73::t_f3c139ba067647 119-121
+src/renderer/src/components/expert-teams/ExpertTeamEditor.tsx
+  s_efd977ee097d73::t_806a51c52b46f4 2,25,309-325
+  s_efd977ee097d73::t_fdc44f93bc0b39 90,100-103,109,358-360
+  s_efd977ee097d73::t_21de43a2b9c1a5 1,3-24,26-89,91-99,104-108,110-308,326-357,361-379
+src/main/runtime/multica/role-remote-session.ts
+  s_efd977ee097d73::t_5933a32627c701 9,22,25-29
+src/renderer/src/store/slices/worktree-nav-history.ts
+  s_efd977ee097d73::t_90faa9cebb4fee 24,32
+src/main/runtime/rpc/methods/issue-remote.ts
+  s_efd977ee097d73::t_f67cb04ff2e9ed 18
+  s_efd977ee097d73::t_8188ea02026866 77,79-83,86-92
+  s_efd977ee097d73::t_42f5ba4f2b697d 21-22
+  s_efd977ee097d73::t_d83d3c3f0a9970 78
+src/main/runtime/multica/issue-remote-execution.ts
+  s_efd977ee097d73::t_21a430e22e1ae2 146-149,152-154
+src/main/runtime/rpc/methods/issue-remote-start-target.ts
+  s_efd977ee097d73::t_cca17496e82578 35-42,59-66
+  s_efd977ee097d73::t_407e42eecfde69 103-111,113
+  s_efd977ee097d73::t_5933a32627c701 10-16,25-34,43-55,57-58,67-69,112
+  s_efd977ee097d73::t_0628444d1a066c 56
+src/main/ipc/runtime-environments/runtime-environment-support-routing.ts
+  s_efd977ee097d73::t_a2c72bd34b7400 2,86
+  s_efd977ee097d73::t_c186726372520f 32-35,96-97
+src/renderer/src/components/expert-teams/ExpertTeamTaskDialog.tsx
+  s_efd977ee097d73::t_6df67f58758cf3 1
+  s_efd977ee097d73::t_b51d5c7d7f5f73 2-20,22-110,113-136,138-238
+  s_efd977ee097d73::t_fdc44f93bc0b39 21,111-112,137
+src/shared/ui-chrome-types.ts
+  s_efd977ee097d73::t_e4af740d1bef86 126
+src/shared/expert-team.ts
+  s_efd977ee097d73::t_75d159ac4fab9a 1-52
+src/renderer/src/components/expert-teams/expert-team-task-plan.test.ts
+  s_efd977ee097d73::t_9469570d88e8fe 1-77
+src/renderer/src/components/expert-teams/expert-team-task-launcher.ts
+  s_efd977ee097d73::t_088e1555b1cfdf 256,261-262
+  s_efd977ee097d73::t_48667583a3a7d7 10,100
+  s_efd977ee097d73::t_444d326824eddd 125-146,257-260
+  s_efd977ee097d73::t_6df67f58758cf3 9
+  s_efd977ee097d73::t_fdc44f93bc0b39 114,182,206-208
+  s_efd977ee097d73::t_bfbf75e8154345 1-8,11-99,101-113,115-124,147-181,183-205,209-255,263-265
+src/shared/rpc-contract/client-ui-params.ts
+  s_efd977ee097d73::t_90faa9cebb4fee 118
+src/renderer/src/components/expert-teams/ExpertTeamsPage.tsx
+  s_efd977ee097d73::t_3fcdbe366f65e0 90-91,261-262
+  s_efd977ee097d73::t_6df67f58758cf3 282,350
+  s_efd977ee097d73::t_e114205588f48b 95,264
+  s_efd977ee097d73::t_7f44ea7c4c70ab 253-257,259,265
+  s_efd977ee097d73::t_e4af740d1bef86 30
+  s_efd977ee097d73::t_de8176615a597d 1-25,27-29,32-54,56-89,92-94,96-100,105-107,109-236,238-252,258,260,263,266-281,283-312,317-349,351-366
+  s_efd977ee097d73::t_fdc44f93bc0b39 26,31,55,101-104,108,237,313-316
+src/main/runtime/multica/issue-remote-connection.ts
+  s_efd977ee097d73::t_fa6258f2048c04 13,79-83
+  s_efd977ee097d73::t_17f18e2ab7c81a 22,26
+  s_efd977ee097d73::t_21a430e22e1ae2 42-45,48-50
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_efd977ee097d73::t_3fcdbe366f65e0 81
+  s_efd977ee097d73::t_ae1eb5e2979f5d 80,82
+src/renderer/src/components/expert-teams/expert-teams-nav.tsx
+  s_efd977ee097d73::t_4974272218f62f 1-25
+src/renderer/src/components/expert-teams/expert-team-validation.ts
+  s_efd977ee097d73::t_bf524783bede68 1-35
+src/renderer/src/components/expert-teams/use-expert-team-host-data.ts
+  s_efd977ee097d73::t_fdc44f93bc0b39 69
+  s_efd977ee097d73::t_60c0de4405eb45 1-7,9-28,33-37,39-68,70-94,96-109
+  s_efd977ee097d73::t_fa9caa3dce74b2 8,29-32,38,95
+src/main/ipc/runtime-environments/runtime-environment-transport-routing.ts
+  s_efd977ee097d73::t_23e1b147cd44a2 113-114,133,170-171,182
+src/renderer/src/components/expert-teams/expert-team-validation.test.ts
+  s_efd977ee097d73::t_9469570d88e8fe 1-41
+src/main/ipc/runtime-environments/runtime-environment-support-send.ts
+  s_efd977ee097d73::t_25ee778207c32a 5
+  s_efd977ee097d73::t_054c8c16c85629 3,67
+  s_efd977ee097d73::t_c186726372520f 1-2,4,6-66,68-69
+src/renderer/src/components/expert-teams/expert-team-store.test.ts
+  s_efd977ee097d73::t_9469570d88e8fe 1-53
+src/shared/multica/issue-remote-client-capabilities.ts
+  s_efd977ee097d73::t_723388ad934fb5 1,3-7,9-18,20-26,28-34,36-41,44
+  s_efd977ee097d73::t_cb2dc6367a35de 2,42-43
+  s_efd977ee097d73::t_d83d3c3f0a9970 19,35
+  s_efd977ee097d73::t_91b6dc8c3c7074 8,27
+src/renderer/src/components/expert-teams/expert-team-role-labels.ts
+  s_efd977ee097d73::t_390cd827b53f8e 1-5
+src/renderer/src/components/expert-teams/expert-team-task-plan.ts
+  s_efd977ee097d73::t_c828dcea63c1bc 1-122
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-workspace.ts
+  s_efd977ee097d73::t_d2871265b63cff 108-109,115,120-122,130,134-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "11da48804fafaa0a9a01839f1d446f3126cede40",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

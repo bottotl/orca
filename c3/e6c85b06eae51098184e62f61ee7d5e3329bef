@@ -1,0 +1,21 @@
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCard.tsx
+  s_2360be814c000a::t_1a9113a67488d0 163
+src/renderer/src/components/jdme-sandbox-slots/use-jdme-sandbox-slots.ts
+  s_2360be814c000a::t_23be4f535fb4c9 14-16,28,53-60,64-66,93-96,98-100,148-151,153-158,160-165,168,170-171,173-175,182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c3e6c85b06eae51098184e62f61ee7d5e3329bef",
+  "prompts": {},
+  "sessions": {
+    "s_2360be814c000a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a166ff-b8c7-72c3-9c2d-5045f4572461",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

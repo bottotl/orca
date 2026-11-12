@@ -1,0 +1,30 @@
+docs/jdme-remote-development.md
+  h_cf22a3ce03466f 3,5,9,13,19,23,25-27,31,33-35,39-40,42-43,49,61,63
+src/main/jdme-remote-development/jdme-control-client.test.ts
+  h_cf22a3ce03466f 65-66,162-181
+src/main/jdme-remote-development/jdme-control-client.ts
+  h_cf22a3ce03466f 12-42,46,90-104,120-121,219,234-245,313-316
+src/renderer/src/components/remote-development/JdmeRemoteDevelopmentPage.test.tsx
+  h_cf22a3ce03466f 12-15,17-26,31-40,42-43,47,52-57,59,61,65-68,71-82,85,90-92
+src/renderer/src/components/remote-development/JdmeRemoteDevelopmentPage.tsx
+  h_cf22a3ce03466f 2,9-14,17,24,26,30,32-49,52-60,65,67,69,71,77,90-92,94,97-98,104-107,114-129,137,139-140,145,156,170-172,186,188,201-202,208,210,227,233-236,238-250,252-258,261,263,265,269,272,275,279,281,287-288,290
+src/renderer/src/components/remote-development/JdmeRemoteTaskWorkspacePanel.test.tsx
+  h_cf22a3ce03466f 2,6-10,12-22,27,37,39,42-45,49,51-55,59-65,68,71,81
+src/renderer/src/components/remote-development/JdmeRemoteTaskWorkspacePanel.tsx
+  h_cf22a3ce03466f 1,6,11,25,28-29,33,36,38,45,47-48,51,53-60,64,68,71,73,87
+src/renderer/src/components/remote-development/RemoteDevelopmentPage.tsx
+  h_cf22a3ce03466f 63-64
+src/renderer/src/components/remote-development/jdme-remote-sandbox-lifecycle.ts
+  h_cf22a3ce03466f 16,19,22-23,25,27,61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "aec14a7fa6b12828a4d1fdf56906d3943849ce5c",
+  "prompts": {},
+  "humans": {
+    "h_cf22a3ce03466f": {
+      "author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

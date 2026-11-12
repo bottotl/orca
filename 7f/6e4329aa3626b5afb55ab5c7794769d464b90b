@@ -1,0 +1,43 @@
+src/main/ai-vault/session-delete-orchestration.ts
+  s_b136c8af383441::t_1fae811a85d19b 1-140
+src/main/index.ts
+  s_b136c8af383441::t_ebc4a43634a4f1 2-3,50-52,119-123
+src/main/ipc/ai-vault-delete.ts
+  s_b136c8af383441::t_c03e598a5882b7 3-5,11-12
+src/main/ipc/jd-sso-handlers.test.ts
+  s_b136c8af383441::t_0f4a5b3fac7520 1-42
+src/main/ipc/jd-sso-handlers.ts
+  s_b136c8af383441::t_8baaf16c80f514 1-41
+src/main/ipc/register-core-handlers/register-core-handlers.ts
+  s_b136c8af383441::t_0d0d4d7523ad95 64,217
+src/main/jd-sso/jd-sso-service.test.ts
+  s_b136c8af383441::t_7beb6e58b75214 1-91
+src/main/jd-sso/jd-sso-service.ts
+  s_b136c8af383441::t_e197a0af737f05 1-178
+src/renderer/src/components/sidebar/JdSsoIdentityRow.test.tsx
+  s_b136c8af383441::t_157361f090ffeb 1-100
+src/renderer/src/components/sidebar/JdSsoIdentityRow.tsx
+  s_b136c8af383441::t_0d250ed65746cb 1-112
+src/shared/jd-sso-status.test.ts
+  s_b136c8af383441::t_843fd51f2cf1e7 1-12
+src/shared/jd-sso-status.ts
+  s_b136c8af383441::t_913af4b0aaed79 1-50
+tests/e2e/jd-sso-auth-flow.spec.ts
+  s_b136c8af383441::t_f55247e6eac72d 1-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7f6e4329aa3626b5afb55ab5c7794769d464b90b",
+  "prompts": {},
+  "sessions": {
+    "s_b136c8af383441": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a169c6-0a9d-7950-80bd-892505e562a6",
+        "model": "GPT-6-Luna-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

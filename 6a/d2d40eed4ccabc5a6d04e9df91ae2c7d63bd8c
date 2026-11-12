@@ -1,0 +1,466 @@
+config/scripts/runtime-web-relay.integration.test.mjs
+  h_851b282587dcc2 14
+src/main/ai-vault/session-delete-orchestration.ts
+  h_851b282587dcc2 6
+src/main/automations/runtime-automation-memory.test.ts
+  h_851b282587dcc2 22,27,72
+src/main/codex/structured/catalog/codex-at-rest-skills-probe.test.ts
+  h_851b282587dcc2 1,3,8-59
+src/main/daemon/emulation/testing/serialize-grid.differential.fuzz.test.ts
+  h_851b282587dcc2 204-210
+src/main/dots-memory/memory-cli-search-owner.test.ts
+  h_851b282587dcc2 8,23
+src/main/dots-memory/memory-consolidation-codex-real-cli.test.ts
+  h_851b282587dcc2 27-28,43
+src/main/dots-memory/memory-consolidation-completion-read.ts
+  h_851b282587dcc2 1
+src/main/dots-memory/memory-consolidation-completion.test-support.ts
+  h_851b282587dcc2 16
+src/main/dots-memory/memory-consolidation-completion.ts
+  h_851b282587dcc2 16-17
+src/main/dots-memory/memory-consolidation-maintenance-real-cli.test.ts
+  h_851b282587dcc2 26-27,42
+src/main/dots-memory/memory-consolidation-native-parent.test-support.ts
+  h_851b282587dcc2 5-6
+src/main/dots-memory/memory-consolidation-restart.test.ts
+  h_851b282587dcc2 13,17,19
+src/main/dots-memory/memory-consolidation-runner.ts
+  h_851b282587dcc2 5
+src/main/dots-memory/memory-core-codex-real-cli.test.ts
+  h_851b282587dcc2 41
+src/main/dots-memory/memory-core-real-cli.test.ts
+  h_851b282587dcc2 46
+src/main/dots-memory/memory-entry-exclusion-rpc.test-support.ts
+  h_851b282587dcc2 7,21
+src/main/dots-memory/memory-entry-exclusion-rpc.test.ts
+  h_851b282587dcc2 18
+src/main/dots-memory/memory-entry-precise-edit-core.test.ts
+  h_851b282587dcc2 15
+src/main/dots-memory/memory-entry-precise-edit-rpc.test.ts
+  h_851b282587dcc2 25
+src/main/dots-memory/memory-entry-precise-edit.test.ts
+  h_851b282587dcc2 20
+src/main/dots-memory/memory-entry-source-exclusion.test.ts
+  h_851b282587dcc2 10,42
+src/main/dots-memory/memory-file-rpc-session.test-support.ts
+  h_851b282587dcc2 12
+src/main/dots-memory/memory-file-write-rpc.test.ts
+  h_851b282587dcc2 11,42
+src/main/dots-memory/memory-forget-rpc.test.ts
+  h_851b282587dcc2 11,30
+src/main/dots-memory/memory-forget-stdio.test.ts
+  h_851b282587dcc2 14,33
+src/main/dots-memory/memory-mcp-stdio.test.ts
+  h_851b282587dcc2 48
+src/main/dots-memory/memory-owner-turn.test-support.ts
+  h_851b282587dcc2 5-6,10
+src/main/dots-memory/memory-promote-explain-rpc.test.ts
+  h_851b282587dcc2 10,21
+src/main/dots-memory/memory-promotion-policy.test.ts
+  h_851b282587dcc2 27
+src/main/dots-memory/memory-public-workflow.test-support.ts
+  h_851b282587dcc2 19,22-23,28
+src/main/dots-memory/memory-public-workflow.test.ts
+  h_851b282587dcc2 16,35
+src/main/dots-memory/memory-tool-derived-origin-stdio.test-support.ts
+  h_851b282587dcc2 9
+src/main/dots-memory/memory-tool-derived-origin-stdio.test.ts
+  h_851b282587dcc2 15
+src/main/dots-memory/memory-tool-source-acceptance.test.ts
+  h_851b282587dcc2 14
+src/main/dots-memory/memory-tool-turn-provenance.ts
+  h_851b282587dcc2 4-5
+src/main/jme/jme-assistant-channel-sync.test.ts
+  h_851b282587dcc2 27
+src/main/native-chat/agent-session-wire/structured-agent-session-scheduled-source-display.test.ts
+  h_851b282587dcc2 11
+src/main/native-chat/agent-session-wire/structured-agent-session-source-input.test.ts
+  h_851b282587dcc2 5
+src/main/native-chat/agent-session-wire/structured-agent-session-status-feed-issue-reference.test.ts
+  h_851b282587dcc2 6
+src/main/orcad/orcad-managed-issue-host.test.ts
+  h_851b282587dcc2 41
+src/main/orcad/orcad-managed-issue-host.ts
+  h_851b282587dcc2 4
+src/main/orcad/orcad-owner-pairing-command.test.ts
+  h_851b282587dcc2 7
+src/main/orcad/orcad-owner-pairing-command.ts
+  h_851b282587dcc2 3
+src/main/orcad/orcad-relay.test.ts
+  h_851b282587dcc2 2
+src/main/orcad/orcad-relay.ts
+  h_851b282587dcc2 4
+src/main/plugins/assistant-session-switch-invocation.test.ts
+  h_851b282587dcc2 18
+src/main/plugins/plugin-assistant-selection-lineage.test.ts
+  h_851b282587dcc2 17
+src/main/runtime/agent-session-transition.test.ts
+  h_851b282587dcc2 16
+src/main/runtime/assistant-agent-switch-cold-restart.test.ts
+  h_851b282587dcc2 10,14-15
+src/main/runtime/assistant-agent-switch-context.test.ts
+  h_851b282587dcc2 29
+src/main/runtime/assistant-agent-switch-execution.test-fixture.ts
+  h_851b282587dcc2 12,15-16
+src/main/runtime/assistant-agent-switch-execution.ts
+  h_851b282587dcc2 7
+src/main/runtime/assistant-agent-switch-facts.ts
+  h_851b282587dcc2 6
+src/main/runtime/assistant-agent-switch-handoff.ts
+  h_851b282587dcc2 7
+src/main/runtime/assistant-agent-switch-runtime.ts
+  h_851b282587dcc2 7
+src/main/runtime/assistant-main-switch-tasks.test.ts
+  h_851b282587dcc2 17
+src/main/runtime/assistant-memory-capabilities.test.ts
+  h_851b282587dcc2 22
+src/main/runtime/assistant-memory-consolidation.ts
+  h_851b282587dcc2 7
+src/main/runtime/assistant-memory-journal-host.ts
+  h_851b282587dcc2 2
+src/main/runtime/assistant-memory-maintenance.ts
+  h_851b282587dcc2 13
+src/main/runtime/assistant-memory-switch-real-cli.test.ts
+  h_851b282587dcc2 13,36
+src/main/runtime/assistant-native-host.ts
+  h_851b282587dcc2 3
+src/main/runtime/assistant-native-session-creation.ts
+  h_851b282587dcc2 6
+src/main/runtime/assistant-timeline-projection.test.ts
+  h_851b282587dcc2 23
+src/main/runtime/assistant-timeline-projection.ts
+  h_851b282587dcc2 7
+src/main/runtime/assistant-work-model-observation.ts
+  h_851b282587dcc2 6
+src/main/runtime/cloud-dots-work-context.test.ts
+  h_851b282587dcc2 18
+src/main/runtime/cloud-dots-work-context.ts
+  h_851b282587dcc2 9
+src/main/runtime/cloud-workspace-managed.integration.test.ts
+  h_851b282587dcc2 30
+src/main/runtime/external-embed-authorization.ts
+  h_851b282587dcc2 5
+src/main/runtime/federation-structured-worker-lifecycle.test.ts
+  h_851b282587dcc2 22
+src/main/runtime/group-chat/group-conversation-caller.test.ts
+  h_851b282587dcc2 12
+src/main/runtime/lark-channel-source.ts
+  h_851b282587dcc2 4
+src/main/runtime/mission/mission-workspace-cleanup.test.ts
+  h_851b282587dcc2 10-11
+src/main/runtime/mission/mission-workspace-cleanup.ts
+  h_851b282587dcc2 7
+src/main/runtime/mission/xingyun-mission-creation.test.ts
+  h_851b282587dcc2 7,11,15
+src/main/runtime/multica/chat-session-host-context.ts
+  h_851b282587dcc2 12
+src/main/runtime/multica/chat-session-service.test.ts
+  h_851b282587dcc2 7
+src/main/runtime/multica/chat-task-native-bridge.ts
+  h_851b282587dcc2 2-3
+src/main/runtime/multica/chat-task-runtime-http.test-fixture.ts
+  h_851b282587dcc2 15,19
+src/main/runtime/multica/chat-task-runtime.test.ts
+  h_851b282587dcc2 21
+src/main/runtime/multica/issue-agent-delivery-retry.ts
+  h_851b282587dcc2 10
+src/main/runtime/multica/issue-agent-delivery.test.ts
+  h_851b282587dcc2 13,24,28
+src/main/runtime/multica/issue-agent-delivery.ts
+  h_851b282587dcc2 22
+src/main/runtime/multica/issue-agent-reply-authorization.test.ts
+  h_851b282587dcc2 16,28
+src/main/runtime/multica/issue-cloud-execution-test-fixture.ts
+  h_851b282587dcc2 9
+src/main/runtime/multica/issue-cloud-host-activation.ts
+  h_851b282587dcc2 5
+src/main/runtime/multica/issue-cloud-host-drain-recovery.ts
+  h_851b282587dcc2 4
+src/main/runtime/multica/issue-cloud-host-service.test.ts
+  h_851b282587dcc2 34
+src/main/runtime/multica/issue-cloud-native-execution-test-fixture.ts
+  h_851b282587dcc2 6,10
+src/main/runtime/multica/issue-cloud-native-execution.ts
+  h_851b282587dcc2 12-13
+src/main/runtime/multica/issue-comment-delivery-recovery.test.ts
+  h_851b282587dcc2 10
+src/main/runtime/multica/issue-comment-delivery-recovery.ts
+  h_851b282587dcc2 1
+src/main/runtime/multica/issue-comment-run-control.test.ts
+  h_851b282587dcc2 21
+src/main/runtime/multica/issue-comment-run-native.ts
+  h_851b282587dcc2 1
+src/main/runtime/multica/issue-comment-run-remote.test.ts
+  h_851b282587dcc2 10
+src/main/runtime/multica/issue-comment-start-proof.ts
+  h_851b282587dcc2 1
+src/main/runtime/multica/issue-comment-start-recovery.test.ts
+  h_851b282587dcc2 10,16,24
+src/main/runtime/multica/issue-comment-start-recovery.ts
+  h_851b282587dcc2 1
+src/main/runtime/multica/issue-dots-start-recovery.ts
+  h_851b282587dcc2 1
+src/main/runtime/multica/issue-followup-execution-recovery.test-fixture.ts
+  h_851b282587dcc2 6
+src/main/runtime/multica/issue-followup-execution-recovery.test.ts
+  h_851b282587dcc2 2
+src/main/runtime/multica/issue-knowledge-remote-send.test.ts
+  h_851b282587dcc2 14
+src/main/runtime/multica/issue-managed-node-ssh.test-fixture.ts
+  h_851b282587dcc2 46
+src/main/runtime/multica/issue-remote-comment-recovery.ts
+  h_851b282587dcc2 33
+src/main/runtime/multica/issue-remote-delivery-execution.ts
+  h_851b282587dcc2 14
+src/main/runtime/multica/issue-remote-delivery-queue.test.ts
+  h_851b282587dcc2 12-13
+src/main/runtime/multica/issue-remote-delivery-recovery.test.ts
+  h_851b282587dcc2 8
+src/main/runtime/multica/issue-remote-delivery.test.ts
+  h_851b282587dcc2 16
+src/main/runtime/multica/issue-remote-execution-binding.ts
+  h_851b282587dcc2 8
+src/main/runtime/multica/issue-remote-launch-recovery.test-fixture.ts
+  h_851b282587dcc2 7
+src/main/runtime/multica/issue-remote-native-input-delegated.test.ts
+  h_851b282587dcc2 28
+src/main/runtime/multica/issue-remote-native-input-recovery.ts
+  h_851b282587dcc2 11
+src/main/runtime/multica/issue-remote-native-input.test.ts
+  h_851b282587dcc2 35
+src/main/runtime/multica/issue-remote-result.test.ts
+  h_851b282587dcc2 1,8,18
+src/main/runtime/multica/issue-remote-result.ts
+  h_851b282587dcc2 15
+src/main/runtime/multica/issue-remote-session-association.ts
+  h_851b282587dcc2 3
+src/main/runtime/multica/issue-remote-task.ts
+  h_851b282587dcc2 3
+src/main/runtime/multica/issue-review-directory-routing.test.ts
+  h_851b282587dcc2 29,31
+src/main/runtime/multica/issue-role-comment-continuity.test.ts
+  h_851b282587dcc2 7,19
+src/main/runtime/multica/issue-run-final-proof.test.ts
+  h_851b282587dcc2 22
+src/main/runtime/multica/issue-run-history-page.test.ts
+  h_851b282587dcc2 14
+src/main/runtime/multica/issue-run-reply-binding.test.ts
+  h_851b282587dcc2 15,21
+src/main/runtime/multica/issue-run-result-recovery.test.ts
+  h_851b282587dcc2 1
+src/main/runtime/multica/issue-run-result-recovery.ts
+  h_851b282587dcc2 8
+src/main/runtime/multica/issue-run-terminal-adjacent.test.ts
+  h_851b282587dcc2 9-10
+src/main/runtime/multica/issue-run-terminal-followup.test.ts
+  h_851b282587dcc2 5
+src/main/runtime/multica/issue-run-usage-real-cli.test.ts
+  h_851b282587dcc2 19-20,26
+src/main/runtime/multica/issue-run-usage.test.ts
+  h_851b282587dcc2 11
+src/main/runtime/multica/issue-sedimentation-checkpoint-host.ts
+  h_851b282587dcc2 1
+src/main/runtime/multica/issue-sedimentation-checkpoint.test-fixture.ts
+  h_851b282587dcc2 11
+src/main/runtime/multica/issue-sedimentation-input-proof.ts
+  h_851b282587dcc2 7
+src/main/runtime/multica/issue-sedimentation-prepare-checkpoint.ts
+  h_851b282587dcc2 14
+src/main/runtime/multica/issue-sedimentation-prepare-task.ts
+  h_851b282587dcc2 3
+src/main/runtime/multica/issue-sedimentation-remote-proof.test.ts
+  h_851b282587dcc2 13
+src/main/runtime/multica/issue-sedimentation-remote-proof.ts
+  h_851b282587dcc2 8
+src/main/runtime/multica/issue-sedimentation-source.test.ts
+  h_851b282587dcc2 16
+src/main/runtime/multica/issue-sedimentation-source.ts
+  h_851b282587dcc2 3
+src/main/runtime/multica/issue-session-input-queued.test.ts
+  h_851b282587dcc2 9,13
+src/main/runtime/multica/issue-session-input-recovery.ts
+  h_851b282587dcc2 7
+src/main/runtime/multica/issue-start-session-association.ts
+  h_851b282587dcc2 5
+src/main/runtime/multica/issue-start-session-recovery.ts
+  h_851b282587dcc2 1
+src/main/runtime/multica/native-issue-cloud.test.ts
+  h_851b282587dcc2 5
+src/main/runtime/plugin-assistant-core-carrier.test.ts
+  h_851b282587dcc2 35
+src/main/runtime/plugin-assistant-federated-control.test.ts
+  h_851b282587dcc2 15
+src/main/runtime/plugin-assistant-federated-reports.test.ts
+  h_851b282587dcc2 10
+src/main/runtime/plugin-assistant-launch-instructions.ts
+  h_851b282587dcc2 4
+src/main/runtime/plugin-assistant-native.test.ts
+  h_851b282587dcc2 40
+src/main/runtime/plugin-assistant-native.ts
+  h_851b282587dcc2 16
+src/main/runtime/plugin-assistant-outputs.test.ts
+  h_851b282587dcc2 28
+src/main/runtime/plugin-assistant-outputs.ts
+  h_851b282587dcc2 10
+src/main/runtime/plugin-assistant-remote-outputs.test.ts
+  h_851b282587dcc2 14
+src/main/runtime/plugin-assistant-session-create.ts
+  h_851b282587dcc2 11
+src/main/runtime/plugin-assistant-task-conversation.test.ts
+  h_851b282587dcc2 20
+src/main/runtime/plugin-assistant-task-session-status.test.ts
+  h_851b282587dcc2 27
+src/main/runtime/plugin-assistant-task-session-status.ts
+  h_851b282587dcc2 5
+src/main/runtime/plugin-assistant-tasks.ts
+  h_851b282587dcc2 10
+src/main/runtime/plugin-assistant-visible-history.test.ts
+  h_851b282587dcc2 17
+src/main/runtime/role-channel-conversations.test.ts
+  h_851b282587dcc2 26
+src/main/runtime/role-channel-conversations.ts
+  h_851b282587dcc2 6
+src/main/runtime/role-lark-host-flow.test.ts
+  h_851b282587dcc2 51
+src/main/runtime/role-lending-integration.test.ts
+  h_851b282587dcc2 56
+src/main/runtime/role-lending-permission.test.ts
+  h_851b282587dcc2 27
+src/main/runtime/rpc/assistant-session-caller.test.ts
+  h_851b282587dcc2 13
+src/main/runtime/rpc/issue-sedimentation-mission-admission.test.ts
+  h_851b282587dcc2 8,15
+src/main/runtime/rpc/methods/agent-launch-admission.test.ts
+  h_851b282587dcc2 7-9
+src/main/runtime/rpc/methods/agent-launch-structured-prompt.ts
+  h_851b282587dcc2 26-27
+src/main/runtime/rpc/methods/assistant-cards.test.ts
+  h_851b282587dcc2 20
+src/main/runtime/rpc/methods/chat-session.ts
+  h_851b282587dcc2 12
+src/main/runtime/rpc/methods/delegation-session.test.ts
+  h_851b282587dcc2 6,12,16
+src/main/runtime/rpc/methods/issue-agent-reply.test.ts
+  h_851b282587dcc2 18-19,25,92
+src/main/runtime/rpc/methods/issue-agent-status.test.ts
+  h_851b282587dcc2 21
+src/main/runtime/rpc/methods/issue-analytics.test.ts
+  h_851b282587dcc2 6
+src/main/runtime/rpc/methods/issue-comment-delivery.test.ts
+  h_851b282587dcc2 10,15
+src/main/runtime/rpc/methods/issue-comment-pagination-forward.test.ts
+  h_851b282587dcc2 8
+src/main/runtime/rpc/methods/issue-comment-start.test.ts
+  h_851b282587dcc2 18,23,26
+src/main/runtime/rpc/methods/issue-create.test.ts
+  h_851b282587dcc2 59
+src/main/runtime/rpc/methods/issue-jme-options.test.ts
+  h_851b282587dcc2 30
+src/main/runtime/rpc/methods/issue-knowledge-remote.test.ts
+  h_851b282587dcc2 11
+src/main/runtime/rpc/methods/issue-knowledge-send-execution.ts
+  h_851b282587dcc2 10
+src/main/runtime/rpc/methods/issue-knowledge-send.test.ts
+  h_851b282587dcc2 15,21
+src/main/runtime/rpc/methods/issue-list.test.ts
+  h_851b282587dcc2 33
+src/main/runtime/rpc/methods/issue-remote-attachment-directory.test.ts
+  h_851b282587dcc2 14-15
+src/main/runtime/rpc/methods/issue-remote-knowledge-input.ts
+  h_851b282587dcc2 7
+src/main/runtime/rpc/methods/issue-remote-native-input-knowledge.ts
+  h_851b282587dcc2 8
+src/main/runtime/rpc/methods/issue-remote-native-input-replay.ts
+  h_851b282587dcc2 6
+src/main/runtime/rpc/methods/issue-remote-native-input.ts
+  h_851b282587dcc2 14
+src/main/runtime/rpc/methods/issue-run-history.test.ts
+  h_851b282587dcc2 8
+src/main/runtime/rpc/methods/issue-run-usage-loopback.test.ts
+  h_851b282587dcc2 8,15
+src/main/runtime/rpc/methods/issue-run-usage.test.ts
+  h_851b282587dcc2 5
+src/main/runtime/rpc/methods/issue-sedimentation-execution.test-fixture.ts
+  h_851b282587dcc2 15
+src/main/runtime/rpc/methods/issue-sedimentation-source-proof.test.ts
+  h_851b282587dcc2 6
+src/main/runtime/rpc/methods/issue-session-input.ts
+  h_851b282587dcc2 19
+src/main/runtime/rpc/methods/issue-start-session-association.ts
+  h_851b282587dcc2 6
+src/main/runtime/rpc/methods/mission-controller.test.ts
+  h_851b282587dcc2 21
+src/main/runtime/rpc/methods/mission-delegation-report.test.ts
+  h_851b282587dcc2 11
+src/main/runtime/rpc/methods/mission-profile.test.ts
+  h_851b282587dcc2 10,14,18
+src/main/runtime/rpc/methods/mission-recovery.test.ts
+  h_851b282587dcc2 14,18,22
+src/main/runtime/rpc/methods/mission.test.ts
+  h_851b282587dcc2 13,17,21
+src/main/runtime/rpc/methods/orchestration/worker/floating-worker-directory.test.ts
+  h_851b282587dcc2 4
+src/main/runtime/rpc/methods/structured-agent-session-create-role-defaults.test.ts
+  h_851b282587dcc2 12,16-17
+src/main/runtime/rpc/orchestration-floating-worker-start.test.ts
+  h_851b282587dcc2 17
+src/main/runtime/rpc/orchestration-main-switch-mailbox.test.ts
+  h_851b282587dcc2 19
+src/main/runtime/rpc/orchestration-session-transition-admission.test.ts
+  h_851b282587dcc2 20
+src/main/runtime/runtime-assistant-automations.ts
+  h_851b282587dcc2 26
+src/main/runtime/runtime-issue-jme-inbox.test.ts
+  h_851b282587dcc2 21
+src/main/runtime/runtime-issue-jme.test.ts
+  h_851b282587dcc2 24
+src/main/runtime/runtime-issue-jme.ts
+  h_851b282587dcc2 3
+src/main/runtime/runtime-native-issue-cloud.ts
+  h_851b282587dcc2 11
+src/main/runtime/runtime-rpc-mobile-issue-sedimentation.test.ts
+  h_851b282587dcc2 1
+src/main/runtime/runtime-rpc-mobile-role-configuration.test-fixture.ts
+  h_851b282587dcc2 24
+src/main/runtime/runtime-rpc-mobile-sedimentation-identity.test.ts
+  h_851b282587dcc2 10
+src/main/runtime/session-share-delivery.test.ts
+  h_851b282587dcc2 2-4
+src/main/runtime/structured-agent-host-launch-capabilities.ts
+  h_851b282587dcc2 13
+src/main/runtime/structured-agent-session-background-services.ts
+  h_851b282587dcc2 4
+src/main/runtime/structured-worker-terminal-refusal.test.ts
+  h_851b282587dcc2 10
+src/main/shared-context/first-message.test.ts
+  h_851b282587dcc2 2-3,9
+src/main/shared-context/input-boundaries.test.ts
+  h_851b282587dcc2 7,12
+src/main/shared-context/proxy-binding-source.test.ts
+  h_851b282587dcc2 9,14
+src/main/shared-context/turn-input.test.ts
+  h_851b282587dcc2 8,13
+src/main/shared-context/unbound-account-boundary.test.ts
+  h_851b282587dcc2 13,18
+src/packages/dots-runtime/test/paired-execution.test.ts
+  h_851b282587dcc2 32-34
+src/renderer/src/components/dots/DotsFirstConfiguration.tsx
+  h_851b282587dcc2 195
+src/renderer/src/components/dots/dots-first-configuration-reason.ts
+  h_851b282587dcc2 17,42
+src/renderer/src/store/slices/isolated-folder-workspace-deletion.test.ts
+  h_851b282587dcc2 3,9,12
+src/shared/multica/issue-run-usage-contract.test.ts
+  h_851b282587dcc2 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6ad2d40eed4ccabc5a6d04e9df91ae2c7d63bd8c",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

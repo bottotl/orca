@@ -1,0 +1,21 @@
+src/shared/jdme-relay-auth.test.ts
+  s_5484d124e94e89::t_f602b9b7e95092 24-29,31-33
+src/shared/jdme-relay-auth.ts
+  s_5484d124e94e89::t_fa04df778f8bb1 14-18,22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ed8199404e299af4a6ef00a4850395994720f40b",
+  "prompts": {},
+  "sessions": {
+    "s_5484d124e94e89": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15702-85ec-7660-85b3-9d68e76f245d",
+        "model": "unknown"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

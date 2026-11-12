@@ -1,0 +1,114 @@
+src/main/runtime/rpc/methods/issue-run-usage.test.ts
+  s_903f28a6876d89::t_57f08674324345 22,56,93-95,111,113,157-158
+  s_903f28a6876d89::t_61977cde50123e 19-21
+  s_903f28a6876d89::t_235bfc7353ce09 23-25,53-55
+  s_903f28a6876d89::t_95b831d1f3a315 57-59,90-92
+  s_903f28a6876d89::t_ddc6e470e6b4de 96-98,108-110
+  s_903f28a6876d89::t_958c6ec369fdde 112
+  s_903f28a6876d89::t_68c753aa8b8ee9 114-116,154-156
+  s_903f28a6876d89::t_f74c0c466d6aef 159-161
+  s_903f28a6876d89::t_df6e52031a7ab0 1-18,26-52,60-89,99-107,117-153,162-207
+src/main/runtime/rpc/methods/issue-run-usage.ts
+  s_903f28a6876d89::t_57f08674324345 25,27-36,52
+  s_903f28a6876d89::t_8623aab4d5c3c5 1-24,26,37-51,53-55
+src/main/runtime/runtime-rpc/runtime-rpc-mobile-issue-methods.ts
+  s_903f28a6876d89::t_57f08674324345 1-46
+src/main/runtime/multica/issue-remote-result.test-fixture.ts
+  s_903f28a6876d89::t_bca569cf4aeb75 31-47,49-69,71-79,81-84,86-95,97-141,144
+  s_903f28a6876d89::t_2f49fbee3d93c5 20,22-25,30,145-148
+src/main/runtime/rpc/methods/issue-authorized-run.ts
+  s_903f28a6876d89::t_57f08674324345 16-63,70
+  s_903f28a6876d89::t_a479e82ffabbc1 1-15,64-69,71
+src/shared/multica/issue-run-usage-query.test.ts
+  s_903f28a6876d89::t_57f08674324345 30-35
+  s_903f28a6876d89::t_c7bd219cb68004 1-29,36-111
+src/shared/multica/issue-run-usage-query.ts
+  s_903f28a6876d89::t_57f08674324345 30-46,51-52
+  s_903f28a6876d89::t_ce645ce0a84d3b 1-29,47-50,53-57
+src/main/usage/issue-usage-tracking-preference.test.ts
+  s_903f28a6876d89::t_57f08674324345 2-39
+  s_903f28a6876d89::t_0423d53fa0c012 1,40-46
+src/main/runtime/rpc/methods/issue-run-usage-loopback.test.ts
+  s_903f28a6876d89::t_bca569cf4aeb75 71,75,98,108,122,127,155-168
+  s_903f28a6876d89::t_efbdc3e5bda228 1-70,72-74,76-97,99-107,109-121,123-126,128-154,169-174
+mobile/src/transport/mobile-runtime-client-capabilities.ts
+  s_a806913214e116::t_cb4a51fca701bf 1,119
+src/main/ipc/desktop-renderer-runtime-capabilities.ts
+  s_a806913214e116::t_a2b7491f2d8cc0 1,160
+src/main/runtime/rpc/methods/index.ts
+  s_a806913214e116::t_87671c70cfbc3f 1,194
+src/main/runtime/rpc/methods/issue-run-history.ts
+  s_a806913214e116::t_424db7551f9280 1,43-44
+src/main/runtime/rpc/methods/registered-rpc-method.ts
+  s_a806913214e116::t_5682908270c64f 1,204
+src/main/runtime/runtime-rpc/runtime-rpc-mobile-method-routing.ts
+  s_a806913214e116::t_f805498a69548d 1,15
+src/main/usage/issue-usage-host-source.ts
+  s_903f28a6876d89::t_e09a6e9185c298 1-108
+src/main/usage/issue-usage-tracking-preference-headless.test.ts
+  s_a806913214e116::t_917879a1c44b66 1-48
+src/main/usage/issue-usage-tracking-preference.ts
+  s_a806913214e116::t_5580a9984c1984 1-26
+src/shared/electron-remote-runtime-client-capabilities.ts
+  s_a806913214e116::t_d9abe23790311b 1,155
+src/shared/multica/issue-run-usage-contract.test.ts
+  s_a806913214e116::t_d49bbb7070f2ca 1-38
+src/shared/multica/issue-run-usage-reply.ts
+  s_a806913214e116::t_8e590f311f9d35 1-52
+src/shared/multica/issue-run-usage.ts
+  s_a806913214e116::t_5df11b38eca3f9 1-14
+src/shared/multica/issue-runtime-capabilities.ts
+  s_a806913214e116::t_91bc1819af15d0 1,99
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_a806913214e116::t_cd36fdbc7ab7c9 139,1362
+src/main/claude-usage/persisted-usage-test-fixture.ts
+  s_903f28a6876d89::t_2d6456d020202b 36
+src/main/claude-usage/store.test.ts
+  s_903f28a6876d89::t_c4ef5235fc2660 95
+src/main/claude-usage/store.ts
+  s_903f28a6876d89::t_e73c2640711862 2,70-71,76
+src/main/codex-usage/store-test-harness.ts
+  s_903f28a6876d89::t_d859ac924c7c53 100
+src/main/codex-usage/store.ts
+  s_903f28a6876d89::t_7134a5786e6315 2,71-72,77
+src/main/ipc/usage-provider-handlers-readiness.test.ts
+  s_903f28a6876d89::t_0fe8b3397f5b8b 114-115
+src/main/runtime/rpc/methods/issue-run-usage-loopback.test-support.ts
+  s_903f28a6876d89::t_0dc65b00aa9a9c 1-138
+src/main/startup/main-process-observers.ts
+  s_903f28a6876d89::t_e06cff18ab6370 25,153
+src/main/usage/issue-usage-host-source.test.ts
+  s_903f28a6876d89::t_a478658dc72b58 1-280
+src/main/claude-usage/scanner.ts
+  s_a806913214e116::t_d7fd9acd348e1d 79-80,86
+src/main/claude-usage/transcript-file-discovery.ts
+  s_a806913214e116::t_4da429abea4cc8 47-48,50-54
+src/main/codex-usage/codex-session-file-discovery.ts
+  s_a806913214e116::t_a0258c199bc39d 85,87,90-93
+src/main/codex-usage/scanner.ts
+  s_a806913214e116::t_d8c2c2f1492f8b 31-32,38,42-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d748df6c350ca65d390999625e43226ad923e459",
+  "prompts": {},
+  "sessions": {
+    "s_903f28a6876d89": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1785d-3845-7003-8a35-c3992975b042",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a806913214e116": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "8f3ed841-0c1f-4476-9e72-ad428757f5b8",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

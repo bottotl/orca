@@ -1,0 +1,43 @@
+src/main/runtime/mobile-cloud-relay/account-peer-bootstrap.ts
+  s_5cc4f9aee4bf45::t_a92ab802b41431 1-49
+src/main/runtime/mobile-cloud-relay/account-relay-peers.test.ts
+  s_5cc4f9aee4bf45::t_3d8d8c9e398197 9-12,18-26,38,44,78-159
+src/main/runtime/mobile-cloud-relay/account-relay-peers.ts
+  s_5cc4f9aee4bf45::t_2313041e1513c0 6,8,151-153
+src/main/runtime/runtime-rpc-account-relay-transport.test.ts
+  s_5cc4f9aee4bf45::t_e6ec7fdb9cd64b 1,218,429-466
+src/shared/remote-runtime/control/remote-runtime-shared-control-connection.ts
+  s_5cc4f9aee4bf45::t_02f70a7b4f9b60 1,45,53-60,135,143,174,199,226,230,254-255,259-268,288,310
+src/shared/remote-runtime/remote-runtime-client-framing.ts
+  s_5cc4f9aee4bf45::t_b5c1ce7858c68b 51,70-78,83-84,86,128,146-147,151,159
+src/shared/remote-runtime/requests/remote-runtime-dial-url.test.ts
+  s_5cc4f9aee4bf45::t_796c6e31ff873c 28,30-32
+src/shared/remote-runtime/requests/remote-runtime-dial-url.ts
+  s_5cc4f9aee4bf45::t_755ce36423b44d 23,29,55-69
+src/shared/remote-runtime/requests/remote-runtime-initial-relay-fallback.ts
+  s_5cc4f9aee4bf45::t_72e9af95bafc19 1-45
+src/shared/remote-runtime/requests/remote-runtime-request-connection.ts
+  s_5cc4f9aee4bf45::t_056106294e64ac 1,48,56-58,156,164-169,201,203-204,218-225
+src/shared/remote-runtime/requests/remote-runtime-request-socket.ts
+  s_5cc4f9aee4bf45::t_83f31e29f7b58a 1-2,277,293-314
+src/shared/remote-runtime/requests/remote-runtime-request-websocket.ts
+  s_5cc4f9aee4bf45::t_d3d0d2c95e42d2 69-75,153-156
+src/shared/remote-runtime/requests/remote-runtime-subscription-transport.ts
+  s_5cc4f9aee4bf45::t_2e638268108c4c 1-2,10,48,50-51,118,225-226,236,244-245,292-300
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e4208f8dd4d95f7f26b2be9b857a5265d9278e22",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

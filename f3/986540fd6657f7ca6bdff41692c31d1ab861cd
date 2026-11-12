@@ -1,0 +1,20 @@
+src/main/runtime/group-chat/group-conversation-squad-drain.ts
+  s_b74068d62feb4e::t_c2a017d3d1e70e 255-270
+  s_b74068d62feb4e::t_c12b7f7b1417dc 314-427
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f3986540fd6657f7ca6bdff41692c31d1ab861cd",
+  "prompts": {},
+  "sessions": {
+    "s_b74068d62feb4e": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "14783c07-aa72-4cb6-9f0c-dafb958d2a98",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

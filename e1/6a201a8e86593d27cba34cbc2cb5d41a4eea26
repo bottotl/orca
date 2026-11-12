@@ -1,0 +1,33 @@
+src/main/plugins/plugin-assistant-profile-binding.test.ts
+  s_e0808e64f62407::t_a104964ecd074a 1,6,9,20,38-60,114-161
+src/main/plugins/plugin-assistant-profile-binding.ts
+  s_e0808e64f62407::t_b40cb170dfe487 2,4-5,101-215,217-220,228-230,232-238,242-247,249,254
+src/main/runtime/agent-session/agent-session-launch-directory.test.ts
+  s_e0808e64f62407::t_e84c801b343905 147,158-159
+src/main/runtime/agent-session/agent-session-launch-directory.ts
+  s_e0808e64f62407::t_c3fc3752c24264 22-23,90-99
+src/main/runtime/agent-session/records/agent-session-record-launch-directory.ts
+  s_e0808e64f62407::t_11e65aacfcc9f4 16-27
+src/main/runtime/agent-session/records/agent-session-record-store.ts
+  s_e0808e64f62407::t_0130bf827c57a2 9-12,196-204
+src/shared/xingyun/xingyun-cli-process.test.ts
+  s_e0808e64f62407::t_ee2d8b89c91cfa 31-50
+src/shared/xingyun/xingyun-cli-process.ts
+  s_e0808e64f62407::t_ce527d488d6c18 27-49,60,63-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e16a201a8e86593d27cba34cbc2cb5d41a4eea26",
+  "prompts": {},
+  "sessions": {
+    "s_e0808e64f62407": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1c0ed13d-ecbe-4bbe-b6fd-951daae22e49",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

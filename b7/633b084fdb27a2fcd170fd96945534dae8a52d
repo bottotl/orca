@@ -1,0 +1,29 @@
+src/main/codex-accounts/runtime-home-service-launch.ts
+  s_901b60f9004ad7::t_2ceefccb46025a 7,9-14,70-75,81-84,95
+src/main/codex-accounts/runtime-home-service-managed-home.ts
+  s_901b60f9004ad7::t_fb04d80d3e2f2f 8-11,133,137
+src/main/codex-accounts/runtime-home-service.ts
+  s_901b60f9004ad7::t_5cf1d0764b25c9 2,19-29
+src/main/codex/configuration/settings/codex-runtime-config-readiness.test.ts
+  s_901b60f9004ad7::t_56dbe93bf90e81 1-175
+src/main/codex/configuration/settings/codex-runtime-config-readiness.ts
+  s_901b60f9004ad7::t_a9aa5409ace167 1-196
+src/main/runtime/rpc/methods/agent-launch/agent-launch-failure-code.ts
+  s_901b60f9004ad7::t_1e9865359a7608 7,44,52-53,55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b7633b084fdb27a2fcd170fd96945534dae8a52d",
+  "prompts": {},
+  "sessions": {
+    "s_901b60f9004ad7": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "0597fbc8-aa31-408f-af58-355a36f7b859",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

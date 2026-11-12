@@ -1,0 +1,37 @@
+src/main/runtime/mission/mission-skill-inputs.ts
+  s_838172b08c5d32::t_c99fd65d0715e7 4,97-98
+src/main/runtime/mission/mission-skill-materialization.ts
+  s_838172b08c5d32::t_2d9d52e119015f 90
+src/main/runtime/mission/mission-skill-resources.test.ts
+  s_838172b08c5d32::t_5f6ca0c5f351c7 119,121-126,128,130-148,177,179,182,184,186-187
+src/main/runtime/mission/mission-skill-resources.ts
+  s_838172b08c5d32::t_088e07be0a40c8 15-16,21-22,44,114,124,132-133
+src/main/runtime/multica/builtin-xteam-waker-role-pack.test.ts
+  s_838172b08c5d32::t_ca8e8c720c234d 21-22,28-29,39
+src/main/runtime/multica/builtin-xteam-waker-roles/manifest.json
+  s_838172b08c5d32::t_32298a3f7fedc2 3-4,7-18
+src/main/runtime/multica/builtin-xteam-waker-roles/roles/xteam-pm.json
+  s_838172b08c5d32::t_adff3f96e6d376 6,9-10
+src/main/runtime/multica/role-default-installation.test.ts
+  s_838172b08c5d32::t_9f45b5ca648731 48-51,58,84-85
+src/main/runtime/runtime-workspace-reference-file.ts
+  s_838172b08c5d32::t_06a244a84d9362 29-30
+src/shared/mission-profile.ts
+  s_838172b08c5d32::t_6479ea3510dcec 80,82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4cf33cdc54ac24e837fdaed3dd258b00e68b247e",
+  "prompts": {},
+  "sessions": {
+    "s_838172b08c5d32": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "fd98765d-638d-4af0-ac92-aa8a63780b46",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

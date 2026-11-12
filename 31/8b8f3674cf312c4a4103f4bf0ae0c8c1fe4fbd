@@ -1,0 +1,32 @@
+src/main/runtime/assistant-timeline-projection.ts
+  s_5cc4f9aee4bf45::t_21ccb987108d72 68
+  s_5cc4f9aee4bf45::t_177c89c3ca9f5a 78-81
+src/main/projections/assistant-projection-host.ts
+  s_5cc4f9aee4bf45::t_21ccb987108d72 3-4,37-42,45-51,53,67,71,91-106,108-109,114,116,119
+src/main/projections/assistant-projection-host.test.ts
+  s_5cc4f9aee4bf45::t_21ccb987108d72 38,45,50,52-53,55-56,58,60,63,67,71,73,75,78,85,92,94,98,101,105,107,113,116
+src/main/plugins/plugin-assistant-deletion.test.ts
+  s_5cc4f9aee4bf45::t_21ccb987108d72 166
+src/main/runtime/assistant-task-projection.ts
+  s_5cc4f9aee4bf45::t_21ccb987108d72 43
+src/main/plugins/plugin-assistant-deletion.ts
+  s_5cc4f9aee4bf45::t_21ccb987108d72 23
+src/main/runtime/assistant-timeline-projection.test.ts
+  s_5cc4f9aee4bf45::t_6cb6db86292723 164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "318b8f3674cf312c4a4103f4bf0ae0c8c1fe4fbd",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

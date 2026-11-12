@@ -1,0 +1,57 @@
+src/renderer/src/components/expert-teams/SharedTeamDetail.tsx
+  s_efd977ee097d73::t_90ce1b2c2abd3b 18,20,22-23,40-42,52-54
+  s_efd977ee097d73::t_2b6a17ec53d6d9 2,28,127-135
+  s_efd977ee097d73::t_ecab1dd110abdd 21,250-254
+  s_efd977ee097d73::t_9e03e94da8156c 66-68
+  s_efd977ee097d73::t_8c612026bf802a 126
+  s_efd977ee097d73::t_4c89ba2c49f4bf 197
+  s_efd977ee097d73::t_f7e354ed153b92 19,87,93,101,150-179,202-239,241-249,255-275,278-289
+src/shared/multica/shared-team-permissions.test.ts
+  s_efd977ee097d73::t_7886237f19c1df 1-30
+src/main/runtime/multica/issue-cloud-browser-command.ts
+  s_efd977ee097d73::t_f8792705f94821 86-90
+  s_efd977ee097d73::t_7c049a5f00ae2c 85
+src/renderer/src/components/expert-teams/SharedTeamParticipantsSection.tsx
+  s_efd977ee097d73::t_5177affeef550a 18-22,68-70,77,84,135-259,261-263,265
+src/renderer/src/components/expert-teams/SharedTeamsPanel.tsx
+  s_efd977ee097d73::t_bd0d3e83f01df4 285-287
+  s_efd977ee097d73::t_665b97e4ac435e 134
+src/renderer/src/components/expert-teams/SharedTeamParticipantCard.tsx
+  s_efd977ee097d73::t_d843426bbd76de 19-24,65-70,79,125,144,159,219
+src/shared/multica/shared-team-commands.ts
+  s_efd977ee097d73::t_ce7ce489d869dc 13,85-91
+  s_efd977ee097d73::t_67c3537355fc6c 92-93
+src/shared/multica/shared-team.ts
+  s_efd977ee097d73::t_ce7ce489d869dc 5
+  s_efd977ee097d73::t_87f0a94f99fea0 115-116
+src/renderer/src/web/cloud-workbench-team-command.ts
+  s_efd977ee097d73::t_38dfbae5914f48 78-83
+src/renderer/src/components/expert-teams/SharedTeamSlotAccessPanel.tsx
+  s_efd977ee097d73::t_4c89ba2c49f4bf 23,31,79,254-287,289
+  s_efd977ee097d73::t_e56dff9faa8fc1 143
+src/renderer/src/components/expert-teams/SharedTeamSettingsSection.tsx
+  s_efd977ee097d73::t_87f0a94f99fea0 2,8-11,16,20,29-32,35,46,57-75,80-82,91,101,112,117-118,123-154
+src/shared/multica/shared-team-permissions.ts
+  s_efd977ee097d73::t_13a7d41d88abfd 1-44,51-59,64
+  s_efd977ee097d73::t_b959e2a5352477 45-50,60-63
+src/renderer/src/runtime/shared-team-client.ts
+  s_efd977ee097d73::t_f8792705f94821 129-139
+src/renderer/src/components/expert-teams/SharedTeamMembersSection.tsx
+  s_efd977ee097d73::t_546565ced6fa0b 1-341
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7248c52de40d4fdd48a27ae3ca8697dfe930854a",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

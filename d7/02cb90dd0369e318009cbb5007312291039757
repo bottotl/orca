@@ -1,0 +1,78 @@
+src/shared/plugins/plugin-issue-command.ts
+  s_af69a8fcb5bc8e::t_765107aa857c7d 1,6
+src/cli/tasks-handler-group.ts
+  s_af69a8fcb5bc8e::t_b2867d4824df56 5-11
+src/shared/multica/issue-runtime-capabilities.ts
+  s_af69a8fcb5bc8e::t_765107aa857c7d 1,157
+src/main/runtime/rpc/methods/issue-creation-methods.ts
+  s_af69a8fcb5bc8e::t_765107aa857c7d 1,8
+skill-guides/baymax-cli/references/integrations.md
+  s_af69a8fcb5bc8e::t_b2867d4824df56 451-452
+skill-guides/baymax-cli/references/product-issues.md
+  s_af69a8fcb5bc8e::t_b2867d4824df56 1-20
+src/shared/multica/issue-dots-foundation.ts
+  s_af69a8fcb5bc8e::t_765107aa857c7d 1-30
+src/main/runtime/plugin-assistant-capability-instructions.ts
+  s_af69a8fcb5bc8e::t_b2867d4824df56 16
+src/cli/handlers/skill-guide-host-gate.ts
+  s_af69a8fcb5bc8e::t_b2867d4824df56 4-8,31-32,34,36-38
+  s_af69a8fcb5bc8e::t_9989b44ac338dc 33,35
+src/main/runtime/multica/issue-native-writer-authorization.ts
+  s_af69a8fcb5bc8e::t_765107aa857c7d 78
+src/cli/specs/tasks.ts
+  s_af69a8fcb5bc8e::t_9989b44ac338dc 1,5
+skill-guides/baymax-cli.md
+  s_af69a8fcb5bc8e::t_b2867d4824df56 5,20-28
+  s_af69a8fcb5bc8e::t_850f0d13abcc98 29
+src/main/runtime/rpc/methods/issue-dots-context.ts
+  s_af69a8fcb5bc8e::t_9989b44ac338dc 22-27
+  s_af69a8fcb5bc8e::t_765107aa857c7d 1-21,28-65,67-68,71,78,81-84
+  s_af69a8fcb5bc8e::t_8cfc99995e918f 66,69-70,72-77,79-80
+src/main/runtime/multica/issue-host-store.ts
+  s_af69a8fcb5bc8e::t_765107aa857c7d 45-48,65
+src/main/runtime/rpc/methods/issue-dots-foundation.ts
+  s_af69a8fcb5bc8e::t_765107aa857c7d 2-22,24-35,39-54,56-83,88-90,92-94,96-97,112-122,129-132
+  s_af69a8fcb5bc8e::t_9989b44ac338dc 84-86,99-110,123-128
+  s_af69a8fcb5bc8e::t_b2867d4824df56 36-38
+  s_af69a8fcb5bc8e::t_e798affcb4e7f7 1,23,55,87,91,95,98,111,133-151
+src/cli/specs/tasks-issue-foundation.ts
+  s_af69a8fcb5bc8e::t_9989b44ac338dc 1-76
+skill-guides/orchestration.md
+  s_af69a8fcb5bc8e::t_b2867d4824df56 130-131
+skills/baymax-cli/SKILL.md
+  s_af69a8fcb5bc8e::t_c382ff3c30fad5 5
+src/cli/bundled-skill-guides.ts
+  s_af69a8fcb5bc8e::t_a22409f761ccf3 22,37-44,1541-1542,1867-1890,4613-4614,5155,5158
+src/cli/command-scoped-flag-help.ts
+  s_af69a8fcb5bc8e::t_82120ffe7efefc 6-35
+src/cli/handlers/issue-foundation-guide-gate.test.ts
+  s_af69a8fcb5bc8e::t_3c86176ab146b5 1-27
+src/cli/handlers/tasks-issue-foundation.test.ts
+  s_af69a8fcb5bc8e::t_782d6ba98081b3 1-202
+src/cli/handlers/tasks-issue-foundation.ts
+  s_af69a8fcb5bc8e::t_99097cdd7c540f 1-64
+src/cli/handlers/tasks.ts
+  s_af69a8fcb5bc8e::t_094b6e45207232 1,32-37
+src/cli/runtime/issue-reply-proof.ts
+  s_af69a8fcb5bc8e::t_53b0ccd957fe0c 1,11-16
+src/shared/bundled-skill-install-projections.ts
+  s_af69a8fcb5bc8e::t_9bafaafc1db1da 7
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_af69a8fcb5bc8e::t_5d700b1323f78e 126-132,1460-1465
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d702cb90dd0369e318009cbb5007312291039757",
+  "prompts": {},
+  "sessions": {
+    "s_af69a8fcb5bc8e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a0a6-fce5-7530-a6a6-08b3ff1574ef",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

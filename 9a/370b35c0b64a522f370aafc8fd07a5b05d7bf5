@@ -1,0 +1,25 @@
+src/main/runtime/multica/issue-workpad-projection.test.ts
+  s_5cc4f9aee4bf45::t_51b5dbd85e454b 27,34,47
+src/main/runtime/rpc/methods/issue-comment-mutation.ts
+  s_5cc4f9aee4bf45::t_51b5dbd85e454b 46,136-141,165-170
+src/main/runtime/rpc/methods/issue-remote-comment-forward.ts
+  s_5cc4f9aee4bf45::t_51b5dbd85e454b 138
+src/main/runtime/multica/issue-workpad-projection.ts
+  s_5cc4f9aee4bf45::t_51b5dbd85e454b 1-2,11-12,14,19,27,31,35,44-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9a370b35c0b64a522f370aafc8fd07a5b05d7bf5",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

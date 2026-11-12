@@ -1,0 +1,21 @@
+src/main/runtime/mission/mission-profile-store.ts
+  s_5cc4f9aee4bf45::t_71b6a7bcff7f82 10-11,34-42,47,85-88
+src/main/runtime/mission/xingyun-mission-scheduler.ts
+  s_5cc4f9aee4bf45::t_f5278e78eda01a 25-28,33-34,37-38,44,47-48,71-76,78-89,92-93,163,178-187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5162733a7753627d550fabf285ca9cfa3f9d42a3",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

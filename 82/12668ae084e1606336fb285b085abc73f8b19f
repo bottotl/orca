@@ -1,0 +1,23 @@
+skill-guides/dots-from-issue.md
+  s_236368761ac8e4::t_0d93621774ac2d 13,21-22
+src/cli/bundled-skill-guides.ts
+  s_236368761ac8e4::t_75837809a1b0a7 2729,2737-2738
+src/packages/dots-runtime/README.md
+  s_236368761ac8e4::t_b879ffe6a59d0c 486-493
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8212668ae084e1606336fb285b085abc73f8b19f",
+  "prompts": {},
+  "sessions": {
+    "s_236368761ac8e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d3ea-324a-7ae1-8359-e9347f7058b9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

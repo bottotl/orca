@@ -1,0 +1,23 @@
+src/renderer/src/components/team/TeamPage.tsx
+  s_fbb639584b783a::t_ca2ae1126d0528 172-182,184-196,228-274
+src/renderer/src/components/multica/roles/role-list.tsx
+  s_fbb639584b783a::t_ca2ae1126d0528 182
+src/renderer/src/components/multica/roles/role-list.test.tsx
+  s_fbb639584b783a::t_ca2ae1126d0528 185-208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dbfe8be333e958b3dc9d7bc19b0b4c514045bceb",
+  "prompts": {},
+  "sessions": {
+    "s_fbb639584b783a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d37e-7c89-7d00-a522-63b8fdb1a279",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/renderer/src/web/device-web-session.ts
+  s_6fb043b2af9d4d::t_34bc52405e4623 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "af53a9a24e45d025ee8f23d0f961f9618d9a0095",
+  "prompts": {},
+  "sessions": {
+    "s_6fb043b2af9d4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d001-dbff-7d73-afd0-67fd607ab4d7",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

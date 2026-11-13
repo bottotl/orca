@@ -1,0 +1,21 @@
+docs/dots-independent-runtime-plan.md
+  s_14ce6e44274e30::t_f414e542f53bab 3,48-55,71,73,75,77,79,114-121,135
+docs/dots-independent-runtime-progress.md
+  s_14ce6e44274e30::t_b5d005b8f1cd59 575-582
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "28ec123cbcd448d17341615eafd6251417320cde",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

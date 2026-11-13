@@ -1,0 +1,48 @@
+src/renderer/src/i18n/locales/zh.json
+  s_bbcb01140b993d::t_17d0498737b0f4 20308-20316
+  s_bbcb01140b993d::t_e2cf1add28e192 20317-20318
+src/renderer/src/components/settings/MagpieSettings.tsx
+  s_bbcb01140b993d::t_e2cf1add28e192 46
+  s_bbcb01140b993d::t_5a128562df7fa6 1-2,4-23,25-43,45,47-68
+  s_bbcb01140b993d::t_17d0498737b0f4 3,24,44
+src/renderer/src/components/settings/magpie-agent-install-prompt.ts
+  s_bbcb01140b993d::t_5a128562df7fa6 1-16
+src/renderer/src/i18n/locales/en.json
+  s_bbcb01140b993d::t_e2cf1add28e192 20356-20357
+  s_bbcb01140b993d::t_17d0498737b0f4 20347-20355
+src/renderer/src/components/settings/AgentToolSetup.tsx
+  s_bbcb01140b993d::t_17d0498737b0f4 41,141-146,154-169,210-211,216-221,283-288,312-317,341-342
+  s_bbcb01140b993d::t_e2cf1add28e192 42,335-336
+  s_bbcb01140b993d::t_3231e19cbc6b6b 1-40,43-120,122-140,147-153,170-209,212-215,222-282,289-311,318-334,337-339,343-352
+  s_bbcb01140b993d::t_fd35ddd47028ca 121,340
+src/renderer/src/components/settings/JdToolsAgentInstall.tsx
+  s_bbcb01140b993d::t_3231e19cbc6b6b 2-3,6,12-15,20-27
+  s_bbcb01140b993d::t_17d0498737b0f4 16-19
+src/renderer/src/components/settings/agents-search.ts
+  s_bbcb01140b993d::t_17d0498737b0f4 86-101
+  s_bbcb01140b993d::t_03dd2c98ac511f 85
+src/renderer/src/components/settings/AgentsPane.tsx
+  s_bbcb01140b993d::t_17d0498737b0f4 6,149
+src/renderer/src/components/settings/MagpieSettings.test.tsx
+  s_bbcb01140b993d::t_fd35ddd47028ca 1-104,106-200
+  s_bbcb01140b993d::t_e2cf1add28e192 105
+config/scripts/magpie-ui-smoke.mjs
+  s_bbcb01140b993d::t_0fdd2fd3d9334e 67
+  s_bbcb01140b993d::t_e2cf1add28e192 1-66,68-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "235e66e5b2b18bcf9231b09e2a31417c51109b95",
+  "prompts": {},
+  "sessions": {
+    "s_bbcb01140b993d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a139c8-0533-7213-bfe0-f84c048638bf",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

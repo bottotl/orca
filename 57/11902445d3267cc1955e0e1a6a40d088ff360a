@@ -1,0 +1,304 @@
+src/main/runtime/mission/mission-project-scope.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1
+src/main/runtime/runtime-extraction-regressions.test.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 4
+src/main/xteam/xteam-role-skill-live.test.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 7
+src/main/runtime/mission/mission-workspace-cleanup.test.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 13
+src/main/runtime/rpc/methods/issue-sedimentation-remote-worker.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 12
+src/main/runtime/multica/issue-workspace-material-manifest.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 10
+src/main/managed-server/docker/docker-orcad-update-pairing.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 5
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-attach-flow-input.ts
+  s_bc81ea575c0e64::t_4a4da7f57a1361 1-3
+src/main/native-chat/agent-session-wire/structured-agent-session-attach-transition.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 7
+src/main/daemon/launch/testing/daemon-launcher-driver-fixture.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 53
+src/main/runtime/isolated-workspace-persistence.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 5-6
+src/main/native-chat/agent-session-wire/structured-agent-session-selected-start-stop.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 6-7,9
+src/main/native-chat/agent-session-wire/structured-agent-session-host-initialization.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 5,12,14-15,17,20,22,26
+  s_bc81ea575c0e64::t_31a12887e9e7b1 1,52
+  s_bc81ea575c0e64::t_dd7fe70d5d9b71 53
+src/main/runtime/rpc/methods/orchestration/worker/local-worker-start-dispatch-run.ts
+  s_bc81ea575c0e64::t_dd7fe70d5d9b71 23
+src/main/native-chat/agent-session-wire/structured-agent-session-lifetime-wiring.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1,3-4
+src/main/runtime/rpc/methods/orchestration/worker/floating-worker-directory.test.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 7
+  s_bc81ea575c0e64::t_296f5ac7767e6d 6
+src/main/runtime/multica/session-host-proof.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 6
+src/main/native-chat/agent-session-wire/structured-agent-session-host-deletion.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 9
+src/main/daemon/session-ingest-throughput.bench.test.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 4
+src/main/runtime/sidebar-inputs/workspace-rows-visibility.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 3,10
+src/main/o2/o2-skill-service.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 16
+src/main/runtime/multica/issue-remote-workspace.test.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 7
+src/main/runtime/rpc/server/runtime-rpc-device-scope.ts
+  s_bc81ea575c0e64::t_d138b1113991dd 1
+src/main/native-chat/agent-session-wire/structured-agent-session-identity-transition.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 3
+src/main/runtime/multica/issue-accepted-run-proof.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 8
+src/main/plugins/installation/plugin-atomic-file-write.test.ts
+  s_bc81ea575c0e64::t_31a12887e9e7b1 1
+  s_bc81ea575c0e64::t_d138b1113991dd 2
+src/main/runtime/terminal-share-offer.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 13
+src/main/skills/install/skill-canonical-install-state.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1
+src/main/runtime/rpc/methods/orchestration/federation/remote-structured-worker-stop.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1
+src/main/daemon/server/daemon-request-router.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1
+src/main/o2/o2-skill-recommendations.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 8
+src/main/runtime/rpc/orchestration-floating-worker-start.test.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 3
+src/main/runtime/runtime-forge-task-cache.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 14
+src/main/skills/skill-prepared-package-install.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 3
+src/main/native-chat/agent-session-wire/host/structured-agent-session-host.ts
+  s_bc81ea575c0e64::t_f5b25fc10793c9 65,149
+src/main/runtime/role-loan-issuer.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 2
+src/renderer/src/components/native-chat/use-structured-agent-session-option-surface.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 8
+src/main/native-chat/agent-session-wire/structured-agent-session-command-reading.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 4
+src/main/native-chat/agent-session-wire/termination/structured-agent-session-workspace-sleep-stop.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 17
+src/main/native-chat/agent-session-wire/structured-agent-session-mutation-delegates.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 10
+src/main/managed-server/docker/docker-orcad-deploy.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 2
+src/main/managed-server/docker/docker-orcad-host-transport.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 5
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-create.ts
+  s_bc81ea575c0e64::t_4a4da7f57a1361 1
+src/renderer/src/components/missions/use-oxygense-board.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 3
+src/main/runtime/multica/issue-managed-ssh-codex-acceptance.ts
+  s_bc81ea575c0e64::t_d138b1113991dd 24
+src/main/runtime/rpc/methods/automation-plugin-observation-compatibility.test.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 12
+src/renderer/src/components/native-chat/native-chat-structured-prompt-view.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 4
+src/main/native-chat/agent-session-wire/structured-agent-session-conditional-display.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 10
+src/main/runtime/mission/mission-planning-repositories.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1
+src/main/runtime/shared-context-runtime.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 7
+src/main/managed-server/docker/docker-orcad-bootstrap-plan.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 2
+src/main/daemon/daemon-request-router-options.ts
+  s_bc81ea575c0e64::t_883c0f3a2dfb20 10
+  s_321c364e2a7b88::t_025d0f9fe9845b 1-9
+src/main/runtime/rpc/methods/assistant-event-subscription.ts
+  s_bc81ea575c0e64::t_d138b1113991dd 10
+src/renderer/src/components/native-chat/NativeChatStructuredTranscript.tsx
+  s_321c364e2a7b88::t_025d0f9fe9845b 2-4,8
+src/main/runtime/mobile-desktop-relay/mobile-relay-host-descriptions.ts
+  s_bc81ea575c0e64::t_d138b1113991dd 1
+src/renderer/src/components/native-chat/structured-agent-session-queued-cards.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 2
+src/main/runtime/repositories/runtime-project-group-controller.ts
+  s_bc81ea575c0e64::t_4a4da7f57a1361 1
+src/main/runtime/runtime-project-group-dependencies.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 6,10
+src/renderer/src/lib/workspace-session-unified-tabs.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 4
+src/main/ipc/ssh/ssh-target-crud-handlers.ts
+  s_bc81ea575c0e64::t_4a4da7f57a1361 1-3
+src/main/runtime/sidebar-inputs/workspace-rows-visibility.test.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 12
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-attach-flow.ts
+  s_bc81ea575c0e64::t_4a4da7f57a1361 1
+src/renderer/src/components/missions/issue-board-host-availability.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1
+src/main/orcad/orcad-managed-issue-model.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 4
+src/main/runtime/rpc/methods/orchestration/messaging/check-run-history.ts
+  s_bc81ea575c0e64::t_d138b1113991dd 1-2,4
+src/main/native-chat/agent-session-wire/structured-agent-session-rejected-send-retry.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 4-5
+src/main/runtime/rpc/methods/registered-rpc-method.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 10,40,42-48,51-54,91-92,94,96-105,112,122-127,137-138,141-143,145,148-149
+  s_bc81ea575c0e64::t_883c0f3a2dfb20 111,115,121,136,140,146-147,150
+  s_bc81ea575c0e64::t_f5b25fc10793c9 116-119
+  s_bc81ea575c0e64::t_4fd8e8603ed531 3-5,8-9,106-110,113-114,120,128-132,139
+src/main/claude/claude-structured-launch-capabilities.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 3
+src/main/runtime/plugin-assistant-options.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 3
+src/main/plugins/plugin-startup-budget.test.ts
+  s_bc81ea575c0e64::t_d138b1113991dd 13
+src/main/missing-local-project-cleanup.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 18
+src/main/runtime/rpc/methods/orchestration/worker/worker-start-agent-placement.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 6
+src/main/native-chat/agent-session-wire/recovery/structured-agent-session-restart-continuation-envelope.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1
+src/main/shared-context/proxy-connection.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 8
+src/main/runtime/mobile-cloud-relay/account-relay-peers.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 5
+src/main/native-chat/agent-session-wire/structured-agent-session-queued-drain-deps.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1-3,5-6
+src/main/runtime/rpc/methods/agent-launch/agent-launch-cwd-resources.test.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 3
+  s_bc81ea575c0e64::t_ec4f023cfd08f7 2
+src/main/runtime/runtime-folder-workspace-create.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 5
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-host-delivery.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 2
+src/main/runtime/existing-folder-workspace.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 5
+src/main/native-chat/agent-session-wire/structured-agent-session-entry-delegates.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1-3
+src/main/runtime/rpc/methods/orchestration/federation/remote-attachment-exit-release.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1
+  s_bc81ea575c0e64::t_b6a549f20a098f 3
+src/main/runtime/orchestration/structured-mailbox-pointer-ownership.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 3
+  s_bc81ea575c0e64::t_06f7d594c23583 1
+src/main/agent-hooks/first-work-branch-naming.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 8
+src/main/orcad/orcad-daemon-session-client-fixture.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 9
+src/main/native-chat/agent-session-wire/structured-agent-session-turns-options.ts
+  s_321c364e2a7b88::t_b31b9ec0c8901c 4-7
+src/main/runtime/rpc/dispatcher-call-types.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 3
+src/main/runtime/assistant-event-worker-input.ts
+  s_bc81ea575c0e64::t_d138b1113991dd 2
+src/renderer/src/components/native-chat/MulticaCloudConversation.tsx
+  s_321c364e2a7b88::t_025d0f9fe9845b 12
+src/main/o2/o2-skill-release-check.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 12
+src/main/runtime/orca-runtime-exports.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1,6,12,21-22
+  s_321c364e2a7b88::t_b31b9ec0c8901c 13-16,23-26
+  s_bc81ea575c0e64::t_4a4da7f57a1361 5,9-11
+src/main/codex/codex-structured-acquisition-attempt.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 5
+src/renderer/src/components/native-chat/structured-agent-session-knowledge-send.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 15
+src/main/runtime/multica/host-key-challenge-proof.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 2
+src/main/runtime/structured-agent-launch-sources.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 12
+  s_bc81ea575c0e64::t_d138b1113991dd 11
+src/main/native-chat/agent-session-wire/providers/structured-agent-session-provider-support.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 5
+src/main/runtime/rpc/methods/issue-sedimentation-execution.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 16
+src/main/orcad/orcad-owner-pairing-command.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 3
+src/main/runtime/rpc/mobile-context-proxy-authority.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 4-5
+src/main/runtime/rpc/server/runtime-relay-pairing-offer.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 5-6
+src/main/runtime/isolated-workspace-runtime-bindings.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 2
+src/main/native-chat/agent-session-journal/journal-read-contract.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 7-8
+src/main/runtime/rpc/methods/structured-agent-session-turn-completion-stream.test.ts
+  s_bc81ea575c0e64::t_d138b1113991dd 1,7
+src/main/runtime/runtime-automation-delete.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 2-3
+src/renderer/src/components/missions/use-issue-board.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 19
+src/main/codex/codex-isolated-launch.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1
+src/main/native-chat/agent-session-wire/structured-agent-session-launch-admission.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1
+src/main/managed-server/lifecycle/orcad-incumbent.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 16,25
+src/main/native-chat/agent-session-wire/structured-agent-session-activation.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1
+src/main/runtime/runtime-retired-worktree-names.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1
+src/main/native-chat/agent-session-wire/structured-agent-session-context-input.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 6,8
+  s_bc81ea575c0e64::t_ecac4591155553 11
+src/main/runtime/rpc/mobile-context-proxy-socket.test.ts
+  s_bc81ea575c0e64::t_d138b1113991dd 10
+src/renderer/src/lib/issue-workspace-preparation-flow.test.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 20
+src/main/shared-context/proxy-host-proof.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 13
+src/main/runtime/rpc/methods/issue-sedimentation-worker.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 14
+src/renderer/src/components/native-chat/native-chat-composer-types.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1-4,18-21
+src/main/plugins/plugin-workspace-execution-context.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 4
+src/main/runtime/agent-terminal-plan-host.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1
+src/main/native-chat/agent-session-wire/structured-agent-session-context-refresh.test.ts
+  s_bc81ea575c0e64::t_dd7fe70d5d9b71 1
+src/main/runtime/plugin-assistant-global-intent.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1,5
+src/main/runtime/structured-agent-mcp-launch.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 4
+src/main/native-chat/agent-session-wire/recovery/structured-agent-session-restart-continuation.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1
+src/main/runtime/runtime-automation-run-reads.ts
+  s_321c364e2a7b88::t_025d0f9fe9845b 1
+src/main/runtime/orchestration/db/runs/run-session-scope.ts
+  s_bc81ea575c0e64::t_120cc7fab23c6c 4
+src/main/runtime/orchestration/structured-session-mailbox-addresses.ts
+  s_bc81ea575c0e64::t_8243cb0c7334d7 2
+src/main/runtime/plugin-assistant-remote-reports.ts
+  s_bc81ea575c0e64::t_49c3d76c3f4ba0 17
+src/main/runtime/plugin-assistant-remote-task-open.ts
+  s_bc81ea575c0e64::t_59897ebf976e9a 4
+src/main/runtime/rpc/methods/orchestration/federation/role-federated-worker.ts
+  s_bc81ea575c0e64::t_332adecb1fb080 8
+src/main/runtime/rpc/methods/orchestration/structured-workers/structured-worker-tab-retirement.test.ts
+  s_bc81ea575c0e64::t_b1b3db6b779fb0 1-2
+src/main/runtime/rpc/orchestration-session-caller.test.ts
+  s_bc81ea575c0e64::t_039156deb85189 1
+src/main/runtime/runtime-workspace-reference-file.ts
+  s_bc81ea575c0e64::t_f54c22c6f5dfe8 5
+src/main/skills/skill-install-package-input.ts
+  s_bc81ea575c0e64::t_cd7591a76c3210 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5711902445d3267cc1955e0e1a6a40d088ff360a",
+  "prompts": {},
+  "sessions": {
+    "s_321c364e2a7b88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca5e-8adf-7e31-bcf7-d3d506e95fa1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bc81ea575c0e64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca69-c2dc-7c51-8ff0-a8d56b5dbe30",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

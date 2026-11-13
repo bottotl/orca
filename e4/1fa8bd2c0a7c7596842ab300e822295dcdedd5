@@ -1,0 +1,36 @@
+config/scripts/ci/sharding/ci-shard-timing-import.mjs
+  h_851b282587dcc2 6
+config/scripts/desktop-distribution/runtime-verification/packaged-process-host.test.mjs
+  h_851b282587dcc2 11
+config/scripts/electron-builder-native-variants.test.mjs
+  h_851b282587dcc2 7
+config/scripts/localization/catalog-validation/verify-localization-catalog.test.mjs
+  h_851b282587dcc2 26
+config/scripts/localization/catalog-validation/verify-localization-catalogs.test.mjs
+  h_851b282587dcc2 25
+config/scripts/orcad-distribution/prebuilds/orcad-prebuild-compat-addons.mjs
+  h_851b282587dcc2 8
+config/scripts/orcad-distribution/server-bundle/session-scanner-service-smoke.test.mjs
+  h_851b282587dcc2 6,28
+config/scripts/orcad-entry-output.test.mjs
+  h_851b282587dcc2 5
+config/scripts/orcad-fs-safe-compat.mjs
+  h_851b282587dcc2 6
+config/scripts/replay-openclaw-consolidation.mjs
+  h_851b282587dcc2 9
+config/scripts/replay-openclaw-manager-search.mjs
+  h_851b282587dcc2 6
+src/main/runtime/orchestration/db/runs/run-session-scope.test.ts
+  h_851b282587dcc2 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e41fa8bd2c0a7c7596842ab300e822295dcdedd5",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

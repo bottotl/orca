@@ -1,0 +1,19 @@
+docs/audits/dots-memory-remaining-acceptance-matrix-2026-10-20.md
+  s_a08a49d5cd10d0::t_aa9ac2462bd03c 3,17-19,28-29,31,34,48-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d5bff08d2d29f50d6b8fc94201a0b79cf4ddaf10",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

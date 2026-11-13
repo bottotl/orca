@@ -1,0 +1,38 @@
+src/renderer/src/components/feature-wall/ConnectIntegrationsList.tsx
+  s_6ad40112d2f3b3::t_9dc5329247964d 143
+src/renderer/src/i18n/locales/zh.json
+  s_6ad40112d2f3b3::t_9dc5329247964d 13-15,19894
+src/main/o2/o2-auth-status.test.ts
+  s_6ad40112d2f3b3::t_9dc5329247964d 4-16,88-107
+src/main/o2/o2-auth-status.ts
+  s_6ad40112d2f3b3::t_9dc5329247964d 6-7,23-24
+src/shared/o2-auth-status.ts
+  s_6ad40112d2f3b3::t_9dc5329247964d 2,17
+src/renderer/src/i18n/locales/en.json
+  s_6ad40112d2f3b3::t_9dc5329247964d 13-15
+config/scripts/jd-tools-ui-smoke.mjs
+  s_6ad40112d2f3b3::t_9dc5329247964d 142
+src/renderer/src/components/status-bar/XingyunCliStatusRow.tsx
+  s_6ad40112d2f3b3::t_9dc5329247964d 1-47
+src/renderer/src/components/status-bar/O2AuthStatusSegment.test.tsx
+  s_6ad40112d2f3b3::t_9dc5329247964d 150-182
+src/renderer/src/components/status-bar/O2AuthStatusSegment.tsx
+  s_6ad40112d2f3b3::t_9dc5329247964d 2,11,138,149-159
+  s_6ad40112d2f3b3::t_c5aa2adde09b8a 160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7753ac6f26eb10373bde98ef57b2c82932042d01",
+  "prompts": {},
+  "sessions": {
+    "s_6ad40112d2f3b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f78-ce2e-7813-bc7c-bfadcfd38738",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

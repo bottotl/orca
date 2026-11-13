@@ -1,0 +1,19 @@
+src/main/managed-server/docker/docker-orcad-host-transport.ts
+  s_a08610e97206d3::t_88e4bc974bdf5b 74-76,81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ac63ab95bed2de80481018eb5f739b1c7c63cd5b",
+  "prompts": {},
+  "sessions": {
+    "s_a08610e97206d3": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "0ada554d-956a-4cc2-a4a1-3c25d79b901a",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

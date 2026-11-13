@@ -1,0 +1,33 @@
+feedback-salvage-evidence/20261111-baseline-extra.txt
+  s_6e80e8c894f77f::t_7b5db44cb2babb 1-1519
+feedback-salvage-evidence/20261111-baseline.txt
+  s_6e80e8c894f77f::t_5ee788e44aca5a 1-1364
+feedback-salvage-evidence/20261111-final-extra.txt
+  s_6e80e8c894f77f::t_1be7ca23eccbb1 1-1519
+feedback-salvage-evidence/20261111-gate.txt
+  s_6e80e8c894f77f::t_260c6bcf962766 1-1221
+feedback-salvage-evidence/20261111-targeted.txt
+  s_6e80e8c894f77f::t_b4991e1b9a1334 1-14
+feedback-salvage-evidence/REPORT.md
+  s_6e80e8c894f77f::t_edb3e42f6eb6fc 3,5,7-15,17,19,21-26,28
+feedback-salvage-evidence/baseline-tests.txt
+  s_6e80e8c894f77f::t_53701f777145e5 1-1482
+feedback-salvage-evidence/current-tests.txt
+  s_6e80e8c894f77f::t_c1b8ea31d595bb 1-3220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b545ee61c87cef1f50116ea5d469d9540ad3767e",
+  "prompts": {},
+  "sessions": {
+    "s_6e80e8c894f77f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca61-f15b-7963-8e56-74534103f8f4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

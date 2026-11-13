@@ -1,0 +1,48 @@
+src/main/agent-hooks/installation/scripts/hook-script-outside-orca.test.ts
+  h_851b282587dcc2 87
+src/main/agent-hooks/installation/scripts/managed-hook-script-refresh.test.ts
+  h_851b282587dcc2 135-138
+src/main/agent-hooks/installation/scripts/managed-hook-stdin-lifecycle.test.ts
+  h_851b282587dcc2 169,215-217
+src/main/agent-hooks/installation/scripts/managed-hook-timeout.test.ts
+  h_851b282587dcc2 63-65,114-119
+src/main/agent-hooks/server/last-status-store.ts
+  h_851b282587dcc2 1,34-37
+src/main/agent-hooks/server/server-runtime-env.ts
+  h_851b282587dcc2 1,62-63
+src/main/agent-hooks/server/testing/accepted-replies/server-accepted-reply.test.ts
+  h_851b282587dcc2 37,41
+src/main/agent-hooks/server/testing/http/server-hook-http-ingest.test.ts
+  h_851b282587dcc2 35,39,74,79,127,131,173,180,184
+src/main/agent-hooks/server/testing/permissions/server-claude-permission-batch-release.test.ts
+  h_851b282587dcc2 34,38
+src/main/agent-hooks/server/testing/providers/opencode/server-opencode-tui-identity.test.ts
+  h_851b282587dcc2 42-44,48
+src/main/agent-hooks/server/testing/publication/server-status-listener-fanout.test.ts
+  h_851b282587dcc2 167-168,170,174
+src/main/agent-hooks/server/testing/replay/spool.test.ts
+  h_851b282587dcc2 225,256,264-266
+src/main/agent-hooks/server/testing/telemetry/server-prompt-sent-telemetry.test.ts
+  h_851b282587dcc2 141,145,157,162
+src/main/codex/trust/hooks/codex-interrupt-hook-trust.test.ts
+  h_851b282587dcc2 8
+src/main/command-code/hook-service.test.ts
+  h_851b282587dcc2 157-158
+src/main/hermes/hook-service.test.ts
+  h_851b282587dcc2 493-494
+src/main/text-generation/source-control-agent-hook-isolation.test.ts
+  h_851b282587dcc2 19-20,35-36
+src/main/text-generation/source-control-wsl-launch.test.ts
+  h_851b282587dcc2 64,74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "46c5e8626efd13ab41f22c240930c34692879989",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+src/cli/core-handler-groups.ts
+  s_3e186bff080414::t_04ab6b32a6a709 33
+src/cli/handlers/core.ts
+  s_3e186bff080414::t_068c9213869189 13-48,86-104
+src/cli/handlers/from-issue-cli-auth.ts
+  s_3e186bff080414::t_b619cf51958a9d 2-4,17,38
+src/cli/specs/core.ts
+  s_3e186bff080414::t_e9e87b28816f89 43-55
+src/main/cli/xingyun-cli-sso-shim.test.ts
+  s_3e186bff080414::t_b6d6bd41ac62ff 1-17
+src/main/cli/xingyun-cli-sso-shim.ts
+  s_3e186bff080414::t_f8dbc927472ebb 1-34
+src/main/runtime/agent-session/environment/structured-session-child-env.ts
+  s_3e186bff080414::t_f8eb07440367ae 7,21,112-113,119-126
+src/shared/xingyun/external-xingyun-host.ts
+  s_3e186bff080414::t_e5ba3d53abf0a3 11-13,40
+src/shared/xingyun/xingyun-cli-process.ts
+  s_3e186bff080414::t_c66848a7daf9b8 25-26,30
+src/shared/xingyun/xingyun-o2-cli-invoke.test.ts
+  s_3e186bff080414::t_19b7a1c0d0a260 1-14
+src/shared/xingyun/xingyun-o2-cli-invoke.ts
+  s_3e186bff080414::t_3f5b97edfef594 1-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3adf4b72783210e2b7c74dc8aa46bb9397cd0d78",
+  "prompts": {},
+  "sessions": {
+    "s_3e186bff080414": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "eb9037aa-02d7-4f69-99d4-3bfa96b0d570",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

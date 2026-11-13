@@ -1,0 +1,25 @@
+src/main/runtime/multica/builtin-xteam-waker-role-pack.test.ts
+  s_779dbd11d2aa08::t_9e3b4645c8f8f6 25-26,28-29,37-39
+src/main/runtime/multica/builtin-xteam-waker-roles/manifest.json
+  s_779dbd11d2aa08::t_d38c759f05c840 3-4
+src/main/runtime/multica/builtin-xteam-waker-roles/roles/xteam-pm.json
+  s_779dbd11d2aa08::t_3caad0fd5deb1b 6
+src/main/runtime/multica/role-default-installation.test.ts
+  s_779dbd11d2aa08::t_f5d1abaa38f20a 48-55,62-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e3830bea671a959ffeda319a8681146e7d18eafb",
+  "prompts": {},
+  "sessions": {
+    "s_779dbd11d2aa08": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ae3cf4c1-f97a-499d-a249-7af6cbe6efd7",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

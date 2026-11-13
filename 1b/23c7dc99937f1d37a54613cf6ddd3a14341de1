@@ -1,0 +1,19 @@
+package.json
+  s_db6e6089821ad1::t_8e880c51c8a497 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1b23c7dc99937f1d37a54613cf6ddd3a14341de1",
+  "prompts": {},
+  "sessions": {
+    "s_db6e6089821ad1": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "947af57a-ed99-4d7b-b3b3-2da7ef590422",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

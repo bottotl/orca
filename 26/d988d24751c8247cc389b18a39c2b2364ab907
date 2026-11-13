@@ -1,0 +1,41 @@
+tests/e2e/web-runtime-session-terminal-host-authority.unit.test.ts
+  s_bb136521f9bac0::t_5f0fe642c283dc 700,761
+  s_bb136521f9bac0::t_a7ed819390324a 12,29,46
+tests/e2e/terminal-agent-pane-launch.unit.test.ts
+  s_bb136521f9bac0::t_5f0fe642c283dc 172
+  s_bb136521f9bac0::t_18812a013aeaf5 168
+src/main/ipc/runtime-environments/runtime-environment-abortable-requests.ts
+  s_8d72c15822336d::t_53e8acc71330df 72-73,82
+tests/e2e/helpers/issue-analytics-journal.ts
+  s_8d72c15822336d::t_b983627823c202 3,12-13
+tests/e2e/helpers/issue-run-exploration-journal.ts
+  s_8d72c15822336d::t_874be4d2f10c6f 3,62-63,241-242
+tests/e2e/helpers/issue-run-usage-journal.ts
+  s_8d72c15822336d::t_d7b8ee69e19366 4,77-78
+tests/e2e/relay-acceptance-production.test-fixture.ts
+  s_8d72c15822336d::t_9c5fc6004b9d49 4,6-7,10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "26d988d24751c8247cc389b18a39c2b2364ab907",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bb136521f9bac0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce83-c0bb-7b81-a9c8-8110d8bbd0f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

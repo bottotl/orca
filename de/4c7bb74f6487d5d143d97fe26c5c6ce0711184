@@ -1,0 +1,45 @@
+src/main/plugins/plugin-host-method-bindings.ts
+  s_97c523e2502010::t_502316cc80aa6b 15-19,93-112
+src/main/plugins/plugin-host-methods.ts
+  s_97c523e2502010::t_8e89379f721359 127-130
+src/main/plugins/plugin-native-action-target.test.ts
+  s_97c523e2502010::t_6d51949ec24483 1-142
+src/main/plugins/plugin-native-action-target.ts
+  s_97c523e2502010::t_809ed26f66e522 1-52
+src/main/plugins/plugin-native-remote-directory.ts
+  s_97c523e2502010::t_99638b225d7092 1-69
+src/renderer/src/components/right-sidebar/PluginAgentChoiceDialog.tsx
+  s_97c523e2502010::t_2d3f47eb5e0944 1-62
+src/renderer/src/components/right-sidebar/PluginPanel.test.tsx
+  s_97c523e2502010::t_068959931ec6ae 2
+src/renderer/src/components/right-sidebar/PluginPanel.tsx
+  s_97c523e2502010::t_d70bdaffae7a3b 1-2,54-60,104-127,159-165,295-310
+src/renderer/src/components/right-sidebar/plugin-panel-native-actions.test.ts
+  s_97c523e2502010::t_03018f59227856 1-97
+src/renderer/src/components/right-sidebar/plugin-panel-native-actions.ts
+  s_97c523e2502010::t_d396dbecc445e8 1-108
+src/shared/plugins/plugin-capabilities.ts
+  s_97c523e2502010::t_22a76b9ce34a5b 17-18,40-42
+src/shared/plugins/plugin-host-api.ts
+  s_97c523e2502010::t_5ca43bad7fa136 2,129
+src/shared/plugins/plugin-native-action-contract.ts
+  s_97c523e2502010::t_54a9c7b2595280 1-29
+src/shared/plugins/plugin-native-api-specs.ts
+  s_97c523e2502010::t_64881d234372f0 1-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "de4c7bb74f6487d5d143d97fe26c5c6ce0711184",
+  "prompts": {},
+  "sessions": {
+    "s_97c523e2502010": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1330a-f216-7f93-bdb3-6e9b61eb355e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

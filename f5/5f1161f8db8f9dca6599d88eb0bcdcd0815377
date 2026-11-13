@@ -1,0 +1,19 @@
+src/main/runtime/multica/host-role-cloud-sync.ts
+  s_f0b989f2d03cd1::t_444c8c78b49669 13,32,40-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f55f1161f8db8f9dca6599d88eb0bcdcd0815377",
+  "prompts": {},
+  "sessions": {
+    "s_f0b989f2d03cd1": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "81464c7a-515e-418e-ab30-acb7a6458e89",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

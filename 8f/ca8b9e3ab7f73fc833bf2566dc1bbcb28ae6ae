@@ -1,0 +1,47 @@
+config/scripts/baymax-runtime-update-artifacts.mjs
+  s_6f97f53e3a8abc::t_9f69fa1f889ef1 4,20,41-53,106
+config/scripts/baymax-runtime-update-artifacts.test.mjs
+  s_ec26399a868038::t_9709014a9fa679 1-131
+config/scripts/orcad-template-test-fixture.mjs
+  s_4937023feae624::t_e11e85e5b093c0 35-38,47-49
+config/scripts/publish-baymax-release.mjs
+  s_6f97f53e3a8abc::t_01ccfb348a67b7 40-46,58
+config/scripts/publish-baymax-update.mjs
+  s_6f97f53e3a8abc::t_c53aeca4381dab 16-18
+config/scripts/verify-packaged-orcad-template.cjs
+  s_6f97f53e3a8abc::t_c1e1e81dbf4205 3,161-165,211
+docs/readme/baymax-updates.md
+  s_4937023feae624::t_0f2ff2109ea48a 15-20,25-29,59-60,152-170,176,182-183,193-196,204,212-215,223-224,238-240,246-260
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8fca8b9e3ab7f73fc833bf2566dc1bbcb28ae6ae",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_6f97f53e3a8abc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1af6c-45aa-7af0-aaaf-e78add1810f6",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_ec26399a868038": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b00a-c97e-7472-a28d-c17ba0a72743",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+mobile/src/components/mobile-agent-icon-assets.ts
+  s_76576d46abb62b::t_a8c1d5aaf29b83 45-46
+mobile/src/test-support/mobile-agent-icon-assets-node.ts
+  s_76576d46abb62b::t_0c6a21a1284f7d 43-44
+src/renderer/src/i18n/locales/de.json
+  s_76576d46abb62b::t_c39d452fe8baeb 1451
+src/renderer/src/i18n/locales/en.json
+  s_76576d46abb62b::t_3fb6c2df6685fb 1690
+src/renderer/src/i18n/locales/es.json
+  s_76576d46abb62b::t_b47480fc501f7b 998
+src/renderer/src/i18n/locales/fr.json
+  s_76576d46abb62b::t_594bb0539f2304 1224
+src/renderer/src/i18n/locales/ja.json
+  s_76576d46abb62b::t_37b8a58614d823 991
+src/renderer/src/i18n/locales/ko.json
+  s_76576d46abb62b::t_e6ab3b681c876b 991
+src/renderer/src/i18n/locales/pt.json
+  s_76576d46abb62b::t_7cd5a031a28fd4 2385
+src/renderer/src/i18n/locales/ru.json
+  s_76576d46abb62b::t_5c362a1c88b964 1495
+src/renderer/src/i18n/locales/tr.json
+  s_76576d46abb62b::t_96f9481038a3a6 1427
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_76576d46abb62b::t_8659470a96563d 1401
+src/renderer/src/i18n/locales/zh.json
+  s_76576d46abb62b::t_976000daef5692 993
+src/renderer/src/lib/agent-catalog-entries-secondary.ts
+  s_76576d46abb62b::t_90244ca6708b60 158,160,162
+src/renderer/src/lib/agent-favicon-assets.ts
+  s_76576d46abb62b::t_84fe63646309f6 33,70
+src/shared/agent-launch/catalog/tui-agent-display-names.ts
+  s_76576d46abb62b::t_ffcb812560516b 51
+src/shared/agent-launch/catalog/tui-agent-favicon-domains.ts
+  s_76576d46abb62b::t_0a5754cdc8f6e6 36-37
+src/shared/agent-status/presentation/agent-type-label.ts
+  s_76576d46abb62b::t_1946c0122a13b5 38
+src/shared/ai-vault/contracts/ai-vault-types.ts
+  s_76576d46abb62b::t_452b1d973fe854 90
+src/shared/joycode-startup.test.ts
+  s_76576d46abb62b::t_4d420ba01e644d 8-11,13,39,51-72
+src/shared/skill-install-providers.ts
+  s_76576d46abb62b::t_ff7b2f9c149aa6 270
+src/shared/source-control/ai/generation/commit-message-agent-specs-secondary.ts
+  s_76576d46abb62b::t_8761f7c82623e3 288
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a33e93e53e2e00ec3f2d94e7f19cf43a28ed9f8c",
+  "prompts": {},
+  "sessions": {
+    "s_76576d46abb62b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2a79bdcf-bbc2-470c-aa00-9e480956fc72",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

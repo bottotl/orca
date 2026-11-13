@@ -1,0 +1,25 @@
+src/packages/dots-runtime/scripts/build.mjs
+  s_cef3ba87418c98::t_68604e50186cba 103
+src/packages/dots-runtime/src/from-issue-paired-cli.ts
+  s_cef3ba87418c98::t_e7c1bb2ca73e4e 1-112
+src/packages/dots-runtime/src/paired-execution.ts
+  s_cef3ba87418c98::t_8c0437f38e122c 20-24,48-49,62-73,75,80,122-124
+src/packages/dots-runtime/src/profile.ts
+  s_cef3ba87418c98::t_f57afd539017c4 2,234-245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "195739944783171d10b342ea75fa1875c38b0e50",
+  "prompts": {},
+  "sessions": {
+    "s_cef3ba87418c98": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "62fff03a-7abb-4385-be98-8088b44318f0",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+src/packages/dots-runtime/src/owner-execution-queue.ts
+  h_851b282587dcc2 1,21-26
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  h_851b282587dcc2 27,30,33,95,175,177-178,183,186-190
+src/renderer/src/components/group-chat/load-available-direct-role-contacts.ts
+  h_851b282587dcc2 30-37,79-82,84-93,105
+src/renderer/src/components/group-chat/resolve-local-direct-contact-host.ts
+  h_851b282587dcc2 1-26
+src/renderer/src/components/group-chat/use-direct-role-contact-rows.ts
+  h_851b282587dcc2 1-27
+src/renderer/src/components/team/team-created-conversation.test.tsx
+  h_851b282587dcc2 12,18-19,49,52,101-103,219-227,247,259-264,266,269-273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "da647c87d8bc3e5ba69af739e6cd35b10aed8d78",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

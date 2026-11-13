@@ -1,0 +1,31 @@
+src/main/runtime/multica/issue-managed-ssh.test-fixture.ts
+  s_5cc4f9aee4bf45::t_e03a57c222bba5 136
+src/main/runtime/multica/issue-managed-node-ssh.test-fixture.ts
+  s_5cc4f9aee4bf45::t_e03a57c222bba5 152
+src/main/runtime/multica/issue-managed-ssh-ui-acceptance.test.ts
+  s_5cc4f9aee4bf45::t_e03a57c222bba5 40
+src/main/runtime/multica/issue-knowledge-real-provider.test-fixture.ts
+  s_5cc4f9aee4bf45::t_e03a57c222bba5 51
+src/main/runtime/multica/issue-managed-ssh-codex-acceptance.ts
+  s_5cc4f9aee4bf45::t_e03a57c222bba5 3,49,55,58,64,78,84,120,132-133,136,141,145-157
+src/main/runtime/multica/issue-managed-node-ssh-native-acceptance.ts
+  s_5cc4f9aee4bf45::t_f92cae7ae345ec 4,91,108,132
+src/main/runtime/multica/issue-managed-ssh-issue-acceptance.ts
+  s_5cc4f9aee4bf45::t_af90d5daf776b3 3,102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "40a518a0ce6c35e9c503d5e4a48a280c306e63a5",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

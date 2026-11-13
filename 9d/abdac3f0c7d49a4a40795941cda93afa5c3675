@@ -1,0 +1,23 @@
+src/main/automations/automation-chat-run-observation.ts
+  s_b287b36cdcfda0::t_8d18087361000e 106,116-134
+src/main/automations/runtime-chat-run-observer.test.ts
+  s_b287b36cdcfda0::t_7b623f75656db0 87-109
+src/main/automations/runtime-chat-run-observer.ts
+  s_b287b36cdcfda0::t_682d91900bb527 192-196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9dabdac3f0c7d49a4a40795941cda93afa5c3675",
+  "prompts": {},
+  "sessions": {
+    "s_b287b36cdcfda0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf24-76c2-7533-bc3e-6759cc0a7d38",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

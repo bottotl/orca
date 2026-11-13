@@ -1,0 +1,19 @@
+config/flaky-test-pattern-baseline.txt
+  s_bb136521f9bac0::t_6659bc7fc161ef 920
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bfa7adef100827124166d4e7c2bacb97f78261a5",
+  "prompts": {},
+  "sessions": {
+    "s_bb136521f9bac0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce83-c0bb-7b81-a9c8-8110d8bbd0f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

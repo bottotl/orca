@@ -1,0 +1,42 @@
+src/main/runtime/workspaces/removal/worktree-removal-agent-trust-cleanup.test.ts
+  s_b287b36cdcfda0::t_5c9fd041f3ba21 35-36
+  s_b287b36cdcfda0::t_a3f5de18bef0e5 46,48
+src/main/runtime/multica/issue-comment-run-control.test.ts
+  s_96c50e0a12d35e::t_36f9b2301678cf 196-199,201,203,207
+src/main/runtime/plugin-assistant-remote-reports.test.ts
+  s_b287b36cdcfda0::t_15f742edc37fd4 73-75
+src/main/runtime/rpc/methods/orchestration/orchestration-check-ambiguous-caller.test.ts
+  s_96c50e0a12d35e::t_035bbe1902b9cd 81-82,84-85,91-92
+src/main/ipc/repos-nested-import.test.ts
+  s_b287b36cdcfda0::t_bc958ec19bd548 93-97,99,106
+src/main/runtime/multica/issue-skill-candidate-adoption.test.ts
+  s_b287b36cdcfda0::t_1504b41cb36db2 14-15
+src/main/runtime/rpc/methods/automations/automation-runs-preview.test.ts
+  s_96c50e0a12d35e::t_2f2b8cf1aa6c35 51,60
+src/main/runtime/rpc/methods/orchestration/worker/floating-worker-directory.test.ts
+  s_b287b36cdcfda0::t_70defd93f9d51e 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2ed1c53968211a74ff7b852b8102bc18d80d1949",
+  "prompts": {},
+  "sessions": {
+    "s_96c50e0a12d35e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf8a-a1ce-7732-8e72-7136eabf1be9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b287b36cdcfda0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf24-76c2-7533-bc3e-6759cc0a7d38",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

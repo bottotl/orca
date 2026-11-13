@@ -1,0 +1,19 @@
+src/renderer/src/components/group-chat/load-available-direct-role-contacts.ts
+  s_c2612d35cc0edc::t_ed7614de7a5155 82-87,90,95-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4c3af809b4b55ad8fdf0e2f9fb0c4f570432a0b4",
+  "prompts": {},
+  "sessions": {
+    "s_c2612d35cc0edc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c9d9-ba25-79b1-807b-e5c0538d95dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+src/renderer/src/components/multica/roles/role-editor.tsx
+  s_1feb922a22fbbd::t_76704287723a32 116-119
+  s_1feb922a22fbbd::t_6fcaf20c34637e 21,30,54,115
+src/renderer/src/components/multica/roles/role-manager.test.tsx
+  s_1feb922a22fbbd::t_bf32ed41bf5138 134
+  s_1feb922a22fbbd::t_8815d520b554d9 179,312-313
+  s_1feb922a22fbbd::t_9cf5691964dc98 10-11,46-51,133,135,314,479-505
+src/main/jme/jme-assistant-receiver.test.ts
+  s_1feb922a22fbbd::t_c07947928cef7e 23-24,26-27,31,39,77
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 65
+  s_1feb922a22fbbd::t_01ca18a3b0b65c 405,419,428,431-435
+  s_1feb922a22fbbd::t_499fddcbdd2812 1,397-404,406-418,420-427,429-430
+src/renderer/src/i18n/locales/en.json
+  s_1feb922a22fbbd::t_c07947928cef7e 28466-28467
+  s_13806c22687414::t_b494953dd60497 28487
+  s_1feb922a22fbbd::t_ec7ab672f353a1 28468-28486
+src/renderer/src/components/multica/roles/choose-role-runtime.tsx
+  s_1feb922a22fbbd::t_ec7ab672f353a1 1
+  s_1feb922a22fbbd::t_76704287723a32 92,95
+  s_1feb922a22fbbd::t_01ca18a3b0b65c 23,63,86-91,93-94,96-102
+  s_1feb922a22fbbd::t_2ccf44311519c8 2-22,24-62,64-85
+src/renderer/src/components/team/TeamPage.tsx
+  s_1feb922a22fbbd::t_01ca18a3b0b65c 12-27
+  s_1feb922a22fbbd::t_32e3b0d6f04984 1-2,4-6,8-11,28-29,31,33-35,37-40,43-44,47-49,51
+src/renderer/src/components/multica/roles/role-nav.test.tsx
+  s_1feb922a22fbbd::t_01ca18a3b0b65c 17,24-30
+src/renderer/src/i18n/locales/zh.json
+  s_d0e720dc0a0f74::t_63dd15e11eb73c 23611
+  s_1feb922a22fbbd::t_ec7ab672f353a1 23596-23610,23612-23617
+src/renderer/src/components/multica/roles/role-nav.tsx
+  s_1feb922a22fbbd::t_01ca18a3b0b65c 25
+  s_1feb922a22fbbd::t_6d63074aba2ac1 7-9,15
+docs/dots-general-architecture.md
+  s_1feb922a22fbbd::t_aed3ab66291e6b 3
+docs/dots-general-implementation.md
+  s_1feb922a22fbbd::t_848918eb4a5b1f 5-13,43,206-237
+docs/dots-v4-cloud-release.md
+  s_1feb922a22fbbd::t_5a58881ed81c31 1,3,43-127
+src/main/ipc/jdme-sandbox-base-image-handlers.ts
+  s_1feb922a22fbbd::t_f2674a59220dc5 42-43,45,57,114-119
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_1feb922a22fbbd::t_07fb39ee5c97c8 72-77,105,155-160
+src/main/jdme-sandbox-slots/jdme-sandbox-base-image-client.ts
+  s_1feb922a22fbbd::t_93a6cfc95e971f 19,64-67,135,140,194-207
+src/main/jdme-sandbox-slots/jdme-sandbox-base-image-service.ts
+  s_1feb922a22fbbd::t_18398e79b02902 68-74
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.ts
+  s_1feb922a22fbbd::t_c1efb10d9348a0 125-139,168,173,271-276,289-293
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_1feb922a22fbbd::t_8f3ce5987a39f6 101-103
+src/main/jme/bothub-message-client.test.ts
+  s_1feb922a22fbbd::t_b27ead1edf4fbb 215
+src/main/jme/bothub-message-client.ts
+  s_1feb922a22fbbd::t_495a05f4730012 125-130
+src/main/jme/bothub-message-types.ts
+  s_1feb922a22fbbd::t_af86060db2f89f 35
+src/main/jme/cloud-dots-channel.ts
+  s_1feb922a22fbbd::t_dd685ed78f35a4 6,61-75
+src/main/jme/jme-assistant-channel-sync.test.ts
+  s_1feb922a22fbbd::t_15071e8debd644 66-67,100,409-441
+src/main/jme/jme-assistant-receiver.ts
+  s_1feb922a22fbbd::t_78d6d72dcc1cb6 2,235-238,285,290-291
+src/main/jme/jme-channel-journal.ts
+  s_1feb922a22fbbd::t_692ec47855728a 117-122
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_1feb922a22fbbd::t_e6eb58686ea041 32-35,110-113
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_1feb922a22fbbd::t_2718b2c383e759 10,29
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  s_1feb922a22fbbd::t_f303a71e36a480 30,101
+src/renderer/src/components/expert-teams/ExpertTeamsPage.tsx
+  s_1feb922a22fbbd::t_7ca9140496c4eb 3,162
+src/renderer/src/components/expert-teams/use-expert-team-host-data.ts
+  s_1feb922a22fbbd::t_4c22f30516ea08 57,105
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBuildLogDialog.test.tsx
+  s_1feb922a22fbbd::t_8f583a4ce41c0c 10,13,33-41,135-136,142-144,164-169,201,206-228
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBuildLogDialog.tsx
+  s_1feb922a22fbbd::t_2bac7e3d955b17 13,22,59,69-70,74-76,89,119-120,129-136,140,151,162,168,170,174,186,285,288-292,295-303
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxContainerCreationCard.test.tsx
+  s_1feb922a22fbbd::t_ebfcf52cfb9732 168-185,187,194,200-215
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxContainerCreationCard.tsx
+  s_1feb922a22fbbd::t_bd48f92196e63b 55-58,143-144
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotsPage.tsx
+  s_1feb922a22fbbd::t_f80849f3372672 375-388
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-error-message.ts
+  s_1feb922a22fbbd::t_f373d4847a9328 98-99
+src/renderer/src/components/multica/IssueCloudReadNotice.fixture.tsx
+  s_1feb922a22fbbd::t_9ef92f21f0ecdd 13-29
+src/renderer/src/components/multica/IssueCloudReadNotice.test.tsx
+  s_1feb922a22fbbd::t_9783f0f4bd1b17 1-3,5,7-28
+src/renderer/src/components/multica/IssueCloudReadNotice.tsx
+  s_1feb922a22fbbd::t_795ef72101e620 6-7,10,19
+src/renderer/src/components/multica/roles/draft-session-setup.tsx
+  s_1feb922a22fbbd::t_bb1d328878f7df 31,40,49
+src/renderer/src/components/multica/roles/role-builder-panel.tsx
+  s_1feb922a22fbbd::t_62ac025e37331b 13,19,85-91
+src/renderer/src/components/multica/roles/role-builder-setup.tsx
+  s_1feb922a22fbbd::t_8e201f9457a42a 11
+src/renderer/src/components/multica/roles/role-manager.tsx
+  s_1feb922a22fbbd::t_333d4c266d97a3 3,20,92,100,118,124,190-193,215,242,267-268,270-271,292-295
+src/renderer/src/runtime/issue-cloud-read-error.test.ts
+  s_1feb922a22fbbd::t_f41dca768db740 6-9
+src/renderer/src/runtime/issue-cloud-read-error.ts
+  s_1feb922a22fbbd::t_f7e0972484b2ad 5-7
+src/shared/jdme-sandbox-build-log.ts
+  s_1feb922a22fbbd::t_b2512fbaf4a0b4 24,26
+src/shared/jdme-sandbox-slots.ts
+  s_1feb922a22fbbd::t_c4fb0b94426bb1 322-323
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d7887fda8733bd674e88b01c5cd5c44e57363020",
+  "prompts": {},
+  "sessions": {
+    "s_13806c22687414": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a72d-ed06-79d2-9b87-aa9c00abde50",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1feb922a22fbbd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a765-08e0-7941-a5b6-30a20eb9362a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
+    "s_d0e720dc0a0f74": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a2e-ecd0-7cd3-9de6-6a7d104382a7",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

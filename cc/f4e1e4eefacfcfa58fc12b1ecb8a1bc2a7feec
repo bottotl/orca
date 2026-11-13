@@ -1,0 +1,47 @@
+src/renderer/src/components/group-chat/GroupChatLayout.tsx
+  s_662b6a5b7b867e::t_b6de7964a938b8 66
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_662b6a5b7b867e::t_b4f6164cd4e722 162,164,168,187,191,231,234
+src/renderer/src/components/group-chat/GroupConversationDetailsHeader.tsx
+  s_662b6a5b7b867e::t_b0db452eabec75 51,85,95
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_662b6a5b7b867e::t_e8b82d286f0361 94,107,115,118-119,124,134,140-141,167,169,195,199,205,241,262-263,272,293,317,336,338-339,344,349,354,363
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_662b6a5b7b867e::t_45392428e43728 139
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  s_662b6a5b7b867e::t_c5856c2d6cf744 101,105
+src/renderer/src/components/group-chat/GroupThreadNavigation.tsx
+  s_662b6a5b7b867e::t_be0e4347f3c2e3 90,102
+src/renderer/src/components/multica/roles/cloud-my-host-roles-browse.test.tsx
+  s_662b6a5b7b867e::t_4b361a569bc586 36-44
+src/renderer/src/components/multica/roles/cloud-my-host-roles-browse.tsx
+  s_662b6a5b7b867e::t_48b59b1dcb77a4 42-58
+src/renderer/src/components/multica/roles/role-nav.tsx
+  s_662b6a5b7b867e::t_4b57752a5bbb93 86
+src/renderer/src/i18n/locales/en.json
+  s_662b6a5b7b867e::t_3f255af74d320f 29724-29734
+src/renderer/src/i18n/locales/zh.json
+  s_662b6a5b7b867e::t_a25e7e75f72fa3 24426-24436
+src/renderer/src/web/CloudGroupChatShell.tsx
+  s_662b6a5b7b867e::t_280fdfd5113be4 72
+src/renderer/src/web/cloud-workbench-group-chat.test.ts
+  s_662b6a5b7b867e::t_a8a5bda8ad0fa9 46-83
+src/renderer/src/web/cloud-workbench-issue-api.ts
+  s_662b6a5b7b867e::t_90818747b8ea8b 4,80-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ccf4e1e4eefacfcfa58fc12b1ecb8a1bc2a7feec",
+  "prompts": {},
+  "sessions": {
+    "s_662b6a5b7b867e": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "216a0dbc-9b0f-453b-b8ea-b5cf705a2d0c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,176 @@
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1,142
+src/renderer/src/components/group-chat/use-group-message-live-status.ts
+  s_5cc4f9aee4bf45::t_bfb18c9e9881fc 266
+  s_5cc4f9aee4bf45::t_975a6732d24f93 3,67,102-104,106,179-181,184-187,215-218,223,252,254,258
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackDialog.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 28,43-45,179-238,240-245,258-303
+  s_5cc4f9aee4bf45::t_b2924ac12c9344 135-138
+config/scripts/diagnostics/memory-soak/guard-process-tree.mjs
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-162
+src/renderer/src/components/group-chat/GroupThreadRenameDialog.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 10,17,37-38,41,53-54,57,61,66-68
+  s_5cc4f9aee4bf45::t_dde1fb8358d3b7 39-40,55-56
+src/renderer/src/components/group-chat/GroupThreadCardActions.test.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-83
+src/renderer/src/runtime/group-conversation-dissolve-client.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-36
+src/shared/group-chat/group-conversation.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 300
+src/shared/group-chat/group-conversation-request.test.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1,267-289
+  s_5cc4f9aee4bf45::t_cd90ec31784f01 290
+src/renderer/src/components/group-chat/GroupConversationMember.fixture.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 64-65,106,155-171
+config/scripts/diagnostics/memory-soak/run-soak.mjs
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-124
+config/scripts/diagnostics/memory-soak/renderer-metrics.mjs
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-45
+config/scripts/diagnostics/memory-soak/summarize-heaps.mjs
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-73
+src/renderer/src/components/group-chat/jme-unmatched-role-hint.test.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-67
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 53-54,120,122,128,130-137
+src/renderer/src/components/group-chat/GroupConversationMember.test.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 10,99-182
+src/renderer/src/components/group-chat/GroupManagementActions.fixture.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-107
+src/renderer/src/components/group-chat/use-group-execution.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 3,258
+src/renderer/src/components/group-chat/GroupConversationDissolveControls.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 12,66-68,73-74,84-88,91,104,115-118,120,122-123,211-220,222-223,225-231,236,265-267,269-277,280-281
+  s_5cc4f9aee4bf45::t_c56d5e065a8afa 111-112,119,121
+  s_5cc4f9aee4bf45::t_9b9bf0fbfed61c 113,133-136,200,221,224,233,268,278-279
+config/scripts/diagnostics/memory-soak/launch.mjs
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-200
+src/renderer/src/components/group-chat/GroupSquadRenameAction.test.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-66
+src/shared/group-chat/group-conversation-request.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 20,41-47
+src/shared/group-chat/group-thread-rename.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 17
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 105-109
+src/renderer/src/runtime/group-conversation-dissolve-client.test.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-46
+src/renderer/src/components/group-chat/group-conversation-side-panel.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 13-14,21,46,57
+src/renderer/src/components/group-chat/GroupSquadDissolveAction.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 2-30,32-43,45,47-66
+  s_5cc4f9aee4bf45::t_ca0e19cabd4ac3 1,31,44,46
+src/renderer/src/components/group-chat/GroupConversationCreateForm.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 130,133-137,142
+  s_5cc4f9aee4bf45::t_bfb18c9e9881fc 139
+config/scripts/diagnostics/memory-soak/guard-process-tree.test.mjs
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-117
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_5cc4f9aee4bf45::t_bfb18c9e9881fc 139,167
+  s_5cc4f9aee4bf45::t_975a6732d24f93 2-3,41,51,59-69,138,140-141,161-166,168-169,267-277
+config/scripts/diagnostics/memory-soak/RESULTS.md
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-42
+src/renderer/src/components/group-chat/GroupSquadRenameAction.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 3-42,44-60,63-87
+  s_5cc4f9aee4bf45::t_5ebf03c290ba18 1-2,43,61-62
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 68,70,78
+  s_5cc4f9aee4bf45::t_c8133f2a72b69f 71,84-86,100-102
+src/renderer/src/components/group-chat/GroupThreadCardActions.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 3-51,54,65-69,77-81,83-93,95-106,108-116,118-140,142,144-145,147-156,158-160,163-170
+  s_5cc4f9aee4bf45::t_67c18cf53d852b 1-2,52-53,55-64,70-76,82,94,107,117,141,143,146,157,161-162
+src/renderer/src/components/sidebar/sidebar-feedback/SidebarFeedbackDialog.test.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 28,40,60,78,85,93,103-147
+src/shared/group-chat/group-conversation-thread.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 31-36
+src/renderer/src/components/group-chat/GroupConversationMembersList.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1,41,56-67,97-101,104
+config/scripts/diagnostics/memory-soak/capture-heap.mjs
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-41
+src/renderer/src/components/group-chat/group-conversation-role-selection.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 3-4,46-47,50,53-57,59-61,63-69
+src/renderer/src/components/group-chat/group-conversation-role-selection.test.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 4-5,62,67-116
+src/renderer/src/components/group-chat/GroupThreadNavigation.test.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 21,23
+  s_5cc4f9aee4bf45::t_344565dda859b5 4,9-12,15
+  s_5cc4f9aee4bf45::t_8695ded8834a9d 2
+src/renderer/src/runtime/group-conversation-client.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 3,20,29-30,76-86,272,277-279,299-305
+config/scripts/diagnostics/memory-soak/owned-dev.mjs
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-41
+config/scripts/diagnostics/memory-soak/launch.test.mjs
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-164
+src/renderer/src/components/group-chat/group-chat-display.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 25
+src/renderer/src/components/group-chat/GroupConversationMessages.test.tsx
+  s_5cc4f9aee4bf45::t_344565dda859b5 4,9-15
+  s_5cc4f9aee4bf45::t_975a6732d24f93 114,119,137,140,147-149,169-172,197
+  s_5cc4f9aee4bf45::t_dd8081bdb2fdf9 2,37,70,100
+src/shared/plugins/languages/protected-copy-keys.json
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1209-1211,1213
+  s_5cc4f9aee4bf45::t_bfb18c9e9881fc 1263-1280
+config/scripts/diagnostics/memory-soak/README.md
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-38
+src/shared/group-chat/group-thread-command.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 17-27
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackDialog.fixture.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-41
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_5cc4f9aee4bf45::t_bfb18c9e9881fc 336-337
+  s_5cc4f9aee4bf45::t_975a6732d24f93 34,322-328,330-335,338-349
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 73-74,91
+src/renderer/src/components/group-chat/GroupSquadDissolveAction.test.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-67
+src/renderer/src/components/group-chat/GroupConversationDialog.test.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 48,84
+config/scripts/diagnostics/memory-soak/report-metrics.mjs
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-108
+src/renderer/src/i18n/locales/en.json
+  s_5cc4f9aee4bf45::t_975a6732d24f93 3-7,29643-29666,29680,29682
+src/renderer/src/components/group-chat/GroupThreadNavigation.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 2-5,19-21,24-25,34,40-44,83,135-158,160,162-183
+  s_5cc4f9aee4bf45::t_ee83d2ddb3ee40 161
+src/renderer/src/components/group-chat/use-group-conversation.test.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 63-91
+src/renderer/src/components/group-chat/use-group-message-live-status.test.tsx
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-283
+src/shared/group-chat/group-deletion-command.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-37
+src/renderer/src/components/group-chat/jme-unmatched-role-hint.ts
+  s_5cc4f9aee4bf45::t_975a6732d24f93 1-52
+package.json
+  s_5cc4f9aee4bf45::t_975a6732d24f93 3
+src/renderer/src/i18n/locales/zh.json
+  s_5cc4f9aee4bf45::t_975a6732d24f93 3-7,24386-24409,24423,24425,24427,24429,24431-24433,24436-24438,24646,24650,24653-24654
+src/renderer/src/components/group-chat/GroupCloudBorrowedRolePanel.tsx
+  s_5cc4f9aee4bf45::t_0d51362d4008fb 29,97
+src/renderer/src/components/group-chat/GroupConversationJme.tsx
+  s_5cc4f9aee4bf45::t_706b99f360ceaa 8,51,80-81,87
+src/renderer/src/components/group-chat/GroupExecutionErrorNotice.tsx
+  s_5cc4f9aee4bf45::t_fb7a02784615da 3,7,13,23
+src/renderer/src/components/group-chat/group-role-borrowed-select.ts
+  s_5cc4f9aee4bf45::t_9e10c3ca5c407c 2,10,12,15,18,20
+src/renderer/src/components/multica/roles/role-collaboration-status.ts
+  s_5cc4f9aee4bf45::t_60a615d94b719b 2,116-117,121-125,142,148-150
+src/renderer/src/i18n/en-runtime-required.json
+  s_5cc4f9aee4bf45::t_09993d1f803ccc 2392,2427,2434,2441
+src/renderer/src/runtime/issue-cloud-read-error.ts
+  s_5cc4f9aee4bf45::t_472866e9116e8a 2,14-17,23-24,30,42,52,59,73,84,94,103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "16e3cefb5ff20bcab56922a0ff27907978cd01f4",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

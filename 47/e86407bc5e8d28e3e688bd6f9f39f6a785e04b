@@ -1,0 +1,47 @@
+skill-stubs/baymax-cli.md
+  s_903f28a6876d89::t_ddccfce533a4a4 14-20
+src/shared/integration-diagnostics.ts
+  s_903f28a6876d89::t_a76333917c6ab1 5-7
+skills/baymax-cli/SKILL.md
+  s_903f28a6876d89::t_fc94e5afe277a9 8-9,47-53
+src/renderer/src/components/settings/jd-tools-agent-install-prompt.ts
+  s_903f28a6876d89::t_008f6902e8929c 12-13,19
+skill-guides/baymax-cli.md
+  s_903f28a6876d89::t_ddccfce533a4a4 8-9,28,30-34
+src/cli/handlers/integration-diagnostics.test.ts
+  s_903f28a6876d89::t_7bf637ebea2ad8 70-84
+src/cli/bundled-skill-guides.ts
+  s_903f28a6876d89::t_fc94e5afe277a9 18,21,39,135
+skill-guides/baymax-cli/references/integrations.md
+  s_903f28a6876d89::t_008f6902e8929c 45,160-161,187-215
+  s_903f28a6876d89::t_a422c5c14b7e18 80-81,84-85,237
+  s_903f28a6876d89::t_a76333917c6ab1 159
+  s_903f28a6876d89::t_ddccfce533a4a4 82-83,216-236
+src/renderer/src/components/settings/jd-tools-agent-install-prompt.test.ts
+  s_903f28a6876d89::t_7bf637ebea2ad8 32-42
+src/shared/bundled-skill-install-projections.ts
+  s_903f28a6876d89::t_fc94e5afe277a9 7
+src/cli/specs/diagnostics.ts
+  s_903f28a6876d89::t_bd29ecca77e732 9,15-16
+src/main/o2/integration-diagnostics.ts
+  s_903f28a6876d89::t_bd29ecca77e732 13-36,179-184
+src/main/o2/integration-diagnostics.test.ts
+  s_903f28a6876d89::t_7bf637ebea2ad8 8-13,21,55-96
+  s_903f28a6876d89::t_b56ffac4a90f95 97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "47e86407bc5e8d28e3e688bd6f9f39f6a785e04b",
+  "prompts": {},
+  "sessions": {
+    "s_903f28a6876d89": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1785d-3845-7003-8a35-c3992975b042",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,784 @@
+src/renderer/src/components/group-chat/GroupRoleField.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1,6,10,19-20,22-47,51-53,55,57-60,62,68-69,80-81,122-144,146-147,149-157,159-162,165-167,185-188,190-194,200-207,216-312
+src/renderer/src/components/group-chat/GroupThreadTitleActions.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-63
+src/renderer/src/components/multica/stage-picker.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-124
+src/renderer/src/components/dots/DotsFirstConfiguration.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-60,62-159
+  s_efd977ee097d73::t_57d04469791e5c 61
+src/shared/dots-backend-migration.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-153
+src/shared/group-chat/group-conversation-dissolve.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-256
+src/shared/multica/issue-bridge.ts
+  s_efd977ee097d73::t_1403cf34282ab2 68
+src/packages/dots-runtime/package.json
+  s_efd977ee097d73::t_1403cf34282ab2 6-7,9-13,25,33-34,37,43-44,48,51-52,54-56,58-60
+src/main/runtime/runtime-rpc/runtime-rpc-mobile-method-routing.ts
+  s_efd977ee097d73::t_1403cf34282ab2 82-83,96-97
+src/main/ipc/runtime-environments/runtime-environment-runtime-pinned-send.ts
+  s_efd977ee097d73::t_1403cf34282ab2 10-12,29,83-84
+  s_efd977ee097d73::t_c3436b8230b12f 9
+src/cli/handlers/session.ts
+  s_efd977ee097d73::t_1403cf34282ab2 80-84,95-96
+src/main/runtime/cloud-dots-defaults.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1,6,9,24-40,46-47,52-56,58-74,76-77,79-84
+src/main/dots-memory/openclaw/memory-embedding-vector.ts
+  s_efd977ee097d73::t_1403cf34282ab2 5-8
+src/main/dots-memory/memory-core-render.ts
+  s_efd977ee097d73::t_1403cf34282ab2 47
+src/renderer/src/components/dots/DotsTicketPanel.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-143
+src/main/runtime/legacy-cloud-dots.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-33
+src/main/runtime/cloud-dots-plan-preparation-fixture.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-165
+src/main/dots-memory/memory-dsh-forget.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-196
+src/renderer/src/components/group-chat/group-conversation-role-selection.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-57
+AGENTS.md
+  s_efd977ee097d73::t_1403cf34282ab2 140-147
+mobile/src/dots/MobileIndependentDotsScreen.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-130
+src/main/managed-server/docker/docker-orcad-deploy.ts
+  s_efd977ee097d73::t_1403cf34282ab2 37,71-99,113
+src/shared/dots-migration-session.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-207
+src/shared/group-chat/group-agent-membership.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-57
+mobile/src/cloud-account/mobile-cloud-account-runtime.native.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-7
+src/main/dots-memory/memory-owner-archive.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-61
+src/main/runtime/runtime-rpc-account-relay-transport.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 9,19-22,57-59,65-98,105-109,130-131,298-345,428-430
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-5,8,13,19,23,28-33,36-38,41-43,45-47,51-52,54-59,61-64,76-103,105-112,119-126,165-174,178-190,216,228,245-256,280-324,335-359,361-376,391-397
+  s_efd977ee097d73::t_e0674706267b43 104
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 3,12-14,28,34-35,52-57,72-80,83,87,90-101,116-118,128-139,174-182,186,195-219,271-285,287-288,295-298,320-324
+src/renderer/src/components/group-chat/GroupConversationSquadTasks.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-163,165-198,204-214,216-248,250-347
+  s_efd977ee097d73::t_3d22d5291892a3 164,199-203,215,249
+src/renderer/src/components/group-chat/group-conversation-role-selection.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-26
+mobile/src/dots/MobileDotsFirstConfiguration.web.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-454
+src/packages/dots-runtime/src/paired-execution.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-146
+src/renderer/src/components/group-chat/GroupConversationSquadTaskCreateDialog.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-180,182-190
+  s_efd977ee097d73::t_cae67dfceb462e 181
+src/main/dots-memory/memory-entry-source-exclusion.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 75-84,233,292,443,462,529,557,574
+src/main/runtime/multica/issue-cloud-account.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1,5-8,10-12
+src/packages/dots-runtime/test/native-model-configuration.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 1-263
+src/renderer/src/components/dots/DotsPersonalSource.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-106
+src/renderer/src/components/dots/DotsThreadPanel.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-163
+src/renderer/src/components/group-chat/GroupChatLayout.fixture.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-105
+src/renderer/src/components/group-chat/use-group-conversation.ts
+  s_efd977ee097d73::t_1403cf34282ab2 10-14,36-39,42,65,68,71,80-84,91-94,116,119,124,150-156
+src/main/dots-memory/memory-journal-observer.ts
+  s_efd977ee097d73::t_1403cf34282ab2 80-84
+src/renderer/src/components/group-chat/group-conversation-squad-toolbar.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-58
+src/renderer/src/components/group-chat/use-group-files.ts
+  s_efd977ee097d73::t_1403cf34282ab2 12-16,108-111,119-120
+src/renderer/src/i18n/locales/en.json
+  s_efd977ee097d73::t_2b768bbbf73aa0 28928-28954,29153-29156
+  s_efd977ee097d73::t_1403cf34282ab2 1312-1314,19785-19786,23318,23401-23407,28633-28635,28687-28723,28829-28830,28892-28927,28955-29012,29014-29152,29157-29177
+  s_efd977ee097d73::t_6516d959d4b383 29013
+src/main/dots-memory/memory-file-precise-edit.ts
+  s_efd977ee097d73::t_1403cf34282ab2 6,8,17,25-27,30-39,41-42
+src/renderer/src/web/cloud-workbench-jd-sso-api.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 5,47,52
+mobile/src/dots/MobileDotsApiConfiguration.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-209
+src/main/runtime/legacy-cloud-dots.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-53
+src/main/managed-server/docker/docker-orcad-update-pairing.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-53
+src/packages/dots-runtime/test/default-deepseek-model.test.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 1-5,7,9-148
+  s_efd977ee097d73::t_d0317469368ca0 6,8
+src/main/jme/cloud-dots-backend-selection.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-13
+src/shared/group-chat/group-conversation-thread.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-30
+src/main/dots-memory/memory-search-snapshot.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1,12-15,17-30,73-84
+src/renderer/src/components/multica/issue-detail.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 5,272-276
+src/renderer/src/web/CloudWorkbench.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 94,114-115,143-190,458,460,462
+src/main/runtime/group-chat/group-conversation-history.ts
+  s_efd977ee097d73::t_1403cf34282ab2 11-15,17
+src/main/runtime/multica/issue-create.ts
+  s_efd977ee097d73::t_1403cf34282ab2 96
+src/renderer/src/components/group-chat/GroupThreadRenameDialog.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-22
+src/renderer/src/web/device-web-session.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-44
+src/shared/multica/issue-menu-properties.ts
+  s_efd977ee097d73::t_1403cf34282ab2 8
+config/tsconfig.node.json
+  s_efd977ee097d73::t_1403cf34282ab2 19-21
+src/main/dots-memory/memory-entry-source-exclusion.ts
+  s_efd977ee097d73::t_1403cf34282ab2 3,16
+src/renderer/src/components/group-chat/GroupThreadNavigation.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-159
+src/shared/dots-api-configuration.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-51
+mobile/app/h/[hostId]/dots.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-6
+mobile/src/dots/MobileDotsPersonalSource.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-101
+src/renderer/src/components/dots/use-dots-lifecycle.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-51
+src/renderer/src/components/group-chat/GroupConversationDissolveControls.tsx
+  s_efd977ee097d73::t_667cfb7ea2dd44 151-154
+  s_efd977ee097d73::t_1403cf34282ab2 1-34,36-40,42-56,58-110,112-118,120-126,128-134,136-143,145-150,155-160,162-168,170-186,188-191,193-198,200-209,211-232,234-242,244-259
+  s_efd977ee097d73::t_baef64b327a4d3 35,41,57,111,119,127,135,144,161,169,187,192,199,210,233,243
+src/shared/assistant-owner-archive.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-53
+mobile/src/dots/use-open-mobile-dots.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 5-7,9,21,26
+src/main/runtime/rpc/methods/assistant-facade.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-4,6-9,147-177
+  s_efd977ee097d73::t_0d34cc63760d4c 178
+src/renderer/src/web/cloud-workbench-client.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 4,69-70,145,154,165,180,278
+src/renderer/src/components/multica/cloud-issue-jme-panel.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 202-203,210-217,224-226
+src/renderer/src/components/sidebar/JdSsoIdentityRow.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 33,73,94,100,112,114,116-117,163
+src/renderer/src/components/group-chat/GroupConversationRoleSlotCard.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-32,34-64
+  s_efd977ee097d73::t_f56022fca932ad 33
+.oxfmtrc.json
+  s_efd977ee097d73::t_1403cf34282ab2 8
+mobile/src/dots/MobileDotsFirstConfiguration.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-392
+src/shared/dots-desktop-conversation-client.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-101
+src/shared/group-chat/group-conversation-dissolve-copy.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-61
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 9,11,17,20,87-90,153,267-280
+src/shared/group-chat/group-thread-rename.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-24
+src/packages/dots-runtime/src/profile.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1,3,7-20,24-27,29,40-43,83-98,103-144
+mobile/src/i18n/locales/zh-Hant.json
+  s_efd977ee097d73::t_1403cf34282ab2 3946-4104
+src/main/plugins/plugin-assistant-profile.ts
+  s_efd977ee097d73::t_1403cf34282ab2 73-75
+src/main/dots-memory/openclaw/memory-forget-kernel.ts
+  s_efd977ee097d73::t_1403cf34282ab2 60-78,97
+src/renderer/src/web/web-runtime-client-error.ts
+  s_efd977ee097d73::t_1403cf34282ab2 8,14-15,22,29-48,51-52
+src/renderer/src/components/group-chat/group-message-process-affordance.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-37
+src/packages/dots-runtime/src/independent-process-env.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-36
+src/renderer/src/web/cloud-workbench-client.ts
+  s_efd977ee097d73::t_1403cf34282ab2 7,36,45,50,110-112,116,119
+mobile/src/dots/DotsInstanceProvider.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-2,7,9,11-12,14,17
+src/main/runtime/runtime-rpc/runtime-rpc-lifecycle.ts
+  s_efd977ee097d73::t_1403cf34282ab2 41,277-282,304
+src/packages/dots-runtime/test/native-schedule-wake.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 1-199
+mobile/src/dots/mobile-assistant-entry-routes.ts
+  s_efd977ee097d73::t_1403cf34282ab2 5,12-13
+src/packages/dots-runtime/src/idle-wake.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-96
+src/renderer/src/web/CloudWorkbench.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 2,16-18,29-31,76-83,109-115,120-129,132,139,166-170,173-184,208,213,226
+src/main/dots-memory/memory-file-entry-source.ts
+  s_efd977ee097d73::t_1403cf34282ab2 23-32,138
+src/main/runtime/multica/issue-cloud-request.ts
+  s_efd977ee097d73::t_1403cf34282ab2 84-102
+src/packages/dots-runtime/src/personal-api-discovery.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-54
+src/shared/dots-conversation.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-298
+mobile/src/dots/MobileIndependentDotsConversation.web.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-84
+src/shared/group-chat/group-conversation-request.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-266
+src/renderer/src/components/group-chat/GroupConversationCreateForm.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-54,56-57,59-124,126-160,162-181
+  s_efd977ee097d73::t_27eacdd7ed5346 55,58,125,161
+src/shared/dots-localization/configuration-view.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-82
+mobile/src/dots/mobile-assistant-archive-operations.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-54
+src/packages/dots-runtime/src/xingyun-collection/state-store.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-235
+src/renderer/src/web/cloud-workbench-sandbox-api.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-2,5-6,8-73
+src/main/dots-memory/memory-daily-recall.ts
+  s_efd977ee097d73::t_1403cf34282ab2 19-20,37
+src/main/dots-memory/memory-file-mutation.ts
+  s_efd977ee097d73::t_1403cf34282ab2 35,60,131,133,214
+mobile/src/dots/DotsAssistantCard.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 93-114,116,134,152,161,223
+src/main/ipc/runtime-environments/runtime-environment-transport-routing.ts
+  s_efd977ee097d73::t_1403cf34282ab2 123,141,158,167,169-170
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_efd977ee097d73::t_1403cf34282ab2 2-6,26-30
+  s_efd977ee097d73::t_fd82d68b1acf3e 1
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_efd977ee097d73::t_1403cf34282ab2 4,12,54,57,59,61-80,86,89-92,95,114-118,138,142-148,150-160,171,191,194-195,220,240-244
+mobile/src/dots/mobile-independent-dots-client.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-82
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 77-91,94-102,104-108,112,177-178
+config/scripts/check-path-literal-ratchet.test.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 100-101,109
+src/cli/handlers/session.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 389-437
+src/main/dots-memory/memory-dsh-consolidation-source.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-220
+src/main/dots-memory/memory-file-write-receipt.ts
+  s_efd977ee097d73::t_1403cf34282ab2 12-13,16,32,77-109
+src/packages/dots-runtime/src/xingyun-collection-api.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-6
+src/renderer/src/web/DeviceAccountLogin.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-79
+src/main/ipc/runtime-environments/runtime-environment-support-routing.ts
+  s_efd977ee097d73::t_1403cf34282ab2 36,94
+src/renderer/src/components/group-chat-demo/GroupChatDemoInspector.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 38-39
+src/renderer/src/web/web-runtime-relay-refusal.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-71
+src/packages/dots-runtime/src/xingyun-collection/index.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-23
+src/packages/dots-runtime/test/native-schedule-import.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 1-176
+src/renderer/src/web/CloudWorkbenchDots.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-175
+src/packages/dots-runtime/test/native-lifecycle-status.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 1-56
+src/packages/dots-runtime/test/native-migration-fixture.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 1-68
+src/main/dots-memory/memory-file-entry-exclusion-capture.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-120
+src/renderer/src/components/group-chat/GroupConversationDialog.fixture.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-42
+src/renderer/src/runtime/runtime-assistant-client.ts
+  s_efd977ee097d73::t_1403cf34282ab2 2-6,104-135
+  s_efd977ee097d73::t_d7dc63e7e07351 1
+src/shared/dots-default-deepseek-model.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-234
+src/packages/dots-runtime/src/xingyun-watch.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-60
+src/main/dots-memory/memory-daily-recall-source.ts
+  s_efd977ee097d73::t_1403cf34282ab2 12-13,27
+src/main/dots-memory/memory-owner-archive.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-78
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 2,7-11,15,18-19,26,30,34,49-58,165-171
+mobile/src/dots/DotsInstanceProvider.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 3-6,14,28-29,31,34-36
+src/main/dots-memory/memory-dsh-consolidation.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-221
+src/main/dots-memory/memory-store-schema.ts
+  s_efd977ee097d73::t_1403cf34282ab2 2,17-34
+config/i18next.config.ts
+  s_efd977ee097d73::t_1403cf34282ab2 11-13
+src/main/managed-server/docker/docker-orcad-bootstrap-plan.ts
+  s_efd977ee097d73::t_1403cf34282ab2 20,87
+config/scripts/check-test-file-runners.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 27-32
+  s_efd977ee097d73::t_e9cd82ca333e92 26
+src/main/runtime/group-chat/group-conversation-delivery.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-211
+src/main/dots-memory/openclaw/memory-forget-entry-sources.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-41
+src/renderer/src/components/team/TeamPage.tsx
+  s_efd977ee097d73::t_8588de7ee4a1ed 112,114-115,117-138,140-142,144-148,150-151,154-161,166-169
+  s_efd977ee097d73::t_1403cf34282ab2 1-2,15-16,20-31,55-74,111,113,116,139,143,149,177,183
+mobile/src/host-screen/host-screen-header.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 109-110
+src/main/runtime/group-chat/group-conversation-binding.ts
+  s_efd977ee097d73::t_1403cf34282ab2 5,13-14,29-52,64-66,73,80
+mobile/app.json
+  s_efd977ee097d73::t_1403cf34282ab2 19
+src/packages/dots-runtime/src/xingyun-collection/collect.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-264
+mobile/src/dots/MobileDotsTickets.web.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-151
+src/main/dots-memory/memory-entry-source-exclusion-ranges.ts
+  s_efd977ee097d73::t_1403cf34282ab2 2,39-41,65,75-77
+src/main/dots-memory/memory-dsh-read-exposure.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-92
+src/renderer/src/components/group-chat/GroupMemberRemovalDialog.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-62
+src/renderer/src/components/team/use-team-conversation-route.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-78
+src/main/dots-memory/memory-entry-source-anchor-schema.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-43
+src/packages/dots-runtime/src/xingyun-collection/observation-cursor.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-98
+src/renderer/src/web/web-runtime-connection-auth.ts
+  s_efd977ee097d73::t_1403cf34282ab2 9,41,73,109-113
+src/renderer/src/components/dots/IndependentDotsConversation.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-285
+src/main/ipc/runtime-environments/runtime-environment-shared-control-policy.ts
+  s_efd977ee097d73::t_1403cf34282ab2 6-75
+src/main/runtime/group-chat/group-conversation-reply.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 44-57
+src/main/runtime/group-chat/group-conversation-reply.ts
+  s_efd977ee097d73::t_1403cf34282ab2 2-5,7-10,18-22,25-26,35-36,65-82
+  s_efd977ee097d73::t_757058fd87065a 83
+src/renderer/src/components/dots/use-dots-tickets.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-156
+src/packages/dots-runtime/test/magpie.test.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 19-24,43-44
+src/main/dots-memory/memory-consolidation-proposal.ts
+  s_efd977ee097d73::t_1403cf34282ab2 38-39,71
+src/main/dots-memory/memory-session-source.ts
+  s_efd977ee097d73::t_1403cf34282ab2 3,16,19,21
+src/main/dots-memory/memory-tool-turn-provenance.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1,124-126,128-135,138,179
+config/tsconfig.tc.web.json
+  s_efd977ee097d73::t_1403cf34282ab2 37
+src/packages/dots-runtime/src/jdme-channel-main.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-42
+src/shared/group-chat/group-conversation-dissolve.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-205
+src/main/ipc/runtime-environments/runtime-environment-request-connections.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 17,23,40-185
+src/renderer/src/components/group-chat/GroupThreadNavigation.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-104
+src/renderer/src/components/multica/issue-property-picker.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 13-14
+src/renderer/src/components/dots/DotsFirstConfigurationAdvanced.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-255
+mobile/src/shared-context/mobile-context-proxy-session.native.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1,6,102
+mobile/src/i18n/locales/zh.json
+  s_efd977ee097d73::t_1403cf34282ab2 3946-4131
+src/main/jme/cloud-dots-retirement-ack.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-19
+src/main/runtime/rpc/methods/assistant.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-26,61-152
+src/packages/dots-runtime/src/memory-engine.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-124
+mobile/src/i18n/locales/en.json
+  s_efd977ee097d73::t_1403cf34282ab2 5879-6061
+src/packages/dots-runtime/README.md
+  s_efd977ee097d73::t_1403cf34282ab2 17-19,49-135,161-472
+src/renderer/src/components/group-chat/group-conversation-messages-props.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-27
+src/renderer/src/components/group-chat/GroupThreadRenameDialog.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-78
+src/renderer/src/components/multica/create-issue-property-toolbar.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-110
+docs/dots-independent-runtime-plan.md
+  s_efd977ee097d73::t_1403cf34282ab2 3,48-55,71,73,75,77,79,94,114-121,135
+src/shared/plugins/languages/protected-copy-keys.json
+  s_efd977ee097d73::t_1403cf34282ab2 1068-1086,1106,1111,1117,1123-1129,1132,1141-1165,1167,1176,1178,1181,1187-1190,1194-1195,1207-1208,1211,1213,1218-1219,1222-1223,1227-1228,1236-1237
+src/main/dots-memory/memory-file-edit-tool.ts
+  s_efd977ee097d73::t_1403cf34282ab2 4,14
+src/main/ipc/runtime-environments/runtime-environment-support-send.ts
+  s_efd977ee097d73::t_1403cf34282ab2 11-14,29,38-50
+src/renderer/src/components/multica/create-issue-stage-field.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-27
+tests/e2e/mobile-assistant-archive.test-fixture.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 1-46
+config/scripts/check-process-host-imports.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 127-134
+docs/readme/group-threads-deployment-20261107.md
+  s_efd977ee097d73::t_1403cf34282ab2 1-89
+src/main/dots-memory/memory-forget-backend.ts
+  s_efd977ee097d73::t_1403cf34282ab2 9,34,54-56,114-118
+  s_efd977ee097d73::t_922800eebe88dd 119
+src/main/runtime/dots-watchdog-observation.ts
+  s_efd977ee097d73::t_1403cf34282ab2 12,22-31
+mobile/src/dots/mobile-independent-dots-runtime.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-12
+src/renderer/src/components/dots/DotsPlanTarget.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-134
+src/renderer/src/components/team/use-team-conversation-route.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-73
+src/shared/multica/issue-create.ts
+  s_efd977ee097d73::t_1403cf34282ab2 68
+src/renderer/src/components/dots/NativeAssistantProfile.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1,97-102
+src/main/dots-memory/memory-file-store.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-251
+src/main/plugins/cloud-dots-plan-preparation.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-95
+src/renderer/src/components/group-chat/group-conversation-workspace-label.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-8
+src/renderer/src/components/group-chat/use-group-thread.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-38
+src/renderer/src/web/CloudWorkbenchComputer.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 13-14,19,148-152
+src/shared/group-chat/group-thread-rename.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-83
+src/renderer/src/components/team/team-navigation-store.ts
+  s_efd977ee097d73::t_1403cf34282ab2 16,23-33,39,51-53,78,82-83
+src/shared/assistant-memory-source-evidence.ts
+  s_efd977ee097d73::t_1403cf34282ab2 3,20-44
+mobile/src/dots/MobileAssistantOverview.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 14,146
+mobile/metro.config.js
+  s_efd977ee097d73::t_1403cf34282ab2 12-19,25-31
+  s_efd977ee097d73::t_b215f838d1869a 32
+docs/dots-independent-runtime-progress.md
+  s_efd977ee097d73::t_1403cf34282ab2 3,5-22,86-622
+src/main/dots-memory/openclaw/memory-forget.ts
+  s_efd977ee097d73::t_1403cf34282ab2 21-25,28,63-66,69-79
+src/main/dots-memory/memory-file-source-publication.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-34
+src/main/ipc/runtime-environments/runtime-environment-call-policy.ts
+  s_efd977ee097d73::t_1403cf34282ab2 3,12
+src/renderer/src/components/multica/issue-stage-property-row.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-35
+src/packages/dots-runtime/src/xingyun-collection/source-read.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-46
+src/renderer/src/components/dots/DotsOwnerArchive.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-220
+src/packages/dots-runtime/src/memory-engine.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-287
+src/main/dots-memory/memory-file-excluded-source-carry.ts
+  s_efd977ee097d73::t_1403cf34282ab2 6,54-69,91-93
+mobile/src/dots/MobileAssistantArchive.web.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-72
+src/main/plugins/cloud-dots-retirement.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-113
+src/packages/dots-runtime/src/first-configuration.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-216
+src/packages/dots-runtime/src/personal-api-credential.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-38
+src/packages/dots-runtime/UPSTREAM.json
+  s_efd977ee097d73::t_1403cf34282ab2 5,9,13,26-27,35-46,59,67-68,74-77,80-82,91-94,145,149,156-166,182-183,199,215-216,223-226,256,259
+src/renderer/src/web/cloud-dots-conversation-client.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-130
+src/main/plugins/plugin-assistant-record.ts
+  s_efd977ee097d73::t_1403cf34282ab2 11,57
+src/renderer/src/components/group-chat/GroupChatLayout.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-115
+src/renderer/src/components/dots/DotsPage.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 25,37-40,54-73
+mobile/src/dots/mobile-independent-dots-runtime.web.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-3
+src/main/dots-memory/memory-entry-source-anchors.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1,7-11
+src/renderer/src/components/group-chat/group-conversation-tasks-panel.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-13
+src/packages/dots-runtime/src/paired-execution-main.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-31
+mobile/src/dots/MobileDotsTickets.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-126
+src/main/runtime/group-chat/group-conversation-squad-drain.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-2,4-58,60-66,68-88,90-126,128-259,262-311
+  s_efd977ee097d73::t_56ad6a8646aa8b 3
+  s_efd977ee097d73::t_cf84a47273ca4e 59,67,89,127,260-261
+mobile/app/dots.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1
+docs/reference/xteam-squad-conversation-design.md
+  s_efd977ee097d73::t_1403cf34282ab2 1-83
+src/packages/dots-runtime/src/jdme-channel.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-129
+src/packages/dots-runtime/src/magpie.ts
+  s_efd977ee097d73::t_1403cf34282ab2 59-62,69-73
+src/packages/dots-runtime/test/jdme-channel.test.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 1-179
+src/main/orcad/orcad-managed-account.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1,15
+src/main/runtime/group-chat/group-conversation-files.ts
+  s_efd977ee097d73::t_1403cf34282ab2 20,38-39,43,50,56-57,63
+src/renderer/src/components/group-chat/group-message-process-affordance.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-15
+mobile/app/_layout.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 230
+src/renderer/src/components/group-chat/GroupConversationDetailsHeader.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-97
+src/shared/dots-configuration-target-view.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-96
+src/shared/group-chat/squad-task.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-42
+resources/licenses/multica/README.md
+  s_efd977ee097d73::t_1403cf34282ab2 8-12
+src/renderer/src/web/web-runtime-connection-socket.ts
+  s_efd977ee097d73::t_1403cf34282ab2 87-88,90
+src/main/runtime/rpc/methods/group-chat.ts
+  s_efd977ee097d73::t_1403cf34282ab2 8,19,64-69
+docs/reference/group-chat-session-behavior.md
+  s_efd977ee097d73::t_1403cf34282ab2 3,22,39-50,59-62,66,76,78,80-83,85-96,98-102,107-168
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_efd977ee097d73::t_1403cf34282ab2 1152-1154,22818-22843,22852-22915,22917-23036
+  s_efd977ee097d73::t_6516d959d4b383 22916
+src/renderer/src/i18n/locales/zh.json
+  s_efd977ee097d73::t_6516d959d4b383 24057
+  s_efd977ee097d73::t_1403cf34282ab2 747-749,23725-23727,23779-23815,23871,23875,23984-24056,24058-24218
+src/packages/dots-runtime/test/native-usage-assertions.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 1-21
+src/renderer/src/components/group-chat/squad-task-panel-helpers.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-8,10-11,14-17,20-23,26-29,32-83
+  s_efd977ee097d73::t_e05351a1870664 9,12-13,18-19,24-25,30-31
+src/main/dots-memory/memory-dsh-consolidation-capture.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-190
+src/renderer/src/web/cloud-workbench-jd-sso-api.ts
+  s_efd977ee097d73::t_1403cf34282ab2 7-24,35
+src/main/runtime/cloud-dots-migration-http-fixture.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-104
+mobile/src/dots/MobileDotsThreads.web.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-113
+src/packages/dots-runtime/test/paired-execution.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-332
+config/tsconfig.web.json
+  s_efd977ee097d73::t_1403cf34282ab2 11-12
+src/main/runtime/runtime-assistant-automations.ts
+  s_efd977ee097d73::t_1403cf34282ab2 10,12-14,66-67,73,167-168,181,184,190-192,200-204
+src/packages/dots-runtime/src/xingyun-collection-loop.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-65
+src/renderer/src/components/dots/dots-fixture-content.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-39
+src/shared/group-chat/group-conversation-dissolve-stub.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-168
+src/packages/dots-runtime/src/xingyun-collection/time-events.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-119
+src/renderer/src/components/dots/DotsThreadPanel.fixture.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-97
+src/cli/specs/session.ts
+  s_efd977ee097d73::t_1403cf34282ab2 31,40,44,63,67,91,95
+mobile/src/dots/MobileIndependentDotsConversation.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-311
+src/packages/dots-runtime/scripts/build.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 20,22-23,32-42,56,59-60,72-77,80-90,99-112
+src/main/dots-memory/memory-journal-candidate-source.ts
+  s_efd977ee097d73::t_1403cf34282ab2 71-73
+resources/licenses/multica/issue-property-ui-source-manifest.json
+  s_efd977ee097d73::t_1403cf34282ab2 29-33,42-46
+src/shared/group-chat/group-conversation-request.ts
+  s_efd977ee097d73::t_1403cf34282ab2 6-9,19-20,37-122,127-136,138,171-173,224-233,262-291,294-296
+  s_efd977ee097d73::t_acc8f35a86537d 5,297
+src/shared/managed-jdme-account-input.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-34
+src/shared/group-chat/group-thread-session.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-15
+src/renderer/src/components/group-chat/group-conversation-side-panel.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-56
+src/renderer/src/components/dots/DotsPage.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 693-716
+tests/e2e/assistant-owner-archive.unit.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-227
+src/main/runtime/rpc/session-host-identity-method.ts
+  s_efd977ee097d73::t_1403cf34282ab2 4,11
+src/renderer/src/web/cloud-dots-conversation-client.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-32
+src/shared/group-chat/squad-task.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-204
+docs/dots-independent-migration-map.md
+  s_efd977ee097d73::t_1403cf34282ab2 90-127
+mobile/src/dots/mobile-independent-dots-client.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-173
+src/main/runtime/rpc/methods/runtime-environment-gateway.ts
+  s_efd977ee097d73::t_1403cf34282ab2 40-49
+src/main/dots-memory/memory-file-entry-source-records.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-80
+src/renderer/src/components/team/team-navigation-store.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 3-12,19
+src/main/managed-server/docker/docker-orcad-host-transport.ts
+  s_efd977ee097d73::t_1403cf34282ab2 74-75,81
+src/main/runtime/group-chat/group-conversation-binding.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-78
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-157
+mobile/src/dots/MobileDotsPersonalSource.web.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-59
+src/main/ipc/runtime-environments/runtime-environment-request-connections.ts
+  s_efd977ee097d73::t_1403cf34282ab2 22-28,90-93,147-148,150,168-169,171,216-217,221-226,228-240,276-277,280-307,311-314,316-317
+src/renderer/src/components/dots/DotsOwnerArchive.fixture.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-34
+src/main/dots-memory/memory-file-edit-execution.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-39
+package.json
+  s_efd977ee097d73::t_1403cf34282ab2 3
+src/main/dots-memory/memory-file-entry-exclusion.ts
+  s_efd977ee097d73::t_1403cf34282ab2 6-7,18-27,29,49-50,60
+src/shared/dots-localization/lifecycle-view.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-86
+src/main/jdme-sandbox-slots/jdme-dots-migration.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-77
+src/main/dots-memory/memory-store.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1,12-13,18-20
+src/packages/dots-runtime/src/xingyun-collection/item-helpers.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-73
+src/packages/dots-runtime/test/jdme-source.test.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 1-603
+src/packages/dots-runtime/test/native-paired-execution.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 1-103
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_efd977ee097d73::t_1403cf34282ab2 5-7
+src/main/dots-memory/memory-dsh-entry-source.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-294
+src/main/managed-server/docker/docker-orcad-update-pairing.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-28
+src/renderer/src/components/dots/use-dots-threads.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-111
+src/packages/dots-runtime/src/main.ts
+  s_efd977ee097d73::t_1403cf34282ab2 2,10-12,21-40,47,58-75,79-118,165-253
+src/renderer/src/components/dots/use-dots-conversation-history.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-106
+src/packages/dots-runtime/tsconfig.json
+  s_efd977ee097d73::t_1403cf34282ab2 7,12
+src/main/jdme-sandbox-slots/jdme-dots-conversation.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-354
+src/renderer/src/components/group-chat/GroupConversationMessages.test.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-39
+src/renderer/src/components/dots/DotsApiModelDiscovery.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-115
+mobile/src/dots/MobileAssistantArchive.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-235
+config/scripts/localization-surfaces.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 7-11,23-24
+src/main/plugins/cloud-dots-plan-definition.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-32
+mobile/src/dots/use-open-mobile-dots.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-2,4-6,8-11
+src/main/plugins/plugin-assistant-service.ts
+  s_efd977ee097d73::t_1403cf34282ab2 8,86,134-135
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 2,4-5,7-10,13-14,22-23,31-51,55-94
+src/renderer/src/components/group-chat/use-group-conversation.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-62
+mobile/src/dots/MobileDotsFirstConfigurationChrome.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-193
+src/renderer/src/web/cloud-workbench-profiles-api.ts
+  s_efd977ee097d73::t_1403cf34282ab2 8,30,32,35,53
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1,3,104-105,125-130
+src/shared/protocol-version.ts
+  s_efd977ee097d73::t_1403cf34282ab2 143
+src/renderer/src/components/dots/DotsModelPicker.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-127
+resources/licenses/multica/source-manifest.json
+  s_efd977ee097d73::t_1403cf34282ab2 173,371-376
+  s_efd977ee097d73::t_aa3132a64b854a 377
+config/scripts/check-path-literal-ratchet.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 106-107
+src/main/dots-memory/memory-read-state.ts
+  s_efd977ee097d73::t_1403cf34282ab2 20
+src/main/managed-server/docker/docker-orcad-update-command.ts
+  s_efd977ee097d73::t_1403cf34282ab2 23
+src/renderer/src/runtime/group-conversation-client.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-5,23-48,61-126,149-198,229-242,263-307
+src/shared/group-chat/group-thread-command.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-66
+src/packages/dots-runtime/test/xingyun-collection-loop.test.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 1-79
+src/main/runtime/rpc/worktree-rm-paired.test-fixture.ts
+  s_efd977ee097d73::t_1403cf34282ab2 72-76
+src/renderer/src/components/group-chat/GroupConversationMember.fixture.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-194
+src/renderer/src/web/CloudWorkbenchDots.fixture.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-129
+src/renderer/src/components/group-chat/use-group-execution.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 90-113
+src/shared/rpc-contract/group-chat-params.ts
+  s_efd977ee097d73::t_1403cf34282ab2 3-5,9-10
+src/cli/handlers/session-files.ts
+  s_efd977ee097d73::t_1403cf34282ab2 8,29-33,43-48,50
+mobile/vitest.config.ts
+  s_efd977ee097d73::t_1403cf34282ab2 11
+src/renderer/src/components/dots/DotsFirstConfiguration.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-55,57-269,271-355
+  s_efd977ee097d73::t_57d04469791e5c 56
+  s_efd977ee097d73::t_f101ab62b620f2 270
+src/renderer/src/components/group-chat/use-group-execution.ts
+  s_efd977ee097d73::t_1403cf34282ab2 18,28,47-54,114-126,133-136,139-146,172,228-260
+src/main/dots-memory/memory-file-precise-edit-execution.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-95
+src/shared/dots-configuration-target-view.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-138
+src/shared/group-chat/group-conversation.ts
+  s_efd977ee097d73::t_1403cf34282ab2 4-6,31-43,49-50,72,87,98-105,128-130,134-135,137-142,173,198,241-248,271-278,281-288
+src/renderer/src/components/dots/use-dots-first-configuration-targets.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-104
+src/packages/dots-runtime/test/xingyun-collection.test.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 1-140
+src/main/runtime/cloud-dots-defaults.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-12,15,18-22,24-26,29-33,36-37,40-45
+src/renderer/src/components/dots/DesktopIndependentDots.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-84
+src/main/orcad/orcad-automations.ts
+  s_efd977ee097d73::t_1403cf34282ab2 33-48
+src/shared/multica/issue-update.ts
+  s_efd977ee097d73::t_1403cf34282ab2 18-19
+src/main/dots-memory/memory-host-guard.ts
+  s_efd977ee097d73::t_1403cf34282ab2 75-77
+src/main/dots-memory/memory-tool-source-state.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-152
+mobile/src/dots/MobileDotsThreads.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-150
+src/main/jd-sso/jdme-owned-account.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-42
+src/main/runtime/multica/issue-property-activities.ts
+  s_efd977ee097d73::t_1403cf34282ab2 40
+src/renderer/src/components/dots/DotsTicketPanel.fixture.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-66
+src/packages/dots-runtime/test/runtime.test.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 1-7,9,13,15,18-20,22-24,26-27,38-39,42-45,48-51,55-63,71,90,106-108,113-115,125-137,139-142,144-146,150-154,174,199,202,215-218,220-228,257-258,260-262,274,278-280,312,329-343,345-349,354-355,362-377,380-398,411-420,426-430,460-462,464-481,483-486,502-507,509-595
+src/renderer/src/components/group-chat/group-conversation-workspace-label.test.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-12
+src/renderer/src/web/CloudWorkbenchDots.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-20
+src/renderer/src/components/dots/DesktopIndependentDots.fixture.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-99
+src/packages/dots-runtime/test/jdme-ticket-client-fixture.mjs
+  s_efd977ee097d73::t_1403cf34282ab2 1-170
+src/shared/group-chat/group-attachment.ts
+  s_efd977ee097d73::t_1403cf34282ab2 96-100
+src/main/jme/cloud-dots-channel.ts
+  s_efd977ee097d73::t_1403cf34282ab2 9,16-17,30-35
+src/renderer/src/components/group-chat/group-conversation-thread-column.tsx
+  s_efd977ee097d73::t_1403cf34282ab2 1-51
+src/main/plugins/cloud-dots-migration-inspection.ts
+  s_efd977ee097d73::t_1403cf34282ab2 1-173
+docs/dots-migration-compatibility.md
+  s_efd977ee097d73::t_793cedfd1491e3 1-21
+docs/group-chat.md
+  s_efd977ee097d73::t_99287bd262eec6 12,14-48
+pnpm-lock.yaml
+  s_efd977ee097d73::t_2810f8a64b6974 750-752,774-779,786-788,804-809,819-821,828-833,837-845,849-857,16653,18597,18640,23966,25140,25145
+src/main/runtime/group-chat/group-conversation-squad-supplement.ts
+  s_efd977ee097d73::t_849dcd22076389 1-121
+src/packages/dots-runtime/upstream
+  s_efd977ee097d73::t_c829e81d049687 1
+src/renderer/src/components/oxygense/OxygenSeConnectionStatus.tsx
+  s_efd977ee097d73::t_359a9569e77236 55,60,64
+src/renderer/src/i18n/en-runtime-required.json
+  s_efd977ee097d73::t_52570a70b0ff25 1974-1991,2054-2063
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_efd977ee097d73::t_286fcf205d9ff5 24,53,615-616,1135-1136,1155,1163,1518
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1a66402b1058d103000a3534dff45d78a4fed8ed",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

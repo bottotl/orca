@@ -1,0 +1,76 @@
+src/shared/multica/issue-cloud-jme.ts
+  s_64a07cb9d2009a::t_3d20b50d734875 26-27
+src/renderer/src/i18n/locales/zh.json
+  s_64a07cb9d2009a::t_22702c2ce8769b 24232-24233
+src/cli/handlers/role-lending.test.ts
+  s_64a07cb9d2009a::t_22c70c99a8afb3 88-131
+src/cli/handlers/role-lending-peer-recovery.ts
+  s_64a07cb9d2009a::t_53d079ec12909c 1-26
+src/cli/handlers/role-lending-flags.ts
+  s_36a94b54cfefa7::t_9177ff7fff8a77 1-33
+src/shared/multica/role-lending-peer-dropped.ts
+  s_64a07cb9d2009a::t_5e13aa082ebbb2 1-13
+src/main/runtime/multica/role-loan-create.ts
+  s_64a07cb9d2009a::t_8e07423cc2487b 24,54,66-68,72-100,102-105,114-129,131-133,136-140
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_64a07cb9d2009a::t_f9b57b93b05ff8 216-219
+  s_64a07cb9d2009a::t_bf4b3351700dc7 214-215
+src/renderer/src/i18n/locales/en.json
+  s_64a07cb9d2009a::t_27e025d33d118a 29521-29522
+src/renderer/src/components/group-chat/GroupConversationJme.tsx
+  s_64a07cb9d2009a::t_2b480648f97a3c 35-37,42-49,51,64-71,75-84
+  s_64a07cb9d2009a::t_4cb92b8be9975a 85
+src/renderer/src/components/group-chat/group-conversation-jme-lender-proxy.test.ts
+  s_64a07cb9d2009a::t_e12563dfed8345 1-23,25-41,43-44
+  s_64a07cb9d2009a::t_8482f4ecb28b39 24,42
+src/shared/multica/role-lending-peer-dropped.test.ts
+  s_64a07cb9d2009a::t_c36a1fa492fa38 1-17
+src/main/runtime/rpc/methods/role-discovery.ts
+  s_64a07cb9d2009a::t_bc26c51846cd70 10
+  s_64a07cb9d2009a::t_b4e30cc5bc1c37 17
+  s_64a07cb9d2009a::t_e95f4b47a8f3a5 84-119
+src/renderer/src/runtime/role-lending-client.ts
+  s_64a07cb9d2009a::t_6832a74ef316c1 20,34-58,76-93,112-132
+  s_64a07cb9d2009a::t_70ec9b7071fafb 133-135
+src/cli/handlers/role-lending.ts
+  s_64a07cb9d2009a::t_9a8d16a51c9aa5 161-165,167-169
+  s_64a07cb9d2009a::t_f7fd46fcc8228c 6
+  s_64a07cb9d2009a::t_ec04a1b651f797 109-112
+  s_0434579825c875::t_64442d7fcfb200 8
+  s_64a07cb9d2009a::t_2f49a862edf04c 101-106,108,113
+  s_64a07cb9d2009a::t_efad7637654a5d 7
+  s_64a07cb9d2009a::t_0dbf1fd8b9f70e 152-158,160,166,170
+  s_64a07cb9d2009a::t_f076d03235febf 9-13,114-118,171-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0596bf4bdea17bdcce6c19c49def0d43a2a93846",
+  "prompts": {},
+  "sessions": {
+    "s_0434579825c875": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9733b584-7ba7-4b72-91da-f6b631df14d9",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_36a94b54cfefa7": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "efcc73b2-eb94-4324-b452-a75623b4641e",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_64a07cb9d2009a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7d5c3a33-7efa-4659-bd54-48e4c7f7a065",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

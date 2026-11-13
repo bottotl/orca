@@ -1,0 +1,55 @@
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_a7b4948cfea3b5::t_67c6e1ff067ea2 1,6-9,28-36,61-66,68-76,82-87,127-230,245,254,259,262,268-273,302-317,319-344,351,356-357,363
+src/renderer/src/components/group-chat/direct-role-contact.test.ts
+  s_a7b4948cfea3b5::t_e78cf8f3ab95c4 1-106
+src/renderer/src/components/group-chat/direct-role-contact.ts
+  s_a7b4948cfea3b5::t_9d4b8f9923c02b 1-104
+src/renderer/src/components/group-chat/direct-role-start-store.ts
+  s_a7b4948cfea3b5::t_03b18a8f2bbca8 1-21
+src/renderer/src/components/group-chat/ensure-direct-role-conversation.ts
+  s_a7b4948cfea3b5::t_398f88d566254f 1-56
+src/renderer/src/components/group-chat/group-direct-contact-list.tsx
+  s_a7b4948cfea3b5::t_895253a94810b6 1-67
+src/renderer/src/components/group-chat/load-available-direct-role-contacts.ts
+  s_a7b4948cfea3b5::t_f09e50e77faf28 1-118
+src/renderer/src/components/multica/roles/cloud-digital-employee-browse.tsx
+  s_a7b4948cfea3b5::t_278ea3f0ca0f12 1-318
+src/renderer/src/components/multica/roles/role-digital-employee-card.tsx
+  s_a7b4948cfea3b5::t_56c27ab0be3690 1-211
+src/renderer/src/components/multica/roles/role-digital-employee-toolbar.tsx
+  s_a7b4948cfea3b5::t_3b3330c54d6ae7 1-154
+src/renderer/src/components/multica/roles/role-host-list-actions.ts
+  s_a7b4948cfea3b5::t_feb7f050b6fc51 1-27
+src/renderer/src/components/multica/roles/role-host-manager.tsx
+  s_a7b4948cfea3b5::t_a72dd54093835d 11,34-37,62,74,76,123,125-150,238-240,246,358-385
+src/renderer/src/components/multica/roles/role-host-role-list-view.tsx
+  s_a7b4948cfea3b5::t_81528c2acaff42 1-193
+src/renderer/src/components/multica/roles/role-list-cards.tsx
+  s_a7b4948cfea3b5::t_640a23dece57df 1-79
+src/renderer/src/components/multica/roles/role-list-table.tsx
+  s_a7b4948cfea3b5::t_f12a72c17a1432 1-231
+src/renderer/src/components/multica/roles/role-list.test.tsx
+  s_a7b4948cfea3b5::t_50ed72c8fa576a 76-83,86,98,104-105,110-117,121,139,144-146,149-151,155-157,160-162,168,173-174
+src/renderer/src/components/multica/roles/role-list.tsx
+  s_a7b4948cfea3b5::t_d2e74fa7f5a2ed 8-12,22,28-31,42,48-51,63-64,67-83,114,131,134-135,144-145,159-161,167-172,187-192,212-230,232-248
+src/renderer/src/components/multica/roles/role-manager.tsx
+  s_a7b4948cfea3b5::t_d82581fbbcb6a6 36-37,52-60
+src/renderer/src/components/team/TeamPage.tsx
+  s_a7b4948cfea3b5::t_e5b1ef238eba65 185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1b49051160a3157c5218a9e8281b25cbbec12380",
+  "prompts": {},
+  "sessions": {
+    "s_a7b4948cfea3b5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "163acaf1-e944-4653-aed0-cf194957020d",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

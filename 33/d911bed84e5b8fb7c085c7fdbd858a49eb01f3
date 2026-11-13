@@ -1,0 +1,19 @@
+src/main/runtime/multica/role-lending-store.ts
+  s_5cc4f9aee4bf45::t_841cb4fbe20887 40-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "33d911bed84e5b8fb7c085c7fdbd858a49eb01f3",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

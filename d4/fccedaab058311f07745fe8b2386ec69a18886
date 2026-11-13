@@ -1,0 +1,35 @@
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxOwnedContainersView.tsx
+  s_efd977ee097d73::t_9e5d590227c175 2-86
+  s_efd977ee097d73::t_28ec71b9dd4022 1,87-155
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSharedContainersView.tsx
+  s_efd977ee097d73::t_08fafc5640970a 3-125
+  s_efd977ee097d73::t_2428d98583a3a3 1-2,126-131
+src/shared/plugins/languages/protected-copy-keys.json
+  s_efd977ee097d73::t_ed2086b695c20c 120-122
+src/renderer/src/components/jdme-sandbox-slots/JdmeDockerfileConfirmations.tsx
+  s_efd977ee097d73::t_b4c75d517e21d9 12,32,110,155
+src/renderer/src/components/jdme-sandbox-slots/JdmeDockerfileEditor.tsx
+  s_efd977ee097d73::t_3ced72b6089527 51-52,66-67,352-372
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCollection.tsx
+  s_efd977ee097d73::t_d8630d1725a960 40,45,57-58,78-80,83-89,111-130,239
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotsPage.tsx
+  s_efd977ee097d73::t_13b71bd9da0d3a 10-11,21-22,25-30,36,38,61-62,64-69,71-72,79-81,116-137,188,241,283-289,291,298-300,303-335,350-374
+src/renderer/src/i18n/locales/en.json
+  s_efd977ee097d73::t_43595217e41c1b 21398-21400,21415-21418
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d4fccedaab058311f07745fe8b2386ec69a18886",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

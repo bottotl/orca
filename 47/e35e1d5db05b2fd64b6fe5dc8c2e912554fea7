@@ -1,0 +1,23 @@
+resources/skills/current-manifest.json
+  s_5292b67447ad6b::t_1e5a21a541c619 55,59,62-64
+resources/skills/released-digests.json
+  s_5292b67447ad6b::t_53178419e3db08 48,50-51
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_5292b67447ad6b::t_a950a8bf3e5271 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "47e35e1d5db05b2fd64b6fe5dc8c2e912554fea7",
+  "prompts": {},
+  "sessions": {
+    "s_5292b67447ad6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cdb2-582c-7532-925a-8e669480d95c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

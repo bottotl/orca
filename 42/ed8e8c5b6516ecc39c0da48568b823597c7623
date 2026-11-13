@@ -1,0 +1,21 @@
+src/shared/remote-runtime/host-catalog/runtime-environments.ts
+  s_f62116bed3d1bb::t_87399f659a8d32 227-230,235
+src/shared/multica/my-host-roles-display.ts
+  s_f62116bed3d1bb::t_87399f659a8d32 35-39,76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "42ed8e8c5b6516ecc39c0da48568b823597c7623",
+  "prompts": {},
+  "sessions": {
+    "s_f62116bed3d1bb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca0a-fe86-7180-890b-ea10749169c0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

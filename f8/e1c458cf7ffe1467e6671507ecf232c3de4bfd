@@ -1,0 +1,44 @@
+src/main/ipc/runtime-environments/runtime-environment-removal-cleanup.ts
+  s_ca07e45811d8d8::t_c276898ae44a03 34,40
+src/main/ipc/runtime-environments/runtime-environment-removal-cleanup.test.ts
+  s_ca07e45811d8d8::t_c276898ae44a03 34-39
+config/scripts/orcad-entry-build.test.mjs
+  s_ca07e45811d8d8::t_8cdd99dafde634 18,21-24,33,37
+  s_ca07e45811d8d8::t_a99b33c0b17c14 34-36
+  s_ca07e45811d8d8::t_c6c604e5e61bcf 38-39
+src/main/ipc/wsl-host-handlers.ts
+  s_ca07e45811d8d8::t_c276898ae44a03 6,134-139
+src/main/ipc/runtime-environments/runtime-environment-connectivity-handlers.ts
+  s_ca07e45811d8d8::t_c276898ae44a03 2,140-145
+src/main/ipc/orca-profiles.ts
+  s_ca07e45811d8d8::t_86e6571adfd918 49-52,323
+  s_ca07e45811d8d8::t_c276898ae44a03 1,265-267
+src/main/orca-profiles/profile-cloud-pkce.ts
+  s_ca07e45811d8d8::t_c276898ae44a03 47,63-64
+src/main/ipc/runtime-environments/orcad-runtime-maintenance-handlers.ts
+  s_ca07e45811d8d8::t_c276898ae44a03 2,12-19,36
+src/main/ipc/orca-profile-auth-handlers.test.ts
+  s_ca07e45811d8d8::t_356d3509b0e84d 22,112-114
+src/main/orca-profiles/profile-cloud-pkce.test.ts
+  s_ca07e45811d8d8::t_a99b33c0b17c14 71-73,156-158,167-169,193-196,210-213
+src/main/ipc/runtime-environments/orcad-runtime-maintenance-handlers.test.ts
+  s_ca07e45811d8d8::t_86e6571adfd918 133-138
+src/main/ipc/orca-profile-org-members-handlers.ts
+  s_ca07e45811d8d8::t_86e6571adfd918 21-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f8e1c458cf7ffe1467e6671507ecf232c3de4bfd",
+  "prompts": {},
+  "sessions": {
+    "s_ca07e45811d8d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167c8-2f82-75a0-be78-b7ee4e01efd3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBaseImageEditor.test.tsx
+  s_efd977ee097d73::t_759abaf854a4ac 59
+  s_efd977ee097d73::t_d20f30dc3ceaa3 1-43,45-58,60-67
+  s_efd977ee097d73::t_53bba4f6448f45 44
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBaseImageEditor.tsx
+  s_efd977ee097d73::t_a8364548ecb5b2 34-39,118,140-142,145,155
+  s_efd977ee097d73::t_9905cb705ad4e9 163-164
+  s_efd977ee097d73::t_275d09c6edf9c0 158-162,165
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBaseImagesView.test.tsx
+  s_efd977ee097d73::t_9905cb705ad4e9 72,78-80,93-94,102-108,115-119,156
+  s_efd977ee097d73::t_00b640ef8aefb0 5,120-155,157-161
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBaseImagesView.tsx
+  s_efd977ee097d73::t_e439f88b938f7c 2,17,21-31,48,68-98,145-198
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotsPage.tsx
+  s_efd977ee097d73::t_f25823b0299850 5-8,26,36-45,57-58,133-141,387-391
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0bf93c1e00d5c5832b6de39338d5e72c6ac1aee2",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

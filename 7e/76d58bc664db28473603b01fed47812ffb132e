@@ -1,0 +1,20 @@
+issues-web-client-evidence/REPORT.md
+  s_9673ae2e9b3fd6::t_3dfff6eac58798 65
+  s_9673ae2e9b3fd6::t_4ae561081902b4 58-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7e76d58bc664db28473603b01fed47812ffb132e",
+  "prompts": {},
+  "sessions": {
+    "s_9673ae2e9b3fd6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca77-8cfd-7252-93db-f9d304966777",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

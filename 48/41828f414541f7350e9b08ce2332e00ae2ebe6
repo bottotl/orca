@@ -1,0 +1,88 @@
+src/main/acp/joycode-native-v2-real-cli.test.ts
+  h_851b282587dcc2 13
+src/main/agent-hooks/first-work/first-work-branch-rename.test.ts
+  h_851b282587dcc2 66
+src/main/agent-hooks/first-work/first-work-branch-rename.ts
+  h_851b282587dcc2 238-239,265,268,295-296
+src/main/automations/assistant-once-wake.test.ts
+  h_851b282587dcc2 11
+src/main/dots-memory/memory-core-codex-real-cli.test.ts
+  h_851b282587dcc2 14
+src/main/dots-memory/memory-forget-inspection.test.ts
+  h_851b282587dcc2 12
+src/main/native-chat/agent-session-wire/structured-agent-session-activation.test.ts
+  h_851b282587dcc2 8
+src/main/native-chat/agent-session-wire/structured-agent-session-queued-orchestration-wake.test.ts
+  h_851b282587dcc2 10
+src/main/runtime/mission/xingyun-mission-creation.test.ts
+  h_851b282587dcc2 16
+src/main/runtime/multica/issue-managed-ssh.test-fixture.ts
+  h_851b282587dcc2 34
+src/main/runtime/multica/issue-run-usage-real-cli.test.ts
+  h_851b282587dcc2 14
+src/main/runtime/plugin-assistant-federated-reports.test.ts
+  h_851b282587dcc2 7
+src/main/runtime/plugin-assistant-provider-context.test.ts
+  h_851b282587dcc2 10
+src/main/runtime/role-environment-launch.test.ts
+  h_851b282587dcc2 16
+src/main/runtime/rpc/methods/agent-launch-work-model.test.ts
+  h_851b282587dcc2 20
+src/main/runtime/rpc/methods/delegation-session.test.ts
+  h_851b282587dcc2 18
+src/main/runtime/rpc/methods/external-embed-chat.test.ts
+  h_851b282587dcc2 3
+src/main/runtime/rpc/methods/issue-create.test.ts
+  h_851b282587dcc2 31
+src/main/runtime/rpc/methods/mobile-folder-workspace-preparation.test.ts
+  h_851b282587dcc2 5
+src/main/runtime/rpc/methods/orchestration/worker/worker-work-model-admission.test.ts
+  h_851b282587dcc2 4
+src/main/runtime/rpc/mobile-context-proxy-socket.test.ts
+  h_851b282587dcc2 10
+src/main/runtime/rpc/orchestration-floating-worker-start.test.ts
+  h_851b282587dcc2 2
+src/main/runtime/rpc/orchestration-main-switch-mailbox.test.ts
+  h_851b282587dcc2 1
+src/main/runtime/runtime-forge-task-cache.test.ts
+  h_851b282587dcc2 4
+src/main/runtime/runtime-rpc-account-relay-transport.test.ts
+  h_851b282587dcc2 12
+src/main/runtime/runtime-rpc-mobile-role-jme.test.ts
+  h_851b282587dcc2 22
+src/main/runtime/runtime-rpc-mobile-xingyun.test.ts
+  h_851b282587dcc2 7
+src/main/runtime/runtime-rpc-remote-issues.test.ts
+  h_851b282587dcc2 7
+src/main/runtime/session-share-authorization.test.ts
+  h_851b282587dcc2 3
+src/main/runtime/structured-agent-launch-context.test.ts
+  h_851b282587dcc2 8
+src/main/shell-wrapper-generated-file-snapshot.test.ts
+  h_851b282587dcc2 19
+src/main/skills/skill-o2-provenance.test.ts
+  h_851b282587dcc2 6-9
+src/main/ssh/relay-bundle-paths.test.ts
+  h_851b282587dcc2 8
+src/main/usage/issue-usage-tracking-preference-headless.test.ts
+  h_851b282587dcc2 5
+src/renderer/src/components/native-chat/NativeChatSessionOptionPickers.navigation.test.tsx
+  h_851b282587dcc2 10
+src/renderer/src/components/native-chat/structured-agent-session-knowledge-send.test.ts
+  h_851b282587dcc2 57
+src/renderer/src/runtime/layout-plugin-panel-view-compatibility.test.ts
+  h_851b282587dcc2 2
+src/renderer/src/store/slices/ui-settings-navigation.test.ts
+  h_851b282587dcc2 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4841828f414541f7350e9b08ce2332e00ae2ebe6",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

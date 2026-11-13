@@ -1,0 +1,45 @@
+config/focus-setting-read-baseline.txt
+  s_9673ae2e9b3fd6::t_caa3a4620327c1 7,69,81,84,181,212,247,249,251,306,322-323
+config/scripts/static-analysis/ratchets/renderer-state/check-focus-read-ratchet.mjs
+  s_bc81ea575c0e64::t_aadaaaf8ec35eb 4,72-96,195,344
+config/scripts/static-analysis/ratchets/renderer-state/check-focus-read-ratchet.test.mjs
+  s_bc81ea575c0e64::t_f9ddaede4bc7a1 9-26
+src/renderer/src/components/ports/WorkspacePortScanner.tsx
+  s_bc81ea575c0e64::t_954f2132d63cea 20,61
+src/renderer/src/components/status-bar/SshStatusSegment.tsx
+  s_bc81ea575c0e64::t_f4b6ce34dba264 21,79
+src/renderer/src/components/task-page/use-task-page-runtime-hosts.ts
+  s_bc81ea575c0e64::t_85478be9ab8da5 11,61
+src/renderer/src/hooks/composer-state/composer-target-store.ts
+  s_bc81ea575c0e64::t_8f372cd3126e7a 8,136
+src/renderer/src/hooks/use-terminal-quick-command-hosts.ts
+  s_bc81ea575c0e64::t_0276f5e342619b 11,92
+src/renderer/src/runtime/web-session-tabs-sync/active-session-subscription.ts
+  s_bc81ea575c0e64::t_16cc4e37bb9cb7 42,207
+src/shared/remote-runtime/host-catalog/paired-server-hosts.ts
+  s_bc81ea575c0e64::t_efd904de7fcc6f 2,53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e7b4274c9d6b21381367f71a033330c46617ef77",
+  "prompts": {},
+  "sessions": {
+    "s_9673ae2e9b3fd6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca77-8cfd-7252-93db-f9d304966777",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bc81ea575c0e64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca69-c2dc-7c51-8ff0-a8d56b5dbe30",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

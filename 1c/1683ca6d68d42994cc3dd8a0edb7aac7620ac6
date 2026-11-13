@@ -1,0 +1,92 @@
+config/scripts/runtime-web-relay.integration.test.mjs
+  h_851b282587dcc2 15
+src/main/acp/openclaw-acp.test.ts
+  h_851b282587dcc2 7
+src/main/agent-hooks/posix-hook-curl-compat.test.ts
+  h_851b282587dcc2 28
+src/main/magpie/inference-session-launch.test.ts
+  h_851b282587dcc2 15
+src/main/native-chat/agent-session-wire/structured-agent-session-conditional-display-host.test.ts
+  h_851b282587dcc2 2
+src/main/native-chat/agent-session-wire/structured-agent-session-scheduled-source-display.test.ts
+  h_851b282587dcc2 13
+src/main/native-chat/agent-session-wire/structured-agent-session-source-input.test.ts
+  h_851b282587dcc2 11
+src/main/orcad/orcad-ssh.test.ts
+  h_851b282587dcc2 7
+src/main/runtime/device-registry-filename-migration.test.ts
+  h_851b282587dcc2 5
+src/main/runtime/mobile-cloud-relay/account-relay-peers.test.ts
+  h_851b282587dcc2 7
+src/main/runtime/multica/issue-agent-delivery.test.ts
+  h_851b282587dcc2 15
+src/main/runtime/multica/issue-managed-node-ssh-native-acceptance.ts
+  h_851b282587dcc2 9
+src/main/runtime/multica/issue-managed-ssh.test-fixture.ts
+  h_851b282587dcc2 23
+src/main/runtime/multica/issue-remote-launch-recovery.test-fixture.ts
+  h_851b282587dcc2 3
+src/main/runtime/multica/issue-remote-native-input-delegated.test.ts
+  h_851b282587dcc2 30
+src/main/runtime/plugin-assistant-core-carrier.test.ts
+  h_851b282587dcc2 18
+src/main/runtime/role-lending-runtime.test-fixture.ts
+  h_851b282587dcc2 5
+src/main/runtime/role-loan-authorization.test.ts
+  h_851b282587dcc2 8
+src/main/runtime/role-provider-configuration.test.ts
+  h_851b282587dcc2 18
+src/main/runtime/role-provider-launch.test.ts
+  h_851b282587dcc2 7
+src/main/runtime/rpc/methods/assistant.test.ts
+  h_851b282587dcc2 18
+src/main/runtime/rpc/methods/external-embed.test.ts
+  h_851b282587dcc2 2
+src/main/runtime/rpc/methods/issue-knowledge-send.test.ts
+  h_851b282587dcc2 1
+src/main/runtime/rpc/methods/issue-remote-attachment-directory.test.ts
+  h_851b282587dcc2 19
+src/main/runtime/rpc/methods/structured-agent-session-create-role-defaults.test.ts
+  h_851b282587dcc2 20
+src/main/runtime/rpc/methods/structured-agent-session-turn-completion-stream.test.ts
+  h_851b282587dcc2 8
+src/main/runtime/runtime-owner-pairing.integration.test.ts
+  h_851b282587dcc2 8
+src/main/runtime/runtime-rpc-mobile-issue-session-admission.test.ts
+  h_851b282587dcc2 17
+src/main/runtime/runtime-rpc-worker-start-classification.test.ts
+  h_851b282587dcc2 2
+src/main/runtime/terminal-foreground-group-read.test.ts
+  h_851b282587dcc2 16
+src/main/runtime/terminal-share-integration.test.ts
+  h_851b282587dcc2 16
+src/main/runtime/zero-design-mcp-settings.test.ts
+  h_851b282587dcc2 5
+src/main/ssh/orcad-initial-activation-admission.test.ts
+  h_851b282587dcc2 6
+src/renderer/src/components/native-chat/NativeChatMagpieLocalization.test.tsx
+  h_851b282587dcc2 8
+src/renderer/src/components/native-chat/NativeChatStructuredSession.install-cards.test.tsx
+  h_851b282587dcc2 12-14
+src/renderer/src/components/native-chat/structured-agent-session-knowledge-hydration.test.ts
+  h_851b282587dcc2 19
+src/renderer/src/runtime/runtime-linear-disabled.test.ts
+  h_851b282587dcc2 7
+src/renderer/src/store/open-plugin-editor-panel.test.ts
+  h_851b282587dcc2 4
+src/renderer/src/store/slices/isolated-folder-workspace-deletion.test.ts
+  h_851b282587dcc2 3,9
+src/shared/xingyun-contract.test.ts
+  h_851b282587dcc2 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1c1683ca6d68d42994cc3dd8a0edb7aac7620ac6",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

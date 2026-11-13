@@ -1,0 +1,21 @@
+src/main/jdme-remote-development/jdme-control-client.ts
+  s_5484d124e94e89::t_e4f36b3ce10197 16,52
+src/main/jdme-remote-development/jdme-device-identity.ts
+  s_5484d124e94e89::t_2db0eb078d6c6a 2,4-5,8,11-20,41-65,88-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "859fcf9db54579a20482cfd507e7189723493b0d",
+  "prompts": {},
+  "sessions": {
+    "s_5484d124e94e89": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15702-85ec-7660-85b3-9d68e76f245d",
+        "model": "unknown"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+docs/group-chat-files.md
+  h_851b282587dcc2 1-48
+docs/group-chat.md
+  h_851b282587dcc2 42-44,48,52-54,56-59,61-62,64-71
+src/cli/core-handler-groups.ts
+  h_851b282587dcc2 6-13
+src/cli/handlers/session-files.ts
+  h_851b282587dcc2 1-182
+src/cli/handlers/session.ts
+  h_851b282587dcc2 1,45
+src/cli/specs/session.ts
+  h_851b282587dcc2 57-89
+src/main/runtime/group-chat/group-conversation-binding.ts
+  h_851b282587dcc2 1-52
+src/main/runtime/group-chat/group-conversation-caller.test.ts
+  h_851b282587dcc2 16-30,32
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  h_851b282587dcc2 1,45,141
+src/main/runtime/group-chat/group-conversation-files.ts
+  h_851b282587dcc2 1-64
+src/main/runtime/group-chat/group-conversation-history.ts
+  h_851b282587dcc2 1-2,11
+src/main/runtime/group-chat/group-conversation-host-request.ts
+  h_851b282587dcc2 1-46
+src/main/runtime/rpc/methods/group-chat.ts
+  h_851b282587dcc2 1,5,20-25
+src/main/runtime/rpc/session-host-identity-method.ts
+  h_851b282587dcc2 7-8
+src/renderer/src/App.tsx
+  h_851b282587dcc2 2,136
+src/renderer/src/components/group-chat-demo/GroupChatDemo.tsx
+  h_851b282587dcc2 10,296-301
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  h_851b282587dcc2 2,14-15,40-52,88-95,123,148-153,168-179,192-196,208-210,251-263
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  h_851b282587dcc2 1-3,45-46,166-184,186-190
+src/renderer/src/components/group-chat/GroupConversationFiles.tsx
+  h_851b282587dcc2 1-234
+src/renderer/src/components/group-chat/GroupConversationLinkEntry.tsx
+  h_851b282587dcc2 1-12
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  h_851b282587dcc2 5,29-30,39-40,50,188,260-285,291,310-324,367-371,377
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  h_851b282587dcc2 5,32,34,60,71
+src/renderer/src/components/group-chat/group-chat-display.ts
+  h_851b282587dcc2 19
+src/renderer/src/components/group-chat/group-chat-files.ts
+  h_851b282587dcc2 1
+src/renderer/src/components/group-chat/use-group-conversation.ts
+  h_851b282587dcc2 3,17-18,40,60,65-66,83,99,117-128
+src/renderer/src/components/group-chat/use-group-files.ts
+  h_851b282587dcc2 1-119
+src/renderer/src/components/multica/issue-people-picker.tsx
+  h_851b282587dcc2 17-18,20-21,23-24,27-28,33-34,121-229,233,243
+src/renderer/src/components/multica/issue-review-attachment-transfer.ts
+  h_851b282587dcc2 56-79,96,102,104,106
+src/renderer/src/components/pull-request-page/mentions/textarea.tsx
+  h_851b282587dcc2 17,22,36,42,55-59,152
+src/renderer/src/components/team/TeamPage.tsx
+  h_851b282587dcc2 1-3,26-50,113-122
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 28612-28614,28767-28774
+src/renderer/src/i18n/locales/zh-Hant.json
+  h_851b282587dcc2 22814-22823
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 23738-23740,23893-23900
+src/renderer/src/runtime/group-conversation-client.ts
+  h_851b282587dcc2 14-17,30-32
+src/renderer/src/web/cloud-workbench-group-chat.test.ts
+  h_851b282587dcc2 1-31
+src/renderer/src/web/cloud-workbench-issue-api.ts
+  h_851b282587dcc2 56-59
+src/renderer/src/web/cloud-workbench-route.test.ts
+  h_851b282587dcc2 4-16
+src/renderer/src/web/cloud-workbench-route.ts
+  h_851b282587dcc2 5-20
+src/shared/agent-session-caller-method.ts
+  h_851b282587dcc2 10
+src/shared/group-chat/group-attachment.ts
+  h_851b282587dcc2 1-95
+src/shared/group-chat/group-conversation-request.ts
+  h_851b282587dcc2 2,30-48
+src/shared/group-chat/group-conversation.ts
+  h_851b282587dcc2 1,59,105-107,161-162,165-168,226-227,232-235
+src/shared/multica/issue-runtime-capabilities.ts
+  h_851b282587dcc2 1,110
+src/shared/plugins/languages/protected-copy-keys.json
+  h_851b282587dcc2 1067-1142
+src/shared/rpc-contract/group-chat-params.ts
+  h_851b282587dcc2 10-11
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  h_851b282587dcc2 609-614,1511
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6e103430a69d9ea9dca610f5edd8b1c49464c37c",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

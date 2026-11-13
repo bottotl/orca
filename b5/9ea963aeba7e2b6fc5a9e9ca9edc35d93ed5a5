@@ -1,0 +1,19 @@
+src/main/runtime/mobile-cloud-relay/account-relay-peers.ts
+  s_05a20058f86a31::t_29c1b04b71f807 10,159-163,166,169-173,200-201
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b59ea963aeba7e2b6fc5a9e9ca9edc35d93ed5a5",
+  "prompts": {},
+  "sessions": {
+    "s_05a20058f86a31": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c9cf-2936-71e2-9ab7-bc4217402575",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

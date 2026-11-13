@@ -1,0 +1,115 @@
+docs/readme/onboarding-role-menus-20261104.md
+  s_efd977ee097d73::t_58b77449484122 81-126
+skill-guides/baymax-cli.md
+  s_efd977ee097d73::t_29559f79e0d4c2 5,20-29
+skill-guides/baymax-cli/references/integrations.md
+  s_efd977ee097d73::t_3cdb0c76c471e9 451-452
+skill-guides/baymax-cli/references/product-issues.md
+  s_efd977ee097d73::t_4dc5c541d6fee7 1-20
+skill-guides/orchestration.md
+  s_efd977ee097d73::t_7820888c46df87 130-131
+skills/baymax-cli/SKILL.md
+  s_efd977ee097d73::t_26d9d828d48a96 5
+src/cli/bundled-skill-guides.ts
+  s_efd977ee097d73::t_d4d086507a7482 22,37-46,1543-1544,1869-1893,4616-4617,5158,5161
+src/cli/command-scoped-flag-help.ts
+  s_efd977ee097d73::t_f289a4a4c4c36d 6-35
+src/cli/handlers/issue-foundation-guide-gate.test.ts
+  s_efd977ee097d73::t_cc1288f7d8ea33 1-27
+src/cli/handlers/skill-guide-host-gate.ts
+  s_efd977ee097d73::t_728897e47c4a4a 1,5-9,32-41
+src/cli/handlers/tasks-issue-foundation.test.ts
+  s_efd977ee097d73::t_70d0a2b31761cd 1-352
+src/cli/handlers/tasks-issue-foundation.ts
+  s_efd977ee097d73::t_573e1a7d715e98 1-64
+src/cli/handlers/tasks.ts
+  s_efd977ee097d73::t_90a0b4cdb6f29d 1,32-37
+src/cli/runtime/issue-reply-proof.ts
+  s_efd977ee097d73::t_fc8aad6b7f7f3a 1,11-16
+src/cli/specs/tasks-issue-foundation.ts
+  s_efd977ee097d73::t_92528d995b57c6 1-76
+src/cli/specs/tasks.ts
+  s_efd977ee097d73::t_e7fbf8853c03c2 1,5
+src/cli/tasks-handler-group.ts
+  s_efd977ee097d73::t_40a6b896cd28cd 5-11
+src/main/runtime/multica/issue-agent-instructions.test.ts
+  s_efd977ee097d73::t_a02261563e73d2 1-47
+src/main/runtime/multica/issue-agent-instructions.ts
+  s_efd977ee097d73::t_4dfa3b9f39f19a 6-9,21
+src/main/runtime/multica/issue-comment-work-method-delivery.test.ts
+  s_efd977ee097d73::t_4f72aa68427b4b 1-153
+src/main/runtime/multica/issue-comment-work-method-delivery.ts
+  s_efd977ee097d73::t_5ddc184317497e 18-21,36-40,42,58
+src/main/runtime/multica/issue-host-store.ts
+  s_efd977ee097d73::t_d9908118f32a80 45-48,65
+src/main/runtime/multica/issue-native-writer-authorization.ts
+  s_efd977ee097d73::t_8e910383e8da53 78
+src/main/runtime/multica/issue-work-method-delivery.test.ts
+  s_efd977ee097d73::t_02b95fe3841e8c 464-469
+src/main/runtime/multica/issue-work-method-gates.test.ts
+  s_efd977ee097d73::t_04b5f3562204d4 40-45
+src/main/runtime/multica/issue-work-method-gates.ts
+  s_efd977ee097d73::t_83f2fcc126616f 6-13,16-17,20-32,37-51,80-86,89
+src/main/runtime/multica/issue-work-method-prompt.test.ts
+  s_efd977ee097d73::t_0a687502e25165 89,91-186,191-197,205,207
+src/main/runtime/multica/issue-work-method-prompt.ts
+  s_efd977ee097d73::t_d1016557060295 3,14-17,81,83,87
+src/main/runtime/multica/role-default-installation.test.ts
+  s_efd977ee097d73::t_054552ec43a4f7 293-323
+src/main/runtime/multica/role-default-installation.ts
+  s_efd977ee097d73::t_37c2bbf72c84de 6-24,31
+src/main/runtime/multica/role-store.ts
+  s_efd977ee097d73::t_a47662155c4186 54-55,86,102-107,120-122,127-131,152,179-180
+src/main/runtime/multica/role-work-method-historical-source.test.ts
+  s_efd977ee097d73::t_30dd6692b5ccf8 1-311
+src/main/runtime/multica/role-work-method-historical-source.ts
+  s_efd977ee097d73::t_591932202ef592 1-127
+src/main/runtime/plugin-assistant-capability-instructions.ts
+  s_efd977ee097d73::t_5ddab89fc588a0 16
+src/main/runtime/rpc/methods/issue-creation-methods.ts
+  s_efd977ee097d73::t_e0cb668e450c92 1,8
+src/main/runtime/rpc/methods/issue-dots-context.ts
+  s_efd977ee097d73::t_3f6bf62ab29b7b 1-106
+src/main/runtime/rpc/methods/issue-dots-foundation.ts
+  s_efd977ee097d73::t_9be9fe56b338fd 1-154
+src/main/runtime/rpc/methods/issue-start-execution.ts
+  s_efd977ee097d73::t_fb734114686e01 133,135
+src/renderer/src/web/CloudWorkbench.test.tsx
+  s_efd977ee097d73::t_53656a3bef2245 386-436,655-684
+src/renderer/src/web/CloudWorkbench.tsx
+  s_efd977ee097d73::t_43447cf010e826 15,38,57-59,89
+src/renderer/src/web/paired-root.tsx
+  s_efd977ee097d73::t_221ec2057daa19 27,63,130,142-151
+src/renderer/src/web/preload-api/web-runtime-session.ts
+  s_efd977ee097d73::t_b03743ff023e8c 138,156-158,160
+src/renderer/src/web/web-runtime-environment-token.test.ts
+  s_efd977ee097d73::t_05bb481a6dfde6 6,10-11,49-52,101-162
+src/renderer/src/web/web-runtime-environment.ts
+  s_efd977ee097d73::t_3bef1914aa19a0 141-174,285,305
+src/shared/bundled-skill-install-projections.ts
+  s_efd977ee097d73::t_9003eb7504760f 7
+src/shared/multica/issue-dots-foundation.ts
+  s_efd977ee097d73::t_fdf0a8fb079c04 1-30
+src/shared/multica/issue-runtime-capabilities.ts
+  s_efd977ee097d73::t_2efd3454917b13 1,157
+src/shared/plugins/plugin-issue-command.ts
+  s_efd977ee097d73::t_c885c86cd6464b 1,6
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_efd977ee097d73::t_c37fe9198014a4 126-132,1460-1465
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7a61a02e150afe289cac10c3e56b516a807b3d2b",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

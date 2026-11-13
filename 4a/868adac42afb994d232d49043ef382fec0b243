@@ -1,0 +1,20 @@
+src/main/runtime/rpc/methods/role-plugin.test.ts
+  s_a8334d9bd3ac52::t_982f574d4cd7d8 152-156,162
+  s_a8334d9bd3ac52::t_caa4fb693089fc 127,149-151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4a868adac42afb994d232d49043ef382fec0b243",
+  "prompts": {},
+  "sessions": {
+    "s_a8334d9bd3ac52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa88-eb1a-78e3-87be-e65cf3c43e95",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

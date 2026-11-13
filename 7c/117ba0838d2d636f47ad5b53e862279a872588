@@ -1,0 +1,53 @@
+src/renderer/src/components/dots/DotsPage.tsx
+  s_81cbaea906ecb9::t_e131180bda86b6 3
+  s_8b278c224f6e87::t_c3aaf66df95e82 26,40,47-50
+  s_81cbaea906ecb9::t_f67cf434939c8c 52,63-72
+  s_81cbaea906ecb9::t_f8c2f44a0f491b 51
+src/renderer/src/components/dots/dots-first-configuration-failure.test.ts
+  s_81cbaea906ecb9::t_67454f1bddfe93 27-35,37
+src/renderer/src/web/cloud-workbench-dots-command.ts
+  s_81cbaea906ecb9::t_4c71c83a245e94 79-91
+  s_81cbaea906ecb9::t_0f8598c0f993e4 1-6,8-12,14-78,92-139
+  s_deb99fef590571::t_601fc6d512225b 7,13
+src/shared/dots-localization/configuration-view.ts
+  s_81cbaea906ecb9::t_fa3fbb39856ba1 82-88,92-93
+src/renderer/src/web/cloud-workbench-sandbox-api.ts
+  s_81cbaea906ecb9::t_a8699cde2c82a7 5,23
+src/renderer/src/components/dots/dots-first-configuration-failure.ts
+  s_81cbaea906ecb9::t_5e83667893112f 55-59
+  s_81cbaea906ecb9::t_1460faffca1ed8 10,18-19,23-31,49-51
+src/renderer/src/web/cloud-workbench-sandbox-api.test.ts
+  s_81cbaea906ecb9::t_a26e6764cf894e 97-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7c117ba0838d2d636f47ad5b53e862279a872588",
+  "prompts": {},
+  "sessions": {
+    "s_81cbaea906ecb9": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "f37df75f-943c-4b28-b647-5d08eea599e6",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_8b278c224f6e87": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "aff45fbd-0721-4ae8-91d0-3badf7403f16",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_deb99fef590571": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2f6a2289-0755-4661-9df1-f24a74de2d31",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

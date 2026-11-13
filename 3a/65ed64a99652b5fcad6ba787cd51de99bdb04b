@@ -1,0 +1,21 @@
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_5a28582bf7224a::t_3f1e400b62d3c4 4,13,48,267-277,279-287
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  s_5a28582bf7224a::t_453b8d115584ab 1-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3a65ed64a99652b5fcad6ba787cd51de99bdb04b",
+  "prompts": {},
+  "sessions": {
+    "s_5a28582bf7224a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aaed-c30f-7811-b3c2-79225216b460",
+        "model": "unknown"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

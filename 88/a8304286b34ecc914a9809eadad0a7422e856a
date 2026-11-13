@@ -1,0 +1,126 @@
+config/scripts/runtime-web-relay.integration.test.mjs
+  h_851b282587dcc2 10
+src/main/acp/cursor-acp-requests.test.ts
+  h_851b282587dcc2 12-13
+src/main/artifacts/artifact-cloud-config.test.ts
+  h_851b282587dcc2 2
+src/main/automations/assistant-event-task-delivery.test.ts
+  h_851b282587dcc2 11
+src/main/automations/assistant-event-terminal-rpc.test.ts
+  h_851b282587dcc2 11
+src/main/automations/assistant-task-reference.test.ts
+  h_851b282587dcc2 11
+src/main/claude-accounts/claude-profile-shell-composition.test.ts
+  h_851b282587dcc2 22,25,28
+src/main/claude/claude-structured-launch-capabilities.test.ts
+  h_851b282587dcc2 8,12
+src/main/codex/codex-structured-additional-context.test.ts
+  h_851b282587dcc2 4
+src/main/dots-memory/memory-consolidation-codex-real-cli.test-support.ts
+  h_851b282587dcc2 11
+src/main/dots-memory/memory-consolidation-real-cli.test-support.ts
+  h_851b282587dcc2 12
+src/main/dots-memory/memory-core-real-cli.test.ts
+  h_851b282587dcc2 13
+src/main/dots-memory/memory-mcp-stdio.test.ts
+  h_851b282587dcc2 20
+src/main/dots-memory/memory-public-workflow.test-support.ts
+  h_851b282587dcc2 13
+src/main/native-chat/agent-session-wire/structured-agent-session-bound-send.test.ts
+  h_851b282587dcc2 2-5,10
+src/main/native-chat/agent-session-wire/structured-agent-session-conditional-display.test.ts
+  h_851b282587dcc2 16,22,27
+src/main/native-chat/agent-session-wire/structured-agent-session-identity-transition.test.ts
+  h_851b282587dcc2 9,15
+src/main/native-chat/agent-session-wire/structured-agent-session-inference-switch.test.ts
+  h_851b282587dcc2 4,12
+src/main/native-chat/agent-session-wire/structured-agent-session-launch-admission.test.ts
+  h_851b282587dcc2 18
+src/main/native-chat/agent-session-wire/structured-agent-session-rejected-send-retry.test.ts
+  h_851b282587dcc2 7-11,16
+src/main/project-groups/nested-repo-subfolder-discovery.test.ts
+  h_851b282587dcc2 7
+src/main/runtime/assistant-agent-switch-execution.test-fixture.ts
+  h_851b282587dcc2 3
+src/main/runtime/assistant-memory-switch.test-fixture.ts
+  h_851b282587dcc2 13
+src/main/runtime/isolated-workspace-delete-entrypoints.test.ts
+  h_851b282587dcc2 4
+src/main/runtime/multica/chat-task-runtime.test.ts
+  h_851b282587dcc2 14-15,20
+src/main/runtime/multica/issue-comment-run-remote.test.ts
+  h_851b282587dcc2 4
+src/main/runtime/multica/issue-dots-queued-start.test.ts
+  h_851b282587dcc2 8,12
+src/main/runtime/multica/issue-dots-start.test.ts
+  h_851b282587dcc2 8,13
+src/main/runtime/multica/issue-managed-ssh-codex-acceptance.ts
+  h_851b282587dcc2 16
+src/main/runtime/multica/issue-remote-native-input.test-fixture.ts
+  h_851b282587dcc2 16
+src/main/runtime/multica/issue-remote-result.test-fixture.ts
+  h_851b282587dcc2 12,17
+src/main/runtime/multica/issue-remote-workspace.test.ts
+  h_851b282587dcc2 10,19
+src/main/runtime/multica/issue-run-result-recovery.test-fixture.ts
+  h_851b282587dcc2 5,11
+src/main/runtime/multica/issue-sedimentation-worker.test-fixture.ts
+  h_851b282587dcc2 13
+src/main/runtime/orchestration/db/runs/run-session-coordinator-transfer.test.ts
+  h_851b282587dcc2 7
+src/main/runtime/plugin-assistant-federated.test-support.ts
+  h_851b282587dcc2 2
+src/main/runtime/plugin-assistant-outputs.test.ts
+  h_851b282587dcc2 17
+src/main/runtime/rpc/methods/assistant-agent-switch.test.ts
+  h_851b282587dcc2 20
+src/main/runtime/rpc/methods/automation-plugin-observation-compatibility.test.ts
+  h_851b282587dcc2 11,15
+src/main/runtime/rpc/methods/issue-comment-remote-start.test.ts
+  h_851b282587dcc2 7-8
+src/main/runtime/rpc/methods/issue-sedimentation-execution.test-fixture.ts
+  h_851b282587dcc2 10-14
+src/main/runtime/rpc/methods/issue-sedimentation-recovery-identity.test.ts
+  h_851b282587dcc2 2
+src/main/runtime/rpc/methods/issue-session-input.test.ts
+  h_851b282587dcc2 1,11,17
+src/main/runtime/rpc/methods/mission-controller.test.ts
+  h_851b282587dcc2 16,20
+src/main/runtime/rpc/methods/mission-delegation-report.test.ts
+  h_851b282587dcc2 10,12
+src/main/runtime/rpc/methods/terminal/terminal-multiplex-embed.test.ts
+  h_851b282587dcc2 2
+src/main/runtime/runtime-environment-identity-verification.test.ts
+  h_851b282587dcc2 13
+src/main/runtime/runtime-rpc-mobile-role-configuration.test-fixture.ts
+  h_851b282587dcc2 17
+src/main/runtime/runtime-workspace-reference-file.test.ts
+  h_851b282587dcc2 5,27-43,45,86
+src/main/runtime/structured-agent-launch-capabilities-native.test.ts
+  h_851b282587dcc2 7,13,17,23
+src/main/shared-context/proxy-connection.test-fixture.ts
+  h_851b282587dcc2 22
+src/main/shared-context/proxy-input-production.test.ts
+  h_851b282587dcc2 9-10,16
+src/main/ssh/ssh2-reverse-port-forward-provider.test.ts
+  h_851b282587dcc2 6
+src/renderer/src/components/native-chat/structured-agent-session-knowledge-recovery-lifecycle.test.ts
+  h_851b282587dcc2 15,23-24
+src/renderer/src/lib/workspace-session-editor-drafts.test.ts
+  h_851b282587dcc2 2-3
+src/renderer/src/runtime/layout-apply-test-transport.test-fixture.ts
+  h_851b282587dcc2 1
+src/renderer/src/store/plugin-editor-panel-main-owner.test.ts
+  h_851b282587dcc2 4,8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "88a8304286b34ecc914a9809eadad0a7422e856a",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+.github/workflows/homebrew-bump.yml
+  s_055a37952801d1::t_7767d31e1a05fe 88-89,91-92,115-116
+README.md
+  s_055a37952801d1::t_bde823c2b52b37 315
+config/electron-builder.config.cjs
+  s_055a37952801d1::t_978fb1a7a0a2e7 739
+config/scripts/adhoc-mac-manifests.mjs
+  s_055a37952801d1::t_f2f114b511036a 10-13
+config/scripts/adhoc-mac-manifests.test.mjs
+  s_055a37952801d1::t_bedc917ae936df 14-15
+config/scripts/electron-builder-config.test.mjs
+  s_055a37952801d1::t_78adc623c3adee 32,139
+config/scripts/macos-launch-diagnostics.sh
+  s_055a37952801d1::t_d511d2c6e6064d 57-58
+config/scripts/verify-release-required-assets.mjs
+  s_055a37952801d1::t_918a0d395b88b5 22-29
+config/scripts/verify-release-required-assets.test.mjs
+  s_055a37952801d1::t_221afb926d8967 40-43,69,74
+docs/readme/README.es.md
+  s_055a37952801d1::t_248894fd35c9c2 217
+docs/readme/README.fr.md
+  s_055a37952801d1::t_51a69364e4c20a 223
+docs/readme/README.ja.md
+  s_055a37952801d1::t_0bb970a543c8f5 217
+docs/readme/README.ko.md
+  s_055a37952801d1::t_ac10159a7031f1 219
+docs/readme/README.pt.md
+  s_055a37952801d1::t_47b822feb04333 219
+docs/readme/README.ru.md
+  s_055a37952801d1::t_c98d8dbf957728 220
+docs/readme/README.tr.md
+  s_055a37952801d1::t_7b40163c2ea685 220
+docs/readme/README.zh-CN.md
+  s_055a37952801d1::t_ea31bad25c7a26 217
+docs/site/content/docs/install.mdx
+  s_055a37952801d1::t_6bc009fede5a79 25-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "52ebf906497dbf498e1bd45c264e51fea50fcb34",
+  "prompts": {},
+  "sessions": {
+    "s_055a37952801d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a0cc-8541-7de1-9bf7-33256db10a83",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

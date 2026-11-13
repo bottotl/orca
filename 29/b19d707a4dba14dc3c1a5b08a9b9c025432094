@@ -1,0 +1,21 @@
+src/main/runtime/multica/role-cloud-projection-bindings.ts
+  s_fd69ae9dd83994::t_24da3408340623 1,37,67
+src/main/runtime/multica/role-cloud-projection-bindings.test.ts
+  s_fd69ae9dd83994::t_24da3408340623 24-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "29b19d707a4dba14dc3c1a5b08a9b9c025432094",
+  "prompts": {},
+  "sessions": {
+    "s_fd69ae9dd83994": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cabf-feb9-7c21-b195-10795aff26ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

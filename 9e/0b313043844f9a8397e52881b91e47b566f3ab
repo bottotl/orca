@@ -1,0 +1,21 @@
+docs/dots-independent-runtime-progress.md
+  s_14ce6e44274e30::t_81a78fd0e6b6d1 476-483
+src/packages/dots-runtime/README.md
+  s_14ce6e44274e30::t_81a78fd0e6b6d1 439-440
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9e0b313043844f9a8397e52881b91e47b566f3ab",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

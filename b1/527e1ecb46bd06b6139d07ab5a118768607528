@@ -1,0 +1,53 @@
+src/renderer/src/components/new-workspace/agent-surface-rows.ts
+  s_0dbbb747af1761::t_00d84ee079495a 1-24
+src/renderer/src/components/sidebar/jdme-sandbox-folder-workspace.ts
+  s_0dbbb747af1761::t_ba50bf3fb4ad74 48
+  s_0dbbb747af1761::t_9125ab6be28019 1-47,50-52
+  s_0dbbb747af1761::t_030e5c82364500 49
+src/renderer/src/hooks/composer-state/composer-navigation-actions.ts
+  s_0dbbb747af1761::t_b87eeb7e481dd9 19,62-64,69
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_0dbbb747af1761::t_8defb6a7d9b78e 77-81
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.test.ts
+  s_0dbbb747af1761::t_8defb6a7d9b78e 265-289
+src/renderer/src/components/new-workspace/use-composer-quick-agent.ts
+  s_0dbbb747af1761::t_5c219a7c1d8804 23
+  s_0dbbb747af1761::t_05efae49f9a6f8 1-8,10-11,13-20,24-27,29-60
+  s_0dbbb747af1761::t_dd6db3ed8122da 9,12,21-22,28
+src/renderer/src/components/new-workspace/use-folder-workspace-host.tsx
+  s_0dbbb747af1761::t_704dcae44f5fe8 13-14,96-109
+  s_0dbbb747af1761::t_0cd22cd1372c3d 110
+src/renderer/src/components/sidebar/folder-workspace-composer-submit.ts
+  s_0dbbb747af1761::t_9125ab6be28019 26
+  s_0dbbb747af1761::t_4c044a8cc11b65 44,176-180,184
+src/renderer/src/components/sidebar/jdme-sandbox-folder-workspace.test.ts
+  s_0dbbb747af1761::t_c940812eb5f7c4 1-78
+src/renderer/src/lib/jdme-sandbox-project-root.ts
+  s_0dbbb747af1761::t_aa46bb57ccb79d 88-92
+src/renderer/src/components/NewWorkspaceComposerModal.tsx
+  s_0dbbb747af1761::t_9b66707ab38d60 5,275-277
+  s_0dbbb747af1761::t_0cf5800989e2cb 170,172-173
+  s_0dbbb747af1761::t_00d84ee079495a 28,393-399
+  s_0dbbb747af1761::t_5c219a7c1d8804 23
+  s_0dbbb747af1761::t_e9493fb4aec5f6 187-197
+  s_0dbbb747af1761::t_c6cc5eab317c0f 176,216
+  s_0dbbb747af1761::t_8a3f6fa7b928e0 177
+  s_0dbbb747af1761::t_704dcae44f5fe8 19-22,169,171,204-207,239-242
+  s_0dbbb747af1761::t_39892fb9c99e10 225-227,278,384
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b1527e1ecb46bd06b6139d07ab5a118768607528",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

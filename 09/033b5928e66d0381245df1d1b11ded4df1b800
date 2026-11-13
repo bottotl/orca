@@ -1,0 +1,33 @@
+skill-guides/dots-from-issue.md
+  s_605ddafc57df43::t_e6e905eaefae03 55-56,59
+skills/dots-from-issue/SKILL.md
+  s_605ddafc57df43::t_f06d4786b667d0 55-56,59
+src/cli/handlers/from-issue.ts
+  s_605ddafc57df43::t_6713118ced58e6 200-203
+src/cli/specs/from-issue.ts
+  s_605ddafc57df43::t_96cfe3a95378bc 46,60,66-67,69-71
+src/main/acp/turns/acp-from-issue-turn-directive.test.ts
+  s_605ddafc57df43::t_291992550c6112 16-17,25-27
+src/main/acp/turns/acp-from-issue-turn-directive.ts
+  s_605ddafc57df43::t_3130a54ec9459d 11,17,24-31,34-36
+src/main/acp/turns/acp-prompt-content.ts
+  s_605ddafc57df43::t_a739c2ac6f6816 209-210
+src/main/runtime/from-issue/from-issue-role-completion-reporter.ts
+  s_605ddafc57df43::t_85f82e08ab2d9a 137-142,152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "09033b5928e66d0381245df1d1b11ded4df1b800",
+  "prompts": {},
+  "sessions": {
+    "s_605ddafc57df43": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7b937003-8912-458c-b24c-cf0d1cc71eda",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

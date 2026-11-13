@@ -1,0 +1,19 @@
+config/scripts/orcad-fs-safe-compat.mjs
+  s_4937023feae624::t_02f0f7f6e46698 54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c61bc049a7fa31ab2c3a3f0c6ad6a4c9344c6c25",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+src/main/runtime/rpc/methods/computer/computer.ts
+  s_5cc4f9aee4bf45::t_960ec04a78c784 57,67
+src/cli/skills-install.test.ts
+  s_5cc4f9aee4bf45::t_960ec04a78c784 93-97
+src/main/ssh/file-transfer/ssh-connection-file-transfers.ts
+  s_5cc4f9aee4bf45::t_960ec04a78c784 48,89,121,228
+src/main/browser/network/execution-routes/browser-network-execution-route-dispatch.ts
+  s_5cc4f9aee4bf45::t_960ec04a78c784 18-20
+src/main/runtime/rpc/methods/terminal/terminal-daemon.ts
+  s_5cc4f9aee4bf45::t_960ec04a78c784 31
+src/main/runtime/terminal/stop/terminal-update-admission.ts
+  s_5cc4f9aee4bf45::t_960ec04a78c784 24
+src/main/runtime/agent-session/structured-agent-session-runtime.ts
+  s_5cc4f9aee4bf45::t_960ec04a78c784 151
+  s_5cc4f9aee4bf45::t_fdea35a427d6ec 152
+src/main/runtime/rpc/methods/orcad/orcad-terminal-census.ts
+  s_5cc4f9aee4bf45::t_960ec04a78c784 43
+src/main/claude/claude-rewind-transcript.ts
+  s_5cc4f9aee4bf45::t_1b191837b6944e 142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8c8b83cfbdb0148460fe74d40962cf5e94a1ff2b",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

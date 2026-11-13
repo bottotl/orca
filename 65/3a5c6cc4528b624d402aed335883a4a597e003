@@ -1,0 +1,49 @@
+src/main/ipc/runtime-environments/runtime-environment-handler-channels.ts
+  s_039bf9e7652f1b::t_4e23fd1f307429 11
+src/main/ipc/runtime-environments/runtime-environment-path-policy-handler.ts
+  s_039bf9e7652f1b::t_9356a7f9d8db46 1-41
+src/main/ipc/runtime-environments/runtime-environments.ts
+  s_039bf9e7652f1b::t_97b1808136bd1a 36,169-172
+src/main/runtime/mobile-cloud-relay/relay-region-probe-log.ts
+  s_039bf9e7652f1b::t_f07812e0c8245c 123-126
+src/preload/api/runtime-api.ts
+  s_039bf9e7652f1b::t_ae9e22de21ed11 122-125
+src/preload/api/runtime-environments-bridge.ts
+  s_039bf9e7652f1b::t_905e92ea6ed472 79-83
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-path-policy-control.tsx
+  s_039bf9e7652f1b::t_bc3d7efd198eda 1-82
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-row-details.tsx
+  s_039bf9e7652f1b::t_62a4cc2746d550 15-16,26-28,52-54,133-139
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-row.tsx
+  s_039bf9e7652f1b::t_4841442d0c34f7 294-299
+src/shared/pairing-address-auto-selection.test.ts
+  s_039bf9e7652f1b::t_03b034cb144c2a 54-63
+src/shared/pairing-address-auto-selection.ts
+  s_039bf9e7652f1b::t_46ef2ba3704463 24-27
+src/shared/remote-runtime/connection/race-direct-endpoint-upgrade.test.ts
+  s_039bf9e7652f1b::t_003cc07c70d555 1-30
+src/shared/remote-runtime/connection/race-direct-endpoint-upgrade.ts
+  s_039bf9e7652f1b::t_ab9bd750001a06 1-91
+src/shared/remote-runtime/host-store/runtime-environment-store.ts
+  s_039bf9e7652f1b::t_67bd2015bb6e55 33,273-306
+src/shared/remote-runtime/requests/remote-runtime-path-connector.ts
+  s_039bf9e7652f1b::t_93a08f002f77f9 16-19,116-126,128,131-141
+src/shared/remote-runtime/requests/remote-runtime-request-connection-direct-upgrade.ts
+  s_039bf9e7652f1b::t_6055d521b3a5a3 8-11,50,70-96,98,100-105,109-117,120-122,131-132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "653a5c6cc4528b624d402aed335883a4a597e003",
+  "prompts": {},
+  "sessions": {
+    "s_039bf9e7652f1b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "a228ad19-c030-4a1a-9c59-d7eb5d9d80bf",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

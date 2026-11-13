@@ -1,0 +1,20 @@
+config/scripts/build/mobile-web-app/build-mobile-web-app-bundle.test.mjs
+  h_851b282587dcc2 12
+config/scripts/build/mobile-web-app/measure-mobile-web-app-chunk-sweep.mjs
+  h_851b282587dcc2 4
+config/scripts/build/mobile-web-app/mobile-web-page-routes.test.mjs
+  h_851b282587dcc2 6
+config/scripts/orcad-fs-safe-package.test.mjs
+  h_851b282587dcc2 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8c20fe9e5e2467204ca2c3f86db91c48fa77d120",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

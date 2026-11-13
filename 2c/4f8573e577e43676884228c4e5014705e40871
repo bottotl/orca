@@ -1,0 +1,41 @@
+src/main/o2/jd-email-connection.ts
+  s_8d72c15822336d::t_7311c4f044dc1a 3,12,26,37
+src/main/joyspace/joyspace-file-cli.ts
+  s_8d72c15822336d::t_7311c4f044dc1a 3,86-92,95
+  s_8d72c15822336d::t_9450d796648f0b 93-94
+src/main/magpie/joycode-gateway-sync.ts
+  s_8d72c15822336d::t_1cb1060053ad1a 57
+src/main/magpie/joycode-model-connection.ts
+  s_8d72c15822336d::t_1cb1060053ad1a 33
+src/main/plugins/plugin-host-entry-path.ts
+  s_8d72c15822336d::t_7311c4f044dc1a 1,5-8
+  s_8d72c15822336d::t_f8aa0eadb3260c 11
+src/main/magpie/gateway-service.ts
+  s_8d72c15822336d::t_1cb1060053ad1a 52,73,152,189,205,210,269,276
+src/main/startup/main-process-plugins.ts
+  s_8d72c15822336d::t_7311c4f044dc1a 114
+src/main/magpie/gateway-state.ts
+  s_8d72c15822336d::t_eb034a8ca8aec7 1,29,31,48
+  s_8d72c15822336d::t_1cb1060053ad1a 44-47
+src/main/runtime/multica/issue-workspace-material-manifest.ts
+  s_8d72c15822336d::t_eb034a8ca8aec7 2,55,98
+  s_8d72c15822336d::t_1cb1060053ad1a 41-44
+src/main/orcad/orcad-plugins.ts
+  s_8d72c15822336d::t_7311c4f044dc1a 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2c4f8573e577e43676884228c4e5014705e40871",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

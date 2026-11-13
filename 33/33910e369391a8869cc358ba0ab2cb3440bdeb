@@ -1,0 +1,701 @@
+mobile/src/tasks/mobile-tasks-xingyun-detail.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 9,92-98,145-181
+  s_a08a49d5cd10d0::t_3d8dbf84d8415d 182
+src/shared/assistant-task-status-text.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-34
+mobile/src/session/MobileSessionHeader.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 31,128,138
+src/renderer/src/components/settings/MagpieWebButton.navigation.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-71
+src/main/native-chat/agent-session-wire/structured-agent-session-turn-stop-notes.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 10
+src/main/runtime/assistant-work-model-observation.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-62
+src/renderer/src/components/native-chat/use-structured-agent-session-option-state.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 82,174
+src/main/magpie/inference-choice-persistence.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-63
+src/renderer/src/components/native-chat/MagpieModelDetails.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-64
+src/renderer/src/runtime/runtime-rpc-client.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,71
+src/shared/coding/external-cli.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 149,174,179-180
+mobile/src/tasks/mobile-task-navigation.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 3-4
+src/main/runtime/rpc/methods/orchestration/worker/worker-launch-preferences.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-4,90-98
+src/main/native-chat/agent-session-wire/structured-agent-session-conditional-display-projection.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-95
+src/renderer/src/components/dots/NativeAssistantWorkModel.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-371
+mobile/src/host-screen/use-host-screen-controller.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 34,67,173
+mobile/src/mobile-web-shell/duplicate-handed-off-navigate.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-232
+src/main/daemon/daemon-xingyun-service.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 7,14,17-24,33-37,39,55-56,58
+src/shared/xingyun/xingyun-opencli-adapter-readiness.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,3-8,10-15,17-51,55-75,77,79,81-82,87-98,100,102-107,109-115,117-121,123-128,130-138,140
+mobile/src/session/mobile-session-route.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 8,23,33
+src/renderer/src/components/dots/NativeAssistantWorkList.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-3,16-35,59-72
+mobile/src/components/use-new-workspace-runtime-context.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 105,117,121
+src/shared/structured-agent-session-command-turn-identity.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,29-41
+src/shared/structured-agent-session-discovered-model.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-5,75-90
+  s_a08a49d5cd10d0::t_da756ba8a1527c 91
+src/renderer/src/components/automations/automation-dots-save.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-145
+mobile/src/session/use-mobile-dots-conversation.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-208
+docs/readme/baymax-1.4.219-release-verification.md
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-59
+src/renderer/src/components/native-chat/NativeChatComposer.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 35,418-419
+mobile/src/home/MobileHomeListFooter.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 2-3,25-31,33-53,56-71,74-115
+mobile/src/home/use-mobile-home-data.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 26,45
+mobile/src/host-screen/host-screen-header.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 23-24,33,46,114-115,212,309
+mobile/src/test-support/bridged-parity/divergence-classes.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 166,180,188,195
+mobile/src/tasks/use-mobile-tasks-jira-direct-entry.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 193-198
+src/shared/coding/external-cli-version.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-43
+src/shared/coding/cli-readiness.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 24-26
+mobile/app/h/[hostId]/session/[worktreeId].tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 40,70
+mobile/src/test-support/rpc-recording/README.md
+  s_a08a49d5cd10d0::t_45c2030561dabb 438,440,446-447,450,529
+mobile/src/dots/DotsAssistantCard.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 4-5,36,43-44,73
+src/shared/assistant-task-status-text.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 30-32
+mobile/src/test-support/bridged-parity/divergence-classes.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 247-249
+src/shared/xingyun/xingyun-cli-process.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 20,24,33,43,49,60,63-66,75,86,155,157,159
+src/cli/bundled-skill-guides.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 21,39
+src/main/antigravity/hook-script.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 68
+src/renderer/src/i18n/locales/zh.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 2-21,86,20438,20491,20530,20701-20726,20740,20747-20748,20750,20755,20758-20793
+src/renderer/src/components/native-chat/use-structured-agent-session-options.first-frame.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 94,97-123,277-294
+  s_a08a49d5cd10d0::t_e36da5ac4cbd6a 295
+src/renderer/src/components/settings/MagpieGatewaySettings.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 77
+src/main/runtime/assistant-work-model-selection.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-117
+src/renderer/src/components/settings/MagpieSettings.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 3-4,28-31,34,52,57,81-87,89,93-97
+mobile/src/mobile-web-shell/mobile-web-shell-screen-test-mocks.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 109-121
+src/main/runtime/runtime-worktree-agent-startup.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,162-166
+src/main/runtime/rpc/methods/assistant-resources.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 7,51,60-63,313-401
+mobile/src/session/use-mobile-session-tab-application.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 56-58,148-150,156-163,249-255
+mobile/app.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 19
+src/shared/xingyun/xingyun-opencli-defects.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 3-14,16-40,42,45-46,49-105,107-133,136-138,140-142,145-146,148-215,217-219,221,223-291,293-295,297,299-300,302
+docs/bug-reproductions/mobile-dots-duplicate-session-push/testflight-1.0.0-3.md
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-59
+config/scripts/mobile-web-app-tasks-render.test.mjs
+  s_a08a49d5cd10d0::t_45c2030561dabb 187,192,198,207,210,225,254,270-272,276-277,279-280,282,285-287,294-296,299,305,319,325-327,351,358,360,367-369,371-378
+src/renderer/src/components/native-chat/NativeChatComposerField.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 27,82-83,170-171,178-184,379
+mobile/rpc-foundation/goldens/aivault-resume-launch-sent.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 7,55-79,117-121,130-131
+mobile/rpc-foundation/pilot-scenarios.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 10021,10082
+src/main/agent-hooks/hook-post-command.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 10,16,26
+src/renderer/src/components/dots/NativeAssistantWorkModel.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-81,83-90,92-95,97-114,116-119,121-124,126-168,170-187,191-195,197-402
+mobile/src/dots/MobileAssistantModelPreference.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-287
+src/main/native-chat/agent-session-wire/agent-session-history-page.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 28,44,96,157,171,220
+src/renderer/src/runtime/runtime-assistant-plans-client.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 2,4-10,12,14-26,28-39,41-52,54-64
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-170
+src/shared/structured-agent-session-additional-models.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-36
+mobile/src/session/use-mobile-session-foundation.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 27,33,97
+mobile/src/dots/use-mobile-dots-direct-chat.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 119,136-162
+  s_a08a49d5cd10d0::t_5a2c81b3b7d926 163
+src/renderer/src/components/task-page/SourceBar.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 149
+src/renderer/src/components/settings/integrations-search.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 66-68
+mobile/src/dots/mobile-assistant-agent-switch-operations.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 58
+src/shared/structured-agent-session-options.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,3-8,127-137,141-144
+src/main/runtime/orchestration/db/federation/federation-relay-import.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 10,99-100
+src/renderer/src/components/automations/automation-dots-target.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 2-5,7-39,41,44-48,50-60,64-81,84-101
+src/renderer/src/components/settings/OpenCliXingyunDefectSetup.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-134
+src/renderer/src/components/dots/NativeAssistantOverview-access.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 9,112-162
+src/main/kimi/hook-service.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 115
+config/scripts/mobile-web-app-tasks-external-links.test.mjs
+  s_a08a49d5cd10d0::t_45c2030561dabb 41-42
+src/main/runtime/rpc/methods/orchestration/worker/worker-work-model-admission.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-50
+mobile/rpc-foundation/goldens/transport-host-status-gates-drop-keeps-capabilities.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 21,54,58-65,74,86
+src/shared/rpc-contract/orchestration-federation-start-params.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 3-6,28
+mobile/src/dots/MobileDotsScreen.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 15-16,111-113,146,167-168,174-175,251-349
+mobile/src/tasks/mobile-xingyun-task-source-test-fixture.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,7,11-24,35-39
+src/renderer/src/components/dots/DotsPage.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,40,178,305-320
+  s_a08a49d5cd10d0::t_00d193a32a40a2 321
+mobile/src/tasks/mobile-xingyun-task-row.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 38,66
+mobile/src/tasks/MobileTasksScreen.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-15,18-88
+src/main/agent-hooks/posix-hook-curl-compat.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-267
+docs/bug-reproductions/mobile-dots-duplicate-session-push/README.md
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-91
+src/renderer/src/components/automations/AutomationDotsSettings.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-131
+src/renderer/src/components/dots/use-dots-overview-layout.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-13
+config/scripts/verify-mobile-web-app-bundle.mjs
+  s_a08a49d5cd10d0::t_45c2030561dabb 53,55,65-66,68-70,75-77
+src/shared/xingyun/external-xingyun-host.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 5-10,15-22,26,30,34,36-41,44,51-73,77-122,124-144,164,167,176,181,190,198,208-209,213,236,285,291-294,297-298,304,309
+src/main/native-chat/agent-session-wire/structured-agent-session-message-options.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-3,33-78,122-129
+src/main/runtime/plugin-assistant-federated-reports.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-157
+src/shared/opencli/opencli-command.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 6-10,12,14-15,19,34-50
+src/renderer/src/components/settings/OpenCliXingyunDefectSetup.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-122
+src/main/plugins/assistant-owner-availability.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-8
+mobile/rpc-foundation/goldens/schedules-settings-workspace-context-fulfilled.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 491-497,1086,1134,1206,1231,1256
+docs/readme/joytest-opencli-adapter-migration.md
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-76
+src/renderer/src/components/dots/dots-page-test-fixture.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-7,9,22,38-45,77,88,98-101,138-144,151-155
+mobile/src/dots/use-mobile-dots.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 57-63,138,247,252,256,268-269
+src/renderer/src/components/native-chat/native-chat-session-option-discovery.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 3-7,90-103
+  s_a08a49d5cd10d0::t_509ee7873b4d0f 2,104-105
+src/main/claude/claude-structured-retired-model.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,20
+src/main/devin/hook-service.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 72
+src/renderer/src/components/xingyun/XingyunTaskContent.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 26,277-286
+mobile/src/dots/mobile-assistant-operations.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 26-30,49,69-73,81,105,139
+mobile/src/session/MobileSessionSheets.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 9-13,26-35,52-57,65,69-72,102-108
+  s_a08a49d5cd10d0::t_d7bae30711ecbc 109
+mobile/src/navigation/host-stack-navigation.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 2-7,13-14,95-159
+  s_a08a49d5cd10d0::t_f8a79ed8fad461 160-161
+mobile/src/mobile-web-shell/use-idempotent-handed-off-navigate.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-69
+src/renderer/src/components/settings/ExternalCliSetup.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 116,121-122,125-126,129-131,138-142,146-150,153-156,160,162,165-173
+src/shared/magpie-inference.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-160
+src/main/runtime/rpc/methods/orchestration/worker/worker-work-model-admission.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-23,25-34,37-51,54-58,60-77,79
+docs/dots-native-refactor-ledger.md
+  s_a08a49d5cd10d0::t_45c2030561dabb 11-393,417-427
+  s_a08a49d5cd10d0::t_4945fb62abb2a3 428
+mobile/src/dots/host-dots-entry.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-16
+src/main/claude/claude-structured-spawn-options.ts
+  s_a08a49d5cd10d0::t_904704b7144165 76
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,74-75,77,102-105
+mobile/src/tasks/use-mobile-xingyun-tasks.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 29,62-66
+src/main/copilot/copilot-managed-script.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 59
+src/main/native-chat/agent-session-journal/journal-cursor.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 11
+src/renderer/src/components/automations/automation-templates.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 3-6,8-68
+src/main/gemini/hook-service.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 88
+src/renderer/src/components/magpie/MagpieConnectionStatus.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-77
+src/renderer/src/components/native-chat/use-structured-agent-session-options.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 465
+src/renderer/src/components/settings/XingyunCliSetup.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 4,6,48,54,57-69,79-80,82
+src/shared/agent-session-caller-method.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 5-6
+src/main/claude/claude-structured-launch-resolution.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,252-264,272,302
+src/main/droid/hook-service.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 109
+src/main/codex/codex-structured-launch-resolution.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,100-108,121-122
+src/renderer/src/components/automations/automation-target-availability.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 8-27,103
+src/renderer/src/components/settings/jd-setup-probes.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 7,104
+src/renderer/src/components/dots/NativeAssistantWorkModelPicker.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-53
+mobile/src/session/use-mobile-session-terminal-create-actions.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 57,102
+src/shared/rpc-contract/magpie-inference-params.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-6
+mobile/src/dots/MobileAssistantProfileEditor.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,4,8,28-98
+mobile/rpc-foundation/goldens/aivault-resume-launch-invalid-tab.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 7,51-69,78-79
+package.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 3
+src/shared/xingyun/external-xingyun-host.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 12-13,15-16,19-20,32-39,41-58,61,66-74,153,163,165-168,176-179,181-187,196
+src/renderer/src/components/native-chat/NativeChatComposerActions.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 7,40,69,156
+mobile/src/dots/use-host-dots-entry.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 2-5
+mobile/src/mobile-web-shell/MobileWebShellScreen.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 32,168,278-280,288
+mobile/rpc-foundation/goldens/aivault-resume-launch-locked.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 17,65-69,108-112,124-125
+src/main/runtime/rpc/methods/magpie-inference.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-89
+src/renderer/src/components/magpie/MagpieConnectionStatus.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-117
+src/renderer/src/components/automations/AutomationEditorDialog.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 38-40,218-222
+src/main/native-chat/agent-session-wire/structured-agent-session-command-turn.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 19,41-44,51-55
+src/shared/coding/external-cli.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 36,117
+src/main/runtime/session-construction/agent-session/get-agent-session-execution-namespace.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,100-103
+  s_a08a49d5cd10d0::t_acca4b77d078f0 104
+src/main/runtime/rpc/methods/agent-launch-work-model.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-126
+mobile/src/tasks/use-open-mobile-tasks.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 5,9-10
+src/main/native-chat/agent-session-journal/journal-stop-note-projection.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 3-4
+src/main/codex/codex-hook-script.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 62-63
+mobile/src/dots/MobileAssistantModelPreference.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-216
+mobile/src/tasks/use-mobile-xingyun-tasks.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 63,71,79,103-107,116,163,177,193,216,220-224
+mobile/src/mobile-web-shell/mobile-web-shell-screen-test-harness.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 5,66-71,125-128,167-169
+src/renderer/src/runtime/runtime-magpie-capability.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-19
+src/renderer/src/components/magpie/use-magpie-connection.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-7,9-17,19-32,34,36-41,43-59,61-64,66-72,75-86
+src/main/magpie/inference-options.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-74
+src/renderer/src/components/settings/MagpieGatewaySettings.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 130,202-203,220-229
+src/shared/xingyun/xingyun-opencli-defects.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-484
+mobile/src/tasks/mobile-xingyun-operations.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 6,13-17,41,47,72-77
+  s_a08a49d5cd10d0::t_19617099bd3c6a 78-80
+mobile/src/session/use-mobile-session-terminal-runtime.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 25,28-30,227
+docs/bug-reproductions/mobile-dots-duplicate-session-push/testflight-1.0.0-4.md
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-70
+src/main/runtime/assistant-work-model-selection.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-90
+mobile/src/session/use-mobile-session-presentation.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 11-12,37-39,44,70-76
+src/main/runtime/rpc/methods/agent-launch.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,123,185,188,191
+src/main/codex/codex-structured-thread-open.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 60,73
+mobile/src/mobile-web-shell/MobileWebShellScreen.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 463-510
+src/renderer/src/components/automations/automation-target-availability.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 73-80
+src/renderer/src/components/settings/MagpieWebButton.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 2,15-19,22,26-31,103-150
+mobile/src/navigation/route-identity-params.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-20
+src/renderer/src/components/settings/jd-tools-agent-install-prompt.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 10,17
+mobile/src/dots/use-host-assistant-entries.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 18,34,70-77,119,121-122
+src/main/magpie/inference-real-cli.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-329
+mobile/src/dots/use-mobile-dots.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 160
+mobile/src/tasks/mobile-xingyun-dots-draft.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 22-23,26
+src/renderer/src/components/dots/NativeAssistantModelPreference.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-3,5-7,9-50,52-56,60-70
+src/renderer/src/components/settings/ExternalCliSetup.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 28,55
+src/renderer/src/i18n/locales/en.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 2-21,97,20633,20691,20730,20815-20840,20854,20861-20862,20864,20869,20872-20907
+mobile/src/dots/MobileAssistantProfileEditor.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-172
+src/shared/xingyun/xingyun-cli-process.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 26
+mobile/src/dots/MobileAssistantActivity.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 64-65
+src/renderer/src/components/settings/MagpieWebButton.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,8-9,33-40,46-47,52-59,64-68,74-75,78,80-82,107
+src/main/plugins/plugin-assistant-work-model.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-39
+src/renderer/src/components/dots/NativeAssistantOverview.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,3-4,8,61-80,82-115,117,119-120,153-176,178-184,192-194,210,236,271
+src/main/native-chat/agent-session-wire/structured-agent-session-host-instance.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-16
+src/renderer/src/components/native-chat/NativeChatMagpieLocalization.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-125
+src/main/codex/codex-structured-session-state.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 41
+mobile/src/tasks/mobile-tasks-xingyun-list.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 54,63,76,81,93,106,131,139,142,146,151,160,168
+mobile/src/tasks/MobileTasksScreen.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-249
+src/renderer/src/components/native-chat/use-structured-agent-session-options.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-6,237-241,246-248,287-296,312,316
+src/renderer/src/components/native-chat/NativeChatSessionOptionPickers.navigation.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-25,27-82,84-113,115-127
+src/shared/rpc-contract/orchestration-worker-start-params.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 2,12-15,35
+mobile/src/tasks/mobile-tasks-xingyun-detail.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 59-66,123,127,131-147,179
+mobile/src/dots/use-mobile-assistant-task-navigation.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 70,153,179,189-193
+mobile/src/session/use-mobile-session-terminal-create-actions.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,65,71,104-134
+  s_a08a49d5cd10d0::t_87534fbe400568 135
+config/scripts/build-mobile-web-app-bundle.test.mjs
+  s_a08a49d5cd10d0::t_45c2030561dabb 433,436,467,508-509,512-514
+mobile/src/mobile-web-shell/use-idempotent-handed-off-navigate.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-167
+src/main/native-chat/agent-session-wire/agent-session-journal-batch.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 10,17
+mobile/src/dots/use-mobile-dots-agent-switch.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 273-325
+mobile/src/dots/MobileAssistantAgentSwitch.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,18-19,23,28,30-33,36,42,46,106-120,124,128-130,132,137-138,140-142,147-154,162,178-197,199-227,230-236
+src/shared/xingyun/xingyun-cli-service.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 3-4,6,12-13,16-18,21-22,41-42,109
+src/renderer/src/components/dots/NativeAssistantModelPreference.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,10,24-46,48,57,60,76,89-90,95-98,123-130,154,157-164,172
+src/shared/assistant-channel-status-text.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-40
+src/main/magpie/inference-gateway.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-112
+src/main/startup/main-process-runtime-launch-activation.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 55-59,63-65,136,201,255-256,297,322-324
+src/renderer/src/components/native-chat/use-host-model-catalog-upgrade.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 68,202
+mobile/src/home/use-mobile-home-host-connections.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 22,98,120,129
+mobile/rpc-foundation/goldens/settings-workspace-context-refused.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 185-191,405
+src/renderer/src/components/automations/AutomationsPage.xingyun-template.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-55,57,59-80,82-116,118-137,139-161,163-167,169-181,183-198
+mobile/src/dots/use-mobile-assistant-profile-edit.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 3-4,22-23,25-27,29-43,52,58-61,64-65,73,78
+src/renderer/src/components/xingyun/XingyunTaskContent.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 26-34,142,145-150,157-158,161,167-174,181-182
+src/renderer/src/components/settings/JdToolsAgentInstall.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 24
+src/renderer/src/components/automations/AutomationEditorSettingsSidebar.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 22,24,46-55
+src/main/plugins/plugin-assistant-record.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 2,55
+src/main/runtime/structured-agent-model-catalog-wiring.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-2,89-90,104-109
+mobile/src/dots/use-mobile-assistant-profile-edit.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-162
+src/main/codex/codex-structured-turn-start.ts
+  s_a08a49d5cd10d0::t_904704b7144165 169
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,164-168
+src/renderer/src/components/automations/use-automation-editor-actions.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 5-9,76
+src/renderer/src/components/settings/jd-setup-probes.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 68,72-73
+mobile/src/dots/use-mobile-assistant-overview.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 4,38-39,49,58-59,71,73,81-82
+mobile/src/host-screen/host-workspace-list-action-error.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 47
+src/shared/agent-launch-model-preferences.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,60-64
+  s_a08a49d5cd10d0::t_d1ee9845ea5d52 65-66
+mobile/src/tasks/mobile-xingyun-task-source.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 10-13,15-23,30,38,40,42,52-95,97-106,110-115
+mobile/src/test-support/rpc-recording/rpc-recording-through-bridge.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 76,78,81,109
+src/main/agent-hooks/managed-hook-timeout.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 302,339
+src/renderer/src/components/automations/automation-draft-model.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 9-10,14-36
+  s_a08a49d5cd10d0::t_7e945ca39406df 37
+src/renderer/src/runtime/runtime-magpie-capability.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-37
+mobile/src/dots/MobileAssistantAgentSwitch.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 3,15-16,26-28,33-37,46,103-105,109-111,113-115,252-253,256-284,367-414
+mobile/src/dots/mobile-assistant-session-navigation.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 56,64,70,78,83
+src/main/magpie/inference-gateway.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-210
+src/shared/assistant-channel-status-text.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-58
+mobile/src/tasks/mobile-xingyun-dots-draft.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 3,99-104,109,130-175,177-179,181-185
+mobile/rpc-foundation/goldens/settings-workspace-context-refuse-after-data.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 577-587,849
+src/renderer/src/components/native-chat/native-chat-inference-source.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-27
+config/scripts/mobile-web-app-dots-render.test.mjs
+  s_a08a49d5cd10d0::t_45c2030561dabb 79,351-380,389,394-405,435-440
+mobile/src/home/MobileHomeTasksCard.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,6,9-11,18,21,24,26,60
+docs/site/content/docs/mobile.mdx
+  s_a08a49d5cd10d0::t_45c2030561dabb 8,68-79,82
+mobile/src/host-screen/host-workspace-list.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 105
+src/main/cursor/hook-script.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 88
+src/shared/agent-session-model-metadata.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-6
+mobile/src/dots/DotsAssistantCard.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 93,105-161
+mobile/src/dots/mobile-assistant-overview-operations.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 13,39-47,127-129
+  s_a08a49d5cd10d0::t_5a24a3826ed8dc 130
+src/main/claude/statusline-script.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 178
+src/main/runtime/rpc/methods/index.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,106
+mobile/scripts/ios-scene-lifecycle.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 3,13,59
+mobile/src/dots/mobile-assistant-output-navigation.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 26,79,81,135,138,140,170,190-194,203,235,269,303
+src/shared/native-chat-session-options.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,33-35,131-132
+src/renderer/src/components/automations/automation-dots-target.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-70
+src/main/native-chat/agent-session-wire/structured-agent-session-option-restoration.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,34-37
+mobile/src/dots/use-host-dots-entry.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 257-276
+mobile/src/navigation/host-stack-navigation.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-2,12-13,40,153-155
+mobile/src/session/MobileSessionActiveContent.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 19,92-96,98-116
+mobile/src/session/mobile-terminal-target.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 28,98-102
+mobile/src/mobile-web-shell/duplicate-handed-off-navigate.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-126
+src/renderer/src/components/dots/NativeAssistantActivity.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 37,39-40,90-103
+src/main/startup/main-process-runtime-launch.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 175
+src/main/runtime/plugin-assistant-remote-reports.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 2-14,26-106,147
+src/main/native-chat/agent-session-journal/journal-read-contract.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-17
+config/scripts/mobile-web-app-handoff-grants-render.test.mjs
+  s_a08a49d5cd10d0::t_45c2030561dabb 6-10,108-109,123-124,195-264,272,304,321,346,368
+src/shared/coding/external-cli-version.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 3
+mobile/src/dots/AssistantHubCards.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 2,6,10
+mobile/src/host-screen/host-workspace-list-row-memo.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 82
+src/main/runtime/rpc/methods/structured-agent-session-options-read.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,57-61
+src/renderer/src/components/settings/JdSetupChecklist.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 19,28,113,130,288,294,299,306
+src/renderer/src/components/automations/use-automation-draft-effects.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 3,113
+src/main/runtime/mobile-cloud-relay/desktop-relay-service-installer.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 81-84,86-90,92-97,100-101
+src/main/native-chat/agent-session-journal/journal-store-contracts.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 27
+mobile/rpc-foundation/goldens/matrix-aivault.resume-launch-session.tabs.createterminal-1.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 7,9-49,75,111-114,118,153-156,158,162,198-206,210-219,230-234,265,268-271,275,306,309-315,319-327,329,375,406,409-411,415-424,462-463,478-498,529,532-535,577-581,594,630-633,644-645,656-657,668-669,680-681,692-693,704-705,716-717,728-729,740-741,752-753,764-765
+resources/tray/baymax-menu-bar.svg
+  s_a08a49d5cd10d0::t_45c2030561dabb 2-12
+src/main/magpie/inference-session-launch.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-217
+src/main/runtime/rpc/methods/assistant-schedule.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 6-8,18,29-49,52
+src/renderer/src/components/automations/automation-edit-draft.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 15-20
+src/main/native-chat/agent-session-wire/structured-agent-session-conditional-display.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 7,9,12-17
+mobile/src/mobile-web-shell/catch-all-page-route-states.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 104-110
+mobile/src/tasks/mobile-xingyun-task-source.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,3-8,12-13,15-32,34-38
+src/renderer/src/runtime/runtime-assistant-client.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 2-9,34,71-90,93-147,167,169
+  s_a08a49d5cd10d0::t_a8be656c0159da 1
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-224
+src/renderer/src/components/dots/DotsPage-overview.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 2,28,31,44,46,97-148,209,217-276
+  s_a08a49d5cd10d0::t_cffcf48b3f9f05 277
+src/shared/agent-session-wire.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,383,415-416,463-468
+mobile/rpc-foundation/goldens/transport-host-status-gates-ready.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 21,54,58-65,74
+mobile/src/dots/use-mobile-assistant-open.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 113
+mobile/src/tasks/mobile-xingyun-scopes.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 11-12
+src/main/magpie/inference-launch.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-136
+src/main/grok/grok-hook-script.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 49
+src/renderer/src/components/settings/MagpieSettings.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 13-14,26-29,84-88,238-251
+  s_a08a49d5cd10d0::t_c0bb4358132818 252
+src/renderer/src/components/native-chat/use-structured-agent-session-option-surface.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-65
+src/main/codex/codex-structured-visuals.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 145-147,154-156
+src/main/runtime/plugin-assistant-remote-reports.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-27,29-51,53-69,71-109,111-131,133-224,226-229,231-250,252-253,256-261,263-267,270
+mobile/src/dots/mobile-assistant-entry-routes.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-21
+src/renderer/src/components/xingyun/XingyunConnectionSetup.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-43
+src/renderer/src/components/automations/automation-save-action.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 12,22,24-25,63,74-82,90,109-111
+src/renderer/src/components/settings/XingyunCliSetup.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-7,9-13,15-20,22-39,41-61,65-92,95-104,106-117,120-123,125-132,134-141
+mobile/src/session/use-mobile-session-controller.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,38-42
+mobile/src/session/MobileSessionSheets.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 24,102,110,123,351
+src/main/runtime/rpc/assistant-session-caller.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 18-19
+src/renderer/src/components/dots/DotsPage.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 278-279,290
+mobile/rpc-foundation/goldens/settings-workspace-context-transport-error.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 150-156,402
+src/renderer/src/components/settings/jd-setup-steps.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 10,49
+src/renderer/src/components/settings/jd-tools-agent-install-prompt.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 15,20,22
+src/shared/rpc-contract/agent-session-params.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 2,61-66
+mobile/src/dots/use-mobile-assistant-overview.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 36-37,42,45,51-59,61-64,80-81,92-93,101-204,210-214,240-242,265,290
+src/shared/protocol-version.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,199
+mobile/rpc-foundation/goldens/matrix-aivault.resume-launch-terminal.send-1.json
+  s_a08a49d5cd10d0::t_45c2030561dabb 61-108,446-450,574-575,586-587,598-599,610-611,622-623,634-635,646-647,658-659,670-671,682-683,694-695
+src/renderer/src/components/native-chat/magpie-model-presentation.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-30
+mobile/src/dots/MobileAssistantOverview.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 16,190-216
+  s_a08a49d5cd10d0::t_494fd7816965b2 217
+src/renderer/src/components/dots/use-native-assistant.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 34-38,237
+src/main/runtime/rpc/methods/orchestration/worker/local-worker-start.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,65,68,204
+mobile/src/host-screen/host-screen-header-reconnect.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 3,5,8,16,24,33-40,44,46,49,52,73-81,85,91,115-197
+mobile/src/dots/mobile-assistant-remote-output-navigation.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 31,105,137,139,195,197,216
+src/main/runtime/runtime-rpc-relay-provider-install.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 15,33-36,38,53-63,66
+src/main/runtime/runtime-agent-terminal-startup.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-4,149,162-163,186-209,218,225-241,280
+src/renderer/src/components/native-chat/NativeChatSessionOptionPickers.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,3-5,33,135-136,158,230,233-235,238-239,246-252,261-284,301,306,334,338-339
+src/main/native-chat/agent-session-wire/structured-agent-session-queued-pause.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 10-13
+src/renderer/src/components/automations/automation-templates.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 10,29-32,34-35,37-52,55-56
+mobile/src/session/mobile-native-chat-host-journal-frames.test-fixture.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 14,22,53,55
+mobile/src/tasks/mobile-tasks-xingyun-list.test.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 56-58,61-64,68,70,74-76,78
+mobile/src/session/use-mobile-dots-conversation.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1-108
+src/main/plugins/plugin-assistant-service.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,7,134-136,139
+mobile/src/session/use-mobile-session-content-create-actions.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 46,91
+src/shared/xingyun/xingyun-cli-service.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 17,46-47,49-50,107-121,123-127,129-132
+mobile/src/home/MobileHomeListFooter.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 20,25-26,37-39
+src/main/command-code/command-code-managed-script.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 132
+src/renderer/src/components/native-chat/native-chat-session-option-discovery.test.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 5-7,38-45
+  s_a08a49d5cd10d0::t_93feca056efa93 4
+src/renderer/src/components/native-chat/NativeChatModelCombobox.tsx
+  s_a08a49d5cd10d0::t_45c2030561dabb 1,17,49-60,92-116,118-125
+src/renderer/src/components/settings/use-task-source-provider-readiness.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 21,75-77,108
+mobile/src/tasks/mobile-xingyun-operations.ts
+  s_a08a49d5cd10d0::t_45c2030561dabb 29-34,58-63
+docs/assistant-architecture.md
+  s_a08a49d5cd10d0::t_3e56f930b1c4a8 23-24,87,98-109,121-126
+docs/audits/jd-cli-version-guidance-verification-2026-10-20.md
+  s_a08a49d5cd10d0::t_3a715d108c735c 1-51
+docs/dots-iteration-plan.md
+  s_a08a49d5cd10d0::t_448fdfcf4811e6 8-26,47,49-54,56,67-69,73-130,132
+docs/magpie-integration.md
+  s_a08a49d5cd10d0::t_01c2fb3a467b48 1-43
+docs/openai-dots-experience-baseline.md
+  s_a08a49d5cd10d0::t_94f888ced6edb6 108-113,117-122
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_a08a49d5cd10d0::t_45269b2814416f 474,872-874,1271
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3333910e369391a8869cc358ba0ab2cb3440bdeb",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

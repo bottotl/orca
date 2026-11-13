@@ -1,0 +1,210 @@
+src/main/runtime/plugin-assistant-capability-instructions.ts
+  s_4937023feae624::t_1c1364c1104971 3,31
+  s_4937023feae624::t_06203f748036bb 22
+src/main/runtime/dots-source-collection/native-task-source.ts
+  s_4937023feae624::t_499abde4f12c07 56,104,129
+src/main/persistence/scheduling-automations/automation-run-error-code.ts
+  s_4937023feae624::t_b7c380855efb46 1-20
+src/main/runtime/dots-router-mcp-launch.ts
+  s_4937023feae624::t_28c07874dc3d7a 20
+  s_4937023feae624::t_66787c5696c2c5 1-19,21-65
+src/main/persistence/scheduling-automations/assistant-automation-definition.ts
+  s_4937023feae624::t_3ecbbc5ddad472 16,55-60
+  s_4937023feae624::t_fb63bc78bf0271 107-108,140-141,174-175
+src/main/runtime/assistant-event-worker-input.ts
+  s_4937023feae624::t_ed6dbfa572fd5d 1,6-7
+  s_4937023feae624::t_5eceb1c3a33666 3-4,14-20,24,50,127,131-135,143
+  s_4937023feae624::t_d3343bb1038a71 33-45,47,51-69,101-103,105-125,137-142,144-150,153-160
+  s_4937023feae624::t_d489e98a212ddb 46
+  s_4937023feae624::t_8bc0d98ff09340 30-31,73-75,82-83,96-99
+  s_4937023feae624::t_21ccb25ecce852 2,5,8-13,21-23,25,32,48-49,70-72,100,104,126,128-130,136,151-152,161
+  s_4937023feae624::t_36550c9a7ad14e 26-29,76-81,84-95
+src/main/runtime/rpc/methods/assistant-event-subscription.ts
+  s_4937023feae624::t_36550c9a7ad14e 23-25
+  s_4937023feae624::t_21ccb25ecce852 9,37
+  s_4937023feae624::t_2e7db7de36fa7c 27-33
+  s_4937023feae624::t_3ecbbc5ddad472 2-8,10-12,16-18,21,44-45
+  s_4937023feae624::t_d3343bb1038a71 26,34-36,38-43
+  s_4937023feae624::t_fb63bc78bf0271 13-15,19-20,22
+  s_4937023feae624::t_5eceb1c3a33666 1
+src/main/runtime/dots-source-collection/xingyun-item-source.ts
+  s_4937023feae624::t_fb63bc78bf0271 162-169
+  s_4937023feae624::t_499abde4f12c07 96,147
+src/shared/assistant-input-delivery.ts
+  s_4937023feae624::t_640f9b19b69d4e 1-10
+src/main/automations/assistant-schedule-notification.ts
+  s_4937023feae624::t_b07fe0b496a8d9 47-49,51-53
+src/cli/index.ts
+  s_4937023feae624::t_66787c5696c2c5 65-68
+src/main/automations/assistant-event-task-delivery.test.ts
+  s_4937023feae624::t_2e7db7de36fa7c 220-222,227-247,249-255,257-258,267-269
+  s_4937023feae624::t_36550c9a7ad14e 260-265
+  s_4937023feae624::t_a0d06fd6309360 217,266
+  s_4937023feae624::t_387de333ac4724 14-16,208,214-216,218-219,223-226,248,256,270-273
+  s_4937023feae624::t_3368c99aaf0448 1,40,48,55,93,168
+  s_4937023feae624::t_b07fe0b496a8d9 2-12,17-19,25-39,50-51,58,85,87-88,109,117-123,126-147,150-160,164,171,175-177,274
+  s_4937023feae624::t_c79391214f9732 13,116,178-181,204
+  s_4937023feae624::t_9a7b5a4557bd3e 41-43,182-203,205-207,209-213,259
+  s_4937023feae624::t_fb63bc78bf0271 20-24,44-47,49,52-54,56-57,59-84,86,89-92,94-108,110-115,124-125,148-149,161-163,165-167,169-170,172-174
+src/main/runtime/dots-source-collection/dots-source-observation-cursor.ts
+  s_4937023feae624::t_36550c9a7ad14e 64-69
+src/cli/dots-router-mcp-server.test.ts
+  s_4937023feae624::t_28c07874dc3d7a 1-57
+src/main/runtime/assistant-cli-mcp-launch.ts
+  s_4937023feae624::t_66787c5696c2c5 1-28
+src/shared/rpc-contract/assistant-event-subscription-params.ts
+  s_4937023feae624::t_fb63bc78bf0271 5-15
+  s_4937023feae624::t_3ecbbc5ddad472 1-4
+src/main/automations/assistant-automation-failure-policy.ts
+  s_4937023feae624::t_1c1364c1104971 62
+src/cli/specs/assistant-source-follow-up.ts
+  s_4937023feae624::t_d3343bb1038a71 8-19,23
+  s_4937023feae624::t_1c1364c1104971 4-5,20-22,26-27
+  s_4937023feae624::t_8bc0d98ff09340 7
+  s_4937023feae624::t_fb63bc78bf0271 6
+  s_4937023feae624::t_36550c9a7ad14e 24-25
+  s_4937023feae624::t_8bee5ebdaea39b 3
+src/main/automations/assistant-event-task-delivery.ts
+  s_4937023feae624::t_b07fe0b496a8d9 56,60-61,68,77-80,90,92-93
+  s_4937023feae624::t_bc164956ea05d0 1,27-28,50,83,91
+  s_4937023feae624::t_6ca133d3358e90 64
+  s_4937023feae624::t_fb63bc78bf0271 34-35,46-49,51-52,62-63,65-67,69-76,81-82,84-88,95-100,102-105
+  s_4937023feae624::t_226538e5ecb1c2 42-43
+  s_4937023feae624::t_d6d725eb545888 2-26,29-33,36-41,44-45,53-55,57-59,89,94,101,106
+src/shared/automations-types.ts
+  s_4937023feae624::t_b7c380855efb46 2-5,123,195
+  s_4937023feae624::t_3ecbbc5ddad472 194,296,322
+  s_4937023feae624::t_640f9b19b69d4e 1,199
+  s_4937023feae624::t_4d30b54958777b 337
+src/cli/dots-router-mcp-server.ts
+  s_4937023feae624::t_66787c5696c2c5 1-104
+src/main/runtime/structured-agent-runtime-registrations.ts
+  s_4937023feae624::t_b6763915c96953 1,164
+src/main/plugins/plugin-assistant-record.ts
+  s_4937023feae624::t_83018c1637a767 137-138
+src/main/runtime/dots-source-collection/work-context-source.ts
+  s_4937023feae624::t_499abde4f12c07 99,228
+  s_4937023feae624::t_fb63bc78bf0271 236-243
+src/main/plugins/assistant-event-subscription-invocation.ts
+  s_4937023feae624::t_fb63bc78bf0271 24-30,32-36,52-58,66-67
+  s_4937023feae624::t_d6d725eb545888 44-46
+  s_4937023feae624::t_36550c9a7ad14e 17-21
+  s_4937023feae624::t_0c42604d44eb06 16
+  s_4937023feae624::t_3ecbbc5ddad472 1-15,31,37-43,47,59-65,68
+  s_4937023feae624::t_21ccb25ecce852 22-23
+  s_4937023feae624::t_6f16dd64467bce 48-51
+src/cli/handlers/assistant-event-subscription.ts
+  s_4937023feae624::t_8bc0d98ff09340 12,22
+  s_4937023feae624::t_d3343bb1038a71 23-24,26-31
+  s_4937023feae624::t_0c42604d44eb06 6,25
+  s_4937023feae624::t_1c1364c1104971 1-5,7-10,42-51
+  s_4937023feae624::t_fb63bc78bf0271 11,13-21,32-41
+docs/dsh-superagent-architecture-reference.md
+  s_4937023feae624::t_3efd33d1ddaf5c 1,3-17,82
+src/shared/deterministic-uuid.ts
+  s_4937023feae624::t_bc164956ea05d0 1-6
+src/shared/dots-router-tools.ts
+  s_4937023feae624::t_28c07874dc3d7a 1
+src/main/automations/assistant-automation-engine.ts
+  s_4937023feae624::t_bc164956ea05d0 153-154
+  s_4937023feae624::t_d6d725eb545888 23,156-157
+  s_4937023feae624::t_226538e5ecb1c2 252
+  s_4937023feae624::t_b7c380855efb46 1,159,249-251,253-261
+  s_4937023feae624::t_fb63bc78bf0271 148-152,155
+  s_4937023feae624::t_b6e7120fad46a2 158
+src/main/runtime/cloud-dots-defaults.ts
+  s_4937023feae624::t_05d3f0dd5e677a 24
+docs/dots-general-implementation.md
+  s_4937023feae624::t_daee730ce8a489 11,13,15-17
+  s_4937023feae624::t_bd4b053344658b 5-10,12,14,18-27
+docs/dots-general-architecture.md
+  s_4937023feae624::t_3efd33d1ddaf5c 1,3-5,21-22,26,29,33-36,41-43,45,69-70,91-92,105-106,114-117
+  s_4937023feae624::t_fb63bc78bf0271 107-113
+  s_4937023feae624::t_ec741560f9451b 118
+src/main/runtime/rpc/methods/assistant-lifecycle-methods.ts
+  s_4937023feae624::t_3ecbbc5ddad472 8,19
+src/main/runtime/dots-router-claude-launch.ts
+  s_4937023feae624::t_d18d527828dd41 1-2,4-48
+  s_4937023feae624::t_28c07874dc3d7a 3
+src/main/runtime/dots-source-collection/dots-source-time-events.ts
+  s_4937023feae624::t_fb63bc78bf0271 13-18,53-55,79-81
+src/main/runtime/dots-source-collection/dots-source-state-store.ts
+  s_4937023feae624::t_05d3f0dd5e677a 25,72
+src/shared/assistant-event-subscription.ts
+  s_4937023feae624::t_8bc0d98ff09340 54
+  s_4937023feae624::t_fb63bc78bf0271 5-10,16-20
+  s_4937023feae624::t_d3343bb1038a71 22-30,38-45
+  s_4937023feae624::t_b7c380855efb46 47-53,55-57
+  s_4937023feae624::t_21ccb25ecce852 21
+  s_4937023feae624::t_3ecbbc5ddad472 1-4,11-15,46
+  s_4937023feae624::t_36550c9a7ad14e 31-37
+src/main/runtime/workspaces/workspace-structured-session-host.ts
+  s_4937023feae624::t_66787c5696c2c5 18,105
+src/cli/assistant-source-follow-up-handler-group.ts
+  s_4937023feae624::t_1c1364c1104971 4,6,8-9
+  s_4937023feae624::t_fb63bc78bf0271 11-15
+src/main/runtime/dots-source-collection/dots-source-observation-content.ts
+  s_4937023feae624::t_05d3f0dd5e677a 24,38-39,44
+  s_4937023feae624::t_9a7b5a4557bd3e 13-14,41-42,45-47,53,55
+  s_4937023feae624::t_62f878a367bb80 54,79-84
+  s_4937023feae624::t_b9859d00f321a9 25,40,43
+  s_4937023feae624::t_fb63bc78bf0271 12,48,52,56
+  s_4937023feae624::t_783c776b94f62a 85-90,106-108
+src/main/runtime/dots-source-collection/dots-source-observations.ts
+  s_4937023feae624::t_b9859d00f321a9 203-204
+  s_4937023feae624::t_05d3f0dd5e677a 202
+src/main/runtime/dots-router-instructions.ts
+  s_4937023feae624::t_1c1364c1104971 1,3-8
+  s_4937023feae624::t_d18d527828dd41 2
+src/main/runtime/assistant-memory-mcp-launch.ts
+  s_4937023feae624::t_2ad2e8161b9316 1,22,59-60
+src/shared/dots-source-follow-up.ts
+  s_4937023feae624::t_bc164956ea05d0 1
+src/main/runtime/plugin-assistant-native.ts
+  s_4937023feae624::t_83018c1637a767 278,288
+src/main/automations/assistant-automation-reconcile.ts
+  s_4937023feae624::t_b7c380855efb46 1-18,20-23,25-72,74-80,82-94
+  s_4937023feae624::t_3368c99aaf0448 73,81
+  s_4937023feae624::t_226538e5ecb1c2 19,24
+src/main/runtime/dots-source-collection/dots-source-resource.ts
+  s_4937023feae624::t_6f16dd64467bce 96-102,104-110,112-128
+  s_4937023feae624::t_21ccb25ecce852 94-95,103,111,129
+src/main/persistence/scheduling-automations/automation-run-operations.ts
+  s_4937023feae624::t_b7c380855efb46 1
+  s_4937023feae624::t_fb63bc78bf0271 218-220
+src/main/runtime/dots-source-collection/dots-source-resource.test.ts
+  s_4937023feae624::t_9a7b5a4557bd3e 82-89,94-101
+  s_4937023feae624::t_bc164956ea05d0 92-93,105-106
+  s_4937023feae624::t_c79391214f9732 90-91,102-104
+  s_4937023feae624::t_7d28edaa4f366a 120
+  s_4937023feae624::t_3aa9cd5fb455e6 121-124,139-140
+src/main/automations/automation-conversation-target.ts
+  s_4937023feae624::t_d6d725eb545888 6,27,32,93-96,101-103
+  s_4937023feae624::t_fb63bc78bf0271 28-31,97-100
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_a8334d9bd3ac52::t_93ce74f4620d22 324,1134-1135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "103d48a34a6ff7ca6d21d79f6134b99fa271381e",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a8334d9bd3ac52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa88-eb1a-78e3-87be-e65cf3c43e95",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

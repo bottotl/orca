@@ -1,0 +1,29 @@
+src/main/orcad/orcad-managed-issue-host.test.ts
+  s_5cc4f9aee4bf45::t_eda91dff694c9a 186,194
+src/main/orcad/orcad-managed-issue-host.ts
+  s_5cc4f9aee4bf45::t_c35289b9e7ba90 86-91
+src/main/runtime/cloud-workspace-managed.integration.test.ts
+  s_5cc4f9aee4bf45::t_a9273affb06c39 185
+src/main/runtime/multica/issue-cloud-host-registration.ts
+  s_5cc4f9aee4bf45::t_301f5043f1b0a8 3,5-8,72-81,84-86,97,100,107-121
+src/main/runtime/multica/issue-cloud-host-service.test.ts
+  s_5cc4f9aee4bf45::t_fe83b001cfb815 44,49-52,55,146,151,166-185,210,212,232,246,250,256,260,262,321,326-327,336,338-345,347,350,357,359,361,370,372-373,376,385-386,404,439,442-443,446,453,456,459-461,472,476,479,490,493,496,506,513,519,522,525,551,565,570,576,578-579,582
+src/main/runtime/multica/issue-cloud-host-service.ts
+  s_5cc4f9aee4bf45::t_46e9cb164521d5 102,202-203,205
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "452c230d75844bce00e26b168652eeb0ab525991",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

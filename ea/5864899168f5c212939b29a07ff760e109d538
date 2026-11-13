@@ -1,0 +1,77 @@
+src/renderer/src/components/settings/JdBusinessSkillSetup.tsx
+  s_f02a9dc6c734b7::t_f6363c1184e81d 29,35
+  s_f02a9dc6c734b7::t_31debd208e5940 1-28,30,32-34,36-121
+  s_f02a9dc6c734b7::t_fdf8b4ba6ebc44 31
+src/renderer/src/components/settings/JdToolInstallGuides.tsx
+  s_f02a9dc6c734b7::t_a0a108bb2ef132 5,99
+src/cli/bundled-skill-guides.ts
+  s_f02a9dc6c734b7::t_21664215f7be41 60-61,168-172
+  s_f02a9dc6c734b7::t_30636e491a2a1f 59,173-175
+src/renderer/src/i18n/locales/en.json
+  s_f02a9dc6c734b7::t_21664215f7be41 21310,21410,21822-21832
+  s_f02a9dc6c734b7::t_c7574412554ad4 15744
+src/renderer/src/components/settings/jd-tools-agent-install-prompt.ts
+  s_f02a9dc6c734b7::t_a0a108bb2ef132 10
+  s_f02a9dc6c734b7::t_3118cb7b725688 24
+src/main/preflight/jd-tool-status.test.ts
+  s_f02a9dc6c734b7::t_035909163530ef 23,28,31
+src/renderer/src/components/feature-wall/AgentCapabilitiesSetupAction.tsx
+  s_f02a9dc6c734b7::t_a0a108bb2ef132 25-26,34
+  s_f02a9dc6c734b7::t_fdf8b4ba6ebc44 149-154
+  s_f02a9dc6c734b7::t_a511b04cb9e5fe 245
+src/renderer/src/components/settings/JdSetupChecklist.tsx
+  s_f02a9dc6c734b7::t_a0a108bb2ef132 63
+src/renderer/src/components/settings/JdSetupChecklist.test.tsx
+  s_f02a9dc6c734b7::t_f6363c1184e81d 67
+src/renderer/src/components/settings/jd-setup-probes.test.ts
+  s_f02a9dc6c734b7::t_f6363c1184e81d 78-88
+src/renderer/src/lib/agent-feature-install-commands.ts
+  s_f02a9dc6c734b7::t_4b08d9404232ae 11
+src/shared/agent-feature-install-commands.ts
+  s_f02a9dc6c734b7::t_4b08d9404232ae 14
+src/renderer/src/components/settings/jd-setup-steps.ts
+  s_f02a9dc6c734b7::t_a0a108bb2ef132 19
+  s_f02a9dc6c734b7::t_1e44c16fcff733 57
+src/shared/bundled-skill-install-projections.ts
+  s_f02a9dc6c734b7::t_21664215f7be41 22-24
+  s_f02a9dc6c734b7::t_748de710d9fe6d 21
+skills/jd-business-tools/SKILL.md
+  s_f02a9dc6c734b7::t_5829537e8a04cb 1-58
+src/renderer/src/components/settings/jd-setup-probes.tsx
+  s_f02a9dc6c734b7::t_fdf8b4ba6ebc44 7-14
+  s_f02a9dc6c734b7::t_a0a108bb2ef132 68-69,71-72,75,78,81
+  s_f02a9dc6c734b7::t_6c54b7ac33fdad 105-106
+src/renderer/src/i18n/locales/zh.json
+  s_f02a9dc6c734b7::t_21664215f7be41 20912,21001,21443-21453
+  s_f02a9dc6c734b7::t_d6709839f52c08 15398
+src/renderer/src/components/settings/JdBusinessSkillSetup.test.tsx
+  s_f02a9dc6c734b7::t_fdf8b4ba6ebc44 9-21
+  s_f02a9dc6c734b7::t_ed1d110201a1a8 1-8,22,25-134
+  s_f02a9dc6c734b7::t_befc799090b795 23-24
+src/main/preflight/jd-tool-status.ts
+  s_f02a9dc6c734b7::t_035909163530ef 26,30
+skill-guides/jd-business-tools.md
+  s_f02a9dc6c734b7::t_21664215f7be41 1-58
+config/scripts/generate-bundled-skill-guides.mjs
+  s_f02a9dc6c734b7::t_4b08d9404232ae 22,42
+src/renderer/src/components/settings/JdIosCliCard.tsx
+  s_f02a9dc6c734b7::t_a0a108bb2ef132 58,86
+resources/skills/current-manifest.json
+  s_f02a9dc6c734b7::t_ec1541610d5e66 7,11,14-16,55,59,62-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ea5864899168f5c212939b29a07ff760e109d538",
+  "prompts": {},
+  "sessions": {
+    "s_f02a9dc6c734b7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c13-b728-7170-853a-1a992b089107",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

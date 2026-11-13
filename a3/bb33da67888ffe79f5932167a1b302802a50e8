@@ -1,0 +1,23 @@
+config/scripts/packaged-memory-concurrency.test.mjs
+  s_ca07e45811d8d8::t_df738d40a78959 1-49
+  s_ca07e45811d8d8::t_10a7ef32bdcc55 50-54
+config/packaged-runtime-node-modules.cjs
+  s_ca07e45811d8d8::t_63f341220b2b24 31,234-246,248
+  s_ca07e45811d8d8::t_d66707cbad604a 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a3bb33da67888ffe79f5932167a1b302802a50e8",
+  "prompts": {},
+  "sessions": {
+    "s_ca07e45811d8d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167c8-2f82-75a0-be78-b7ee4e01efd3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

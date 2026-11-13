@@ -1,0 +1,31 @@
+config/scripts/orcad-fs-safe-package.test.mjs
+  s_a08a49d5cd10d0::t_c8a38fb2d7e662 7,39-73
+docs/dots-openclaw-memory-plan.md
+  s_a08a49d5cd10d0::t_4bd10b286f11df 255-256
+src/shared/orcad-artifacts.ts
+  s_a08a49d5cd10d0::t_c8a38fb2d7e662 10-18
+config/scripts/verify-cli-bin.test.mjs
+  s_a08a49d5cd10d0::t_a1c96bcb320afa 18,24-32,49-66
+config/scripts/verify-cli-bin.mjs
+  s_a08a49d5cd10d0::t_a1c96bcb320afa 4,80-90
+  s_a08a49d5cd10d0::t_787c7e8930affe 91
+src/shared/orcad-fs-safe-runtime-files.cjs
+  s_a08a49d5cd10d0::t_bd1f635a9fabbb 1,197
+  s_a08a49d5cd10d0::t_2ac2a5a465e860 2-196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ae84a8e68068be73c56e4b243e472102c1f69af4",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

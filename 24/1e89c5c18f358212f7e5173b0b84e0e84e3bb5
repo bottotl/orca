@@ -1,0 +1,19 @@
+src/main/runtime/rpc/session-host-identity-method.ts
+  s_0d22e73369055b::t_77f9c4e5b40b4c 16-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "241e89c5c18f358212f7e5173b0b84e0e84e3bb5",
+  "prompts": {},
+  "sessions": {
+    "s_0d22e73369055b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "28e9b03c-4e86-479e-9357-81aa8bfb791c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

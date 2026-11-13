@@ -1,0 +1,67 @@
+src/main/dots-memory/memory-session.test-fixture.ts
+  s_a08a49d5cd10d0::t_f573acde30e373 14,67
+src/main/dots-memory/memory-short-query.test.ts
+  s_a08a49d5cd10d0::t_7dd0b91b772e8f 17-21,40,49-53,60,122,137,164,177-179,185-186
+  s_a08a49d5cd10d0::t_e39c5dbd5c04f8 10,15-16,22-23,32-33,87,89,124,152,171-172,194
+src/main/dots-memory/memory-core-snapshot.test.ts
+  s_a08a49d5cd10d0::t_5fb0cb958c27df 14,22-31,41,43,48,57,66,68,83,95-97,103,105,110-117,121,123-130,134,136-147,153,182,184,192,194
+src/main/dots-memory/memory-search.test.ts
+  s_a08a49d5cd10d0::t_7e62f76c2e34e4 8,14-15,21-22,36-37,43,52-53,57,59-65,77,101-103
+  s_a08a49d5cd10d0::t_7dd0b91b772e8f 16-20,66-68,78-80,85-87,94-95,107,120,129-132
+src/main/dots-memory/memory-journal-lineage.test-fixture.ts
+  s_a08a49d5cd10d0::t_ac98b5603c7b59 98
+src/main/dots-memory/memory-maintenance-history.test.ts
+  s_a08a49d5cd10d0::t_7dd0b91b772e8f 1,294
+src/main/dots-memory/memory-store.test.ts
+  s_a08a49d5cd10d0::t_7e62f76c2e34e4 1,7-18
+src/main/runtime/plugin-assistant-native.test.ts
+  s_a08a49d5cd10d0::t_ac98b5603c7b59 408-411,419-422
+src/main/dots-memory/memory-maintenance.test.ts
+  s_a08a49d5cd10d0::t_7dd0b91b772e8f 1,247
+src/main/dots-memory/memory-consolidation-proposal.test.ts
+  s_a08a49d5cd10d0::t_7e62f76c2e34e4 2,342
+src/main/dots-memory/memory-legacy-ledger.test-fixture.ts
+  s_a08a49d5cd10d0::t_5fb0cb958c27df 5,21-29
+  s_a08a49d5cd10d0::t_69d8ac774442de 1-4,7-18,20,30-52,54-58,60-67,69-73
+  s_a08a49d5cd10d0::t_7dd0b91b772e8f 74-82,86-90,96-98
+src/main/dots-memory/memory-journal-observer.test.ts
+  s_a08a49d5cd10d0::t_7dd0b91b772e8f 1,279,354
+src/main/dots-memory/memory-file-session-scope.ts
+  s_a08a49d5cd10d0::t_6b46abaa8158bd 5
+src/main/dots-memory/memory-forget-invocation.ts
+  s_a08a49d5cd10d0::t_4c525899a71ed4 9
+src/main/dots-memory/memory-journal-observer.ts
+  s_a08a49d5cd10d0::t_016222c915163e 5
+src/main/dots-memory/memory-native-search-manager.ts
+  s_a08a49d5cd10d0::t_86b841968939a1 2
+src/main/dots-memory/memory-promote-explain-invocation.ts
+  s_a08a49d5cd10d0::t_e9f1545d774410 6
+src/main/dots-memory/memory-search-tool-invocation.ts
+  s_a08a49d5cd10d0::t_8add3a0df8313e 3
+src/main/dots-memory/memory-source-exclusions.ts
+  s_a08a49d5cd10d0::t_18bdc1d914538a 2,4,6-7,9-15
+src/main/dots-memory/memory-store.ts
+  s_a08a49d5cd10d0::t_bbc29c74823604 24,30
+src/main/dots-memory/memory-tool-invocation.ts
+  s_a08a49d5cd10d0::t_ff16b1d912d710 4
+src/main/dots-memory/memory-tool-scope.ts
+  s_a08a49d5cd10d0::t_cfda41e9824739 4
+src/main/runtime/assistant-memory-core-context.test.ts
+  s_a08a49d5cd10d0::t_1eac04f97634a6 1-2,24-27,35,40,52,107,125,146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3c811c90b929c213505a389fcbcda6a6017f0366",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

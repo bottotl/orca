@@ -1,0 +1,21 @@
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_efd977ee097d73::t_5b4a87f9c62e86 73
+src/main/ipc/jdme-sandbox-base-image-handlers.ts
+  s_efd977ee097d73::t_5b4a87f9c62e86 43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5fc81e8a35e0f75236863f496e68129d62c53ca2",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+src/renderer/src/components/skills/SkillFreshnessUpdateDialog.test.tsx
+  s_e27121d140c53a::t_e9cdd1961bf89d 293-295,304-339
+src/renderer/src/components/skills/SkillUpdateRow.fixture.tsx
+  s_bc81ea575c0e64::t_347b33d5e0d7da 1-36
+src/renderer/src/components/skills/SkillUpdateRow.tsx
+  s_7990be529998ac::t_8e91f23f7e23b9 49-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "81258e3f3e075fc41073bdb973e09129ca49fc39",
+  "prompts": {},
+  "sessions": {
+    "s_7990be529998ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca50-7721-7c32-b6a1-c634ebe60093",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bc81ea575c0e64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca69-c2dc-7c51-8ff0-a8d56b5dbe30",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e27121d140c53a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca5d-a078-7272-84eb-5b6fe0ac9922",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

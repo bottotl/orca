@@ -1,0 +1,128 @@
+src/main/ipc/jdme-sandbox-base-image-handlers.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 42-43,45,57,114-117
+  s_1feb922a22fbbd::t_7af069b2ce8ab2 118-119
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotsPage.tsx
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 375-388
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 32-35,110-113
+src/renderer/src/components/expert-teams/ExpertTeamsPage.tsx
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 3,162
+src/main/jme/jme-assistant-channel-sync.test.ts
+  s_1feb922a22fbbd::t_000b8616fe431b 412
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 66-67,100,409-411,413-441
+src/main/jme/jme-assistant-receiver.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 2,235-238,285,290-291
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 10,29
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBuildLogDialog.test.tsx
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 10,13,33-41,135-136,142-144,164-169,201,206-227
+  s_1feb922a22fbbd::t_36392e500c6316 228
+src/renderer/src/components/multica/roles/draft-session-setup.tsx
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 31,40,49
+src/renderer/src/components/team/TeamPage.tsx
+  s_1feb922a22fbbd::t_ec7ab672f353a1 12-13,18,22,25,27
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 1-11,14-17,19-21,23-24,26,28-53
+src/renderer/src/components/multica/roles/role-builder-panel.tsx
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 13,19,85-91
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 101-103
+src/renderer/src/components/multica/roles/role-builder-setup.tsx
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 11
+src/renderer/src/components/multica/roles/role-manager.tsx
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 3,20,92,100,118,124,190-193,215,242,267-268,270-271,292-295
+src/renderer/src/components/multica/IssueCloudReadNotice.fixture.tsx
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 13-29
+src/main/jdme-sandbox-slots/jdme-sandbox-base-image-client.ts
+  s_1feb922a22fbbd::t_000b8616fe431b 19,64-67
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 135,140,194-205
+  s_1feb922a22fbbd::t_30bc41edd118bf 206-207
+src/renderer/src/components/multica/roles/choose-role-runtime.tsx
+  s_1feb922a22fbbd::t_76704287723a32 26-37,42-43,48-51,71-75,80-83
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 1-25,38-41,44-47,52-70,76-79,84-85
+src/shared/jdme-sandbox-slots.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 322-323
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 30,101
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 72-77,105,155-158
+  s_1feb922a22fbbd::t_8deda18e9faebe 159-160
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxContainerCreationCard.test.tsx
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 168-185,187,194,200-215
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxContainerCreationCard.tsx
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 55-58
+  s_1feb922a22fbbd::t_583e499f27ded4 143-144
+src/renderer/src/components/multica/roles/role-nav.test.tsx
+  s_1feb922a22fbbd::t_8815d520b554d9 17,24,30
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 25-29
+src/renderer/src/components/multica/roles/role-nav.tsx
+  s_1feb922a22fbbd::t_ec7ab672f353a1 25
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 7-9,15
+src/renderer/src/runtime/issue-cloud-read-error.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 5-7
+src/renderer/src/components/multica/IssueCloudReadNotice.tsx
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 6-7,10,19
+src/main/jme/cloud-dots-channel.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 6,61-74
+  s_1feb922a22fbbd::t_45b90c040dac47 75
+src/main/jme/bothub-message-types.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 35
+src/renderer/src/runtime/issue-cloud-read-error.test.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 6-9
+src/renderer/src/components/multica/roles/role-editor.tsx
+  s_1feb922a22fbbd::t_76704287723a32 115
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 21,30,54
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 125-139,168,173,271-276,289-293
+src/renderer/src/components/expert-teams/use-expert-team-host-data.ts
+  s_1feb922a22fbbd::t_76899d9f4a4170 57
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 105
+src/renderer/src/components/multica/roles/role-manager.test.tsx
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 10-11,46-51,479-503
+  s_1feb922a22fbbd::t_bf32ed41bf5138 134,312
+  s_1feb922a22fbbd::t_8815d520b554d9 133,135,313-314
+  s_1feb922a22fbbd::t_cd6cf86e97db06 504-505
+src/main/jdme-sandbox-slots/jdme-sandbox-base-image-service.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 68-74
+src/shared/jdme-sandbox-build-log.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 24,26
+src/main/jme/bothub-message-client.test.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 215
+src/main/jme/jme-channel-journal.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 117-122
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBuildLogDialog.tsx
+  s_1feb922a22fbbd::t_583e499f27ded4 291-292,295-296
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 13,22,59,69-70,74-76,89,119-120,129-136,140,151,162,168,170,174,186,285,288-290,297-303
+src/renderer/src/components/multica/IssueCloudReadNotice.test.tsx
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 1-32
+src/main/jme/bothub-message-client.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 125-130
+docs/dots-general-architecture.md
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 3
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-error-message.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 98-99
+src/main/jme/jme-assistant-receiver.test.ts
+  s_1feb922a22fbbd::t_1b39cac1d56c3b 1,60,392-428,430
+  s_1feb922a22fbbd::t_218fe70eb6731b 429
+docs/dots-general-implementation.md
+  s_1feb922a22fbbd::t_e749fd1f09af6f 5-13,43,206-237
+docs/dots-v4-cloud-release.md
+  s_1feb922a22fbbd::t_9dcbdff0762ae3 1,3,43-127
+src/renderer/src/components/multica/host-issue-followers.test.tsx
+  s_1feb922a22fbbd::t_19af0f163ef075 58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ba776e65982dd13d36e0324c81e9822e28e73cf4",
+  "prompts": {},
+  "sessions": {
+    "s_1feb922a22fbbd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a765-08e0-7941-a5b6-30a20eb9362a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

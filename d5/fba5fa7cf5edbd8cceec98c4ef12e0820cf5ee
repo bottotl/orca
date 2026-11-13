@@ -1,0 +1,21 @@
+src/shared/from-issue/mapping.test.ts
+  s_a4089d4ea9671b::t_9e3d1e49cecb9d 127-199
+src/shared/from-issue/preview.ts
+  s_a4089d4ea9671b::t_d38e7c2809bea6 31-32,81-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d5fba5fa7cf5edbd8cceec98c4ef12e0820cf5ee",
+  "prompts": {},
+  "sessions": {
+    "s_a4089d4ea9671b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "c0e31179-5629-48b7-9573-64399fa5b654",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,147 @@
+src/renderer/src/components/sidebar/AddRepoDialogStepContent.tsx
+  s_d0e720dc0a0f74::t_e0ca71801dbddc 251
+  s_d0e720dc0a0f74::t_e301f977cf7ab9 18,90,168,191,245-250,252-254
+  s_d0e720dc0a0f74::t_a0e94e2d5e247e 17,89,167
+  s_d0e720dc0a0f74::t_c820aa990d2e2a 3,42-44,113-115,244
+  s_d0e720dc0a0f74::t_11c93057dc2230 255-256
+src/renderer/src/components/new-workspace/use-composer-add-project.ts
+  s_d0e720dc0a0f74::t_e301f977cf7ab9 11,15-20,37,46,54-60
+src/renderer/src/components/sidebar/worktree-list/rows/item-row.tsx
+  s_d0e720dc0a0f74::t_48f6f8f1ef4667 115,203-204
+  s_d0e720dc0a0f74::t_22760a7fb33da9 79-80
+src/renderer/src/components/sidebar/AddRepoServerStartStep.tsx
+  s_d0e720dc0a0f74::t_e301f977cf7ab9 11,26,111-140
+src/shared/rpc-contract/folder-workspace-params.ts
+  s_d0e720dc0a0f74::t_fc1c7c46cb68c9 31-34
+src/renderer/src/components/sidebar/use-add-repo-dialog-navigation.ts
+  s_d0e720dc0a0f74::t_58506f30a7e1c5 1-36
+src/shared/nested-repo-review.ts
+  s_d0e720dc0a0f74::t_8c36f30485d153 5
+src/main/runtime/runtime-repository-command-surface.ts
+  s_d0e720dc0a0f74::t_fc1c7c46cb68c9 60-62,147-148
+src/renderer/src/components/sidebar/AddRepoStartSteps.tsx
+  s_d0e720dc0a0f74::t_a0e94e2d5e247e 4,64,84,102,195-221
+  s_d0e720dc0a0f74::t_e301f977cf7ab9 65,85,156-158,160-167,222-248,250
+src/main/persistence/restoring-sessions/folder-workspace-update.ts
+  s_d0e720dc0a0f74::t_48f6f8f1ef4667 7
+src/renderer/src/i18n/locales/en.json
+  s_d0e720dc0a0f74::t_e0ca71801dbddc 128-135
+  s_d0e720dc0a0f74::t_a0e94e2d5e247e 107-110
+  s_d0e720dc0a0f74::t_45095e2f8795a5 94-106,111-127,136-142
+src/renderer/src/components/sidebar/AddRepoNestedImportStep.test.tsx
+  s_d0e720dc0a0f74::t_c92963dff7599d 9,11,14,24-33,35-54,56-58,61,63,65-66,68-82,84-89,91-93,95-96,98-106,108-111,113,115-117,119-123
+  s_d0e720dc0a0f74::t_897ba2334ea401 34,67,90,94
+src/main/project-groups/nested-repo-discovery.ts
+  s_d0e720dc0a0f74::t_8c36f30485d153 132,152,237-238,241
+  s_d0e720dc0a0f74::t_e301f977cf7ab9 239-240
+  s_d0e720dc0a0f74::t_7f27c1f789f9b8 242
+src/main/persistence/restoring-sessions/folder-workspace-operations.ts
+  s_d0e720dc0a0f74::t_48f6f8f1ef4667 160-162
+src/shared/baymax-runtime-capabilities.ts
+  s_d0e720dc0a0f74::t_fc1c7c46cb68c9 3-6,26
+src/shared/project-group-types.ts
+  s_d0e720dc0a0f74::t_8c36f30485d153 49
+src/renderer/src/components/sidebar/AddRepoDialog.tsx
+  s_d0e720dc0a0f74::t_e301f977cf7ab9 299
+  s_d0e720dc0a0f74::t_58506f30a7e1c5 25,279-285
+  s_d0e720dc0a0f74::t_c820aa990d2e2a 59-60,322-324
+  s_d0e720dc0a0f74::t_7440e888091983 170-187,298
+src/renderer/src/i18n/locales/zh.json
+  s_d0e720dc0a0f74::t_a0e94e2d5e247e 23699-23702
+  s_d0e720dc0a0f74::t_e0ca71801dbddc 23720-23727
+  s_d0e720dc0a0f74::t_63dd15e11eb73c 23685-23698,23703-23719,23728-23735
+src/renderer/src/components/sidebar/ExistingIsolatedWorkspaceStep.tsx
+  s_d0e720dc0a0f74::t_e301f977cf7ab9 18-20,37-40,51,63-64,73,75-78,93-96,98-100,103-105,110,113-114,125,143-144
+  s_d0e720dc0a0f74::t_e0ca71801dbddc 21,27,30-36,115,117-119,129,132
+  s_d0e720dc0a0f74::t_c820aa990d2e2a 2-9,11,14-17,23-26,28-29,41-43,45-48,57-58,68,72,80-82,85-86,90,145
+  s_d0e720dc0a0f74::t_90a67c53a58fb0 1,10,12-13,22,44,49-50,52-56,59-62,65-67,69-71,74,79,83-84,87-89,91-92,97,101-102,106-109,111-112,116,120-124,126-128,130-131,133-142
+src/main/runtime/runtime-project-group-controller.ts
+  s_d0e720dc0a0f74::t_fc1c7c46cb68c9 1-2,106-107
+  s_d0e720dc0a0f74::t_131659d988f7de 108-109
+src/shared/folder-workspace-types.ts
+  s_d0e720dc0a0f74::t_fc1c7c46cb68c9 1-2
+src/renderer/src/components/sidebar/use-add-repo-hosted-controller.ts
+  s_d0e720dc0a0f74::t_e301f977cf7ab9 9
+src/renderer/src/components/sidebar/WorktreeCard.tsx
+  s_d0e720dc0a0f74::t_48f6f8f1ef4667 31,68
+src/renderer/src/components/new-workspace/OpenExistingWorkspaceButton.tsx
+  s_45ac3564fe6e5e::t_43ed3719f48f30 1-18
+src/main/runtime/rpc/methods/folder-workspace.ts
+  s_d0e720dc0a0f74::t_fc1c7c46cb68c9 12,21-26
+src/renderer/src/components/sidebar/useAddRepoLocalFolderFlow.ts
+  s_45ac3564fe6e5e::t_43ed3719f48f30 66
+  s_45ac3564fe6e5e::t_4262ec5442ffea 306-314
+src/renderer/src/components/sidebar/AddRepoDialogStepContent.test.tsx
+  s_d0e720dc0a0f74::t_c92963dff7599d 105-114,116,118-120,122-127
+src/renderer/src/components/sidebar/worktree-card-header.tsx
+  s_d0e720dc0a0f74::t_48f6f8f1ef4667 75,174-208
+src/renderer/src/components/sidebar/worktree-card-model.ts
+  s_d0e720dc0a0f74::t_48f6f8f1ef4667 30
+src/renderer/src/components/NewWorkspaceComposerModal.tsx
+  s_45ac3564fe6e5e::t_43ed3719f48f30 6,417-421
+  s_d0e720dc0a0f74::t_e301f977cf7ab9 227
+  s_d0e720dc0a0f74::t_3d124e06572169 361-416
+src/renderer/src/components/sidebar/AddRepoNestedImportStep.tsx
+  s_d0e720dc0a0f74::t_0ee648ec3e278b 1,7-8,43-46,48-49,51,53,59,63,65,67,74-75,83,92-93,98,105-107,114-115,129,131-132,143-146,150-152,163-169
+  s_d0e720dc0a0f74::t_c92963dff7599d 60-62,90-91,94,97,103-104,122
+  s_d0e720dc0a0f74::t_e301f977cf7ab9 68-70,78-80,84-89,99-102,110-111,116-121,123-128,133-142,147-148,154-156,159-160
+  s_d0e720dc0a0f74::t_f790b3c49aa5c8 50,52,76,95-96
+src/main/runtime/existing-folder-workspace.ts
+  s_d0e720dc0a0f74::t_1f09ad2f10b626 2-3,17-19,63
+  s_d0e720dc0a0f74::t_48f6f8f1ef4667 22-28,91-95,100,106-109
+  s_d0e720dc0a0f74::t_fc1c7c46cb68c9 1,4-16,20-21,29-62,64-70,84-90,96,101-105,110-123
+  s_d0e720dc0a0f74::t_aa2a4d1b6e6395 71-83,97-99
+src/main/runtime/runtime-project-group-dependencies.ts
+  s_d0e720dc0a0f74::t_fc1c7c46cb68c9 23
+  s_d0e720dc0a0f74::t_8928c9a5ccdf37 22
+src/main/project-groups/nested-repo-subfolder-discovery.test.ts
+  s_d0e720dc0a0f74::t_a10f6a6b42aedf 181-199
+src/main/runtime/existing-folder-workspace.test.ts
+  s_d0e720dc0a0f74::t_de3708f5117b1f 1-109
+src/main/runtime/isolated-workspace-recovery.test.ts
+  s_d0e720dc0a0f74::t_59fd5b2659cc7e 64
+src/main/runtime/isolated-workspace-recovery.ts
+  s_d0e720dc0a0f74::t_e0fa971c46e99d 90
+src/renderer/src/components/sidebar/AddRepoNestedImportStep.fixture.tsx
+  s_d0e720dc0a0f74::t_10c5c3747c3b86 1-60
+src/renderer/src/components/sidebar/ExistingIsolatedWorkspaceStep.test.tsx
+  s_d0e720dc0a0f74::t_4d34ddfea5cfc5 1-92
+src/renderer/src/components/sidebar/WorktreeCard.pinned-repo-icon.test.tsx
+  s_d0e720dc0a0f74::t_2af2b80590fa08 144-168
+src/renderer/src/components/sidebar/host-section-reveal.test.tsx
+  s_d0e720dc0a0f74::t_5f0f1846f84ebf 170-244
+src/renderer/src/components/sidebar/worktree-list/navigation/pending-reveal-inputs.ts
+  s_d0e720dc0a0f74::t_a4e34ecbe7648f 19-23,72-88
+src/shared/folder-workspaces.test.ts
+  s_d0e720dc0a0f74::t_7624ec0e4831c6 80-94
+src/shared/folder-workspaces.ts
+  s_d0e720dc0a0f74::t_c38823884df7be 47-48
+src/shared/nested-repo-review.test.ts
+  s_d0e720dc0a0f74::t_0bda428a0aca1d 19-21
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_d0e720dc0a0f74::t_8f0804a0ae7d72 465,1309
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "33606515b17b54036486aaba8572a90e21786121",
+  "prompts": {},
+  "sessions": {
+    "s_45ac3564fe6e5e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b33-0815-7732-a98e-249f1195e93d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_d0e720dc0a0f74": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a2e-ecd0-7cd3-9de6-6a7d104382a7",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

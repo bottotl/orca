@@ -1,0 +1,51 @@
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-environment.ts
+  s_0dbbb747af1761::t_c93efd452b8a4c 1-29
+src/shared/jdme-sandbox-slots.ts
+  s_0dbbb747af1761::t_cd9c3a12df9e05 80,99,118-120
+src/main/jdme-sandbox-slots/jdme-sandbox-runtime-cleanup.ts
+  s_0dbbb747af1761::t_cd9c3a12df9e05 9-13,17
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_0dbbb747af1761::t_e100c4e6a7c275 15-19,53-57,81,91-94,109-110,115-118,127-128,135-140,151-152,156-161,163-166,168-169
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCollection.tsx
+  s_0dbbb747af1761::t_e100c4e6a7c275 50-226
+  s_0dbbb747af1761::t_15268c250e539d 1-49,227-273
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_0dbbb747af1761::t_d29cc2611ce5f8 77,84,103,111,137,144,148,163-164,167-168
+  s_0dbbb747af1761::t_c93efd452b8a4c 1,20,240
+  s_0dbbb747af1761::t_2c9d8d6cbbc03b 66-67,76,79-83,85,95-96,102,105,110,113,120-124,172-173,223,257
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client-contract.ts
+  s_0dbbb747af1761::t_fba7535b9cd595 19-20,23,33,36,40-90
+  s_0dbbb747af1761::t_c16d6f9ae8abf9 1-18,21-22,24-32,34-35,37-39
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.ts
+  s_0dbbb747af1761::t_0f0d1bac56aa6d 154-162,164,179-182,198-205,220-227,244-247
+  s_0dbbb747af1761::t_fba7535b9cd595 20-26,118,123,136,165,184,207,229,232-237,248,263,286
+  s_0dbbb747af1761::t_aa3b5baa526959 19,119,121-122,143-144,171-174,191-192,213-214,238-239
+src/main/jdme-sandbox-slots/jdme-sandbox-runtime-cleanup.test.ts
+  s_0dbbb747af1761::t_3ae92b74559b99 81-93
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.test.ts
+  s_0dbbb747af1761::t_7ed571536bc2f4 81-116
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-os-version-request.ts
+  s_0dbbb747af1761::t_bc641466473709 19-20,30-31,37-38
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_0dbbb747af1761::t_c40b9fc9b53227 12,22,24-27,33,39,47,49-54
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_0dbbb747af1761::t_ca827176f66a08 13,15
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCollection.test.tsx
+  s_0dbbb747af1761::t_753a5dfc6fcb75 1-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7146165d252210599e7405968766fd988e842dac",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

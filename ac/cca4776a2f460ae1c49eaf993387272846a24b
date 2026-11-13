@@ -1,0 +1,144 @@
+src/renderer/src/components/dots/dots-fixture-content.ts
+  s_14ce6e44274e30::t_5c3c311199e4d4 19-39
+  s_14ce6e44274e30::t_7e425286089b78 1-2,15-18
+  s_14ce6e44274e30::t_45175b40059190 3-14
+src/renderer/src/components/dots/use-dots-conversation-history.ts
+  s_14ce6e44274e30::t_1d38284283ebcd 20,29,47,50-53
+  s_14ce6e44274e30::t_cb5d539de08d0e 1-19,21-28,30,34-40,46,48-49,54,58-67,71-84,92,99-106
+  s_9f87ee339ae146::t_fb9495e631894c 31-33,55-57,68-70
+  s_14ce6e44274e30::t_3eff294aea0f83 41-44,85,93-98
+  s_9f87ee339ae146::t_efd93985f3d619 45,86-91
+src/renderer/src/components/dots/DotsPage.tsx
+  s_14ce6e44274e30::t_2bf834b250bfa7 25,37,51-55,58-59,64
+  s_14ce6e44274e30::t_52e60a9c0af164 56
+  s_14ce6e44274e30::t_37097c8cc7f525 57,61
+  s_14ce6e44274e30::t_0437cc2e9e8a91 60,62-63,65
+src/shared/dots-desktop-conversation-client.ts
+  s_14ce6e44274e30::t_4f0d5d3070ab04 1-6,9-31,37-38
+  s_14ce6e44274e30::t_010a5d9a577c08 7-8,32
+  s_14ce6e44274e30::t_da79d471c13dff 33-36
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_14ce6e44274e30::t_2d9404ee6a2a7f 2,103,123-125
+src/renderer/src/components/dots/DesktopIndependentDots.fixture.tsx
+  s_14ce6e44274e30::t_45175b40059190 25-44,48-49
+  s_14ce6e44274e30::t_7ddc93028b6647 1,3-14,51,57-58
+  s_14ce6e44274e30::t_5c3c311199e4d4 15-24,45,50
+  s_14ce6e44274e30::t_852456839d6b7a 46-47,52-56
+  s_14ce6e44274e30::t_7e425286089b78 2
+src/shared/dots-conversation.ts
+  s_14ce6e44274e30::t_38897fe46b65ca 56
+  s_14ce6e44274e30::t_db8c3ef45cfba8 1-8,12,16-22,25-28,34,54,70-79,81-82,86
+  s_14ce6e44274e30::t_4e74f6fa5a2a12 23-24,29-33,80
+  s_14ce6e44274e30::t_43bc502e7cb71e 83-84
+  s_9f87ee339ae146::t_efd93985f3d619 58-61
+  s_14ce6e44274e30::t_8ab4cf92f6c8d1 87
+  s_14ce6e44274e30::t_da79d471c13dff 35-38,40-50,66-69
+  s_14ce6e44274e30::t_49d9f3986a5b32 9-11,55,57,62-64
+  s_14ce6e44274e30::t_010a5d9a577c08 39,51-53,65,85
+  s_14ce6e44274e30::t_2048855d5247f6 13-15
+src/renderer/src/components/dots/DotsModelPicker.tsx
+  s_14ce6e44274e30::t_da79d471c13dff 5-17,19-25,33-44,46-48,55-57,59-67,70-77,79-86,90-126
+  s_14ce6e44274e30::t_78da6bc4c5e4c0 87-89
+  s_14ce6e44274e30::t_dc650478e1f5eb 1-4,18,26-32,45,49-54,58,68-69,78,127
+src/renderer/src/components/dots/IndependentDotsConversation.tsx
+  s_9f87ee339ae146::t_efd93985f3d619 9,134-138,146-149,205-211
+  s_14ce6e44274e30::t_cb5d539de08d0e 7,26,69-71,76,133,139-145,150-151
+  s_14ce6e44274e30::t_dc650478e1f5eb 8,132
+  s_9f87ee339ae146::t_fb9495e631894c 73-75
+  s_14ce6e44274e30::t_3ffd428a5025a6 1-6,10-14,16-19,21-23,27-38,40-41,43-49,51-68,72,77,79-82,85-101,103-105,107-120,122-131,152-194,196-202,204,212-221,223-232
+  s_14ce6e44274e30::t_1d38284283ebcd 25,203
+  s_14ce6e44274e30::t_2f595894d6f7df 39,42,50,121
+  s_14ce6e44274e30::t_683edcb527d14c 15,20,24,78,83-84,102,106,195,222
+src/renderer/src/web/CloudWorkbenchDots.test.tsx
+  s_14ce6e44274e30::t_78da6bc4c5e4c0 13,26,44-45,50-52,115-121
+  s_9f87ee339ae146::t_efd93985f3d619 64-74,129-130
+  s_14ce6e44274e30::t_4e3d31f16d2787 27-43,46-49
+  s_14ce6e44274e30::t_da84cf2bca517d 2,11,78,97-101,138-140
+  s_14ce6e44274e30::t_31c49d96e7a6d8 12,54-63,75-76,79-80,122-128,131
+  s_14ce6e44274e30::t_a216934d05a914 1,3-10,14-25,53,77,81-93,96,102-114,132-137,141-142
+  s_14ce6e44274e30::t_ca0feeb3d252ad 94-95
+src/renderer/src/i18n/locales/zh.json
+  s_14ce6e44274e30::t_4efc9798beb53e 23931-23936
+  s_14ce6e44274e30::t_27006936ae5a0a 23913-23915
+  s_14ce6e44274e30::t_41c9bd3bc17ebb 23916,23919-23925,23939
+  s_14ce6e44274e30::t_b24bc4b69dfd61 23917-23918
+  s_14ce6e44274e30::t_44b40672fc4351 23926-23929
+  s_14ce6e44274e30::t_b86467aada40f1 23930,23937-23938
+  s_14ce6e44274e30::t_3c8df2124eea5c 23940-23942
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_14ce6e44274e30::t_8ab4cf92f6c8d1 1
+  s_14ce6e44274e30::t_37097c8cc7f525 21
+src/renderer/src/components/dots/DesktopIndependentDots.tsx
+  s_14ce6e44274e30::t_2bf834b250bfa7 1-5,7-40,42,45-58,68,70-77
+  s_14ce6e44274e30::t_4f0d5d3070ab04 6
+  s_14ce6e44274e30::t_b86467aada40f1 44
+  s_14ce6e44274e30::t_37097c8cc7f525 41,43,59-67,69
+src/main/jdme-sandbox-slots/jdme-dots-conversation.test.ts
+  s_14ce6e44274e30::t_78da6bc4c5e4c0 38,54-58,91
+  s_14ce6e44274e30::t_4f0d5d3070ab04 3
+  s_14ce6e44274e30::t_c738fa52893789 1-2,4-36,39-53,59,61-85,92-112
+  s_14ce6e44274e30::t_1d38284283ebcd 37,60,86-87
+  s_14ce6e44274e30::t_4e3d31f16d2787 88-90
+src/renderer/src/web/CloudWorkbenchDots.fixture.tsx
+  s_14ce6e44274e30::t_7e425286089b78 38-40
+  s_14ce6e44274e30::t_fafad4aa71490c 36-37,41,44,85,107-111
+  s_14ce6e44274e30::t_7187181e8870f4 5-9,17-35,42-43,47-84,86-105,113-116,118-121,123
+  s_14ce6e44274e30::t_a54705adcaabc4 10-16
+  s_14ce6e44274e30::t_45175b40059190 1-4
+  s_14ce6e44274e30::t_1d38284283ebcd 45-46
+  s_14ce6e44274e30::t_7ddc93028b6647 106,112,117,122
+src/renderer/src/i18n/locales/en.json
+  s_14ce6e44274e30::t_a54705adcaabc4 28840-28843
+  s_14ce6e44274e30::t_683c096872489d 28846-28848
+  s_14ce6e44274e30::t_b24bc4b69dfd61 28832-28833
+  s_14ce6e44274e30::t_5dae19830094a0 28830-28831
+  s_14ce6e44274e30::t_9697654651dec8 28834-28839
+  s_14ce6e44274e30::t_4a555c4d2bfbd1 28844-28845
+  s_14ce6e44274e30::t_0af36bbf540614 28849-28851
+  s_14ce6e44274e30::t_8a9ab0a7721970 28852-28859
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_14ce6e44274e30::t_da79d471c13dff 29-31
+  s_14ce6e44274e30::t_4e74f6fa5a2a12 27-28
+  s_14ce6e44274e30::t_2d9404ee6a2a7f 1-26,32-55
+src/renderer/src/web/cloud-dots-conversation-client.ts
+  s_14ce6e44274e30::t_db8c3ef45cfba8 1-6,9-27,29-30,34-35
+  s_14ce6e44274e30::t_010a5d9a577c08 7-8,31-33
+  s_14ce6e44274e30::t_4e74f6fa5a2a12 28
+src/renderer/src/web/CloudWorkbenchDots.tsx
+  s_14ce6e44274e30::t_2f595894d6f7df 1-18
+  s_14ce6e44274e30::t_c92e8af1ebb03a 19-20
+src/main/jd-sso/jdme-owned-account.ts
+  s_14ce6e44274e30::t_0b2057acb4ff39 1-42
+src/main/runtime/multica/issue-cloud-account.ts
+  s_14ce6e44274e30::t_0b2057acb4ff39 1,5-8,10-12
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_14ce6e44274e30::t_2d9404ee6a2a7f 5
+src/renderer/src/web/CloudWorkbench.tsx
+  s_14ce6e44274e30::t_7b54af4ed1281c 2,26-28,108-117,126,155-157
+src/renderer/src/web/CloudWorkbenchComputer.tsx
+  s_14ce6e44274e30::t_8ef91c9e96073d 13-14,19,148-152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "accca4776a2f460ae1c49eaf993387272846a24b",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_9f87ee339ae146": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1af05-9f1b-7dc3-bc07-d051b9d0f0a4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

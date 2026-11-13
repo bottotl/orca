@@ -1,0 +1,48 @@
+src/main/claude/claude-structured-launch-capabilities.ts
+  s_a08a49d5cd10d0::t_54e797880513f6 54
+src/main/runtime/structured-agent-launch-capabilities.ts
+  s_a08a49d5cd10d0::t_54e797880513f6 11
+src/main/dots-memory/memory-consolidation-completion.ts
+  s_a08a49d5cd10d0::t_54e797880513f6 33,149
+docs/audits/dots-memory-consolidation-model-route-review-2026-10-21.md
+  s_a08a49d5cd10d0::t_3a918ea258c43e 1-20,22-25
+  s_a08a49d5cd10d0::t_12c7653a429593 21
+src/main/native-chat/agent-session-wire/structured-agent-session-options-read.ts
+  s_a08a49d5cd10d0::t_54e797880513f6 238
+src/main/dots-memory/memory-consolidation-model-route.test.ts
+  s_a08a49d5cd10d0::t_14186fa7ae15af 16-17,29-35,40-44,65-71,79-81,100,118-123,135-137,147-152
+  s_a08a49d5cd10d0::t_2038708a65ec6d 1-13,15,19-28,36-39,45-64,72-78,94-99,108-117,124-125,127,129-134,138-146,153-170
+  s_a08a49d5cd10d0::t_0f79415c7525df 88-89
+  s_a08a49d5cd10d0::t_b8074ae17e1897 14,84-87,90-93,105
+  s_a08a49d5cd10d0::t_3b8c9d619761f2 18,82-83,101-104,106-107,126,128
+src/main/dots-memory/memory-consolidation-completion.test-support.ts
+  s_a08a49d5cd10d0::t_f0a66804670a3c 88
+src/main/claude/claude-structured-spawn-options.ts
+  s_a08a49d5cd10d0::t_54e797880513f6 13,55-57,67-73
+src/main/dots-memory/memory-consolidation-runner.ts
+  s_a08a49d5cd10d0::t_54e797880513f6 54-68,76
+src/main/claude/claude-structured-session-options.ts
+  s_a08a49d5cd10d0::t_54e797880513f6 281,321
+src/main/native-chat/agent-session-wire/structured-agent-session-adapter.ts
+  s_a08a49d5cd10d0::t_54e797880513f6 67-68
+src/main/runtime/structured-agent-host-launch-capabilities.ts
+  s_a08a49d5cd10d0::t_54e797880513f6 68
+  s_a08a49d5cd10d0::t_f0a66804670a3c 89,113,120,140
+  s_a08a49d5cd10d0::t_534e4df6d9282a 100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f1c8344b9651e6763bbe42e4df94e0a8a6bedc53",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+config/scripts/development/launch/run-electron-vite-dev.mjs
+  s_bc81ea575c0e64::t_09c3d51ed59a67 2,483-495
+src/main/runtime/group-chat/group-conversation-squad-queued-attempts.test.ts
+  s_bc81ea575c0e64::t_08d0b691e96a54 1-45
+src/main/runtime/group-chat/group-conversation-squad-queued-attempts.ts
+  s_bc81ea575c0e64::t_536d3f8c676bfc 18-30
+src/main/runtime/multica/builtin-jd-onex-delivery.test.ts
+  s_bc81ea575c0e64::t_d291da6bc7626c 1-69
+src/main/runtime/multica/builtin-jd-roles/manifest.json
+  s_bc81ea575c0e64::t_1a1b966126ba84 3-4
+src/main/runtime/multica/builtin-jd-roles/mission-profile-pack.json
+  s_bc81ea575c0e64::t_fffc12542fefe3 810-815
+src/main/runtime/multica/builtin-jd-roles/roles/jd-onex.json
+  s_bc81ea575c0e64::t_a06860d82fcc64 5-6
+src/main/runtime/multica/issue-cloud-host-service.test.ts
+  s_bc81ea575c0e64::t_442ae5ae0a920b 27-32
+src/main/runtime/multica/issue-cloud-host-service.ts
+  s_bc81ea575c0e64::t_61ea3e88a8d108 1,82,84,86-92
+src/renderer/src/components/group-chat/GroupCloudBorrowedRolePanel.tsx
+  s_bc81ea575c0e64::t_5add333065a339 33-34,37-45
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_bc81ea575c0e64::t_31d8d1305ca1ef 3,7,59-64,224-227
+src/renderer/src/components/group-chat/GroupMyHostsRolePanel.tsx
+  s_bc81ea575c0e64::t_4f3e59254bcf3e 183,185-188
+src/renderer/src/components/group-chat/GroupRoleField.test.tsx
+  s_bc81ea575c0e64::t_bc287caff467ee 1-59
+src/renderer/src/components/group-chat/GroupRoleField.tsx
+  s_bc81ea575c0e64::t_db042abb832db9 49,51,105,147,149,170,314,325-329,339
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_bc81ea575c0e64::t_4e8d3052d22017 95-100
+src/renderer/src/components/missions/native-cloud-issue-projection.test.ts
+  s_bc81ea575c0e64::t_45b1ab4788c380 76-88
+src/renderer/src/components/missions/use-native-cloud-board.ts
+  s_bc81ea575c0e64::t_7105b0fb49489a 8,17,25-58,60,124,126,135-137
+src/renderer/src/components/multica/my-issues/issue-list-projection.test.ts
+  s_bc81ea575c0e64::t_6a45a7a42cd375 128,191-214
+src/renderer/src/components/multica/my-issues/issue-list-projection.ts
+  s_bc81ea575c0e64::t_e8d6e5f20660c7 31-35,40-41,43-70,85,108
+src/renderer/src/components/multica/roles/cloud-digital-employee-browse.tsx
+  s_bc81ea575c0e64::t_0f8e47915630b3 254
+src/renderer/src/components/multica/roles/role-digital-employee-card.tsx
+  s_bc81ea575c0e64::t_e7f720db8d5bdf 141-143,190,194,204
+src/renderer/src/components/skills/SkillFreshnessUpdateDialog.test.tsx
+  s_bc81ea575c0e64::t_050d4cb5e988de 293-295,304-339
+src/renderer/src/components/skills/SkillUpdateRow.fixture.tsx
+  s_bc81ea575c0e64::t_858087bcd08675 1-36
+src/renderer/src/components/skills/SkillUpdateRow.tsx
+  s_bc81ea575c0e64::t_28e2b56621327a 49-50
+src/renderer/src/components/status-bar/ssh-status-segment-copy.ts
+  s_bc81ea575c0e64::t_e7ebb8b8b8b3aa 5-12
+src/renderer/src/hooks/composer-branch-selection.test.ts
+  s_bc81ea575c0e64::t_77d0e278d08df3 6,250,257,260-284
+src/renderer/src/i18n/locales/en.json
+  s_bc81ea575c0e64::t_7154aed3ced876 4821-4822,26994-26998,29858-29859
+src/renderer/src/i18n/locales/zh.json
+  s_bc81ea575c0e64::t_4eb19beaa888d0 4019-4020,21852-21856,24517-24520
+src/renderer/src/lib/workspace-create-error-format.test.ts
+  s_bc81ea575c0e64::t_3923eeafc343f3 1-30
+src/renderer/src/lib/workspace-create-error-format.ts
+  s_bc81ea575c0e64::t_659d98470b8949 13-31
+src/shared/composer-branch-selection.ts
+  s_bc81ea575c0e64::t_3a63dd07584f61 67,78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "91050f782079f774fbc004f12c9a64b346668e49",
+  "prompts": {},
+  "sessions": {
+    "s_bc81ea575c0e64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca69-c2dc-7c51-8ff0-a8d56b5dbe30",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

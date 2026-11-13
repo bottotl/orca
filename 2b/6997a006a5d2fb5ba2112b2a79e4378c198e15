@@ -1,0 +1,33 @@
+src/main/runtime/multica/builtin-jd-onex-delivery.test.ts
+  s_6e80e8c894f77f::t_52a2a64ea2e365 1-69
+src/main/runtime/multica/builtin-jd-roles/manifest.json
+  s_6e80e8c894f77f::t_ed6e32eff9a490 3-4
+src/main/runtime/multica/builtin-jd-roles/mission-profile-pack.json
+  s_6e80e8c894f77f::t_be7c8871fafdd3 810-815
+src/main/runtime/multica/builtin-jd-roles/roles/jd-onex.json
+  s_ef651836c35be0::t_7fd65407965ddf 5-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2b6997a006a5d2fb5ba2112b2a79e4378c198e15",
+  "prompts": {},
+  "sessions": {
+    "s_6e80e8c894f77f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca61-f15b-7963-8e56-74534103f8f4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_ef651836c35be0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca53-4d46-7290-9205-a4ec1ad252c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

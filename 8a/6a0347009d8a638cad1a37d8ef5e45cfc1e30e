@@ -1,0 +1,19 @@
+config/scripts/stale-hosts-background-profile-acceptance.mjs
+  s_9fd34965468141::t_3a92a0c25dd87b 8-9,20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8a6a0347009d8a638cad1a37d8ef5e45cfc1e30e",
+  "prompts": {},
+  "sessions": {
+    "s_9fd34965468141": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "cd7a7bb5-f3db-482a-9920-1efbd9006d00",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+src/renderer/src/web/cloud-managed-runtime-client.ts
+  s_2a4694d239396d::t_e007c9168972c7 17-20,25-30
+src/renderer/src/web/paired-root.tsx
+  s_2a4694d239396d::t_637c275bc0d267 51-52,62,67-70,74-76,93,95-97,114-118
+src/renderer/src/web/CloudWorkbench.test.tsx
+  s_2a4694d239396d::t_7ff01a1104405a 219-225,230,232-251
+  s_2a4694d239396d::t_ade321c0cd4003 660-665
+  s_2a4694d239396d::t_56f9e00f354306 226-229,231
+src/renderer/src/web/cloud-workbench-client.ts
+  s_2a4694d239396d::t_dee64ec4efdaa0 131
+  s_2a4694d239396d::t_3baf9ba8e0e285 41
+  s_2a4694d239396d::t_3ded093ce6c6fd 130
+src/renderer/src/web/CloudWorkbench.tsx
+  s_a49d0e483c0b3e::t_e00e525cbbaf70 120-122,132,135,157-159,170,185-190,192-216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e23997bd88b4efdcd9e26a3a1a42ef2212d595a4",
+  "prompts": {},
+  "sessions": {
+    "s_2a4694d239396d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "47f5f308-e09a-4359-b776-6d6b5ecb9c02",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_a49d0e483c0b3e": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "3f52bfed-1976-40a7-abee-2b4ed98105e6",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

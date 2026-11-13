@@ -1,0 +1,33 @@
+src/renderer/src/components/group-chat/GroupThreadNavigation.test.tsx
+  s_8d72c15822336d::t_57582d5f301e17 3-5,11-18
+  s_8d72c15822336d::t_12dc7c6b826c20 87
+src/main/runtime/multica/issue-managed-ssh.test-fixture.ts
+  s_8d72c15822336d::t_274c90b58b1de4 33,95-99
+src/renderer/src/components/group-chat/GroupConversationMessages.test.tsx
+  s_8d72c15822336d::t_57582d5f301e17 3-5,10-17
+  s_8d72c15822336d::t_7dae34e547627d 40,73,103,140
+src/renderer/src/components/missions/mission-board-created-issue.test.tsx
+  s_8d72c15822336d::t_56855ca8e6f8e1 291
+src/main/runtime/construction/runtime-host-repository-catalog-controllers.ts
+  s_8d72c15822336d::t_274c90b58b1de4 22-27
+  s_8d72c15822336d::t_1f5c4709cd907f 28-34
+src/renderer/src/components/multica/roles/role-project-access.test.tsx
+  s_8d72c15822336d::t_57582d5f301e17 3-5,10-17
+  s_8d72c15822336d::t_dbe77733ec818d 88,129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ab89d0580926180804ab26ef6438d9be7712765a",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

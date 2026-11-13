@@ -1,0 +1,19 @@
+config/scripts/static-analysis/process-boundaries/check-process-host-imports.mjs
+  s_dcbea1606431e6::t_6239643bddd7b0 137-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ae6c54e8ce1cbbf47a35f301ed3de51ef43ac42a",
+  "prompts": {},
+  "sessions": {
+    "s_dcbea1606431e6": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1b0a37d4-4b5a-4014-a22a-e62d291b0e48",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

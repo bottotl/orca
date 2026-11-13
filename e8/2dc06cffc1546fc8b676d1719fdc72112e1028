@@ -1,0 +1,27 @@
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_0d1ea79169479a::t_3ac387688f6043 14,237-284,286-287
+src/renderer/src/components/group-chat/GroupSpacePicker.tsx
+  s_0d1ea79169479a::t_3ac387688f6043 102,115,117,127,131,159
+src/renderer/src/components/team/TeamPage.tsx
+  s_0d1ea79169479a::t_3ac387688f6043 20,176,178-185,187-226
+src/renderer/src/components/team/team-created-conversation.test.tsx
+  s_0d1ea79169479a::t_5e65765cb468a6 7,138-142,189-193,268-272
+src/renderer/src/i18n/locales/zh.json
+  s_0d1ea79169479a::t_bdc4ca275a149e 24737
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e82dc06cffc1546fc8b676d1719fdc72112e1028",
+  "prompts": {},
+  "sessions": {
+    "s_0d1ea79169479a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d31b-30cc-7570-886c-fb604619519d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+src/shared/joycode-runtime-client.test.ts
+  s_236368761ac8e4::t_a48a6070fd3d2b 86-89
+  s_236368761ac8e4::t_736932aac4bd71 125
+src/shared/agent-runtime-protection.test.ts
+  s_236368761ac8e4::t_94b717ee06d8f5 10,36-37
+src/shared/agent-runtime-protection.ts
+  s_236368761ac8e4::t_0db0a329148bc3 50,109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8f4fe3cd87077a372ad0a73f529dabc5dcbc2930",
+  "prompts": {},
+  "sessions": {
+    "s_236368761ac8e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d3ea-324a-7ae1-8359-e9347f7058b9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

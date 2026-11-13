@@ -1,0 +1,74 @@
+src/packages/dots-runtime/src/from-issue-skill-seed.test.ts
+  s_8dbdb3ecbd8427::t_0a207e1181e56f 1,28-29,31-36
+src/main/skills/bundled-skill-install/bundled-skill-plan-execution.ts
+  s_8dbdb3ecbd8427::t_2da49de9879ea7 165-169
+src/main/skills/bundled-skill-install/dots-main-skill-placement.ts
+  s_8dbdb3ecbd8427::t_5a37459e5fbf0d 1-5,7-16,18,24-26,30-32,35-48,50-59
+  s_8dbdb3ecbd8427::t_c8bfb014687113 6,17,27-29,33-34
+  s_8dbdb3ecbd8427::t_06cb632149f955 19-23,49
+src/shared/from-issue/preview.ts
+  s_8dbdb3ecbd8427::t_2da49de9879ea7 194
+src/shared/from-issue/from-issue-run-contract.ts
+  s_8dbdb3ecbd8427::t_9b3ad2cfee7686 32
+src/main/runtime/rpc/methods/from-issue-run.ts
+  s_8dbdb3ecbd8427::t_0a207e1181e56f 13-14
+src/main/skills/bundled-skill-install/bundled-skill-plan.ts
+  s_8dbdb3ecbd8427::t_5a37459e5fbf0d 1
+  s_8dbdb3ecbd8427::t_c8bfb014687113 93-94,96
+  s_8dbdb3ecbd8427::t_aa7bd59393b57e 95
+src/shared/agent-session-caller-method.ts
+  s_8dbdb3ecbd8427::t_0a207e1181e56f 14
+src/main/runtime/from-issue/run-from-issue-on-host.test.ts
+  s_8dbdb3ecbd8427::t_0a207e1181e56f 26-29,43,45,47-48,50-64
+  s_8dbdb3ecbd8427::t_1a7e458a18592a 44,46,49,65
+src/main/skills/bundled-skill-install/dots-main-skill-placement.test.ts
+  s_8dbdb3ecbd8427::t_e38bba5cc577f6 2-21,23-31,34-41
+  s_8dbdb3ecbd8427::t_73faa4d04c8de3 1,22,32-33
+src/shared/bundled-skill-plan.ts
+  s_8dbdb3ecbd8427::t_2da49de9879ea7 84-85
+src/packages/dots-runtime/UPSTREAM.json
+  s_8dbdb3ecbd8427::t_e387a5273c7a76 82,145,247
+  s_8dbdb3ecbd8427::t_33e53648b0a962 5
+src/main/runtime/rpc/assistant-session-caller.test.ts
+  s_8dbdb3ecbd8427::t_0a207e1181e56f 18
+src/main/runtime/from-issue/run-from-issue-on-host.ts
+  s_8dbdb3ecbd8427::t_3892e6e57b0d5b 1-2,132,134,272-273,277,281-283
+  s_8dbdb3ecbd8427::t_9b3ad2cfee7686 233
+  s_8dbdb3ecbd8427::t_5a37459e5fbf0d 274-276,278-280
+  s_8dbdb3ecbd8427::t_0a207e1181e56f 128-131,133
+  s_8dbdb3ecbd8427::t_909a84e0b162e0 284
+src/packages/dots-runtime/src/from-issue-skill-seed.ts
+  s_8dbdb3ecbd8427::t_5a37459e5fbf0d 57-59
+  s_8dbdb3ecbd8427::t_2da49de9879ea7 2,5,48,51-56,60
+src/cli/handlers/from-issue.ts
+  s_8dbdb3ecbd8427::t_3892e6e57b0d5b 1-2,12,68-70,78-84,120,122
+  s_8dbdb3ecbd8427::t_9b3ad2cfee7686 71-74,85-92,94-104
+src/packages/dots-runtime/src/profile.ts
+  s_8dbdb3ecbd8427::t_2da49de9879ea7 109
+src/packages/dots-runtime/upstream
+  s_6037d23fd4eb3a::t_51b73658900088 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3ba30a13c27b03b75694322c0ba0dfab3200a6dc",
+  "prompts": {},
+  "sessions": {
+    "s_6037d23fd4eb3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce50-e4d8-7fc3-8818-e7564afa6b25",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_8dbdb3ecbd8427": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d02b-0cf0-7eb0-b033-b84ccf8b3a63",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

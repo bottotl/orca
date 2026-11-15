@@ -1,0 +1,19 @@
+src/main/dots-memory/memory-consolidation-runner.test-support.ts
+  s_ca86c4e1a4e85d::t_e67b7cbe9b15a4 62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "225c26d05f0d22378d060c4ea4513e94316c3343",
+  "prompts": {},
+  "sessions": {
+    "s_ca86c4e1a4e85d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6da63aaf-eaa5-40cd-9754-55cdb35a8a91",
+        "model": "opendesign/deepseek-v4.1-flash"
+      },
+      "human_author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

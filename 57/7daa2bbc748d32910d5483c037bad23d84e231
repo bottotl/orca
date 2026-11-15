@@ -1,0 +1,69 @@
+src/renderer/src/components/group-chat/group-message-live-status-terminal.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 1-21
+src/main/runtime/group-chat/group-delivery-reply.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 1-153
+src/cli/handlers/role-arguments.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 1-122
+src/renderer/src/components/group-chat/GroupThreadCardActions.tsx
+  s_ca86c4e1a4e85d::t_97022f49f681bb 23-26,42-43,53-79,94,105-170,173,193,205,238,243-254,264-270,272
+src/cli/handlers/role-create.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 1-57
+src/cli/role-lending-handler-group.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 6-7,30-34
+src/renderer/src/components/group-chat/use-group-message-live-status.test.tsx
+  s_ca86c4e1a4e85d::t_97022f49f681bb 114-126
+src/cli/specs/role-lending.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 4-73
+src/renderer/src/components/group-chat/group-message-live-status-slots.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 99,137-138
+src/renderer/src/components/group-chat/use-group-message-live-status.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 20,62-77,85-86,89,97-98,101,126,133,160-166,242,249,268
+src/cli/handlers/role-lending.test.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 1-3,6-7,10,228-357,359
+  s_ca86c4e1a4e85d::t_097252a1762da4 358
+src/renderer/src/components/group-chat/GroupThreadCardActions.test.tsx
+  s_ca86c4e1a4e85d::t_97022f49f681bb 66-127
+src/renderer/src/i18n/locales/en.json
+  s_ca86c4e1a4e85d::t_97022f49f681bb 29536-29545
+src/renderer/src/runtime/group-thread-delete-client.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 1-31
+src/renderer/src/components/group-chat/group-message-live-status-slots.test.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 120-130
+src/renderer/src/runtime/group-conversation-client.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 2,61
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_ca86c4e1a4e85d::t_395e58e716dc58 10,199-200
+  s_ca86c4e1a4e85d::t_97022f49f681bb 29-36,143-152,186-191,206-216,245-250,257-258,260-269
+src/cli/flag-help-text.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 55-67
+src/cli/handlers/role-lending.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 3
+src/renderer/src/i18n/locales/zh.json
+  s_ca86c4e1a4e85d::t_97022f49f681bb 24433-24442
+src/renderer/src/components/group-chat/group-thread-delete-error.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 1-43
+src/cli/handlers/role-update.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 1-76
+src/main/runtime/group-chat/group-conversation-delivery.test.ts
+  s_ca86c4e1a4e85d::t_395e58e716dc58 10
+  s_ca86c4e1a4e85d::t_97022f49f681bb 24,64,330-492
+  s_ca86c4e1a4e85d::t_2700f6643b87e6 493
+src/shared/group-chat/group-thread-command.ts
+  s_ca86c4e1a4e85d::t_97022f49f681bb 24-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "577daa2bbc748d32910d5483c037bad23d84e231",
+  "prompts": {},
+  "sessions": {
+    "s_ca86c4e1a4e85d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6da63aaf-eaa5-40cd-9754-55cdb35a8a91",
+        "model": "opendesign/deepseek-v4.1-flash"
+      },
+      "human_author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+src/renderer/src/components/group-chat/use-group-message-live-status.ts
+  s_ca86c4e1a4e85d::t_3f0e9aafeca5d5 264
+  s_ca86c4e1a4e85d::t_acebfecb32c40a 63,70
+  s_ca86c4e1a4e85d::t_469295bbb3226a 238,245
+  s_ca86c4e1a4e85d::t_aeeaad3e2f9293 71
+  s_ca86c4e1a4e85d::t_08e6348b86c9ef 91-94,97
+src/renderer/src/i18n/locales/zh.json
+  s_ca86c4e1a4e85d::t_2a9021fb335ac1 24445
+src/renderer/src/components/group-chat/GroupThreadCardActions.tsx
+  s_ca86c4e1a4e85d::t_31815ca32a5a0a 76
+  s_ca86c4e1a4e85d::t_7f16cde403951a 148-151,161,170,178
+src/renderer/src/i18n/locales/en.json
+  s_ca86c4e1a4e85d::t_2a9021fb335ac1 29548
+src/main/runtime/group-chat/group-conversation-delivery.test.ts
+  s_ca86c4e1a4e85d::t_6f2e30cb4c0d10 7-20,22
+  s_ca86c4e1a4e85d::t_d4a06d527488ad 353
+src/shared/plugins/languages/protected-copy-keys.json
+  s_ca86c4e1a4e85d::t_dc7fee6de2aee0 1269-1270,1282-1287,1289
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "87a4537c1418bcf60a4eb447ee429c24af545e2b",
+  "prompts": {},
+  "sessions": {
+    "s_ca86c4e1a4e85d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6da63aaf-eaa5-40cd-9754-55cdb35a8a91",
+        "model": "opendesign/deepseek-v4.1-flash"
+      },
+      "human_author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

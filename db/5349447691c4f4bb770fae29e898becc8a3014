@@ -1,0 +1,21 @@
+src/packages/dots-runtime/src/from-issue-preview-result.ts
+  s_2a03141bc849a7::t_709eab88dccce4 13-17,24
+src/packages/dots-runtime/test/from-issue-bridge.test.ts
+  s_2a03141bc849a7::t_b298528adc3aae 11,168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "db5349447691c4f4bb770fae29e898becc8a3014",
+  "prompts": {},
+  "sessions": {
+    "s_2a03141bc849a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d3b1-1eb5-7731-8f23-8fe9eb1ff448",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

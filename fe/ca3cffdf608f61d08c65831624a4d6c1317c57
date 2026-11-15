@@ -1,0 +1,70 @@
+skill-guides/dots-from-issue.md
+  h_3e97fd1e211a54 21
+skill-guides/dots-from-issue/references/operations.md
+  h_3e97fd1e211a54 9,12
+src/cli/bundled-skill-guides.ts
+  h_3e97fd1e211a54 1806-1808,1813-1817,2745,2779,2782
+src/cli/format.ts
+  h_3e97fd1e211a54 79,94-95,116-118
+src/cli/handlers/environment.ts
+  h_3e97fd1e211a54 38,95-103,120
+src/cli/specs/environment.ts
+  h_3e97fd1e211a54 24-25,27
+src/main/jdme-sandbox-slots/owner-task-service.ts
+  h_3e97fd1e211a54 2,46-48
+src/packages/dots-runtime/README.md
+  h_3e97fd1e211a54 503-505
+src/packages/dots-runtime/scripts/build.mjs
+  h_3e97fd1e211a54 120-121
+src/packages/dots-runtime/src/container-from-issue.ts
+  h_3e97fd1e211a54 1,19,73,83
+src/packages/dots-runtime/src/container-runtime-root.ts
+  h_3e97fd1e211a54 1-15
+src/packages/dots-runtime/src/forward-cli.ts
+  h_3e97fd1e211a54 1-54
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  h_3e97fd1e211a54 18-19,190,192-194
+src/packages/dots-runtime/src/from-issue-paired-cli.ts
+  h_3e97fd1e211a54 2-6,23-26,35,50,60-62,80,88-94,97-100,134-144,158-162,170-174,178,181,192-203
+src/packages/dots-runtime/src/from-issue-preview-result.ts
+  h_3e97fd1e211a54 6,11-12,31-45
+src/packages/dots-runtime/src/main.ts
+  h_3e97fd1e211a54 16,220-221
+src/packages/dots-runtime/src/owner-execution-queue.ts
+  h_3e97fd1e211a54 14-15,52-53,61,128,143-144,159-182
+src/packages/dots-runtime/src/owner-task-completion.ts
+  h_3e97fd1e211a54 1-63
+src/packages/dots-runtime/src/owner-task-device-binding.ts
+  h_3e97fd1e211a54 5,9-10,13,51-62
+src/packages/dots-runtime/src/profile.ts
+  h_3e97fd1e211a54 7,58-61,262-263,272-282
+src/packages/dots-runtime/src/resolve-from-issue-host.ts
+  h_3e97fd1e211a54 1-91
+src/packages/dots-runtime/test/from-issue-bridge.test.ts
+  h_3e97fd1e211a54 1-4,190-196
+src/packages/dots-runtime/test/owner-execution-queue.test.ts
+  h_3e97fd1e211a54 265-381
+src/packages/dots-runtime/test/resolve-from-issue-host.test.ts
+  h_3e97fd1e211a54 1-111
+src/shared/from-issue/from-issue-confirmation-grant.ts
+  h_3e97fd1e211a54 16-26
+src/shared/from-issue/owner-desktop-registry.test.ts
+  h_3e97fd1e211a54 1-77
+src/shared/from-issue/owner-desktop-registry.ts
+  h_3e97fd1e211a54 1-99
+src/shared/from-issue/owner-execution-contract.ts
+  h_3e97fd1e211a54 7-15,22-24
+src/shared/from-issue/owner-task-contract.ts
+  h_3e97fd1e211a54 4-6,12-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "feca3cffdf608f61d08c65831624a4d6c1317c57",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

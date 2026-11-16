@@ -1,0 +1,327 @@
+tools/joyme-bridge/scripts/joyspace_aitable.py
+  s_ee04f76e4548e6::t_055eac8b60da36 1-409
+tools/joyme-bridge/API.md
+  s_ee04f76e4548e6::t_055eac8b60da36 1-1880
+src/main/ipc/tools-install-progress.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-20
+src/shared/dots-router/owner-execution-machine-select.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 51-63
+src/shared/o2-auth-status.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 14-20,25
+tools/joyme-bridge/run-summary.mjs
+  s_ee04f76e4548e6::t_055eac8b60da36 1-71
+src/renderer/src/web/preload-api/web-repositories-api.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 94-95
+src/main/runtime/dots-router-issue-maintenance.test.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-107
+src/main/o2/o2-skill-publish.test.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-227
+src/renderer/src/components/status-bar/XingyunCliStatusRow.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 1,28-31,38,40,45,49
+src/main/runtime/dots-router-issue-agent.test.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-114
+src/packages/dots-runtime/src/xingyun-watch.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 3,19-20,188,193-195
+src/shared/bundled-skill-install-projections.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 7
+src/renderer/src/components/tab-bar/TabRoleSessionMenuItem.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 127
+src/renderer/src/components/settings/JdSetupChecklist.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 4,16,64,75-76,80-98,153,161,205,209-217,223,225-234
+src/main/node-runtime/managed-tool-node-runtime.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-83
+src/main/runtime/dots-router-issue-agent.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-69
+tools/joyme-bridge/README.md
+  s_ee04f76e4548e6::t_055eac8b60da36 1-178
+tools/joyme-bridge/scripts/robot.py
+  s_ee04f76e4548e6::t_055eac8b60da36 1-610
+src/main/ipc/repos.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 18,95
+src/shared/shell/launch/orca-cli-shell-path.ts
+  s_ee04f76e4548e6::t_3e137f79144a0f 1-20,22-23
+src/cli/discovery/root-help-text-primary.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 48-51
+skill-stubs/baymax-cli.md
+  s_ee04f76e4548e6::t_055eac8b60da36 15-20
+src/shared/dots-router/new-demand-orchestration.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 109,127,137,172-178,252-253,263-265,299-314
+skill-guides/baymax-cli/references/integrations.md
+  s_ee04f76e4548e6::t_055eac8b60da36 354-359,368-369,380-391,395-404,407-414
+src/main/ipc/pty/ipc/spawn-options.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-3,32-49,52,54
+src/main/runtime/terminal/launch/runtime-agent-terminal-joycode-channel.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-67
+src/main/node-runtime/jd-tool-setup.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 12,25-30,77,82,85,95-96,143-145,190-193
+src/renderer/src/components/status-bar/LocalXingyunBusinessStatus.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 21
+src/cli/workspaces/from-issue.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 15,92,113,143,174
+src/cli/handlers/skillhub.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-148
+src/main/opencli/mount-jd-opencli-adapters.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 7-8,49
+src/main/runtime/runtime-assistant-pending-poll.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 11-12,36-42,45-47
+src/shared/opencli/jd-adapter-catalog.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-7
+src/renderer/src/components/settings/use-joycode-fallback-install.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-61
+config/build-plugins/cli-main-entry-names.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 5-6
+src/shared/jd-npm-packages.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 8
+src/shared/xingyun/xingyun-dots-source-read.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 29-36
+skills/baymax-cli/SKILL.md
+  s_ee04f76e4548e6::t_055eac8b60da36 51-56
+src/shared/managed-tool-install.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 23-45,57-62,103,106,108
+src/renderer/src/components/dots/DotsOnboarding.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 3,7-8,12,15-35,42-51
+src/renderer/src/components/status-bar/JoycodeStatusRow.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 1-40
+src/main/runtime/dots-router-pending-poll.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 2,33-36,57,175,186-191,193-202,230-232
+src/renderer/src/components/status-bar/O2AuthStatusSegment.test.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 76,82,92,278-283
+src/shared/joycode-runtime-gateway.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 9,21-22
+  s_ee04f76e4548e6::t_799f27b98bfd91 23-24
+src/cli/specs/index.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 50,116
+src/cli/handlers/from-issue-output.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-6
+src/cli/workspaces/from-issue-apply-runtime.test.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 218,226,236,246-250,264,274-277,305-309,341-351,400,429-432
+src/renderer/src/components/status-bar/CliDoctorStatusRow.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 1,75-78,123-133,135,138-158,161-189
+src/renderer/src/i18n/locales/zh.json
+  s_ee04f76e4548e6::t_055eac8b60da36 3-6,4403-4407,23440-23450,23452-23453,23463,23732-23733,23782,24052
+src/cli/workspaces/from-issue-native-preview.test.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-3,5,10,15-58
+  s_ee04f76e4548e6::t_c98666169efe2c 59-60
+src/cli/dispatch/remote-selection-scope.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 7
+src/preload/api/projects/repos-bridge.ts
+  s_ee04f76e4548e6::t_3e137f79144a0f 9
+  s_ee04f76e4548e6::t_055eac8b60da36 61-67
+  s_ee04f76e4548e6::t_9c9d08f982c4d6 68-69
+src/main/runtime/dots-router-host-ports.test.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 54-55,138-160
+  s_ee04f76e4548e6::t_d02cc979ddb686 161
+src/main/runtime/repositories/runtime-repository-registration-controller.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 2,18,223
+src/renderer/src/components/settings/opencli-plugin-source-status.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 2-9,11,22-57
+src/main/runtime/dots-router-host-ports.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 49-54,70-83,87,108,129,132-133,148,154-155,159-161
+src/renderer/src/components/settings/JdOpenCliAdapterCard.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 12-15,28,31,47-48
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-path-speed-test.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 2,14,60
+src/main/runtime/dots-router-confirmed-apply.test.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-101
+src/renderer/src/components/status-bar/CliDoctorStatusRow.test.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 29
+src/renderer/src/components/status-bar/host-connections/SshStatusSegment.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 27,112-116,259,261-262,282,284-285
+tools/joyme-bridge/scripts/card_templates/column_layout.json
+  s_ee04f76e4548e6::t_055eac8b60da36 1-121
+src/main/o2/o2-auth-status.test.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 9-11
+src/renderer/src/components/status-bar/O2AuthStatusSegment.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 9,17-22,37,39-51,53,69-73,108-111,114,123,134-135,144-147,149,176-178
+tools/joyme-bridge/scripts/card_templates/action.json
+  s_ee04f76e4548e6::t_055eac8b60da36 1-58
+src/renderer/src/components/tab-bar/use-tab-bar-create-menu-controller.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 52
+tools/joyme-bridge/scripts/joyspace.py
+  s_ee04f76e4548e6::t_055eac8b60da36 1-1517
+src/cli/workspaces/from-issue-host-preview.test.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-3,6-29,32-34,37,39,42-45
+src/renderer/src/components/native-chat/session/structured/native-chat-structured-session-history-pane.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 94-131
+src/main/runtime/dots-router-confirmed-apply.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-69
+tools/joyme-bridge/scripts/card_templates/notice.json
+  s_ee04f76e4548e6::t_055eac8b60da36 1-25
+src/cli/handlers/from-issue-apply-folder-members.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 37-44,57-83
+tools/joyme-bridge/scripts/joyspace_sheets.py
+  s_ee04f76e4548e6::t_055eac8b60da36 1-470
+src/shared/dots-router/accept-orchestration.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 21,212-220
+skills/joyme-bridge/SKILL.md
+  s_ee04f76e4548e6::t_055eac8b60da36 1-489
+src/renderer/src/components/tab-bar/agent-menu-launch-facts.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1,138-153
+  s_ee04f76e4548e6::t_df46b29c330d5e 154
+tools/joyme-bridge/scripts/card_templates/default.json
+  s_ee04f76e4548e6::t_055eac8b60da36 1-39
+src/renderer/src/components/settings/JdSetupChecklist.test.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 79-90,176,179-180,216,304
+src/shared/dots-router/pending-poll-snapshot.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-33
+src/main/runtime/terminal/launch/runtime-agent-terminal-startup.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 40,300-311
+tools/joyme-bridge/.gitignore
+  s_ee04f76e4548e6::t_055eac8b60da36 1
+tools/joyme-bridge/scripts/_gateway.py
+  s_ee04f76e4548e6::t_055eac8b60da36 1-993
+src/renderer/src/components/status-bar/StatusBarSurface.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 44,152
+src/main/node-runtime/managed-tool-install.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1,3,9-13,15-16,26-28,32-73,75-111,114-125,130-131,134-155,178-180,190-202,220-236,258-259,276-278
+src/main/git/initialize-new-git-repository.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-64
+src/main/runtime/dots-router-pending-poll-host-ports.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 16,74-75,113,115-121
+src/main/node-runtime/jd-npm-update.test.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-36
+src/main/runtime/dots-router-host-assembly.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 49
+src/shared/dots-router/new-demand-orchestration.test.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 90-94,154-156,169,301-335
+  s_ee04f76e4548e6::t_375541e443f1f1 336
+src/main/node-runtime/prepare-bundled-jd-tools.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 9-10,12,21
+src/cli/skills/bundled-skill-guides.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 65-70,1706-1711,1720-1721,1732-1743,1747-1756,1759-1766
+package.json
+  s_ee04f76e4548e6::t_055eac8b60da36 3
+src/renderer/src/i18n/locales/en.json
+  s_ee04f76e4548e6::t_055eac8b60da36 3-6,5229-5233,28557-28560,28563-28564,28574,28844-28845,28902-28903,28905-28906,29145,30344-30354
+src/cli/handlers/skillhub.test.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-194
+README.md
+  s_ee04f76e4548e6::t_055eac8b60da36 345-352
+tools/joyme-bridge/scripts/joyspace_realtime.py
+  s_ee04f76e4548e6::t_055eac8b60da36 1-1966
+src/main/o2/o2-skill-client.test.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 10-14,39-117,130-132,152-158
+src/main/o2/joycode-health.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-54
+skill-guides/baymax-cli.md
+  s_ee04f76e4548e6::t_055eac8b60da36 48-53
+src/shared/o2-skill-contract.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 24-27,32-46
+src/main/o2/o2-auth-status.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 5,18,20,26
+src/main/runtime/dots-router-issue-maintenance.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-106
+src/renderer/src/components/settings/OpenCliAdapterInstall.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 15-19,58-63,101-108
+src/shared/jd-tool-setup.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 10
+src/renderer/src/components/tab-bar/use-new-tab-agent-menu-rows.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 3
+  s_ee04f76e4548e6::t_3e137f79144a0f 63
+  s_ee04f76e4548e6::t_23afdd0083608b 64-67,243-245
+src/shared/shell/command-resolution/node-cli-command-resolution.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-6,170-195
+  s_ee04f76e4548e6::t_23e6ef1fabb61c 204-208
+  s_ee04f76e4548e6::t_3e137f79144a0f 7-8
+src/packages/dots-runtime/src/xingyun-collection/daily-advance-run.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 129-131,155-157
+src/preload/api/projects/repository-api.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 2-3,125
+  s_ee04f76e4548e6::t_3e137f79144a0f 4-6
+  s_ee04f76e4548e6::t_b03943e22bbf68 1
+src/renderer/src/components/status-bar/RuntimeHostStatusMenuRow.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 1-108
+tools/joyme-bridge/scripts/_preflight.py
+  s_ee04f76e4548e6::t_055eac8b60da36 1-392
+tools/joyme-bridge/scripts/joyminutes.py
+  s_ee04f76e4548e6::t_055eac8b60da36 1-462
+src/main/node-runtime/jd-npm-update.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-158
+src/main/runtime/dots-router-pending-poll-host.test.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 16-32
+src/renderer/src/components/status-bar/RuntimeHostStatusMenuRow.test.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 1-77
+src/renderer/src/components/status-bar/RuntimeHostStatusMenuRow.fixture.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 1-64
+src/shared/agent-launch/picker/agent-launch-picker-rows.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 61,83-90
+src/main/startup/cli-launch/cli-command-names.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 90
+src/shared/jd-tool-child-path.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 5,16
+src/cli/specs/skillhub.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-35
+src/renderer/src/components/settings/OpenCliAdapterInstall.test.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 86-94,103
+tools/joyme-bridge/scripts/joyday.py
+  s_ee04f76e4548e6::t_055eac8b60da36 1-902
+tools/joyme-bridge/scripts/joywork.py
+  s_ee04f76e4548e6::t_055eac8b60da36 1-685
+src/main/o2/o2-skill-publish.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-306
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 259
+src/renderer/src/components/new-workspace/use-workspace-role-session.test.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 288-306
+src/cli/workspaces/from-issue-dots.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 22,49-58,66-69,99,160-164,172,192
+src/renderer/src/components/status-bar/ManagedToolInstallSegment.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 1-172
+src/renderer/src/components/settings/JdToolsAgentInstall.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 72,74-101,103-109,111-130
+src/cli/core-handler-groups.ts
+  s_ee04f76e4548e6::t_2522a55640cab3 5-9
+  s_ee04f76e4548e6::t_b35915b47950ad 4
+tools/joyme-bridge/scripts/joyspace_tags.py
+  s_ee04f76e4548e6::t_055eac8b60da36 1-166
+tools/joyme-bridge/scripts/card_templates/markdown.json
+  s_ee04f76e4548e6::t_055eac8b60da36 1-24
+tools/joyme-bridge/scripts/joyspace_search.py
+  s_ee04f76e4548e6::t_055eac8b60da36 1-384
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 14,24
+src/main/o2/o2-skill-client.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 3-9,19,27-35,39-43,55-73,75,82-92,100,112-114,117,127-128,135-138,179-233
+  s_ee04f76e4548e6::t_33fa4d1539bd3c 234
+src/main/ipc/repos/repo-creation-handlers.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 3,21,189-191
+src/main/runtime/dots-router-pending-poll-host.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 1-5,15,153,161-163,171-188,192-196,198,205-221,245-253,256
+src/main/runtime/dots-router-pending-poll.test.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 6-7,39-61
+  s_ee04f76e4548e6::t_3a4427ca9581f7 62
+src/renderer/src/components/new-workspace/use-workspace-role-session.ts
+  s_ee04f76e4548e6::t_055eac8b60da36 19,24-27,85,125-126,171,201
+src/renderer/src/components/settings/AgentToolSetup.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 17,86-97,282-290
+src/renderer/src/components/settings/JdOpenCliAdapterCard.test.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 25-38
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-path-diagnostics.tsx
+  s_ee04f76e4548e6::t_055eac8b60da36 4,16,95
+tools/joyme-bridge/scripts/conference_room.py
+  s_ee04f76e4548e6::t_055eac8b60da36 1-401
+tools/joyme-bridge/scripts/joychat.py
+  s_ee04f76e4548e6::t_055eac8b60da36 1-668
+tools/joyme-bridge/SKILL.md
+  s_ee04f76e4548e6::t_055eac8b60da36 1-489
+resources/skills/current-manifest.json
+  s_ee04f76e4548e6::t_c0d80fea0c6cf7 7,11,14-16,164-179
+resources/skills/released-digests.json
+  s_ee04f76e4548e6::t_ab7aae040c8a94 10,90-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "70bcf39cc26c2b092736f9714f4c61a94a68d9a6",
+  "prompts": {},
+  "sessions": {
+    "s_ee04f76e4548e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3ba-c7bc-73b0-9e73-014152cc410d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

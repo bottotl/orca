@@ -1,0 +1,25 @@
+src/main/plugins/installation/plugin-atomic-file-write.test.ts
+  s_8d72c15822336d::t_ab46578d2269ed 17
+src/main/plugins/plugin-assistant-profile-binding.test.ts
+  s_8d72c15822336d::t_ae093a08215a45 178-180
+src/main/startup/main-process-runtime-launch-activation.test.ts
+  s_8d72c15822336d::t_b373803859fdae 300-301,344-345,374-375
+src/renderer/src/components/native-chat/selection-quotes/native-chat-quote-selection.ts
+  s_8d72c15822336d::t_149ed799bf1161 86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a1c1f49c8103711228ad119ed90c040d44bc0ca5",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

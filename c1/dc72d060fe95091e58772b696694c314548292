@@ -1,0 +1,23 @@
+src/main/runtime/group-chat/group-conversation-local-host-ids.ts
+  s_5cc4f9aee4bf45::t_81f30ebc6a29d6 7-11
+src/main/ipc/runtime-environments/runtime-environment-tailscale-response.ts
+  s_5cc4f9aee4bf45::t_3d8bd6f87e1e51 8-11
+src/main/ipc/runtime-environments/runtime-environment-abortable-requests.ts
+  s_5cc4f9aee4bf45::t_81f30ebc6a29d6 33-34,81-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c1dc72d060fe95091e58772b696694c314548292",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

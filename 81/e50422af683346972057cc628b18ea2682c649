@@ -1,0 +1,74 @@
+src/renderer/src/components/group-chat/resolve-preferred-group-space.ts
+  s_f0b989f2d03cd1::t_c3b7eb0e1c5ffb 3,5
+  s_f9f70a0e11c58c::t_9d4f7b4ccb72c9 1-2,4,6-35
+src/renderer/src/components/team/TeamPage.tsx
+  s_f0b989f2d03cd1::t_de4300e3d474b9 136,139
+  s_f0b989f2d03cd1::t_6ab2c889314b59 46-47
+  s_19228db08eac4e::t_b253e543be20f6 131-135,137-138,140-146
+  s_f0b989f2d03cd1::t_6e7ff371fc1fa1 2,17-18,20-22,45,48-49,72-85,110,129,152,163,165,169,173,177,180-186,188-190,208-209,212-232,236-254
+  s_f0b989f2d03cd1::t_a3dd2f42f26f37 130,255-257
+src/renderer/src/components/multica/roles/roles-page.tsx
+  s_f0b989f2d03cd1::t_864988e104dd37 4,8,11-13
+src/renderer/src/web/CloudGroupChatShell.test.tsx
+  s_f0b989f2d03cd1::t_1647564b5dbb2c 82-83,87
+  s_f0b989f2d03cd1::t_f4786a8cb4e754 6
+  s_f0b989f2d03cd1::t_31aeca25f0df19 10-11
+src/renderer/src/components/multica/roles/cloud-my-host-roles-browse.tsx
+  s_f0b989f2d03cd1::t_69abedca4f8b2b 1-128
+  s_f0b989f2d03cd1::t_9e14d0e402a7bb 129-131
+src/renderer/src/components/multica/roles/open-roles-view.ts
+  s_f0b989f2d03cd1::t_03b81819329488 2,13-21
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_f0b989f2d03cd1::t_d99033bc593e01 176-177,181-187
+  s_f0b989f2d03cd1::t_ba2466561249cf 97,102,107
+src/renderer/src/components/group-chat/resolve-preferred-group-space.test.ts
+  s_f0b989f2d03cd1::t_35b73df9d4ab1a 1-53
+src/renderer/src/components/multica/roles/close-roles-view.ts
+  s_f0b989f2d03cd1::t_158096699ad9bb 1-16
+src/renderer/src/components/multica/roles/role-host-manager.tsx
+  s_f0b989f2d03cd1::t_3e9699ff4a11db 36,72-73
+  s_f0b989f2d03cd1::t_1986830d176920 129-133
+  s_f0b989f2d03cd1::t_f7e31a80f43668 211
+  s_f0b989f2d03cd1::t_f4d11488554e9f 194-204
+src/renderer/src/components/multica/roles/role-manager.tsx
+  s_f0b989f2d03cd1::t_2b39017c1d6a5b 24-25
+  s_f0b989f2d03cd1::t_61e55ff2f409c4 26
+src/renderer/src/components/group-chat/GroupSpacePicker.tsx
+  s_f0b989f2d03cd1::t_6ecface1b0de2b 29-30,34,51,67,75-78,81
+src/renderer/src/web/CloudGroupChatShell.tsx
+  s_19228db08eac4e::t_b253e543be20f6 44-50,65
+src/renderer/src/components/multica/roles/cloud-my-host-roles-browse.test.tsx
+  s_f0b989f2d03cd1::t_92c0f71f7f42ac 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "81e50422af683346972057cc628b18ea2682c649",
+  "prompts": {},
+  "sessions": {
+    "s_19228db08eac4e": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9d535761-9a65-45d8-8df8-36b60c77f6ed",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_f0b989f2d03cd1": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "81464c7a-515e-418e-ab30-acb7a6458e89",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_f9f70a0e11c58c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "31f362f1-f2e3-41ed-a1f1-1b1251bb07c0",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

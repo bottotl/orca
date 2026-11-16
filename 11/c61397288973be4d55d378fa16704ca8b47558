@@ -1,0 +1,57 @@
+src/main/startup/dev-protocol-registration.test.ts
+  s_0dbbb747af1761::t_58d30b964cc3b2 5,17,19-35,38-50,54
+  s_0dbbb747af1761::t_b763ae6f961e11 1-4,6-10,12-16,18,36-37,51-53,55-59
+  s_0dbbb747af1761::t_a07116a378e942 11
+config/scripts/run-electron-vite-dev.mjs
+  s_0dbbb747af1761::t_0eb953f50f513e 118-120,323-324
+src/main/startup/dev-protocol-registration.ts
+  s_0dbbb747af1761::t_58d30b964cc3b2 1,8-13,17,19,23,26-27,30-32,34
+  s_0dbbb747af1761::t_b763ae6f961e11 2-7,14-16,18,20-22,35
+  s_0dbbb747af1761::t_b8b62ae851bf58 24-25,28-29,33
+config/scripts/dev-electron-bundle-identity.mjs
+  s_0dbbb747af1761::t_0eb953f50f513e 22-27
+config/scripts/dev-electron-bundle-identity.test.ts
+  s_0dbbb747af1761::t_0eb953f50f513e 99
+  s_0dbbb747af1761::t_b815dbec7c7d7d 59-69
+tests/e2e/jd-sso-auth-flow.spec.ts
+  s_0dbbb747af1761::t_81fd6412e2dad1 154
+  s_0dbbb747af1761::t_c9499ee187a8ce 42-43,101-103,136,151,156
+  s_0dbbb747af1761::t_f638dbe46e57cd 104
+  s_0dbbb747af1761::t_bf90849ed0f397 110-112,119-120,129,132
+  s_0dbbb747af1761::t_ceeb5b1517df3c 122
+  s_0c55c1b41ae798::t_6fe9cf5ae8dc37 125-127
+  s_0dbbb747af1761::t_9591db68810ae3 31,100,105-109,113-118,121,123-124,130-131,133-135,152-153,155
+src/main/index.ts
+  s_0dbbb747af1761::t_2caa760d7abe17 121,130
+  s_0dbbb747af1761::t_b763ae6f961e11 3,131-132,171-173
+  s_0dbbb747af1761::t_0dca9ebac460d3 124-129
+  s_0dbbb747af1761::t_51589b53a1b708 122-123
+src/main/jd-sso/jd-sso-service.test.ts
+  s_0dbbb747af1761::t_b815dbec7c7d7d 3,5,58,62,67,97,122,126
+src/main/jd-sso/jd-sso-service.ts
+  s_0dbbb747af1761::t_0eb953f50f513e 1-2,7,79,83-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "11c61397288973be4d55d378fa16704ca8b47558",
+  "prompts": {},
+  "sessions": {
+    "s_0c55c1b41ae798": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1770d-60dc-7963-b574-6ec0d9c0c01c",
+        "model": "GPT-6-Luna-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "GPT-6-Luna-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

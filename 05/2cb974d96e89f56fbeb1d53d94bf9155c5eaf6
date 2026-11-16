@@ -1,0 +1,64 @@
+src/cli/handlers/tasks.ts
+  s_bb136521f9bac0::t_0a0790198707b8 143
+src/main/runtime/dots-source-collection/xingyun-item-source.ts
+  s_bb136521f9bac0::t_6ea8ed9a43628a 5-8
+  s_bb136521f9bac0::t_94743f15d0740c 66-68,77,149
+src/packages/dots-runtime/src/xingyun-collection/index.ts
+  s_bb136521f9bac0::t_3745c821917d82 10
+skill-guides/dots-from-issue.md
+  s_bb136521f9bac0::t_9f098845f4cbd1 8
+src/shared/xingyun/xingyun-dots-source-read.ts
+  s_bb136521f9bac0::t_6ea8ed9a43628a 1
+  s_bb136521f9bac0::t_94743f15d0740c 2-49
+src/cli/handlers/from-issue-read.ts
+  s_bb136521f9bac0::t_94743f15d0740c 39
+src/main/runtime/dots-source-collection/dots-source-collection.test.ts
+  s_bb136521f9bac0::t_fd74319d063dfb 38-63
+skill-guides/baymax-cli/references/integrations.md
+  s_bb136521f9bac0::t_9f098845f4cbd1 275-280,297
+  s_8d72c15822336d::t_6370413edb1c25 298
+src/cli/handlers/tasks.test.ts
+  s_bb136521f9bac0::t_0a0790198707b8 45,47
+src/shared/xingyun/xingyun-source-guidance.ts
+  s_bb136521f9bac0::t_0a0790198707b8 2
+src/main/runtime/dots-source-collection/xingyun-source-read.test.ts
+  s_bb136521f9bac0::t_94743f15d0740c 2,9,17
+src/cli/bundled-skill-guides.ts
+  s_bb136521f9bac0::t_a17f7017a0db73 124-130,1580-1585,1602-1603,2678,2700
+src/packages/dots-runtime/src/xingyun-collection/collect.ts
+  s_bb136521f9bac0::t_6ea8ed9a43628a 20-22
+  s_bb136521f9bac0::t_94743f15d0740c 82-84,157
+  s_bb136521f9bac0::t_eb0255e6faffb7 19
+skill-guides/baymax-cli.md
+  s_bb136521f9bac0::t_9f098845f4cbd1 107-113
+src/cli/specs/tasks.ts
+  s_bb136521f9bac0::t_0a0790198707b8 272
+src/cli/specs/from-issue.ts
+  s_bb136521f9bac0::t_94743f15d0740c 10
+skill-guides/dots-from-issue/references/mapping.md
+  s_bb136521f9bac0::t_9f098845f4cbd1 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "052cb974d96e89f56fbeb1d53d94bf9155c5eaf6",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bb136521f9bac0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce83-c0bb-7b81-a9c8-8110d8bbd0f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,225 @@
+.github/workflows/mobile.yml
+  s_97c523e2502010::t_8f8cfc5e3e2365 73
+README.md
+  s_97c523e2502010::t_a5c5bba2b5d7b6 252,254
+config/scripts/build-orcad.mjs
+  s_97c523e2502010::t_a00deec69125ff 59,236-243
+config/scripts/required-pr-check-name.test.mjs
+  s_97c523e2502010::t_bb76c41609a8ce 1-20
+config/scripts/run-node-server-tests.mjs
+  s_97c523e2502010::t_fb06ea88efd4c6 6,21,84-111
+config/scripts/vitest-node-runtime-files.mjs
+  s_97c523e2502010::t_daaacce53a2ac0 58-61
+config/scripts/vitest-sqlite-database-runtime-files.mjs
+  s_97c523e2502010::t_07f752a45c9f28 25
+docs/readme/README.fr.md
+  s_97c523e2502010::t_957a702c3e8cfa 249,251
+docs/readme/README.ko.md
+  s_97c523e2502010::t_6e9a5ae1004ecd 244,246
+docs/readme/README.zh-CN.md
+  s_97c523e2502010::t_6bce224f1d37e2 242,244
+docs/reference/agent-browser-focus-isolation.md
+  s_97c523e2502010::t_097cd1871d9480 1-93
+src/main/acp/acp-dialects/acp-dialect.ts
+  s_97c523e2502010::t_5dcfe88cf1dc97 98
+src/main/acp/acp-launch-specs.ts
+  s_97c523e2502010::t_72efe288da4df0 38,178
+src/main/acp/acp-structured-acquire.ts
+  s_97c523e2502010::t_7ba3ee550d1767 128-129
+src/main/acp/acp-timeline-requests.ts
+  s_97c523e2502010::t_e31d953cac2099 108-109
+src/main/ai-vault/session-scanner-codex-title-index.ts
+  s_97c523e2502010::t_77f0209b324cd6 3,22-25,29,97-112
+src/main/ai-vault/session-scanner-index-cache-wsl-stall.test.ts
+  s_97c523e2502010::t_9f0b486510fba2 89-169
+src/main/browser/browser-cookie-import-concurrency.test.ts
+  s_97c523e2502010::t_66664abd40077c 244
+src/main/browser/browser-guest-input-gesture.ts
+  s_97c523e2502010::t_5d7a7fcc132b21 47,51-52
+src/main/browser/browser-manager-guest-popup-policy.ts
+  s_97c523e2502010::t_2dfe6d61f03fe6 2,4-8,10,12-17,25-27,30,38-42,69,71-97,104-109,111,137-161
+src/main/browser/browser-manager-navigation.ts
+  s_97c523e2502010::t_e9f7a5e1c558c7 272-282,285
+src/main/browser/browser-manager-popup-openerless-tab.test.ts
+  s_97c523e2502010::t_9f935b21349168 1-235
+src/main/browser/browser-manager-popup-routing.test.ts
+  s_97c523e2502010::t_37f8fbbddb012a 20-21,83,91-92,96-101,116,196,209,214-215,219-231,262,338,397,509,540-541,575,604,622,625,628-633,635,638-643,689,738,763
+src/main/browser/browser-popup-background-cdp-probe.ts
+  s_97c523e2502010::t_349e874ccb7ba7 1-202
+src/main/browser/browser-popup-background-compatibility.electron.test.ts
+  s_97c523e2502010::t_bafdce1c0dbc24 1-186
+src/main/browser/browser-popup-compatibility-cdp-fixture.ts
+  s_97c523e2502010::t_d6c14ad9bc057d 1-310
+src/main/browser/browser-popup-compatibility-electron-fixture.ts
+  s_97c523e2502010::t_4b4fa485352868 1-304
+src/main/browser/browser-popup-compatibility.electron.test.ts
+  s_97c523e2502010::t_8c651d95da3d0f 1-288
+src/main/browser/browser-popup-native-compatibility.electron.test.ts
+  s_97c523e2502010::t_6678d96d2121c7 1-569
+src/main/browser/browser-popup-native-electron-fixture.ts
+  s_97c523e2502010::t_9be01eec5f3e9c 1-169
+src/main/browser/browser-popup-native-window.test.ts
+  s_97c523e2502010::t_3240c87fc31f30 1-262
+src/main/browser/browser-popup-native-window.ts
+  s_97c523e2502010::t_c48cdb5cb34bbb 1-213
+src/main/browser/browser-popup-new-tab-intent.test.ts
+  s_97c523e2502010::t_236310fe0550f5 2-5,20-112
+src/main/browser/browser-popup-new-tab-intent.ts
+  s_97c523e2502010::t_df5600178ebd20 6-7,10,13-26,30-31,34-82
+src/main/browser/browser-route-guest-lifecycle.ts
+  s_97c523e2502010::t_8c2144ba110478 59-61,68,82-83,88
+src/main/browser/browser-route-guest-popups.test.ts
+  s_97c523e2502010::t_56959f3e341dc4 82-90,163-193,196-213,318-366,450-455,477-480,492-493,513,556-569
+src/main/browser/browser-route-guest-popups.ts
+  s_97c523e2502010::t_6b09e1f08e3cab 3,18,36,42-50,54,69-71,73,87-91,103,110-115,158-160,171,173,175-176,181-182,190-209,212-222,238
+src/main/browser/browser-route-webcontents-registry.ts
+  s_97c523e2502010::t_eaed7b604de0bc 75-76,255-260
+src/main/browser/cdp-ws-proxy-focus-replay.test.ts
+  s_97c523e2502010::t_6f2f43edd82638 264-265
+src/main/browser/cdp-ws-proxy.test.ts
+  s_97c523e2502010::t_7d4c8db9408de7 393-406
+src/main/browser/cdp-ws-proxy.ts
+  s_97c523e2502010::t_69b4018d5048b7 176-178
+src/main/browser/native-browser-popup-windows.ts
+  s_97c523e2502010::t_bd0e2f7e19831a 1-13
+src/main/browser/popup-origin-bar-window.test.ts
+  s_97c523e2502010::t_e0d0e5a2d655c9 1,12,36,130-134,160,210,212-247,417-420,451-455
+src/main/browser/popup-origin-bar-window.ts
+  s_97c523e2502010::t_675143c480b21f 2-7,15-17,113-114,151-153,169-173,212-215,258
+src/main/browser/popup-window-minimum-size.ts
+  s_97c523e2502010::t_68935a4d3384b0 1-4
+src/main/claude/claude-cli-conversations.ts
+  s_97c523e2502010::t_2454f5654c1d22 6,10,13,23
+src/main/codex/codex-cli-conversations.ts
+  s_97c523e2502010::t_c5fe69a00375b1 5,8,12,24
+src/main/grok/grok-transcript-import.ts
+  s_97c523e2502010::t_1aab4716d8ebc4 4,6,22
+src/main/menu/app-menu-selection-item.ts
+  s_97c523e2502010::t_198bc0a5f39a73 2,21-25
+src/main/menu/register-app-menu.test.ts
+  s_97c523e2502010::t_954a0340db78b2 35,389-430
+src/main/menu/register-app-menu.ts
+  s_97c523e2502010::t_e592393f0a092f 1,10,202-204
+src/main/native-chat/agent-session-journal/journal-legacy-import.ts
+  s_97c523e2502010::t_7b40be56313c4d 31,93,96-98,136-168,170-171,181
+src/main/native-chat/agent-session-wire/structured-agent-session-adopted-import.test.ts
+  s_97c523e2502010::t_fe1612fd2f2903 30-43,188-210,212-219,221-232,234-245,247-253
+src/main/native-chat/structured-agent-cli-conversation-adoption.test.ts
+  s_97c523e2502010::t_eece5f6192e9e0 4,19-36,41-45,97-99,112,114,121,123-130,162-172,200-209,233-242,259-268,277-285,295-299,301,312-314,319-368
+src/main/native-chat/structured-agent-cli-conversations.ts
+  s_97c523e2502010::t_52259ed2e6e3d9 4-7,21-36,47-66
+src/main/native-chat/structured-agent-session-history-adoption.test.ts
+  s_97c523e2502010::t_df1d5df9e5263e 1,189-192
+src/main/native-chat/structured-agent-session-history-adoption.ts
+  s_97c523e2502010::t_b149c8ac9d41b5 16-19,30-31,127,130,137-139,142,145,150
+src/main/omp/omp-session-cwd-lookup.test.ts
+  s_97c523e2502010::t_0802fed27e2524 44
+src/main/omp/omp-transcript-import.ts
+  s_97c523e2502010::t_27c5cade406c6b 3,6,26
+src/main/opencode/opencode-structured-account-home.test.ts
+  s_97c523e2502010::t_526b07c86c7eb3 58
+src/main/opencode/opencode-structured-account-home.ts
+  s_97c523e2502010::t_24c88e833af389 58
+src/main/opencode/opencode-transcript-import.ts
+  s_97c523e2502010::t_538c12d6aaf9c0 1-39
+src/main/runtime/orca-runtime-default-tab-agent-status.test.ts
+  s_97c523e2502010::t_11f3fcc981c73e 102-103
+src/main/runtime/orca-runtime-get-structured-agent-session-create-support.ts
+  s_97c523e2502010::t_80fa135d44cf5a 14-17,29,244,252-253,267
+src/main/runtime/orca-runtime-structured-agent-session-create-intent.test.ts
+  s_97c523e2502010::t_17f7a5db19a11c 401
+src/main/runtime/runtime-client-agent-launch-settings-durability.test.ts
+  s_97c523e2502010::t_32d4d371b682dd 113,130,216,225,231
+src/main/runtime/runtime-client-agent-launch-settings.test.ts
+  s_97c523e2502010::t_60289a152ff39d 35-47,122,131,133,145-146
+src/main/runtime/runtime-client-settings.ts
+  s_97c523e2502010::t_6f3a161e1f51ba 56
+src/main/runtime/runtime-worktree-terminal-provisioning.test.ts
+  s_97c523e2502010::t_c3e78f4977188e 126-127,136,141,150-174,181,184,195,204,214
+src/main/runtime/runtime-worktree-terminal-provisioning.ts
+  s_97c523e2502010::t_fb68b860cb88ee 123-128,133,194
+src/main/runtime/structured-agent-launch-support.ts
+  s_97c523e2502010::t_135f41e903a6b7 56,72-82
+src/main/runtime/structured-agent-session-create-adoption.ts
+  s_97c523e2502010::t_ce1e212187f705 1,68
+src/main/startup/main-window-actions-menu-target.test.ts
+  s_97c523e2502010::t_3347611c86d6b6 1-65
+src/main/startup/main-window-actions.ts
+  s_97c523e2502010::t_65922045da1d8d 1-2,153-159,161,165,169
+src/renderer/src/components/NewWorkspaceComposerCard.tsx
+  s_97c523e2502010::t_410001ef1ef3b6 41
+src/renderer/src/components/NewWorkspaceComposerModal.tsx
+  s_97c523e2502010::t_6dc9e78bc21ee2 189-190,194,199,317-318
+src/renderer/src/components/agent/AgentCombobox.test.tsx
+  s_97c523e2502010::t_1ed76dad0cc6f3 10-15,20-43,45-47,49,51,53-54,57-58,60-64,66,69,89,108,120,140,222,232
+src/renderer/src/components/agent/AgentCombobox.tsx
+  s_97c523e2502010::t_6fdb629c9c5d4f 3,7,49-52,70,88-93,106,231,235,238-240,262-292,330-331,372-397
+src/renderer/src/components/new-workspace/NewWorkspaceComposerAgentSection.tsx
+  s_97c523e2502010::t_975836d0ceffe7 43,50,82,85-86
+src/renderer/src/components/new-workspace/new-workspace-composer-card-props.ts
+  s_97c523e2502010::t_a3c00eb0fdb0cb 43
+src/renderer/src/components/right-sidebar/ai-vault-session-resume-in-chat-launch.test.ts
+  s_97c523e2502010::t_523e75734f069b 97-104
+src/renderer/src/components/right-sidebar/ai-vault-session-resume-in-chat-launch.ts
+  s_97c523e2502010::t_6c786165cbd8be 5-8,26,37
+src/renderer/src/components/right-sidebar/ai-vault-session-resume-in-chat-workspace.ts
+  s_97c523e2502010::t_8e6f5678bcb5fe 10-13,55
+src/renderer/src/components/right-sidebar/ai-vault-session-resume-in-chat.test.ts
+  s_97c523e2502010::t_ea370fee527857 43,53,127,130
+src/renderer/src/components/right-sidebar/ai-vault-session-resume-in-chat.ts
+  s_97c523e2502010::t_5a688fdcbdf478 33-34,40-46
+src/renderer/src/components/settings/AgentCatalogRow.tsx
+  s_97c523e2502010::t_5b707874ed308f 153
+src/renderer/src/components/settings/AgentDefaultSetting.tsx
+  s_97c523e2502010::t_d4f85bd03eea8c 1,44,46,51,54,69-72,83
+src/renderer/src/components/settings/AgentLaunchSettingsCatalog.tsx
+  s_97c523e2502010::t_aae93fd5cad683 81-85,116,126
+src/renderer/src/components/settings/HostAgentLaunchSettings.test.tsx
+  s_97c523e2502010::t_044f72e06158f8 60-118
+src/renderer/src/components/tab-bar/tab-session-history-switch.test.ts
+  s_97c523e2502010::t_1fabcb4b19981e 49,290,308,407-418,420-427,491-505
+src/renderer/src/components/tab-bar/tab-session-history-switch.ts
+  s_97c523e2502010::t_22a89fe9728fe3 23-24,57,98,177-183
+src/renderer/src/i18n/locales/en.json
+  s_97c523e2502010::t_2fa8ab5e80ccb4 488-489,2087,7292,17465,19480-19486
+src/renderer/src/i18n/locales/es.json
+  s_97c523e2502010::t_ff28821b3dc766 1781,6900,17027
+src/renderer/src/i18n/locales/fr.json
+  s_97c523e2502010::t_d4859b878e787d 1889,7008,17135
+src/renderer/src/i18n/locales/ja.json
+  s_97c523e2502010::t_98aed8277e626b 1781,6885,17027
+src/renderer/src/i18n/locales/ko.json
+  s_97c523e2502010::t_1968456439a216 1781,6885,17027
+src/renderer/src/i18n/locales/zh.json
+  s_97c523e2502010::t_18566c9317d808 1900,7034,17217
+src/renderer/src/lib/worktree-creation-flow-execute.ts
+  s_97c523e2502010::t_34c0e626dfc35a 173-177,190,220,225,247,258
+src/renderer/src/lib/worktree-creation-flow.test.ts
+  s_97c523e2502010::t_20dfa264280eb6 612,618-619,632-634,653,658-659
+src/shared/agent-launch-settings.ts
+  s_97c523e2502010::t_1f045f5a0bb16d 3,51,72
+src/shared/default-agent-settings.test.ts
+  s_97c523e2502010::t_c01deb1cace664 2,4-13
+src/shared/default-agent-settings.ts
+  s_97c523e2502010::t_cf186bf42c3e32 7,9-10
+src/shared/global-settings-types.ts
+  s_97c523e2502010::t_8995c669957f94 347
+src/shared/structured-agent-cli-conversation-adoption.ts
+  s_97c523e2502010::t_d5dee358f9f6a9 2-6,8-16,18-19,21-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9e7e867ba694c800d6f29c0119b6812896885897",
+  "prompts": {},
+  "sessions": {
+    "s_97c523e2502010": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1330a-f216-7f93-bdb3-6e9b61eb355e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

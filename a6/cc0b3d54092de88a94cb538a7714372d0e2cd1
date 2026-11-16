@@ -1,0 +1,19 @@
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_795715e3b89386::t_ffde45ffcbee96 615-616,1518
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a6cc0b3d54092de88a94cb538a7714372d0e2cd1",
+  "prompts": {},
+  "sessions": {
+    "s_795715e3b89386": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "b35bcd9e-4a5b-4138-aec9-ea5bbda736ff",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

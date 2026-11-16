@@ -1,0 +1,33 @@
+src/renderer/src/components/feature-wall/agent-capability-setup-rows.tsx
+  s_8d72c15822336d::t_af09b9f7d0f79b 25,41
+src/renderer/src/components/plugins/presentation/plugin-consent-copy.ts
+  s_8d72c15822336d::t_f243e7073b814b 32
+src/renderer/src/components/settings/accounts/codex/accounts-pane-codex-section.tsx
+  s_8d72c15822336d::t_0641c6bb8c1dc6 75
+src/renderer/src/components/settings/mobile/pairing/MobilePairedDevicesSection.tsx
+  s_8d72c15822336d::t_f2737336db561c 51,58
+src/renderer/src/components/status-bar/remote-host-connection-status.ts
+  s_8d72c15822336d::t_07c117e238d577 96,101
+src/renderer/src/components/terminal-pane/errors/terminal-error-display.ts
+  s_8d72c15822336d::t_fdd7f954ad5a2d 134,168,172,179,191
+src/renderer/src/components/terminal-pane/pty-transport/remote-runtime/recovery/TerminalRemoteRuntimeReconnectBanner.tsx
+  s_8d72c15822336d::t_637e2fb200d36d 71,75
+src/renderer/src/ssh/ssh-host-setup-remedy-copy.ts
+  s_8d72c15822336d::t_bcc12b53d5f358 14,19,29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5c9b6e66de4956364318262b94d1511da04387c6",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

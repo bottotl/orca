@@ -1,0 +1,55 @@
+src/main/opencode/opencode-acp-stored-messages.ts
+  s_ca07e45811d8d8::t_5e4a43f84bc8c9 23
+src/main/ssh/connection/ssh-connection-file-transfers.ts
+  s_ca07e45811d8d8::t_5e4a43f84bc8c9 48,69,89,119,220
+src/main/runtime/rpc/methods/terminal-daemon.ts
+  s_ca07e45811d8d8::t_5e4a43f84bc8c9 18
+src/main/runtime/structured-agent-launch-composition.ts
+  s_ca07e45811d8d8::t_5e4a43f84bc8c9 186
+src/main/ai-vault/session-scanner-background.ts
+  s_ca07e45811d8d8::t_5e4a43f84bc8c9 56
+src/main/ipc/runtime-environments/runtime-environment-managed-tunnel.ts
+  s_ca07e45811d8d8::t_5e4a43f84bc8c9 87,99
+src/main/browser/wsl-browser-network-execution-route.ts
+  s_ca07e45811d8d8::t_8cf96919043e54 38
+src/main/runtime/terminal/stop/terminal-update-admission.ts
+  s_ca07e45811d8d8::t_5e4a43f84bc8c9 28
+src/main/browser/cdp-ws-proxy.ts
+  s_ca07e45811d8d8::t_6ed5b768f819a2 1,102
+src/main/runtime/multica/role-launch-context.ts
+  s_ca07e45811d8d8::t_5e4a43f84bc8c9 16
+config/tsconfig.cli.json
+  s_ca07e45811d8d8::t_6ed5b768f819a2 6
+src/main/opencode/opencode-transcript-import.ts
+  s_ca07e45811d8d8::t_5e4a43f84bc8c9 64
+src/main/runtime/rpc/methods/orcad-terminal-census.ts
+  s_ca07e45811d8d8::t_5e4a43f84bc8c9 44
+src/main/browser/browser-network-execution-route-dispatch.ts
+  s_ca07e45811d8d8::t_5e4a43f84bc8c9 21,25-27
+src/main/runtime/rpc/node-websocket-lifecycle.ts
+  s_ca07e45811d8d8::t_6ed5b768f819a2 3,36,100
+src/main/runtime/rpc/methods/computer.ts
+  s_ca07e45811d8d8::t_5e4a43f84bc8c9 57,67
+src/main/plugins/plugin-native-remote-directory.ts
+  s_ca07e45811d8d8::t_5e4a43f84bc8c9 12
+src/main/runtime/structured-agent-session-runtime.ts
+  s_ca07e45811d8d8::t_5e4a43f84bc8c9 298
+src/main/git/command-runner/gh-bound-account-env.ts
+  s_ca07e45811d8d8::t_5e4a43f84bc8c9 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "da5ce9f833b12edf61cb5a6400d03f954cf9f06a",
+  "prompts": {},
+  "sessions": {
+    "s_ca07e45811d8d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167c8-2f82-75a0-be78-b7ee4e01efd3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

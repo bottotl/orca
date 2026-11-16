@@ -1,0 +1,97 @@
+src/main/codex/codex-structured-session-state.ts
+  s_a08a49d5cd10d0::t_377c9981d86f53 142-143
+  s_a08a49d5cd10d0::t_dbb81af163fd4e 34
+src/main/codex/codex-isolated-model-catalog.ts
+  s_a08a49d5cd10d0::t_dbb81af163fd4e 4-6,83-107
+  s_a08a49d5cd10d0::t_d287fb72061572 108
+src/main/codex/codex-structured-turn-start.ts
+  s_a08a49d5cd10d0::t_7ef3c72b0e4ff7 90-92
+  s_a08a49d5cd10d0::t_377c9981d86f53 50
+  s_a08a49d5cd10d0::t_492d71af91f021 88-89,93-96,112,150,170
+  s_a08a49d5cd10d0::t_dbb81af163fd4e 18
+src/main/dots-memory/memory-consolidation-provider.ts
+  s_a08a49d5cd10d0::t_a3a0387b459af5 1-15
+src/main/dots-memory/memory-consolidation-host-scope.ts
+  s_a08a49d5cd10d0::t_09610d1cab0c3a 3,29-30
+  s_a08a49d5cd10d0::t_7730d92e88837f 50
+src/main/dots-memory/memory-consolidation-codex-real-cli.test.ts
+  s_a08a49d5cd10d0::t_737614e323d359 22,284-286,311
+  s_a08a49d5cd10d0::t_7c4bf875c51072 1-21,27-283,287-300,303-310,312-336,343-439
+  s_a08a49d5cd10d0::t_f86db6936a52f5 301-302
+  s_a08a49d5cd10d0::t_662101bb3f431e 23-26,337-342
+src/main/runtime/assistant-memory-consolidation.ts
+  s_a08a49d5cd10d0::t_e4210c8aa14f21 13,64,70,75,77
+src/main/dots-memory/memory-consolidation-runner.test-support.ts
+  s_a08a49d5cd10d0::t_74b67c532669ce 36
+src/main/dots-memory/memory-consolidation-codex-real-cli.test-support.ts
+  s_a08a49d5cd10d0::t_702779f0e73bcd 9-10
+  s_a08a49d5cd10d0::t_4da90610d0b683 97-99,167-169
+  s_a08a49d5cd10d0::t_c123dfbc819058 104-105,148
+  s_a08a49d5cd10d0::t_36c77110827a9d 1-8,11-96,100-103,106-123,127-147,161-166,170-198
+  s_a08a49d5cd10d0::t_c2d1a35a9a65ff 124-126,149-160
+src/main/codex/codex-structured-session-options.ts
+  s_a08a49d5cd10d0::t_3cfd32652a0c8f 2,111,131
+  s_a08a49d5cd10d0::t_c3c54c607b9ced 124-125
+  s_a08a49d5cd10d0::t_28c94eeea421c1 154-155
+  s_a08a49d5cd10d0::t_377c9981d86f53 117-118
+  s_a08a49d5cd10d0::t_492d71af91f021 151,157-159
+  s_a08a49d5cd10d0::t_7ef3c72b0e4ff7 152-153,156
+  s_a08a49d5cd10d0::t_cf706e0a373ada 119-123
+src/main/codex/codex-structured-session-acquire.ts
+  s_a08a49d5cd10d0::t_dbb81af163fd4e 49
+  s_a08a49d5cd10d0::t_5d99cdcbe58ee3 242
+src/main/runtime/structured-agent-runtime-registrations.ts
+  s_a08a49d5cd10d0::t_7730d92e88837f 55-76,79
+  s_a08a49d5cd10d0::t_dbb81af163fd4e 1
+src/main/codex/codex-isolated-tool-policy.test.ts
+  s_a08a49d5cd10d0::t_4da90610d0b683 132-134
+  s_a08a49d5cd10d0::t_f212b1a8b94237 10,121
+  s_a08a49d5cd10d0::t_aa6938aeb5275b 120,122-131,135-144
+src/main/codex/codex-structured-session-adapter.ts
+  s_a08a49d5cd10d0::t_8659b5bbd41e31 3,128
+src/main/codex/codex-isolated-launch.ts
+  s_a08a49d5cd10d0::t_dbb81af163fd4e 1-5,141-167
+  s_a08a49d5cd10d0::t_7b069160159d8d 71-72,75,97
+  s_a08a49d5cd10d0::t_3be597f7fe99b8 168
+src/main/runtime/structured-agent-launch-capabilities.ts
+  s_a08a49d5cd10d0::t_7730d92e88837f 3-6
+  s_a08a49d5cd10d0::t_b361b5bb9d40c1 16,33,41-45
+  s_a08a49d5cd10d0::t_3e9f37b13e6da2 46
+src/main/runtime/structured-agent-host-launch-capabilities.ts
+  s_a08a49d5cd10d0::t_7730d92e88837f 17-20,113-117
+  s_a08a49d5cd10d0::t_b361b5bb9d40c1 16,73,91-92,97,112,118-121,128,132,145-147,159
+src/main/dots-memory/memory-consolidation-completion.ts
+  s_a08a49d5cd10d0::t_7730d92e88837f 7-9,145-155
+  s_a08a49d5cd10d0::t_dbb81af163fd4e 6,25-28
+  s_a08a49d5cd10d0::t_09610d1cab0c3a 24,49,52,80,121,126,132,134,167
+src/main/codex/codex-isolated-thread.ts
+  s_a08a49d5cd10d0::t_07514ae748b69d 16-22,55-56,58-60,64
+  s_a08a49d5cd10d0::t_dbb81af163fd4e 1-4,6,78-137
+  s_a08a49d5cd10d0::t_8f948627a879e2 61-63
+src/main/codex/codex-structured-session-journal.ts
+  s_a08a49d5cd10d0::t_8659b5bbd41e31 8-9,21,23
+  s_a08a49d5cd10d0::t_b700e128fd81d5 13-20,22
+  s_a08a49d5cd10d0::t_02438368f5c71c 24
+src/main/dots-memory/memory-consolidation-completion.test-support.ts
+  s_a08a49d5cd10d0::t_74b67c532669ce 22,39,48-49
+src/main/dots-memory/memory-consolidation-native-parent.test-support.ts
+  s_a08a49d5cd10d0::t_74b67c532669ce 14-16,70-71,73-80
+  s_a08a49d5cd10d0::t_f86db6936a52f5 20-21
+  s_a08a49d5cd10d0::t_c2d1a35a9a65ff 22,72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c1738a881d05105b33d51c655a5d478674d7b4a1",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

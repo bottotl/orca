@@ -1,0 +1,85 @@
+src/main/ipc/runtime-environments/runtime-environment-registry-root.ts
+  s_efd977ee097d73::t_8a915f6dba3b12 1,6
+src/main/media/media-preview-protocol.ts
+  s_efd977ee097d73::t_8a915f6dba3b12 236-240
+src/renderer/src/components/expert-teams/ExpertTeamMemberMessageDialog.tsx
+  s_efd977ee097d73::t_f869b5ddc342da 13
+  s_efd977ee097d73::t_478ff1bc988f58 15-16,19,29,31-32,44,46-47,84-89,92,94,96-97
+src/main/runtime/multica/issue-comment-run-owner.ts
+  s_efd977ee097d73::t_584eef14e554aa 141-146
+src/renderer/src/components/expert-teams/ExpertTeamMemberMessageLauncher.tsx
+  s_efd977ee097d73::t_478ff1bc988f58 4,13,23,50,52-53
+src/renderer/src/components/expert-teams/use-expert-team-member-states.ts
+  s_efd977ee097d73::t_a68c02de019f44 6,13,16,30,33-38,41,43-53
+src/renderer/src/components/expert-teams/ExpertTeamsPage.tsx
+  s_efd977ee097d73::t_478ff1bc988f58 377
+src/main/runtime/multica/issue-remote-result.ts
+  s_efd977ee097d73::t_5ffaefd5831e96 64,151-167
+  s_efd977ee097d73::t_20e705aae919d9 124-125
+  s_efd977ee097d73::t_e7660e5c16a81f 168-169
+config/scripts/expert-team-direct-message-ui-acceptance.mjs
+  s_efd977ee097d73::t_3e892105edc420 1-4,8-12,16,22-37,41-43,49-66
+  s_efd977ee097d73::t_c0ef6ecff1fdf3 17-21,38-40
+  s_efd977ee097d73::t_02f83085e716d3 44-48
+  s_efd977ee097d73::t_05a01c935f2e1f 5-7,13-15,67-69
+src/main/runtime/multica/issue-comment-run-native.ts
+  s_efd977ee097d73::t_584eef14e554aa 20,27-36,38-41
+config/scripts/jdme-sandbox-runtime-rollout.mjs
+  s_efd977ee097d73::t_a9a63537945888 1-56,62-69,73-79
+  s_efd977ee097d73::t_361b704ab7e1f0 57-61,70-72
+src/renderer/src/components/expert-teams/ExpertTeamGraph.tsx
+  s_efd977ee097d73::t_a68c02de019f44 8,10,26,44,46,48,53,100
+src/renderer/src/components/expert-teams/expert-team-member-message-send.test.ts
+  s_efd977ee097d73::t_b3c39974401ce4 1-3,5-25,27-146
+  s_efd977ee097d73::t_b93e9299b9511d 4,26
+src/renderer/src/components/expert-teams/expert-team-member-run-selection.ts
+  s_efd977ee097d73::t_78e74ee085dfa5 8,11-13
+  s_efd977ee097d73::t_a3611fa974d448 1-7,9-10,14-15
+config/scripts/expert-team-remote-launch-ui-acceptance.mjs
+  s_efd977ee097d73::t_4ea1bfdab720b3 42-44
+  s_efd977ee097d73::t_a47ceacf2e045a 49-51
+  s_efd977ee097d73::t_efe1c849d03b8c 1-19,45-48,52-78
+  s_efd977ee097d73::t_28b5bc7f122841 25-27,36-39
+  s_efd977ee097d73::t_d79467004dc11e 35,41
+  s_efd977ee097d73::t_b039e8325c14d2 20-24,28-34,40
+src/renderer/src/components/expert-teams/expert-team-member-message-send.ts
+  s_efd977ee097d73::t_b4d3ff8b88623c 11,14
+  s_efd977ee097d73::t_094d0dcd0c081c 80-93,98
+  s_efd977ee097d73::t_f869b5ddc342da 1-10,12,15-17,20-57,62-79,94-97,99-104
+  s_efd977ee097d73::t_a3611fa974d448 13
+  s_efd977ee097d73::t_9e8cb8852c58f9 58-61
+  s_efd977ee097d73::t_b27c87c4de64b5 18-19
+src/main/startup/main-process-ready-foundation.ts
+  s_efd977ee097d73::t_8a915f6dba3b12 2,294
+config/scripts/orcad-entry-build.mjs
+  s_efd977ee097d73::t_cd911c5f10a2e8 20
+  s_efd977ee097d73::t_3ccdc04268a9f5 59
+  s_efd977ee097d73::t_b16560bae1a471 157
+  s_efd977ee097d73::t_c3b5c15a1fb3a7 145-156,158-162,165
+src/renderer/src/components/expert-teams/expert-team-member-run-selection.test.ts
+  s_efd977ee097d73::t_094d0dcd0c081c 22-25
+  s_efd977ee097d73::t_a3611fa974d448 1-21,26-32
+src/main/runtime/rpc/methods/issue-remote.ts
+  s_efd977ee097d73::t_6fe9a99e834758 23
+  s_efd977ee097d73::t_d3e0014a528802 21-22
+src/shared/multica/issue-comment-run-control.ts
+  s_efd977ee097d73::t_584eef14e554aa 34
+src/renderer/src/components/expert-teams/expert-team-task-launcher.ts
+  s_efd977ee097d73::t_f869b5ddc342da 72,114-118,190,226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e50535fb4d6d904e32e39fead0c4743d64d5070f",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+src/renderer/src/runtime/multica-issue-subscription.test.ts
+  s_38d887bcd9134a::t_c8f1bd1631fbb8 1,11,45-48,91-183,185
+  s_38d887bcd9134a::t_1c1dd66b158cb5 184
+src/renderer/src/runtime/multica-issue-subscription.ts
+  s_38d887bcd9134a::t_c8f1bd1631fbb8 16-18,20-31,33-37,41,44-49,54,66,68-72,74,78-79,81,87,89-91,94-95
+src/renderer/src/components/multica/use-issue-subscription.test.tsx
+  s_38d887bcd9134a::t_c8f1bd1631fbb8 80,86,103-131
+  s_38d887bcd9134a::t_d4e65b203760c7 132
+src/renderer/src/components/multica/use-issue-subscription.ts
+  s_38d887bcd9134a::t_c8f1bd1631fbb8 36,51-58,61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fd3a9b53cbfb15844f4ebf6607960051977f079d",
+  "prompts": {},
+  "sessions": {
+    "s_38d887bcd9134a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1778a-a10f-7e21-a364-dc69951eb75e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

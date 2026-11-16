@@ -1,0 +1,19 @@
+src/main/runtime/multica/feedback-link-host.test.ts
+  s_b287b36cdcfda0::t_17dbf8d2e19555 1,26-27,29,42,53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "73edcab2f86f621986b8772695de542d8d5b72e2",
+  "prompts": {},
+  "sessions": {
+    "s_b287b36cdcfda0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf24-76c2-7533-bc3e-6759cc0a7d38",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

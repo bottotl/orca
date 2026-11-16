@@ -1,0 +1,131 @@
+src/main/runtime/rpc/methods/index.ts
+  s_a8334d9bd3ac52::t_263113999eb313 13,148,177
+src/main/runtime/rpc/session-host-identity-method.ts
+  s_a8334d9bd3ac52::t_263113999eb313 6-7
+.github/workflows/adhoc-mac-build.yml
+  s_a8334d9bd3ac52::t_8ff2c9996e615c 276,341,348,411
+.github/workflows/homebrew-bump.yml
+  s_a8334d9bd3ac52::t_56a086aa4dba2e 3,22,78,83,86,89-92,107,109-111,113-114
+.github/workflows/release-mac-build.yml
+  s_a8334d9bd3ac52::t_313e40c6e5c544 120,127,228
+AGENTS.md
+  s_a8334d9bd3ac52::t_dfd0c47e766f15 26,31,45
+config/electron-builder.config.cjs
+  s_a8334d9bd3ac52::t_90257636a744fb 733
+config/scripts/verify-release-required-assets.mjs
+  s_a8334d9bd3ac52::t_ce4646ce4fdf6b 23
+docs/group-chat.md
+  s_a8334d9bd3ac52::t_8be4bb12ee1191 1-65
+src/cli/handlers/session.test.ts
+  s_a8334d9bd3ac52::t_9a58dd1fce8f70 315-326
+src/cli/handlers/session.ts
+  s_a8334d9bd3ac52::t_12b5c4eb0aefbe 1-2,19,78-99
+src/cli/specs/session.ts
+  s_a8334d9bd3ac52::t_89a5056052a5ea 31-41,43
+src/main/runtime/group-chat/group-conversation-caller.test.ts
+  s_a8334d9bd3ac52::t_c535fc46834b8e 1-29
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_a8334d9bd3ac52::t_c7f4779b802a14 1-219
+src/main/runtime/group-chat/group-conversation-history.ts
+  s_a8334d9bd3ac52::t_0d52160ce6158f 1-45
+src/main/runtime/group-chat/group-conversation-reply.test.ts
+  s_a8334d9bd3ac52::t_46fc1f6bb22d13 1-62
+src/main/runtime/group-chat/group-conversation-reply.ts
+  s_a8334d9bd3ac52::t_3f0b1c70e8b220 1-34
+src/main/runtime/group-chat/group-delivery-operation.test.ts
+  s_a8334d9bd3ac52::t_6dee58227ecd97 1-23
+src/main/runtime/group-chat/group-delivery-operation.ts
+  s_a8334d9bd3ac52::t_6227d9f94b22af 1-20
+src/main/runtime/multica/issue-cloud-browser-command.ts
+  s_a8334d9bd3ac52::t_6cbeb1580a26aa 1,42-43
+src/main/runtime/multica/issue-cloud-host-service.ts
+  s_a8334d9bd3ac52::t_426aeb3c7815fe 1,80-84
+src/main/runtime/multica/issue-cloud-request.ts
+  s_a8334d9bd3ac52::t_f1ea6ea7187aab 83-87,104-113
+src/main/runtime/multica/issue-execution-access.ts
+  s_a8334d9bd3ac52::t_0024da0d6f4d64 20-23
+src/main/runtime/rpc/methods/group-chat.ts
+  s_a8334d9bd3ac52::t_343ba3af8fdb99 1-57
+src/main/runtime/rpc/methods/registered-rpc-method.ts
+  s_a8334d9bd3ac52::t_d3d9f05cf81458 1-2,150,181
+src/main/runtime/rpc/methods/xteam.ts
+  s_a8334d9bd3ac52::t_42f464dac717ee 21-34
+src/renderer/src/components/group-chat-demo/GroupChatDemo.tsx
+  s_a8334d9bd3ac52::t_c2f1585b45e9e3 9,287-288
+src/renderer/src/components/group-chat-demo/GroupChatDemoInspector.tsx
+  s_a8334d9bd3ac52::t_cdc3847a3ed29c 8,138
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_a8334d9bd3ac52::t_d0ad8e80910015 1-302
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_a8334d9bd3ac52::t_31cce7889102a4 1-232
+src/renderer/src/components/group-chat/GroupConversationJme.tsx
+  s_a8334d9bd3ac52::t_27ce166d31290f 1-81
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_a8334d9bd3ac52::t_b2e60adbd3bb45 7-12,16,18,25-30,32,38-41,45,50-51,56-57,59,62,66-67,71-72,75-98,104,135-138,157,162,190,210-217,269,305,324-335,356-357
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_a8334d9bd3ac52::t_912625ab4afc7b 1-128
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  s_a8334d9bd3ac52::t_2aff077700b903 1-48
+src/renderer/src/components/group-chat/GroupRoleField.tsx
+  s_a8334d9bd3ac52::t_954e17d8c4168c 1-138
+src/renderer/src/components/group-chat/GroupSpacePicker.tsx
+  s_a8334d9bd3ac52::t_8c03bcc6dfebcb 1-133
+src/renderer/src/components/group-chat/group-chat-display.ts
+  s_a8334d9bd3ac52::t_5aea55b34f621a 1-25
+src/renderer/src/components/group-chat/group-chat-files.ts
+  s_a8334d9bd3ac52::t_022b43d4df5ab7 1,3
+src/renderer/src/components/group-chat/use-group-conversation.ts
+  s_a8334d9bd3ac52::t_ef2b62f477cf2b 1-135
+src/renderer/src/components/group-chat/use-group-execution.ts
+  s_a8334d9bd3ac52::t_b82c0600baa5a5 1-146
+src/renderer/src/components/multica/cloud-issue-jme-panel.tsx
+  s_a8334d9bd3ac52::t_b2ab10bedf710c 3,38,41-42,45,51-52,116-124,158-166,171-179,200-208,325-333
+src/renderer/src/components/team/TeamNavigationItem.tsx
+  s_a8334d9bd3ac52::t_68eec9ee613b08 1-41
+src/renderer/src/components/team/TeamPage.tsx
+  s_a8334d9bd3ac52::t_1bd51fd1f70c50 5,8-14,19-24,36,39-83,85-109
+src/renderer/src/i18n/locales/en.json
+  s_a8334d9bd3ac52::t_9459d9a7096792 28709-28761
+src/renderer/src/i18n/locales/zh.json
+  s_a8334d9bd3ac52::t_dc1c62d3e36f96 23835-23887
+src/renderer/src/runtime/group-conversation-client.ts
+  s_a8334d9bd3ac52::t_557e617b6ddb6c 1-96
+src/renderer/src/runtime/group-conversation-jme-client.ts
+  s_a8334d9bd3ac52::t_a98b5bbbb13893 1-29
+src/renderer/src/web/cloud-workbench-issue-api.ts
+  s_a8334d9bd3ac52::t_e1aca2283bb50c 1,55-56
+src/shared/agent-session-caller-method.ts
+  s_a8334d9bd3ac52::t_25141b7476a316 9
+src/shared/group-chat-jme.ts
+  s_a8334d9bd3ac52::t_6ecd177abf4842 1-32
+src/shared/group-chat/group-conversation-request.ts
+  s_a8334d9bd3ac52::t_10a7d89e693d56 1-133
+src/shared/group-chat/group-conversation.ts
+  s_a8334d9bd3ac52::t_5261b00d122d67 1-224
+src/shared/multica/issue-cloud-browser.ts
+  s_a8334d9bd3ac52::t_38f007632500eb 10,72
+src/shared/multica/issue-cloud-execution-contract.ts
+  s_a8334d9bd3ac52::t_9ba132081e8a3b 20-24,33
+src/shared/protocol-version.ts
+  s_a8334d9bd3ac52::t_c02fbec9be075a 142
+src/shared/rpc-contract/group-chat-params.ts
+  s_a8334d9bd3ac52::t_2a6f051cc73f2d 1-9
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_a8334d9bd3ac52::t_e00579e4f1cd91 53,608,1500-1504
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "848f2cb16ab4adb6a4618f157514a7efde6acb82",
+  "prompts": {},
+  "sessions": {
+    "s_a8334d9bd3ac52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa88-eb1a-78e3-87be-e65cf3c43e95",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+docs/dots-openclaw-memory-implementation.md
+  s_a08a49d5cd10d0::t_9aa1c36dfc23bf 618
+  s_a08a49d5cd10d0::t_a65b1712a3a87c 619-625
+src/main/dots-memory/memory-session-reconcile.ts
+  s_a08a49d5cd10d0::t_58f9c1b78b3944 13,26-28
+src/main/dots-memory/memory-consolidation-maintenance.test.ts
+  s_a08a49d5cd10d0::t_9d9a0467c16b53 1-2,7-8,15-22,57-199,274-276
+  s_a08a49d5cd10d0::t_f21b5fccdf7e0a 11-13,200-214,225,227-241,247-249,256-273
+  s_a08a49d5cd10d0::t_6133578c207884 215-224,226
+  s_a08a49d5cd10d0::t_0a0867e0634d1d 3-6,14,242-246,250-255
+  s_a08a49d5cd10d0::t_f8865dabd9240b 9-10,23-56
+src/main/dots-memory/memory-consolidation-progress.test.ts
+  s_a08a49d5cd10d0::t_273496091aa7fd 10,47
+  s_a08a49d5cd10d0::t_b0df2c35d34cbc 1-6,9,11-46,57-65
+  s_a08a49d5cd10d0::t_ad70a5d7186e1c 7-8,48-56
+src/main/dots-memory/memory-maintenance.ts
+  s_a08a49d5cd10d0::t_2f9da2710533f8 2,30,146,156-159,186-189
+src/main/dots-memory/memory-consolidation-maintenance.ts
+  s_a08a49d5cd10d0::t_6624ac5cbadb2a 66-67
+  s_a08a49d5cd10d0::t_8582fad2b3969d 3,5
+  s_a08a49d5cd10d0::t_f1914b6d6aefc9 1-2,4,6-21,24-65,68-125
+  s_a08a49d5cd10d0::t_8445db27a6ddd3 22-23
+src/main/dots-memory/memory-consolidation-maintenance-runner.test.ts
+  s_a08a49d5cd10d0::t_1800152b76b3c7 67-69
+  s_a08a49d5cd10d0::t_117056d6d6c22a 1-66,70-93
+docs/audits/dots-memory-consolidation-queue-foundation-review-2026-10-21.md
+  s_a08a49d5cd10d0::t_bbae0c5e4fb5b0 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c0c3f7ae94050510642bc86416f0b11cd19ee154",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

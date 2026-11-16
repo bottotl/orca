@@ -1,0 +1,36 @@
+src/renderer/src/components/dots/DotsPage.tsx
+  h_851b282587dcc2 300
+src/renderer/src/components/feature-wall/agent-capability-setup-rows.tsx
+  h_851b282587dcc2 25,41
+src/renderer/src/components/plugins/page/PluginCommandReplacementRow.tsx
+  h_851b282587dcc2 45,52-55
+src/renderer/src/components/plugins/presentation/plugin-consent-copy.ts
+  h_851b282587dcc2 32
+src/renderer/src/components/settings/accounts/codex/accounts-pane-codex-section.tsx
+  h_851b282587dcc2 75
+src/renderer/src/components/settings/mobile/pairing/MobilePairedDevicesSection.tsx
+  h_851b282587dcc2 51,58
+src/renderer/src/components/settings/updates/GeneralUpdateSettingsSection.tsx
+  h_851b282587dcc2 210
+src/renderer/src/components/sidebar/workspace-actions/deletion/delete-worktree-dialog-copy.ts
+  h_851b282587dcc2 101
+src/renderer/src/components/status-bar/remote-host-connection-status.ts
+  h_851b282587dcc2 96,101
+src/renderer/src/components/terminal-pane/errors/terminal-error-display.ts
+  h_851b282587dcc2 134,168,172,179,191
+src/renderer/src/components/terminal-pane/pty-transport/remote-runtime/recovery/TerminalRemoteRuntimeReconnectBanner.test.tsx
+  h_851b282587dcc2 133
+src/renderer/src/components/terminal-pane/pty-transport/remote-runtime/recovery/TerminalRemoteRuntimeReconnectBanner.tsx
+  h_851b282587dcc2 71,75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "09e5d774caf2d9084f8664d9776d8161f31a651d",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

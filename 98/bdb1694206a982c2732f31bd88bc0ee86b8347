@@ -1,0 +1,31 @@
+src/main/xteam/xteam-codesearch-client.test.ts
+  s_5cc4f9aee4bf45::t_3d8bd6f87e1e51 7
+src/main/runtime/rpc/methods/pairing/pairing.test.ts
+  s_5cc4f9aee4bf45::t_3d8bd6f87e1e51 28
+src/main/runtime/rpc/mobile-context-proxy-socket.test.ts
+  s_5cc4f9aee4bf45::t_3d8bd6f87e1e51 10-11
+src/main/runtime/multica/host-role-cloud-sync.test.ts
+  s_5cc4f9aee4bf45::t_3d8bd6f87e1e51 36
+src/main/jd-sso/jdme-erp-silent-o2-refresh.test.ts
+  s_5cc4f9aee4bf45::t_3d8bd6f87e1e51 27,46
+src/main/runtime/session-wait/session-wait-observation.test.ts
+  s_5cc4f9aee4bf45::t_3d8bd6f87e1e51 10-12
+src/main/runtime/multica/role-session-window-stats.test.ts
+  s_5cc4f9aee4bf45::t_3d8bd6f87e1e51 24,28-29,51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "98bdb1694206a982c2732f31bd88bc0ee86b8347",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

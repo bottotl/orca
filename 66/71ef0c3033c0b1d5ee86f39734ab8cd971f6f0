@@ -1,0 +1,45 @@
+src/preload/api/shell-api.ts
+  s_2d16e72fedb02c::t_8d9103b47669c4 21
+src/preload/api/shell-bridge.ts
+  s_2d16e72fedb02c::t_a9df870613739f 28
+src/renderer/src/web/preload-api/web-shell-api.ts
+  s_2d16e72fedb02c::t_d2cc7575c22ea4 33
+src/renderer/src/i18n/locales/en.json
+  s_2d16e72fedb02c::t_ce04265f567d13 6560,7585-7589
+src/renderer/src/components/sidebar/sidebar-feedback/SidebarFeedbackDialog.tsx
+  s_2d16e72fedb02c::t_09c9ce51c08fa1 274,277,279-284
+  s_2d16e72fedb02c::t_f4ab23b321d0b7 2,24-25
+src/shared/jdme-feedback-group.ts
+  s_2d16e72fedb02c::t_e5126e36436ca3 1-28
+src/shared/jdme-feedback-group.test.ts
+  s_2d16e72fedb02c::t_6f32bea0b62f64 1-16
+src/renderer/src/components/sidebar/SidebarSettingsHelpMenu.tsx
+  s_2d16e72fedb02c::t_880bfcec1f8fea 13-14,39-40
+  s_2d16e72fedb02c::t_80eee0ecd46826 238-245
+src/renderer/src/components/sidebar/sidebar-feedback/SidebarFeedbackDialog.test.tsx
+  s_2d16e72fedb02c::t_788598c1881c47 102-111
+  s_2d16e72fedb02c::t_7a5322b31a3be0 85-86
+src/main/ipc/shell.ts
+  s_2d16e72fedb02c::t_d61469bb345703 39
+  s_2d16e72fedb02c::t_54c97226207371 175,180,183-185,188-193
+src/renderer/src/i18n/locales/zh.json
+  s_2d16e72fedb02c::t_ce04265f567d13 5629,6652-6655
+src/renderer/src/lib/jdme-feedback-group-open.ts
+  s_2d16e72fedb02c::t_6934ac3682f49d 1-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6671ef0c3033c0b1d5ee86f39734ab8cd971f6f0",
+  "prompts": {},
+  "sessions": {
+    "s_2d16e72fedb02c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ae3051d6-6f27-4bb7-b615-f9d0634b1173",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

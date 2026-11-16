@@ -1,0 +1,19 @@
+mobile/app.json
+  s_a7b40a5f67d80d::t_87f1455af139e3 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "82221c8c0ae41c3baae11d600e874926ea5f4d8a",
+  "prompts": {},
+  "sessions": {
+    "s_a7b40a5f67d80d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "08e4d336-c4ea-4a13-a65e-e7640024ed96",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+src/renderer/src/components/settings/JdFoundationTools.tsx
+  s_0dbbb747af1761::t_ed712e1073b0f9 1,7-8,10-11,14
+src/renderer/src/components/settings/OxygenCliInstallGuide.tsx
+  s_0dbbb747af1761::t_ed712e1073b0f9 1,13,18,20
+  s_0dbbb747af1761::t_326c5b0aa6a6c5 19,21-27
+src/renderer/src/components/settings/IntegrationsPane.tsx
+  s_0dbbb747af1761::t_247b54ca65304a 20
+  s_0dbbb747af1761::t_2ee4d0043e4058 2-5,7,10-14,16-19,21-30
+src/renderer/src/components/settings/jd-email-connection-card.tsx
+  s_0dbbb747af1761::t_72d60870041d1d 12,14,29,31,33
+  s_0dbbb747af1761::t_b1ded15a96b56d 30,32,35-42
+src/renderer/src/components/settings/JdBusinessSkillSetup.tsx
+  s_0dbbb747af1761::t_d168c767f844e5 4,23
+  s_0dbbb747af1761::t_66fceb55e9f4d7 24,28-29
+src/renderer/src/components/settings/XingyunCliSetup.tsx
+  s_0dbbb747af1761::t_72d60870041d1d 1,46
+src/renderer/src/components/settings/JdSetupChecklist.tsx
+  s_0dbbb747af1761::t_6e428a7fa17215 26-28,31-32,42,45,48,51-58,213-215,217-219,251,259
+  s_0dbbb747af1761::t_c2c62204ea46f8 29-30,43-44,46-47,129,133,209-211,216,243
+src/renderer/src/components/settings/JdSetupChecklist.test.tsx
+  s_0dbbb747af1761::t_2672411c77a577 35-44,244
+src/renderer/src/components/settings/JdToolInstallGuides.tsx
+  s_0dbbb747af1761::t_75907053fb01ae 3-5,19-20,24-25,37
+src/renderer/src/components/settings/KnowledgeSettingsSection.tsx
+  s_0dbbb747af1761::t_b697c714f1e824 7,280
+src/renderer/src/components/settings/OxygenCliInstallGuide.test.tsx
+  s_0dbbb747af1761::t_6620427436c246 34
+src/renderer/src/components/settings/coding-integration-card.tsx
+  s_0dbbb747af1761::t_0bd2834de0c8e9 3,13-17,19,52-60
+src/renderer/src/components/settings/jd-email-connection-card.test.tsx
+  s_0dbbb747af1761::t_ed6fbd58ecec0b 16
+src/renderer/src/components/settings/jme-integration-card.tsx
+  s_0dbbb747af1761::t_33674c816d69d9 277,279
+src/renderer/src/components/settings/settings-host-scope.ts
+  s_0dbbb747af1761::t_ba7ccae976a9bc 2-3,40-50
+src/renderer/src/components/settings/settings-setup-workflow-section-renderers.tsx
+  s_0dbbb747af1761::t_a327ee7fd7740b 99-101
+src/renderer/src/hooks/useInstalledAgentSkills.ts
+  s_0dbbb747af1761::t_f0eea5403a12b2 9,43-44,129-134,138-139,141,177,189,193,227,237,271
+src/renderer/src/hooks/useXingyunStatus.ts
+  s_0dbbb747af1761::t_a705f47172c07e 16,24-31
+src/renderer/src/components/settings/JdBusinessSkillSetup.test.tsx
+  s_c03b3116b2933c::t_3aa1f368f9a2fe 73-74,96-111,116,119-122,124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "098fd77cad3bc947e71113ff7b9b2fdd50e79bfc",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_c03b3116b2933c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17723-a3bb-79a3-ab0c-2e03b19ffe2c",
+        "model": "unknown"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

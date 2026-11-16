@@ -1,0 +1,22 @@
+src/renderer/src/components/multica/roles/role-manager.test.tsx
+  s_8d72c15822336d::t_57582d5f301e17 3-5,150-157
+  s_8d72c15822336d::t_e3643fb165dffb 168-175,203,249,251,295,313,337,386-390,394,427,429,470,500
+src/main/claude/structured/claude-structured-init-proof.ts
+  s_8d72c15822336d::t_274c90b58b1de4 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "26592cf7547111981c1f08b9199d465e7acf13d3",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+AGENTS.md
+  s_2e0c2fdf6a31fd::t_86a59408ec933e 15
+src/main/launch/background-launch-env.ts
+  s_2e0c2fdf6a31fd::t_612924dbe9a04d 1-31
+src/main/runtime/mobile-cloud-relay/account-relay-peer-policy.ts
+  s_2e0c2fdf6a31fd::t_5ded3b2c8d2416 2
+src/main/window/foreground-activation-policy.ts
+  s_2e0c2fdf6a31fd::t_a6e5eb98e4f90c 2-8
+docs/agents-md-refs/orcad-local-host.md
+  s_2e0c2fdf6a31fd::t_49eb276e7f15db 1-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b4c134ce7157e823b720ce0b32a402407999bb21",
+  "prompts": {},
+  "sessions": {
+    "s_2e0c2fdf6a31fd": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "b55231ac-5d5a-40f4-bec9-cddec599628d",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

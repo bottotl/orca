@@ -1,0 +1,19 @@
+config/main-sync-fs-baseline.txt
+  s_5cc4f9aee4bf45::t_d8e31d49840cc4 56,303,617
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c2a3695adfb4437a771c85d7700beac789e1e1f7",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

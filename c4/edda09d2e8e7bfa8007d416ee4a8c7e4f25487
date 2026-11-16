@@ -1,0 +1,23 @@
+src/main/runtime/multica/issue-agent-instructions.ts
+  s_f7dfaf67d33fe1::t_896a5de4cb3f05 1-4,15
+src/main/runtime/multica/issue-reply-instructions.ts
+  s_f7dfaf67d33fe1::t_2500d2262efbb7 17
+src/main/runtime/multica/issue-comment-reply-instructions.ts
+  s_f7dfaf67d33fe1::t_2500d2262efbb7 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c4edda09d2e8e7bfa8007d416ee4a8c7e4f25487",
+  "prompts": {},
+  "sessions": {
+    "s_f7dfaf67d33fe1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a0ca-d9bb-7e70-9c36-34641e50d222",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

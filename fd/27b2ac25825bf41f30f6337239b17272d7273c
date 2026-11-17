@@ -1,0 +1,121 @@
+mobile/src/session/native-chat/transcript/sending/use-mobile-native-chat-message-send.ts
+  s_116c2ae0fa11ba::t_e1320aa382b774 1,36,45,263-269
+  s_116c2ae0fa11ba::t_5403c72babe0e3 256-258
+mobile/src/session/MobileQueuedMessageCardRow.tsx
+  s_116c2ae0fa11ba::t_c9ceb9d34ad55c 1
+mobile/src/tasks/screen-state/use-mobile-tasks-route-and-item-state.tsx
+  s_116c2ae0fa11ba::t_fa7580282f4672 1,202,369-370
+src/shared/agent-session/view/structured-agent-session-composer.ts
+  s_116c2ae0fa11ba::t_5403c72babe0e3 16-21
+  s_116c2ae0fa11ba::t_e842eb9e16f234 53,241-243
+  s_116c2ae0fa11ba::t_e1320aa382b774 240
+mobile/src/platform/image-actions/native-image-actions.ts
+  s_116c2ae0fa11ba::t_89713c106dc6a8 93
+mobile/src/app-update/github-release-update-source.ts
+  s_116c2ae0fa11ba::t_c48de937e771ca 7-11,21,24-32,39,41-45,49-50,52-54,56-90,94-100,102-103,108-114
+  s_116c2ae0fa11ba::t_e1320aa382b774 101
+  s_116c2ae0fa11ba::t_8eb529f53ac3be 115
+mobile/src/transport/client-context.web.ts
+  s_116c2ae0fa11ba::t_3189a5515471c2 1
+mobile/src/session/native-chat/agent-session/mobile-structured-agent-session-contract.ts
+  s_116c2ae0fa11ba::t_e842eb9e16f234 1-2,47,84
+mobile/src/session/native-chat/input/session-options/MobileNativeChatSessionOptionRows.tsx
+  s_116c2ae0fa11ba::t_e1320aa382b774 158,221-223
+src/main/runtime/rpc/methods/mobile-folder-workspace-preparation.test.ts
+  s_116c2ae0fa11ba::t_fa7580282f4672 51-60,62,83-102
+  s_116c2ae0fa11ba::t_fa45e6f8ad0212 103
+src/shared/rpc-contract/workspaces/folder-workspace-params.ts
+  s_116c2ae0fa11ba::t_fa7580282f4672 70
+mobile/src/mobile-web-shell/bridge-host-native-verbs.test.ts
+  s_116c2ae0fa11ba::t_d5d95983a1184a 3-4
+mobile/src/navigation/host-stack-navigation.test.ts
+  s_116c2ae0fa11ba::t_d5d95983a1184a 50-53
+src/shared/agent-session/view/structured-agent-session-command-outcome.ts
+  s_116c2ae0fa11ba::t_5403c72babe0e3 1-23
+mobile/src/session/mobile-file-docs-clearing.ts
+  s_116c2ae0fa11ba::t_3189a5515471c2 2-3
+mobile/src/mobile-web-shell/bridge/native-capabilities/bridge-native-verbs.ts
+  s_116c2ae0fa11ba::t_59feb2c93b2e89 67-68,120-122,176-179
+mobile/src/app-update/app-update-runtime.ts
+  s_116c2ae0fa11ba::t_c48de937e771ca 1,40
+mobile/src/session/native-chat/use-mobile-native-chat-controller.ts
+  s_116c2ae0fa11ba::t_e842eb9e16f234 296
+mobile/src/tasks/screen-state/task-queries.ts
+  s_116c2ae0fa11ba::t_fa7580282f4672 206-207
+mobile/src/files/attachments/mobile-image-source-picker.ts
+  s_116c2ae0fa11ba::t_89713c106dc6a8 34,73
+mobile/src/new-workspace/creation/worktree-create-retry.ts
+  s_116c2ae0fa11ba::t_59feb2c93b2e89 38-45,56-57,74,79,103,114-122,138-139,141,151-153
+mobile/src/mobile-web-shell/host-bridge/bridge-host.ts
+  s_116c2ae0fa11ba::t_3189a5515471c2 1,73,225,335-340,347
+  s_116c2ae0fa11ba::t_5403c72babe0e3 288,290,331-332
+mobile/src/platform/media-picking/native-media.ts
+  s_116c2ae0fa11ba::t_89713c106dc6a8 24,209
+mobile/src/tasks/task-list/task-list-read.ts
+  s_116c2ae0fa11ba::t_fa7580282f4672 102
+mobile/src/platform/pdf-viewing/native-pdf-view.ts
+  s_116c2ae0fa11ba::t_89713c106dc6a8 27
+mobile/src/new-workspace/creation/workspace-create-params.ts
+  s_116c2ae0fa11ba::t_59feb2c93b2e89 68-69
+mobile/src/worktree/agent-lineage/mobile-agent-child-row-text.ts
+  s_116c2ae0fa11ba::t_e1320aa382b774 63
+mobile/src/roles/MobileRoleBuilderChat.tsx
+  s_116c2ae0fa11ba::t_e842eb9e16f234 98
+  s_116c2ae0fa11ba::t_8ce0fd49145a32 1-2,114,118-121
+mobile/src/session/native-chat/input/session-options/MobileNativeChatSessionOptionPickers.tsx
+  s_116c2ae0fa11ba::t_e1320aa382b774 219
+mobile/src/session/mobile-diff-review-loaders.ts
+  s_116c2ae0fa11ba::t_c9ceb9d34ad55c 1
+mobile/src/session/native-chat/composer/delivery/use-mobile-structured-send-with-outcome.ts
+  s_116c2ae0fa11ba::t_c48de937e771ca 155-158
+mobile/src/platform/media-picking/native-media.test.ts
+  s_116c2ae0fa11ba::t_89713c106dc6a8 28
+mobile/src/session/mobile-session-route.ts
+  s_116c2ae0fa11ba::t_3189a5515471c2 2-6,18,29-30,38
+mobile/src/session/native-chat/mobile-native-chat-controller-contract.ts
+  s_116c2ae0fa11ba::t_e842eb9e16f234 1,144
+mobile/src/mobile-web-shell/bridge-host-context-proxy.test.ts
+  s_116c2ae0fa11ba::t_d5d95983a1184a 2-3
+mobile/src/platform/use-native-device-verbs.test.tsx
+  s_116c2ae0fa11ba::t_89713c106dc6a8 65,70-71
+mobile/src/automations/automation-run-presentation.ts
+  s_116c2ae0fa11ba::t_31a91bbf7ab8cf 88-89
+mobile/src/host-screen/use-host-screen-controller.ts
+  s_116c2ae0fa11ba::t_93602c0561276a 68-69,92
+mobile/src/mobile-web-shell/duplicate-handed-off-navigate.ts
+  s_116c2ae0fa11ba::t_67f9009f0f4879 1,6,46,60
+mobile/src/navigation/host-stack-navigation.ts
+  s_116c2ae0fa11ba::t_07628267dbd89e 1,16,42,154,176-177,193-194,259
+mobile/src/navigation/route-identity-params.ts
+  s_116c2ae0fa11ba::t_9a9f05ec1e4094 10,15,21-24
+mobile/src/new-workspace/source-selection/presentation/SmartWorkspaceSourceRow.tsx
+  s_116c2ae0fa11ba::t_fed694a913aeb7 74
+mobile/src/session/native-chat/MobileNativeChatView.tsx
+  s_116c2ae0fa11ba::t_8d6fee8d2b4c86 148,154
+mobile/src/session/native-chat/composer/MobileNativeChatComposer.tsx
+  s_116c2ae0fa11ba::t_704edb8bbd158a 257-261
+mobile/src/session/native-chat/composer/attachments/use-mobile-native-chat-image-attachments.ts
+  s_116c2ae0fa11ba::t_a08628b4091fa9 164,252
+mobile/src/session/native-chat/status/use-mobile-native-chat-usage-limit.ts
+  s_116c2ae0fa11ba::t_91d40fefef0d9f 164
+mobile/src/source-control/workflows/mobile-commit-dropdown-copy.ts
+  s_116c2ae0fa11ba::t_28ac4c19628658 72
+mobile/src/source-control/workflows/mobile-remote-dropdown-copy.ts
+  s_116c2ae0fa11ba::t_f82c0738117966 163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fd27b2ac25825bf41f30f6337239b17272d7273c",
+  "prompts": {},
+  "sessions": {
+    "s_116c2ae0fa11ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ea14-c6a2-7370-8ed5-1d00623b3536",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

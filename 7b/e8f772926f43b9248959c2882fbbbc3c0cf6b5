@@ -1,0 +1,26 @@
+src/cli/runtime/launch.test.ts
+  s_5882c39453ffc3::t_184717f12b0c7b 706
+  s_5882c39453ffc3::t_a791bfbfd5d096 746,808-813
+  s_5882c39453ffc3::t_c1eea8a9ea81a2 1-2,23-27,128,134,158-160,171-172,177-180,190-191,196-199,209-210,242,543,546,548,553-554,558,565,588-593,727,747-749,796,802-807
+src/main/claude/structured/launch/claude-structured-real-cli-options.test.ts
+  s_5882c39453ffc3::t_822c1adfa3b7e7 185-186
+  s_5882c39453ffc3::t_472559475b4e80 139-147,225-233
+  s_5882c39453ffc3::t_f402fb2d6ae42f 26-29,45,48,71-78,131-134,151,207-208,219-220,238,259-261
+  s_5882c39453ffc3::t_93432f401f0a4a 191-194,221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7be8f772926f43b9248959c2882fbbbc3c0cf6b5",
+  "prompts": {},
+  "sessions": {
+    "s_5882c39453ffc3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e83e-a77f-79e1-a569-c43a8b61f412",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+src/renderer/src/runtime/shared-team-client.ts
+  s_efd977ee097d73::t_603ac68e3269a5 15-17,53-58,75-93
+  s_efd977ee097d73::t_03e89234fd28bc 94
+src/main/runtime/multica/issue-cloud-browser-command.ts
+  s_efd977ee097d73::t_eca0498b3f2fe8 31-32,54,62-66
+  s_efd977ee097d73::t_7e1e3d1c225ca6 30,49-53,55-61
+src/shared/multica/shared-team-commands.ts
+  s_efd977ee097d73::t_6347bd23c42913 34-41,44,54-68
+  s_efd977ee097d73::t_eca0498b3f2fe8 42-43
+src/renderer/src/components/expert-teams/SharedTeamsPanel.tsx
+  s_efd977ee097d73::t_c9b3ddb8a0a2d0 2,19,21-22,34,48,96-97,152-180,232-266
+src/renderer/src/web/cloud-workbench-team-command.ts
+  s_efd977ee097d73::t_265b4e375b4dcd 9-11,41-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e52093fda0c7e8e8434a1102ce3f5ae085af6929",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

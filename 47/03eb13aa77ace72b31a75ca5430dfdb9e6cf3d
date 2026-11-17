@@ -1,0 +1,46 @@
+skill-guides/baymax-cli/references/integrations.md
+  s_5704ca20701600::t_ea341c63c0d13e 246-269
+src/cli/bundled-skill-guides.ts
+  s_5704ca20701600::t_ea341c63c0d13e 1551-1574,2955-2973,2990-2991
+src/shared/bundled-skill-install-projections.ts
+  s_5704ca20701600::t_ea341c63c0d13e 31
+src/shared/xingyun/xingyun-cli-process.test.ts
+  s_5704ca20701600::t_ea341c63c0d13e 83-95
+skill-guides/jd-business-tools.md
+  s_5704ca20701600::t_ea341c63c0d13e 18-36,53-54
+src/cli/handlers/core.ts
+  s_5704ca20701600::t_ea341c63c0d13e 2,12,16,40-44,47-51,91-94,103-104
+src/cli/handlers/core-xingyun.test.ts
+  s_5704ca20701600::t_ea341c63c0d13e 1-47
+src/cli/specs/core.ts
+  s_5704ca20701600::t_ea341c63c0d13e 50,54-59
+src/shared/xingyun/xingyun-cli-process.ts
+  s_5704ca20701600::t_ea341c63c0d13e 62,65,76-78,81-83,124-132
+  s_5704ca20701600::t_84644b5d0724e8 133
+src/cli/root-help-text-primary.ts
+  s_5704ca20701600::t_ea341c63c0d13e 17-19
+skills/jd-business-tools/SKILL.md
+  s_5704ca20701600::t_ea341c63c0d13e 18-36,53-54
+resources/skills/current-manifest.json
+  s_5704ca20701600::t_728bbe8ea625f2 103,107,110-112
+resources/skills/released-digests.json
+  s_5704ca20701600::t_45b23c2ea7f66f 69-70
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_5704ca20701600::t_9d58a67cc7e054 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4703eb13aa77ace72b31a75ca5430dfdb9e6cf3d",
+  "prompts": {},
+  "sessions": {
+    "s_5704ca20701600": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf22-5e9b-7920-8242-72d11349ad87",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

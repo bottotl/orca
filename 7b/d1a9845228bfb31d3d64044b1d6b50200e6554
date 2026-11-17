@@ -1,0 +1,27 @@
+src/main/runtime/rpc/server/runtime-rpc-websocket-dispatch.ts
+  s_8d72c15822336d::t_b3d9f9d1185702 29-32
+src/main/runtime/rpc/server/runtime-rpc-network-exposure.ts
+  s_8d72c15822336d::t_b3d9f9d1185702 6
+src/main/plugins/plugin-cli-install.ts
+  s_8d72c15822336d::t_c9c1b6b194812c 122,132-133,137
+src/main/runtime/rpc/server/runtime-rpc-lifecycle.ts
+  s_8d72c15822336d::t_b3d9f9d1185702 51
+config/main-sync-fs-baseline.txt
+  s_8d72c15822336d::t_a55dea493fcd38 56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7bd1a9845228bfb31d3d64044b1d6b50200e6554",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

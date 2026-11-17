@@ -1,0 +1,28 @@
+src/renderer/src/components/group-chat/GroupConversationRoleSlotCard.tsx
+  s_fd528823e8d35d::t_d53c9cfffe66b7 5,50-59,61
+  s_fd528823e8d35d::t_cb492baa5e5679 60
+src/renderer/src/components/group-chat/GroupRoleField.tsx
+  s_fd528823e8d35d::t_2088bea6b757e8 6,10,19-20,28-48,52-53,55,58-59,62,68-69,122,126-144,146,149-156,159-162,165-166,216-265,271-312
+  s_fd528823e8d35d::t_1b8110152e3852 123-125
+  s_fd528823e8d35d::t_cb492baa5e5679 266-270
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_fd528823e8d35d::t_4d6c92e5af9639 12
+  s_fd528823e8d35d::t_ccabee149f0732 288
+  s_fd528823e8d35d::t_6b25008808400f 56,87,94,128-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7f116a311928269544f7dfe8627887eb0ee58faa",
+  "prompts": {},
+  "sessions": {
+    "s_fd528823e8d35d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

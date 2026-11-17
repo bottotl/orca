@@ -1,0 +1,97 @@
+src/shared/external-caller/external-caller-contract.ts
+  s_c1ef37203ed721::t_e64beeec010821 1-35,38-59
+  s_c1ef37203ed721::t_1d1d4cbcd1d25d 36-37
+src/main/runtime/rpc/methods/orchestration/messaging/orchestration-send-method-handler.ts
+  s_c1ef37203ed721::t_fb3ca1c5464c81 44
+  s_c1ef37203ed721::t_18c341934425fd 87-92,110
+src/main/runtime/rpc/methods/orchestration/messaging/external-caller-send-admission.ts
+  s_c1ef37203ed721::t_2952ba102e47fd 1-17
+docs/design/external-caller-cli.md
+  s_c1ef37203ed721::t_76e2544e3bf462 3,49,59,207,211,216,225-226,284-293,297,299,304,311,320,325,344,353,370,376-381,405,407,409,413,425,428,430-432
+skill-guides/baymax-cli.md
+  s_c1ef37203ed721::t_7be71f3083e505 349,356,359-368
+src/cli/bundled-skill-guides.ts
+  s_c1ef37203ed721::t_06d10d4d20455e 366,373,376-385,6356-6360,6362-6377,6379-6382
+src/cli/handlers/caller.ts
+  s_c1ef37203ed721::t_c49f113cc7354a 1-83
+src/cli/handlers/orchestration/external-caller-identity.test.ts
+  s_c1ef37203ed721::t_f8cfb54546e3d4 1-134
+src/cli/root-help-text-primary.ts
+  s_889dca9476c4af::t_5f136fccb851e3 52-56
+src/cli/specs/orchestration.ts
+  s_889dca9476c4af::t_f3c58d0caff182 52,58-59,77
+src/main/runtime/external-caller/external-caller-auth.test.ts
+  s_c1ef37203ed721::t_c01a650a17a055 1-102
+src/main/runtime/external-caller/external-caller-auth.ts
+  s_c1ef37203ed721::t_a8cb9aaec9fdec 1-73
+src/main/runtime/external-caller/external-caller-record.ts
+  s_c1ef37203ed721::t_6330f76f04181a 1-36
+src/main/runtime/external-caller/external-caller-store.ts
+  s_c1ef37203ed721::t_12858c1e773478 1-180
+src/main/runtime/external-caller/external-caller-token.ts
+  s_52f9826214f570::t_4891916561dd0c 1-26
+src/main/startup/cli-command-names.ts
+  s_889dca9476c4af::t_5b53b8613d6007 16
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_c1ef37203ed721::t_d93adf1e0675e4 57-61,1393-1395
+skill-guides/orchestration.md
+  s_c1ef37203ed721::t_48a0a4b60b6b86 112-116,118-138
+src/cli/handler-group-manifest.ts
+  s_c1ef37203ed721::t_d3e9959a30733c 56-61
+src/cli/handlers/orchestration/external-caller-identity.ts
+  s_c1ef37203ed721::t_7e7d272e1d16e4 1-71
+src/cli/handlers/orchestration/message-send-handler.ts
+  s_c1ef37203ed721::t_65e6379d59469f 19,87,90,99-102,113,116
+src/cli/handlers/orchestration/terminal-identity.ts
+  s_c1ef37203ed721::t_e85534a5c3db69 229-231
+src/cli/specs/caller.ts
+  s_c1ef37203ed721::t_341068c2011874 1-36
+src/cli/specs/index.ts
+  s_c1ef37203ed721::t_5a64d5bc2f033e 56,122-123
+src/main/runtime/rpc/errors.ts
+  s_c1ef37203ed721::t_bc9683e565f0a3 20,189-190
+src/main/runtime/rpc/methods/external-caller/external-caller-methods.ts
+  s_c1ef37203ed721::t_1e8d1d641edc47 1-64
+src/main/runtime/rpc/methods/orchestration/messaging/send-params.ts
+  s_c1ef37203ed721::t_8595d87b67bfd1 35-36
+src/main/runtime/rpc/methods/rpc-method-registry.ts
+  s_c1ef37203ed721::t_5208921746a6d6 13-14,96-97
+src/shared/external-caller/external-caller-address.ts
+  s_c1ef37203ed721::t_df21ccf9d4526d 1-19
+src/shared/external-caller/external-caller-codes.ts
+  s_c1ef37203ed721::t_95c20bb114e222 1-10
+src/shared/external-caller/external-caller-grants.ts
+  s_c1ef37203ed721::t_405d3e0f7af6eb 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ab704185f4444850ce95dce71726e75d48b83c8e",
+  "prompts": {},
+  "sessions": {
+    "s_52f9826214f570": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "97d255ac-518d-4542-9fde-cffd92a2208b",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_889dca9476c4af": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "542851c6-8f08-4f14-a678-5f262bdabde8",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_c1ef37203ed721": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "a3927dde-bfd5-4096-936d-b4b16de8672b",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

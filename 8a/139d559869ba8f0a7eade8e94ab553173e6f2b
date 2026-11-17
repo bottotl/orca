@@ -1,0 +1,41 @@
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-queued-send-answer.ts
+  s_5704ca20701600::t_262c04e9aa8663 12-28
+src/main/native-chat/agent-session-wire/host/structured-agent-session-host.ts
+  s_9909412bf3f943::t_64b17df768c0e4 1,289-293
+src/main/runtime/group-chat/group-conversation-delivery.test.ts
+  s_5704ca20701600::t_464ef676f5cf18 11-12
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_5704ca20701600::t_e30f34387a9ab9 3,165-166,168,199,209
+src/main/runtime/group-chat/group-conversation-reply.test.ts
+  s_5704ca20701600::t_ad98bd70d68f8f 403-404
+src/main/runtime/group-chat/group-conversation-squad-drain.ts
+  s_5704ca20701600::t_3f5073bb5613b3 21,209-210,212,236,259
+src/main/runtime/group-chat/group-conversation-squad-supplement.ts
+  s_5704ca20701600::t_c33f6b1da6dbf6 8,81-85,100-101
+src/main/runtime/group-chat/group-delivery-state.ts
+  s_5704ca20701600::t_e278dc2af1f456 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8a139d559869ba8f0a7eade8e94ab553173e6f2b",
+  "prompts": {},
+  "sessions": {
+    "s_5704ca20701600": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf22-5e9b-7920-8242-72d11349ad87",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_9909412bf3f943": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-f026-7c71-b8d6-76925d13ae12",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

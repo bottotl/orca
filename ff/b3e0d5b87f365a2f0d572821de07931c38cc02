@@ -1,0 +1,35 @@
+src/main/shared-context/input-boundaries.test.ts
+  s_b287b36cdcfda0::t_6be9f8506eba22 199-203,209-215
+src/main/codex/structured/session-lifecycle/codex-structured-session-adapter.test.ts
+  s_b287b36cdcfda0::t_4a9363a2795321 113-114,136,139-140
+src/main/runtime/multica/issue-remote-launch-recovery.test.ts
+  s_b287b36cdcfda0::t_54366f0eb1bbb8 88,105,109-110
+src/main/skills/cloud/skill-cloud-package-service.test.ts
+  s_b287b36cdcfda0::t_b8e9fe4e92e6ef 6,27,45-46
+src/main/acp/turns/acp-structured-compaction.test.ts
+  s_96c50e0a12d35e::t_80fd1f8ee1147c 107-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ffb3e0d5b87f365a2f0d572821de07931c38cc02",
+  "prompts": {},
+  "sessions": {
+    "s_96c50e0a12d35e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf8a-a1ce-7732-8e72-7136eabf1be9",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b287b36cdcfda0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf24-76c2-7533-bc3e-6759cc0a7d38",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

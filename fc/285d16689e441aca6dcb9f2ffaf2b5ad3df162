@@ -1,0 +1,78 @@
+package.json
+  h_851b282587dcc2 3
+src/main/plugins/plugin-executable-request.test.ts
+  h_851b282587dcc2 1-87
+src/main/plugins/plugin-executable-request.ts
+  h_851b282587dcc2 1-56
+src/main/plugins/plugin-execution-service-bindings.test.ts
+  h_851b282587dcc2 1-97
+src/main/plugins/plugin-execution-service-bindings.ts
+  h_851b282587dcc2 1-72
+src/main/plugins/plugin-host-method-bindings.ts
+  h_851b282587dcc2 1-6,26-35,88-114
+src/main/plugins/plugin-host-service-bindings.ts
+  h_851b282587dcc2 1,11-14,45-50
+src/main/plugins/plugin-jd-workbench-live.test.ts
+  h_851b282587dcc2 1-119
+src/main/plugins/plugin-list-projection.ts
+  h_851b282587dcc2 33,184-187,192
+src/main/plugins/plugin-service.ts
+  h_851b282587dcc2 22-23,253,255-256,258-267
+src/main/plugins/plugin-workspace-execution-context.test.ts
+  h_851b282587dcc2 1-44
+src/main/plugins/plugin-workspace-execution-context.ts
+  h_851b282587dcc2 1-48
+src/main/runtime/orca-runtime-get-terminal-interactive-wait.ts
+  h_851b282587dcc2 2,137-152
+src/preload/api/plugin-host-api.ts
+  h_851b282587dcc2 17
+src/renderer/src/components/editor/EditorContent.tsx
+  h_851b282587dcc2 1,130-135
+src/renderer/src/components/right-sidebar/PluginPanel.tsx
+  h_851b282587dcc2 1-2,25,51,94-131,140
+src/renderer/src/components/right-sidebar/use-right-sidebar-activity-items.ts
+  h_851b282587dcc2 60
+src/renderer/src/components/settings/JdIosWorkbenchExtensionCard.tsx
+  h_851b282587dcc2 59
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 20126
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 19890
+src/renderer/src/lib/workspace-session-unified-tabs.ts
+  h_851b282587dcc2 81-83
+src/renderer/src/store/open-plugin-editor-panel.test.ts
+  h_851b282587dcc2 1-43
+src/renderer/src/store/open-plugin-editor-panel.ts
+  h_851b282587dcc2 1-36
+src/renderer/src/store/slices/editor/actions/close-file-action.ts
+  h_851b282587dcc2 245-246
+src/renderer/src/store/slices/editor/tabs/editor-tab-content-type.ts
+  h_851b282587dcc2 23-25
+src/renderer/src/store/slices/editor/types/open-file.ts
+  h_851b282587dcc2 93,102-109
+src/shared/plugins/plugin-capabilities.ts
+  h_851b282587dcc2 22-24,45-47
+src/shared/plugins/plugin-consent-fingerprint.test.ts
+  h_851b282587dcc2 174-183
+src/shared/plugins/plugin-consent-fingerprint.ts
+  h_851b282587dcc2 5,38
+src/shared/plugins/plugin-execution-contract.test.ts
+  h_851b282587dcc2 1-57
+src/shared/plugins/plugin-execution-contract.ts
+  h_851b282587dcc2 1-39
+src/shared/plugins/plugin-host-api.ts
+  h_851b282587dcc2 2-6,128-170
+src/shared/plugins/plugin-manifest.ts
+  h_851b282587dcc2 2,52-53,134-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fc285d16689e441aca6dcb9f2ffaf2b5ad3df162",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

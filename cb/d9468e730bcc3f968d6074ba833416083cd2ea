@@ -1,0 +1,892 @@
+src/renderer/src/components/jme/JmeRobotAgentLauncher.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-142
+src/renderer/src/components/sidebar/JdSsoIdentityRow.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-161
+src/main/runtime/multica/chat-task-runtime-http.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-141
+src/renderer/src/components/multica/issue-jme-create-group.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-207
+src/renderer/src/components/sidebar/WorktreeList.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 39-41,102-115
+  s_f02a9dc6c734b7::t_71858ec2d6a5ea 38
+src/renderer/src/store/slices/repos-project-groups.test.ts
+  s_f02a9dc6c734b7::t_511c39141131c4 879
+src/main/ipc/browser.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,45
+src/main/native-chat/agent-session-wire/structured-agent-session-host-deletion.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-73
+mobile/src/tasks/mobile-issue-jme-rpc.test-fixture.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-51
+src/renderer/src/i18n/locales/ko.json
+  s_f02a9dc6c734b7::t_b5e601e3509327 14338
+src/shared/multica/issue-jme.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-96
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 132,224
+src/main/ipc/register-core-handlers/register-core-handlers.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 631-633
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-idempotency-keys.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-33
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-entry-lifecycle.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-67
+src/renderer/src/components/native-chat/native-chat-structured-composer-dispatch.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 23-25
+skills/jme-robot-management/SKILL.md
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-46
+src/main/runtime/multica/chat-session-request.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-120
+src/renderer/src/components/settings/MagpieGatewaySettings.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 23,27-28,32,132-154
+src/shared/ui-chrome-types.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 133
+src/renderer/src/components/right-sidebar/AiVaultSessionRow.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 214,217,220,222,225,227
+.gitignore
+  s_f02a9dc6c734b7::t_b5e601e3509327 48
+config/electron-builder.config.cjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 74-75,273-274,444-449
+mobile/src/session/mobile-cloud-session-storage-key.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-30
+src/main/xteam/xteam-browser-session.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 2,81-107
+  s_f02a9dc6c734b7::t_e2d9487f6674bb 108
+src/main/runtime/rpc/methods/chat-session.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-73
+config/scripts/build-mobile-web-app-bundle.test.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 474,544,546-548
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-14
+src/shared/agent-session-input-turn-proof.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-76
+src/main/runtime/rpc/methods/jme-connections.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 2-7,9-10,21-26,28-45
+src/renderer/src/components/native-chat/MulticaChatSession.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-230
+src/renderer/src/components/settings/jme-upgrade-receipt.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-66
+config/scripts/dev-electron-bundle-identity.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 59-69,99
+src/main/issue-jme/issue-jme-group-creation.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-227
+src/shared/multica/chat-session-runtime-contract.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-52
+src/main/ipc/jd-sso-handlers.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-65
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-slot-action.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-160
+src/shared/multica/chat-task-live-projection.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-84
+mobile/src/session/mobile-cloud-chat-client.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-161
+src/main/issue-jme/issue-jme-bridge.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-85
+mobile/src/session/MobileNativeChatView.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 79-80,180,344-350,433
+src/main/runtime/rpc/methods/issue-update.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,35-40
+  s_f02a9dc6c734b7::t_c35df15823cc02 41
+src/renderer/src/components/right-sidebar/AiVaultSessionRow.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 115
+src/main/runtime/agent-session-record-store.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 77-80,137,238-239,363-364,366
+src/main/issue-jme/issue-jme-schema.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-45
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 100,102-106,165-166,225,228
+src/renderer/src/components/native-chat/native-chat-structured-user-action.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 16-20
+src/main/runtime/agent-session-record-store-tab-table.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 9,18-19,161-220
+src/main/runtime/multica/issue-run-final-proof.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,12,69,72-77
+src/main/runtime/remote-agent-session-host-authority.integration.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 10,161-164,168-179
+src/main/runtime/runtime-assistant-automations.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 2,191,207
+src/main/runtime/agent-session-store-transactions.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 12,91-98,151,153-155,224-228,235-241
+src/main/ipc/runtime-agent-launch-capability.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-2,146-154
+  s_f02a9dc6c734b7::t_11b99dd70da388 155-156
+src/main/runtime/runtime-project-group-controller.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 156-159
+src/renderer/src/components/multica/issue-jme-binding-control.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-131
+src/shared/jme-connection.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 26-39,110-152
+config/scripts/generate-bundled-skill-guides.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 23,44
+src/renderer/src/components/right-sidebar/AiVaultVirtualRow.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 296-298
+src/shared/multica/chat-session-outbox.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-98
+src/main/runtime/multica/chat-task-native-bridge.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-301
+src/shared/jd-sso-status.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-12
+src/shared/multica/chat-task-live-projection.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-57
+src/renderer/src/runtime/runtime-jme-connection-client.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 6-9,53-61
+src/shared/magpie-inference.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 8
+src/main/ipc/repos/repo-ipc-arg-schemas.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 24-25
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-sso-refresh.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-38
+src/main/issue-jme/issue-jme-group-creation.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-305
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 5,8,56-58,65-67,76-77,106-117,133-137
+src/shared/multica/issue-update.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 5,18-20
+tests/e2e/relay-acceptance-phone.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-84
+config/scripts/macos-signing-session.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-141
+src/renderer/src/components/sidebar/WorktreeList.folder-workspace-rows.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 164-191
+src/shared/remote-pairing-verification.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 22-23
+mobile/src/session/MobileCloudSessionChat.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-137
+tests/e2e/relay-acceptance-ui.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-593
+src/main/issue-jme/issue-jme-sender.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-55
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-308
+src/renderer/src/components/settings/jd-tools-agent-install-prompt.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 14
+  s_f02a9dc6c734b7::t_bfac67a5392449 13
+src/main/issue-jme/README.md
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-54
+src/main/jme/jme-connection-maintenance.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-271
+mobile/src/platform/cloud-session-storage.web.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-8
+src/main/runtime/runtime-issue-jme.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-54
+src/renderer/src/components/magpie/OxygenModelConnectButton.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-85
+config/scripts/macos-signing-cancellation.test.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-136
+src/main/ai-vault/session-delete-orchestration.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-137
+mobile/src/agent-history/MobileCloudSessionCreate.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-155
+mobile/src/tasks/MobileIssueJmeForms.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-207
+mobile/src/tasks/MobileIssueJmeActions.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-235
+src/renderer/src/components/settings/jme-integration-card.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 2-3,17-21,26,35,79-104,133-140,197-203
+src/shared/jme-robot-agent-intent.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-22
+src/renderer/src/components/right-sidebar/ai-vault-session-deletability.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 22,24-28
+mobile/src/session/MobileCloudTaskTranscript.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-162
+src/shared/remote-pairing-verification.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 16-24,29,75,101,109
+tests/e2e/relay-acceptance-local-server.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-218
+src/renderer/src/components/native-chat/use-multica-chat-session.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-180
+src/shared/jme-robot-agent-intent.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-17
+src/main/runtime/multica/issue-timeline.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 53-55
+src/renderer/src/i18n/locales/fr.json
+  s_f02a9dc6c734b7::t_b5e601e3509327 14446
+tests/e2e/relay-acceptance-negative.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-82
+mobile/src/session/use-mobile-cloud-task-transcript.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-70
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxContainerCreationCard.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-73
+src/main/issue-jme/issue-jme-native-adapter.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-222
+src/renderer/src/components/multica/use-create-issue-jme-binding.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-36
+mobile/src/session/use-mobile-cloud-session-create.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-127
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-entry-lifecycle.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-48
+mobile/src/tasks/MobileIssueJmeActions.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-184
+package.json
+  s_f02a9dc6c734b7::t_b5e601e3509327 3,143-144
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-workspace.test.ts
+  s_f02a9dc6c734b7::t_90e3091f15dea7 5-6,18,97
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-4,7-17,19-96,98-127
+tests/e2e/session-handoff-acceptance-app.test-fixture.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-60
+mobile/src/session/mobile-cloud-session-poll-scheduler.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-30
+src/main/runtime/multica/chat-task-runtime.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-432
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-container-creation.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-59
+mobile/src/agent-history/MobileCloudSessionCreate.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-72
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-runtime-verification.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-60
+mobile/src/session/use-mobile-cloud-session-create.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-82
+src/renderer/src/components/multica/issue-jme-receive-notice.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-15
+src/renderer/src/runtime/multica-chat-client.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-110
+tests/e2e/session-handoff-acceptance-server.test-fixture.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-124
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-format.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-94
+src/renderer/src/components/multica/issue-jme-receive-notice.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-9
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-dockerfile-actions.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-64
+src/main/runtime/rpc/methods/index.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 3-4,156,217
+mobile/src/tasks/mobile-issue-jme-operations.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-161
+src/renderer/src/components/right-sidebar/ai-vault-session-delete-action.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-111
+mobile/src/session/mobile-cloud-session-poll-scheduler.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-27
+src/renderer/src/components/native-chat/cloud-session-display-order.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-116
+src/renderer/src/components/multica/use-issue-jme-options.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-42
+config/scripts/dev-electron-bundle-identity.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 22-27
+mobile/src/roles/MobileJmeRobotAgentActions.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-177
+mobile/src/platform/cloud-session-storage.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-5
+docs/readme/baymax-updates.md
+  s_f02a9dc6c734b7::t_b5e601e3509327 79-85,95,100-106
+mobile/src/mobile-web-shell/bridge-host-cloud-session-storage.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-78
+mobile/src/tasks/mobile-issue-jme-actions.test-fixture.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-143
+config/scripts/macos-release-signing.test.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 14-33
+mobile/src/tasks/mobile-issue-jme-rpc.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-97
+mobile/src/tasks/MobileIssueJmeBinding.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-53
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-142
+src/main/runtime/rpc/dispatcher.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-2,43,50-56,216-218
+native/macos-release-signing/main.m
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-228
+src/main/ipc/register-core-handlers/register-core-handlers.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,66,130,229,265
+src/main/issue-jme/issue-jme-bothub-groups.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-125
+src/main/jme/jme-robot-client.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 3-9,12,125,138-143,147-152,156,169,184,209-213,224
+src/main/magpie/oxygen-model-connection.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-159
+src/main/native-chat/agent-session-wire/structured-agent-session-selected-start-stop.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 66-135
+src/main/runtime/multica/chat-session-execution.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-145
+src/main/native-chat/agent-session-wire/structured-agent-session-host-deletion.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-111
+src/main/runtime/multica/session-host-proof.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-86
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-error-message.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-74
+src/main/ipc/runtime-environments/runtime-environments-pairing.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 332-335
+src/renderer/src/components/native-chat/NativeChatMagpieLocalization.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 15-21,55,67-72,76,84,98,119-124,128
+src/renderer/src/components/right-sidebar/ai-vault-host-scope.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 13-16,93-96,98-99,144-149,151-163
+  s_f02a9dc6c734b7::t_6994f1c098507f 164
+config/scripts/launch-orca-detached.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-48
+src/main/issue-jme/issue-jme-store.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-243
+src/main/runtime/multica/chat-task-runtime-store.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-114
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-workspace.ts
+  s_f02a9dc6c734b7::t_90e3091f15dea7 121-123,131
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-120,124-130,132-155
+mobile/src/tasks/use-mobile-issue-jme-actions.fence.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-145
+config/scripts/macos-signing-session.test.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-273
+orca.sh
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-29
+mobile/src/mobile-web-shell/bridge/bridge-native-verbs.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 20-23,66,162-164
+  s_f02a9dc6c734b7::t_708d82c9e6ef0a 165
+src/renderer/src/components/magpie/OxygenModelConnectButton.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-108
+src/main/issue-jme/issue-jme-native-fixture.test-support.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-109
+src/main/runtime/multica/session-host-proof.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-90
+src/renderer/src/i18n/locales/en.json
+  s_f02a9dc6c734b7::t_b5e601e3509327 14950,21528-21536
+  s_f02a9dc6c734b7::t_0caadd06b6f2fe 5031-5033,6150-6151
+native/macos-release-signing/fixture.m
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-75
+mobile/src/mobile-web-shell/bridge-host-init.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 47-48,62
+src/main/runtime/rpc/core.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,94
+src/renderer/src/components/settings/jme-connection-maintenance.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-90
+src/renderer/src/i18n/locales/ja.json
+  s_f02a9dc6c734b7::t_b5e601e3509327 14338
+src/shared/multica/issue-runtime-capabilities.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 3,86-87
+src/shared/runtime-environment-store.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 107,172,180,190-195,206-210
+src/main/issue-jme/issue-jme-bothub-groups.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-81
+src/main/runtime/runtime-issue-jme.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-252
+src/renderer/src/components/multica/issue-detail.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 64,98-99,170
+mobile/src/tasks/mobile-issue-jme.test-fixture.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-40
+src/renderer/src/components/multica/use-issue-jme-options.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-53
+src/main/runtime/runtime-rpc/runtime-rpc-mobile-paired-desktop-methods.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 5
+mobile/src/tasks/multica-issue-reply-schemas.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-5,92,146-147,203
+src/main/issue-jme/issue-jme-provider.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-55
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_f02a9dc6c734b7::t_90e3091f15dea7 31,76-77
+  s_f02a9dc6c734b7::t_b5e601e3509327 46,66,289
+src/renderer/src/components/native-chat/NativeChatModelCombobox.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,55-59,63-66,103
+src/renderer/src/lib/worktree-nav-view-history-replay.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 6-12
+mobile/src/session/use-mobile-cloud-task-transcript.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-102
+mobile/src/tasks/mobile-issue-jme-rpc.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-80
+src/main/runtime/multica/chat-session-service.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-195
+src/shared/ai-vault-session-deletion.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 13-14,70-71
+src/shared/baymax-runtime-capabilities.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,19
+src/shared/multica/chat-session-message-projection.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-61
+src/shared/multica/chat-session-polling.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-21
+mobile/src/tasks/MobileMulticaIssueDiscussion.run.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,103,132-146
+  s_f02a9dc6c734b7::t_3107a479c6f89a 147
+tests/e2e/session-handoff-acceptance-codex.test-fixture.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-139
+src/main/index.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 2-4,54-56,121-132,135-139,171-173
+src/main/runtime/multica/issue-comment-author-policy.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 6-8
+tests/e2e/relay-acceptance-production.test-fixture.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-11
+src/main/issue-jme/issue-jme-runtime.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-262
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-format.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-51
+skill-guides/jme-robot-management.md
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-46
+src/renderer/src/i18n/locales/es.json
+  s_f02a9dc6c734b7::t_b5e601e3509327 14333
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotsPage.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-237
+mobile/docs/ios-signing-and-release.md
+  s_f02a9dc6c734b7::t_b5e601e3509327 5,10-17,23-30,48-89,92,99,113-114,158-165
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCard.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-149
+tests/e2e/jd-sso-auth-flow.spec.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-163
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCard.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-241
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-291
+src/main/runtime/multica/issue-store.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 19-20,27,55,59,139-143,166,226-227,231,236-238
+mobile/src/tasks/use-mobile-multica-issue-detail.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 270
+src/shared/multica/issue-bridge.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 5,54
+src/main/jme/jme-http-request.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-98
+src/main/ipc/ai-vault.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 16-19,40-51,59,91,491-627
+  s_f02a9dc6c734b7::t_acfbfbe7fdf1c9 628
+mobile/src/session/use-mobile-cloud-task-live.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-90
+src/main/ipc/runtime.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,30-33,83-87,124-128
+config/scripts/run-electron-vite-dev.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 118-120,323-324
+mobile/fastlane/Fastfile
+  s_f02a9dc6c734b7::t_b5e601e3509327 20,187-193,212-218,227
+mobile/src/mobile-web-shell/bridge/bridge-cloud-session-storage.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-74
+mobile/src/session/use-mobile-cloud-session-draft.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-77
+src/main/native-chat/agent-session-journal/agent-session-deletion.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-22
+src/main/jd-sso/jd-sso-service.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-179
+src/cli/bundled-skill-guides.ts
+  s_f02a9dc6c734b7::t_76cd22b4962781 60
+  s_f02a9dc6c734b7::t_b5e601e3509327 69-70,195-199
+  s_f02a9dc6c734b7::t_fea3b82c3c8c38 68,200-202
+src/main/runtime/rpc/methods/issue-context.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 48-49
+src/main/runtime/rpc/methods/issue-runtime-surface.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 6,13-16,36
+src/main/magpie/inference-launch.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,3,22-24
+src/renderer/src/store/project-groups/project-group-catalog-actions.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 17,31-34
+src/renderer/src/components/native-chat/native-chat-composer-types.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 41,69-70
+tests/e2e/session-handoff-acceptance-transcript-order.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-10
+mobile/src/session/use-mobile-cloud-session-send.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-120
+src/main/jme/jme-connection-maintenance.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-110
+src/main/runtime/multica/chat-task-transcript.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-150
+src/main/runtime/rpc/methods/registered-rpc-method.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 3,67,146,203
+src/renderer/src/components/sidebar/index.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 24,214
+src/renderer/src/i18n/locales/zh.json
+  s_f02a9dc6c734b7::t_b5e601e3509327 14601,21223-21231
+src/shared/electron-remote-runtime-client-capabilities.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 3-7,109-111
+src/main/issue-jme/issue-jme-outbox.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-303
+src/main/runtime/multica/issue-work-method-prompt.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 22-29,31
+src/renderer/src/components/jme/JmeRobotAgentActions.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-54
+src/shared/jd-sso-status.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-50
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-sso-refresh.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-12
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-startup-session.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-56
+mobile/src/session/MobileCloudSessionChat.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-234
+src/shared/jme-robot-connection.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 34-47
+src/shared/multica/issue-create.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 5,49
+src/main/jd-sso/jd-sso-service.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-246
+src/main/issue-jme/adapter-ingress-contract.md
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-32
+src/shared/remote-runtime-client-capabilities.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 10,12,15,23-31,37,58-62
+mobile/fastlane/ios_signing_session_test.rb
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-114
+mobile/src/tasks/mobile-issue-jme-read.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-82
+mobile/src/mobile-web-shell/MobileWebShellScreen.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 39,201-209
+src/main/issue-jme/issue-jme-adapter-config.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-47
+src/main/runtime/multica/chat-session-origin.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-12
+src/renderer/src/components/multica/issue-jme-create-group.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-125
+src/renderer/src/components/native-chat/MagpieModelDetails.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 51-58
+src/main/issue-jme/issue-jme-native-runtime.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-103
+mobile/src/session/mobile-cloud-session-projection.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-66
+config/scripts/mobile-web-page-routes.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 50-51
+src/shared/multica/chat-session-contract.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-196
+src/main/startup/dev-protocol-registration.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-59
+mobile/src/tasks/use-mobile-issue-jme-actions.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-294
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  s_f02a9dc6c734b7::t_90e3091f15dea7 118-119,309-310
+  s_f02a9dc6c734b7::t_b5e601e3509327 21,120-125,325,336,344-359,376
+src/renderer/src/store/repos/repo-state.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 217-221,261-263
+src/shared/rpc-contract/client-ui-params.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 123-124
+src/renderer/src/runtime/issue-jme-client.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-41
+src/main/ipc/runtime-environments/runtime-environments.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 7,15,17,46-54,199-245
+  s_f02a9dc6c734b7::t_c82b7c71521243 246
+src/main/startup/dev-protocol-registration.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-35
+src/renderer/src/components/multica/issue-jme-binding-fields.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-157
+src/renderer/src/store/slices/ui/ui-slice-view-actions.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 116-119
+src/shared/multica/chat-session-outbox.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-88
+src/shared/protocol-version.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 5,168
+src/main/runtime/multica/session-runtime-grants.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-231
+README.md
+  s_f02a9dc6c734b7::t_b5e601e3509327 287-298,320-334
+  s_f02a9dc6c734b7::t_dc6e556cc40dfe 335
+src/main/issue-jme/issue-jme-cross-caller-recovery.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-234
+src/shared/magpie-gateways.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 4
+src/main/runtime/rpc/methods/issue-jme-options.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-73
+src/main/ipc/jd-sso-handlers.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-47
+src/preload/index.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 74-75,178-179
+mobile/src/tasks/MobileMulticaIssueDiscussion.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 170-172
+src/renderer/src/app-shell/list-runtime-session-host-ids-for-startup.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-12
+mobile/src/session/use-mobile-cloud-sessions.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-77
+src/shared/multica/chat-session-bridge.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-115
+src/renderer/src/components/native-chat/magpie-model-presentation.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,16-17,20-21
+  s_f02a9dc6c734b7::t_7499ba140c8fd0 22
+src/shared/multica/issue-jme-rpc.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-44
+mobile/src/tasks/MobileIssueJmeBinding.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-59
+src/main/runtime/multica/chat-session-request.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-124
+src/shared/sidebar-list/folder-workspace-lanes.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-46
+src/main/runtime/multica/session-runtime-grants.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-133
+src/main/persistence/tracking-repos/project-group-operations.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 68-71,90-96
+  s_f02a9dc6c734b7::t_96789781a432e3 97
+src/preload/api/jd-sso-bridge.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-18
+mobile/src/session/use-mobile-cloud-task-live.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-118
+src/renderer/src/components/sidebar/JdSsoIdentityRow.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-169
+src/shared/multica/chat-session-replay.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-111
+tests/e2e/session-handoff-acceptance-mobile.test-fixture.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-231
+src/shared/multica/chat-session-replay.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-131
+src/main/runtime/runtime-rpc/runtime-rpc-mobile-issue-methods.ts
+  s_f02a9dc6c734b7::t_76cd22b4962781 10-13
+src/renderer/src/components/right-sidebar/ai-vault-session-deletability.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 30-42
+mobile/src/session/mobile-cloud-session.test-fixture.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-112
+src/main/native-chat/agent-session-wire/structured-agent-session-selected-start-stop.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,16,33-45
+src/preload/api/jd-sso-api.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-8
+mobile/src/session/mobile-cloud-session-projection.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-33
+src/renderer/src/components/jme/JmeRobotAgentLauncher.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-125
+src/renderer/src/store/slices/worktree-nav-history.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 25,31-32
+src/main/runtime/multica/chat-session-outbox-store.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-57
+src/renderer/src/components/right-sidebar/ai-vault-session-delete-action.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 28-38,53-54
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-312
+mobile/src/tasks/mobile-issue-jme-operations.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-124
+src/main/runtime/multica/chat-session-runtime-client.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-87
+src/renderer/src/store/project-groups/project-group-mutations.ts
+  s_f02a9dc6c734b7::t_90e3091f15dea7 25
+  s_f02a9dc6c734b7::t_b5e601e3509327 39,46-51,54,59
+src/shared/runtime-environments.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 30,230-241,245
+config/scripts/packaged-runtime-output-allowlist.test.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-54
+config/scripts/run-macos-signing.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-86
+mobile/src/transport/mobile-runtime-client-capabilities.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 2,78-81,97,151-152
+src/renderer/src/components/right-sidebar/AiVaultVirtualRow.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 48,91,95,194-225
+  s_f02a9dc6c734b7::t_d878851bcc2377 226
+mobile/src/session/mobile-cloud-task-transcript-text.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-11
+config/scripts/macos-signing-desktop.test.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-136
+mobile/src/tasks/MobileIssueJmeForms.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-83
+native/macos-release-signing/fork-fixture.c
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-38
+src/main/ipc/ai-vault-delete.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 3-6,8-9
+mobile/src/session/mobile-cloud-task-transcript-page.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-41
+src/main/runtime/rpc/methods/issue-sedimentation-remote-report.test-fixture.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 4,41-45
+src/renderer/src/app-shell/use-app-startup-hydration.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 9,36,41,187-190,195,201-203,205
+src/shared/multica/comment.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 2,22
+mobile/src/session/use-mobile-cloud-session.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-196
+config/scripts/verify-mobile-web-app-bundle.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 83,85,94-108,225-226
+mobile/src/session/mobile-cloud-chat-client.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-103
+mobile/src/session/use-mobile-cloud-session-draft.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-103
+mobile/src/platform/use-native-device-verbs.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 14
+src/main/magpie/oxygen-model-connection.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-62
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-runtime-verification.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-101
+src/main/jme/jme-connection-store.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 71,75
+src/main/runtime/multica/chat-session-host-context.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-122
+src/main/runtime/multica/chat-task-runtime-http.test-fixture.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-300
+src/main/xteam/xteam-browser-session.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 9-11,14-26,28
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-workspace-visibility.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-73
+  s_f02a9dc6c734b7::t_d63792e6db4c00 74-77
+src/renderer/src/components/jdme-sandbox-slots/JdmeDockerfileEditor.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-249
+src/main/jme/jme-connection-store.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 7,112-117
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-error-message.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-43
+src/main/runtime/agent-session-record-deletion.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-38
+src/renderer/src/components/native-chat/MulticaCloudConversation.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-177
+src/renderer/src/components/sidebar/SidebarNav.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 11,71,138-154
+src/shared/rpc-contract/repo-params.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 57-58
+src/main/runtime/rpc/dispatcher-call-types.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-17
+src/shared/remote-runtime-client-capabilities.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-53
+src/renderer/src/store/project-groups/project-group-host-mismatch.ts
+  s_f02a9dc6c734b7::t_90e3091f15dea7 1-14
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxContainerCreationCard.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-61
+src/main/issue-jme/issue-jme-native-adapter.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-133
+src/shared/multica/activity.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 4,13
+tests/e2e/relay-acceptance-failure.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-65
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-workspace-visibility.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-112
+src/main/runtime/rpc/methods/issue-create.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,46-51
+  s_f02a9dc6c734b7::t_0e1710227f2395 52
+config/scripts/vitest-node-runtime-files.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 5-6
+src/shared/bundled-skill-install-projections.ts
+  s_f02a9dc6c734b7::t_76cd22b4962781 23
+  s_f02a9dc6c734b7::t_b5e601e3509327 34-36
+  s_f02a9dc6c734b7::t_6ed8029e903e4c 33
+src/main/issue-jme/issue-jme-native-credentials.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-39
+src/main/runtime/rpc/methods/magpie-gateways.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 3,15-23
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-startup-session.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-39
+src/shared/multica/chat-session-polling.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-32
+src/main/runtime/multica/chat-task-transcript.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-137
+tests/e2e/relay-acceptance-build.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-34
+src/main/runtime/multica/chat-task-runtime.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-256
+config/scripts/macos-release-signing.cjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 56-65,69-70
+src/main/issue-jme/issue-jme-verification.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-72
+src/main/jdme-sandbox-slots/jdme-sandbox-error-codes.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-9
+mobile/src/roles/mobile-jme-robot-agent-operations.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-29
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-bindings.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-94
+mobile/src/roles/MobileRoleJmeChannels.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 7,101-107
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-173
+src/main/runtime/multica/chat-session-preferences.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-52
+src/main/runtime/runtime-rpc/runtime-rpc-state.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,127-132
+src/preload/api-types.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 56-57,148-149
+src/main/issue-jme/issue-jme-store.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-291
+src/shared/jdme-sandbox-slots.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-181
+src/shared/multica/issue-rpc.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 14,110-111
+src/main/runtime/rpc/methods/issue-jme.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-146
+src/main/runtime/multica/chat-session-service.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-420
+src/renderer/src/lib/jdme-sandbox-project-root.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-87
+tests/e2e/session-handoff-acceptance-ui.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-596
+config/scripts/verify-macos-release-env.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 7-10
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 29-31,85
+src/main/issue-jme/issue-jme-adapter-bootstrap.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-58
+src/main/jme/jme-bothub-reply-client.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 120-146
+mobile/src/roles/MobileJmeRobotAgentActions.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-204
+src/main/runtime/rpc/methods/issue-create.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 26-28,402-550
+src/shared/top-level-view.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 17-18
+src/renderer/src/components/settings/jme-integration-card.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 2,17-18
+config/scripts/macos-signing-fixture.mjs
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-47
+src/main/ipc/runtime-environments/runtime-environment-pairing-verification.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 23-24,32,71,132,163-164,206-211,222-227
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-37
+mobile/src/agent-history/MobileCloudSessionHistory.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-175
+src/renderer/src/components/multica/host-issue-detail.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 13,198-209
+src/shared/sidebar-list/folder-workspace-lanes.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 35-36
+mobile/src/tasks/use-mobile-issue-jme-actions.recovery.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-127
+src/main/runtime/runtime-rpc/runtime-rpc-mobile-method-routing.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 26-29
+  s_f02a9dc6c734b7::t_a6fde2596f2dca 48-52
+mobile/src/session/use-mobile-cloud-session.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-151
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-identity.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-44
+src/main/magpie/gateway-service.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 8-15,22,45-46,61,143-199,201
+  s_f02a9dc6c734b7::t_5ee5fbbd41eed0 200,202
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-idempotency-keys.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-40
+src/main/browser/xteam-browser-cookie-source.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-22
+src/main/startup/main-window-core-services.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,87-90
+src/renderer/src/components/native-chat/NativeChatView.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-8,23-31,34-61,63-67,73-96
+  s_f02a9dc6c734b7::t_bbaf523de15065 97-98
+src/renderer/src/components/native-chat/use-multica-chat-session-send.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-115
+src/renderer/src/store/slices/worktree-nav-history-view-entries.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 51-52
+src/main/ipc/desktop-renderer-runtime-capabilities.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 3-7,124-126
+src/main/runtime/multica/issue-schemas.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 11,77
+mobile/src/session/use-mobile-cloud-session-send.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-163
+src/renderer/src/components/multica/issue-jme-binding-fields.test.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-183
+mobile/src/agent-history/MobileAgentSessionHistoryPanel.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 2,33-38,52-74,80-82,317-324
+src/main/runtime/multica/chat-session-cloud-client.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-95
+mobile/src/mobile-web-shell/page-route-policy.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 214
+src/main/runtime/rpc/methods/issue.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,37-43
+src/renderer/src/components/settings/MagpieSettings.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 89-94
+src/main/runtime/multica/issue-host-store.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 183-185
+src/renderer/src/runtime/runtime-jme-connection-client.test.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 6-10,42-89
+mobile/app.json
+  s_f02a9dc6c734b7::t_b5e601e3509327 19
+mobile/src/mobile-web-shell/bridge-host-cloud-session-storage.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-54
+src/renderer/src/components/settings/jme-connection-maintenance.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-121
+mobile/src/mobile-web-shell/bridge/bridge-cloud-session-storage.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-56
+mobile/src/tasks/MobileMulticaIssueDetailScreen.tsx
+  s_f02a9dc6c734b7::t_b5e601e3509327 1,248-253
+src/main/magpie/gateway-service.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 36,38,42-67,126-129,132-134,159-162
+src/renderer/src/components/jdme-sandbox-slots/use-jdme-sandbox-slots.ts
+  s_f02a9dc6c734b7::t_b5e601e3509327 1-305
+docs/issue-jme-native-correction-plan.md
+  s_f02a9dc6c734b7::t_25225e0bc9e943 1-28
+docs/jdme-sandbox-slots.md
+  s_f02a9dc6c734b7::t_fed9ea78961a0b 1-33
+docs/magpie-integration.md
+  s_f02a9dc6c734b7::t_2a02095670b922 5-9,25-35
+docs/multica-agent-platform-product-decision.md
+  s_f02a9dc6c734b7::t_8bb49b375786b4 5-6
+docs/multica-session-client-migration.md
+  s_f02a9dc6c734b7::t_448fa8706469ba 1-123
+docs/session-handoff-acceptance-2026-10-27.md
+  s_f02a9dc6c734b7::t_6f2f2e5fea350a 1-220
+resources/skills/current-manifest.json
+  s_f02a9dc6c734b7::t_da29e6fa8f2f36 71,75,78-80,115-130
+src/renderer/src/i18n/en-runtime-required.json
+  s_f02a9dc6c734b7::t_3fb110786f0c89 1660,1808,2084,2103,2647,2649,3779-3784,3786
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_f02a9dc6c734b7::t_4e5dca184eee31 60-65,101,116-121,1121,1349-1352,1443,1447,1509
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cbd9468e730bcc3f968d6074ba833416083cd2ea",
+  "prompts": {},
+  "sessions": {
+    "s_f02a9dc6c734b7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c13-b728-7170-853a-1a992b089107",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+src/main/runtime/mission/mission-upstream-branch.test.ts
+  s_38d887bcd9134a::t_6c7d8b27680d3e 324-336,372-390
+  s_38d887bcd9134a::t_cf033e7f8c21aa 391
+src/main/git/worktree-create-start-point.ts
+  s_38d887bcd9134a::t_7763e72b2cc680 1-20,28,30-35,52-54
+  s_38d887bcd9134a::t_358f1e36189d9d 21-27,29,36-51
+src/main/git/worktree-create-start-point.test.ts
+  s_38d887bcd9134a::t_6f40858734fe92 1-60
+skill-guides/baymax-cli.md
+  s_38d887bcd9134a::t_6c7d8b27680d3e 420-435
+  s_38d887bcd9134a::t_358f1e36189d9d 5,8
+  s_38d887bcd9134a::t_7d53e7dde31b29 436
+src/cli/specs/isolated-workspace.ts
+  s_38d887bcd9134a::t_7763e72b2cc680 25-26
+src/main/runtime/isolated-folder-workspace-creation.ts
+  s_38d887bcd9134a::t_7763e72b2cc680 33,153-158,164,272
+src/main/runtime/isolated-workspace-review-base.test.ts
+  s_38d887bcd9134a::t_9f8d8db53777be 83-85
+  s_38d887bcd9134a::t_de488b57445afd 1-82,86-191
+src/main/runtime/mission/mission-upstream-branch.ts
+  s_38d887bcd9134a::t_7763e72b2cc680 84
+  s_38d887bcd9134a::t_4fe5dd2f69806d 149-150,175
+src/shared/isolated-folder-workspace.ts
+  s_38d887bcd9134a::t_7763e72b2cc680 14,55
+src/main/runtime/isolated-workspace-recovery.ts
+  s_38d887bcd9134a::t_4fe5dd2f69806d 3,127-130
+src/main/runtime/isolated-workspace-git-fixture.ts
+  s_38d887bcd9134a::t_4fe5dd2f69806d 81
+src/renderer/src/components/right-sidebar/checks-panel/use-checks-panel-git-status-effects.tsx
+  s_38d887bcd9134a::t_6c7d8b27680d3e 49,87,300,310,355
+src/cli/handlers/isolated-workspace.test.ts
+  s_38d887bcd9134a::t_4fe5dd2f69806d 23-30
+src/renderer/src/components/right-sidebar/checks-panel/use-checks-panel-review-state.tsx
+  s_38d887bcd9134a::t_6c7d8b27680d3e 2,108-112,123,167,321
+resources/skills/current-manifest.json
+  s_38d887bcd9134a::t_1f82bb48e839da 7,11,14-16
+skills/baymax-cli/SKILL.md
+  s_38d887bcd9134a::t_6823c0f7e0e44b 5,8
+src/cli/bundled-skill-guides.ts
+  s_38d887bcd9134a::t_8a3b450ddfac06 18,21,141
+src/renderer/src/components/right-sidebar/checks-panel/use-checks-panel-git-status-effects.test.tsx
+  s_38d887bcd9134a::t_5bf9298c11ad57 19,29-30,39-41,50-51,63-64,66,91,109-110,263-296
+src/shared/bundled-skill-install-projections.ts
+  s_38d887bcd9134a::t_2ab52483e4bd88 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a8c1c3d607ef9fca7692cb9b306981405236b2a8",
+  "prompts": {},
+  "sessions": {
+    "s_38d887bcd9134a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1778a-a10f-7e21-a364-dc69951eb75e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

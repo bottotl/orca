@@ -1,0 +1,34 @@
+src/main/runtime/multica/feedback-link-command.test.ts
+  h_3e97fd1e211a54 1-88
+src/main/runtime/multica/feedback-link-command.ts
+  h_3e97fd1e211a54 1-94
+src/main/runtime/multica/feedback-link-executor.test.ts
+  h_3e97fd1e211a54 1-111
+src/main/runtime/multica/feedback-link-executor.ts
+  h_3e97fd1e211a54 1-70
+src/main/runtime/multica/feedback-link-host.test.ts
+  h_3e97fd1e211a54 1-73
+src/main/runtime/multica/feedback-link-host.ts
+  h_3e97fd1e211a54 1-83
+src/main/runtime/rpc/methods/external-cli-integrations.ts
+  h_3e97fd1e211a54 1-3,11-16
+src/main/runtime/rpc/session-host-identity-method.ts
+  h_3e97fd1e211a54 5
+src/shared/feedback-link-execution.ts
+  h_3e97fd1e211a54 1-36
+src/shared/multica/issue-cloud-execution-contract.ts
+  h_3e97fd1e211a54 21
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  h_3e97fd1e211a54 68,1416
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cc675b3ca02935e889586f1dfed996729a4b94b4",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

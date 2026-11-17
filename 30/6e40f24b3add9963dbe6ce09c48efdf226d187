@@ -1,0 +1,107 @@
+src/main/antigravity/native-account-service.ts
+  s_5cc4f9aee4bf45::t_557bd825f5e5c2 98,127,155,199,251
+src/main/antigravity/native-account-store.test.ts
+  s_5cc4f9aee4bf45::t_6707b3e169dfbc 190,209,221,238,250,287
+src/main/antigravity/native-account-store.ts
+  s_5cc4f9aee4bf45::t_a33df900bd9ede 27,136,144
+src/main/bitbucket/credential-connection.ts
+  s_5cc4f9aee4bf45::t_60877775c9287b 55,66-67
+src/main/bitbucket/credential-store.test.ts
+  s_5cc4f9aee4bf45::t_2de9f4b28ca5d5 87-88,96,101,111,139,151,160,168,201,225,234,247,256
+src/main/bitbucket/credential-store.ts
+  s_5cc4f9aee4bf45::t_212aeeb8837596 156,165,185,189
+src/main/bitbucket/status-no-decrypt.test.ts
+  s_5cc4f9aee4bf45::t_bed02059e2ce3e 72,89,106
+src/main/credentials/integration-credential-file.ts
+  s_5cc4f9aee4bf45::t_2072799b4fa280 32,36,38
+src/main/host/local-file-business-consumers.test.ts
+  s_5cc4f9aee4bf45::t_2f07a34188e418 62,64
+src/main/host/local-secret-retirement.ts
+  s_5cc4f9aee4bf45::t_ab62eaea8b964b 1,6,14-20,24-25,27
+src/main/ipc/jira/register-handlers.ts
+  s_5cc4f9aee4bf45::t_86ed9846ded5d4 61
+src/main/ipc/source-control/bitbucket.ts
+  s_5cc4f9aee4bf45::t_e58f44946b6f97 55
+src/main/ipc/speech.ts
+  s_5cc4f9aee4bf45::t_d23e602f62e3eb 36
+src/main/jira/client.ts
+  s_5cc4f9aee4bf45::t_d00f2027457e57 119,137,141,195-196
+src/main/jira/jira-issue-comments.ts
+  s_5cc4f9aee4bf45::t_b73fc27bcfb88e 129
+src/main/jira/jira-issue-create-metadata.ts
+  s_5cc4f9aee4bf45::t_91651f5d7e6853 52,107,136,168,207
+src/main/jira/jira-issue-mutations.ts
+  s_5cc4f9aee4bf45::t_03efa77b327e11 70,144,177
+src/main/jira/jira-issue-read.ts
+  s_5cc4f9aee4bf45::t_09453d0435959f 60
+src/main/jira/jira-issue-search.ts
+  s_5cc4f9aee4bf45::t_30ac7b644661fb 177
+src/main/jira/jira-project-queries.ts
+  s_5cc4f9aee4bf45::t_226b3baa1e7b43 52
+src/main/jira/jira-transition-queries.ts
+  s_5cc4f9aee4bf45::t_9f264bdef019b1 51,130
+src/main/jira/site-credential-store.ts
+  s_5cc4f9aee4bf45::t_b5afcf0f99eaa1 181,184,189,192
+src/main/linear/client.test.ts
+  s_5cc4f9aee4bf45::t_1a2dbd40a3e00b 200
+src/main/linear/client.ts
+  s_5cc4f9aee4bf45::t_abc20275d29d86 131,138,150,154,250,252,258
+src/main/linear/issue-context/client.ts
+  s_5cc4f9aee4bf45::t_61011764ad4c1b 180
+src/main/linear/issue-relation-write.ts
+  s_5cc4f9aee4bf45::t_703b248a0e14d6 64
+src/main/linear/linear-custom-view-queries.ts
+  s_5cc4f9aee4bf45::t_5a13cf4a779f48 94
+src/main/linear/linear-integration-disabled.test.ts
+  s_5cc4f9aee4bf45::t_6a4e65bea5ffe2 58-60
+src/main/linear/linear-issue-comments.ts
+  s_5cc4f9aee4bf45::t_7c8c840315cb99 60,285
+src/main/linear/linear-issue-listing.ts
+  s_5cc4f9aee4bf45::t_56c27cbb3cb5e3 92,144
+src/main/linear/linear-issue-lookups.ts
+  s_5cc4f9aee4bf45::t_dbe8db74959f04 85,207
+src/main/linear/linear-issue-mutations.ts
+  s_5cc4f9aee4bf45::t_73be1d31be8d90 80,222
+src/main/linear/linear-issue-write-support.ts
+  s_5cc4f9aee4bf45::t_07aa3dd5aef586 134,154
+src/main/linear/linear-project-collection-read.ts
+  s_5cc4f9aee4bf45::t_538bc08b761056 39
+src/main/linear/linear-project-queries.ts
+  s_5cc4f9aee4bf45::t_4fe606189f4b45 118,162,197
+src/main/linear/linear-project-team-queries.ts
+  s_5cc4f9aee4bf45::t_a82d096d254c16 70
+src/main/linear/linear-token-store.ts
+  s_5cc4f9aee4bf45::t_739acfe14c5d5f 34,44,63,66,73,77,87,108-113
+src/main/linear/teams.ts
+  s_5cc4f9aee4bf45::t_8e5b57251af62c 35,67,93,135,213
+src/main/magpie/joycode-credential.ts
+  s_5cc4f9aee4bf45::t_c3f30ba4c2cdab 48,94
+src/main/runtime/integrations/jira/runtime-jira-commands.ts
+  s_5cc4f9aee4bf45::t_db11de93510fb0 58-59
+src/main/runtime/speech/runtime-mobile-speech-catalog.ts
+  s_5cc4f9aee4bf45::t_80587b2c842a7a 132-133
+src/main/speech/openai-api-key-store.ts
+  s_5cc4f9aee4bf45::t_299813b0a30133 79,86,151,153
+src/main/speech/openai-api-key-verification.ts
+  s_5cc4f9aee4bf45::t_8f7001f5bcd968 16
+src/main/ipc/linear/register-handlers.ts
+  s_5cc4f9aee4bf45::t_17157ba9bc41f7 29
+src/main/runtime/integrations/linear/runtime-linear-connection-commands.ts
+  s_5cc4f9aee4bf45::t_7ac1a4f378e952 20-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "306e40f24b3add9963dbe6ce09c48efdf226d187",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

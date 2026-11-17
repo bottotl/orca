@@ -1,0 +1,21 @@
+src/main/jme/jme-channel-loop.ts
+  s_5cc4f9aee4bf45::t_d425aa6994e472 13-14,98,101,110-126,128,131,135
+src/main/jme/jme-channel-loop.test.ts
+  s_5cc4f9aee4bf45::t_b9c8f60b9f307c 41,43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c180277231393d90d171130fb318659a09f4217c",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

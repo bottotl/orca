@@ -1,0 +1,23 @@
+src/renderer/src/components/plugins/dialogs/PluginInstallDialog.test.tsx
+  s_eb5cec1a5ea288::t_3748ea6ac08871 1-88
+src/renderer/src/components/plugins/dialogs/PluginInstallDialog.tsx
+  s_eb5cec1a5ea288::t_13302da0347e97 2,64-73,196-223
+src/renderer/src/components/settings/PluginInstallDialog.tsx
+  s_eb5cec1a5ea288::t_aee8a8286fb1b5 5,69-78,147-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7aff7ae7ff78c77a8f66b00209cbc3b34b3c4c75",
+  "prompts": {},
+  "sessions": {
+    "s_eb5cec1a5ea288": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "b49f9c27-3323-4462-a23c-1295f530a2b3",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+src/main/dots-memory/memory-maintenance.ts
+  s_5cc4f9aee4bf45::t_7a094510e4b14b 5,138-141
+src/main/agent-hooks/server/server-lifecycle.ts
+  s_5cc4f9aee4bf45::t_7a094510e4b14b 51
+src/main/agent-hooks/server/server-runtime-env.ts
+  s_5cc4f9aee4bf45::t_7a094510e4b14b 1,57-60,66
+src/main/agent-hooks/server/testing/http/server-startup-lifecycle.test.ts
+  s_5cc4f9aee4bf45::t_7de613ee9e44e3 56-60,65,68,75,78,81,93,95,97,108,110,114,136,138,142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "744dedc375580e4d25cc76d77bd26afad622f498",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

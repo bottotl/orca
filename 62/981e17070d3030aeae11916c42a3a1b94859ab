@@ -1,0 +1,62 @@
+src/shared/agent-session/failures/agent-session-failure-fact-schema.ts
+  s_6fb043b2af9d4d::t_b8e2690bbd9103 6
+src/renderer/src/components/group-chat/GroupConversationLiveFeed.tsx
+  s_6fb043b2af9d4d::t_874ade2dc2dc06 127
+src/renderer/src/components/multica/issue-comment-work-details.tsx
+  s_6fb043b2af9d4d::t_8170321f257726 148-152
+src/main/runtime/agent-session/launch/structured-agent-launch-support.ts
+  s_6fb043b2af9d4d::t_6a19b719b750fa 81,94-96
+src/main/runtime/agent-session/protection/runtime-tool-installation.test.ts
+  s_6fb043b2af9d4d::t_b436b91d552392 1-41,51
+  s_6fb043b2af9d4d::t_a4554421a36192 42-50,52
+src/renderer/src/components/native-chat/host-access/NativeChatRuntimeRepairCard.tsx
+  s_6fb043b2af9d4d::t_c46083df707225 1-18,22-30,54-57
+  s_6fb043b2af9d4d::t_a65ded8ffdda80 19-21
+  s_6fb043b2af9d4d::t_99fb07f9130d86 31-53
+src/main/acp/launch/acp-runtime-tool-installation.test.ts
+  s_6fb043b2af9d4d::t_3c5999b136d9cc 3-73
+  s_6fb043b2af9d4d::t_dc97900c9242be 1-2,74
+src/renderer/src/components/native-chat/messages/notices/NativeChatNoticeRow.tsx
+  s_6fb043b2af9d4d::t_8170321f257726 1-2,73-74,80,292-294
+src/main/runtime/agent-session/protection/runtime-tool-installation.ts
+  s_6fb043b2af9d4d::t_874ade2dc2dc06 1,26-33
+  s_6fb043b2af9d4d::t_979c703e5d7b09 2-25,34
+src/main/native-chat/agent-session-journal/durable-rows/journal-storage-schema.ts
+  s_6fb043b2af9d4d::t_99fb07f9130d86 51
+src/shared/agent-session/failures/agent-session-failure.ts
+  s_6fb043b2af9d4d::t_6a19b719b750fa 1,166,217,236,299,307
+src/renderer/src/components/native-chat/messages/rows/NativeChatMessageRow.tsx
+  s_6fb043b2af9d4d::t_8170321f257726 143-148
+src/shared/agent-session/failures/agent-session-refusal-details.ts
+  s_6fb043b2af9d4d::t_874ade2dc2dc06 1,193,269-272,303
+src/main/acp/launch/acp-structured-launch-resolution.ts
+  s_6fb043b2af9d4d::t_8170321f257726 187-190
+  s_6fb043b2af9d4d::t_6a19b719b750fa 2,158,170,174,180-186,191-192
+  s_6fb043b2af9d4d::t_76060836b03c23 1,258
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-failed-create-refusal.ts
+  s_6fb043b2af9d4d::t_874ade2dc2dc06 1,124-127
+src/renderer/src/components/group-chat/GroupMessageLiveStatus.tsx
+  s_6fb043b2af9d4d::t_874ade2dc2dc06 1-3,13-14,19,31-34,38-42,79-104
+  s_6fb043b2af9d4d::t_99fb07f9130d86 35-37
+src/main/native-chat/agent-session-wire/startup/structured-agent-session-failure-text.ts
+  s_6fb043b2af9d4d::t_6a19b719b750fa 126-131
+  s_6fb043b2af9d4d::t_874ade2dc2dc06 1,125,195
+src/renderer/src/i18n/locales/en.json
+  s_6fb043b2af9d4d::t_828794c5281f4d 30231-30237
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "62981e17070d3030aeae11916c42a3a1b94859ab",
+  "prompts": {},
+  "sessions": {
+    "s_6fb043b2af9d4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d001-dbff-7d73-afd0-67fd607ab4d7",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

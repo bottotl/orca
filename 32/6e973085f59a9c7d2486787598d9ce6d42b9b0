@@ -1,0 +1,21 @@
+src/main/dots-memory/memory-core-real-cli.test.ts
+  s_5cc4f9aee4bf45::t_b6b246a96c80d1 145
+tests/e2e/paired-remote-terminal-parked-scrollback-survives.spec.ts
+  s_5cc4f9aee4bf45::t_2e61d3765f3236 382
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "326e973085f59a9c7d2486787598d9ce6d42b9b0",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

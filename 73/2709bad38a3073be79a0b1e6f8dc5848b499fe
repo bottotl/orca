@@ -1,0 +1,19 @@
+src/main/runtime/workspaces/process-listing/runtime-worktree-ps-summaries.ts
+  s_5cc4f9aee4bf45::t_9f82f6fdd3760c 72-75,107-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "732709bad38a3073be79a0b1e6f8dc5848b499fe",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

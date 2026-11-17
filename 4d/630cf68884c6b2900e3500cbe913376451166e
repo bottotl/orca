@@ -1,0 +1,33 @@
+src/renderer/src/components/worktree-jump/use-worktree-jump-palette-controller.ts
+  s_d03c5519e43d89::t_670a2e0e12425c 1,68,114
+src/renderer/src/components/worktree-jump/worktree-jump-palette-model.ts
+  s_d03c5519e43d89::t_03b007d73ed3cc 1,80
+src/renderer/src/components/worktree-jump/group-palette-list-entries.ts
+  s_9909412bf3f943::t_cac1a61a79711d 1-33
+src/renderer/src/components/worktree-jump/use-group-palette-selection.ts
+  s_9909412bf3f943::t_e9c02539da7109 1-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4d630cf68884c6b2900e3500cbe913376451166e",
+  "prompts": {},
+  "sessions": {
+    "s_9909412bf3f943": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-f026-7c71-b8d6-76925d13ae12",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_d03c5519e43d89": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "cf015254-d0db-45a5-a2fb-63f1312ebe47",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

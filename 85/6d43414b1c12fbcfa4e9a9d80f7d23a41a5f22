@@ -1,0 +1,51 @@
+src/packages/dots-runtime/test/runtime.test.mjs
+  s_33b07f620bbb4d::t_d3dfaea8b432bd 89,218,220,477-481,483-489,542
+  s_bc94baed5c408a::t_b6a35952fd5319 10,36-37,41-46,54,73,90-91,96-98,115,219,476,543-544
+src/packages/dots-runtime/src/profile.ts
+  s_bc94baed5c408a::t_1d275d015f4d64 9-12,112-113
+src/packages/dots-runtime/src/jdme-channel.ts
+  s_bc94baed5c408a::t_21719b19934cbf 74
+  s_bc94baed5c408a::t_1d275d015f4d64 10-22,52-56,62
+src/packages/dots-runtime/test/jdme-source.test.mjs
+  s_bc94baed5c408a::t_bc8e3e979b7a26 299
+src/packages/dots-runtime/README.md
+  s_bc94baed5c408a::t_81faff284c8f7d 300-302,339-370
+src/packages/dots-runtime/UPSTREAM.json
+  s_14ce6e44274e30::t_786b1efd70a010 5,13,68,79-80,168-169
+src/packages/dots-runtime/test/native-schedule-wake.mjs
+  s_bc94baed5c408a::t_f5fe730bf9b0d3 1-199
+src/packages/dots-runtime/upstream
+  s_14ce6e44274e30::t_dc7a4acbf01be3 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "856d43414b1c12fbcfa4e9a9d80f7d23a41a5f22",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_33b07f620bbb4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a5-6729-7872-b721-e71c21073ccc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_bc94baed5c408a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a6-09cc-7140-a939-17da26e248cd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+tests/e2e/issue-ssh-attribution.spec.ts
+  s_f02a9dc6c734b7::t_7264a6bb92cfb3 203,207-210,248
+  s_f02a9dc6c734b7::t_a76b0f74488273 26,173,202,259-298
+  s_f02a9dc6c734b7::t_fc8ba12be6b960 48-159
+  s_56bbeacb91e707::t_7cca9bcfda3641 1-25,27-47,160-172,174-201,204-206,211-247,249-258,299-306
+tests/e2e/helpers/issue-run-usage-fixture.ts
+  s_f02a9dc6c734b7::t_374ef89bdcc5c9 3,22-25,30-31,36,70-73,155-156,173-178
+  s_f8f4ca754e2974::t_ae2a1aed938047 205
+tests/e2e/helpers/issue-run-usage-journal.ts
+  s_f02a9dc6c734b7::t_374ef89bdcc5c9 10-11,13
+  s_56bbeacb91e707::t_8a377b101682d4 12,14-16,18-20,22-31,33-44,46,49-96,98-117,119-142,144-170,172-179,181-239,242-244,247,250-265,267-275
+README.md
+  s_f02a9dc6c734b7::t_a0083be3a8804a 178-244,366-391,393-418,425,427
+  s_f02a9dc6c734b7::t_1be3fe72f018cb 392
+  s_f02a9dc6c734b7::t_dbdbad1a54c7ba 419-424
+  s_f02a9dc6c734b7::t_e64a5669e24d3d 426
+  s_f02a9dc6c734b7::t_fa28fee4abccf8 428-430
+  s_f8f4ca754e2974::t_3dddec82348a77 431-436
+tests/e2e/helpers/issue-loopback-ssh-host.ts
+  s_f02a9dc6c734b7::t_fc8ba12be6b960 19-215,219
+  s_f02a9dc6c734b7::t_bce7141d286e8e 16-18
+  s_f02a9dc6c734b7::t_cff27b25b5bbf3 216-218
+  s_f02a9dc6c734b7::t_8cd5f2592da2d8 220
+  s_38d887bcd9134a::t_687e5d4603a245 1-15
+tests/e2e/helpers/issue-attribution-recovery-journal.ts
+  s_f02a9dc6c734b7::t_374ef89bdcc5c9 1-28,30-34
+  s_f02a9dc6c734b7::t_e986062e471f49 29
+src/main/runtime/multica/issue-run-usage-real-cli.test.ts
+  s_f02a9dc6c734b7::t_3c32f3448e12c9 69-72,292-315,343-345
+tests/e2e/helpers/orca-app.ts
+  s_f02a9dc6c734b7::t_96a86fb760ed29 66-67,117-119,183,206-213,242,285
+tests/e2e/issue-attribution-recovery.spec.ts
+  s_f8f4ca754e2974::t_77bf2d9e64be30 1-221
+tests/e2e/issue-real-attribution.spec.ts
+  s_569b7ce3a3da7b::t_df870572e28e82 1-207
+tests/e2e/helpers/headless-paired-runtime-host.ts
+  s_f8f4ca754e2974::t_d8e79e9c402c8d 154-158,160-161,163,165,168,209,212,222-223,226-227,232-233
+tests/e2e/helpers/issue-attribution-recovery-history.ts
+  s_f8f4ca754e2974::t_b12e3ccca330e1 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "470237d8fe2c35a1ef69a3011d34091de373ede5",
+  "prompts": {},
+  "sessions": {
+    "s_38d887bcd9134a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1778a-a10f-7e21-a364-dc69951eb75e",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_569b7ce3a3da7b": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "0f5795ca-1d28-467a-b2e8-ec3f8d521a3e",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_56bbeacb91e707": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c67-7b3b-7c40-9c56-a70c954c2faa",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_f02a9dc6c734b7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c13-b728-7170-853a-1a992b089107",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_f8f4ca754e2974": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "e23f36b2-b793-48f9-903d-09f204788000",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

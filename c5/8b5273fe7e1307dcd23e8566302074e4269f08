@@ -1,0 +1,38 @@
+src/renderer/src/components/expert-teams/expert-team-member-display-state.ts
+  s_efd977ee097d73::t_b169bd6841a2ae 1-17
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_efd977ee097d73::t_deced83c15a021 9,79
+src/main/jd-sso/jdme-o2-login.ts
+  s_efd977ee097d73::t_68133d40c89615 1-6,9-75,139-150
+src/renderer/src/components/expert-teams/ExpertTeamGraph.tsx
+  s_efd977ee097d73::t_b169bd6841a2ae 9,118,146
+src/renderer/src/components/expert-teams/expert-team-member-display-state.test.ts
+  s_efd977ee097d73::t_b169bd6841a2ae 1-42
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client-contract.ts
+  s_efd977ee097d73::t_7adf2416c5a8d3 88-91
+src/main/jd-sso/jdme-o2-login-auto.test.ts
+  s_efd977ee097d73::t_7145926b87e529 1-78
+src/main/jd-sso/jdme-o2-login.test.ts
+  s_efd977ee097d73::t_b1eb537cca993f 8-11,16-19,34-43,67-78
+  s_efd977ee097d73::t_ac673ecbd79364 4-7,12-15
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-fetcher.test.ts
+  s_efd977ee097d73::t_deced83c15a021 1-25
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-fetcher.ts
+  s_efd977ee097d73::t_deced83c15a021 1-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c58b5273fe7e1307dcd23e8566302074e4269f08",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

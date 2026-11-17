@@ -1,0 +1,48 @@
+src/cli/handlers/session.test.ts
+  h_851b282587dcc2 565-599
+src/cli/handlers/session.ts
+  h_851b282587dcc2 129-133,140
+src/cli/specs/session.ts
+  h_851b282587dcc2 31,41-43,46
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  h_851b282587dcc2 45
+src/main/runtime/group-chat/group-conversation-delivery.test.ts
+  h_851b282587dcc2 16-26,111,115-120
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  h_851b282587dcc2 1,4-8,146-150,155-156,175-183,185-187
+src/main/runtime/group-chat/group-conversation-history.test.ts
+  h_851b282587dcc2 1-75
+src/main/runtime/group-chat/group-conversation-history.ts
+  h_851b282587dcc2 1-3,19-29,32-48
+src/main/runtime/group-chat/group-delivery-range.test.ts
+  h_851b282587dcc2 1-73
+src/main/runtime/group-chat/group-delivery-range.ts
+  h_851b282587dcc2 1-116
+src/main/runtime/group-chat/group-delivery-state.test.ts
+  h_851b282587dcc2 11-15,54,92
+src/main/runtime/group-chat/group-delivery-state.ts
+  h_851b282587dcc2 53-72
+src/main/runtime/group-chat/group-session-context.test.ts
+  h_851b282587dcc2 7-11,33-43
+src/main/runtime/group-chat/group-session-context.ts
+  h_851b282587dcc2 9-10,30-36,39-41,44,47,49,56,62,66-67,70,72-103
+src/main/runtime/multica/issue-cloud-request.ts
+  h_851b282587dcc2 103,132
+src/main/runtime/structured-agent-launch-context.ts
+  h_851b282587dcc2 35,42,54,75-78,94
+src/main/runtime/structured-agent-launch-sources.ts
+  h_851b282587dcc2 1,25-26,93
+src/shared/rpc-contract/group-chat-params.ts
+  h_851b282587dcc2 11-13,16-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c677011c5383f6713bd2092caf82908568c181b0",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

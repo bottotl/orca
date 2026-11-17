@@ -1,0 +1,31 @@
+chrome-extension/onex-task-import/README.md
+  s_59aa8139efdaa3::t_2042f247afbc6c 52-53
+chrome-extension/onex-task-import/background.js
+  s_59aa8139efdaa3::t_4a799264f53c0f 161-163
+chrome-extension/onex-task-import/background.test.cjs
+  s_59aa8139efdaa3::t_6d68411a103e64 222-242
+chrome-extension/onex-task-import/content.js
+  s_59aa8139efdaa3::t_18587cd52c51d0 128-131
+chrome-extension/onex-task-import/manifest.json
+  s_59aa8139efdaa3::t_ba3e5a456d570b 4,8-11,17-20
+chrome-extension/onex-task-import/popup.js
+  s_59aa8139efdaa3::t_69a95aa672fc8a 14-16
+chrome-extension/onex-task-import/ui.test.cjs
+  s_59aa8139efdaa3::t_a301c83003501c 28-31,76-79,107,120-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ef88455cdef9ed7428e1d7a738bca9da4d21457d",
+  "prompts": {},
+  "sessions": {
+    "s_59aa8139efdaa3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15207-cf26-7791-a573-1093148cec21",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

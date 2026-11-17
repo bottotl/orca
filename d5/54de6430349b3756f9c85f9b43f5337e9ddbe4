@@ -1,0 +1,23 @@
+src/main/daemon/providers/adapter/daemon-pty-wsl-bridge-exit-finish.ts
+  s_8d72c15822336d::t_2e097d8e38e2ce 15
+src/main/ipc/runtime-environments/runtime-environment-runtime-pinned-send.ts
+  s_8d72c15822336d::t_be6044328f56d3 65
+src/main/plugins/plugin-assistant-journal-session-remap.ts
+  s_8d72c15822336d::t_9b22642b522206 78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d554de6430349b3756f9c85f9b43f5337e9ddbe4",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

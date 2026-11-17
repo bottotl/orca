@@ -1,0 +1,23 @@
+orca.sh
+  s_0dbbb747af1761::t_b39b375b6e871d 1-7,12-27
+  s_0dbbb747af1761::t_2b1951223d944a 28-29
+  s_0dbbb747af1761::t_f2ff43c79b04c8 8-11
+config/scripts/launch-orca-detached.mjs
+  s_0dbbb747af1761::t_2b1951223d944a 1-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1fe958a6b6adee04ebb48bf908463fcc44cea58c",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "GPT-6-Luna-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

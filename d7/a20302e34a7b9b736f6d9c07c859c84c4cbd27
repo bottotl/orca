@@ -1,0 +1,101 @@
+src/packages/dots-runtime/src/paired-execution.ts
+  s_bc94baed5c408a::t_44489d4f3ed4e0 45-49,76-80
+  s_bc94baed5c408a::t_4543d45063a8dc 7-10,14-18,21-26,36-43,56-71,81-84,86-87,93-96,99-101,104-106,114-116,125-127,129-130,133-145
+  s_bc94baed5c408a::t_9683eb2a7fa0b7 1-6,11-13,19-20,27-35,44,50-55,75,85,88-92,97-98,102-103,107-113,117-118,122-124,128,131-132,146
+  s_bc94baed5c408a::t_21b43dd0540b96 72-74,119-121
+src/packages/dots-runtime/src/magpie.ts
+  s_bc94baed5c408a::t_966d0fa7d27fa8 62
+src/packages/dots-runtime/test/jdme-ticket-client-fixture.mjs
+  s_942a0cc53039a7::t_38003ecebef6ff 1-78
+  s_942a0cc53039a7::t_5067b4e22c599a 79-131,135,143-151
+  s_14ce6e44274e30::t_11f27688ad550d 132-134,136-142
+src/packages/dots-runtime/scripts/build.mjs
+  s_bc94baed5c408a::t_63546a12a50431 65-66
+src/packages/dots-runtime/test/paired-execution.test.ts
+  s_bc94baed5c408a::t_977ee5a9ba5f43 135-136,191,195-196,200
+  s_bc94baed5c408a::t_c56cf33f6a150b 73
+  s_33b07f620bbb4d::t_20d95a9b157f59 252-269
+  s_bc94baed5c408a::t_1c395714ca8e60 270-278,281-290,292-297,299-301
+  s_bc94baed5c408a::t_0e9a9889b6ba14 148,150,184-190,192-194,197-199
+  s_14ce6e44274e30::t_938ede2a47e245 302-304
+  s_bc94baed5c408a::t_21b43dd0540b96 172-174,298
+  s_bc94baed5c408a::t_e7fb5e6f76e7a3 3,8-9,72,74-77,156,159,165-169,243-247,250,280,305,309-310,331
+  s_bc94baed5c408a::t_44489d4f3ed4e0 147,149,151,317-319
+  s_14ce6e44274e30::t_cf4a7901ac7268 248-249,251,279,291,306-308
+  s_bc94baed5c408a::t_6262ebdc191b17 1-2,4-7,10-71,78-134,137-146,152-155,157-158,160-164,170-171,175-183,201-242,311-316,320-330
+src/packages/dots-runtime/src/paired-execution-main.ts
+  s_bc94baed5c408a::t_44489d4f3ed4e0 26-27
+  s_bc94baed5c408a::t_9683eb2a7fa0b7 1-4,11-14,18,31
+  s_bc94baed5c408a::t_4543d45063a8dc 5-10,15-17,19-25,28-30
+src/packages/dots-runtime/src/profile.ts
+  s_bc94baed5c408a::t_44489d4f3ed4e0 2,14-18,26,57
+  s_bc94baed5c408a::t_4543d45063a8dc 100-111
+  s_bc94baed5c408a::t_966d0fa7d27fa8 99
+src/packages/dots-runtime/package.json
+  s_bc94baed5c408a::t_63546a12a50431 46-47
+src/main/runtime/rpc/worktree-rm-paired.test-fixture.ts
+  s_bc94baed5c408a::t_e37a9cf243a90a 73-75
+  s_bc94baed5c408a::t_9be3736f185395 72,76
+src/packages/dots-runtime/test/jdme-source.test.mjs
+  s_942a0cc53039a7::t_5067b4e22c599a 9,530-539,570
+  s_942a0cc53039a7::t_38003ecebef6ff 69-71,193,305-320,372-374,378-380,401-402,520-525
+  s_bc94baed5c408a::t_3198570199b75a 11,191-192,194,304,371,375-377,405,526
+src/packages/dots-runtime/src/independent-process-env.ts
+  s_bc94baed5c408a::t_4543d45063a8dc 1-18,20-36
+  s_bc94baed5c408a::t_977ee5a9ba5f43 19
+src/packages/dots-runtime/README.md
+  s_bc94baed5c408a::t_0e9a9889b6ba14 371-421
+src/packages/dots-runtime/test/native-paired-execution.mjs
+  s_bc94baed5c408a::t_e7fb5e6f76e7a3 72
+  s_bc94baed5c408a::t_1c395714ca8e60 15-21,47-52,58-62,74-87,91-101
+  s_14ce6e44274e30::t_45d342f1ff3480 14,88-90
+  s_bc94baed5c408a::t_61cadd5eba2bd3 1-13,22-46,53-57,63-71,73,102-103
+src/packages/dots-runtime/src/main.ts
+  s_bc94baed5c408a::t_966d0fa7d27fa8 10,95
+pnpm-lock.yaml
+  s_14ce6e44274e30::t_ba26713b6123d1 813-818
+src/packages/dots-runtime/UPSTREAM.json
+  s_14ce6e44274e30::t_aec5b633649160 5,9,27,67,79,90,143
+src/packages/dots-runtime/upstream
+  s_14ce6e44274e30::t_a77689b65b2515 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d7a20302e34a7b9b736f6d9c07c859c84c4cbd27",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_33b07f620bbb4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a5-6729-7872-b721-e71c21073ccc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_942a0cc53039a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a6-b0da-7313-9839-12a2f868cbd6",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_bc94baed5c408a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a6-09cc-7140-a939-17da26e248cd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

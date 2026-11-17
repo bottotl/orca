@@ -1,0 +1,145 @@
+src/main/dots-memory/memory-host-guard.ts
+  s_a08a49d5cd10d0::t_46d22a2182cc04 1,68-73,90-91
+  s_a08a49d5cd10d0::t_e3488d0037f4fe 2-3,74-89
+src/main/dots-memory/memory-file-write-receipt.ts
+  s_a08a49d5cd10d0::t_f81fb34d836677 1-58
+src/main/dots-memory/openclaw/memory-write-provenance-observer.ts
+  s_a08a49d5cd10d0::t_eaa9d08abb31b8 1-180
+docs/dots-openclaw-memory-implementation.md
+  s_a08a49d5cd10d0::t_96a046ddfc21e2 503-504
+  s_a08a49d5cd10d0::t_785b5a2536b108 3,9,501-502
+  s_a08a49d5cd10d0::t_60a0a698af1f24 17-23,106-110,120-127,247-252,436-442,479-500
+  s_a08a49d5cd10d0::t_6ed76a24db7fe2 505-506
+src/main/dots-memory/memory-core-snapshot.ts
+  s_a08a49d5cd10d0::t_46d22a2182cc04 17-18,75
+  s_a08a49d5cd10d0::t_64bf9692bfa66c 1-5,27-31,35,37-38,58-61,123-129
+  s_a08a49d5cd10d0::t_8fcc57c2da9db1 108
+  s_a08a49d5cd10d0::t_18149abe4e06dc 19-20,76-81
+  s_a08a49d5cd10d0::t_bde7665e72d445 8,105
+  s_a08a49d5cd10d0::t_15d422498e010c 82-84
+  s_a08a49d5cd10d0::t_0f868582b95271 102-104
+  s_a08a49d5cd10d0::t_b42abf3537e475 106-107
+  s_a08a49d5cd10d0::t_2d07248504714c 109-111,120-122
+  s_a08a49d5cd10d0::t_71e254fe2dc873 130-132
+  s_3d470879eea73b::t_112dfa199fae3b 22-25,64-65,85,95-101,112-119,133-135
+src/main/runtime/rpc/methods/assistant-memory.ts
+  s_a08a49d5cd10d0::t_2b071b31cdae9d 2-5,10-11,57-85
+  s_a08a49d5cd10d0::t_bacfb2ccd53dce 1,42
+src/main/dots-memory/memory-file-write-rpc.test.ts
+  s_a08a49d5cd10d0::t_01d9d7c8a98bcd 24,196,216-220,224-226,230,234,236,249,263-264,266,272-297,318
+  s_a08a49d5cd10d0::t_20939c48f39a60 1-2,214,245,261,302,320-396
+  s_a08a49d5cd10d0::t_3ad35500d5e6be 3,160-166
+  s_a08a49d5cd10d0::t_37d53c5da21de2 4-16,21-23,25-108,123-159,167-193,231,235,239,246,269-271,298,319
+  s_a08a49d5cd10d0::t_423a42a0c9b759 20,109-122
+  s_a08a49d5cd10d0::t_4e326efea041a9 17-19,194-195,197-213,215,221-223,227-229,232-233,237-238,240-244,247-248,250-260,262,265,267-268,299-301,303-317
+src/main/dots-memory/memory-file-write-invocation.ts
+  s_a08a49d5cd10d0::t_2b071b31cdae9d 3-92,94,113-114
+  s_a08a49d5cd10d0::t_bacfb2ccd53dce 1-2,104,106-112
+  s_a08a49d5cd10d0::t_01d9d7c8a98bcd 93,95-103,105
+src/main/runtime/rpc/dispatcher.ts
+  s_a08a49d5cd10d0::t_091161e0095992 282-286,295
+src/main/dots-memory/memory-capabilities.ts
+  s_a08a49d5cd10d0::t_091161e0095992 64
+  s_a08a49d5cd10d0::t_2b071b31cdae9d 7-9
+  s_a08a49d5cd10d0::t_1c98f5224b3dbb 6
+src/main/dots-memory/memory-core-snapshot.test.ts
+  s_a08a49d5cd10d0::t_c49c932995ac4b 241-244
+  s_a08a49d5cd10d0::t_2cd61916aa247f 14-15,227-231,233-240,245-254,256-259
+  s_a08a49d5cd10d0::t_598b41a3ff0ec4 232,255
+  s_a08a49d5cd10d0::t_e337a30712323f 260-261
+src/main/dots-memory/memory-qualified-core-files.ts
+  s_a08a49d5cd10d0::t_64bf9692bfa66c 123-124
+  s_a08a49d5cd10d0::t_c5d3ef3b8dc5c7 1-11,13-23,25-31,33-36,38-64,66-122,125-138
+  s_a08a49d5cd10d0::t_8966c64c8d4a54 12,24,32,37,65
+src/cli/memory-mcp-server.ts
+  s_a08a49d5cd10d0::t_2b071b31cdae9d 1,15-18,55-56,61,64,66-85,90-91,95-98,100-104
+src/main/dots-memory/memory-store.ts
+  s_a08a49d5cd10d0::t_f81fb34d836677 6-7,203-211
+  s_a08a49d5cd10d0::t_bacfb2ccd53dce 3-4,201
+  s_a08a49d5cd10d0::t_091161e0095992 197-200,202
+  s_a08a49d5cd10d0::t_2b071b31cdae9d 1-2,5
+  s_a08a49d5cd10d0::t_5fb9b550fe167e 212
+src/main/dots-memory/memory-file-write-admission.ts
+  s_a08a49d5cd10d0::t_2b071b31cdae9d 4-8,31-32,35,40-42,44-57
+  s_a08a49d5cd10d0::t_bacfb2ccd53dce 12-25,33,36-39,43
+  s_a08a49d5cd10d0::t_091161e0095992 26-30,34,58
+  s_a08a49d5cd10d0::t_98fe7996436d6e 1-3,9-11
+src/main/dots-memory/openclaw/file-write-schema.ts
+  s_a08a49d5cd10d0::t_2b071b31cdae9d 1-6
+src/main/dots-memory/memory-core-render.ts
+  s_a08a49d5cd10d0::t_46d22a2182cc04 3,5,10-19,22-23,25,28-29,31-32,34-35,47,50-95
+src/main/dots-memory/memory-file-write-tool.ts
+  s_a08a49d5cd10d0::t_f81fb34d836677 1,41,163-173,178
+  s_a08a49d5cd10d0::t_bacfb2ccd53dce 226-237
+  s_a08a49d5cd10d0::t_a770e6daf09ba7 2-40,42-162,174-177,179-225,238
+src/shared/openclaw/file-write-schema.ts
+  s_a08a49d5cd10d0::t_091161e0095992 1-37
+src/main/dots-memory/memory-artifact-native-binding.ts
+  s_a08a49d5cd10d0::t_a770e6daf09ba7 14
+src/main/dots-memory/memory-mcp-stdio.test.ts
+  s_a08a49d5cd10d0::t_bad7a1c5440ec9 128-133
+src/shared/orchestration-rpc-contract.ts
+  s_a08a49d5cd10d0::t_091161e0095992 84-88
+src/shared/openclaw/memory-runtime-contract.ts
+  s_a08a49d5cd10d0::t_091161e0095992 3-5
+src/main/dots-memory/openclaw/UPSTREAM.json
+  s_a08a49d5cd10d0::t_e277b163703cac 1113
+  s_a08a49d5cd10d0::t_acec932a7a3ff6 1011-1012,1103-1111,1116-1118,1123
+  s_a08a49d5cd10d0::t_037cbc0c13b272 1112,1114-1115,1119-1122
+src/main/dots-memory/openclaw/memory-automatic-injection.ts
+  s_a08a49d5cd10d0::t_c5d3ef3b8dc5c7 1-7
+src/shared/agent-session-caller-method.ts
+  s_a08a49d5cd10d0::t_091161e0095992 10
+src/main/dots-memory/memory-file-write-tool.test.ts
+  s_a08a49d5cd10d0::t_3ad35500d5e6be 1-64
+  s_a08a49d5cd10d0::t_bbf36f42d3d5ec 65-183
+src/main/dots-memory/memory-core-receipt.ts
+  s_a08a49d5cd10d0::t_ee9dd685510562 98,102-103,105-113
+  s_a08a49d5cd10d0::t_64bf9692bfa66c 38-41
+  s_a08a49d5cd10d0::t_138beae34bc79a 10-33,50-76,89,91,115
+  s_a08a49d5cd10d0::t_bf4bd00b5e9b5e 79-81
+  s_a08a49d5cd10d0::t_9560e32c8bd2cd 7-9
+  s_a08a49d5cd10d0::t_23fe82eedc2e8f 34-37
+  s_a08a49d5cd10d0::t_367f3ff4be0b24 42-44,47-49
+  s_a08a49d5cd10d0::t_8bc6f73e6d9e44 77-78
+  s_a08a49d5cd10d0::t_44cb226d0f2b6b 82-84,86-88
+  s_a08a49d5cd10d0::t_ea02e70a1e5dc8 90
+  s_a08a49d5cd10d0::t_61762d98988dc5 92-97
+  s_a08a49d5cd10d0::t_cccdc3e32b369a 99-101
+  s_a08a49d5cd10d0::t_49e74b784def97 104
+  s_a08a49d5cd10d0::t_ac322b36726e80 114
+  s_a08a49d5cd10d0::t_e4a8f4f1df2764 116-118
+  s_3d470879eea73b::t_1e42aac7b82c10 1-6,45-46,85,119-122
+src/main/runtime/rpc/core.ts
+  s_a08a49d5cd10d0::t_091161e0095992 179-183,216-220
+src/main/dots-memory/memory-workspace-files.ts
+  s_a08a49d5cd10d0::t_bd855767e15d70 2-3,70-96,98,175
+src/cli/memory-mcp-server.test.ts
+  s_a08a49d5cd10d0::t_93415e932d774c 1,10-13,180-220
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_a08a49d5cd10d0::t_eb67c5963600cc 101-102,838
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5f80d8390335b0766f2ea2065558a72a640bf597",
+  "prompts": {},
+  "sessions": {
+    "s_3d470879eea73b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15961-7d17-7091-9f2f-c8f4ab77a934",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

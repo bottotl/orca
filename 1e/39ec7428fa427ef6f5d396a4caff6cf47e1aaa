@@ -1,0 +1,300 @@
+src/main/runtime/rpc/methods/assistant-memory.ts
+  s_a08a49d5cd10d0::t_6b93589a7ecd03 18
+  s_a08a49d5cd10d0::t_b0de0e1a583eed 36-38
+  s_a08a49d5cd10d0::t_03874453868ef1 1-6,8-12,17,19,21-35,39-49,58,60-67,69-97
+  s_a08a49d5cd10d0::t_2fba915c32085a 68
+  s_a08a49d5cd10d0::t_51cd395c15827e 52-57,59
+  s_a08a49d5cd10d0::t_4ae4600e915b01 7,13-16,20,50-51,98-99
+src/main/dots-memory/openclaw/UPSTREAM.json
+  s_a08a49d5cd10d0::t_e277b163703cac 380,1013
+  s_a08a49d5cd10d0::t_7c9b78cb7cc9fb 675-681,696-712,1007-1012,1015-1016,1030
+  s_a08a49d5cd10d0::t_8c0ab43d6a9db1 381-386,1014,1017
+src/main/runtime/plugin-assistant-launch-instructions.ts
+  s_a08a49d5cd10d0::t_e96929e3c92542 11,47
+  s_a08a49d5cd10d0::t_6a09e835019f54 22-28
+  s_a08a49d5cd10d0::t_57b6bf12170b90 12,21,51-54
+  s_a08a49d5cd10d0::t_f3ca918c5d067d 13,48
+  s_a08a49d5cd10d0::t_57a0effeeb73fa 39-40
+src/main/runtime/structured-agent-mcp-launch.test.ts
+  s_a08a49d5cd10d0::t_e0a3bd2e7b2838 7-8,10-19,46,59,66
+  s_a08a49d5cd10d0::t_b7f7ba265802e2 2-5,28-36,60-65
+  s_a08a49d5cd10d0::t_289798052c6e40 1,6,9,20-27,37-45,47-58,67-68
+src/main/ai-vault/session-scanner-service-protocol.ts
+  s_a08a49d5cd10d0::t_92cda1e2679058 38,50
+  s_a08a49d5cd10d0::t_02f4181ff15d13 19-22
+  s_a08a49d5cd10d0::t_e174304cd33137 51,105,140
+src/main/runtime/plugin-assistant-capability-instructions.ts
+  s_a08a49d5cd10d0::t_21738e51937657 14
+  s_a08a49d5cd10d0::t_e96929e3c92542 8-9
+src/cli/assistant-memory-handler-group.ts
+  s_a08a49d5cd10d0::t_4ae4600e915b01 1-2,6
+  s_a08a49d5cd10d0::t_51cd395c15827e 3,5
+  s_a08a49d5cd10d0::t_deb84e44672e7a 4
+src/cli/index.ts
+  s_a08a49d5cd10d0::t_42cf8067224af5 70-78
+src/cli/handlers/assistant-memory.ts
+  s_a08a49d5cd10d0::t_4ae4600e915b01 1,9-10,12,29,34,62,68
+  s_a08a49d5cd10d0::t_306d6bfd8f2015 3-8,13-23,27-28,30-33,41-42,63-64,67
+  s_a08a49d5cd10d0::t_b0de0e1a583eed 58
+  s_a08a49d5cd10d0::t_00bf22fd52f563 24-26,43-52,55-56,59-61
+  s_a08a49d5cd10d0::t_51cd395c15827e 2,54,57,65-66
+  s_a08a49d5cd10d0::t_fcfe0620531f03 11,35-40,53
+src/shared/agent-session-caller-method.ts
+  s_a08a49d5cd10d0::t_93ba75277f6a6d 8-10
+src/cli/runtime/assistant-session-envelope.test.ts
+  s_a08a49d5cd10d0::t_241a4df1025a70 72,82-83
+  s_a08a49d5cd10d0::t_4bc1cb9bf8788f 67-69,73-81
+  s_a08a49d5cd10d0::t_4d788c852fe8a8 66,70-71,84
+src/cli/handler-group-manifest.ts
+  s_a08a49d5cd10d0::t_4ae4600e915b01 3,34
+src/main/runtime/structured-agent-mcp-launch.ts
+  s_a08a49d5cd10d0::t_57a0effeeb73fa 40-42
+  s_a08a49d5cd10d0::t_8dfcdfd10b1166 1-39,43-46
+src/main/runtime/assistant-memory-core-context.ts
+  s_a08a49d5cd10d0::t_89bf1f2c9fe4fa 6-7,13,19,22,24
+  s_a08a49d5cd10d0::t_57b6bf12170b90 1-5,8-12,14,16-18,27-31
+  s_a08a49d5cd10d0::t_65eab92b89b161 15
+  s_a08a49d5cd10d0::t_6a09e835019f54 20-21,23,25-26
+src/main/runtime/assistant-memory-instructions.ts
+  s_a08a49d5cd10d0::t_2d0fc7c895db5c 1,4
+  s_a08a49d5cd10d0::t_529b3c133a5415 5-6,13,16-19,21-31,34,36
+  s_a08a49d5cd10d0::t_57a0effeeb73fa 9-12
+  s_a08a49d5cd10d0::t_e96929e3c92542 7-8,14-15,20,32-33,35,37-40
+  s_a08a49d5cd10d0::t_6adca450e7df9b 2-3
+src/main/runtime/assistant-memory-mcp-launch.ts
+  s_a08a49d5cd10d0::t_8abd05680e92b9 80,95-96
+  s_a08a49d5cd10d0::t_e60b6a19a949bc 2-17,22-59,69-70,79,81-91,98-99,110
+  s_a08a49d5cd10d0::t_57a0effeeb73fa 18-21,60-67,92-94,97,100-109
+  s_a08a49d5cd10d0::t_2e2e92557e0e4f 1,68,71,73-78
+  s_a08a49d5cd10d0::t_5fe12272ea6abc 72
+src/main/runtime/workspaces/workspace-process-listing.ts
+  s_a08a49d5cd10d0::t_42cf8067224af5 29,254-255
+src/main/runtime/rpc/assistant-session-caller.test.ts
+  s_a08a49d5cd10d0::t_93ba75277f6a6d 21-23
+src/shared/openclaw/memory-cli-number-option.ts
+  s_a08a49d5cd10d0::t_306d6bfd8f2015 1,3-4,7,9,11,14-16,19-21,24-27,29-31,33,35-37,39-41,46,49
+  s_a08a49d5cd10d0::t_00bf22fd52f563 2,5-6,8,10,12-13,17-18,22-23,28,32,34,38,42-45,47-48
+docs/audits/dots-openclaw-memory-review-2026-10-20.md
+  s_a08a49d5cd10d0::t_8617f0c22df793 1-2,4,7-8,10-13,15,17,19,29-35,82,89,91,93
+  s_a08a49d5cd10d0::t_c51f757f748d7b 6
+  s_a08a49d5cd10d0::t_dc19b5ef6d6d56 3,14,16,18,20-28,36-81,83-88,90,92,94
+  s_a08a49d5cd10d0::t_5bad299649ba93 5
+  s_a08a49d5cd10d0::t_548a8c43f7519a 133-140
+  s_a08a49d5cd10d0::t_67269a26f3f14a 141-146
+  s_a08a49d5cd10d0::t_e557dc8b3ca9a8 123-132
+  s_a08a49d5cd10d0::t_eec4487902563d 95-112
+  s_a08a49d5cd10d0::t_ddc2ee6c66c14d 113-122
+  s_a08a49d5cd10d0::t_e6a457bcea8083 9
+docs/audits/dots-openclaw-memory-subagent-review-2026-10-20.md
+  s_a08a49d5cd10d0::t_79beb91d32948d 1-2,4-12,14-28,30-38,40-52,54-66,68-117
+  s_a08a49d5cd10d0::t_e6a457bcea8083 3,13,29,39,53,67
+src/main/runtime/rpc/methods/index.ts
+  s_a08a49d5cd10d0::t_4ae4600e915b01 2,110
+src/main/dots-memory/memory-mcp-stdio.test.ts
+  s_a08a49d5cd10d0::t_49e71bb2c6582c 19,32-38,90-93,95-97,103-106,110-112,119-120,127-133,138-139,144,146-147,150-152,155-157,160-163
+  s_a08a49d5cd10d0::t_bcbdf65fcd70f0 338,344
+  s_a08a49d5cd10d0::t_6d95aeae849bc9 4-5,20-30,64-79,101,165,177-239,246-262,264-295,299-337,339-343,345-347
+  s_a08a49d5cd10d0::t_d9d73ecab16559 263
+  s_a08a49d5cd10d0::t_69d7bffc283bd6 123,125
+  s_a08a49d5cd10d0::t_15efd1a305a9f2 1-3,6-18,31,39-43,47-63,80-89,94,98-100,102,107-109,113-117,121-122,134-137,140-143,145,148-149,153-154,158-159,164,166-176,348
+  s_a08a49d5cd10d0::t_9181b2d8da8196 118,124,126
+  s_a08a49d5cd10d0::t_74f24184168363 44-46
+  s_a08a49d5cd10d0::t_0bcb00f5acc3cd 240-245,296-298
+src/shared/openclaw/memory-tool-contract.test.ts
+  s_a08a49d5cd10d0::t_301b034fdd3565 56-59,68-70,78-83
+  s_a08a49d5cd10d0::t_ff2cfbe8d6bc34 1-9,25-36,38-50,52-55,60-66,71-76,84-99
+  s_a08a49d5cd10d0::t_9fbb6e6d1c6002 15-24,37,51,67,77
+  s_a08a49d5cd10d0::t_8b55693f58e8b0 10-14
+src/main/runtime/plugin-assistant-native.test.ts
+  s_a08a49d5cd10d0::t_1fcbf78d08755a 33-37,414-415
+  s_a08a49d5cd10d0::t_80d35703f69def 16,170-183,188-189,202-206,214,428
+  s_a08a49d5cd10d0::t_f8033dc63738fe 32
+  s_a08a49d5cd10d0::t_9065f702df8a77 25-26,394,399-413,416-427
+  s_a08a49d5cd10d0::t_11802aef59b164 184-187,190-201,207-213
+  s_a08a49d5cd10d0::t_7fcceb6782ea4b 392
+src/main/runtime/rpc/errors.ts
+  s_a08a49d5cd10d0::t_03bdd7727667a7 11
+  s_a08a49d5cd10d0::t_6b93589a7ecd03 187-188
+  s_a08a49d5cd10d0::t_52fc2ed190a75f 189
+src/cli/specs/assistant-memory.ts
+  s_a08a49d5cd10d0::t_4ae4600e915b01 1
+  s_a08a49d5cd10d0::t_00bf22fd52f563 6-7
+  s_a08a49d5cd10d0::t_51cd395c15827e 2-3,11,15-17
+  s_a08a49d5cd10d0::t_deb84e44672e7a 4-5,8-10,12-14
+src/main/dots-memory/memory-cli-search-owner.test.ts
+  s_a08a49d5cd10d0::t_f44dcfae9af472 177-178,180,187,192-206
+  s_a08a49d5cd10d0::t_9fd419b237a98a 1-176,179,181-186,188-191,207-247
+src/main/ai-vault/session-scanner-service-spawn.ts
+  s_a08a49d5cd10d0::t_02f4181ff15d13 3-6,131-134
+  s_a08a49d5cd10d0::t_92cda1e2679058 135
+  s_a08a49d5cd10d0::t_d82e04d3e5480e 136-137
+src/cli/command-scoped-flag-help.ts
+  s_a08a49d5cd10d0::t_deb84e44672e7a 7-11
+  s_a08a49d5cd10d0::t_c889f03802b583 12
+src/cli/args.test.ts
+  s_a08a49d5cd10d0::t_fcfe0620531f03 174-191
+src/shared/openclaw/cli-search-output.ts
+  s_a08a49d5cd10d0::t_deb84e44672e7a 1-64
+src/main/runtime/structured-agent-runtime-registrations.ts
+  s_a08a49d5cd10d0::t_57a0effeeb73fa 53-71,103-134
+  s_a08a49d5cd10d0::t_72c56f7af1ab0b 2,135
+src/cli/memory-mcp-server.ts
+  s_a08a49d5cd10d0::t_8c633379953e49 94
+  s_a08a49d5cd10d0::t_7bc9030765b71e 1-17,19-39,41-42,46-67,69-80,84-93,95-98
+  s_a08a49d5cd10d0::t_b8ff1b33df01a7 43-45,81-83
+  s_a08a49d5cd10d0::t_82861ae7b92a9b 18,40
+  s_a08a49d5cd10d0::t_bcde38a68f10ad 68
+docs/dots-openclaw-memory-implementation.md
+  s_a08a49d5cd10d0::t_ef6fd266332f29 130,177,180,182,184-185,197,443
+  s_a08a49d5cd10d0::t_c55f95dfbcd153 299-300
+  s_a08a49d5cd10d0::t_8dd693b498cd81 95,98,101-102,116,159-160
+  s_a08a49d5cd10d0::t_5456cb79d775ad 89,97,99-100,103
+  s_a08a49d5cd10d0::t_4fc3368173f5e1 41,53,222-260
+  s_a08a49d5cd10d0::t_c9a0fb1c7ce298 46,57-68,123,132
+  s_a08a49d5cd10d0::t_baac88a1d857fd 146
+  s_a08a49d5cd10d0::t_8b37b1477cf665 6,8,16-17,19-27,29
+  s_a08a49d5cd10d0::t_06fcf3f63f73ac 1-2,4,37,40,42-43,54,86,136-137,139-145,147,173,175-176,178-179,181,183,435-438,455
+  s_a08a49d5cd10d0::t_f2b8c29487952c 198-201
+  s_a08a49d5cd10d0::t_0d34483feb0687 44-45,47,138,148-154,161,166-171
+  s_a08a49d5cd10d0::t_90ad5bba386cfa 55-56,69-72,74-85
+  s_a08a49d5cd10d0::t_65a5fa1766b664 273,284-298,301
+  s_a08a49d5cd10d0::t_d13b5650ab8325 34-35
+  s_a08a49d5cd10d0::t_edc5ef7ef086cf 412-418
+  s_a08a49d5cd10d0::t_b8e56e1df164f5 442
+  s_a08a49d5cd10d0::t_1bc3ebd2aef24b 419-422,424,426,431-434
+  s_a08a49d5cd10d0::t_7d5a906438e141 186
+  s_a08a49d5cd10d0::t_52c25d95d61294 261-272,274-282,302
+  s_a08a49d5cd10d0::t_949f0ed85f3e82 3,7,9-11,439,441,444-454,456
+  s_a08a49d5cd10d0::t_548a8c43f7519a 395-396
+  s_a08a49d5cd10d0::t_19cc75f12e241c 357-384
+  s_a08a49d5cd10d0::t_8aa1ec21db0bc4 283
+  s_a08a49d5cd10d0::t_1045123dc0bef5 331,334-335
+  s_a08a49d5cd10d0::t_57526a4fdc241b 5,457-462
+  s_a08a49d5cd10d0::t_f2df430aed4527 31-33
+  s_a08a49d5cd10d0::t_acada400f8f98e 303-318,321-322
+  s_a08a49d5cd10d0::t_e743853bc23767 319-320
+  s_a08a49d5cd10d0::t_16088ba26307e6 337-356
+  s_a08a49d5cd10d0::t_be161f8e14e4f0 48-50,52,118,121-122,124-129,131,133,155-156
+  s_a08a49d5cd10d0::t_fea87426969c31 210-212,217
+  s_a08a49d5cd10d0::t_05d3ed2cb0c58d 134-135,196
+  s_a08a49d5cd10d0::t_709c9f5bb251c3 218-221
+  s_a08a49d5cd10d0::t_b5dc8d1cfd1d00 464-465
+  s_a08a49d5cd10d0::t_693f38f27e8db7 113,423,425,427-430
+  s_a08a49d5cd10d0::t_4c56765433d3bb 202-209
+  s_a08a49d5cd10d0::t_67269a26f3f14a 398-410
+  s_a08a49d5cd10d0::t_843acfb2aa3bd1 164-165,213-216
+  s_a08a49d5cd10d0::t_84d2a5cc0b9353 12-15,18,28,30,36,38-39,73,104-112,114-115,117,119,172,174,397,411
+  s_a08a49d5cd10d0::t_142b94ad6229ec 120
+  s_a08a49d5cd10d0::t_81586170fe3c13 162-163
+  s_a08a49d5cd10d0::t_3a5afee8436b73 323-330,332-333,336
+  s_a08a49d5cd10d0::t_f7f66e6a4bf447 385-394
+  s_a08a49d5cd10d0::t_5496afc2329e8e 51,87-88,90-94,96,157-158,187-195,440
+  s_a08a49d5cd10d0::t_918d7a3f607421 463,466
+docs/audits/dots-openclaw-memory-stage4-claude-review-2026-10-20.md
+  s_a08a49d5cd10d0::t_918d7a3f607421 1-63
+src/cli/handlers/assistant-memory.test.ts
+  s_a08a49d5cd10d0::t_9fd419b237a98a 96-98,102-108
+  s_a08a49d5cd10d0::t_3a590b390f0954 33,51
+  s_a08a49d5cd10d0::t_bb50827ad382c9 74,126
+  s_a08a49d5cd10d0::t_00bf22fd52f563 12-26,28-30,34-50,56-73,80,83-89,116-125
+  s_a08a49d5cd10d0::t_758ec5cc62cb07 99
+  s_a08a49d5cd10d0::t_5abea49b815ecb 1-10,27,31,52-55,77,91,93-94,101,109-112,127,130,133-141
+  s_a08a49d5cd10d0::t_fcfe0620531f03 81-82
+  s_a08a49d5cd10d0::t_6af15963c8e733 11,32,75-76,78-79,90,92,95,100,113-115,128-129,131-132
+docs/audits/dots-openclaw-memory-v2-review-2026-10-20.md
+  s_a08a49d5cd10d0::t_78df78e8b3a5c0 75-102
+  s_a08a49d5cd10d0::t_709c9f5bb251c3 1,5,103-163
+  s_a08a49d5cd10d0::t_d0a355241db42e 198-210
+  s_a08a49d5cd10d0::t_0f1c2e3a57d374 188-195
+  s_a08a49d5cd10d0::t_3055816be58271 164-187
+  s_a08a49d5cd10d0::t_e679016a975e46 3-4
+  s_a08a49d5cd10d0::t_f66a560938a775 211-223
+  s_a08a49d5cd10d0::t_b21d2262e2b139 196-197
+  s_a08a49d5cd10d0::t_c51f757f748d7b 2,6-74
+src/main/runtime/assistant-memory-instructions.test.ts
+  s_a08a49d5cd10d0::t_b190b756a11b35 60,65
+  s_a08a49d5cd10d0::t_29e3b066bc4764 5-6,44-45,57-58
+  s_a08a49d5cd10d0::t_e77b7ed8f2bff0 8,10-15,24-26,29-32,46-49,61-62
+  s_a08a49d5cd10d0::t_65eab92b89b161 63-64
+  s_a08a49d5cd10d0::t_2d0fc7c895db5c 4,7,16,23
+  s_a08a49d5cd10d0::t_9ac1bfef4dd520 17-22,34-43,50-56
+  s_a08a49d5cd10d0::t_e96929e3c92542 1-3,9,27-28,33,59
+src/main/ai-vault/session-scanner-service-entry.ts
+  s_a08a49d5cd10d0::t_02f4181ff15d13 84-87
+  s_a08a49d5cd10d0::t_92cda1e2679058 14,83
+  s_a08a49d5cd10d0::t_664010c572cd6a 88
+.gitignore
+  s_a08a49d5cd10d0::t_0c942cd2180f0f 107,117
+  s_a08a49d5cd10d0::t_79beb91d32948d 115-116
+  s_a08a49d5cd10d0::t_06fcf3f63f73ac 106
+  s_a08a49d5cd10d0::t_ac2c4571a69851 105,114
+  s_a08a49d5cd10d0::t_918d7a3f607421 118
+src/cli/specs/index.ts
+  s_a08a49d5cd10d0::t_4ae4600e915b01 3,47
+src/cli/args.ts
+  s_a08a49d5cd10d0::t_00bf22fd52f563 236-239
+  s_a08a49d5cd10d0::t_deb84e44672e7a 140
+src/main/claude/claude-structured-launch-resolution.ts
+  s_a08a49d5cd10d0::t_72c56f7af1ab0b 44
+src/main/runtime/structured-agent-session-runtime.ts
+  s_a08a49d5cd10d0::t_74f24184168363 67,73
+src/main/runtime/assistant-memory-core-context.test.ts
+  s_a08a49d5cd10d0::t_9dd1b02c2d1948 10-11,53,56-60,70,73-76,80-85,89-96
+  s_a08a49d5cd10d0::t_6a09e835019f54 20-25,30-32,37-42,119-126
+  s_a08a49d5cd10d0::t_0553b637c638a9 87-88
+  s_a08a49d5cd10d0::t_57b6bf12170b90 1-9,12-19,26-29,33-36,43-50,52,54-55,107-118,127-138
+  s_a08a49d5cd10d0::t_65eab92b89b161 51,86
+  s_a08a49d5cd10d0::t_70a1f77cc5679f 61-69,71-72,77-79,97-106
+src/cli/command-spec.ts
+  s_a08a49d5cd10d0::t_deb84e44672e7a 16
+docs/assistant-architecture.md
+  s_a08a49d5cd10d0::t_9e4693317d37fe 12
+  s_a08a49d5cd10d0::t_8b37b1477cf665 11
+  s_a08a49d5cd10d0::t_ba0bc25891b7eb 19,41,98,163,189-190,213
+docs/audits/dots-openclaw-memory-claude-review-2026-10-20.md
+  s_a08a49d5cd10d0::t_c1cc94a5d068ef 1-2,4-176
+  s_a08a49d5cd10d0::t_e6a457bcea8083 3
+src/cli/memory-mcp-server.test.ts
+  s_a08a49d5cd10d0::t_82861ae7b92a9b 16,20-26,98-99,147,149,151-152,156,159,166,169,171-173
+  s_a08a49d5cd10d0::t_bcde38a68f10ad 102,105-110
+  s_a08a49d5cd10d0::t_7bc9030765b71e 1-15,17-19,27-36,40-45,55-70,75,82-89,92-94,100-101,103-104,111,115-120,124,135,139-141,144,174
+  s_a08a49d5cd10d0::t_5d43f1ceb1ff52 136,138,145-146,148,150,153-155,157-158,160-165,167-168,170
+  s_a08a49d5cd10d0::t_b8ff1b33df01a7 37-39,46-54,71-74,76-81,90-91,95-97,112-114,121-123,125-134,137,142-143
+docs/dots-openclaw-memory-plan.md
+  s_a08a49d5cd10d0::t_949f0ed85f3e82 247-254
+  s_a08a49d5cd10d0::t_06fcf3f63f73ac 8,204
+  s_a08a49d5cd10d0::t_8b37b1477cf665 64-65,236
+  s_a08a49d5cd10d0::t_9e4693317d37fe 2,4,6,10,12,14,18,20,22,24,26,28,39,41,43,45,47,51,59,61,63,67,69,90,119,121,123,125,129,131,133,135,137,139,141,143,145,147,149,171,173,175,187,189,191,193,197
+  s_a08a49d5cd10d0::t_e679016a975e46 15-16,56,86,108,110,112,122,142,201,260,268-269
+  s_a08a49d5cd10d0::t_d27661db752beb 3,38,68,70-78,83-85,87-89,91-94,96,159,208-209,272-273
+  s_a08a49d5cd10d0::t_7d3b32bf1e3aa5 1,5,9,11,13,17,19,21,23,25,27,29-30,32-37,40,42,44,46,48-50,52-55,57,60,62,66,95,97-107,109,111,113-118,120,124,130,132,134,138,140,144,146,148,150-158,161-170,172,174,176,188,190,192,194-196,198-200,203,205-207,210-211,255-259,261-266
+  s_a08a49d5cd10d0::t_c5675f12c273c5 31,58,136
+  s_a08a49d5cd10d0::t_e7b2294c836ad5 79-82,202
+  s_a08a49d5cd10d0::t_e6c3b43d9a7c22 126-127,160,177-186,267
+  s_a08a49d5cd10d0::t_0a8fb9d206d5ae 128,212-235,237-246,270-271
+  s_a08a49d5cd10d0::t_a49ed79edc13e4 7
+src/main/dots-memory/memory-host-guard.ts
+  s_a08a49d5cd10d0::t_b29d29435d5a48 60,65
+  s_a08a49d5cd10d0::t_89bf1f2c9fe4fa 1-32,36-59,61-64,66-67
+  s_a08a49d5cd10d0::t_b2b00ab4b134a5 33-35
+docs/dots-openclaw-memory-plan-v1-2026-10-20.md
+  s_a08a49d5cd10d0::t_d8f8836058d041 1-143
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_a08a49d5cd10d0::t_003957e02d62b9 98-102,833-836
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1e39ec7428fa427ef6f5d396a4caff6cf47e1aaa",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

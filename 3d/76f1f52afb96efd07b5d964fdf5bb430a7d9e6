@@ -1,0 +1,24 @@
+src/renderer/src/app-shell/use-app-startup-hydration.ts
+  h_cf22a3ce03466f 41,200-205,210,216-218,220
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotsPage.tsx
+  h_cf22a3ce03466f 155-156
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-workspace.test.ts
+  h_cf22a3ce03466f 14-19,60-61,88
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-workspace.ts
+  h_cf22a3ce03466f 152-156
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-startup-session.test.ts
+  h_cf22a3ce03466f 1-56
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-startup-session.ts
+  h_cf22a3ce03466f 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3d76f1f52afb96efd07b5d964fdf5bb430a7d9e6",
+  "prompts": {},
+  "humans": {
+    "h_cf22a3ce03466f": {
+      "author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+src/renderer/src/components/dots/CloudDotsOverview.tsx
+  s_8d72c15822336d::t_e17634776c4554 61
+src/renderer/src/components/dots/DotsExecutionDevice.tsx
+  s_8d72c15822336d::t_4c8bbd30240cb9 74
+src/renderer/src/components/dots/DotsPlanTarget.tsx
+  s_8d72c15822336d::t_b1bc1ba6e6e8d8 59
+src/renderer/src/components/group-chat/GroupThreadTitleActions.tsx
+  s_8d72c15822336d::t_0077e1348a1c61 57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e4b11af152880d4e5c2af794a67a05a120a775a3",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+src/main/runtime/session-tabs/structured-session-create-support.ts
+  s_5cc4f9aee4bf45::t_80614c5488273a 29,35
+src/main/runtime/session-lifecycle/projection/build-headless-mobile-session-browser-tabs.ts
+  s_5cc4f9aee4bf45::t_81f30ebc6a29d6 313-323
+src/main/runtime/session-tabs/structured-agent-session-tab-restore-promises.ts
+  s_5cc4f9aee4bf45::t_80614c5488273a 1-2,70-116
+  s_5cc4f9aee4bf45::t_81f30ebc6a29d6 9-11,22-29,31-38,44-49
+  s_5cc4f9aee4bf45::t_8aa00ccb699fed 50-53,117-121
+src/main/runtime/session-lifecycle/projection/mobile-session-pty-inventory-refresh.ts
+  s_5cc4f9aee4bf45::t_81f30ebc6a29d6 5-6,20,25-26,29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b7a061b78de889fb508b391203f97be14dedae89",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

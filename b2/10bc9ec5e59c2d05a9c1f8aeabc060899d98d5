@@ -1,0 +1,39 @@
+src/main/native-chat/agent-session-wire/host/structured-agent-session-host.ts
+  s_bb136521f9bac0::t_94acc57b1ecc34 66-68,152-154
+src/main/native-chat/agent-session-wire/structured-agent-session-context-refresh.test.ts
+  s_8d72c15822336d::t_2ff82af9722ea9 16
+src/main/native-chat/agent-session-wire/structured-agent-session-host-initialization.ts
+  s_bb136521f9bac0::t_a2d60df88e1bdd 51-54
+src/main/plugins/installation/plugin-atomic-file-write.test.ts
+  s_8d72c15822336d::t_7182c80be247f6 1,13-14
+src/main/runtime/multica/builtin-jd-role-pack.ts
+  s_8d72c15822336d::t_b9357bb509c28b 1,88
+src/main/runtime/multica/host-role-cloud-sync.ts
+  s_8d72c15822336d::t_02294f65cc1fa6 1,120
+src/main/runtime/rpc/methods/structured-agent-session-turn-completion-stream.test.ts
+  s_8d72c15822336d::t_e54e5b437a2dde 6,8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b210bc9ec5e59c2d05a9c1f8aeabc060899d98d5",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bb136521f9bac0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce83-c0bb-7b81-a9c8-8110d8bbd0f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+src/renderer/src/components/sidebar/WorktreeList.tsx
+  s_165c98eb6ad8aa::t_4597ed39f74b10 283,285-287
+src/renderer/src/components/sidebar/WorktreeList.folder-workspace-rows.test.ts
+  s_165c98eb6ad8aa::t_4597ed39f74b10 163-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "05fe98f50f3c8f447c65277ea414bbf783cca264",
+  "prompts": {},
+  "sessions": {
+    "s_165c98eb6ad8aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a03a-ff71-7680-aa6e-5f5be9023f79",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

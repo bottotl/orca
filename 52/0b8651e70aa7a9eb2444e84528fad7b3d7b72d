@@ -1,0 +1,39 @@
+src/renderer/src/components/terminal-pane/pty-transport/remote-runtime/remote-runtime-pty-transport-create-outcome-recovery.test.ts
+  s_1506f69eb88553::t_56d357dcb34fe6 103
+src/renderer/src/components/group-chat/GroupConversationDissolveList.fixture.tsx
+  s_1506f69eb88553::t_03e1bc16af5abb 1,81-83,91-93
+src/renderer/src/components/dots/CloudDotsChat.tsx
+  s_1506f69eb88553::t_1f141208b31b2a 10
+src/renderer/src/store/slices/runtime-status-stale-active-host.test.ts
+  s_1506f69eb88553::t_074757831271a8 3-4
+src/renderer/src/components/automations/automations-page-child-props.test-fixture.ts
+  s_1506f69eb88553::t_886b7330889dfa 39
+src/renderer/src/runtime/rpc/testing/runtime-compatibility-test-fixture.ts
+  s_1506f69eb88553::t_56d357dcb34fe6 1,16,38
+src/shared/multica/issue-cloud-browser.ts
+  s_1506f69eb88553::t_9c630be7875e96 1,192
+src/renderer/src/components/multica/roles/role-collaboration-panel-view.tsx
+  s_1506f69eb88553::t_f6d3fa5427e7b1 144-146,150-152
+  s_1506f69eb88553::t_9c630be7875e96 69-70,147-149
+src/renderer/src/lib/workspace/creation/worktree-creation-activation-failure-recovery.ts
+  s_1506f69eb88553::t_b4da33eece26bf 1,23
+src/renderer/src/components/native-chat/NativeChatStructuredSession.install-cards.test.tsx
+  s_1506f69eb88553::t_f6d3fa5427e7b1 25,28
+  s_1506f69eb88553::t_b4da33eece26bf 26-27,29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "520b8651e70aa7a9eb2444e84528fad7b3d7b72d",
+  "prompts": {},
+  "sessions": {
+    "s_1506f69eb88553": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cacb-c10c-7f30-9109-7d5a2ff75d98",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+config/scripts/orcad-fs-safe-package.mjs
+  s_e2b656f233f511::t_b5191a9b3f13ee 111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fea71934deb6264da5a28e4719e8049431551aff",
+  "prompts": {},
+  "sessions": {
+    "s_e2b656f233f511": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "37229ed1-411d-4467-97fc-8d9ff33a94e3",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

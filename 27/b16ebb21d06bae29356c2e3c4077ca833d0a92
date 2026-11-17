@@ -1,0 +1,38 @@
+src/renderer/src/components/multica/use-native-cloud-issue.test.tsx
+  s_8d72c15822336d::t_57582d5f301e17 12-14,56-63
+src/renderer/src/components/multica/roles/role-list.test.tsx
+  s_8d72c15822336d::t_57582d5f301e17 3-5,11-17
+  s_8d72c15822336d::t_f00b8b3ce69c37 18
+src/renderer/src/components/multica/roles/cloud-my-host-roles-browse.test.tsx
+  s_8d72c15822336d::t_57582d5f301e17 3-5,14-20
+  s_8d72c15822336d::t_1414a50c1598b7 21
+src/renderer/src/components/multica/issue-review-attachment-polling.test.tsx
+  s_8d72c15822336d::t_57582d5f301e17 3-5,16-22
+  s_8d72c15822336d::t_5fad7121a72be8 23
+src/renderer/src/components/multica/roles/role-collaboration-panel.test.tsx
+  s_8d72c15822336d::t_57582d5f301e17 3-5,50-57
+src/renderer/src/components/multica/roles/role-request-review.test.tsx
+  s_8d72c15822336d::t_57582d5f301e17 3-5,20-27
+src/cli/handlers/tasks-issue-foundation.test.ts
+  s_8d72c15822336d::t_9043975d4daf0c 263
+src/renderer/src/components/dots/DotsPage-host.test.tsx
+  s_8d72c15822336d::t_ecdc3cb98a07c2 48,76
+src/renderer/src/components/settings/ExternalCliSetup.test.tsx
+  s_8d72c15822336d::t_5944085faef3a4 126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "27b16ebb21d06bae29356c2e3c4077ca833d0a92",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

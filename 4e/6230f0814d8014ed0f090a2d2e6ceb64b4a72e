@@ -1,0 +1,19 @@
+src/renderer/src/components/dots/use-dots-tickets.ts
+  s_9941faca03b29f::t_36108f8d138e10 16-31,33-41,51,62-65,77-79,82,85,89,92,94,100-101,119,125,127,130,134,148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4e6230f0814d8014ed0f090a2d2e6ceb64b4a72e",
+  "prompts": {},
+  "sessions": {
+    "s_9941faca03b29f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b194-01bd-70a3-b78a-4f7f5489387b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+src/shared/xingyun/xingyun-cli-target.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 22,25
+src/renderer/src/components/xingyun/XingyunArtifactDetails.tsx
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 96-102
+src/shared/bundled-skill-install-projections.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 31
+src/shared/xingyun/xingyun-workitem-list.test.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 1-90
+src/renderer/src/components/xingyun/XingyunTaskContent.tsx
+  s_c16a2da43e3d1b::t_10cbce4a04797f 222-224
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 34,71,77-78,80,85,129,155,175,197,220,225-229,272,348-349,359-365
+  s_c16a2da43e3d1b::t_5c1f558e681a78 221
+src/shared/xingyun/xingyun-cli-service.test.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 89-126
+src/shared/xingyun/xingyun-workitem-list.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 1-99
+src/shared/xingyun-contract.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 9,15,19,25,47-49,64,75-77
+src/renderer/src/i18n/locales/zh.json
+  s_c16a2da43e3d1b::t_10cbce4a04797f 25100-25105
+src/shared/xingyun/external-xingyun-host.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 16,154-156
+src/renderer/src/components/xingyun/XingyunSourceTabs.tsx
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 3,16-21
+  s_c16a2da43e3d1b::t_10cbce4a04797f 31-33
+src/main/xingyun/local-xingyun-cli.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 5,9-15
+src/shared/xingyun/xingyun-cli-output.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 30-33
+src/renderer/src/components/xingyun/XingyunItemList.tsx
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 11,20,27,63-67
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_c16a2da43e3d1b::t_10cbce4a04797f 2-7
+src/cli/handlers/core.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 29
+src/renderer/src/runtime/runtime-xingyun-client.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 7,59,63
+src/main/xingyun/local-xingyun-cli.test.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 4-10,17-27
+skill-guides/jd-business-tools.md
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 8-9,31-33,39-66
+  s_c16a2da43e3d1b::t_a006140cafa431 67
+skills/jd-business-tools/SKILL.md
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 8-9,31-33,39-66
+  s_c16a2da43e3d1b::t_0120ceaa957048 67
+src/cli/bundled-skill-guides.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 2969-2970,2992-2994,3000-3028,7293
+src/renderer/src/i18n/locales/en.json
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 30235-30240
+src/cli/handlers/core-xingyun.test.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 18-44
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 20
+src/shared/xingyun/xingyun-cli-service.ts
+  s_c16a2da43e3d1b::t_d5c7175c88ccba 60-62,65-67,100-113
+resources/skills/current-manifest.json
+  s_c16a2da43e3d1b::t_de679f2f370e87 103,107,110-112
+resources/skills/released-digests.json
+  s_c16a2da43e3d1b::t_3d1999bdbe2c69 69,71,73-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fd013d8a0325b1bb8c938df2db295590efa7b6cf",
+  "prompts": {},
+  "sessions": {
+    "s_c16a2da43e3d1b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d39c-f979-7013-8b7e-4d992affbefa",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

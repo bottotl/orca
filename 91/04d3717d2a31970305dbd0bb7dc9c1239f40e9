@@ -1,0 +1,39 @@
+docs/jdme-sandbox-slots.md
+  s_2360be814c000a::t_fdb02de25add76 12-13
+src/main/ipc/repos/repo-ipc-arg-schemas.ts
+  s_2360be814c000a::t_ae463846e639a3 24-25
+src/main/persistence/tracking-repos/project-group-operations.ts
+  s_2360be814c000a::t_86718c3a7b85df 67-69,87-94
+src/main/runtime/runtime-project-group-controller.ts
+  s_2360be814c000a::t_5e18b226e3934e 155-157
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-workspace.test.ts
+  s_2360be814c000a::t_ef7b00073d52fe 5-6,9-10,22-25,27,32-40,46-48,53-55,58,66-71,75,81-85,89-112,120
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-workspace.ts
+  s_2360be814c000a::t_bde632ccc76277 2-3,6-7,12-28,30-34,36-69,71-72,74-82,84-115,126,132-133,138-144,147-153
+src/renderer/src/lib/jdme-sandbox-project-root.ts
+  s_2360be814c000a::t_55ddcb1419bd1d 1-87
+src/renderer/src/store/project-groups/project-group-catalog-actions.ts
+  s_2360be814c000a::t_16fb6e46453e90 17,31-34
+src/renderer/src/store/project-groups/project-group-mutations.ts
+  s_2360be814c000a::t_048214ef4a4031 48,55-60,63,68
+src/renderer/src/store/repos/repo-state.ts
+  s_2360be814c000a::t_4583f3a39e5107 213-217,257-259
+src/shared/rpc-contract/repo-params.ts
+  s_2360be814c000a::t_df450e61249946 57-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9104d3717d2a31970305dbd0bb7dc9c1239f40e9",
+  "prompts": {},
+  "sessions": {
+    "s_2360be814c000a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a166ff-b8c7-72c3-9c2d-5045f4572461",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

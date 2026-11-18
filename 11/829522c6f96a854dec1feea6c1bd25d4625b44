@@ -1,0 +1,24 @@
+docs/dots-native-plugin-delivery.md
+  h_3e97fd1e211a54 30-31
+src/packages/dots-runtime/src/jdme-robot-profile.ts
+  h_3e97fd1e211a54 1-40
+src/packages/dots-runtime/src/magpie.ts
+  h_3e97fd1e211a54 63
+src/packages/dots-runtime/src/profile.ts
+  h_3e97fd1e211a54 1,31,50,106-110,154-155,157-162,184-190,231-233
+src/packages/dots-runtime/test/profile.test.mjs
+  h_3e97fd1e211a54 56-101
+vendor/jft0m-plugin-jd
+  h_3e97fd1e211a54 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "11829522c6f96a854dec1feea6c1bd25d4625b44",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+src/main/native-chat/agent-session-wire/options/structured-agent-session-idle-option.ts
+  s_bc7ce21b83a41b::t_7ea81d9b33616d 16-18,43
+src/main/runtime/terminal/input/terminal-send-stale-leaf-liveness.test.ts
+  s_bc7ce21b83a41b::t_004090e888c4bf 349
+src/main/native-chat/agent-session-wire/options/structured-agent-session-option-mutations.ts
+  s_bc7ce21b83a41b::t_7ea81d9b33616d 64-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ad7837462c185cf8213da8b55e08a374c9142640",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

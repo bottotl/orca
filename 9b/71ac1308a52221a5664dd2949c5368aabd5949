@@ -1,0 +1,63 @@
+config/scripts/mobile-web-app-issue-knowledge-render.spec.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-201
+config/scripts/mobile-web-app-issue-properties-render.spec.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-332
+config/scripts/mobile-web-app-issue-batch-render.spec.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-333
+config/scripts/mobile-web-app-issue-sedimentation-retry-render.spec.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-243
+config/scripts/mobile-web-app-issue-sedimentation-render.spec.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-245
+config/scripts/mobile-web-app-issue-source-render.spec.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-138
+config/scripts/mobile-web-app-issue-sedimentation-navigation-render.spec.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-253
+config/scripts/mobile-web-app-issue-sedimentation-remote-retry-render.spec.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-309
+config/scripts/mobile-web-app-issue-sedimentation-recovery-render.test.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-6
+config/scripts/mobile-web-app-issue-list-subscription-render.spec.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-215
+config/scripts/mobile-web-app-issue-remote-chat-render.spec.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-140
+config/scripts/mobile-web-app-issue-delivery-render.spec.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-405
+config/scripts/mobile-web-app-issue-management-render.test.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-8
+config/scripts/mobile-web-app-issue-comments-render.spec.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-290
+config/scripts/mobile-web-issue-render.test-fixture.mjs
+  s_bc7ce21b83a41b::t_c0e46b99de24ae 1-55
+config/scripts/mobile-web-app-issue-run-review-render.spec.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-184
+config/scripts/mobile-web-app-issue-subscription-render.spec.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-230
+config/scripts/mobile-web-app-issues-render.spec.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-437
+config/scripts/mobile-web-app-issue-activity-render.test.mjs
+  s_bc7ce21b83a41b::t_5f00162e99a415 1-10
+resources/licenses/multica/mobile-issue-batch-source-manifest.json
+  s_bc7ce21b83a41b::t_6d5deeceeaedf1 65,67
+resources/licenses/multica/mobile-issue-content-source-manifest.json
+  s_bc7ce21b83a41b::t_097e4643ee7fc4 52-53
+resources/licenses/multica/mobile-issue-list-subscription-source-manifest.json
+  s_bc7ce21b83a41b::t_d593368acb1f0b 24,38
+resources/licenses/multica/mobile-issue-subscription-source-manifest.json
+  s_bc7ce21b83a41b::t_24955c1406952e 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9b71ac1308a52221a5664dd2949c5368aabd5949",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

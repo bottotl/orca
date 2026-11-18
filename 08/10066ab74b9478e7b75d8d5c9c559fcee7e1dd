@@ -1,0 +1,19 @@
+src/renderer/src/components/sidebar/workspace-card/metadata/WorktreeMetaDialog.test.tsx
+  s_bc7ce21b83a41b::t_2aabd3b2232950 156-158,209,310-314,364-367
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0810066ab74b9478e7b75d8d5c9c559fcee7e1dd",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

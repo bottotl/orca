@@ -1,0 +1,25 @@
+src/main/runtime/plugin-assistant-capability-instructions.ts
+  s_4ee0898c83ffb2::t_6a0422848d9389 22-23,26
+src/main/runtime/plugin-assistant-native.test.ts
+  s_4ee0898c83ffb2::t_08f908ab95c675 386-387
+src/main/skills/providers/skill-provider-destinations.openclaw.test.ts
+  s_4ee0898c83ffb2::t_6b94989ef628d6 1-49
+src/shared/skill-install-providers.ts
+  s_4ee0898c83ffb2::t_bc42da53a220d6 160,164-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d3a4c0e62356d769142ffb5dc7485f07a765fed2",
+  "prompts": {},
+  "sessions": {
+    "s_4ee0898c83ffb2": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "263b00ea-0ce9-4df4-90dd-1a83efee8d1a",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

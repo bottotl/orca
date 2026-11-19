@@ -1,0 +1,39 @@
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.test.ts
+  s_8682f5542d6227::t_9a4f21e0242742 112
+src/renderer/src/components/sidebar/WorktreeList.folder-workspace-rows.test.ts
+  s_8682f5542d6227::t_42a85e6c701e7c 164-191
+src/shared/sidebar-list/folder-workspace-lanes.ts
+  s_8682f5542d6227::t_dea25589d3a37b 30-32
+src/main/runtime/remote-agent-session-host-authority.integration.test.ts
+  s_39b4ea832581d4::t_50850d6d6ed3dd 10,161-164,168-179
+src/shared/remote-runtime-client-capabilities.test.ts
+  s_39b4ea832581d4::t_a9391e0bed8ca4 1-38
+src/shared/remote-runtime-client-capabilities.ts
+  s_39b4ea832581d4::t_ca8e147f38ca6c 10,12,15,22-33,38,56-60
+src/shared/sidebar-list/folder-workspace-lanes.test.ts
+  s_39b4ea832581d4::t_98422d83ecd15f 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f7b4d8738d94aa6274c1de7ccb03829204a4944f",
+  "prompts": {},
+  "sessions": {
+    "s_39b4ea832581d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15dd8-4ca3-7611-9bba-13eea7363bed",
+        "model": "unknown"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_8682f5542d6227": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13f69-c626-7272-888f-0746a0b785a0",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

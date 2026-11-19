@@ -1,0 +1,20 @@
+config/scripts/ci/unit-selection/check-test-file-runners.mjs
+  s_bc81ea575c0e64::t_f1d206b482ac2e 27-32
+  s_bc81ea575c0e64::t_4466de0c910dc4 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d0b6eee333043840b5aed6ffea81f80d525376ea",
+  "prompts": {},
+  "sessions": {
+    "s_bc81ea575c0e64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca69-c2dc-7c51-8ff0-a8d56b5dbe30",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

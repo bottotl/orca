@@ -1,0 +1,31 @@
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_2f40a6aeee8903::t_49e28ecf6dae19 35,301-325
+src/renderer/src/components/missions/issue-board-desktop-host-notices.test.ts
+  s_da8c740b4d9b91::t_8c3fd6773de186 1-22
+src/renderer/src/components/missions/issue-board-desktop-host-notices.ts
+  s_da8c740b4d9b91::t_893c6255cf1750 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9fa33164c6d0ae79ca7c9474b1fd679375a2c8f7",
+  "prompts": {},
+  "sessions": {
+    "s_2f40a6aeee8903": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c5e1-d264-73c1-9ea1-d0f2e2cf99b0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_da8c740b4d9b91": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "187c42f4-4f21-46e7-9328-e42f1e138203",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

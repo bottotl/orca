@@ -1,0 +1,21 @@
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.test.ts
+  s_47f352663ce321::t_d234460fcbd6ee 4,110,112-114
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.ts
+  s_47f352663ce321::t_d234460fcbd6ee 20,24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8654625ebe492aa4b1a39f2901eb912272931676",
+  "prompts": {},
+  "sessions": {
+    "s_47f352663ce321": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1549a-aa34-7d52-91f7-2e61eaa37afa",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

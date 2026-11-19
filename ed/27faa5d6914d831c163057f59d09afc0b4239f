@@ -1,0 +1,56 @@
+skill-guides/jd-business-tools.md
+  s_45734a6f23a34a::t_9c601e078cbbcc 6-7,36,58-62
+  s_45734a6f23a34a::t_c45b89c5b056af 63
+skill-stubs/orca-emulator-android.md
+  s_45734a6f23a34a::t_9c601e078cbbcc 5-9
+config/scripts/generate-bundled-skill-guides.test.mjs
+  s_45734a6f23a34a::t_9c601e078cbbcc 45
+skill-guides/baymax-cli/references/integrations.md
+  s_45734a6f23a34a::t_9c601e078cbbcc 90-97
+skill-stubs/orca-emulator.md
+  s_45734a6f23a34a::t_9c601e078cbbcc 8-12
+skill-guides/orca-emulator-android.md
+  s_45734a6f23a34a::t_9c601e078cbbcc 19-23
+skill-stubs/baymax-cli.md
+  s_45734a6f23a34a::t_9c601e078cbbcc 22-30
+skill-guides/baymax-cli.md
+  s_45734a6f23a34a::t_9c601e078cbbcc 10,55-63,595
+skill-guides/orca-emulator.md
+  s_45734a6f23a34a::t_9c601e078cbbcc 19-23
+skill-guides/baymax-cli/references/mobile-e2e.md
+  s_45734a6f23a34a::t_9c601e078cbbcc 1-87
+src/renderer/src/components/settings/jd-tools-agent-install-prompt.ts
+  s_45734a6f23a34a::t_fbf23a72fc1b2c 26,30
+src/renderer/src/components/settings/JdToolsAgentInstall.test.tsx
+  s_45734a6f23a34a::t_e550e24c4e1420 139-144
+resources/skills/current-manifest.json
+  s_45734a6f23a34a::t_0cfd5bb6151348 7,11,14-16,71,75,78-80,151,155,158-160,167,171,174-176
+skills/baymax-cli/SKILL.md
+  s_45734a6f23a34a::t_291f40cc506ac3 10,57-65
+skills/jd-business-tools/SKILL.md
+  s_45734a6f23a34a::t_c85e90f45bebf5 6-7,36,58-63
+skills/orca-emulator-android/SKILL.md
+  s_45734a6f23a34a::t_738ec4dc46a6bc 17-21
+skills/orca-emulator/SKILL.md
+  s_45734a6f23a34a::t_9e6a5389994106 20-24
+src/cli/bundled-skill-guides.ts
+  s_45734a6f23a34a::t_e6f32a246439e6 18,21,39-42,63,78,81,144,148,176
+src/shared/bundled-skill-install-projections.ts
+  s_45734a6f23a34a::t_f7c4f433a4356f 7,23,43,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ed27faa5d6914d831c163057f59d09afc0b4239f",
+  "prompts": {},
+  "sessions": {
+    "s_45734a6f23a34a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1825d-f083-73b0-9262-8d1b368529b4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

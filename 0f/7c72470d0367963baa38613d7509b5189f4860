@@ -1,0 +1,30 @@
+src/shared/remote-runtime/requests/remote-runtime-subscription-frame-router.test.ts
+  s_a8d0656d338cee::t_2698d2a879fd73 85-119,121-135,148-157,164,171-172
+  s_a8d0656d338cee::t_12c45cba67f1c6 120
+  s_a8d0656d338cee::t_44b5d78695dfa0 136-147,158-163,165-170
+  s_a8d0656d338cee::t_58a561dbaeaad9 2,8-9
+  s_a8d0656d338cee::t_f62a7ab36510bd 173
+src/shared/remote-runtime/requests/remote-runtime-subscription-frame-router.ts
+  s_a8d0656d338cee::t_baa44cd36b7df4 252-253
+  s_a8d0656d338cee::t_cff6ebdbe5047d 237-251,254-255
+  s_a8d0656d338cee::t_cca5a9940874fd 34
+  s_a8d0656d338cee::t_e7d00da3ed646f 176-177,181,192-193,199-202,206-210,214-218
+  s_a8d0656d338cee::t_9429c40cdc19ba 130
+  s_a8d0656d338cee::t_df574615a00857 219-220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0f7c72470d0367963baa38613d7509b5189f4860",
+  "prompts": {},
+  "sessions": {
+    "s_a8d0656d338cee": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "01f7d219-49f6-4645-a9f3-d128312041ab",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

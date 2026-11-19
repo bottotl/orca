@@ -1,0 +1,143 @@
+src/renderer/src/components/expert-teams/ExpertTeamsPageHeader.tsx
+  s_efd977ee097d73::t_b6afe2e058996e 7-9,14-15,26-60
+src/shared/jdme-sandbox-slot-access.ts
+  s_efd977ee097d73::t_e4d9318fc2c8c4 1-53
+src/renderer/src/components/expert-teams/SharedTeamSettingsSection.tsx
+  s_efd977ee097d73::t_46adff02dee01d 1-104
+src/renderer/src/components/expert-teams/SharedExpertTeamsPage.tsx
+  s_efd977ee097d73::t_878a9fd134b02f 1-46
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-transport.ts
+  s_efd977ee097d73::t_59896ee2461b13 1-56
+src/renderer/src/components/expert-teams/SharedTeamDetail.tsx
+  s_efd977ee097d73::t_361321b3671bd3 1-2,15,20-21,218-222,235-243
+  s_efd977ee097d73::t_c8591fbfab6dfe 296-333
+  s_efd977ee097d73::t_077fc7fee11958 44
+  s_efd977ee097d73::t_825fea580dd79a 3-14,16,18-19,23-43,45-115,120-122,125-127,131-133,138-140,143-144,148-151,156-159,163-169,180-206,210-217,223,229-234,244-256,270-271,277-278,285,292-294,335-349,353-355
+  s_efd977ee097d73::t_1565743d6855e3 116-119,128-130,134-137,141-142,145-147,152-155,160-162,170-171,179,207-209,224-228,257-269,272-276,279-284,286-291,295,334,350-352
+  s_efd977ee097d73::t_46adff02dee01d 22,123-124
+  s_efd977ee097d73::t_6b33343498b022 17
+  s_efd977ee097d73::t_d9312a7c40e3ef 172-178
+src/shared/multica/issue-cloud-jdme-execution.ts
+  s_efd977ee097d73::t_4a9b2cad756710 22-26
+src/renderer/src/runtime/shared-team-client.ts
+  s_efd977ee097d73::t_53540946ac0516 184-190,208-211
+  s_efd977ee097d73::t_9fcf9fa0c419ff 14-18
+  s_efd977ee097d73::t_fffc7306ada426 20,25,191-207
+  s_efd977ee097d73::t_6fcda5a598c856 1-4,6-13,26-31,64-73,80-179,227-230,240-249
+  s_efd977ee097d73::t_7410d5ca9f760d 5,74-79
+  s_efd977ee097d73::t_7fa9f9e879a42a 19,21-24,180-183,212-226
+  s_efd977ee097d73::t_1565743d6855e3 35-41,51-53,57-61,231-239
+  s_efd977ee097d73::t_49b12158e806ae 32-34,42-50,54-56,62-63
+src/shared/multica/shared-team-commands.ts
+  s_efd977ee097d73::t_9fcf9fa0c419ff 1-172
+src/renderer/src/components/expert-teams/SharedTeamParticipantCard.tsx
+  s_efd977ee097d73::t_0e368ef639cf09 22
+  s_efd977ee097d73::t_52268f6847e197 1-21,23-224
+src/renderer/src/components/expert-teams/ExpertTeamsPage.tsx
+  s_efd977ee097d73::t_95ce603da4898e 26,36,87-88
+  s_efd977ee097d73::t_81ba233725f0b0 46,131,133,153-154
+  s_efd977ee097d73::t_878a9fd134b02f 37,132
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_efd977ee097d73::t_3ad5b8a70fab8e 71-87,120-124,223,225-228,230-239,241-250,252-253
+  s_efd977ee097d73::t_4e7ed1d52e18d0 5,224,229,240,251
+src/shared/multica/team-role-fingerprint.ts
+  s_efd977ee097d73::t_780e13644cfc33 1-10
+src/renderer/src/web/cloud-workbench-client.ts
+  s_efd977ee097d73::t_202ffa4595fcaa 35
+src/renderer/src/components/expert-teams/SharedTeamSlotAccessPanel.tsx
+  s_efd977ee097d73::t_077fc7fee11958 30
+  s_efd977ee097d73::t_8636b18ba6646b 1-13,16-29,31-40,44-102,107-111,116-119,126-130,135-141,147-160,164,213,226-227,229,240,242-243,245-263,267,273-275,282-288
+  s_efd977ee097d73::t_e88d2616d1086e 14-15
+  s_efd977ee097d73::t_1565743d6855e3 41-43,103-106,112-115,120-125,131-134,142-146,161-163,165-212,214-225,228,230-239,241,244,264-266,268-272,276-281
+src/shared/multica/issue-cloud-browser.ts
+  s_efd977ee097d73::t_9fcf9fa0c419ff 9
+  s_efd977ee097d73::t_3039b2fab48b99 71
+src/shared/multica/shared-team.ts
+  s_efd977ee097d73::t_c35f14f6df128a 154-159
+  s_efd977ee097d73::t_cc235ae2b06ac0 1-39,41-51,53,56,60-73,93-97,100,102-109,112,114-137,140-149,151-153
+  s_efd977ee097d73::t_7410d5ca9f760d 74-92
+  s_efd977ee097d73::t_7d2a33e1bc7cd4 138-139,150
+  s_efd977ee097d73::t_b8dbe689352e58 52,54-55,57-59,98-99,101,110-111,113
+  s_efd977ee097d73::t_674e618ec5f092 40
+src/renderer/src/web/cloud-workbench-issue-api.ts
+  s_efd977ee097d73::t_9fcf9fa0c419ff 31
+  s_efd977ee097d73::t_3011817b70dbf5 32,48-51,187-188
+src/renderer/src/components/expert-teams/expert-team-page-actions.ts
+  s_efd977ee097d73::t_95ce603da4898e 1-15
+src/shared/jdme-sandbox-error-codes.ts
+  s_efd977ee097d73::t_e4d9318fc2c8c4 1-42
+docs/report-baymax-orca/multica-squad-vs-baymax-expert-team.md
+  s_efd977ee097d73::t_fec72a3d3ba269 3-4,21-37
+  s_9195e592cc0842::t_1f79e1e7f48117 38
+src/renderer/src/components/expert-teams/SharedTeamsPanel.tsx
+  s_efd977ee097d73::t_fe85dc53222ac0 1-38,40-228,236-240,245-258,262-293
+  s_efd977ee097d73::t_077fc7fee11958 39
+  s_efd977ee097d73::t_1565743d6855e3 229-235,241-244,259-261
+src/renderer/src/components/expert-teams/SharedTeamMemberSelect.tsx
+  s_efd977ee097d73::t_5c18cff7eab679 1-33
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.ts
+  s_efd977ee097d73::t_59896ee2461b13 26,32,286-294
+  s_efd977ee097d73::t_74cc5d2d2678cc 214-217,225,235-245,252,260-261,268,276-277,282
+  s_efd977ee097d73::t_4e7ed1d52e18d0 17-24
+  s_efd977ee097d73::t_1565743d6855e3 218-224,226-234,246-251,253-259,262-267,269-275
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_efd977ee097d73::t_96f16b8d4727c1 17-20
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_efd977ee097d73::t_4e7ed1d52e18d0 2-5
+  s_efd977ee097d73::t_96f16b8d4727c1 67-86
+  s_efd977ee097d73::t_5bd2bf22c7b946 1
+src/renderer/src/web/cloud-workbench-team-command.ts
+  s_efd977ee097d73::t_53540946ac0516 108-113
+  s_efd977ee097d73::t_7410d5ca9f760d 5,52-53
+  s_efd977ee097d73::t_9fcf9fa0c419ff 6-8,13
+  s_efd977ee097d73::t_fffc7306ada426 114-127
+  s_efd977ee097d73::t_9a0b96165ed227 14,16-18,106-107,128-135
+  s_efd977ee097d73::t_3011817b70dbf5 1-4,9-11,20-23,25-51,54-105,136-150
+  s_efd977ee097d73::t_6b33343498b022 12,24
+  s_efd977ee097d73::t_0e368ef639cf09 15,19
+src/shared/jdme-sandbox-slots.ts
+  s_efd977ee097d73::t_5ea5c43a78f1a0 154-157
+  s_efd977ee097d73::t_e4d9318fc2c8c4 297
+docs/report-baymax-orca/shared-team-room-architecture.md
+  s_efd977ee097d73::t_e938920d7f72fb 1-13
+src/main/runtime/multica/issue-cloud-browser-command.ts
+  s_efd977ee097d73::t_53540946ac0516 120-125
+  s_efd977ee097d73::t_9a0b96165ed227 140-149
+  s_efd977ee097d73::t_1565743d6855e3 40-42,47-55,64-66,70-72,76-78,82-84,88-90,94-96,100-102,105-113,116-118
+  s_efd977ee097d73::t_3039b2fab48b99 22-25,56-59,62-63,67-69,73-75,79-81,85-87,91-93,97-99,103-104,114-115,119,150-160
+  s_efd977ee097d73::t_fffc7306ada426 1,126-139
+  s_efd977ee097d73::t_9fcf9fa0c419ff 27-29,33
+  s_efd977ee097d73::t_7410d5ca9f760d 26,60-61
+  s_efd977ee097d73::t_49b12158e806ae 30-32,38-39,43-46
+src/renderer/src/components/expert-teams/SharedTeamParticipantsSection.tsx
+  s_efd977ee097d73::t_52268f6847e197 2,20,110
+  s_efd977ee097d73::t_0e368ef639cf09 1,14,17
+  s_efd977ee097d73::t_7cc15134654f2a 18,50-52,54-62,118
+  s_efd977ee097d73::t_d9312a7c40e3ef 130-133
+  s_efd977ee097d73::t_5c18cff7eab679 3-13,15-16,19,21-49,53,63-109,111-117,119-129,134-227,233-239
+  s_efd977ee097d73::t_361321b3671bd3 228-232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5899e5a6d71a4344870ddc1d39649f91285c78a3",
+  "prompts": {},
+  "sessions": {
+    "s_9195e592cc0842": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18d06-ee19-7a23-8980-f05efe01b852",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

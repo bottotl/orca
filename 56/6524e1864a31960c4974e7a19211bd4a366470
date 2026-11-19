@@ -1,0 +1,33 @@
+src/main/runtime/event-hook/event-hook-store.test.ts
+  s_5cc4f9aee4bf45::t_253ebeb2a5c855 1-44
+src/main/runtime/event-hook/event-hook-emit.ts
+  s_5cc4f9aee4bf45::t_2be67fb708c9de 20-32,34-38
+src/main/runtime/event-hook/event-hook-publisher.ts
+  s_5cc4f9aee4bf45::t_ac6136fea93ea6 60,79-80
+src/main/runtime/event-hook/event-hook-runtime.ts
+  s_5cc4f9aee4bf45::t_c8bbc36b01c49f 7,14-31
+src/main/runtime/event-hook/event-hook-secrets.test.ts
+  s_5cc4f9aee4bf45::t_e7681d8762192a 2,42,45,47-49,52,55-61,64-65
+src/main/runtime/event-hook/event-hook-secrets.ts
+  s_5cc4f9aee4bf45::t_fb00f520f06ae3 1-2,17-18,43-44,62-73,75-77,80-97,100,107
+src/main/runtime/event-hook/event-hook-service.ts
+  s_5cc4f9aee4bf45::t_3af0fe54328b32 27,36,50,72,76,78,82,84,92
+src/main/runtime/event-hook/event-hook-store.ts
+  s_5cc4f9aee4bf45::t_b0aeb69e658d02 1,84,86-91,153,155,174,176,181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "566524e1864a31960c4974e7a19211bd4a366470",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

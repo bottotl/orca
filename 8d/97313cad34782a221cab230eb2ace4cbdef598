@@ -1,0 +1,37 @@
+src/packages/dots-runtime/test/jdme-source.test.mjs
+  s_bf058b6b2a61e3::t_b2f4fa9f50948d 9,118,485
+  s_bf058b6b2a61e3::t_efdb4d3ad98670 117,119-145,147-183,185-186
+  s_bf058b6b2a61e3::t_dc1444f6886e23 109
+src/packages/dots-runtime/UPSTREAM.json
+  s_bf058b6b2a61e3::t_efdb4d3ad98670 5,65,74,81,90,92,114,132,141,143,155,198,210,219,240
+src/packages/dots-runtime/test/jdme-ignore-feedback-fixture.mjs
+  s_bf058b6b2a61e3::t_b2f4fa9f50948d 1-66
+src/packages/dots-runtime/README.md
+  s_bf058b6b2a61e3::t_2a9c363396664b 367-378
+src/packages/dots-runtime/upstream
+  s_6037d23fd4eb3a::t_d375f940f7131f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8d97313cad34782a221cab230eb2ace4cbdef598",
+  "prompts": {},
+  "sessions": {
+    "s_6037d23fd4eb3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce50-e4d8-7fc3-8818-e7564afa6b25",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bf058b6b2a61e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d43b-8604-7dc2-8768-7a195144f35c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

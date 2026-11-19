@@ -1,0 +1,32 @@
+src/main/runtime/multica/issue-remote-comment-recovery.ts
+  s_5cc4f9aee4bf45::t_34a63121328304 33,36,41,73,82-84,115,127-137
+  s_5cc4f9aee4bf45::t_ad5133c7754366 11-12
+  s_5cc4f9aee4bf45::t_2e2a8652e2200d 27-28,141-150,158
+src/main/runtime/from-issue/from-issue-role-completion-reporter.ts
+  s_5cc4f9aee4bf45::t_1dec7ac22e84ea 173-174,182,205,214,217-218,223,236-246,255
+src/main/runtime/multica/issue-remote-comment-operations.ts
+  s_5cc4f9aee4bf45::t_ad5133c7754366 1-18,20-175
+  s_5cc4f9aee4bf45::t_a9c725b036b20d 19
+src/main/runtime/multica/issue-remote-delivery-queue.test.ts
+  s_5cc4f9aee4bf45::t_8e7d7960ecb874 149,162
+src/main/runtime/multica/issue-remote-delivery-recovery.test.ts
+  s_5cc4f9aee4bf45::t_d40ed7726c37ea 117,130
+src/main/runtime/multica/issue-remote-delivery-recovery.ts
+  s_5cc4f9aee4bf45::t_a8c678c91e764d 27,36,48,78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d597bacdb2bbba648bced6397facc442dfb60a19",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

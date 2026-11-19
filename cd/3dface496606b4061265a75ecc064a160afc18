@@ -1,0 +1,50 @@
+src/main/dots-memory/memory-journal-candidate-source.ts
+  s_a08a49d5cd10d0::t_31da7e33f4561c 198-204
+  s_a08a49d5cd10d0::t_0ca941ccaedb20 18-19
+  s_a08a49d5cd10d0::t_ce6f94aa1aea45 205-209
+src/main/dots-memory/memory-file-entry-exclusion.ts
+  s_a08a49d5cd10d0::t_8c13d591fec4c2 55-58,68-95,97-101,111-114,118-120,123-127,141-146
+  s_a08a49d5cd10d0::t_840264fe8fa327 13,37-38,51-52,106
+  s_a08a49d5cd10d0::t_0731e37b74b17b 1-12,14-36,39-50,53-54,59-67,96,102-105,107-110,115-117,121-122,128-140,147-153
+  s_a08a49d5cd10d0::t_c5c0c4e75fb4e5 154-157
+src/main/dots-memory/memory-entry-source-exclusion.test.ts
+  s_a08a49d5cd10d0::t_d357234a102087 1-4,9-26,43-44,50,55-68,72-74,83-84,89-91,101-102,130,136-154,164-165,172,187-188,195-200,209-210,214-219,230,237-238,259
+  s_a08a49d5cd10d0::t_5291dfcce9c4be 5-8,27-42,45-49,51-54,70-71,75-82,85-88,92-100,103-129,131-135,155-163,173-186,189-194,201-208,211-213,220-229,231-235,256-258
+  s_a08a49d5cd10d0::t_6406d48bb663b9 171
+  s_a08a49d5cd10d0::t_7f65395f3cc8ee 166-170,236,239-255
+  s_a08a49d5cd10d0::t_fa76d02a1158f2 69
+src/main/dots-memory/memory-file-admission.ts
+  s_a08a49d5cd10d0::t_65fc5840531395 65-72,143-146
+  s_a08a49d5cd10d0::t_f3e22e727f7619 12,61-64,73-79,81
+src/main/dots-memory/memory-entry-source-exclusion.ts
+  s_a08a49d5cd10d0::t_b3b27487f15073 11-31,33-55,57-61,136-138,219-221
+  s_a08a49d5cd10d0::t_499877d12b8e3b 7,174,232-238
+  s_a08a49d5cd10d0::t_ac1b2b9d2dd6ed 1-6,8-10,32,56,62-92,111-135,139-173,175-218,222-231,239
+  s_a08a49d5cd10d0::t_31da7e33f4561c 98-108
+  s_a08a49d5cd10d0::t_0ca941ccaedb20 93-97,109-110
+src/main/dots-memory/memory-entry-source-exclusion-ranges.ts
+  s_a08a49d5cd10d0::t_77cb2f246490c0 30-33
+  s_a08a49d5cd10d0::t_f3e22e727f7619 1-24,28-29,34,38,43-65,70-75
+  s_a08a49d5cd10d0::t_f3d1b71e8de6b0 35-37
+  s_a08a49d5cd10d0::t_65fc5840531395 25-27,39-42,66-69
+docs/audits/dots-memory-entry-source-exclusion-review-2026-10-21.md
+  s_a08a49d5cd10d0::t_8e73a8b87f7033 1-22
+docs/dots-openclaw-memory-implementation.md
+  s_a08a49d5cd10d0::t_44ba6d880b7ee9 675-686
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cd3dface496606b4061265a75ecc064a160afc18",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

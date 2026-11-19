@@ -1,0 +1,22 @@
+docs/dots-migration-compatibility.md
+  s_14ce6e44274e30::t_69ee0651da1209 9-13,17
+  s_14ce6e44274e30::t_a698599b1bfe70 6-8
+  s_14ce6e44274e30::t_2a5b9cce92e323 18
+  s_14ce6e44274e30::t_c96130175f0b24 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2114267d9b79be326e4effc7253cbcb34095afd7",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

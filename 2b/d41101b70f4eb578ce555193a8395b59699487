@@ -1,0 +1,43 @@
+resources/skills/current-manifest.json
+  s_4ee0898c83ffb2::t_e241d54c52e2e7 55,59,62-64
+resources/skills/released-digests.json
+  s_4ee0898c83ffb2::t_9dea4ff1cb5010 47-49
+skill-guides/dots-from-issue.md
+  s_4ee0898c83ffb2::t_4792e3e71f5dcd 6-8,17,27
+skills/dots-from-issue/SKILL.md
+  s_4ee0898c83ffb2::t_59ec12a42748e2 6-8,17,27
+src/cli/bundled-skill-guides.ts
+  s_4ee0898c83ffb2::t_9ec53a5fcc50d0 2643-2645,2654,2664,2678-2683,2708-2712,2717-2719,7146
+src/main/acp/timeline/acp-active-turn-gate.ts
+  s_4ee0898c83ffb2::t_0a154f515d93db 1-45
+src/main/acp/timeline/acp-empty-visible-turn.ts
+  s_4ee0898c83ffb2::t_072c821ac86766 1-48
+src/main/acp/timeline/acp-prompt-turns.ts
+  s_4ee0898c83ffb2::t_4955e1599dd77f 21-22,115-121
+src/main/acp/timeline/acp-timeline-generic.test.ts
+  s_4ee0898c83ffb2::t_af6d02ad71a9cf 206-221
+src/main/acp/timeline/acp-timeline-translator.ts
+  s_4ee0898c83ffb2::t_fcda5f4971cfea 4,18-19,54,66-70,258,297-303,305,317
+src/main/runtime/plugin-assistant-capability-instructions.ts
+  s_4ee0898c83ffb2::t_43f88a064e2b95 22
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_4ee0898c83ffb2::t_be194c241b1983 17
+src/shared/bundled-skill-install-projections.ts
+  s_4ee0898c83ffb2::t_bae2b598f7dc66 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2bd41101b70f4eb578ce555193a8395b59699487",
+  "prompts": {},
+  "sessions": {
+    "s_4ee0898c83ffb2": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "263b00ea-0ce9-4df4-90dd-1a83efee8d1a",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

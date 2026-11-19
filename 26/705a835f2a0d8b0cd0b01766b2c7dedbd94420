@@ -1,0 +1,25 @@
+config/scripts/orcad-fs-safe-package.test.mjs
+  s_a08a49d5cd10d0::t_1423b677469db1 156,182-196,217-219
+src/shared/orcad-artifacts.ts
+  s_a08a49d5cd10d0::t_81e7571c90f0af 20,23
+src/shared/orcad-fs-safe-runtime-files.cjs
+  s_a08a49d5cd10d0::t_312c29a27c2e2c 36-43,45-47,50
+config/scripts/orcad-entry-build.test.mjs
+  s_a08a49d5cd10d0::t_c50d4c059545c0 7,15-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "26705a835f2a0d8b0cd0b01766b2c7dedbd94420",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+AGENTS.md
+  s_8d7f8e6e7c9b40::t_45f20bd9d58401 7-9,61-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "df66b17a9777c11cc5d6f301ebfb8a5c1cba26f6",
+  "prompts": {},
+  "sessions": {
+    "s_8d7f8e6e7c9b40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13da0-7cf3-7c02-81b2-c79d04ceed02",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

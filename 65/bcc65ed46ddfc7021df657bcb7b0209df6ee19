@@ -1,0 +1,29 @@
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-attach-flow.ts
+  s_bc81ea575c0e64::t_9ffa1a37d34bf4 3,46
+src/renderer/src/components/multica/roles/role-host-role-list-view.tsx
+  s_bc81ea575c0e64::t_9ffa1a37d34bf4 14
+src/main/ipc/ssh/ssh-target-crud-handlers.ts
+  s_bc81ea575c0e64::t_9ffa1a37d34bf4 3-5
+src/main/runtime/rpc/methods/registered-rpc-method.ts
+  s_bc81ea575c0e64::t_9ffa1a37d34bf4 118,264
+src/main/native-chat/agent-session-wire/structured-agent-session-queued-drain-deps.ts
+  s_bc81ea575c0e64::t_9ffa1a37d34bf4 1-4
+src/main/runtime/multica/issue-managed-ssh-codex-acceptance.ts
+  s_bc81ea575c0e64::t_9ffa1a37d34bf4 16-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "65bcc65ed46ddfc7021df657bcb7b0209df6ee19",
+  "prompts": {},
+  "sessions": {
+    "s_bc81ea575c0e64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca69-c2dc-7c51-8ff0-a8d56b5dbe30",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

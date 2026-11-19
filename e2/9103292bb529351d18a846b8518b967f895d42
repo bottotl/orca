@@ -1,0 +1,23 @@
+src/packages/dots-runtime/src/jdme-channel.ts
+  s_5cc4f9aee4bf45::t_86dc8f475cba93 62,108
+src/shared/managed-jdme-account-input.ts
+  s_5cc4f9aee4bf45::t_86dc8f475cba93 1-2,13-16,18,27,35
+src/main/orcad/orcad-managed-account.ts
+  s_5cc4f9aee4bf45::t_86dc8f475cba93 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e29103292bb529351d18a846b8518b967f895d42",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

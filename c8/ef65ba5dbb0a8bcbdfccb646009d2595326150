@@ -1,0 +1,24 @@
+docs/dots-native-plugin-delivery.md
+  h_3e97fd1e211a54 71-72
+src/main/runtime/rpc/methods/dots-native-run-control.test.ts
+  h_3e97fd1e211a54 15-16,32-33,58,103-112
+src/main/runtime/rpc/methods/dots-native-run-control.ts
+  h_3e97fd1e211a54 37-43
+src/packages/dots-runtime/src/native-issue-status.ts
+  h_3e97fd1e211a54 35,77,80,82-102
+src/packages/dots-runtime/test/native-issue-status.test.mjs
+  h_3e97fd1e211a54 27-28,30-40,51,60,89-98,103
+vendor/jft0m-plugin-jd
+  h_3e97fd1e211a54 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c8ef65ba5dbb0a8bcbdfccb646009d2595326150",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

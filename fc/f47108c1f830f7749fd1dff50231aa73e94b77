@@ -1,0 +1,27 @@
+src/renderer/src/components/expert-teams/SharedTeamContainerAccessEditor.tsx
+  s_efd977ee097d73::t_1318f0d43b659c 86-88,90-91,94-111,113-129
+  s_efd977ee097d73::t_e9a76d71c14b78 2-8,18,28,37-38,42,49-52,55,57-63,65-71,73-85,130-139,141-159,162-165
+src/renderer/src/web/cloud-workbench-sandbox-api.test.ts
+  s_efd977ee097d73::t_e3f5194ebde1b8 27-78
+src/renderer/src/components/expert-teams/SharedTeamSlotAccessPanel.tsx
+  s_efd977ee097d73::t_1318f0d43b659c 148-150
+  s_efd977ee097d73::t_e930108bce67ee 1,5,16,22-25,30,51-53,139-140,161-167,189-190,193-238,346-354,362-363,369,371-372,376-379
+src/renderer/src/web/cloud-workbench-sandbox-api.ts
+  s_efd977ee097d73::t_13eb3ec03a9002 65-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fcf47108c1f830f7749fd1dff50231aa73e94b77",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

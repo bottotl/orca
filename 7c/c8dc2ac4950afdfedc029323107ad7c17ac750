@@ -1,0 +1,28 @@
+src/main/managed-server/docker/docker-orcad-bootstrap-plan.ts
+  h_851b282587dcc2 5,10,17
+src/main/managed-server/docker/docker-orcad-bootstrap.test.ts
+  h_851b282587dcc2 8,15
+src/main/managed-server/docker/docker-orcad-deploy.ts
+  h_851b282587dcc2 6,15,17,31
+src/main/managed-server/docker/docker-orcad-host-transport.ts
+  h_851b282587dcc2 10,12
+src/main/managed-server/docker/docker-orcad-update-command.ts
+  h_851b282587dcc2 9
+src/main/managed-server/install/orcad-remote-primitives.test.ts
+  h_851b282587dcc2 11
+src/main/managed-server/lifecycle/orcad-incumbent.ts
+  h_851b282587dcc2 11,21
+src/main/plugins/plugin-cli-install.integration.test.ts
+  h_851b282587dcc2 320
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7cc8dc2ac4950afdfedc029323107ad7c17ac750",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

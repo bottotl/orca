@@ -1,0 +1,50 @@
+src/renderer/src/runtime/shared-team-client.ts
+  s_efd977ee097d73::t_7ca65d7c6bffef 113
+  s_efd977ee097d73::t_a95b9e02269f44 30,119,234,239
+src/renderer/src/i18n/locales/zh.json
+  s_efd977ee097d73::t_8598ade62a845c 23661-23662
+src/renderer/src/components/expert-teams/SharedTeamMemberRemovalDialog.tsx
+  s_efd977ee097d73::t_8598ade62a845c 36-60
+  s_efd977ee097d73::t_fb78576a530c99 1-35,61-66
+src/renderer/src/components/expert-teams/SharedTeamMembersSection.tsx
+  s_efd977ee097d73::t_92690e00a22215 246-248,376-378
+  s_efd977ee097d73::t_95058b8c5819e8 25-28,57,371-375,379
+src/renderer/src/i18n/locales/en.json
+  s_efd977ee097d73::t_8598ade62a845c 28549-28550
+src/renderer/src/components/expert-teams/SharedTeamSlotAccessPanel.tsx
+  s_efd977ee097d73::t_08d74bf9a19636 61
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_efd977ee097d73::t_57fd355699933e 31,95
+src/renderer/src/components/group-chat/group-conversation-role-selection.ts
+  s_efd977ee097d73::t_4cc46b362aa3e2 1-5,31-50
+src/renderer/src/components/multica/roles/role-nav.test.tsx
+  s_efd977ee097d73::t_b2bdce3efc7cae 50-58
+src/renderer/src/components/multica/roles/role-nav.tsx
+  s_efd977ee097d73::t_74beacaa232628 27
+src/renderer/src/components/team/TeamPage.tsx
+  s_efd977ee097d73::t_17d9daaa8694c1 56,62
+src/renderer/src/components/team/use-team-conversation-route.test.ts
+  s_efd977ee097d73::t_0b1cf38939acba 11,39,56,58-65,83-107
+src/renderer/src/components/team/use-team-conversation-route.ts
+  s_efd977ee097d73::t_b32f133c0bec7f 10,19,39-49,70
+src/renderer/src/runtime/shared-team-operation-id.ts
+  s_efd977ee097d73::t_12ea06350c5050 1-5
+src/shared/plugins/languages/protected-copy-keys.json
+  s_efd977ee097d73::t_cb699e4d1885af 1006,1454-1456
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a1781db7d0c17d4dcf7fa6a7af29b34d3eaa23ea",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

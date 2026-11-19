@@ -1,0 +1,22 @@
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.test.ts
+  h_cf22a3ce03466f 35-37
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCard.tsx
+  h_cf22a3ce03466f 17,143-146,161-164,175,219,225,238-246
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-format.test.ts
+  h_cf22a3ce03466f 2-5,33-53
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-format.ts
+  h_cf22a3ce03466f 4,50-69
+src/shared/jdme-sandbox-slots.ts
+  h_cf22a3ce03466f 28-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "827c1e67c0c0c121b292332ee27a1b2e5e46a14b",
+  "prompts": {},
+  "humans": {
+    "h_cf22a3ce03466f": {
+      "author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

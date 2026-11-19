@@ -1,0 +1,67 @@
+resources/licenses/circle/LICENSE
+  s_8dbdb3ecbd8427::t_662b0feb2f8b6f 1-21
+resources/licenses/circle/NOTICE
+  s_8dbdb3ecbd8427::t_12d3e442df3971 1-10
+src/main/runtime/group-chat/group-captain-wake-session.test.ts
+  s_8dbdb3ecbd8427::t_d4ee0e550b0eef 1-140
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_8dbdb3ecbd8427::t_e181a8cc0ce0f9 16-19,273-280,285
+src/renderer/src/assets/main.css
+  s_8dbdb3ecbd8427::t_033806db569869 137-141,196-198,261-265,387-391,3904-3925
+src/renderer/src/components/group-chat/GroupChatAvatar.tsx
+  s_8dbdb3ecbd8427::t_127d0dee612c82 1-37
+src/renderer/src/components/group-chat/GroupChatLayout.tsx
+  s_8dbdb3ecbd8427::t_169eddf8cc38b2 35-38,63
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_8dbdb3ecbd8427::t_ee4ed4826cca88 7,44-45,54,196
+src/renderer/src/components/group-chat/GroupConversationDetailsHeader.tsx
+  s_8dbdb3ecbd8427::t_d273dc0bb206cb 1-2,25-26,28,49-51,53-55,68-69,76,78-83
+src/renderer/src/components/group-chat/GroupConversationIdentity.tsx
+  s_8dbdb3ecbd8427::t_b787817a5125b5 1-25
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_8dbdb3ecbd8427::t_eb0c1210fe8067 1,88-89,115,118-134,148,184
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_8dbdb3ecbd8427::t_f00971425f60cc 2-3,238,253-269,274,286,294,310,313,320,325,328,365-382
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  s_8dbdb3ecbd8427::t_c565655fcdf15e 54,64,90-98
+src/renderer/src/components/group-chat/GroupMessageSender.tsx
+  s_8dbdb3ecbd8427::t_eb7bf56da2143e 2,19-33
+src/renderer/src/components/group-chat/GroupSpacePicker.tsx
+  s_8dbdb3ecbd8427::t_0f073e8f50a586 2,102,104,115,117-123,131-138,166
+src/renderer/src/components/group-chat/GroupThreadNavigation.tsx
+  s_8dbdb3ecbd8427::t_a7aaee20742d7f 8-9,24-25,27,111-118,140,142,147-151,157,159-196
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  s_8dbdb3ecbd8427::t_2de3079fba7438 1,3,110-116,120-122,124,126-143,145,147-214,216-233,235,237-273,275-284,286-304
+src/renderer/src/components/group-chat/group-conversation-squad-toolbar.tsx
+  s_8dbdb3ecbd8427::t_503d858893834a 24,26,34,43,51
+src/renderer/src/components/group-chat/group-conversation-thread-column.tsx
+  s_8dbdb3ecbd8427::t_2ef3b37d61b247 26-28,38,44,48
+src/renderer/src/components/group-chat/group-direct-contact-list.tsx
+  s_8dbdb3ecbd8427::t_08ad75dd6e216a 1,31,34-35,37,43-46
+src/renderer/src/components/team/TeamPage.tsx
+  s_8dbdb3ecbd8427::t_4fa7babe261fb5 21,177,180-212
+src/renderer/src/components/team/team-created-conversation.test.tsx
+  s_8dbdb3ecbd8427::t_8a5d09149349b4 7-8,101-103,114-115
+src/renderer/src/components/worktree-jump/worktree-jump-palette-empty-state.ts
+  s_8dbdb3ecbd8427::t_f08b7b8266988f 13-16
+src/renderer/src/i18n/locales/en.json
+  s_8dbdb3ecbd8427::t_d4bdb7eccc71f7 29490-29496
+src/shared/plugins/languages/protected-copy-keys.json
+  s_8dbdb3ecbd8427::t_07df0701d1bba5 1311
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b182e609b8b2113e555faeb1138edf52d67b7f59",
+  "prompts": {},
+  "sessions": {
+    "s_8dbdb3ecbd8427": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d02b-0cf0-7eb0-b033-b84ccf8b3a63",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

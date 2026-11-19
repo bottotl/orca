@@ -1,0 +1,29 @@
+src/main/ipc/runtime-environments/runtime-environments.ts
+  s_0dbbb747af1761::t_206f0fffdbfc04 44
+src/main/ipc/runtime-environments/runtime-environments-pairing.test.ts
+  s_b136c8af383441::t_3ab8f66d9c3423 332-335
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6e6fe3e02f956a4780258395ba2144e0f8048fca",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "GPT-6-Luna-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_b136c8af383441": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a169c6-0a9d-7950-80bd-892505e562a6",
+        "model": "GPT-6-Luna-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

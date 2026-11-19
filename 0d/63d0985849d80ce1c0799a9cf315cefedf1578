@@ -1,0 +1,35 @@
+src/renderer/src/components/sidebar/JdSsoIdentityRow.test.tsx
+  s_0dbbb747af1761::t_82649ff3150aa2 70-72,75,79-82,85,90
+src/main/jd-sso/jd-sso-service.ts
+  s_0dbbb747af1761::t_82649ff3150aa2 118
+  s_0dbbb747af1761::t_0b2dbfd87a2b33 18-27,117
+src/main/ipc/jd-sso-handlers.test.ts
+  s_0dbbb747af1761::t_0b2dbfd87a2b33 38-41
+  s_0dbbb747af1761::t_82649ff3150aa2 46-49
+src/main/jd-sso/jd-sso-service.test.ts
+  s_0dbbb747af1761::t_0b2dbfd87a2b33 72,83-85
+  s_0dbbb747af1761::t_82649ff3150aa2 73,86-87
+src/renderer/src/components/sidebar/JdSsoIdentityRow.tsx
+  s_0dbbb747af1761::t_82649ff3150aa2 20,44-51,91,95-97,101,119-133
+  s_0dbbb747af1761::t_f2b9f17bfccab9 147,161
+tests/e2e/jd-sso-auth-flow.spec.ts
+  s_0dbbb747af1761::t_0688338d72fcd9 72,81,94
+  s_0dbbb747af1761::t_d4c4385c4bc5cb 69
+  s_0dbbb747af1761::t_0b2dbfd87a2b33 24-28,91-93,95-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0d63d0985849d80ce1c0799a9cf315cefedf1578",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "GPT-6-Luna-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

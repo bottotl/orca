@@ -1,0 +1,26 @@
+src/main/onex/onex-build-observation.test.ts
+  h_851b282587dcc2 1-117
+src/main/onex/onex-build-observation.ts
+  h_851b282587dcc2 1-160
+src/main/runtime/dots-source-collection/dots-source-registry.ts
+  h_851b282587dcc2 1,9
+src/main/runtime/dots-source-collection/onex-watcher-facts.ts
+  h_851b282587dcc2 1-288
+src/main/runtime/dots-source-collection/onex-watcher-source.test.ts
+  h_851b282587dcc2 1-257
+src/main/runtime/dots-source-collection/onex-watcher-source.ts
+  h_851b282587dcc2 1-162
+src/main/runtime/dots-source-collection/runtime-dots-source-collection.ts
+  h_851b282587dcc2 1-5,29-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "df73387dc5bb96dd0da02c5cac343fc0c9fd5cf1",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

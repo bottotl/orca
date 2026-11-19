@@ -1,0 +1,73 @@
+src/renderer/src/web/cloud-dots-conversation-client.ts
+  s_942a0cc53039a7::t_575e1ac3050522 10-11,34-35
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_942a0cc53039a7::t_575e1ac3050522 25-26
+  s_942a0cc53039a7::t_5e671b10e9515a 23,27-37
+src/shared/dots-desktop-conversation-client.ts
+  s_942a0cc53039a7::t_575e1ac3050522 10-11,30-33
+src/renderer/src/components/dots/use-dots-threads.ts
+  s_942a0cc53039a7::t_3cbf8282be5cab 1-39,43-44,49-50,53-55,58-64,68-69,77-78,81-83,86-108,110-111
+  s_942a0cc53039a7::t_66c9806c2c7f54 40-42,46-48,51-52,56-57,65-67,71-76,79-80,84-85
+  s_942a0cc53039a7::t_da488c45a9c630 45,70,109
+src/shared/dots-conversation.ts
+  s_942a0cc53039a7::t_575e1ac3050522 111-171,173-185,187-194,200-205,237-242
+  s_942a0cc53039a7::t_70ac405bbaeb61 2,172,186
+src/renderer/src/components/dots/DotsThreadPanel.fixture.tsx
+  s_942a0cc53039a7::t_66c9806c2c7f54 1-14,43,46-56,59-97
+  s_942a0cc53039a7::t_613e8810e058c8 15-42,44-45,57-58
+src/packages/dots-runtime/test/jdme-ticket-client-fixture.mjs
+  s_942a0cc53039a7::t_66c9806c2c7f54 137-145,160-163
+  s_942a0cc53039a7::t_0f9784c05b9777 57,132-136
+mobile/src/dots/MobileDotsThreads.tsx
+  s_942a0cc53039a7::t_e01ca1339c8af5 18-32
+  s_942a0cc53039a7::t_a28e61afb44011 1-17,33-150
+src/renderer/src/components/dots/DotsThreadPanel.tsx
+  s_942a0cc53039a7::t_3cbf8282be5cab 1-15,22-23,25-27,29-34,36,38-41,57,73,82-83,85-86,90,92-93,101,103-104,108-109,111-115,118-119,121,123,125-127,129-131,133,135-149,151,153-157,159,161-163
+  s_942a0cc53039a7::t_66c9806c2c7f54 49-51
+  s_942a0cc53039a7::t_e01ca1339c8af5 16-21,35
+  s_942a0cc53039a7::t_60a7c1e2ef4442 24,28,37,42-48,52-56,58-72,74-81,84,87-89,91,94-100,102,105-107,110,116-117,120,122,124,128,132,134,150,152,158,160
+mobile/src/dots/MobileDotsThreads.web.test.tsx
+  s_942a0cc53039a7::t_fe1db6e7620bfb 1-113
+mobile/src/dots/MobileIndependentDotsConversation.tsx
+  s_942a0cc53039a7::t_8ba4a613c69c2a 4,161
+mobile/src/i18n/locales/en.json
+  s_14ce6e44274e30::t_bf968becaf8cdb 5951-5969
+mobile/src/i18n/locales/zh-Hant.json
+  s_14ce6e44274e30::t_ab3dde40ac139a 4020-4038
+mobile/src/i18n/locales/zh.json
+  s_14ce6e44274e30::t_e3ed862e63c13f 4020-4038
+src/main/jdme-sandbox-slots/jdme-dots-conversation.test.ts
+  s_942a0cc53039a7::t_4661d499ce3cd8 221-274
+src/renderer/src/components/dots/IndependentDotsConversation.tsx
+  s_942a0cc53039a7::t_f897dd9a86da22 11,148
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_14ce6e44274e30::t_310c2b02589067 22957-22975
+src/renderer/src/i18n/locales/en.json
+  s_14ce6e44274e30::t_2d33bfddd5ff7a 28960-28978
+src/renderer/src/i18n/locales/zh.json
+  s_14ce6e44274e30::t_9488b1f96a71a6 24049-24067
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e1630a1b40f47013f3367f1648c136088ca42789",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_942a0cc53039a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a6-b0da-7313-9839-12a2f868cbd6",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

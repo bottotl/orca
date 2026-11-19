@@ -1,0 +1,62 @@
+src/renderer/src/components/missions/use-oxygense-board.ts
+  s_a8334d9bd3ac52::t_9da8307369223e 1-253
+src/renderer/src/components/multica/my-issues/board-card.tsx
+  s_a8334d9bd3ac52::t_dd61a90f6f2490 48-52
+src/renderer/src/components/multica/my-issues/batch-action-toolbar.tsx
+  s_4937023feae624::t_ee676fa7eea2c8 27,95-102
+src/renderer/src/components/oxygense/OxygenSeIssueDetail.tsx
+  s_4937023feae624::t_ee676fa7eea2c8 5,7,9-13,15-19,33,40-71,73-86,88-92,94-129,131-144,146-147
+src/renderer/src/i18n/locales/en.json
+  s_cf5e36c8943794::t_64f5844d0e71f9 28540-28541
+  s_a8334d9bd3ac52::t_5d8ab079b9a01f 28542-28543
+  s_cf5e36c8943794::t_b946d6d5fe04f3 28537-28539
+  s_a8334d9bd3ac52::t_b4e83f2bb6d2c4 28544
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_4937023feae624::t_ee676fa7eea2c8 10-11,32-33,62,65-66,77,108,112-113,116-118,145,154-172,210,249-273,300-305,373,376
+src/renderer/src/components/missions/oxygense-board-notice.tsx
+  s_4937023feae624::t_ee676fa7eea2c8 1-78
+src/renderer/src/i18n/locales/zh.json
+  s_a8334d9bd3ac52::t_5616aa5662adb4 23659-23670,23729-23734
+src/main/oxygense/oxygense-projection-reader.ts
+  s_4937023feae624::t_3ad43300f73f1c 115-117
+src/renderer/src/components/multica/my-issues/my-issues-header.tsx
+  s_4937023feae624::t_570d6877ec6ab2 125-130,198,384
+src/renderer/src/components/oxygense/oxygense-issue-display-model.ts
+  s_4937023feae624::t_01a7af66fae1ac 1-104
+src/renderer/src/components/missions/mission-board-detail.tsx
+  s_a8334d9bd3ac52::t_b1f5b5a53ce95f 1-117
+src/renderer/src/components/oxygense/oxygense-issue-display-model.test.ts
+  s_a8334d9bd3ac52::t_e2fe1abb82a7b5 1-137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1d1d2f51b3cd22a7bff21b7b2579f646c180b985",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a8334d9bd3ac52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa88-eb1a-78e3-87be-e65cf3c43e95",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_cf5e36c8943794": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ab65-fcf0-74a0-9c12-a20dba9ceb77",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

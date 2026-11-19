@@ -1,0 +1,23 @@
+src/renderer/src/components/group-chat/load-available-direct-role-contacts.ts
+  s_3c96c3bc04cd63::t_0d3bbd67c925c0 5,31-57,59-69,71-72
+src/renderer/src/components/group-chat/seed-direct-contacts-from-conversations.ts
+  s_3c96c3bc04cd63::t_5486351cbedf6c 64-72
+src/renderer/src/components/multica/roles/role-host-list-actions.ts
+  s_3c96c3bc04cd63::t_7c08a59a0fe6ec 15,25-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d5031c67cf413d15c1ade6ff5050c5f6f1dee896",
+  "prompts": {},
+  "sessions": {
+    "s_3c96c3bc04cd63": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2cce5657-853f-43b0-b383-fbad4eb770f1",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,121 @@
+src/shared/plugins/languages/protected-copy-keys.json
+  s_efd977ee097d73::t_3464a9f6237155 1102,1105,1115,1128,1151,1158
+src/renderer/src/components/expert-teams/ExpertTeamsPage.tsx
+  s_efd977ee097d73::t_94cd52ddbc111f 288
+config/localization-coverage-allowlist.json
+  s_efd977ee097d73::t_660c091b234f89 3-894,899-901,906-908,913-915,920-922,927-929,934-936,941-943,948-950,952,955-957,959,962-964,969-971,976-978,983-985,990-992,997-999,1004,1006,1011,1013,1018-1032,1034,1039,1041,1046-1048,1053-1055,1060-1062,1064,1067-1069,1074-1076,1081,1083,1085,1088-1090,1092,1095-1097,1099,1102-1104,1106,1109-1111,1113,1116-1125,1127,1130-1144,1146,1148,1151-1202,1219-1260
+src/renderer/src/components/expert-teams/ExpertTeamEditor.tsx
+  s_efd977ee097d73::t_94cd52ddbc111f 227
+  s_efd977ee097d73::t_7f3d5c5007b693 109
+src/renderer/src/components/multica/roles/role-nav.test.tsx
+  s_efd977ee097d73::t_79ae01fa42627c 39,47-48
+  s_efd977ee097d73::t_624762602f9a83 41
+  s_efd977ee097d73::t_2391088917df41 33-38
+  s_efd977ee097d73::t_366793ad738168 2
+  s_efd977ee097d73::t_90f7c3d276feb1 15-27,30-32,40,42,44-46
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  s_efd977ee097d73::t_79ae01fa42627c 101-102
+  s_efd977ee097d73::t_20f979fa45f83a 103-104
+src/renderer/src/i18n/locales/en.json
+  s_efd977ee097d73::t_08d9beeddfd435 21019,21117,21189-21190
+  s_efd977ee097d73::t_5c9c9940fa6a4c 28513-28516
+  s_efd977ee097d73::t_f90ad97471bd62 28517-28549
+  s_efd977ee097d73::t_9342b5ccd618d9 27929-27931
+  s_efd977ee097d73::t_addf659e2573e5 27928
+src/renderer/src/components/status-bar/O2AuthStatusSegment.test.tsx
+  s_efd977ee097d73::t_5fd5b256a389b1 180
+  s_efd977ee097d73::t_1b01a2ba9d18e7 234-237
+  s_efd977ee097d73::t_d09f83617d1b65 4,36-42,70,73,80,90,127,146,149,157,167,169,172-173,175,178,185-186,229,232,238
+src/renderer/src/components/expert-teams/SharedTeamOverview.tsx
+  s_efd977ee097d73::t_23c1084b399b07 26-59
+  s_efd977ee097d73::t_37565bff40173e 1-25,60-101
+src/renderer/src/components/expert-teams/SharedTeamsSidebar.tsx
+  s_efd977ee097d73::t_47dcd3e6c328ba 59-131
+  s_efd977ee097d73::t_91e0b8d7e6ecf7 1-58,132-173
+src/renderer/src/components/expert-teams/SharedTeamMembersSection.tsx
+  s_efd977ee097d73::t_2391088917df41 130-136
+  s_efd977ee097d73::t_9759f5a0f65849 14,97-103,118-125,271-274
+  s_efd977ee097d73::t_28b3ee975c1f78 126,129,137-147
+src/renderer/src/components/multica/roles/role-nav.tsx
+  s_efd977ee097d73::t_79ae01fa42627c 34-45
+  s_efd977ee097d73::t_3a7b87ac72008e 1-2,6-9,12-14,16-21,23-30,32-33,46-82
+src/renderer/src/components/expert-teams/SharedTeamsPanel.tsx
+  s_efd977ee097d73::t_23c1084b399b07 4,145-149,153-156,220,263,266-268,273,303-305,307-310
+  s_efd977ee097d73::t_8fb2e428cd56e6 30-34,51,53-54,59-62,64,68-72,75-92,98,102,105-132,135-136,152,160-161,165,170,174-175,183,203,205,230,242-243,246,251,257-262,264-265,269,271-272,274,276-291,298,300
+  s_efd977ee097d73::t_32cb2d7c6e84e0 227-229,233-235
+  s_efd977ee097d73::t_9fbae85b0c0cfa 292-296
+  s_efd977ee097d73::t_fd8dfdf1f43539 2,20-25,46-47,140,143-144,219,221-226,231-232,236-241,244-245
+docs/report-baymax-orca/team-collaboration-unification-design.md
+  s_efd977ee097d73::t_3464a9f6237155 32-74,395-410
+  s_efd977ee097d73::t_5fd5b256a389b1 344-354
+  s_efd977ee097d73::t_5317a598189509 3-5
+  s_efd977ee097d73::t_280671abe7e6a7 1-2,6-31,75-343,355-394,411-426
+src/renderer/src/components/team/TeamPage.tsx
+  s_efd977ee097d73::t_2391088917df41 111-114
+  s_efd977ee097d73::t_9ab4af42587bb7 13,18,20,25,27-32,36-42,65,69,88-99,105-110,115,117-135,138
+src/renderer/src/components/status-bar/O2AuthStatusSegment.tsx
+  s_efd977ee097d73::t_9580041e62e8b8 1
+  s_efd977ee097d73::t_9759f5a0f65849 124
+  s_efd977ee097d73::t_b1cf39c22e09ed 12-13,17-18,20-21,24,90,107-123,125-134
+src/renderer/src/components/expert-teams/ExpertTeamCollabPolicyEditor.tsx
+  s_efd977ee097d73::t_94cd52ddbc111f 10,17,20-32,34-53
+src/renderer/src/components/status-bar/use-o2-auth-status.ts
+  s_efd977ee097d73::t_9580041e62e8b8 5,68-81,83-84,87,89-90
+src/renderer/src/i18n/locales/zh.json
+  s_efd977ee097d73::t_5c9c9940fa6a4c 23624-23627
+  s_efd977ee097d73::t_9342b5ccd618d9 22994-22996
+  s_efd977ee097d73::t_f90ad97471bd62 23628-23660
+  s_efd977ee097d73::t_41c2811c05073b 22993
+config/localization-audit.md
+  s_efd977ee097d73::t_0e8c9a51d7d559 97-100
+src/renderer/src/components/expert-teams/ExpertTeamPickerCard.tsx
+  s_efd977ee097d73::t_55a0357ab8a510 38
+src/renderer/src/components/expert-teams/ExpertTeamsPageHeader.tsx
+  s_efd977ee097d73::t_31f5a5bc9740d7 8,24,29-37
+src/renderer/src/components/expert-teams/expert-team-room.test.ts
+  s_efd977ee097d73::t_90988c92507ac9 27,35
+src/renderer/src/components/expert-teams/expert-team-room.ts
+  s_efd977ee097d73::t_8e1243fa1568db 81
+src/renderer/src/components/settings/O2AccountStatusCard.test.tsx
+  s_efd977ee097d73::t_f1c128b9dfa828 54,92
+src/renderer/src/components/settings/OxygenCliInstallGuide.tsx
+  s_efd977ee097d73::t_760164d6764e47 20-23,146,172
+src/renderer/src/components/status-bar/o2-status-cache.ts
+  s_efd977ee097d73::t_8b6db84855c51b 15-18,27
+src/renderer/src/components/team/TeamsPage.tsx
+  s_efd977ee097d73::t_076e04bace554d 1-5,7-12,21,28-49
+src/renderer/src/components/team/team-navigation-store.test.ts
+  s_efd977ee097d73::t_a08b10959bfb47 36,39
+src/renderer/src/components/team/team-navigation-store.ts
+  s_efd977ee097d73::t_aaaa30ffaccbd0 13
+src/renderer/src/lib/worktree-nav-view-history-replay.ts
+  s_efd977ee097d73::t_789652e7b16c82 12-13
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_efd977ee097d73::t_842fe1d87d1763 128
+src/renderer/src/store/slices/worktree-nav-history.ts
+  s_efd977ee097d73::t_663286095c1aad 25,34
+src/shared/oxygen-cli-install-command.ts
+  s_efd977ee097d73::t_10ca250bf74219 1-7
+src/shared/rpc-contract/client-ui-params.ts
+  s_efd977ee097d73::t_b27371a6b08cac 119
+src/shared/top-level-view.ts
+  s_efd977ee097d73::t_01cd444d113f25 13
+src/shared/ui-chrome-types.ts
+  s_efd977ee097d73::t_678c4c2351a602 129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "701ed88d1f89c054fd2c2d998c5cda51ded26d9a",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

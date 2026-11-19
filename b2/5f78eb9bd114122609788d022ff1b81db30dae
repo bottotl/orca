@@ -1,0 +1,21 @@
+AGENTS.md
+  s_4410b172a3b0bb::t_8b427e43b99c65 7,111
+skills/baymax-dev-validation/references/verification.md
+  s_4410b172a3b0bb::t_ec60003bb3c6cc 35-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b25f78eb9bd114122609788d022ff1b81db30dae",
+  "prompts": {},
+  "sessions": {
+    "s_4410b172a3b0bb": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "3fc56637-7f00-4189-9554-393b95c423a2",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

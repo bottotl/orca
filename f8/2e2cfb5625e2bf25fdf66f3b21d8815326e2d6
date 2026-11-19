@@ -1,0 +1,30 @@
+src/main/o2/o2-auth-isolation.test.ts
+  s_5cc4f9aee4bf45::t_3a1beab5cefe14 5,9
+  s_5cc4f9aee4bf45::t_7ca10a8810353d 1-4,7-8,10-11,14-16,18-19,22-28
+src/main/joyspace/joyspace-file-cli.ts
+  s_5cc4f9aee4bf45::t_7ca10a8810353d 3,86-98
+src/main/managed-data-accounts/joycode-credential-capture.ts
+  s_5cc4f9aee4bf45::t_7ca10a8810353d 1,16-20
+src/main/ipc/o2-skill-ipc.ts
+  s_5cc4f9aee4bf45::t_7ca10a8810353d 48-49
+src/main/o2/o2-auth-isolation.ts
+  s_5cc4f9aee4bf45::t_7ca10a8810353d 1,5-11
+src/main/o2/jd-email-connection.ts
+  s_5cc4f9aee4bf45::t_7ca10a8810353d 3,12,26,37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f82e2cfb5625e2bf25fdf66f3b21d8815326e2d6",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

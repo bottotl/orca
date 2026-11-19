@@ -1,0 +1,39 @@
+src/renderer/src/components/sidebar/JdSsoIdentityRow.tsx
+  s_0dbbb747af1761::t_cf82e0549164a8 2,5-10,19,77-80,82-83,87,89-103,105-106,121,129,152-157,161-175
+  s_0dbbb747af1761::t_e22f05d106c844 20,24-28,43,61,81,84-86,88,126
+  s_0dbbb747af1761::t_399b76e4206845 53-58
+  s_0dbbb747af1761::t_55b1ea2d4e0eb1 176
+src/main/ipc/jd-sso-handlers.test.ts
+  s_0dbbb747af1761::t_e783b7e834f791 6,24,43-46
+src/main/jd-sso/jd-sso-service.ts
+  s_0dbbb747af1761::t_e783b7e834f791 100-117
+src/main/jd-sso/jd-sso-service.test.ts
+  s_0dbbb747af1761::t_38a4fe13a41225 72-90
+src/renderer/src/components/sidebar/JdSsoIdentityRow.test.tsx
+  s_0dbbb747af1761::t_5859d8c37ecb1b 4,13,22,64,68-83,91
+  s_0dbbb747af1761::t_e22f05d106c844 65-67,84-90
+  s_0dbbb747af1761::t_a1ec41a5e503ab 92-93
+src/preload/api/jd-sso-api.ts
+  s_0dbbb747af1761::t_e783b7e834f791 6
+src/preload/api/jd-sso-bridge.ts
+  s_0dbbb747af1761::t_e783b7e834f791 8
+src/main/ipc/jd-sso-handlers.ts
+  s_0dbbb747af1761::t_e783b7e834f791 8,28-30
+  s_0dbbb747af1761::t_bb7374bc1c7a2a 31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bb7ecfe151f641dfc74b752d254db1d83106c7a1",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "GPT-6-Luna-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

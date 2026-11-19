@@ -1,0 +1,21 @@
+pnpm-lock.yaml
+  s_14ce6e44274e30::t_6774564e732558 786-788,23966,25140,25145
+src/packages/dots-runtime/package.json
+  s_14ce6e44274e30::t_f37a3effd845d9 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "132668893566922ec1635e9c20044820e04f4ed1",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+cloud/apps/relay/src/app.ts
+  s_f59a5bf62e34c5::t_5d1be0de2faa40 414-425
+cloud/apps/relay/src/cell/combined-cell-runtime-heartbeat.test.ts
+  s_f59a5bf62e34c5::t_e2c453e43be71c 1-60
+cloud/apps/relay/src/cell/combined-cell-runtime-heartbeat.ts
+  s_f59a5bf62e34c5::t_39b1ac06a0a0bd 1-69
+cloud/apps/relay/src/index.ts
+  s_f59a5bf62e34c5::t_2132a9de00d0db 10,161-191
+src/main/runtime/mobile-cloud-relay/relay-region-catalog-fetch.ts
+  s_f59a5bf62e34c5::t_e55524d102ac32 62-65
+src/main/runtime/mobile-cloud-relay/relay-region-preference.test.ts
+  s_f59a5bf62e34c5::t_10e076fd50c91c 274-295
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "66158dff2cb26a935336abec9130fe57b2c76096",
+  "prompts": {},
+  "sessions": {
+    "s_f59a5bf62e34c5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6a23f952-ae12-4203-8813-5150f48f0f01",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

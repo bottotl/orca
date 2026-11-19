@@ -1,0 +1,68 @@
+src/main/runtime/workspaces/workspace-structured-session-host.ts
+  s_5cc4f9aee4bf45::t_3062d1fdc869a3 109
+  s_5cc4f9aee4bf45::t_6f4ea359f8b4b1 110
+src/main/runtime/plugin-assistant-core-carrier.test.ts
+  s_5cc4f9aee4bf45::t_3062d1fdc869a3 146
+  s_5cc4f9aee4bf45::t_58abd0e0027ea4 69-70,107,113,120,148,150,174,184,197,199
+src/main/runtime/agent-session/installation/structured-agent-session-runtime-contract.ts
+  s_5cc4f9aee4bf45::t_b1f97c30594fd1 31-35
+src/main/dots-memory/memory-core-real-cli.test.ts
+  s_5cc4f9aee4bf45::t_3062d1fdc869a3 156
+  s_5cc4f9aee4bf45::t_8e2e5418851483 157
+src/main/plugins/assistant-conversation-guide.ts
+  s_5cc4f9aee4bf45::t_b1f97c30594fd1 2,7-10,12,18-19,24,26,33,49
+src/main/runtime/structured-agent-launch-context.ts
+  s_5cc4f9aee4bf45::t_b1f97c30594fd1 72-76,86
+src/main/runtime/assistant-memory-switch-real-cli.test.ts
+  s_5cc4f9aee4bf45::t_3062d1fdc869a3 89
+  s_5cc4f9aee4bf45::t_da652d79dd5299 90
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  s_5cc4f9aee4bf45::t_b1f97c30594fd1 56-60,84-85,227,231,258
+src/main/runtime/plugin-assistant-launch-instructions.ts
+  s_5cc4f9aee4bf45::t_b1f97c30594fd1 10,19,23,37,71,79
+src/main/runtime/plugin-assistant-guide-context.test.ts
+  s_5cc4f9aee4bf45::t_3062d1fdc869a3 45,54-61,63-66,68,78,83-85,88-90
+src/main/runtime/plugin-assistant-native.test.ts
+  s_5cc4f9aee4bf45::t_3062d1fdc869a3 342,350,353,355,358,368,374,381,407,411,417,495
+  s_5cc4f9aee4bf45::t_8628abe933aeab 327,329,336,512
+src/main/dots-memory/memory-core-codex-real-cli.test.ts
+  s_5cc4f9aee4bf45::t_3062d1fdc869a3 130
+  s_5cc4f9aee4bf45::t_f4c62ddf1bd0d2 131
+src/main/orcad/orcad-managed-issue-model.test.ts
+  s_5cc4f9aee4bf45::t_725a1f543f0e6c 71-72
+src/main/runtime/plugin-assistant-guide-context.ts
+  s_5cc4f9aee4bf45::t_b1f97c30594fd1 3,11,18,28,32
+src/main/plugins/assistant-product-catalog.ts
+  s_5cc4f9aee4bf45::t_3062d1fdc869a3 43
+  s_5cc4f9aee4bf45::t_6048627f1d1225 49
+src/main/runtime/plugin-assistant-session-create.ts
+  s_5cc4f9aee4bf45::t_f52de015147471 4,86
+src/main/acp/acp-role-launch.ts
+  s_5cc4f9aee4bf45::t_083fd3d1732edb 94
+src/main/acp/joycode-app-server-launch.ts
+  s_5cc4f9aee4bf45::t_1b599190b21ecb 71
+src/main/claude/structured/launch/claude-structured-launch-resolution.ts
+  s_5cc4f9aee4bf45::t_6838b9cf66295b 218
+src/main/codex/structured/launch/codex-structured-launch-resolution.ts
+  s_5cc4f9aee4bf45::t_2ce3cfe8e9f8ef 175
+src/main/runtime/multica/role-plugin-session-source.test.ts
+  s_5cc4f9aee4bf45::t_7a88858d5b19bf 207
+src/main/runtime/structured-agent-launch-context.test.ts
+  s_5cc4f9aee4bf45::t_4b2564007c2446 82,150,189,192,253,255,263-264
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e44f31b7bda536e7097bf23a8934fdcbaede1ea0",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

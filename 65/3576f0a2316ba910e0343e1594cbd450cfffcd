@@ -1,0 +1,87 @@
+src/main/dots-memory/memory-tool-source-state.ts
+  s_33b07f620bbb4d::t_24e4a05762a0dc 5-8,28-50,57-60,93-95,107
+  s_33b07f620bbb4d::t_ca12ea7e8a3055 51-55
+  s_33b07f620bbb4d::t_0f5c5206442c61 1,56,108
+src/main/dots-memory/memory-dsh-entry-source.ts
+  s_14ce6e44274e30::t_373067d2694f78 87-104,106-108,110-132,134-136
+  s_33b07f620bbb4d::t_017f9a2263c4a5 185-240
+  s_33b07f620bbb4d::t_24e4a05762a0dc 4-9,12,31,37,40-50,59-64,72,74-85,105,142-163,248,250,258
+  s_14ce6e44274e30::t_2df46a140c3fbf 10-11
+  s_33b07f620bbb4d::t_9568981688ca5b 1,86,241-247,249,251-257
+src/main/dots-memory/memory-file-entry-source-records.ts
+  s_33b07f620bbb4d::t_24e4a05762a0dc 20
+  s_33b07f620bbb4d::t_1521bd46a3e8ee 21
+src/main/dots-memory/memory-entry-source-exclusion-ranges.ts
+  s_33b07f620bbb4d::t_017f9a2263c4a5 40-41,65,75-77
+  s_33b07f620bbb4d::t_f6a27f1a1947ab 39
+src/main/dots-memory/memory-store-schema.ts
+  s_33b07f620bbb4d::t_24e4a05762a0dc 2,17-24
+docs/dots-independent-runtime-progress.md
+  s_14ce6e44274e30::t_0d32c2a4c52694 484-493
+  s_14ce6e44274e30::t_f947627e7921ec 494-497
+config/tsconfig.node.json
+  s_14ce6e44274e30::t_116413c3b6a0d6 21
+src/packages/dots-runtime/src/memory-engine.ts
+  s_33b07f620bbb4d::t_ca12ea7e8a3055 139-166,169,172,204,255,271
+  s_33b07f620bbb4d::t_3dea9ded97380b 250
+  s_14ce6e44274e30::t_2df46a140c3fbf 2,228
+  s_33b07f620bbb4d::t_961bc300450060 3-5,29-48,173,195,270,272
+  s_33b07f620bbb4d::t_6c075fab9636fd 113-114,131-138,167-168,170-171,183-186,194,196-203,205-227,229-249,251-254,256-269,273
+src/packages/dots-runtime/UPSTREAM.json
+  s_14ce6e44274e30::t_11b6d1864f3500 74
+  s_14ce6e44274e30::t_fe018f372f7333 5,223
+src/packages/dots-runtime/README.md
+  s_14ce6e44274e30::t_42a9f969ae33da 435-439
+  s_14ce6e44274e30::t_619e0d5bb5cfa6 443-445
+src/main/dots-memory/memory-file-store.ts
+  s_33b07f620bbb4d::t_24e4a05762a0dc 12,138-146
+  s_33b07f620bbb4d::t_439f11d570f896 147-148
+src/main/dots-memory/memory-core-render.ts
+  s_33b07f620bbb4d::t_24e4a05762a0dc 47
+src/main/dots-memory/memory-file-mutation.ts
+  s_33b07f620bbb4d::t_1bffdb622637f4 35,60,131,133,214
+src/main/dots-memory/memory-file-source-publication.ts
+  s_33b07f620bbb4d::t_c336382c5ba771 1-34
+src/main/dots-memory/memory-file-write-receipt.ts
+  s_33b07f620bbb4d::t_fb3a6c37f3c714 12-13,16,32,77-109
+src/main/dots-memory/memory-read-state.ts
+  s_33b07f620bbb4d::t_2e0aa6824c986e 20
+src/main/dots-memory/memory-search-snapshot.ts
+  s_942a0cc53039a7::t_2ab6f473eb9d1d 1,12-15,17-30,73-84
+src/packages/dots-runtime/src/memory-engine.test.ts
+  s_33b07f620bbb4d::t_262ee2976e4fd8 74-89
+src/packages/dots-runtime/upstream
+  s_14ce6e44274e30::t_74cef83d138e5b 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "653576f0a2316ba910e0343e1594cbd450cfffcd",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_33b07f620bbb4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a5-6729-7872-b721-e71c21073ccc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_942a0cc53039a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a6-b0da-7313-9839-12a2f868cbd6",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+docs/dots-memory-worker-boundary.md
+  h_3e97fd1e211a54 429-441
+src/main/dots-memory/memory-database-snapshot.ts
+  h_3e97fd1e211a54 2,129-139
+src/main/dots-memory/memory-database-worker-dispatch.ts
+  h_3e97fd1e211a54 16-18,51-53
+src/main/dots-memory/memory-database-worker-entry.ts
+  h_3e97fd1e211a54 15,79
+src/main/dots-memory/memory-database.ts
+  h_3e97fd1e211a54 5-10,72-99
+src/main/dots-memory/memory-file-write-invocation.ts
+  h_3e97fd1e211a54 1-2,35,39-45,79
+src/main/dots-memory/memory-read-snapshot-protocol.ts
+  h_3e97fd1e211a54 29-41
+src/main/dots-memory/memory-search-tool-invocation.ts
+  h_3e97fd1e211a54 1,56
+src/main/dots-memory/memory-state-worker-entry.ts
+  h_3e97fd1e211a54 50-51
+src/main/dots-memory/memory-state-worker-protocol.ts
+  h_3e97fd1e211a54 7-8,100-101
+src/main/dots-memory/memory-state-worker.ts
+  h_3e97fd1e211a54 125-126
+src/main/dots-memory/memory-tool-invocation.ts
+  h_3e97fd1e211a54 1,33
+src/main/dots-memory/memory-write-replay-worker.ts
+  h_3e97fd1e211a54 1-30
+src/main/dots-memory/memory-write-replay.ts
+  h_3e97fd1e211a54 1-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "70a8ab9d1dcf0d531c76f6508de9dcdbcc7b2395",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

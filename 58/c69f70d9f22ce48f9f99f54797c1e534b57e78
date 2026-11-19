@@ -1,0 +1,63 @@
+src/main/ipc/register-core-handlers/register-core-handlers.test.ts
+  s_47f352663ce321::t_ce53ad0cbb1c9c 315-318
+src/main/ipc/register-core-handlers/register-core-handlers.ts
+  s_47f352663ce321::t_e25e2161237506 26,254
+src/main/jdme-remote-development/jdme-runtime-binding.ts
+  s_47f352663ce321::t_2f13ae788421bf 1-49
+src/preload/api-types.ts
+  s_47f352663ce321::t_795efcc681d913 39,76
+src/preload/api/jdme-remote-development-bridge.ts
+  s_47f352663ce321::t_a5fd8094ffd204 1-10
+src/preload/index.ts
+  s_47f352663ce321::t_a6e0674269fadf 74,102
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  s_47f352663ce321::t_b6ca7d31a88578 29-31,85
+src/renderer/src/components/remote-development/RemoteWorkspaceFiles.tsx
+  s_5484d124e94e89::t_e49855f63a62a8 1-121
+src/renderer/src/components/remote-development/remote-workspace-path.test.ts
+  s_47f352663ce321::t_b9a273e3a3d6da 1-14
+src/renderer/src/components/remote-development/remote-workspace-path.ts
+  s_47f352663ce321::t_69f5c9bdec32d6 1-30
+src/renderer/src/components/sidebar/SidebarNav.tsx
+  s_47f352663ce321::t_1d261ffa790eaa 11,71,263-278
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_47f352663ce321::t_1059d9a7489770 130
+src/shared/jdme-remote-connection-validation.ts
+  s_47f352663ce321::t_c7744d3128608c 1-30
+src/shared/remote-runtime-request-socket.ts
+  s_47f352663ce321::t_c835d179489417 31,185-186
+src/shared/remote-runtime-request-websocket.ts
+  s_47f352663ce321::t_1169c49a50c8a5 11,132-135
+src/shared/remote-runtime-subscription-transport.ts
+  s_47f352663ce321::t_6462526232b479 25,217
+src/shared/rpc-contract/client-ui-params.ts
+  s_47f352663ce321::t_5750ceff8334f8 122-123
+src/shared/top-level-view.ts
+  s_47f352663ce321::t_04c99c1d5609e9 16-17
+src/shared/ui-chrome-types.ts
+  s_47f352663ce321::t_9cf649e95343c1 132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "58c69f70d9f22ce48f9f99f54797c1e534b57e78",
+  "prompts": {},
+  "sessions": {
+    "s_47f352663ce321": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1549a-aa34-7d52-91f7-2e61eaa37afa",
+        "model": "unknown"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_5484d124e94e89": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15702-85ec-7660-85b3-9d68e76f245d",
+        "model": "unknown"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

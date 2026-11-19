@@ -1,0 +1,57 @@
+src/main/jdme-sandbox-slots/owner-task-service.ts
+  s_30429c100cec99::t_7afd1e3fd40b63 1-23,25-36,38-69
+  s_30429c100cec99::t_68b29ac76f5630 24,37
+src/packages/dots-runtime/src/from-issue-paired-cli.ts
+  s_30429c100cec99::t_7afd1e3fd40b63 129-132
+  s_30429c100cec99::t_3cf82ffbd5039b 9-10,128
+  s_30429c100cec99::t_b9d4ffa7b1a31c 11-13,103-104
+src/packages/dots-runtime/src/owner-execution-queue.ts
+  s_30429c100cec99::t_3cf82ffbd5039b 4,18,20-21,28-32,35-38,41-42,49,53-55,59-76,80-81,92-95,97-98,109-110,112-116,122-126,132-136,138-139
+  s_30429c100cec99::t_7b823b25daaa46 91
+  s_30429c100cec99::t_7afd1e3fd40b63 9-16,22-27,43,56-58,77-79,82-90,101-106,117-121,127-131
+  s_30429c100cec99::t_83701f9fbe4e1a 7,17,100,107,111
+src/main/jdme-sandbox-slots/jdme-dots-owner-execution.test.ts
+  s_30429c100cec99::t_3d03326bc57b39 1-3,5-13,15-23,25-32,35-49,52-59,62-64,67-75,77-88,91-92
+  s_30429c100cec99::t_9dc87324e4c3ea 24,33-34,60-61,76
+src/main/startup/main-process-ready-runtime.ts
+  s_30429c100cec99::t_7afd1e3fd40b63 1-2,66-67
+src/shared/from-issue/owner-task-contract.ts
+  s_30429c100cec99::t_3cf82ffbd5039b 1-25,27-43
+  s_30429c100cec99::t_674b0c29013393 26
+src/main/jdme-sandbox-slots/jdme-dots-owner-execution.ts
+  s_30429c100cec99::t_7afd1e3fd40b63 1-4,6-15,17-20,22-26,33-34,36,42,44,48-61,64-66,68-78,80-81
+  s_30429c100cec99::t_3c265b8e17dabf 21,27-32,35,37-41,43,45-47,62-63,67,79
+src/main/jdme-sandbox-slots/owner-task-transport.ts
+  s_30429c100cec99::t_7afd1e3fd40b63 1-51
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_30429c100cec99::t_7b823b25daaa46 10-11,14-15,39,119-127,129,180-181,183-185,196,198
+  s_30429c100cec99::t_7afd1e3fd40b63 187-191,193-195,202-203,212-223,225,229,235,244-253,256,258,262
+  s_30429c100cec99::t_26210d8f1a3c75 2,5-7,12,182,186,192,197,211,243
+src/packages/dots-runtime/test/owner-execution-queue.test.ts
+  s_30429c100cec99::t_3d03326bc57b39 1,5,11,14-26,28-31,33-43,45-59,61-76,78
+  s_30429c100cec99::t_0a57019795fba5 12-13,32,60
+src/main/jdme-sandbox-slots/owner-task-transport.test.ts
+  s_30429c100cec99::t_88580402ac1f7d 1-91
+docs/dots-independent-runtime-progress.md
+  s_30429c100cec99::t_106a1a44565fd1 623-687
+src/main/runtime/from-issue/run-from-issue-on-host.ts
+  s_30429c100cec99::t_f759f5ab2ac355 3,121
+src/packages/dots-runtime/test/from-issue-bridge.test.ts
+  s_30429c100cec99::t_b7bdbd40897401 1-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f87e49a859f4e102322775521a2af4f7800aeb6e",
+  "prompts": {},
+  "sessions": {
+    "s_30429c100cec99": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca2c-ec70-79a2-a682-bd488b2911e1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

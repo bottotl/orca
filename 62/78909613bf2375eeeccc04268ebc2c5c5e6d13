@@ -1,0 +1,53 @@
+src/main/runtime/from-issue/run-from-issue-on-host.ts
+  s_6abc8d5754d78e::t_e4a24dcb9fbf3c 1,130-131,243
+src/main/runtime/from-issue/from-issue-role-completion-reporter.ts
+  s_6abc8d5754d78e::t_e4a24dcb9fbf3c 1-2,143-165
+src/packages/dots-runtime/UPSTREAM.json
+  s_6abc8d5754d78e::t_7a01f23af6d2ec 5,82
+src/shared/from-issue/owner-task-contract.ts
+  s_6abc8d5754d78e::t_e4a24dcb9fbf3c 59-66,80
+src/shared/from-issue/role-completion-watch.ts
+  s_6abc8d5754d78e::t_e4a24dcb9fbf3c 1,12-18,26,81,94
+src/cli/bundled-skill-guides.ts
+  s_6abc8d5754d78e::t_d0abcb20693ad0 2735-2736
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_6abc8d5754d78e::t_e4a24dcb9fbf3c 178-189,232
+src/main/jdme-sandbox-slots/owner-task-service.ts
+  s_6abc8d5754d78e::t_e4a24dcb9fbf3c 60-72
+src/main/jdme-sandbox-slots/jdme-dots-owner-execution.ts
+  s_6abc8d5754d78e::t_e4a24dcb9fbf3c 16,24,64
+src/packages/dots-runtime/src/owner-execution-queue.ts
+  s_6abc8d5754d78e::t_e4a24dcb9fbf3c 64-68
+skill-guides/dots-from-issue.md
+  s_6abc8d5754d78e::t_ac15369b21f24d 19-20
+src/packages/dots-runtime/test/from-issue-bridge.test.ts
+  s_6abc8d5754d78e::t_3c141c1b64bc68 15,44,187-200
+src/packages/dots-runtime/upstream
+  s_6037d23fd4eb3a::t_7192ea91dda495 1
+src/shared/dots-conversation.ts
+  s_6abc8d5754d78e::t_d07fa53bdcb69b 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6278909613bf2375eeeccc04268ebc2c5c5e6d13",
+  "prompts": {},
+  "sessions": {
+    "s_6037d23fd4eb3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce50-e4d8-7fc3-8818-e7564afa6b25",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_6abc8d5754d78e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d048-ea22-7922-8c2e-ad6ec484baf1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

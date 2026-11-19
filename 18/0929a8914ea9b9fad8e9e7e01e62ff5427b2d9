@@ -1,0 +1,19 @@
+src/main/native-chat/agent-session-wire/structured-agent-session-entry-delegates.ts
+  s_1506f69eb88553::t_074757831271a8 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "180929a8914ea9b9fad8e9e7e01e62ff5427b2d9",
+  "prompts": {},
+  "sessions": {
+    "s_1506f69eb88553": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cacb-c10c-7f30-9109-7d5a2ff75d98",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

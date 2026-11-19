@@ -1,0 +1,18 @@
+src/main/runtime/multica/builtin-jd-onex-delivery.test.ts
+  h_3e97fd1e211a54 7,24-28,33-35
+src/main/runtime/multica/builtin-jd-roles/mission-profile-pack.json
+  h_3e97fd1e211a54 810,814
+src/main/runtime/multica/builtin-jd-roles/roles/jd-onex.json
+  h_3e97fd1e211a54 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ba7b09c7bd6978f865bf2436de33248294681bae",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

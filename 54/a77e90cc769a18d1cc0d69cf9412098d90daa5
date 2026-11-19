@@ -1,0 +1,71 @@
+config/scripts/mobile-web-page-routes.mjs
+  s_09506746ed58be::t_69fcc1c3c842fd 99-100
+mobile/app/_layout.tsx
+  s_09506746ed58be::t_b32406e6af7f84 1,190-202,204-245
+mobile/docs/dots.md
+  s_09506746ed58be::t_8f2b86cabadc8c 3-23
+mobile/src/dots/DotsInstanceProvider.test.tsx
+  s_09506746ed58be::t_5257f42460655d 1-115
+mobile/src/dots/DotsInstanceProvider.tsx
+  s_09506746ed58be::t_437101d725722b 1-122
+mobile/src/dots/DotsInstanceTitle.test.tsx
+  s_09506746ed58be::t_716c58690c2c2f 1-36
+mobile/src/dots/DotsInstanceTitle.tsx
+  s_09506746ed58be::t_0e4b821e2269cf 1-58
+mobile/src/dots/dots-instance-context.ts
+  s_09506746ed58be::t_150d7ddc6d0c80 1-5
+mobile/src/dots/use-open-mobile-dots.test.tsx
+  s_09506746ed58be::t_314b5c8d3cc4ef 15,22-27,29-33
+mobile/src/dots/use-open-mobile-dots.ts
+  s_09506746ed58be::t_ebfe47e1a3360b 1-3,7-17
+mobile/src/home/MobileHomeBottomBar.test.tsx
+  s_09506746ed58be::t_44e774ea78a1ed 53,82,107
+mobile/src/home/MobileHomeBottomBar.tsx
+  s_09506746ed58be::t_077efbb4b1f00a 24,27,49-50
+mobile/src/home/MobileHomeScreen.tsx
+  s_09506746ed58be::t_a17170d54647e6 41,50,193
+mobile/src/i18n/locales/en.json
+  s_09506746ed58be::t_e31cf33134523f 4252-4263
+mobile/src/mobile-web-shell/MobileWebShellScreen.test.tsx
+  s_09506746ed58be::t_783e387228e479 86-98
+mobile/src/mobile-web-shell/MobileWebShellScreen.tsx
+  s_09506746ed58be::t_f39a6e6dd5f326 1,142,151-153
+mobile/src/mobile-web-shell/bridge-host-native-verbs.test.ts
+  s_09506746ed58be::t_f4b617f1af9907 351-368
+mobile/src/mobile-web-shell/bridge/bridge-native-verbs.ts
+  s_09506746ed58be::t_cb692dea15a0a2 60-61,164-167
+mobile/src/mobile-web-shell/bridge/use-native-verbs.test.tsx
+  s_09506746ed58be::t_a9db8901580155 207-208
+mobile/src/mobile-web-shell/bridge/use-native-verbs.ts
+  s_09506746ed58be::t_ff58a0622b80b5 30-31,140-143
+mobile/src/navigation/use-open-host-stack-route.ts
+  s_09506746ed58be::t_1b293544963f60 13-17
+mobile/src/platform/use-native-device-verbs.ts
+  s_09506746ed58be::t_68d452881f4445 14-18
+mobile/src/session/MobileSessionHeader.tsx
+  s_8b37163ff8fe8b::t_6f572f0c4366d8 1,93-113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "54a77e90cc769a18d1cc0d69cf9412098d90daa5",
+  "prompts": {},
+  "sessions": {
+    "s_09506746ed58be": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19fa7-4caa-76a2-80a3-d3db2ad1fe14",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_8b37163ff8fe8b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f85-9359-73e3-8779-3af06dc3f947",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

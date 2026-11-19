@@ -1,0 +1,60 @@
+src/renderer/src/components/group-chat/group-message-live-status-terminal.ts
+  s_ca86c4e1a4e85d::t_b00d43630b56fc 1-21
+src/renderer/src/components/group-chat/group-message-live-status-slots.test.ts
+  s_ca86c4e1a4e85d::t_24b73022f37f23 120-130
+src/main/runtime/group-chat/group-conversation-delivery.test.ts
+  s_ca86c4e1a4e85d::t_5730b7f1afb1ca 402-477
+  s_ca86c4e1a4e85d::t_85cae8516662a9 316-401,478
+  s_ca86c4e1a4e85d::t_cc7aed105e7190 21
+  s_ca86c4e1a4e85d::t_a799855ff46cc5 51
+  s_ca86c4e1a4e85d::t_8c048e0f325ead 9
+  s_ca86c4e1a4e85d::t_596f882c54b470 479
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_ca86c4e1a4e85d::t_4de03ca349d556 29-36
+  s_ca86c4e1a4e85d::t_0e965f2584fed4 142-150
+  s_ca86c4e1a4e85d::t_57f523a6498353 264-265,267-272,275
+  s_ca86c4e1a4e85d::t_1d984b5136eece 209-211
+  s_ca86c4e1a4e85d::t_4688b09038c318 255-257
+  s_ca86c4e1a4e85d::t_9451722357f5fd 273-274,276
+  s_ca86c4e1a4e85d::t_9cdb4c29339a2e 11-12
+  s_ca86c4e1a4e85d::t_55469163773b9e 151
+  s_ca86c4e1a4e85d::t_330c84de68afd1 212-215
+  s_ca86c4e1a4e85d::t_1336b0dfce4ab3 190-192
+  s_ca86c4e1a4e85d::t_3d9bb1c0325a3b 203-208
+  s_ca86c4e1a4e85d::t_74d254fa7b10ce 252-254
+  s_ca86c4e1a4e85d::t_c374cf7d7bb6be 193-195
+src/renderer/src/components/group-chat/group-message-live-status-slots.ts
+  s_ca86c4e1a4e85d::t_31194dc6eb93d6 99
+  s_ca86c4e1a4e85d::t_f0085a0bfb519a 137-138
+src/renderer/src/components/group-chat/use-group-message-live-status.test.tsx
+  s_ca86c4e1a4e85d::t_fa216df4f3a834 114-126
+src/renderer/src/components/group-chat/use-group-message-live-status.ts
+  s_ca86c4e1a4e85d::t_33b2cb670e79f0 133
+  s_ca86c4e1a4e85d::t_09fc73dba088a3 97-98,101
+  s_ca86c4e1a4e85d::t_41ed7f3e6b242a 126
+  s_ca86c4e1a4e85d::t_6d82dbe7ea7152 242,249
+  s_ca86c4e1a4e85d::t_be15d3dfa9b577 160-166
+  s_ca86c4e1a4e85d::t_7c1d3e9f46ad3c 67-68,70,75-77
+  s_ca86c4e1a4e85d::t_08e88a6536d9f1 20
+  s_ca86c4e1a4e85d::t_d84698f0c1ee01 62,73-74,85
+  s_ca86c4e1a4e85d::t_8f2fdafc47d230 63-66,69,71-72,86,89
+  s_ca86c4e1a4e85d::t_be1ab133ef2bda 268
+src/main/runtime/group-chat/group-delivery-reply.ts
+  s_ca86c4e1a4e85d::t_a73d802d9998c2 1-152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3a28f114cbe098ada7e7bccfa7b5029e182294e5",
+  "prompts": {},
+  "sessions": {
+    "s_ca86c4e1a4e85d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6da63aaf-eaa5-40cd-9754-55cdb35a8a91",
+        "model": "unknown"
+      },
+      "human_author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

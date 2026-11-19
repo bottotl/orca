@@ -1,0 +1,52 @@
+src/shared/native-chat/native-chat-context-usage-summary.ts
+  s_092ddbdda31a3a::t_e01b08984baf8f 9-11,17-18,26,30,32-33,37-38,44-51,53,55,57,59,63
+mobile/src/i18n/locales/en.json
+  s_092ddbdda31a3a::t_47073a5ed25417 2870-2872
+mobile/src/i18n/locales/zh.json
+  s_092ddbdda31a3a::t_6ac632a56203ab 197-199
+src/main/claude/claude-context-usage.ts
+  s_092ddbdda31a3a::t_1fa08dac9543f3 134-189,198,200,204,209-218,220-221
+  s_092ddbdda31a3a::t_10fcb231c7cfeb 223,230
+src/renderer/src/components/native-chat/usage/NativeChatContextUsageRing.tsx
+  s_092ddbdda31a3a::t_beeb26a7ae9ac5 72-75,77-86
+  s_092ddbdda31a3a::t_855a828febaf4c 171
+src/renderer/src/i18n/locales/zh.json
+  s_092ddbdda31a3a::t_3aed90fcb9c208 19093-19095
+mobile/src/session/native-chat/composer/MobileNativeChatContextUsageRing.tsx
+  s_8b278c224f6e87::t_c4c55f7f04d9bd 177
+  s_092ddbdda31a3a::t_678a4671e0c39a 118,120-127
+src/main/claude/claude-context-usage-report.test.ts
+  s_092ddbdda31a3a::t_3736eb9afef901 1-84
+src/renderer/src/i18n/locales/en.json
+  s_092ddbdda31a3a::t_827e4bf8405ad2 24555-24557
+src/renderer/src/components/native-chat/prompts/NativeChatQuestionCard.fixture.tsx
+  s_092ddbdda31a3a::t_47ef3255cceb98 42
+src/shared/native-chat/native-chat-context-usage-summary.test.ts
+  s_092ddbdda31a3a::t_d252417de3e385 1-76
+src/renderer/src/components/native-chat/usage/NativeChatContextUsageRing.test.tsx
+  s_092ddbdda31a3a::t_a7a1872575bbca 20,22-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "52f877954e490db1b96abf03c76a6404638fd8b5",
+  "prompts": {},
+  "sessions": {
+    "s_092ddbdda31a3a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "893f3aa9-d437-46ea-ad95-0f7a54b2fdf0",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_8b278c224f6e87": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "aff45fbd-0721-4ae8-91d0-3badf7403f16",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

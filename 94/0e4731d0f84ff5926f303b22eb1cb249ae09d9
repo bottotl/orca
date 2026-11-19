@@ -1,0 +1,80 @@
+src/shared/event-hook/event-hook-contract.ts
+  s_54a59336f6a146::t_6234899e16f964 1-88
+src/shared/event-hook/event-hook-events.ts
+  s_54a59336f6a146::t_310f9a35f4241a 1-32
+src/cli/handlers/event-hook.ts
+  s_54a59336f6a146::t_477b6a8779dd8e 1-79
+src/main/runtime/construction/orca-runtime-agent-transitions.ts
+  s_54a59336f6a146::t_efa81fe47fac91 174-175
+  s_54a59336f6a146::t_fd606cc3bc00d7 28-33,109-111,125-173,176-177
+src/shared/event-hook/event-hook-codes.ts
+  s_54a59336f6a146::t_f4963368db2f62 1-9
+src/main/runtime/rpc/methods/event-hook/event-hook-methods.ts
+  s_54a59336f6a146::t_4b1a27785911c2 1-38
+  s_54a59336f6a146::t_3e3e7e67478441 39-42
+src/cli/specs/event-hook.ts
+  s_54a59336f6a146::t_466da56a166e94 1-35
+skill-guides/baymax-cli.md
+  s_54a59336f6a146::t_7b09dd04ae6eb3 368,372-373
+  s_54a59336f6a146::t_d050e4e7ea44c2 367
+  s_54a59336f6a146::t_a43abe7078a75f 369-371
+  s_54a59336f6a146::t_6d483343322ef9 356-357
+skill-guides/orchestration.md
+  s_54a59336f6a146::t_5b5c8161afaab3 127-134
+src/main/runtime/event-hook/event-hook-delivery.ts
+  s_54a59336f6a146::t_a568a3843fcdbe 1-194
+src/main/runtime/event-hook/event-hook-secrets.ts
+  s_54a59336f6a146::t_a47c49ec441db5 1-146
+src/main/runtime/event-hook/event-hook-service.ts
+  s_54a59336f6a146::t_955328ee8b7e0c 1-93
+src/main/runtime/event-hook/event-hook-store.ts
+  s_54a59336f6a146::t_28bbb011e07633 1-194
+src/cli/bundled-skill-guides.ts
+  s_54a59336f6a146::t_7f6b1b62d4c535 373-374,384-390,6375-6384
+src/cli/handler-group-manifest.ts
+  s_54a59336f6a146::t_94ec2a8f1bfb1e 61-65
+src/cli/root-help-text-primary.ts
+  s_54a59336f6a146::t_cd9140c8c2e1d4 57-59
+src/cli/specs/index.ts
+  s_54a59336f6a146::t_4f36a428919679 57,124-125
+src/main/runtime/event-hook/event-hook-delivery.test.ts
+  s_54a59336f6a146::t_64ed65d41ed263 1-87
+src/main/runtime/event-hook/event-hook-emit.ts
+  s_54a59336f6a146::t_dd25e54c753636 1-83
+src/main/runtime/event-hook/event-hook-publisher.ts
+  s_54a59336f6a146::t_5d81f94e629542 1-127
+src/main/runtime/event-hook/event-hook-retry.ts
+  s_54a59336f6a146::t_14b454cf601c92 1-15
+src/main/runtime/event-hook/event-hook-runtime.ts
+  s_54a59336f6a146::t_bfac41210e0f29 1-41
+src/main/runtime/event-hook/event-hook-secrets.test.ts
+  s_54a59336f6a146::t_0bfc1c12afb896 1-58
+src/main/runtime/event-hook/event-hook-signature.test.ts
+  s_54a59336f6a146::t_9ca2f56da36374 1-26
+src/main/runtime/event-hook/event-hook-signature.ts
+  s_54a59336f6a146::t_5de973a3187ca5 1-39
+src/main/runtime/rpc/methods/orchestration/messaging/send-point-to-point.ts
+  s_54a59336f6a146::t_0bdc4cb667a991 21,85-99
+src/main/runtime/rpc/methods/rpc-method-registry.ts
+  s_54a59336f6a146::t_ede1069c48c024 15,101
+src/main/startup/cli-command-names.ts
+  s_54a59336f6a146::t_17bdd672d9d12d 37
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_54a59336f6a146::t_012659e25b4022 1053-1057,1402-1404
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "940e4731d0f84ff5926f303b22eb1cb249ae09d9",
+  "prompts": {},
+  "sessions": {
+    "s_54a59336f6a146": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "c3cb0397-0aea-462e-b57b-d443e302e9e5",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

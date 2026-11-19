@@ -1,0 +1,179 @@
+src/main/runtime/rpc/server/runtime-rpc-lifecycle.ts
+  s_5cc4f9aee4bf45::t_4ff4b9113372d1 130
+src/main/runtime/rpc/server/pairing/device-registry-external-edit.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 74-75,92-93,111
+  s_5cc4f9aee4bf45::t_79c4918b8939c9 38-39,50,61-62,64,112
+src/main/runtime/rpc/web-session-pairing.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 102
+  s_5cc4f9aee4bf45::t_5fb3f4d02b04af 46-47,103
+src/main/runtime/runtime-rpc-mobile-issue-source.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 28
+  s_5cc4f9aee4bf45::t_5aefb1993b4a26 29,72,154,175,196
+src/main/runtime/rpc/device-key-auth.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 164-165,187-188,223-224,261,265,272-273,283,286,295,308
+  s_5cc4f9aee4bf45::t_b8bf8e14d91fd3 93-94,98,110,309,326,343
+src/main/runtime/rpc/server/pairing/device-registry-file-read.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 26
+  s_5cc4f9aee4bf45::t_b1df030e8c09cc 8-10,13,27
+src/main/runtime/runtime-rpc-mobile-role-configuration.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 57
+  s_5cc4f9aee4bf45::t_b94b87dc7a0594 29,101,148-149,192,258,300,345
+src/main/runtime/runtime-rpc-mobile-issue-remote-targets.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 18-21
+  s_5cc4f9aee4bf45::t_4d2dc92c2344a1 22,45,62,88,115
+src/main/runtime/device-registry-filename-migration.ts
+  s_5cc4f9aee4bf45::t_4ff4b9113372d1 1,14,18-20,23,29,34,81,88,92-97
+  s_5cc4f9aee4bf45::t_e2d1bff169e429 98-100
+tests/e2e/cross-version-wire/cross-version-web-device-key.unit.test.ts
+  s_5cc4f9aee4bf45::t_3c115d7eb19397 35,38-41,50-53,55,74-75,126,225,256,265,275,288-291,303-306,319
+src/main/runtime/runtime-rpc-mobile-xingyun.test.ts
+  s_5cc4f9aee4bf45::t_6aab69fd23083e 25,35,71,96,104,116,126-128,135-137
+src/main/runtime/runtime-rpc-mobile-issue-knowledge.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 19
+  s_5cc4f9aee4bf45::t_f0c7c76fd3aa72 20,32,56,86,105
+src/main/runtime/rpc/server/runtime-rpc-binary-routing.ts
+  s_5cc4f9aee4bf45::t_4ff4b9113372d1 89
+  s_5cc4f9aee4bf45::t_1520b8600122c9 102
+src/main/runtime/rpc/server/pairing/device-registry-delegated-parent.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 49
+  s_5cc4f9aee4bf45::t_b34752521d769b 30-31,50,60-61
+src/main/runtime/device-registry-filename-migration.test.ts
+  s_5cc4f9aee4bf45::t_06e98ef83c22e2 2,8,89-90
+  s_5cc4f9aee4bf45::t_3c115d7eb19397 22,32,34,40,43-44,46,49-50,52,56-57,59,62-65,68-69,71,77-78,80-81,86-87,105,108-110,115-116,118-119
+  s_5cc4f9aee4bf45::t_b1b1728309b7b6 96,98-100,104
+src/main/ephemeral-vm/runtime-resume-pairing.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 82,85,88,103,112,117,125,130-131,134,136,138,142,147,156,165,175,180,194,205
+  s_5cc4f9aee4bf45::t_3f8f0e26b40b32 22-30,37-39,48-53,209,214
+src/main/runtime/runtime-rpc-mobile-issue-sedimentation.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 40
+  s_5cc4f9aee4bf45::t_d901b3e461c98a 41,52,77,106,173,180
+src/main/runtime/runtime-rpc-mobile-issue-session-admission.test.ts
+  s_5cc4f9aee4bf45::t_0bd68766e828b9 37,228
+src/main/runtime/rpc/server/pairing/device-registry.ts
+  s_5cc4f9aee4bf45::t_3c115d7eb19397 2
+  s_5cc4f9aee4bf45::t_4ff4b9113372d1 43-47
+src/main/runtime/runtime-rpc-mobile-xingyun-issue-source.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 18
+  s_5cc4f9aee4bf45::t_c57dab4796aae3 30,33,66
+src/main/runtime/rpc/server/pairing/device-registry-store.ts
+  s_5cc4f9aee4bf45::t_4ff4b9113372d1 20-21
+src/main/runtime/rpc/server/pairing/device-registry-own-quarantine.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 48-49,63-64,70,79-80,90
+  s_5cc4f9aee4bf45::t_db9f2488b9dce7 36-37,42,91
+src/main/runtime/runtime-rpc-remote-issues.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 93-95,109
+  s_5cc4f9aee4bf45::t_c6a681849fdf02 22,38,65
+src/main/runtime/rpc/mobile-context-proxy-socket.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 207,216-217,223-224,229-230,244-245,250-251,262-263,271-272,284
+  s_5cc4f9aee4bf45::t_c7454dadd5c9e7 88,91,285
+src/main/runtime/runtime-rpc-mobile-issues.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 120-122,136-140,149-151,163,171-175,182,192-194
+  s_5cc4f9aee4bf45::t_62bba73e55c41d 26,46,77
+src/main/runtime/rpc/server/pairing/ephemeral-device-rows.test.ts
+  s_5cc4f9aee4bf45::t_f61e51cad41174 43
+  s_5cc4f9aee4bf45::t_217991ba7b7c4e 33-35,39,44
+mobile/src/transport/mobile-self-hosted-relay.live.test.ts
+  s_5cc4f9aee4bf45::t_a85b1ede6334ac 85
+src/cli/handlers/serve-reset-identity.test.ts
+  s_5cc4f9aee4bf45::t_2d0c5b68c4f60b 14,17,24,29,39,47,53
+src/main/managed-server/lifecycle/orcad-managed-pairing-repair-restart.test.ts
+  s_5cc4f9aee4bf45::t_dc60a6e1daa19e 133-134
+src/main/runtime/host-instance-identity.test.ts
+  s_5cc4f9aee4bf45::t_c11d25bcb4d4de 31
+src/main/runtime/mobile-cloud-relay/mobile-relay-e2ee.integration.test.ts
+  s_5cc4f9aee4bf45::t_838cdf8d2e6e60 124
+src/main/runtime/push/desktop-push-service-unreadable-outbox.test.ts
+  s_5cc4f9aee4bf45::t_28b9f6b5cf7305 20,72,81-83
+src/main/runtime/push/desktop-push-service.test.ts
+  s_5cc4f9aee4bf45::t_868e0d406ad8d9 18,26,35,37,98,110,123,140,160,174,187,215,237
+src/main/runtime/push/push-device-registration-persistence.test.ts
+  s_5cc4f9aee4bf45::t_6e0910fd10f297 27,29-32,34,39,41,46-48,53,55,62,68,70,83,85,92,97,99,109-111
+src/main/runtime/push/push-policy-pipeline.integration.test.ts
+  s_5cc4f9aee4bf45::t_c7afa518a2d30f 33,165-167
+src/main/runtime/push/push-registration-races.test.ts
+  s_5cc4f9aee4bf45::t_05218313eb8654 24,27,79,98,120,140,166,176,199,225
+src/main/runtime/push/push-registration-rpc.test.ts
+  s_5cc4f9aee4bf45::t_92de4afc3a4f7d 120,141
+src/main/runtime/push/push-unpair-persistence.test.ts
+  s_5cc4f9aee4bf45::t_77c411dc14db45 16
+src/main/runtime/role-provider-configuration.test.ts
+  s_5cc4f9aee4bf45::t_3067305c258221 71
+src/main/runtime/rpc/methods/agent-launch/agent-launch-cwd-refusal.test.ts
+  s_5cc4f9aee4bf45::t_acba9a45c71f46 628
+src/main/runtime/rpc/methods/agent-launch/managed-cwd-mobile.test-fixture.ts
+  s_5cc4f9aee4bf45::t_5d35be1eeca1a7 56-57
+src/main/runtime/rpc/methods/session-tabs/structured-chat-tab-table.test.ts
+  s_5cc4f9aee4bf45::t_aeefce3e87747b 208
+src/main/runtime/rpc/mobile-context-proxy-forwarding.test.ts
+  s_5cc4f9aee4bf45::t_3a638508a8171c 9,36
+src/main/runtime/rpc/orchestration-session-caller.test.ts
+  s_5cc4f9aee4bf45::t_bdfd0ac9e2cf31 204
+src/main/runtime/rpc/server/pairing/device-key-fork.test.ts
+  s_5cc4f9aee4bf45::t_ab0d83a811babf 12,15,20,25,30
+src/main/runtime/rpc/server/pairing/device-principal.test.ts
+  s_5cc4f9aee4bf45::t_97cc0b8c2c55fa 37
+src/main/runtime/rpc/server/pairing/device-registry-external-edit-auth.test.ts
+  s_5cc4f9aee4bf45::t_f5e520fa848a90 28-29,40-41,50-51,56
+src/main/runtime/rpc/server/pairing/device-registry-save-race.test.ts
+  s_5cc4f9aee4bf45::t_cda20097283f89 61-62,71,75-76
+src/main/runtime/rpc/server/pairing/mobile-pairing-userdata-path.test.ts
+  s_5cc4f9aee4bf45::t_72afde4cf8f069 86
+src/main/runtime/rpc/server/pairing/pairing-offer-expiry.test.ts
+  s_5cc4f9aee4bf45::t_2d2c75a5b7ec59 25-26,48,51,65,71-72,75,81-83
+src/main/runtime/rpc/server/pairing/pairing-ticket-exchange.test.ts
+  s_5cc4f9aee4bf45::t_77f034dcf30ab6 39-40,64,69-70,80,87-88,114-115,144,147-148
+src/main/runtime/rpc/server/pairing/runtime-pairing-desktop-control-grant.test.ts
+  s_5cc4f9aee4bf45::t_559c2791e80fd6 14,16,20,25-26
+src/main/runtime/rpc/server/pairing/unreadable-secret-store-preservation.win32.test.ts
+  s_5cc4f9aee4bf45::t_c6d6637c9ab511 125
+src/main/runtime/rpc/server/runtime-metadata.test.ts
+  s_5cc4f9aee4bf45::t_78d90e18ad6cb2 82,86-87,113,156
+src/main/runtime/rpc/server/runtime-rpc-browser-host-admission.test.ts
+  s_5cc4f9aee4bf45::t_2eaaaf202a03cf 31,131
+src/main/runtime/rpc/server/runtime-rpc-device-revocation.test.ts
+  s_5cc4f9aee4bf45::t_1a2807ddecb6de 182
+src/main/runtime/rpc/server/runtime-rpc-request-authorization.test.ts
+  s_5cc4f9aee4bf45::t_2ba02035fded82 84,157
+src/main/runtime/rpc/server/runtime-rpc-websocket-bind-host.test.ts
+  s_5cc4f9aee4bf45::t_668ddf74d3760d 132,161,190
+src/main/runtime/rpc/server/runtime-rpc-websocket-reply-size-limit.test.ts
+  s_5cc4f9aee4bf45::t_2d9bae19de6186 22,31,92
+src/main/runtime/runtime-rpc-mobile-plugin-review.test.ts
+  s_5cc4f9aee4bf45::t_aefe51f181c7da 20,43
+src/main/runtime/runtime-rpc-mobile-role-builder.test.ts
+  s_5cc4f9aee4bf45::t_f2762b47f64648 66,131,150,195
+src/main/runtime/runtime-rpc-mobile-role-configuration.test-fixture.ts
+  s_5cc4f9aee4bf45::t_96842096bbdf29 108,129
+src/main/runtime/runtime-rpc-mobile-role-jme.test.ts
+  s_5cc4f9aee4bf45::t_9ea03fe612f741 84,95,168,205,232-233,247,262,281
+src/main/runtime/runtime-rpc-mobile-role-lark.test.ts
+  s_5cc4f9aee4bf45::t_b52ebeb6a185c5 48,57,156,176,206-207,217,230
+src/main/runtime/runtime-rpc-mobile-sedimentation-identity.test.ts
+  s_5cc4f9aee4bf45::t_b213c6618312b1 39
+src/main/runtime/runtime-rpc-mobile-sedimentation-stream.test.ts
+  s_5cc4f9aee4bf45::t_4b696358acd4e4 83,88,146
+src/main/runtime/runtime-rpc-role-environment.test.ts
+  s_5cc4f9aee4bf45::t_09da8a9add3f0e 26,72,77
+tests/e2e/cross-version-wire/cross-version-device-key-registry.unit.test.ts
+  s_5cc4f9aee4bf45::t_dacc04c035ac04 41,43,54
+tests/e2e/cross-version-wire/cross-version-pairing-ticket.unit.test.ts
+  s_5cc4f9aee4bf45::t_52db3e3eb28f30 57,59,72,77,83
+tests/e2e/cross-version-wire/cross-version-web-session-pairing.unit.test.ts
+  s_5cc4f9aee4bf45::t_5f0b08dd2fa620 35,37,55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a61f316d42450d2d5dc7de23707dac85e0fdd675",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

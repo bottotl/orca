@@ -1,0 +1,19 @@
+src/main/runtime/dots-source-collection/work-context-source.ts
+  s_5cc4f9aee4bf45::t_993805a4bbd888 1,34-37,47,71,108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "29b88164bde598b845bcef3043e192252851172b",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

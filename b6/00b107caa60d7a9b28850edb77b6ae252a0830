@@ -1,0 +1,21 @@
+src/renderer/src/components/expert-teams/ExpertTeamsPage.tsx
+  s_efd977ee097d73::t_d463a462ad46de 90,119
+src/shared/multica/team-role-fingerprint.ts
+  s_efd977ee097d73::t_dbfa17996175f8 1,6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b600b107caa60d7a9b28850edb77b6ae252a0830",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

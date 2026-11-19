@@ -1,0 +1,19 @@
+src/main/dots-memory/memory-workspace-files.test.ts
+  s_db741d82e5f437::t_15e515b0afcf20 130-132,134-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ab0d2b7d36e8e751a4a6d961e1290f8b5e242d10",
+  "prompts": {},
+  "sessions": {
+    "s_db741d82e5f437": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cd5c-6eb2-7833-ae7d-1218e7ba4b14",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

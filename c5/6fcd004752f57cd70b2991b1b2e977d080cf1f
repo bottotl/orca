@@ -1,0 +1,32 @@
+config/scripts/skills/bundle-generation/generate-bundled-skill-guides.mjs
+  s_ee04f76e4548e6::t_8f24465d6b81ae 350
+  s_ee04f76e4548e6::t_2cae88ca25fa1c 6
+resources/skills/current-manifest.json
+  s_ee04f76e4548e6::t_a06022aabdc7b0 199,203,206-208
+resources/skills/released-digests.json
+  s_ee04f76e4548e6::t_19433c4765324f 85,110,122,144,162,170-172,184,198,203,211,224,238,243
+src/cli/skills/bundled-skill-guides.ts
+  s_ee04f76e4548e6::t_fc11c4036fa457 4513-4523,4597-4602,5212-5214,6080
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_ee04f76e4548e6::t_f9c93d5fe4b1c7 21,24,26-34
+src/renderer/src/i18n/locales/en.json
+  s_ee04f76e4548e6::t_ef65ae93634ba2 21334,22757
+src/shared/shell/command-resolution/node-cli-command-resolution.ts
+  s_ee04f76e4548e6::t_a9943965d6d624 175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c56fcd004752f57cd70b2991b1b2e977d080cf1f",
+  "prompts": {},
+  "sessions": {
+    "s_ee04f76e4548e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3ba-c7bc-73b0-9e73-014152cc410d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

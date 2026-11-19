@@ -1,0 +1,419 @@
+src/main/runtime/multica/issue-run-history-page.ts
+  s_5882c39453ffc3::t_2067f2cf96fb68 1-2,36-37
+  s_5882c39453ffc3::t_6a7bcb689caf15 46-55
+  s_5882c39453ffc3::t_701bfc05838555 111-114
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-runtime-verification.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 30
+src/main/runtime/mobile-desktop-relay/mobile-desktop-relay-phone-forward.ts
+  s_5882c39453ffc3::t_d307974b225a2c 36,42
+  s_5882c39453ffc3::t_dde764b1d63fd8 32,46-50,84,124,128
+src/main/providers/accounts/provider-account-services.ts
+  s_5882c39453ffc3::t_42b8b4c7536d1e 151-156
+src/main/runtime/orchestration/addressing/orchestration-caller-identity.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 33-34
+src/main/runtime/assistant-work-model-selection.ts
+  s_5882c39453ffc3::t_3472a9059bf1ef 58
+src/main/runtime/agent-session/records/agent-session-record-store.test.ts
+  s_5882c39453ffc3::t_bdffe81b09d5aa 453-487
+src/main/native-chat/agent-session-wire/structured-agent-session-host-deletion.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 55
+src/main/runtime/rpc/methods/issue-authorized-run.ts
+  s_5882c39453ffc3::t_742131227f706a 72-79
+  s_5882c39453ffc3::t_2067f2cf96fb68 1-2,71,85-86,90
+src/main/plugins/events/plugin-event-delivery.ts
+  s_5882c39453ffc3::t_42b8b4c7536d1e 101-104
+  s_5882c39453ffc3::t_c79626ad67b34f 3,64
+src/shared/agent-feature-install-commands.test.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 21,28,34
+  s_5882c39453ffc3::t_d307974b225a2c 4,13,38
+src/cli/handlers/skillhub.test.ts
+  s_5882c39453ffc3::t_184717f12b0c7b 6-13,52
+src/shared/mobile-queued-edit-host.test-fixture-contract.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 21
+src/shared/gitlab/gitlab-types.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 325
+src/renderer/src/runtime/workspace-layout/server/server-layout-frame-ids.ts
+  s_5882c39453ffc3::t_0177385019ccb3 44
+src/renderer/src/components/native-chat/usage/NativeChatContextUsageRing.tsx
+  s_5882c39453ffc3::t_ecccd9b795a12e 76,194
+  s_5882c39453ffc3::t_0499df4483068c 77
+src/main/native-chat/agent-session-wire/host/structured-agent-session-host.ts
+  s_5882c39453ffc3::t_4ab5419eb39ad5 294
+src/main/runtime/orchestration/federation/runtime-federation-operations.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 1,10-18,55,60
+src/renderer/src/components/native-chat/composer/controls/NativeChatComposerActions.tsx
+  s_5882c39453ffc3::t_ecccd9b795a12e 367
+src/main/runtime/rpc/orchestration/mutations/orchestration-mutation-executor.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 6,54,63
+src/main/runtime/group-chat/group-conversation-binding.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 22-23
+src/packages/dots-runtime/src/native-issue-execution-host.ts
+  s_5882c39453ffc3::t_bfb8981a216162 3-8
+  s_5882c39453ffc3::t_f2f68498b20028 1-2
+src/main/runtime/rpc/methods/agent-launch/agent-launch-caller-selection.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 1,78-82
+src/main/native-chat/agent-session-journal/journal-domain-history-page.ts
+  s_5882c39453ffc3::t_98fc91ace46a79 112,145-148
+src/main/native-chat/agent-session-journal/journal-sql-point-read.ts
+  s_5882c39453ffc3::t_98fc91ace46a79 1,52-53
+src/main/runtime/rpc/core.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 33,174,189
+src/main/startup/plugin-startup/main-process-plugins.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 292
+  s_5882c39453ffc3::t_8484cde88ae6bb 108
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 54
+src/main/runtime/mobile-desktop-relay/relay-host-request-fence.ts
+  s_5882c39453ffc3::t_dde764b1d63fd8 33-44
+  s_5882c39453ffc3::t_d307974b225a2c 73
+src/main/native-chat/agent-session-wire/host/structured-agent-session-conversation-reads.ts
+  s_5882c39453ffc3::t_4ab5419eb39ad5 1,69-72
+src/main/daemon/permissions/tcc-denial-capture.ts
+  s_5882c39453ffc3::t_184717f12b0c7b 158
+src/main/runtime/rpc/methods/orchestration/worker/worker-start-method.ts
+  s_5882c39453ffc3::t_3472a9059bf1ef 5-6,44
+  s_5882c39453ffc3::t_5a27e0944158b7 46-51
+  s_5882c39453ffc3::t_f402fb2d6ae42f 232
+src/shared/plugins/events/plugin-events.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 1,78,87
+src/main/runtime/orchestration/legacy-remote/federation-control.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 2,25,27,55,57,70,72,83,85,113,115,138,140,223,225
+src/renderer/src/store/slices/ui/ui-slice-activity-actions.ts
+  s_5882c39453ffc3::t_42b8b4c7536d1e 98
+src/main/runtime/agent-session/records/agent-session-store-command.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 76,80,82-84,119-120,179-185
+  s_5882c39453ffc3::t_42b8b4c7536d1e 85-106
+src/main/runtime/rpc/methods/orchestration/orchestration-caller-workspace.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 7,13,16,29,32-37,59
+src/main/runtime/multica/issue-comment-followup-delta.test.ts
+  s_5882c39453ffc3::t_2067f2cf96fb68 200
+  s_5882c39453ffc3::t_6a7bcb689caf15 44,201-203,215
+src/main/ipc/filesystem/watcher-process/parcel-watcher-process.test.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 3-5
+  s_5882c39453ffc3::t_157c9f2b78fcb6 2
+src/shared/native-chat/input/native-chat-session-options.ts
+  s_5882c39453ffc3::t_d307974b225a2c 49
+src/main/runtime/multica/issue-remote-native-input-delegated.test.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 105,251,270,364
+src/main/runtime/orchestration/legacy-remote/federation.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 9,32,34
+src/main/runtime/mobile-desktop-relay/relay-github-authority.ts
+  s_5882c39453ffc3::t_dde764b1d63fd8 24,46-47
+src/shared/plugins/contributions/plugin-event-contribution.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 1,18-19,30-31,41,45-46
+src/main/runtime/rpc/methods/orchestration/messaging/check-run.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 1,15,30-31,56
+src/main/runtime/agent-session-record-deletion.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 1,3,5-6,8
+src/main/runtime/rpc/methods/orchestration/runs/dispatch-methods.ts
+  s_5882c39453ffc3::t_5a27e0944158b7 32
+  s_5882c39453ffc3::t_3472a9059bf1ef 1,30,233,235
+src/main/runtime/mobile-desktop-relay/relayed-browser-tab-create.ts
+  s_5882c39453ffc3::t_dde764b1d63fd8 19,63,82
+src/renderer/src/components/tab-group/workspace-tab-close-commands.ts
+  s_5882c39453ffc3::t_0177385019ccb3 1,53,85
+src/shared/orchestration/workers/orchestration-worker-output.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 1-4
+src/main/runtime/multica/issue-journal-input-proofs.ts
+  s_5882c39453ffc3::t_45fd05cec7b952 1-17
+src/main/jme/jme-channel-journal.ts
+  s_5882c39453ffc3::t_c7035999711c77 17-18,20-22,32,37,39-41,43,45,47,49
+  s_5882c39453ffc3::t_829ee85ba04306 9,14-16,51-52,59,78,86,113,123
+src/main/source-control/hosted-review.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 148
+src/renderer/src/store/github/pull-requests/pull-request-execution.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 1,140-142,151
+  s_5882c39453ffc3::t_667daa8ab3ecca 152-153
+src/main/native-chat/agent-session-journal/journal-writer-store-effect.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 2,29-32
+src/main/runtime/multica/issue-run-usage-real-cli.test.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 140,142,259
+src/main/runtime/construction/runtime-host-services.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 254-255
+src/main/runtime/multica/issue-remote-comment-recovery.ts
+  s_5882c39453ffc3::t_de3425b3d61a80 2,105,108
+  s_5882c39453ffc3::t_f402fb2d6ae42f 37
+  s_5882c39453ffc3::t_4ab5419eb39ad5 42-48
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-runtime-verification.test.ts
+  s_5882c39453ffc3::t_9289d9de144a44 64-65
+src/main/plugins/runtime/plugin-service-host-call.ts
+  s_5882c39453ffc3::t_52e7dc75f1a896 32
+  s_5882c39453ffc3::t_8ef8a76354fd47 87,105,175
+src/main/native-chat/agent-session-journal/journal-snapshot-reading.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 1-70
+src/main/workspaces/cleanup/workspace-cleanup-scan-snapshot.test.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 56-57
+src/shared/remote-runtime/control/remote-runtime-shared-control-test-server.ts
+  s_5882c39453ffc3::t_4aa4fcf7b0819d 29-31,70,121-123,160
+src/preload/api/workspaces/worktree-api.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 1,56
+src/main/plugins/workers/host-api/plugin-host-panel-method-bindings.ts
+  s_5882c39453ffc3::t_c79626ad67b34f 1
+  s_5882c39453ffc3::t_42b8b4c7536d1e 66
+src/renderer/src/store/slices/agent-status/agent-status-projection-state.ts
+  s_5882c39453ffc3::t_0177385019ccb3 187
+src/renderer/src/components/terminal/running-terminal-close-guard.ts
+  s_5882c39453ffc3::t_ecccd9b795a12e 2
+  s_5882c39453ffc3::t_a54e3dd224f43a 1,91-95
+src/main/runtime/rpc/dispatcher-unary-call.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 138-140,153-156
+  s_5882c39453ffc3::t_a51cfd1d55d40c 97-98
+  s_5882c39453ffc3::t_0a842df4c2b6f8 1,95-96,99-103
+src/cli/handlers/from-issue-apply-folder-members.test.ts
+  s_5882c39453ffc3::t_184717f12b0c7b 15-27,44-56
+src/main/runtime/multica/issue-run-history-followup.test.ts
+  s_5882c39453ffc3::t_2067f2cf96fb68 1-2,99,109-110,115-116
+  s_5882c39453ffc3::t_ce31c3aeb51f77 118,174-175,177
+src/packages/dots-runtime/src/native-owner-completion.ts
+  s_5882c39453ffc3::t_bfb8981a216162 4
+src/main/runtime/workspaces/process-listing/workspace-process-listing.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 74-75
+  s_5882c39453ffc3::t_032b6e6b5a9320 90-91
+  s_5882c39453ffc3::t_0499df4483068c 295
+src/main/native-chat/agent-session-journal/journal-sql-reads.ts
+  s_5882c39453ffc3::t_98fc91ace46a79 1-2,31,115
+src/main/runtime/orchestration/mailbox/routing/orchestration-mailbox-direct-terminal-pointer.spec.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 76
+src/renderer/src/lib/workspace/persistence/workspace-session-unified-tabs.ts
+  s_5882c39453ffc3::t_0499df4483068c 108
+src/main/automations/automation-service.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 20,56-57
+src/main/runtime/mobile-desktop-relay/mobile-desktop-relay-link.ts
+  s_5882c39453ffc3::t_db7451347042a6 44-46,50-52,58-60
+  s_5882c39453ffc3::t_dde764b1d63fd8 37-43,47-49,53-57,61-65
+src/shared/agent-session/options/protocol/agent-session-options-result.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 31
+src/main/runtime/orchestration/mailbox/routing/terminal-pane-mail-routing.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 245,256
+src/cli/runtime/client.test.ts
+  s_5882c39453ffc3::t_184717f12b0c7b 6
+  s_5882c39453ffc3::t_3db672184ccadf 104,328,331,337,342-352,367-368
+  s_5882c39453ffc3::t_23555ec3509969 336
+src/main/runtime/mobile-desktop-relay/mobile-desktop-relay.ts
+  s_5882c39453ffc3::t_dde764b1d63fd8 106,108,193,209-235,240,255-257,260-267,269-277
+  s_5882c39453ffc3::t_d307974b225a2c 81
+src/cli/workspaces/bundled-skill-install-source.test.ts
+  s_5882c39453ffc3::t_184717f12b0c7b 7
+config/scripts/plugin-authoring/rpc-catalog/generate-rpc-params-catalog.mjs
+  s_5882c39453ffc3::t_5a27e0944158b7 44-47
+  s_5882c39453ffc3::t_f402fb2d6ae42f 48-50,54,56
+src/shared/plugins/workers/plugin-host-api-workspace-methods.ts
+  s_5882c39453ffc3::t_0499df4483068c 187-198
+  s_5882c39453ffc3::t_f402fb2d6ae42f 76,87-88,178-186,199-211
+src/packages/dots-runtime/src/from-issue-preview-result.ts
+  s_5882c39453ffc3::t_184717f12b0c7b 5-6
+src/main/runtime/runtime-rpc-mobile-issue-session-admission.test.ts
+  s_5882c39453ffc3::t_089b189c8abf4b 69
+  s_5882c39453ffc3::t_0499df4483068c 232-246
+  s_5882c39453ffc3::t_3db672184ccadf 73
+src/main/runtime/agent-session/records/agent-session-record-store.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 110-112
+src/shared/agent-session/agent-session-wire.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 286-287
+src/packages/dots-runtime/src/native-issue-executors.ts
+  s_5882c39453ffc3::t_f2f68498b20028 1-2
+src/preload/api/runtime/runtime-api.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 2-4,47
+  s_5882c39453ffc3::t_6277b2d9e5c942 1
+src/main/native-chat/agent-session-journal/journal-observation.test-support.ts
+  s_5882c39453ffc3::t_42b8b4c7536d1e 6-10
+  s_5882c39453ffc3::t_f402fb2d6ae42f 1,5,21
+src/main/runtime/multica/issue-completed-input-anchor.ts
+  s_5882c39453ffc3::t_6a7bcb689caf15 32-39,45-48,77-79,82
+  s_5882c39453ffc3::t_f5e3b69852c7b8 9,80-81
+src/main/automations/runtime-automation-service.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 6,41-42
+src/main/native-chat/agent-session-journal/journal-domain-channel-delta.ts
+  s_5882c39453ffc3::t_3bbd2e3d440f65 79-80,125-130
+  s_5882c39453ffc3::t_cd51770e75f65a 55,113,115,117-121,157-162,166-175
+  s_5882c39453ffc3::t_98fc91ace46a79 1-7,12-14,16-21,23-30,34-40,47-54,56-58,63-65,68-78,85-89,91-97,99-103,107,112,114,116,122-124,134-139,141-149,163-165,177
+  s_5882c39453ffc3::t_742131227f706a 8-11
+  s_5882c39453ffc3::t_c7035999711c77 31-32,41-42,60-62,82-83,104-106,108-110,131-133,150-155
+  s_5882c39453ffc3::t_e7be6f7e84349d 44-45,59
+src/main/runtime/rpc/methods/orchestration/messaging/send-methods.ts
+  s_5882c39453ffc3::t_5a27e0944158b7 9-15
+  s_5882c39453ffc3::t_c725de27a1f486 1,18
+  s_5882c39453ffc3::t_3472a9059bf1ef 2,7
+src/main/runtime/terminal/lifecycle/pty-exit-lifecycle.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 25,31-32,311,316
+  s_5882c39453ffc3::t_4ab5419eb39ad5 6,24
+  s_5882c39453ffc3::t_0499df4483068c 312-315
+src/main/window/clipboard/clipboard-image-temp-file.ts
+  s_5882c39453ffc3::t_42b8b4c7536d1e 56-60
+src/main/automations/automation-run-usage-recorder.ts
+  s_5882c39453ffc3::t_c79626ad67b34f 4,11-12
+src/main/runtime/multica/issue-remote-delivery.test.ts
+  s_5882c39453ffc3::t_db682445f7fbbf 183-186
+  s_5882c39453ffc3::t_ad1358646d1761 1
+src/main/runtime/rpc/structured-worker-cli.integration.test.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 12
+src/renderer/src/components/skills/freshness/skill-plan-op-copy.ts
+  s_5882c39453ffc3::t_0177385019ccb3 50
+src/renderer/src/lib/workspace/tabs/workspace-tab-commands.ts
+  s_5882c39453ffc3::t_0177385019ccb3 232
+src/main/runtime/assistant-main-switch-tasks.test.ts
+  s_5882c39453ffc3::t_f4fb1bd1546086 1
+  s_5882c39453ffc3::t_0499df4483068c 144-151
+src/main/runtime/multica/issue-native-writer-authorization.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 88
+src/main/runtime/orchestration/federation/runtime-orchestration-federation.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 24-27,49,71-73,183,193-194,197,199,234,240-244,255
+  s_5882c39453ffc3::t_5d81d3631056d1 256-257,267,276
+src/main/runtime/group-chat/group-conversation-history.ts
+  s_5882c39453ffc3::t_5a27e0944158b7 60-64
+src/main/runtime/dots-router-new-demand-loop.test.ts
+  s_5882c39453ffc3::t_032b6e6b5a9320 299-301
+  s_5882c39453ffc3::t_0499df4483068c 253-257,285-297,438-442,515-519
+  s_5882c39453ffc3::t_f402fb2d6ae42f 520
+  s_5882c39453ffc3::t_155ca843033c9c 79
+src/main/runtime/workspaces/known-workspace-file-target.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 68
+src/renderer/src/store/slices/tabs/tabs-reconciliation.ts
+  s_5882c39453ffc3::t_42b8b4c7536d1e 115
+src/main/runtime/orca-runtime-test-mocks/setup.spec.ts
+  s_5882c39453ffc3::t_c725de27a1f486 305
+src/preload/api/projects/repository-api.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 2-5,54,163
+  s_5882c39453ffc3::t_ac3ed74d0d5fa5 1
+src/main/native-chat/agent-session-journal/journal-domain-history-after.ts
+  s_5882c39453ffc3::t_98fc91ace46a79 115
+src/main/runtime/plugin-assistant-tasks.ts
+  s_5882c39453ffc3::t_5a27e0944158b7 189-196,269-276
+  s_5882c39453ffc3::t_f402fb2d6ae42f 188,197
+src/main/github/pull-requests/refresh/pr-refresh-coordinator-local-delivery.test.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 256,548
+src/main/runtime/multica/issue-remote-delivery-context.ts
+  s_5882c39453ffc3::t_4b0806168f1cb5 25
+  s_5882c39453ffc3::t_45fd05cec7b952 12-14
+  s_5882c39453ffc3::t_44a044084d9abc 10-11
+  s_5882c39453ffc3::t_0ba9cc4a868800 15-16
+  s_5882c39453ffc3::t_31ffcd5e64f067 24
+  s_68d44e00b04b97::t_1553a1343c542b 1-2
+src/main/runtime/rpc/methods/orchestration/messaging/check-methods.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 1-2,23,25-30,47-54,56,58-60,62-91,93-103,109-110,113-186,189-190
+src/main/plugins/appearance/desktop-plugin-appearance.ts
+  s_5882c39453ffc3::t_dde764b1d63fd8 5-9,11-17,31-32
+src/packages/dots-runtime/src/owner-task-completion.ts
+  s_5882c39453ffc3::t_bfb8981a216162 6
+src/main/native-chat/agent-session-journal/journal-sql-point-read-types.ts
+  s_5882c39453ffc3::t_98fc91ace46a79 1,54,101
+src/cli/handler-group-manifest.test.ts
+  s_5882c39453ffc3::t_184717f12b0c7b 3-4,7-8,12
+src/packages/dots-runtime/src/native-issue-queue.ts
+  s_5882c39453ffc3::t_bfb8981a216162 3
+src/main/runtime/rpc/methods/orchestration/worker/worker-control.ts
+  s_5882c39453ffc3::t_3472a9059bf1ef 4,19,21,28,30,148,150
+src/main/runtime/orchestration/mailbox/routing/structured-session-mail-target.test.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 429
+src/main/ipc/source-control/gitlab.test.ts
+  s_5882c39453ffc3::t_c79626ad67b34f 5,96,110,116,121,129,136,141,148,153,160,163-165,169,173
+src/shared/plugins/workers/plugin-host-api-worker-actions.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 1-3,14-15
+  s_5882c39453ffc3::t_96f3a6c88a5b3b 16
+src/shared/github/work-items/work-item-types.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 87
+src/shared/rpc-contract/client-ui/client-ui-params.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 124-131,140
+src/main/plugins/runtime/plugin-runtime-binding.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 30,48
+src/main/runtime/terminal-share-integration.test.ts
+  s_5882c39453ffc3::t_155ca843033c9c 75,158,199,233
+  s_5882c39453ffc3::t_f402fb2d6ae42f 292
+  s_5882c39453ffc3::t_82947847c6e870 48-51
+src/main/runtime/rpc/orchestration-session-transition-admission.test.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 140
+src/main/runtime/multica/issue-knowledge-real-skill-reuse.test-fixture.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 32
+src/main/runtime/rpc/dispatch/rpc-request-admission-prologue.ts
+  s_5882c39453ffc3::t_ea2d088ec97669 64-70
+  s_5882c39453ffc3::t_bcba9666a7fc11 1-2,26,95-102
+src/renderer/src/store/slices/agent-status/agent-status-projection-types.ts
+  s_5882c39453ffc3::t_0177385019ccb3 30-31
+src/packages/dots-runtime/src/native-issue-bridge.ts
+  s_5882c39453ffc3::t_bfb8981a216162 3
+src/main/plugins/workers/host-api/plugin-host-method-bindings.ts
+  s_5882c39453ffc3::t_9289d9de144a44 9-10,41-44,122-123,254,256-257
+src/main/runtime/workspaces/process-listing/runtime-worktree-ps-summaries.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 116
+src/main/runtime/orchestration/federation/remote-owned/remote-owned-route.test.ts
+  s_5882c39453ffc3::t_4ad18697e4fefc 172-173,208-214,227-228,245-246,303-304,438
+  s_5882c39453ffc3::t_52e7dc75f1a896 171,174-178,226,229-233,244,247-251,302,305-309,442-443
+src/main/automations/automation-service-options.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 2,14-15
+src/main/dots-memory/memory-file-rpc-session.test-support.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 7
+src/main/native-chat/agent-session-journal/agent-session-deletion.ts
+  s_5882c39453ffc3::t_72884637a0aabb 6-21
+src/main/pi/rpc/rpc-session-adapter.ts
+  s_5882c39453ffc3::t_42b8b4c7536d1e 155-157
+src/main/runtime/orchestration/mailbox/structured-pointer/structured-mailbox-pointer-delivery.test.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 169,573
+src/main/runtime/multica/issue-comment-run-remote.test.ts
+  s_5882c39453ffc3::t_db682445f7fbbf 60-63
+  s_5882c39453ffc3::t_2ea3b6e12f56b1 1,13,45-48
+src/main/runtime/workspaces/workspace-structured-session-host.ts
+  s_5882c39453ffc3::t_f402fb2d6ae42f 1,69-71
+  s_5882c39453ffc3::t_0499df4483068c 24
+src/shared/agent-session/agent-session-attachments.ts
+  s_5882c39453ffc3::t_0499df4483068c 136-146
+src/main/native-chat/agent-session-journal/journal-domain-lifecycle-dispatch.ts
+  s_5882c39453ffc3::t_a7bb7e2d6909c7 82
+src/main/plugins/plugin-service-options.ts
+  s_5882c39453ffc3::t_43d13a9c8da6cf 8,31
+src/main/plugins/workers/host-api/plugin-host-editor-typography-binding.ts
+  s_5882c39453ffc3::t_0d5594fc7a603a 1-17
+src/main/plugins/workers/host-api/plugin-host-service-bindings.ts
+  s_5882c39453ffc3::t_5015fcc29b23b1 24,89,112
+src/main/runtime/multica/issue-agent-delivery.ts
+  s_5882c39453ffc3::t_fa4ceac59127e5 226-231
+src/main/runtime/multica/issue-comment-delivery-recovery.ts
+  s_5882c39453ffc3::t_932430381727b0 34,141,149-150
+src/main/runtime/multica/issue-comment-resume-context.ts
+  s_5882c39453ffc3::t_9a520052035c9e 1-3,17,24,28,32-33
+src/main/runtime/multica/issue-comment-run-inputs.ts
+  s_5882c39453ffc3::t_bb3291d0da85f3 1-2,13-14,18-19,27-29
+src/main/runtime/multica/issue-comment-run-native.ts
+  s_5882c39453ffc3::t_b07b7c20ed9f04 13-18,50,58-61,63,102
+src/main/runtime/multica/issue-run-final-followup.test.ts
+  s_5882c39453ffc3::t_99d6e55c7f0225 11,165,171-174,202
+src/main/runtime/orchestration/db/reset/orchestration-reset.ts
+  s_5882c39453ffc3::t_11d6c25d7a54cb 1,32,66,77-78
+src/main/runtime/rpc/dispatch/dispatcher-stream-options.ts
+  s_5882c39453ffc3::t_a2ca94f1aa2a78 3,49
+src/main/runtime/rpc/dispatcher-call-types.ts
+  s_5882c39453ffc3::t_6375820d882015 3,16
+src/main/runtime/rpc/methods/issue-comment-run-control.ts
+  s_5882c39453ffc3::t_e4ad5e66a30c10 61-62
+src/main/runtime/rpc/methods/issue-sedimentation-remote-report.ts
+  s_5882c39453ffc3::t_397a340dc6ec5f 34
+src/main/runtime/rpc/methods/issue-sedimentation.ts
+  s_5882c39453ffc3::t_f9c3014ce13932 153-154
+src/main/runtime/rpc/responses/rpc-response.ts
+  s_5882c39453ffc3::t_bc0d245e90a234 1,138
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_5882c39453ffc3::t_36a5302ce3974e 669-679,1911,1913-1921
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "04bc3a874ccd3fc3546659c1ed8c513079f2509a",
+  "prompts": {},
+  "sessions": {
+    "s_5882c39453ffc3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e83e-a77f-79e1-a569-c43a8b61f412",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_68d44e00b04b97": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e840-e710-7171-b12a-a12b1f0976d2",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

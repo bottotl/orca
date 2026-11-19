@@ -1,0 +1,38 @@
+src/renderer/src/components/terminal-pane/pty-transport/ipc/pty-transport-connect-spawn.test.ts
+  s_ca86c4e1a4e85d::t_d66133ada9459e 12-14
+  s_ca86c4e1a4e85d::t_c359131c4297d3 410-411,413-414
+  s_ca86c4e1a4e85d::t_c418311f5d947e 426-427,429-430,433-435
+  s_ca86c4e1a4e85d::t_b144bedce58942 405-409,412
+  s_ca86c4e1a4e85d::t_c5288df8bb768b 428,431-432
+  s_ca86c4e1a4e85d::t_33333a1f299872 424-425
+  s_ca86c4e1a4e85d::t_b32ae4216a5db0 540-548
+  s_ca86c4e1a4e85d::t_15bd2b6b777665 549-553
+  s_ca86c4e1a4e85d::t_b4dba944dcfd05 11
+src/renderer/src/store/repos/project-removal-host-twin-state.test.ts
+  s_ca86c4e1a4e85d::t_2232f488967aef 618-621,623-627
+  s_ca86c4e1a4e85d::t_b25584e9ef6033 614-617
+  s_ca86c4e1a4e85d::t_a63494f9a5a0fd 622
+  s_ca86c4e1a4e85d::t_20af6668ddac27 645-647
+  s_ca86c4e1a4e85d::t_1ba1a97a1eb3e6 609
+src/renderer/src/store/slices/agent-status/agent-status-row-order-origin.test.ts
+  s_ca86c4e1a4e85d::t_24533394c7b954 118
+  s_ca86c4e1a4e85d::t_5a9b13dcd87fed 130
+src/renderer/src/store/slices/worktrees/worktrees-slice-test-harness.ts
+  s_ca86c4e1a4e85d::t_a0899f7f3aab60 146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "caf1cd7a35f739ddcbb9027acd84000f3e66858c",
+  "prompts": {},
+  "sessions": {
+    "s_ca86c4e1a4e85d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6da63aaf-eaa5-40cd-9754-55cdb35a8a91",
+        "model": "opendesign/deepseek-v4.1-flash"
+      },
+      "human_author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

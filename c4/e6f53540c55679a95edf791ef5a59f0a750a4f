@@ -1,0 +1,24 @@
+src/main/runtime/multica/role-loan-create.ts
+  h_3e97fd1e211a54 1,33
+src/main/runtime/multica/role-loan-ownership.ts
+  h_3e97fd1e211a54 1-15
+src/main/runtime/role-lending-integration.test.ts
+  h_3e97fd1e211a54 69,135-147
+src/main/runtime/role-lending-permission.test.ts
+  h_3e97fd1e211a54 88-94,96-115,117
+src/main/runtime/rpc/methods/role-discovery.ts
+  h_3e97fd1e211a54 1,35
+src/main/runtime/rpc/methods/role-lending.ts
+  h_3e97fd1e211a54 1,106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c4e6f53540c55679a95edf791ef5a59f0a750a4f",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

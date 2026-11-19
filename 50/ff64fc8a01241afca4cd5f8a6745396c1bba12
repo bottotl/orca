@@ -1,0 +1,19 @@
+src/main/runtime/rpc/methods/issue-remote-start-target.ts
+  s_efd977ee097d73::t_2a15a2a93312cb 16,38-39,41,50-51,54-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "50ff64fc8a01241afca4cd5f8a6745396c1bba12",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

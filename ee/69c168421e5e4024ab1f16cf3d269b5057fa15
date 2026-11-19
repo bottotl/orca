@@ -1,0 +1,35 @@
+src/main/ipc/runtime-environments/runtime-environment-tailscale-response.ts
+  s_9f87ee339ae146::t_8e8d527b15faf2 8
+src/main/ipc/runtime-environments/runtime-environment-unreachable-hint.ts
+  s_9f87ee339ae146::t_f73792e593070c 4,7,10,17-19,24
+src/renderer/src/web/web-runtime-connection-transport.ts
+  s_9f87ee339ae146::t_9f16b848217ac6 62
+src/renderer/src/web/web-runtime-connection-waiters.ts
+  s_9f87ee339ae146::t_a300b313e4990f 6,52,79,88-93
+src/main/ipc/runtime-environments/runtime-environment-unreachable-hint.test.ts
+  s_5a28582bf7224a::t_ac66ee3794067d 1-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ee69c168421e5e4024ab1f16cf3d269b5057fa15",
+  "prompts": {},
+  "sessions": {
+    "s_5a28582bf7224a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aaed-c30f-7811-b3c2-79225216b460",
+        "model": "unknown"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_9f87ee339ae146": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1af05-9f1b-7dc3-bc07-d051b9d0f0a4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

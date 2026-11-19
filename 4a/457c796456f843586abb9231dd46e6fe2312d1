@@ -1,0 +1,19 @@
+config/scripts/preflight/changed-checks/check-changed.mjs
+  s_5cc4f9aee4bf45::t_4d9392b16b1a81 23,101-117,202,207,209,220-227,233-242
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4a457c796456f843586abb9231dd46e6fe2312d1",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

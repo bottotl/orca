@@ -1,0 +1,24 @@
+src/main/runtime/plugin-assistant-task-read-recovery.test.ts
+  h_851b282587dcc2 8
+src/main/runtime/rpc/methods/issue-agent-reply.test.ts
+  h_851b282587dcc2 13
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCollection.test.tsx
+  h_851b282587dcc2 33-34
+src/renderer/src/runtime/hosted-terminals/streams/registry/remote-runtime-terminal-multiplexer-registry.ts
+  h_851b282587dcc2 61-64
+src/renderer/src/runtime/hosted-terminals/streams/runtime-terminal-stream.test.ts
+  h_851b282587dcc2 10-13
+src/renderer/src/store/github/checks/github-pr-checks-fetch.test.ts
+  h_851b282587dcc2 57-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ef847d3b82d355091f1dda058c5592ed18e79699",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

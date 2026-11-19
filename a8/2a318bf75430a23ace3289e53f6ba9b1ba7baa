@@ -1,0 +1,125 @@
+src/renderer/src/web/web-runtime-environment-embed.test.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-50
+src/renderer/src/web/external-embed-parent-bridge.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-63
+src/main/runtime/rpc/methods/terminal/terminal-multiplex-method.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 20,34
+src/main/runtime/rpc/methods/external-embed-chat.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-55
+src/main/runtime/rpc/dispatcher.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 2-5,89-97,132-144,158-163,165,167-176,214-219
+  s_459b60bbd4daac::t_e554cd750f3759 1
+src/main/runtime/rpc/core.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1,137
+src/cli/specs/external-embed.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-17
+src/shared/external-embed-contract.test.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-55
+src/cli/handler-group-manifest.ts
+  s_459b60bbd4daac::t_d6cf3cc281d506 2,16
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 3,15
+src/renderer/src/web/main.tsx
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1,17,34,37,50-52,55,58-61,88,90
+src/shared/external-embed-contract.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-96
+src/renderer/src/web/web-runtime-connection-frame-router.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 7,44,57
+src/renderer/src/web/ExternalEmbedApp.tsx
+  s_459b60bbd4daac::t_6da8999897bb51 46-51
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-19,21-45,52-316
+  s_459b60bbd4daac::t_5d90918751f30e 20
+src/main/runtime/rpc/methods/terminal/terminal-multiplex-embed.test.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-41
+src/main/runtime/external-embed-authorization.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-216,218-224
+  s_459b60bbd4daac::t_6da8999897bb51 217
+src/main/runtime/rpc/methods/terminal/terminal-multiplex-subscribe-frame.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1,19-30
+src/main/runtime/rpc/methods/terminal/terminal-multiplex-connection.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 22
+src/renderer/src/web/external-embed-connection.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-34
+src/renderer/src/web/web-runtime-connection-transport.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1,123-135
+src/main/runtime/runtime-rpc/runtime-rpc-pairing.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-10,38-119
+src/main/runtime/runtime-rpc/runtime-rpc-websocket-dispatch.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 6-7,161-167,254-255
+src/main/runtime/external-embed-registry.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-87
+src/main/runtime/runtime-rpc/runtime-rpc-request-admission.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 41-42
+src/cli/reference-handler-group.ts
+  s_459b60bbd4daac::t_d6cf3cc281d506 1-7
+src/shared/protocol-version.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 54,351
+src/cli/mission-handler-group.ts
+  s_459b60bbd4daac::t_7dfe0d70f8d279 19-20
+src/main/runtime/external-embed-authorization.test.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-111
+src/renderer/src/web/web-runtime-authenticated-transition.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-56
+src/main/runtime/rpc/methods/external-embed.test.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-86
+src/main/runtime/rpc/methods/external-embed.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-68
+src/main/runtime/runtime-rpc/runtime-rpc-state.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1,150-151
+  s_459b60bbd4daac::t_f764258bed2cfb 152-153
+src/renderer/src/web/web-runtime-environment.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 38-45,51-53,99-101,142-144
+src/main/runtime/rpc/methods/external-embed-chat.test.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-24
+src/renderer/src/web/web-runtime-client-capabilities.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-2,33-44
+src/cli/specs/index.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1,35
+package.json
+  s_459b60bbd4daac::t_ec1de043557d7d 3
+src/shared/external-embed-capability.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1
+src/shared/external-client-runtime-capabilities.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-6
+src/renderer/src/web/external-embed-connection.test.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-41
+src/cli/handlers/external-embed.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-34
+src/renderer/src/web/external-embed-parent-bridge.test.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-63
+src/main/runtime/rpc/dispatcher-stream-options.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 18,54
+src/main/runtime/rpc/methods/index.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1,87
+src/main/runtime/runtime-rpc/runtime-rpc-shutdown.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1,31
+src/cli/external-embed-handler-groups.ts
+  s_6fc60cf665b51d::t_b2a86a054a3f1a 1-8
+src/renderer/src/i18n/en-runtime-required.json
+  s_459b60bbd4daac::t_b927e8f47d8eba 3397,3410-3412
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_459b60bbd4daac::t_f82085d878477a 29,868-869
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a82a318bf75430a23ace3289e53f6ba9b1ba7baa",
+  "prompts": {},
+  "sessions": {
+    "s_459b60bbd4daac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1398e-9001-7ca0-97a6-784cc65c02e7",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_6fc60cf665b51d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13030-cd6e-7ad0-bc9e-a5edfb1a8489",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

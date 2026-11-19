@@ -1,0 +1,127 @@
+src/renderer/src/components/multica/roles/role-avatar-gallery.test.tsx
+  s_3a352c3f4cce7f::t_14a1876a399fb5 23-38
+  s_3a352c3f4cce7f::t_17ae6b3cc97f58 1-22,39
+src/renderer/src/components/multica/roles/role-manager.test.tsx
+  s_3a352c3f4cce7f::t_17ae6b3cc97f58 215
+  s_3a352c3f4cce7f::t_7c62ffd9c47950 72,78
+  s_3a352c3f4cce7f::t_14a1876a399fb5 65-71,85-94,211-214
+  s_3a352c3f4cce7f::t_aee4146519cd1b 6-7,49-64,73-77,79-84
+src/renderer/src/components/multica/role-icon.tsx
+  s_3a352c3f4cce7f::t_214227ae3188ed 1-27
+src/renderer/src/components/multica/roles/role-avatar-field.test.tsx
+  s_3a352c3f4cce7f::t_57668f710ca92b 84
+  s_3a352c3f4cce7f::t_17ae6b3cc97f58 1-50,62-83,85-89,96-97,104-110
+  s_3a352c3f4cce7f::t_14a1876a399fb5 51-61,90-95,98-103
+src/renderer/src/components/multica/roles/role-detail-panels.tsx
+  s_3a352c3f4cce7f::t_c0eac029a9b94b 82-84,92-97,125-136
+  s_3a352c3f4cce7f::t_214227ae3188ed 5-10,46,61,64-69,90-91,98,101,124
+src/renderer/src/components/multica/roles/role-avatar-gallery.tsx
+  s_3a352c3f4cce7f::t_2e1d01bab77ed9 1-11,19-25,35-38,71,77-80
+  s_3a352c3f4cce7f::t_c0eac029a9b94b 12-18,26-33,51,72-76
+  s_3a352c3f4cce7f::t_14a1876a399fb5 40-50,52-70
+  s_3a352c3f4cce7f::t_17ae6b3cc97f58 34,39
+src/renderer/src/components/multica/roles/role-avatar-field.tsx
+  s_3a352c3f4cce7f::t_2e1d01bab77ed9 1-9,13-85,121,125-146,164-166
+  s_3a352c3f4cce7f::t_c0eac029a9b94b 10-12,86-120,122-124,147-163
+src/renderer/src/components/multica/roles/role-avatar-presets.ts
+  s_3a352c3f4cce7f::t_c0eac029a9b94b 1-45
+src/renderer/src/components/multica/roles/role-configuration-panel.tsx
+  s_3a352c3f4cce7f::t_214227ae3188ed 21,25-26,39-40,52-61
+src/renderer/src/components/multica/roles/role-editor.tsx
+  s_3a352c3f4cce7f::t_c0eac029a9b94b 11-16,103-127,130-137,139,141
+  s_3a352c3f4cce7f::t_214227ae3188ed 2,37,56-57,64,102
+src/main/ipc/desktop-renderer-runtime-capabilities.ts
+  s_3a352c3f4cce7f::t_7850d363a515b1 49,140
+src/main/runtime/multica/dots-system-role.ts
+  s_3a352c3f4cce7f::t_dc1cddfc5bfdce 21,35,110
+src/main/runtime/multica/issue-host-store.ts
+  s_3a352c3f4cce7f::t_bb2befaee591c9 11,102-103
+src/main/runtime/multica/issue-role-launch.ts
+  s_3a352c3f4cce7f::t_34b6ae4756dace 11,43
+src/main/runtime/multica/role-avatar.test.ts
+  s_3a352c3f4cce7f::t_79ea494c44d8d9 1-113
+src/main/runtime/multica/role-builtin-installation.test.ts
+  s_3a352c3f4cce7f::t_93eaa9166f004b 1-104
+src/main/runtime/multica/role-default-installation.test.ts
+  s_3a352c3f4cce7f::t_a63149920cd09c 139-145,196
+src/main/runtime/multica/role-default-installation.ts
+  s_3a352c3f4cce7f::t_3d7c1f960f03a0 7-15
+src/main/runtime/multica/role-remote-session.ts
+  s_3a352c3f4cce7f::t_420c9a99126aee 7,11
+src/main/runtime/multica/role-store.ts
+  s_3a352c3f4cce7f::t_0c8d40781880b5 73,93-110,165,173-177,187-191
+src/main/runtime/rpc/methods/roles.ts
+  s_3a352c3f4cce7f::t_99af1694a79366 16-19,76-80,82,88,108
+src/renderer/src/components/multica/assignee-picker.tsx
+  s_3a352c3f4cce7f::t_45e34a677fe439 3-4,24-25,168-172
+src/renderer/src/components/multica/create-issue-dialog.test.tsx
+  s_3a352c3f4cce7f::t_a8f2e6fde64a14 107-109,113-115,117,151-153,155,204-206,208,235-237,239,254-256,258-260,283-285,289-291,293,323-325,327
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_3a352c3f4cce7f::t_963ed287caa936 3-4,21,24,35,50-52,57,70,73-74,81,91,106-116,123,127,132,176,228-231,238,241,243,257-268,279
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  s_3a352c3f4cce7f::t_9c99393d1d929d 20-22,75-80,104-112,152-159,161-184,186-228,231-239,241-246,248-276,278-290,295-298
+src/renderer/src/components/multica/create-issue-preview.test.tsx
+  s_3a352c3f4cce7f::t_5b8e5dcaca420c 47,56,70-73,103,118-120,124-126,128-130
+src/renderer/src/components/multica/create-issue-selection.test.tsx
+  s_3a352c3f4cce7f::t_1b263e4c698db2 128-130,135,163-173,184-189,219-221,229,234,243-245,247,278-280,282,323-325
+src/renderer/src/components/multica/created-issue-execution.test.tsx
+  s_3a352c3f4cce7f::t_9789784e7c499d 1-111
+src/renderer/src/components/multica/created-issue-execution.tsx
+  s_3a352c3f4cce7f::t_ebdddeff54979e 1-102
+src/renderer/src/components/multica/issue-create-execution.tsx
+  s_3a352c3f4cce7f::t_00aa074f3bb4e6 12-15,28,32,40,44,52-59,85-94,96
+src/renderer/src/components/multica/issue-create-options.ts
+  s_3a352c3f4cce7f::t_7785fccc0c1b0e 1-26
+src/renderer/src/components/multica/issue-create-request.test.ts
+  s_3a352c3f4cce7f::t_9559e77b56be00 1-77
+src/renderer/src/components/multica/issue-create-request.ts
+  s_3a352c3f4cce7f::t_d40319ab2f4e71 1-66
+src/renderer/src/components/multica/issue-default-execution.tsx
+  s_3a352c3f4cce7f::t_db6a21dd30153e 1-166
+src/renderer/src/components/multica/issue-workspace-preparation.test.ts
+  s_3a352c3f4cce7f::t_6fd19dbeff3aa4 1-138
+src/renderer/src/components/multica/issue-workspace-preparation.ts
+  s_3a352c3f4cce7f::t_1e541f67d7bbc3 1-85
+src/renderer/src/components/multica/roles/role-list.tsx
+  s_3a352c3f4cce7f::t_7fa54d9232fa59 4-5,268-273
+src/renderer/src/components/multica/use-issue-create-preview.ts
+  s_3a352c3f4cce7f::t_25c9c8e7a0ffad 47
+src/renderer/src/hooks/composer-state/quick-creation-execution.ts
+  s_3a352c3f4cce7f::t_03793fd0f3bec3 235-242,254-257
+src/renderer/src/hooks/composer-state/quick-creation-request.ts
+  s_3a352c3f4cce7f::t_56b61223e6f621 61
+src/renderer/src/lib/pending-worktree-creation.ts
+  s_3a352c3f4cce7f::t_878835b5e4ac20 34-35
+src/renderer/src/lib/worktree-creation-flow-execute.ts
+  s_3a352c3f4cce7f::t_69079e1f14095e 68
+src/shared/electron-remote-runtime-client-capabilities.ts
+  s_3a352c3f4cce7f::t_5f767e9f33c1c8 47,135
+src/shared/multica/issue-rpc.ts
+  s_3a352c3f4cce7f::t_da96b5b979be11 74-75
+src/shared/multica/issue-runtime-capabilities.ts
+  s_3a352c3f4cce7f::t_f087464a8aa31c 57,101
+src/shared/multica/role-avatar.ts
+  s_3a352c3f4cce7f::t_f1d6f29957b678 1-26
+src/shared/multica/role.ts
+  s_3a352c3f4cce7f::t_829ff611c28b21 3,14
+src/renderer/src/components/multica/create-issue-dialog.tsx
+  s_3a352c3f4cce7f::t_70f1e5d7e8ecef 61
+src/renderer/src/components/new-workspace/ComposerBaseRefPicker.tsx
+  s_3a352c3f4cce7f::t_aaad25da4defc1 15,29-30,49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "09cffa66240569d23841b0afe0d5fb40b6b2ebd5",
+  "prompts": {},
+  "sessions": {
+    "s_3a352c3f4cce7f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17757-412b-7713-aa0f-3f8db6476d14",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

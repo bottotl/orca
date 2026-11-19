@@ -1,0 +1,21 @@
+src/main/runtime/rpc/methods/issue-analytics-population.ts
+  s_f53df6fd0cf7aa::t_6737d10ad6924e 40
+src/main/runtime/rpc/methods/issue-analytics.test.ts
+  s_f53df6fd0cf7aa::t_589e337443fd7d 15,182-328,331
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e35aa9be013a36fc1f00f8f25c5d766f88495c1b",
+  "prompts": {},
+  "sessions": {
+    "s_f53df6fd0cf7aa": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "10847bfc-e3f5-48b0-b348-27d091a92446",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+src/renderer/src/lib/agent-background-session-test-state.ts
+  s_fd69ae9dd83994::t_142ba0c90f4d48 6-7
+src/renderer/src/components/native-chat/session/structured/delivery/structured-agent-session-message-sender.ts
+  s_fd69ae9dd83994::t_142ba0c90f4d48 2
+src/renderer/src/store/slices/worktrees/teardown/removed-worktree-target-adder.ts
+  s_fd69ae9dd83994::t_142ba0c90f4d48 2
+src/renderer/src/components/sidebar/workspace-card/metadata/WorktreeMetaDialog.test.tsx
+  s_fd69ae9dd83994::t_142ba0c90f4d48 8-9
+src/renderer/src/components/sidebar/worktree-list/grouping/worktree-list-groups-project-host-setups.test.ts
+  s_fd69ae9dd83994::t_142ba0c90f4d48 17
+src/renderer/src/components/native-chat/selection-quotes/native-chat-quote-selection.ts
+  s_fd69ae9dd83994::t_142ba0c90f4d48 86
+src/renderer/src/runtime/runtime-remote-file-download.ts
+  s_fd69ae9dd83994::t_142ba0c90f4d48 4
+src/renderer/src/runtime/runtime-linear-disabled.test.ts
+  s_fd69ae9dd83994::t_142ba0c90f4d48 1,3
+src/renderer/src/components/skills/setup/AgentSkillSetupPanel.test.tsx
+  s_fd69ae9dd83994::t_142ba0c90f4d48 8
+src/renderer/src/lib/workspace/creation/worktree-creation-activation-failure-recovery.ts
+  s_fd69ae9dd83994::t_142ba0c90f4d48 6
+src/renderer/src/components/terminal-pane/provider-notices/codex-server-isolation/codex-shared-server-banner.test.tsx
+  s_fd69ae9dd83994::t_142ba0c90f4d48 1
+src/renderer/src/components/native-chat/native-chat-composer-types.ts
+  s_fd69ae9dd83994::t_0111a587af6289 18
+src/renderer/src/components/native-chat/session/structured/native-chat-structured-session-history-pane.tsx
+  s_fd69ae9dd83994::t_61b32b3554597c 2,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9e66aec2f00afe26a1805d0a4d9212eb9f4ff27c",
+  "prompts": {},
+  "sessions": {
+    "s_fd69ae9dd83994": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cabf-feb9-7c21-b195-10795aff26ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

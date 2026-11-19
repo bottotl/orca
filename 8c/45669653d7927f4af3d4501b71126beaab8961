@@ -1,0 +1,26 @@
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_2a03141bc849a7::t_a37456f852b762 189,191-192,194
+  s_2a03141bc849a7::t_d8d5bd59928c8b 1-2,184-188,190,193
+src/packages/dots-runtime/src/from-issue-paired-cli.ts
+  s_2a03141bc849a7::t_773b3089d0fade 6,148
+src/packages/dots-runtime/src/from-issue-preview-result.ts
+  s_2a03141bc849a7::t_06b027567dc34e 1-27
+src/packages/dots-runtime/test/from-issue-bridge.test.ts
+  s_2a03141bc849a7::t_09685a69cdafa8 11-25,27-31,33-43,45-48,50-84,96-172,174-209,211-233,235
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8c45669653d7927f4af3d4501b71126beaab8961",
+  "prompts": {},
+  "sessions": {
+    "s_2a03141bc849a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d3b1-1eb5-7731-8f23-8fe9eb1ff448",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

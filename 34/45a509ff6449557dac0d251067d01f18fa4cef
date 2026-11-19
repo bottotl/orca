@@ -1,0 +1,29 @@
+src/renderer/src/components/group-chat/use-group-message-live-status.test.tsx
+  s_7990be529998ac::t_5686e7262c195b 3-4,17-21,24-25,188-279
+src/renderer/src/components/group-chat/use-group-message-live-status.ts
+  s_fdae727ec18147::t_ebb29cd7c7cd35 2,66,101-103,105,251,253,257,265
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3445a509ff6449557dac0d251067d01f18fa4cef",
+  "prompts": {},
+  "sessions": {
+    "s_7990be529998ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca50-7721-7c32-b6a1-c634ebe60093",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_fdae727ec18147": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca67-17bd-7af0-9c88-05f59187c164",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

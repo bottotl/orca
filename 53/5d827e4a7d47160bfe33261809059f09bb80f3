@@ -1,0 +1,49 @@
+src/renderer/src/components/jdme-sandbox-slots/JdmeDockerfileEditor.tsx
+  s_0dbbb747af1761::t_5707707a20d723 11,28,31,38,50,80,84,87,96,107-173,177,179-189,192-193,195-199,204-217,219-220,222-226,230-235,237-238,243-245,251,253-254,257-355
+  s_0dbbb747af1761::t_73a606fa91e3b8 59-63,246-250
+  s_0dbbb747af1761::t_124a1f26d00d8f 68-70,72
+  s_0dbbb747af1761::t_aca359d4fdac15 2,8,51-52,66-67,74-79,81-83,85-86,88-92,94-95,97-106,357-360
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-slot-verification.ts
+  s_0dbbb747af1761::t_2df0e7ee60b6f7 1-27
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotsPage.tsx
+  s_0dbbb747af1761::t_73a606fa91e3b8 20-21,29-31,33-37,72,75,168,172-173,185,192,195
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-container-creation.ts
+  s_0dbbb747af1761::t_138ba2b186fda2 37-54
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxContainerCreationCard.tsx
+  s_0dbbb747af1761::t_124a1f26d00d8f 2,10-11,24-26,44-49,51,55-58
+src/renderer/src/components/jdme-sandbox-slots/use-jdme-sandbox-slots.ts
+  s_0dbbb747af1761::t_8105d3cfde5325 15
+  s_0dbbb747af1761::t_2df0e7ee60b6f7 16,126-128
+  s_0dbbb747af1761::t_bad2d49481b396 18
+  s_0dbbb747af1761::t_2a13d886b2561f 35,38,55,134-139,143,154-157,234,291
+  s_0dbbb747af1761::t_138ba2b186fda2 198-206,209-210
+  s_0dbbb747af1761::t_1c389601f219c4 8,13,140-142,144-153,158,197,207-208,211-212
+src/renderer/src/components/jdme-sandbox-slots/JdmeDockerfileEditor.test.tsx
+  s_0dbbb747af1761::t_af8dd230c84da6 22-25,37,40,51,54-61,70-72,79-87
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxContainerCreationCard.test.tsx
+  s_0dbbb747af1761::t_c75e71012b42b4 34-41,51,66,75,78,81,83-84,88-89,94-99
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-container-creation.test.ts
+  s_0dbbb747af1761::t_96bd0db9f8d1e7 47,61,83,106
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-slot-entry.test.ts
+  s_0dbbb747af1761::t_fc5d5c43959a6a 1-77
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-slot-entry.ts
+  s_0dbbb747af1761::t_84fd5f1fa115d0 1-83
+src/shared/jdme-sandbox-slots.ts
+  s_0dbbb747af1761::t_9c294881f34406 97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "535d827e4a7d47160bfe33261809059f09bb80f3",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

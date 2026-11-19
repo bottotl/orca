@@ -1,0 +1,22 @@
+src/main/dots-memory/openclaw/UPSTREAM.json
+  s_7e06824c9afe1a::t_d34a827cdbed98 927-928
+src/main/codex/codex-structured-additional-context.test.ts
+  s_7e06824c9afe1a::t_d34a827cdbed98 64,67,123,126
+  s_7e06824c9afe1a::t_3cae0f18da6942 1,35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "059947085129d8ec1b1faf21c15d042be2787071",
+  "prompts": {},
+  "sessions": {
+    "s_7e06824c9afe1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a05e-a842-7e32-99f2-109742d01af1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

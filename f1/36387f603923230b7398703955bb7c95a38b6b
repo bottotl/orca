@@ -1,0 +1,44 @@
+src/shared/dots-backend-migration.ts
+  s_33b07f620bbb4d::t_bda96934c6068c 54-57
+  s_33b07f620bbb4d::t_c15e6ea7ca31da 71-81,92-103
+src/main/jdme-sandbox-slots/jdme-dots-migration.ts
+  s_33b07f620bbb4d::t_c15e6ea7ca31da 1-5,10,13,15,18-22,30-32,51-63,74-76
+  s_14ce6e44274e30::t_aed5b4ff4a3fd7 77
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_33b07f620bbb4d::t_c15e6ea7ca31da 5
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_33b07f620bbb4d::t_c15e6ea7ca31da 1,126
+src/renderer/src/components/dots/DotsJdmeSource.tsx
+  s_33b07f620bbb4d::t_b7ba9c65f5205a 1-77,91-206
+  s_33b07f620bbb4d::t_7b31228882da2a 78-90
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_33b07f620bbb4d::t_c15e6ea7ca31da 1-5,26-28
+src/renderer/src/components/dots/DotsBackendMigration.tsx
+  s_14ce6e44274e30::t_80dbd9698630f0 1,214-221
+src/renderer/src/components/dots/DotsJdmeSource.fixture.tsx
+  s_33b07f620bbb4d::t_35edd8efafb87a 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f136387f603923230b7398703955bb7c95a38b6b",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_33b07f620bbb4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a5-6729-7872-b721-e71c21073ccc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

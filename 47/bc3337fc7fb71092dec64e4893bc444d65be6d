@@ -1,0 +1,78 @@
+src/main/runtime/multica/role-session-stats.test.ts
+  s_bcb32bd478cd10::t_6d0933025e71db 1-71
+src/shared/multica/role-status.ts
+  s_bcb32bd478cd10::t_51bb2c40d8f445 1-3,6-26,29-64
+  s_bcb32bd478cd10::t_ea0979b03a2192 4-5,27-28
+  s_bcb32bd478cd10::t_819b2ceff638c8 65-67
+src/main/runtime/rpc/methods/role-status.ts
+  s_bcb32bd478cd10::t_cd5c968eb2b9d0 1-71
+src/renderer/src/components/multica/roles/role-list.test.tsx
+  s_bcb32bd478cd10::t_8b4775c30909ea 101-117,119-121
+  s_bcb32bd478cd10::t_6bf44f84a8e63e 14,61-65,93-94,98-100,118,122-123
+  s_bcb32bd478cd10::t_faf7c537abe6ee 6-13,15,21,27-60,71,75-77,88-92,124-158
+src/renderer/src/components/multica/roles/role-manager.tsx
+  s_bcb32bd478cd10::t_17d3c6da743b6f 148-151,154,159,167-176,203-209
+  s_bcb32bd478cd10::t_af45bf96da6dfd 177-202
+  s_bcb32bd478cd10::t_32154fe6d8150b 20
+  s_bcb32bd478cd10::t_7eb6359aeef297 376
+  s_bcb32bd478cd10::t_f5b125460000f1 210,216,227,377-378
+src/renderer/src/components/multica/roles/role-list.tsx
+  s_bcb32bd478cd10::t_e259aa9a395940 244,291,295
+  s_bcb32bd478cd10::t_53c341e70fb7a0 2,15-16,33,43-45,54-57,59-60,62,65-68,70-74,81,87,89-100,103-105,107-109,112-114,116-120,122,134,178-179,183,189,191,198,201,204,207-221,228,231,237,240-243,246-248,250-272,274-290,292-294,296-345
+  s_bcb32bd478cd10::t_f43b61259abfa5 64,69,80
+  s_bcb32bd478cd10::t_cecd6680d6742b 4,75,82-83,136-153,245
+  s_bcb32bd478cd10::t_178a6237d6939a 17-19
+  s_bcb32bd478cd10::t_713b459da66fd0 31-32,63,78-79,86,123,128,131,135,160,169,173,176-177
+src/renderer/src/components/multica/roles/role-list-cells.tsx
+  s_bcb32bd478cd10::t_ccf3f5223d5673 1-93
+src/renderer/src/components/multica/roles/roles-view-store.ts
+  s_bcb32bd478cd10::t_5839544c30b3d9 1-18
+src/renderer/src/components/multica/roles/role-nav.test.tsx
+  s_bcb32bd478cd10::t_a66239c4ee0fbc 5,15,18,29-34,38,42-52,54
+src/main/runtime/rpc/methods/registered-rpc-method.ts
+  s_bcb32bd478cd10::t_cc41fb149fbb38 295
+  s_bcb32bd478cd10::t_1fd9e5a59043f6 63
+  s_bcb32bd478cd10::t_bef239ea43aca4 198
+src/main/runtime/rpc/methods/index.ts
+  s_bcb32bd478cd10::t_312d3abcbe9f25 38
+  s_bcb32bd478cd10::t_a3786d279c86a4 202
+src/shared/multica/role-status.test.ts
+  s_bcb32bd478cd10::t_2645e361a185dc 1-32
+src/renderer/src/components/multica/roles/role-nav.tsx
+  s_bcb32bd478cd10::t_1433966c9fefde 2,7,17-18,21-22,24-31,33,70,72,75,77-84,87,97-112
+src/renderer/src/components/multica/roles/role-list-toolbar.tsx
+  s_bcb32bd478cd10::t_25618894723737 1-187
+  s_bcb32bd478cd10::t_39fe1535f349b1 188-189
+src/main/runtime/multica/role-session-stats.ts
+  s_bcb32bd478cd10::t_216d7bc43e10dc 1-82
+src/renderer/src/components/multica/roles/role-presence.ts
+  s_bcb32bd478cd10::t_4754525e813ee7 1-26
+src/renderer/src/runtime/multica-role-client.ts
+  s_bcb32bd478cd10::t_fc5738c1b4600f 49-50
+  s_bcb32bd478cd10::t_8fb48ceeda88c7 13-15
+  s_bcb32bd478cd10::t_5b2f5cae55a0ae 12
+resources/licenses/multica/role-ui-source-manifest.json
+  s_bcb32bd478cd10::t_a47ba3aadc52dc 106-118
+src/renderer/src/i18n/locales/en.json
+  s_bcb32bd478cd10::t_433130dd91a753 28556-28558,28578-28621
+src/renderer/src/i18n/locales/zh.json
+  s_bcb32bd478cd10::t_066c77cd05a49a 23621-23664,23712-23714
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_bcb32bd478cd10::t_e6c73bb0e6ead3 234,1984
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "47bc3337fc7fb71092dec64e4893bc444d65be6d",
+  "prompts": {},
+  "sessions": {
+    "s_bcb32bd478cd10": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "4e4355da-22fa-41f6-a7d1-3a126b429a7b",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

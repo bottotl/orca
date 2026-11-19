@@ -1,0 +1,41 @@
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_efd977ee097d73::t_427629d41c140c 75-78,105,155-158
+  s_efd977ee097d73::t_282bf0006babfb 159-160
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_efd977ee097d73::t_e74d1973d3d2fa 10,29
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_efd977ee097d73::t_bf948ba2b04062 102-103
+  s_efd977ee097d73::t_3bf93fd7a9de66 101
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.ts
+  s_efd977ee097d73::t_bf948ba2b04062 125-138
+  s_efd977ee097d73::t_ddb52b0dc967f9 270-275,288-292
+src/main/ipc/jdme-sandbox-base-image-handlers.ts
+  s_efd977ee097d73::t_427629d41c140c 45,57,114-117
+  s_efd977ee097d73::t_007df5333d1529 118-119
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_efd977ee097d73::t_e74d1973d3d2fa 32-35,110-113
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBuildLogDialog.tsx
+  s_efd977ee097d73::t_e3a50c6989b22d 169,173
+src/main/jdme-sandbox-slots/jdme-sandbox-base-image-service.ts
+  s_efd977ee097d73::t_bf948ba2b04062 68-74
+src/main/jdme-sandbox-slots/jdme-sandbox-base-image-client.ts
+  s_efd977ee097d73::t_bf948ba2b04062 189-201
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBuildLogDialog.test.tsx
+  s_efd977ee097d73::t_bb1af95a7d8b0b 10,33-41,201
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "39392ec980a6b1426ab0269c896775db79c853a3",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

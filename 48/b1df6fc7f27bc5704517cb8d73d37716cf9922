@@ -1,0 +1,22 @@
+src/renderer/src/components/jdme-sandbox-slots/JdmeDockerfileEditor.test.tsx
+  s_0dbbb747af1761::t_5bac88e0d9e147 32,62-63,66
+src/renderer/src/components/jdme-sandbox-slots/JdmeDockerfileEditor.tsx
+  s_0dbbb747af1761::t_5bac88e0d9e147 79-111,113-121,123-262,264-269,273-274,276-277,280,286,288,290-309,313-318,320,325-326,328,332-333
+  s_0dbbb747af1761::t_b59832d158d4c5 2,10-16,72-78,334-335
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "48b1df6fc7f27bc5704517cb8d73d37716cf9922",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

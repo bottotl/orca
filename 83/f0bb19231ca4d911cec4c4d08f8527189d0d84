@@ -1,0 +1,21 @@
+src/shared/plugins/languages/protected-copy-keys.json
+  s_14ce6e44274e30::t_61674549c6ab29 1102,1105,1115,1128,1151,1158
+src/renderer/src/i18n/locales/en.json
+  s_14ce6e44274e30::t_6264c18c3697bf 23331
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "83f0bb19231ca4d911cec4c4d08f8527189d0d84",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

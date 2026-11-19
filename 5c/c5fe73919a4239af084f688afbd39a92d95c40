@@ -1,0 +1,19 @@
+config/scripts/component-fixtures/group-thread-menu.test.mjs
+  s_aaf76b9407219a::t_ef5b183d7d85d6 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5cc5fe73919a4239af084f688afbd39a92d95c40",
+  "prompts": {},
+  "sessions": {
+    "s_aaf76b9407219a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cea8-498a-7cb2-9fde-e6ea234c59f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

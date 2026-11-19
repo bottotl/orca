@@ -1,0 +1,20 @@
+src/main/oxygense/oxygense-workspace-registration.test.ts
+  h_3e97fd1e211a54 1-46
+src/main/oxygense/oxygense-workspace-registration.ts
+  h_3e97fd1e211a54 1-40
+src/main/runtime/rpc/methods/host-management/diagnostics.ts
+  h_3e97fd1e211a54 25
+src/main/runtime/rpc/methods/oxygense-auto-registration.ts
+  h_3e97fd1e211a54 4,6,9,14-16,18-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b1a474c19b793e9864182672438b412ee5a5e027",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

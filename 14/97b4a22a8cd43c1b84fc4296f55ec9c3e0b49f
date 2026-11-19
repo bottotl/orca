@@ -1,0 +1,23 @@
+config/scripts/development/web-client/project-renderer-web-client.mjs
+  s_d4733a5095010c::t_45f522ccabd12f 17-19
+config/scripts/desktop-distribution/runtime-verification/verify-packaged-serve-payload.cjs
+  s_d4733a5095010c::t_a9b60d12a2b017 3
+config/scripts/build/mobile-web-app/verify-mobile-web-app-bundle.mjs
+  s_d4733a5095010c::t_3e02c470f5f132 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1497b4a22a8cd43c1b84fc4296f55ec9c3e0b49f",
+  "prompts": {},
+  "sessions": {
+    "s_d4733a5095010c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "5bf102ae-f539-4f38-9c04-8144125e4c4e",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

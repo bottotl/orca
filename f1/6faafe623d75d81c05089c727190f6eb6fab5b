@@ -1,0 +1,21 @@
+src/renderer/src/components/settings/runtime-environments/catalog/RuntimeEnvironmentsPane.tsx
+  s_8f7966db905c98::t_11d5caed21aae9 44,144-145,155,210
+config/focus-setting-read-baseline.txt
+  s_8f7966db905c98::t_0698b861de04c8 85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f16faafe623d75d81c05089c727190f6eb6fab5b",
+  "prompts": {},
+  "sessions": {
+    "s_8f7966db905c98": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ab1d-f753-7f71-bc7e-5fc2e2141939",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+src/packages/dots-runtime/src/native-issue-queue-state.ts
+  h_3e97fd1e211a54 1-38
+src/packages/dots-runtime/src/native-issue-queue.ts
+  h_3e97fd1e211a54 1-8,68-70,88,123-126,178-184,199-201,293
+src/packages/dots-runtime/test/native-issue-queue.test.mjs
+  h_3e97fd1e211a54 52-53,119-121,221-236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "915867021715d3bb7a74f8d64102727c9559365e",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

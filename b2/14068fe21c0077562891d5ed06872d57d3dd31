@@ -1,0 +1,47 @@
+src/main/runtime/group-chat/group-routed-issue-inputs.test.ts
+  s_0bcb0e458aa445::t_7643502661aef4 10-12,31-33,35-37,71-80,83-86,88-93,96-98,101-108,110-112
+src/main/runtime/group-chat/group-routed-issue-inputs.ts
+  s_0bcb0e458aa445::t_41d12a18fa1287 55-62,64-80,85-90,92-99,104-116,124-130,132-134,140-142,167-169,172-179,182-183,191-193,204-209
+src/main/runtime/group-chat/group-routed-issue-real-provider.test.ts
+  s_0bcb0e458aa445::t_ab79160b6de477 25-27,68-70,85-87,92,101-103,155-157
+src/main/runtime/multica/chat-task-runtime.ts
+  s_0bcb0e458aa445::t_f1d0f64f85343a 233-235
+src/main/runtime/multica/issue-cloud-native-execution.ts
+  s_0bcb0e458aa445::t_3b6afb27b2d25b 185-187
+src/main/runtime/rpc/methods/orchestration/messaging/reply-access.ts
+  s_0bcb0e458aa445::t_5c4a99b687d898 41-46,48-54
+src/main/runtime/rpc/orchestration/mutations/orchestration-commit-notify-characterization.test.ts
+  s_0bcb0e458aa445::t_f65e5771d9a098 107-111
+src/packages/dots-runtime/STOCK_ISSUE.json
+  s_0bcb0e458aa445::t_fe7a8769ca65a5 3-4
+src/packages/dots-runtime/scripts/check-stock-upgrade.mjs
+  s_0bcb0e458aa445::t_7a3a337815fa11 13-15,22,24,29-31,45-47,89,91,94-96
+src/packages/dots-runtime/src/paired-execution-main.ts
+  s_0bcb0e458aa445::t_14ca5aaf6bb120 39-41
+src/packages/dots-runtime/src/paired-execution.ts
+  s_0bcb0e458aa445::t_2bbd13dc93c5e5 72-81,115-127,151-153
+src/packages/dots-runtime/src/xingyun-observation-source.ts
+  s_0bcb0e458aa445::t_54d2d01ae5adfb 8-9,97-99,137-139,141-146,170-172,174,176
+src/packages/dots-runtime/test/paired-execution.test.ts
+  s_0bcb0e458aa445::t_31fc5f829d6920 90,156,338-340,479-481,484-486,489-493,496-511,513-520,522,525-527,529-548,551-553,555-568,570
+src/packages/dots-runtime/test/stock-upgrade-check.test.mjs
+  s_0bcb0e458aa445::t_582a4a467c499f 85-86
+vendor/jft0m-plugin-jd
+  s_0bcb0e458aa445::t_193902edf8e6b3 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b214068fe21c0077562891d5ed06872d57d3dd31",
+  "prompts": {},
+  "sessions": {
+    "s_0bcb0e458aa445": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f14f-0d0b-7fe0-8c79-f72a5e9e2143",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@zbmac-kw4fxwh96j.0.40.255.10.in-addr.arpa>"
+    }
+  }
+}

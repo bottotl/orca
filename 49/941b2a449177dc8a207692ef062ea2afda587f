@@ -1,0 +1,39 @@
+src/renderer/src/i18n/locales/de.json
+  s_ff799905bdd467::t_38528b4f606ed3 22878
+src/renderer/src/i18n/locales/en.json
+  s_ff799905bdd467::t_d7bd9f13885f49 31504,31746
+src/renderer/src/i18n/locales/es.json
+  s_ff799905bdd467::t_510deff573819a 23436
+src/renderer/src/i18n/locales/fr.json
+  s_ff799905bdd467::t_687d4360014ff4 23436
+src/renderer/src/i18n/locales/ja.json
+  s_ff799905bdd467::t_ce538d2a39db8d 22754
+src/renderer/src/i18n/locales/ko.json
+  s_ff799905bdd467::t_497b7c9e6dcaf5 22755
+src/renderer/src/i18n/locales/pt.json
+  s_ff799905bdd467::t_22fc933408be89 23255
+src/renderer/src/i18n/locales/ru.json
+  s_ff799905bdd467::t_f3fb7718f35c29 23622
+src/renderer/src/i18n/locales/tr.json
+  s_ff799905bdd467::t_37037234e903dd 22859
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_ff799905bdd467::t_76a828a6588789 22536
+src/renderer/src/i18n/locales/zh.json
+  s_ff799905bdd467::t_8013e72e26ce24 24305,24546
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "49941b2a449177dc8a207692ef062ea2afda587f",
+  "prompts": {},
+  "sessions": {
+    "s_ff799905bdd467": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ef72-fefd-7fc1-84b9-cfe92eae76ea",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@zbmac-kw4fxwh96j.0.40.255.10.in-addr.arpa>"
+    }
+  }
+}

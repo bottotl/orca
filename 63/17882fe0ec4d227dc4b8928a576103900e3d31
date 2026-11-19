@@ -1,0 +1,30 @@
+src/shared/multica/issue-run-usage-contract.test.ts
+  s_bc7ce21b83a41b::t_ee8d279ab59455 2
+  s_bc7ce21b83a41b::t_3e87c51d4997df 5
+  s_bc7ce21b83a41b::t_7560bf5d3be221 8
+src/shared/coding/external-cli-version.test.ts
+  s_bc7ce21b83a41b::t_ee8d279ab59455 2
+src/shared/agent-session/agent-message-display-text.test.ts
+  s_bc7ce21b83a41b::t_58fb9f2536fb48 43,45
+  s_bc7ce21b83a41b::t_ee8d279ab59455 1,42,44,46-47
+src/cli/workspaces/session.test.ts
+  s_bc7ce21b83a41b::t_ee8d279ab59455 8
+src/cli/specs/account.test.ts
+  s_bc7ce21b83a41b::t_ee8d279ab59455 47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6317882fe0ec4d227dc4b8928a576103900e3d31",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

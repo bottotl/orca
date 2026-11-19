@@ -1,0 +1,20 @@
+src/main/ipc/workspace-cleanup/workspace-cleanup-merge-evidence-real-git.test.ts
+  s_bc7ce21b83a41b::t_d99317ed4ad838 204,208-209,213
+  s_bc7ce21b83a41b::t_d1b66cc13ff31f 207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3a95257527406573f0d91da1e84d268d4bf81e98",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

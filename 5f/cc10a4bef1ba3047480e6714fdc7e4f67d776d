@@ -1,0 +1,23 @@
+src/packages/dots-runtime/src/apm-repair-cloud-main.ts
+  s_f219848c9dd718::t_852d23f2218b80 19-24,35-36,55-56,62,68-69
+src/packages/dots-runtime/src/plugin-channel-client.ts
+  s_f219848c9dd718::t_e3a11cb8ff74d2 28,132-135
+src/packages/dots-runtime/src/plugin-channel-command-schema.ts
+  s_f219848c9dd718::t_086f4416a24237 51-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5fcc10a4bef1ba3047480e6714fdc7e4f67d776d",
+  "prompts": {},
+  "sessions": {
+    "s_f219848c9dd718": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1a2-d422-7a00-a333-9e28f81779ee",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@zbmac-kw4fxwh96j.0.40.255.10.in-addr.arpa>"
+    }
+  }
+}

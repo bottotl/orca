@@ -1,0 +1,29 @@
+src/shared/jd-tool-setup.ts
+  s_58a8accfb9e0ea::t_f75d3213d39642 24-25
+src/main/node-runtime/oxygense-readiness.test.ts
+  s_58a8accfb9e0ea::t_f75d3213d39642 10,27,31-37
+src/renderer/src/components/settings/JdToolsAgentInstall.tsx
+  s_58a8accfb9e0ea::t_f75d3213d39642 17,45,116-133,182,189-191
+src/main/node-runtime/jd-tool-setup.ts
+  s_58a8accfb9e0ea::t_f75d3213d39642 17,73,108,124-126
+src/main/node-runtime/oxygense-readiness.ts
+  s_58a8accfb9e0ea::t_f75d3213d39642 2,18-25
+src/renderer/src/components/onboarding/JdToolsSetupStrip.tsx
+  s_58a8accfb9e0ea::t_f75d3213d39642 52-55,132,163,262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "099a1cdfecbd38f79bb2a13a34d0799636798309",
+  "prompts": {},
+  "sessions": {
+    "s_58a8accfb9e0ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f19f-90ae-7913-91f2-322dac0f2d4b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

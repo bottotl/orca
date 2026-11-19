@@ -1,0 +1,47 @@
+mobile/src/transport/mobile-self-hosted-relay.live.test.ts
+  s_5c3b1a324bc715::t_838d305f2485d7 10-11,15,21
+src/main/acp/joycode-app-server-restore-real-cli.test.ts
+  s_5c3b1a324bc715::t_24268ea9d62717 23
+src/main/automations/runtime-automation-memory.test.ts
+  s_5c3b1a324bc715::t_88dbbee5407022 83
+src/main/dots-memory/memory-mcp-stdio.test.ts
+  s_5c3b1a324bc715::t_3020dcb1d2f15a 66
+src/main/dots-memory/memory-tool-derived-origin-stdio.test.ts
+  s_5c3b1a324bc715::t_f0820c352d0564 34
+src/main/ipc/jd-sso-handlers.test.ts
+  s_5c3b1a324bc715::t_690339f789aada 60
+src/main/orcad/orcad-managed-issue-model.test.ts
+  s_5c3b1a324bc715::t_85335c72b72450 16
+src/main/runtime/mobile-desktop-relay/mobile-desktop-relay-runtime.test-fixture.ts
+  s_5c3b1a324bc715::t_98706ab319b999 1,4-5,23-24,27-37
+src/main/runtime/orchestration/terminal-authority/structured-sessions/structured-worker-cleared-session.test.ts
+  s_5c3b1a324bc715::t_19535e47c892e0 32,34-35,423-427
+src/main/runtime/plugin-assistant-federated.test-support.ts
+  s_5c3b1a324bc715::t_9475e829842b62 7
+src/renderer/src/components/native-chat/AssistantCardChangeRequest.test.tsx
+  s_5c3b1a324bc715::t_1ed13916113b3b 20
+src/renderer/src/components/native-chat/NativeChatAssistantCards.test.tsx
+  s_5c3b1a324bc715::t_e2f840ee2a06a6 18
+src/renderer/src/components/native-chat/NativeChatStructuredSession.install-cards.test.tsx
+  s_5c3b1a324bc715::t_b0b3bab3aae51d 26-53
+src/renderer/src/components/settings/GeneralUpdateSettingsSection.test.tsx
+  s_5c3b1a324bc715::t_bf6d2f7ca01a38 8
+tests/e2e/linear-cli-recovery.unit.test.ts
+  s_5c3b1a324bc715::t_3ad57fb165629a 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4fea081cd1b3672d5ae7c163c821a5c5bdf5d602",
+  "prompts": {},
+  "sessions": {
+    "s_5c3b1a324bc715": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "fcfe1ac1-de3b-4d02-b62f-b8f273d20e52",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+src/renderer/src/components/multica/roles/role-detail-page.tsx
+  s_b3b18ff56057d8::t_3d797873beec97 47,65
+  s_b3b18ff56057d8::t_bf123e0813e8c5 26
+  s_b3b18ff56057d8::t_9fd808b63ecc00 161
+src/renderer/src/components/multica/roles/role-manager.test.tsx
+  s_b3b18ff56057d8::t_663c7cc7c18dc4 87-90
+  s_b3b18ff56057d8::t_64e57f2edd7ace 85-86
+  s_b3b18ff56057d8::t_903eb0a8b8684f 54-81
+src/renderer/src/components/multica/roles/role-custom-args.tsx
+  s_b3b18ff56057d8::t_cf8f1b6def131f 56
+src/renderer/src/components/multica/roles/role-borrowed-list.ts
+  s_b3b18ff56057d8::t_d35f7af39c8d22 1
+  s_b3b18ff56057d8::t_1415317d132b7a 115-116,118,120
+  s_b3b18ff56057d8::t_ddc8e6c0def2c5 2-82,84-86,88-103
+  s_b3b18ff56057d8::t_e918885a339d2e 104-114,117,119,121-173
+  s_b3b18ff56057d8::t_0eef6f3a15d751 83,87
+src/renderer/src/components/multica/roles/role-integrations.tsx
+  s_b3b18ff56057d8::t_2f5ff4a8029f4a 143
+  s_b3b18ff56057d8::t_11e22c67bcc47c 128
+src/renderer/src/components/multica/roles/role-properties-panel.tsx
+  s_b3b18ff56057d8::t_eaec2f0e8874aa 24,32,47-51
+  s_b3b18ff56057d8::t_45b62ebf5d29c2 12
+src/main/runtime/rpc/methods/rpc-method-registry-dots-spreads.ts
+  s_b3b18ff56057d8::t_6a463331a9e67e 34
+  s_b3b18ff56057d8::t_2f74cce066af4b 137
+src/renderer/src/components/multica/roles/role-avatar-gallery.tsx
+  s_b3b18ff56057d8::t_0eef6f3a15d751 41
+src/renderer/src/components/multica/roles/role-list.tsx
+  s_b3b18ff56057d8::t_38e70f4cf165ad 35,48
+  s_b3b18ff56057d8::t_c9b7c6dceecb5e 21
+  s_b3b18ff56057d8::t_36d657d905e15c 246,280-284,291-296
+src/renderer/src/components/multica/roles/role-editor.tsx
+  s_b3b18ff56057d8::t_81f12293889666 332,336,338,342,347
+  s_b3b18ff56057d8::t_422f5020de979f 13
+  s_b3b18ff56057d8::t_830bdb60130e33 188
+  s_b3b18ff56057d8::t_4513f3dad520db 79,94
+  s_b3b18ff56057d8::t_1b1c14bcca86f8 139
+src/renderer/src/components/multica/roles/role-manager.tsx
+  s_b3b18ff56057d8::t_905fd2256b735a 158-160,169,184,186-189,192,208-209,213
+  s_b3b18ff56057d8::t_bda47e2cea8751 230
+  s_b3b18ff56057d8::t_f7ddb693f0a55a 182-183
+  s_b3b18ff56057d8::t_0eef6f3a15d751 212
+  s_b3b18ff56057d8::t_2b179ddde95b7d 295,307
+  s_b3b18ff56057d8::t_a531bcb80ca6d4 27,31-32
+  s_b3b18ff56057d8::t_3d8633793f7c6f 28-30
+  s_b3b18ff56057d8::t_5b6687e0d9b1c3 181,185,193-194,200-205,211
+  s_b3b18ff56057d8::t_21870c8583dbae 380
+  s_b3b18ff56057d8::t_9ec897cd492bce 190-191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0b3bb543e9886b0d9f2c53ef528db37abf703491",
+  "prompts": {},
+  "sessions": {
+    "s_b3b18ff56057d8": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "0686c445-a264-4500-ab35-bf1099a03a0b",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

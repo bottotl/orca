@@ -1,0 +1,32 @@
+src/main/acp/joycode-app-server-requests.test.ts
+  s_82190654fae5fe::t_26b416f8608d2f 2-40
+  s_82190654fae5fe::t_e19a00331fd147 1,41-47
+src/main/runtime/agent-session/protection/dots-role-report-sink.ts
+  s_82190654fae5fe::t_eb49b45b6dcb4e 9-24,29-40
+src/main/acp/joycode-app-server-requests.ts
+  s_82190654fae5fe::t_5e0e06c0883640 2-6,9,11-20,22-25,27-33,40-47,57-62,73-76,78-85
+  s_82190654fae5fe::t_05945ee986a8e9 34-39,48-56,63-72
+  s_82190654fae5fe::t_0146bac9ef9060 21,26,77
+src/main/runtime/from-issue/from-issue-role-audit.ts
+  s_82190654fae5fe::t_0f43866b5f5c5e 64-69
+  s_82190654fae5fe::t_dba82a330a38d5 5,49,63,70-74
+src/main/acp/joycode-app-server-adapter.ts
+  s_82190654fae5fe::t_5e0e06c0883640 25,50-53,57-59
+  s_82190654fae5fe::t_05945ee986a8e9 54-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bd860ccb2c2d2c55a6f6b23ce7d42e6fd2acb848",
+  "prompts": {},
+  "sessions": {
+    "s_82190654fae5fe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d084-fe2b-7411-93f2-f78a42d77cdf",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

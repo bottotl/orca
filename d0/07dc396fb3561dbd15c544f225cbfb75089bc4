@@ -1,0 +1,23 @@
+src/renderer/src/components/group-chat/GroupConversationMember.fixture.tsx
+  s_fd528823e8d35d::t_1082afdcfeca6f 6
+  s_fd528823e8d35d::t_080dc3b854b6dc 178-194
+  s_fd528823e8d35d::t_1a932cafb8807c 3,10-11
+  s_fd528823e8d35d::t_1499f2eed696cd 1-2,4-5,7-9,12-168,170-174,176-177
+  s_fd528823e8d35d::t_3269d4287cdced 169,175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d007dc396fb3561dbd15c544f225cbfb75089bc4",
+  "prompts": {},
+  "sessions": {
+    "s_fd528823e8d35d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

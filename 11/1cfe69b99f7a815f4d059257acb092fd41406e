@@ -1,0 +1,21 @@
+src/renderer/src/components/feature-wall/ConnectIntegrationsList.test.tsx
+  s_69d8718831ac3d::t_4d701f1162c773 26-60,84,86-94
+src/renderer/src/components/feature-wall/ConnectIntegrationsList.tsx
+  s_69d8718831ac3d::t_7c938b8e1fc82e 1,7-12,14,17-19,21-22,36-53,56-57,64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "111cfe69b99f7a815f4d059257acb092fd41406e",
+  "prompts": {},
+  "sessions": {
+    "s_69d8718831ac3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1382b-0629-7450-8ae2-7a88c1203555",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

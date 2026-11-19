@@ -1,0 +1,28 @@
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  h_3e97fd1e211a54 45-46,235-236
+src/main/runtime/group-chat/group-conversation-delivery.test.ts
+  h_3e97fd1e211a54 14,71-78,91-97
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  h_3e97fd1e211a54 1,142-147,186-190
+src/main/runtime/group-chat/group-session-context.test.ts
+  h_3e97fd1e211a54 1-44
+src/main/runtime/group-chat/group-session-context.ts
+  h_3e97fd1e211a54 1-61
+src/main/runtime/structured-agent-launch-context.test.ts
+  h_3e97fd1e211a54 10,281-315
+src/main/runtime/structured-agent-launch-context.ts
+  h_3e97fd1e211a54 1,34-35,38-45,53-54,56-57,70-77,90-91,101-102
+src/main/runtime/structured-agent-launch-sources.ts
+  h_3e97fd1e211a54 1,12-13,25,91-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0501284e1efca264f73a8b64f9e5feec4afa2857",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

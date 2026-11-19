@@ -1,0 +1,28 @@
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-slot-action.ts
+  s_efd977ee097d73::t_d00eda319cf737 75
+  s_efd977ee097d73::t_b33966e4d8e467 76-89,98-106
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-entry-lifecycle.test.ts
+  s_efd977ee097d73::t_c8f191792f528b 49-108
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-slot-action.test.ts
+  s_efd977ee097d73::t_c8f191792f528b 27-40,42-66,68-69
+  s_efd977ee097d73::t_966d06f9b4e7bf 41
+  s_efd977ee097d73::t_cc5b61fe1a87ce 67
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-entry-lifecycle.ts
+  s_efd977ee097d73::t_dc0e96f0e6de2c 24-25,27,35,41,51,64-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ebed844ad508d1604bd45fcc8a4eb27233acafc5",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

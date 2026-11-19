@@ -1,0 +1,105 @@
+src/renderer/src/components/sidebar/worktree-list/rows/folder-row.tsx
+  s_38d887bcd9134a::t_574329f304ecca 15,27
+  s_38d887bcd9134a::t_30d2a5e6ca8413 23,68,101,107,116,136
+  s_38d887bcd9134a::t_6facaf003e2426 131-133
+  s_38d887bcd9134a::t_522e7dc614d066 129-130
+src/shared/sidebar-list/sidebar-feed-rows.ts
+  s_38d887bcd9134a::t_18872935b44ed8 24,239
+  s_38d887bcd9134a::t_06a8ce1a2b1300 73,299
+  s_38d887bcd9134a::t_265b178f1d3758 184,238,258,318-321
+src/shared/sidebar-list/workspace-lineage-projection.ts
+  s_38d887bcd9134a::t_6facaf003e2426 8-11,40-43,63-66,69-75
+  s_38d887bcd9134a::t_06a8ce1a2b1300 76
+  s_38d887bcd9134a::t_a8941274458549 1-7,12-39,44,48-57,61-62,67-68,77,81-86,90-95
+  s_38d887bcd9134a::t_66164d8e82d8a7 45-47,58-60,78-80,87-89
+src/renderer/src/components/sidebar/worktree-list/viewport/virtual-row-context.ts
+  s_38d887bcd9134a::t_522e7dc614d066 144
+src/shared/sidebar-list/folder-workspace-lanes.ts
+  s_38d887bcd9134a::t_06a8ce1a2b1300 1-5,84-110
+  s_38d887bcd9134a::t_fcddcc9673c716 111
+src/shared/sidebar-list/project-group-sections.ts
+  s_38d887bcd9134a::t_6facaf003e2426 80-81,114
+  s_38d887bcd9134a::t_402ab155e51c00 15,26,32,79,82,86,104,108-109
+src/shared/sidebar-list/group-sections.ts
+  s_38d887bcd9134a::t_402ab155e51c00 13-14,49,88,104,107,113,118,126,129,135,140,195
+  s_38d887bcd9134a::t_6facaf003e2426 76-81
+src/shared/sidebar-list/worktree-grouping.ts
+  s_38d887bcd9134a::t_66164d8e82d8a7 89-91
+  s_38d887bcd9134a::t_6facaf003e2426 7,10
+  s_38d887bcd9134a::t_b565bfccda7629 5,35,51,55-58,62,65-69,86-88,100-103
+src/shared/runtime-worktree-contracts.ts
+  s_38d887bcd9134a::t_574329f304ecca 15,73
+src/renderer/src/components/sidebar/worktree-list/navigation/render-row-lookup.ts
+  s_38d887bcd9134a::t_30d2a5e6ca8413 25,43-47,115-119,143-151
+src/shared/sidebar-list/sidebar-row-plan.ts
+  s_38d887bcd9134a::t_c89cf66f9ce2ab 5,30,63,91,123,126,134,159,168-169,235-236,239,243,272,295-296
+  s_38d887bcd9134a::t_6facaf003e2426 32,109,112,127-133,246-251,256-261
+  s_38d887bcd9134a::t_06a8ce1a2b1300 33,108,110-111,113,197
+src/main/runtime/sidebar-inputs/workspace-rows-producer.ts
+  s_38d887bcd9134a::t_522e7dc614d066 192-193
+src/shared/sidebar-list/sidebar-feed-index.ts
+  s_38d887bcd9134a::t_18872935b44ed8 19,186-194
+  s_38d887bcd9134a::t_fd49acd534a305 195
+src/shared/sidebar-list/workspace-rows.ts
+  s_38d887bcd9134a::t_18872935b44ed8 220-224
+  s_38d887bcd9134a::t_522e7dc614d066 9-14,51,208,219,225-227
+src/renderer/src/components/sidebar/worktree-list/listing/rendered-row-keys.ts
+  s_38d887bcd9134a::t_30d2a5e6ca8413 14-16
+src/shared/sidebar-list/row-builders.ts
+  s_38d887bcd9134a::t_c89cf66f9ce2ab 76,87-90,95-102
+  s_38d887bcd9134a::t_6facaf003e2426 91-94
+src/renderer/src/components/sidebar/worktree-list/navigation/active-descendant-option.ts
+  s_38d887bcd9134a::t_30d2a5e6ca8413 8-12,39-40,98-99
+src/shared/sidebar-list/worktree-group-entry.ts
+  s_38d887bcd9134a::t_b565bfccda7629 3,8
+src/shared/sidebar-list/row-types.ts
+  s_38d887bcd9134a::t_c89cf66f9ce2ab 104-107
+src/shared/sidebar-list/paired-server-rows.ts
+  s_38d887bcd9134a::t_522e7dc614d066 20-25,50,102-103,150,189
+  s_38d887bcd9134a::t_6facaf003e2426 158-164
+  s_38d887bcd9134a::t_18872935b44ed8 128-130
+src/renderer/src/components/sidebar/worktree-list/grouping/recent-project-rank-scan-budget.test.ts
+  s_38d887bcd9134a::t_6facaf003e2426 70
+src/renderer/src/components/sidebar/worktree-list/grouping/isolated-workspace-grouping.test.ts
+  s_38d887bcd9134a::t_30d2a5e6ca8413 28-35,59-62,200-217
+  s_38d887bcd9134a::t_06a8ce1a2b1300 249-252
+  s_38d887bcd9134a::t_0f8a756cb5e4e1 1,37,39,41-44,58,67,77,102,117,162-163,166,234-235,254-255,271-275,315,344-345,349,356,358,366-367,376
+  s_38d887bcd9134a::t_6facaf003e2426 3-27,45-57,63-66,68-75,79-98,100,103-112,118-161,167-179,181-199,218-223,226-229,231-233,236-248,253,258-270,276-314,316-322,324-343,346-348,350-355,359-365,368-375
+  s_38d887bcd9134a::t_cfb1beb230832e 36,76,78,101,113-116,164-165,256-257,357
+src/shared/sidebar-list/sidebar-feed-worktrees.ts
+  s_38d887bcd9134a::t_522e7dc614d066 10,32,47,123
+src/main/runtime/runtime-worktree-ps-summaries.ts
+  s_38d887bcd9134a::t_574329f304ecca 13,27
+  s_38d887bcd9134a::t_18872935b44ed8 12,47-50,53
+src/shared/sidebar-list/pinned-group-rows.ts
+  s_38d887bcd9134a::t_c89cf66f9ce2ab 7,28-29,80
+src/renderer/src/components/sidebar/worktree-list/listing/use-section-rows.ts
+  s_38d887bcd9134a::t_6facaf003e2426 167-170
+  s_38d887bcd9134a::t_522e7dc614d066 16,82,195
+src/shared/project-section-grouping.ts
+  s_38d887bcd9134a::t_b565bfccda7629 223-224
+  s_38d887bcd9134a::t_a8941274458549 226,276,295-296
+src/shared/workspace-lineage-edge.ts
+  s_38d887bcd9134a::t_51b456d5287a5a 1-2,5-21
+  s_38d887bcd9134a::t_18872935b44ed8 3-4,22-41
+mobile/src/host-screen/host-sidebar-feed-sections.ts
+  s_38d887bcd9134a::t_522e7dc614d066 209-212
+mobile/src/host-screen/host-sidebar-feed-sections.test.ts
+  s_38d887bcd9134a::t_c9346686c8fc77 2-3,516-577
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "efa3a3a0d491d684606a8566336b55be355c10e2",
+  "prompts": {},
+  "sessions": {
+    "s_38d887bcd9134a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1778a-a10f-7e21-a364-dc69951eb75e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

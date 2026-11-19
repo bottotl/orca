@@ -1,0 +1,29 @@
+src/main/runtime/dots-router-instructions.ts
+  s_4937023feae624::t_7d227cbfc3a9d8 3
+src/cli/dots-router-mcp-server.test.ts
+  s_4937023feae624::t_23ca211635cbb8 3,111
+  s_4937023feae624::t_e5cf146e2f4564 94-96
+  s_4937023feae624::t_44276ef2dbfa99 72-77,81-89,106-107,110,115,121-123,126-135
+  s_4937023feae624::t_f4c5bf9c0fe494 78-80,90-93,97-105,108-109,112-114,116-120,124-125
+src/main/runtime/dots-watchdog-instructions.ts
+  s_4937023feae624::t_7d227cbfc3a9d8 3
+src/cli/dots-router-mcp-server.ts
+  s_4937023feae624::t_7d227cbfc3a9d8 46,72,75-79,91-93,97,99-102,107-117
+  s_4937023feae624::t_f4c5bf9c0fe494 8-14,94-96,103-106,118-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6a576b332301be930e1b3336e949514832efda11",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

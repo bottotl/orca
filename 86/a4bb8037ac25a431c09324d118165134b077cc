@@ -1,0 +1,53 @@
+src/main/orcad/orcad-managed-issue-account.test.ts
+  s_5cc4f9aee4bf45::t_dcb6c212311f7c 2,18,22-23,58,63,71-72,75-76,78,81,83,87,92,96,98,108,119,121,125,127,129
+src/main/orcad/orcad-managed-issue-account.ts
+  s_5cc4f9aee4bf45::t_137f23139e2f27 1-2,21-22,24,36,46,56,65,67-80,86,89
+src/main/orcad/orcad-managed-issue-host.test.ts
+  s_5cc4f9aee4bf45::t_2ef76bbe2320da 198,207,228,231
+src/main/orcad/orcad-managed-issue-host.ts
+  s_5cc4f9aee4bf45::t_edde586be8e773 99,115,127,129,150-151,159,188-190,196
+src/main/orcad/orcad-multica-host-role-sync.ts
+  s_5cc4f9aee4bf45::t_8db65632f1cc78 27
+src/main/runtime/multica/cloud-workspace-publish-service.ts
+  s_5cc4f9aee4bf45::t_33616d181ed476 1,37,42,49-50,58,60,70,86,88,129,148,167,185,200,207,211,215
+src/main/runtime/multica/issue-accepted-run-client.ts
+  s_5cc4f9aee4bf45::t_065744a79789de 117,122,159
+src/main/runtime/multica/issue-cloud-accepted-execution.test.ts
+  s_5cc4f9aee4bf45::t_6b0ba80302324d 158,165,170,310
+src/main/runtime/multica/issue-cloud-accepted-execution.ts
+  s_5cc4f9aee4bf45::t_a5bda456295d3d 28,95,102,127,139
+src/main/runtime/multica/issue-cloud-account.ts
+  s_5cc4f9aee4bf45::t_ffd764f54a0b66 1,16-21
+src/main/runtime/multica/issue-cloud-agent-launch.ts
+  s_5cc4f9aee4bf45::t_325ef05567a8fa 21,27,35,48,102
+src/main/runtime/multica/issue-cloud-host-activation.ts
+  s_5cc4f9aee4bf45::t_7cd851ef038c0e 7,31,33,40-41,47,51,59,84,96,107,129
+src/main/runtime/multica/issue-cloud-host-service.test.ts
+  s_5cc4f9aee4bf45::t_02471a0eafa35a 258,262
+src/main/runtime/multica/issue-cloud-host-service.ts
+  s_5cc4f9aee4bf45::t_7e2a7d441753ff 52,56,63-64,78,80,104,179,206,212
+src/main/runtime/multica/issue-cloud-host-workers.ts
+  s_5cc4f9aee4bf45::t_aba59964244201 74,104
+src/main/runtime/multica/issue-cloud-native-execution.ts
+  s_5cc4f9aee4bf45::t_ae0344a14bd7a4 37,76,78,113,128,145,154,173,183,196,234
+src/main/runtime/multica/issue-cloud-request.ts
+  s_5cc4f9aee4bf45::t_6ed456167caa3a 19,25,51
+src/main/runtime/multica/issue-execution-access.ts
+  s_5cc4f9aee4bf45::t_6cd1621e33fa7a 15,40,58,67,75,105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "86a4bb8037ac25a431c09324d118165134b077cc",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

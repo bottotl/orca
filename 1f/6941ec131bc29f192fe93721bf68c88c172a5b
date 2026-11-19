@@ -1,0 +1,21 @@
+src/main/orcad/orcad-managed-issue-host.test.ts
+  s_5cc4f9aee4bf45::t_b80fce9fab9a8a 172
+src/main/runtime/assistant-memory-switch-real-cli.test.ts
+  s_5cc4f9aee4bf45::t_e26c72d15521fa 59-83,85-92,94-104,106-122,124-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1f6941ec131bc29f192fe93721bf68c88c172a5b",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

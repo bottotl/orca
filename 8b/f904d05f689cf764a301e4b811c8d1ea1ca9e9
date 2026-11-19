@@ -1,0 +1,33 @@
+docs/dots-independent-runtime-progress.md
+  s_14ce6e44274e30::t_24c7b0e1dd222f 416-423
+src/packages/dots-runtime/UPSTREAM.json
+  s_14ce6e44274e30::t_5d73d378c98070 5,68
+src/packages/dots-runtime/test/native-schedule-import.mjs
+  s_bc94baed5c408a::t_afac9f5f8a622a 71-74,115,146-150,162-172
+src/packages/dots-runtime/upstream
+  s_14ce6e44274e30::t_754b378a7a5e3b 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8bf904d05f689cf764a301e4b811c8d1ea1ca9e9",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_bc94baed5c408a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a6-09cc-7140-a939-17da26e248cd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

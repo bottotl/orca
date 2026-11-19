@@ -1,0 +1,25 @@
+src/shared/group-chat/squad-task.ts
+  s_705ab2d1c88d8f::t_259213a9a19063 82-83
+resources/licenses/multica/README.md
+  s_705ab2d1c88d8f::t_32c365a0501d7a 8-12
+src/main/runtime/group-chat/group-conversation-squad-drain.ts
+  s_705ab2d1c88d8f::t_4912e656918259 189-204
+  s_705ab2d1c88d8f::t_a1249d7a713a1f 186-188
+  s_705ab2d1c88d8f::t_edc6933c79804e 181-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "03deeb0ce0116be4dca3ee7126d8d1170acada1f",
+  "prompts": {},
+  "sessions": {
+    "s_705ab2d1c88d8f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2182a0f1-9994-4634-8364-4bf8d2e44101",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

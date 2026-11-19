@@ -1,0 +1,85 @@
+config/scripts/plugin-authoring/rpc-catalog/generate-rpc-params-catalog.mjs
+  s_9909412bf3f943::t_1cf071cb632f21 40,45
+skill-guides/baymax-cli/references/integrations.md
+  s_9909412bf3f943::t_1c7d8b3648e7a0 203,205-211,214-223,225-232,235-241,293-294,297,498
+src/cli/bundled-skill-guides.ts
+  s_9909412bf3f943::t_fa5b0255b744c4 1508,1510-1516,1519-1528,1530-1537,1540-1546,1598-1599,1602,1803
+src/cli/core-handler-groups.ts
+  s_9909412bf3f943::t_e12e69752f0e16 60
+src/cli/handlers/diagnostics.ts
+  s_9909412bf3f943::t_ecdd83d18fbe69 1,13-17
+src/cli/specs/diagnostics.ts
+  s_9909412bf3f943::t_320e01a3a8ee50 5-16
+src/main/jd-sso/jdme-o2-login-auto.test.ts
+  s_9909412bf3f943::t_40e2bad01209c3 23
+src/main/jd-sso/jdme-o2-login.ts
+  s_9909412bf3f943::t_a1c028a38e078f 4-5,20
+src/main/node-runtime/managed-tool-install.live.test.ts
+  s_9909412bf3f943::t_600a656383f06f 1-45
+src/main/node-runtime/managed-tool-install.ts
+  s_9909412bf3f943::t_b27bf9bd2c33b0 1-56,58-73,75-77,79-83,85-114,116-118,120-152
+src/main/o2/oxygen-cli-install.ts
+  s_9909412bf3f943::t_2ca86e70900688 1-62
+src/main/preflight/jd-tool-status.ts
+  s_9909412bf3f943::t_94629b5fc62f6b 1,35
+src/main/runtime/rpc/methods/host-management/diagnostics.ts
+  s_9909412bf3f943::t_50e80de3583083 1-2,8-13
+src/main/xingyun/xingyun-source-operation.ts
+  s_9909412bf3f943::t_ce061015361e5e 1,25,49
+src/renderer/src/components/settings/ExternalCliSetup.tsx
+  s_9909412bf3f943::t_cc68098f27881d 1,61,108
+src/renderer/src/components/settings/JdIosCliCard.tsx
+  s_9909412bf3f943::t_dcbcd0642a23a0 1,79
+src/renderer/src/components/settings/OpenCliCommandTerminal.tsx
+  s_9909412bf3f943::t_73e1556dbd7d9d 2,43-44,49-54,77
+src/renderer/src/components/settings/OpenCliXingyunDefectSetup.tsx
+  s_9909412bf3f943::t_b3dbc82e196ed3 2,101
+src/renderer/src/components/settings/jd-tools-agent-install-prompt.ts
+  s_9909412bf3f943::t_110b066e92bb0e 21-22,26
+src/renderer/src/i18n/locales/en.json
+  s_9909412bf3f943::t_47a9808864a7f6 28668
+src/renderer/src/i18n/locales/zh.json
+  s_9909412bf3f943::t_eb251f2328687a 23526
+src/shared/coding/coding-process.ts
+  s_9909412bf3f943::t_c7b527b4ec2d96 1,19
+src/shared/coding/coding-review-service.ts
+  s_9909412bf3f943::t_4254cbe8c6bf48 1,93-95
+src/shared/coding/external-cli.ts
+  s_9909412bf3f943::t_95bd2be325e0b8 2,56,81
+src/shared/managed-tool-install.ts
+  s_9909412bf3f943::t_11b7b7aa634484 1-51
+src/shared/managed-tool-resolution.test.ts
+  s_9909412bf3f943::t_10491ff92d7ed2 1-58
+src/shared/node-cli-command-resolution.ts
+  s_9909412bf3f943::t_7d0c9d96494758 1-2,164-173,182-186,242-248
+src/shared/oxygen-cli-venv.ts
+  s_9909412bf3f943::t_2bfbcc132092e1 1,21,28
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_9909412bf3f943::t_c4c5309cf6bc88 92,2229
+src/shared/xingyun/joytest-cli-contract.ts
+  s_9909412bf3f943::t_91d9b21ee21994 1,3
+src/shared/xingyun/joytest-cli-readiness.ts
+  s_9909412bf3f943::t_919e1e2806bc0f 1,25
+src/shared/xingyun/xingyun-cli-process.ts
+  s_9909412bf3f943::t_a354b78a03fc47 1,67-71
+src/shared/xingyun/xingyun-jd-task-list.ts
+  s_9909412bf3f943::t_e3f6e19fb86d93 1,35,94
+src/shared/xingyun/xingyun-opencli-adapter-readiness.ts
+  s_9909412bf3f943::t_4d77fe8a8b84ba 1,75,84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4ec1818e42f0f7c759a59b11c9838e1a1b7717c8",
+  "prompts": {},
+  "sessions": {
+    "s_9909412bf3f943": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-f026-7c71-b8d6-76925d13ae12",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

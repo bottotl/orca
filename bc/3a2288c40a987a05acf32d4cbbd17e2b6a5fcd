@@ -1,0 +1,39 @@
+tests/e2e/folder-upgrade-identity-persistence.unit.test.ts
+  s_5cc4f9aee4bf45::t_fd6c7ffe2c4dbf 46,96
+src/main/persistence/loading-store/profile-state-sqlite-authority.test.ts
+  s_5cc4f9aee4bf45::t_fd6c7ffe2c4dbf 475,500,604,609,615
+src/main/persistence/applying-settings/persistence-automation-setup-trust.test.ts
+  s_5cc4f9aee4bf45::t_fd6c7ffe2c4dbf 57
+src/main/persistence/profile-state/profile-state-bootstrap-publication-race.test.ts
+  s_5cc4f9aee4bf45::t_fd6c7ffe2c4dbf 143,148-152,162-163,167-168
+src/main/jira/client-scoped-token.test.ts
+  s_5cc4f9aee4bf45::t_fd6c7ffe2c4dbf 85
+src/main/host/local-file-business-consumers.test.ts
+  s_5cc4f9aee4bf45::t_fd6c7ffe2c4dbf 87
+src/main/automations/service-precheck.test.ts
+  s_5cc4f9aee4bf45::t_fd6c7ffe2c4dbf 118
+src/main/automations/service.test.ts
+  s_5cc4f9aee4bf45::t_fd6c7ffe2c4dbf 223,271
+src/main/persistence/loading-store/store-workspace-session-host-removal.test.ts
+  s_5cc4f9aee4bf45::t_fd6c7ffe2c4dbf 72
+src/main/persistence/terminal-topology/persistence-ssh-pending-pty-kill.test.ts
+  s_5cc4f9aee4bf45::t_fd6c7ffe2c4dbf 83,90
+src/main/persistence/profile-state/profile-state-recovery-crash-boundaries.test.ts
+  s_5cc4f9aee4bf45::t_fd6c7ffe2c4dbf 277
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bc3a2288c40a987a05acf32d4cbbd17e2b6a5fcd",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+src/renderer/src/components/multica/issue-execution-workspace.tsx
+  s_cddccff7900eee::t_8a8a66909ce26d 50-51,59-60,144
+  s_cddccff7900eee::t_7be7f7dca791cf 182
+src/renderer/src/components/jme/JmeRobotAgentLauncher.tsx
+  s_cddccff7900eee::t_8a8a66909ce26d 89,91-93,100-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1f0d8bf0fef1c9d001f7d3eacb7e7d56f5b12964",
+  "prompts": {},
+  "sessions": {
+    "s_cddccff7900eee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1868f-34cb-72c1-90d1-145f3035cc7f",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

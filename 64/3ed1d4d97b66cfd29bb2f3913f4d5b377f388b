@@ -1,0 +1,57 @@
+mobile/app/h/[hostId]/dots.tsx
+  s_5cb3e17148c9c5::t_be6109786dacd8 1-6
+src/shared/dots-backend-migration.ts
+  s_5cb3e17148c9c5::t_1e993a07efd511 147-148
+mobile/src/dots/use-open-mobile-dots.test.tsx
+  s_5cb3e17148c9c5::t_82d056b3587d13 5-7,9,21,26
+mobile/src/dots/DotsAssistantCard.test.tsx
+  s_5cb3e17148c9c5::t_907bda72780219 94-95,97-98,112
+  s_5cb3e17148c9c5::t_8291cf45e98080 116,134,152,161
+  s_5cb3e17148c9c5::t_ff4660ec6c33c6 223
+mobile/src/dots/DotsInstanceProvider.tsx
+  s_5cb3e17148c9c5::t_baebfb3f8d948a 1,7,11-12
+  s_5cb3e17148c9c5::t_34ddedeadaaecf 14,17
+mobile/src/dots/MobileDotsPersonalSource.tsx
+  s_5cb3e17148c9c5::t_818ef7edf6063b 32,39,41,58,65-72,83-93
+mobile/src/dots/mobile-assistant-entry-routes.ts
+  s_5cb3e17148c9c5::t_5b819355b6fc1f 5,12-13
+mobile/src/dots/DotsInstanceProvider.test.tsx
+  s_5cb3e17148c9c5::t_61ddd216b58d66 3-4,6,14,29,31,34-36
+src/renderer/src/components/dots/DotsPersonalSource.tsx
+  s_5cb3e17148c9c5::t_2d7f273b6c355f 30,37,39,56,64,68-75,85-98
+mobile/src/host-screen/host-screen-header.tsx
+  s_5cb3e17148c9c5::t_8c88e1fc757713 109-110
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_5cb3e17148c9c5::t_bdbe945f3c9b08 60-63
+src/shared/dots-conversation.ts
+  s_5cb3e17148c9c5::t_2e341f08a82b00 267-271
+  s_5cb3e17148c9c5::t_7085088ba3810b 226-230
+src/renderer/src/web/cloud-dots-conversation-client.ts
+  s_5cb3e17148c9c5::t_a38058824dfd55 43-47
+src/shared/dots-desktop-conversation-client.ts
+  s_5cb3e17148c9c5::t_bd9e8633a3d634 33,35-40
+src/packages/dots-runtime/test/jdme-source.test.mjs
+  s_5cb3e17148c9c5::t_c4d711aafc23f2 464
+mobile/src/dots/use-open-mobile-dots.ts
+  s_5cb3e17148c9c5::t_0d5b588fee2553 1-2,4-6,8-11
+src/packages/dots-runtime/UPSTREAM.json
+  s_5cb3e17148c9c5::t_abd7d7f5f7e61b 5,183
+src/packages/dots-runtime/upstream
+  s_5cb3e17148c9c5::t_f35fe60a6c2e0e 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "643ed1d4d97b66cfd29bb2f3913f4d5b377f388b",
+  "prompts": {},
+  "sessions": {
+    "s_5cb3e17148c9c5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "82af4337-9457-427a-8db0-33c30cfec22d",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

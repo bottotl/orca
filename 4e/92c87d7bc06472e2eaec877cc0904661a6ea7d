@@ -1,0 +1,21 @@
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_7f51e1eadbf6a6::t_1efb6ee203b557 3,6,158-174
+src/renderer/src/components/group-chat/GroupMessageActions.tsx
+  s_7f51e1eadbf6a6::t_b0f91f29c0f3d4 1-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4e92c87d7bc06472e2eaec877cc0904661a6ea7d",
+  "prompts": {},
+  "sessions": {
+    "s_7f51e1eadbf6a6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1af05-fcb1-70e1-89fa-054ac4489575",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+src/main/agent-hooks/first-work-branch-naming.ts
+  h_851b282587dcc2 9,12-20,28,38,42,49-63,65
+src/main/agent-hooks/first-work/first-work-branch-rename.test.ts
+  h_851b282587dcc2 39
+src/main/agent-hooks/first-work/first-work-branch-rename.ts
+  h_851b282587dcc2 35-36,223,234-237,239
+src/main/agent-hooks/server/testing/persistence/last-status.test-fixtures.ts
+  h_851b282587dcc2 10
+src/main/agent-hooks/server/testing/providers/codex/server-codex-subagent-transcript.test.ts
+  h_851b282587dcc2 92
+src/main/sqlite/row-cache/keyed-json-row-cache.ts
+  h_851b282587dcc2 137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0a4148afc790b069b15957aaf67237ac132af36b",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

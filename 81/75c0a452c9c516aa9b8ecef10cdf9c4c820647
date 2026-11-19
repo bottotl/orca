@@ -1,0 +1,36 @@
+src/shared/persisted-state-types.ts
+  s_ee04f76e4548e6::t_012a5c17f5ff10 1,21
+src/cli/workspaces/from-issue.ts
+  s_ee04f76e4548e6::t_012a5c17f5ff10 15
+src/shared/source-control/hosted-review/hosted-review-contracts.ts
+  s_ee04f76e4548e6::t_012a5c17f5ff10 1
+src/main/o2/o2-skill-publish.ts
+  s_ee04f76e4548e6::t_012a5c17f5ff10 6
+src/main/workspace-hooks/setup-hook-env-vars.ts
+  s_ee04f76e4548e6::t_012a5c17f5ff10 13
+  s_ee04f76e4548e6::t_4cab995958f698 14-16
+src/main/skills/bundled-skill-install/dots-main-skill-placement.ts
+  s_ee04f76e4548e6::t_012a5c17f5ff10 2
+src/shared/skills/bundled/bundled-skill-plan.ts
+  s_ee04f76e4548e6::t_012a5c17f5ff10 91
+src/cli/workspaces/from-issue-dots.ts
+  s_ee04f76e4548e6::t_012a5c17f5ff10 22
+src/shared/native-chat/input/native-chat-session-options.ts
+  s_ee04f76e4548e6::t_012a5c17f5ff10 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8175c0a452c9c516aa9b8ecef10cdf9c4c820647",
+  "prompts": {},
+  "sessions": {
+    "s_ee04f76e4548e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3ba-c7bc-73b0-9e73-014152cc410d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

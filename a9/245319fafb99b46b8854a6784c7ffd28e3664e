@@ -1,0 +1,36 @@
+src/main/runtime/legacy-cloud-dots.ts
+  s_5cb3e17148c9c5::t_2aa3a80add7487 2-4,6-7,9,11,14,19-20,25,28,30,32
+src/main/runtime/cloud-dots-defaults.ts
+  s_5cb3e17148c9c5::t_3225a1d4b504b1 24-26,28
+  s_24d5f2d1da318a::t_b7b322d88ca2b6 27,32,46-47,58
+src/main/runtime/legacy-cloud-dots.test.ts
+  s_5cb3e17148c9c5::t_96de6c0eb28c3e 1,9-11,31,33,50,52
+src/main/runtime/cloud-dots-defaults.test.ts
+  s_5cb3e17148c9c5::t_dbc11ab857b5c5 7,25,37,43-44
+  s_5cb3e17148c9c5::t_65a63ebabed36f 1-2,4-5,8-10,14-21,26-27,29-31,33,36,40-42,45
+  s_5cb3e17148c9c5::t_50cfe0e9854e6d 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a9245319fafb99b46b8854a6784c7ffd28e3664e",
+  "prompts": {},
+  "sessions": {
+    "s_24d5f2d1da318a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9e075123-4f52-4d55-8424-1db63be49bdd",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_5cb3e17148c9c5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "82af4337-9457-427a-8db0-33c30cfec22d",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

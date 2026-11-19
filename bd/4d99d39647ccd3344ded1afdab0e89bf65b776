@@ -1,0 +1,42 @@
+src/main/linear/client.test.ts
+  h_851b282587dcc2 2
+src/main/linear/client.ts
+  h_851b282587dcc2 4
+src/main/linear/linear-description-images.test.ts
+  h_851b282587dcc2 2
+src/main/linear/linear-integration-disabled.test.ts
+  h_851b282587dcc2 14
+src/main/linear/linear-issue-detail-deadline.test.ts
+  h_851b282587dcc2 2
+src/main/linear/linear-sdk.ts
+  h_851b282587dcc2 6
+src/main/linear/linear-token-store.ts
+  h_851b282587dcc2 5
+src/main/runtime/integrations/linear/linear-save-markdown.test.ts
+  h_851b282587dcc2 1
+src/renderer/src/components/new-workspace/use-linear-source-connection.ts
+  h_851b282587dcc2 7
+src/renderer/src/components/new-workspace/use-smart-workspace-field-availability.ts
+  h_851b282587dcc2 3
+src/renderer/src/components/new-workspace/use-smart-workspace-secondary-searches.ts
+  h_851b282587dcc2 7
+src/renderer/src/components/new-workspace/use-work-item-source-search.ts
+  h_851b282587dcc2 1
+src/renderer/src/hooks/settings-navigation-capability-sections.ts
+  h_851b282587dcc2 1
+src/renderer/src/hooks/useIssueMetadata.test.tsx
+  h_851b282587dcc2 1-5,189,196
+src/renderer/src/runtime/linear/runtime-linear-client.ts
+  h_851b282587dcc2 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bd4d99d39647ccd3344ded1afdab0e89bf65b776",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+src/renderer/src/components/automations/automation-orca-save-inputs.ts
+  s_fd69ae9dd83994::t_93c507c47bf938 24
+  s_fd69ae9dd83994::t_b5686c48e9e762 1,103-105
+src/renderer/src/components/right-sidebar/assistant-remote-workspace.ts
+  s_fd69ae9dd83994::t_8c57a436460f6d 21
+src/renderer/src/components/NewWorkspaceComposerModal.retention.test.tsx
+  s_fd69ae9dd83994::t_6ee9cffbc4c1ae 245
+src/renderer/src/components/right-sidebar/plugin-panel-native-actions.ts
+  s_fd69ae9dd83994::t_d7433cc5b4e951 172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a82ea1f28ca0c52dde48ae3c7f76aaccfac46fc1",
+  "prompts": {},
+  "sessions": {
+    "s_fd69ae9dd83994": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cabf-feb9-7c21-b195-10795aff26ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+src/main/runtime/multica/issue-analytics-boundaries.test.ts
+  s_38d887bcd9134a::t_1aafe3fa492e9b 46,132,143-148
+  s_38d887bcd9134a::t_5013a9a6a55dc8 1-45,47-131,133-142,149-172
+src/main/runtime/multica/issue-analytics.ts
+  s_347bbb242b92f2::t_c5912bced50e11 1-222
+src/main/runtime/rpc/methods/issue-analytics-population.ts
+  s_b73c58ac09486c::t_047ba9b8d76b20 1-114
+src/main/runtime/rpc/methods/issue-analytics.test.ts
+  s_b73c58ac09486c::t_5bede0abb7b053 1-236
+src/renderer/src/components/stats/IssueAnalyticsPane.test.tsx
+  s_38d887bcd9134a::t_a98f625e3fb543 1-103
+src/renderer/src/components/stats/IssueAnalyticsPane.tsx
+  s_23ec8aea16a824::t_e9fc6a6520b5fb 1-173
+src/renderer/src/components/stats/IssueAnalyticsResults.tsx
+  s_23ec8aea16a824::t_aab76b8cbdc378 1-208
+src/renderer/src/components/stats/IssueAnalyticsSelect.tsx
+  s_a0c9d0780dd277::t_ad9d7b4181ef3e 1-31
+src/renderer/src/components/stats/StatsPane.test.tsx
+  s_a0c9d0780dd277::t_02105290fbd716 1-43
+src/renderer/src/components/stats/StatsPane.tsx
+  s_a0c9d0780dd277::t_aa77adea1ba17e 11,110,164-181,186-200,202-203,205-225,232-234
+src/renderer/src/components/stats/issue-analytics-presentation.ts
+  s_38d887bcd9134a::t_2474f4ca0123c1 1-64
+src/renderer/src/components/stats/use-issue-analytics.test.tsx
+  s_a0c9d0780dd277::t_caf1ac8a2a4d49 1-138
+src/renderer/src/components/stats/use-issue-analytics.ts
+  s_a0c9d0780dd277::t_5b97b528c7bf7a 1-101
+src/shared/multica/issue-analytics-query.test.ts
+  s_347bbb242b92f2::t_92cf000b00e139 1-87
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_347bbb242b92f2::t_eff008d4f8e341 97,1322
+tests/e2e/helpers/issue-analytics-journal.ts
+  s_38d887bcd9134a::t_c52a863ec0f9c8 1-36
+tests/e2e/issue-analytics.spec.ts
+  s_23ec8aea16a824::t_2d7b1e0ac60562 1-127
+src/main/ipc/desktop-renderer-runtime-capabilities.ts
+  s_23ec8aea16a824::t_fe4353490c9193 1,161
+src/main/runtime/multica/issue-analytics.test.ts
+  s_23ec8aea16a824::t_092f496627f643 1-182
+src/main/runtime/rpc/methods/index.ts
+  s_23ec8aea16a824::t_eca6fcb6923190 1,195
+src/main/runtime/rpc/methods/issue-analytics.ts
+  s_23ec8aea16a824::t_21d0288a6a929e 1-111
+src/main/runtime/rpc/methods/registered-rpc-method.ts
+  s_23ec8aea16a824::t_133d4759bac640 1,205
+src/renderer/src/components/stats/stats-search.ts
+  s_23ec8aea16a824::t_4efeacfd4d7b05 12-13
+src/shared/electron-remote-runtime-client-capabilities.ts
+  s_23ec8aea16a824::t_cb0b1d3a279c8c 1,156
+src/shared/multica/issue-analytics-query.ts
+  s_23ec8aea16a824::t_b0ca02a44ac6c2 1-130
+src/shared/multica/issue-analytics.ts
+  s_23ec8aea16a824::t_88fd16639bca2c 1-62
+src/shared/multica/issue-runtime-capabilities.ts
+  s_23ec8aea16a824::t_3d75292683f7b7 1,100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ae5f1ba7fcfe408550710432ecf060bfd1f57fb4",
+  "prompts": {},
+  "sessions": {
+    "s_23ec8aea16a824": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "27d174b2-4f49-4fba-9062-3a9f7b8ef6dd",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_347bbb242b92f2": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "3e283f96-9e79-4c69-a1e2-19beca2d21f2",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_38d887bcd9134a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1778a-a10f-7e21-a364-dc69951eb75e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a0c9d0780dd277": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "59ce7954-5923-4cab-a9ec-285f27b8e481",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b73c58ac09486c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1789c-f514-7841-8163-934c8ca14736",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

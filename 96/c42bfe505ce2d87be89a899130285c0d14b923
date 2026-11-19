@@ -1,0 +1,26 @@
+src/renderer/src/components/multica/roles/role-nav.test.tsx
+  s_0dc994577c68c4::t_40b0668ca88d48 9-11,20,31-32,34,37,39,42,45,74-83
+  s_0dc994577c68c4::t_7a25b1992c8d50 84
+src/renderer/src/components/multica/roles/role-nav.tsx
+  s_0dc994577c68c4::t_ff21eef9f09fbf 2,7,19,56-71
+src/renderer/src/components/multica/roles/open-roles-view.test.ts
+  s_0dc994577c68c4::t_cdc2ad19ecdb5f 1-28
+src/renderer/src/components/multica/roles/open-roles-view.ts
+  s_0dc994577c68c4::t_83d0b2db572704 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "96c42bfe505ce2d87be89a899130285c0d14b923",
+  "prompts": {},
+  "sessions": {
+    "s_0dc994577c68c4": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d67fc1dc-0e69-4df7-8140-954cd64468cb",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

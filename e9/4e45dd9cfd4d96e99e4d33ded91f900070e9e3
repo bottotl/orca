@@ -1,0 +1,38 @@
+src/renderer/src/components/group-chat/use-group-execution.test.ts
+  s_9f87ee339ae146::t_84e97455bf959b 1
+  s_9f87ee339ae146::t_0c6e306c38edd3 2-69
+src/renderer/src/lib/agent-session/structured-agent-session-tab-activation.ts
+  s_9f87ee339ae146::t_0c6e306c38edd3 94-95
+  s_9f87ee339ae146::t_e414f39aa8f434 35,53-55,83
+src/renderer/src/components/multica/issue-native-session-reveal.test.ts
+  s_9f87ee339ae146::t_84e97455bf959b 102
+  s_9f87ee339ae146::t_b6dd38fac46fc1 111-144
+  s_9f87ee339ae146::t_0c6e306c38edd3 1-101,103-110
+src/renderer/src/components/group-chat/use-group-execution.ts
+  s_9f87ee339ae146::t_58ca581d935a04 99-104,106-111,154,156
+src/renderer/src/components/multica/issue-native-session-reveal.ts
+  s_9f87ee339ae146::t_b6b5c8c7b75007 21,50,105-106,122-123,156-157
+  s_9f87ee339ae146::t_3baa8ffc5c1777 22,126-132
+src/renderer/src/components/multica/issue-associated-session-reveal.test.ts
+  s_9f87ee339ae146::t_fcdc04528aab0a 135
+src/renderer/src/components/multica/issue-run-reveal.test.ts
+  s_9f87ee339ae146::t_d682eb95168fa9 170
+src/renderer/src/components/multica/issue-sedimentation-session-reveal.test.ts
+  s_9f87ee339ae146::t_0b16d5b8cc266f 238
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e94e45dd9cfd4d96e99e4d33ded91f900070e9e3",
+  "prompts": {},
+  "sessions": {
+    "s_9f87ee339ae146": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1af05-9f1b-7dc3-bc07-d051b9d0f0a4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

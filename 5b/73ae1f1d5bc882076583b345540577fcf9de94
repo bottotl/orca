@@ -1,0 +1,46 @@
+src/renderer/src/components/multica/roles/role-lending-cloud-host-sync.ts
+  s_2e0c2fdf6a31fd::t_d22b67dc05f421 1-48
+src/main/runtime/multica/issue-cloud-browser-role-lending.test.ts
+  s_2e0c2fdf6a31fd::t_2d18f5d6fb3b41 59
+  s_2e0c2fdf6a31fd::t_1b522ff52d623e 1-58,60-105
+src/renderer/src/components/multica/roles/role-host-manager.tsx
+  s_2e0c2fdf6a31fd::t_1ab76968a9c4e4 83-87
+  s_2e0c2fdf6a31fd::t_845db40a4f2dd7 140-141,144-145
+  s_2e0c2fdf6a31fd::t_74ae7e22bb14a5 190
+  s_2beb75e398de40::t_47345a12d245f3 194,198,200-201
+src/renderer/src/components/group-chat/GroupRoleField.tsx
+  s_2e0c2fdf6a31fd::t_3b1b124ed297a3 119-120,135
+src/main/runtime/multica/issue-cloud-browser-command.ts
+  s_2e0c2fdf6a31fd::t_8e50332cb00b7f 40-41
+  s_2e0c2fdf6a31fd::t_59006a6e339a10 22
+src/renderer/src/components/multica/roles/role-collaboration-panel.tsx
+  s_2e0c2fdf6a31fd::t_7ad93831e827da 243,256,264,270,275
+  s_2e0c2fdf6a31fd::t_86dbac6fc02e9e 81-82
+  s_2e0c2fdf6a31fd::t_c51ed3f448d134 40-42
+  s_2e0c2fdf6a31fd::t_d73248f3bb201e 18-22
+  s_2e0c2fdf6a31fd::t_bb09a30da5ed97 213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5b73ae1f1d5bc882076583b345540577fcf9de94",
+  "prompts": {},
+  "sessions": {
+    "s_2beb75e398de40": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8bf8dc0d-5626-4115-a1f4-33a2583eceb0",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_2e0c2fdf6a31fd": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "b55231ac-5d5a-40f4-bec9-cddec599628d",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+src/main/orcad/orcad-cleanup-diagnostics.test.ts
+  h_851b282587dcc2 1-153
+src/main/orcad/orcad-entry.ts
+  h_851b282587dcc2 13,34,48-51,86,94-96,299
+src/main/orcad/orcad-lifecycle.ts
+  h_851b282587dcc2 6-11,121-123,126,141,157-159,199,204-205,208
+src/main/orcad/orcad-runtime-lifetime.ts
+  h_851b282587dcc2 3-32,35,38-41,43,47,53-69,71-72,75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ba405760956f837a8fdde795e322faea03a8789f",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

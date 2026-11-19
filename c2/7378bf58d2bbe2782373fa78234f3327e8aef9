@@ -1,0 +1,31 @@
+mobile/src/source-control/review/use-mobile-diff-review-snapshot.ts
+  s_5cc4f9aee4bf45::t_4033cb7abaff3f 106
+mobile/src/dots/MobileIndependentDotsConversation.tsx
+  s_5cc4f9aee4bf45::t_4033cb7abaff3f 287
+mobile/src/i18n/en-runtime-required.json
+  s_5cc4f9aee4bf45::t_cd58b0af6abd44 187,306-307,310
+mobile/src/i18n/locales/en.json
+  s_5cc4f9aee4bf45::t_cd58b0af6abd44 543-545,6119,6125-6126,6255,6264-6267
+mobile/src/i18n/locales/zh.json
+  s_5cc4f9aee4bf45::t_cd58b0af6abd44 4169,4175-4176,4305
+mobile/src/i18n/locales/zh-Hant.json
+  s_5cc4f9aee4bf45::t_cd58b0af6abd44 4167,4173-4174
+mobile/src/home/tabs/MobileHomeAutomationsTab.tsx
+  s_5cc4f9aee4bf45::t_4033cb7abaff3f 113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c27378bf58d2bbe2782373fa78234f3327e8aef9",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

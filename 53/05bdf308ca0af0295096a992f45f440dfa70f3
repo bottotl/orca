@@ -1,0 +1,65 @@
+docs/readme/baymax-updates.md
+  s_4937023feae624::t_45e18b5ce4c700 28
+src/main/jdme-sandbox-slots/jdme-sandbox-api-error.ts
+  s_4937023feae624::t_ed675cb0313f0c 1
+src/main/jdme-sandbox-slots/jdme-sandbox-base-image-client.ts
+  s_4937023feae624::t_92cf62cad146b7 1
+src/main/jdme-sandbox-slots/jdme-sandbox-relay-endpoint.ts
+  s_4937023feae624::t_360818fdaef403 1
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-access-client.ts
+  s_4937023feae624::t_d9d1f01e16189b 1
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-build-log.ts
+  s_4937023feae624::t_459527f41c989b 1
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client-contract.ts
+  s_4937023feae624::t_33c6c026596360 1
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.ts
+  s_4937023feae624::t_de689fe7c361e5 1
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-os-version-request.ts
+  s_4937023feae624::t_e045d1a7cd57ea 1
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-transport.ts
+  s_4937023feae624::t_314c36e159f714 1
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-error-message.ts
+  s_4937023feae624::t_609231b92ab4f1 53
+src/renderer/src/web/cloud-workbench-client.ts
+  s_4937023feae624::t_45d6cedefea976 38,112-127,159-165
+src/renderer/src/web/cloud-workbench-issue-api.ts
+  s_4937023feae624::t_1c0157be132711 1,47
+src/renderer/src/web/cloud-workbench-sandbox-api.test.ts
+  s_4937023feae624::t_facd721fcd142c 1-27
+src/renderer/src/web/cloud-workbench-sandbox-api.ts
+  s_4937023feae624::t_e5588b69aa7594 1-88
+src/shared/jdme-sandbox-client/jdme-sandbox-api-error.ts
+  s_4937023feae624::t_dae57d0946a8cf 1-12
+src/shared/jdme-sandbox-client/jdme-sandbox-base-image-client.ts
+  s_4937023feae624::t_a188c5e1cec178 1-224
+src/shared/jdme-sandbox-client/jdme-sandbox-relay-endpoint.ts
+  s_4937023feae624::t_ce97b0bbf92f1a 1-74
+src/shared/jdme-sandbox-client/jdme-sandbox-slot-access-client.ts
+  s_4937023feae624::t_211867a604d967 1-102
+src/shared/jdme-sandbox-client/jdme-sandbox-slot-build-log.ts
+  s_4937023feae624::t_c9a0731fa9b82a 1-49
+src/shared/jdme-sandbox-client/jdme-sandbox-slot-client-contract.ts
+  s_4937023feae624::t_89d50c88774b22 1-101
+src/shared/jdme-sandbox-client/jdme-sandbox-slot-client.ts
+  s_4937023feae624::t_e5708249241789 1-292
+src/shared/jdme-sandbox-client/jdme-sandbox-slot-os-version-request.ts
+  s_4937023feae624::t_59a4ecbfd98b3e 1-47
+src/shared/jdme-sandbox-client/jdme-sandbox-slot-transport.ts
+  s_4937023feae624::t_464ce6cf57b905 1-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5305bdf308ca0af0295096a992f45f440dfa70f3",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

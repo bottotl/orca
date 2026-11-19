@@ -1,0 +1,90 @@
+src/cli/runtime/issue-reply-proof.test.ts
+  h_851b282587dcc2 4
+src/main/acp/joycode-app-server-launch.test.ts
+  h_851b282587dcc2 5
+src/main/ipc/runtime-environments/runtime-environments-repair.test.ts
+  h_851b282587dcc2 1
+src/main/ipc/runtime-environments/runtime-environments-subscription-lifecycle.test.ts
+  h_851b282587dcc2 1
+src/main/ipc/ssh/ssh-credential-prompts.test.ts
+  h_851b282587dcc2 7
+src/main/managed-server/docker/docker-orcad-deploy.ts
+  h_851b282587dcc2 3
+src/main/native-chat/agent-session-journal/journal-admission-evidence.test.ts
+  h_851b282587dcc2 10
+src/main/native-chat/agent-session-wire/structured-agent-session-journal-activity.test.ts
+  h_851b282587dcc2 5
+src/main/native-chat/agent-session-wire/structured-agent-session-provider-exit-continuation.test.ts
+  h_851b282587dcc2 5
+src/main/native-chat/agent-session-wire/structured-agent-session-reserve-admission.test.ts
+  h_851b282587dcc2 3-7
+src/main/native-chat/agent-session-wire/structured-agent-session-selected-start-stop.test.ts
+  h_851b282587dcc2 6
+src/main/runtime/cloud-workspace-managed.integration.test.ts
+  h_851b282587dcc2 1
+src/main/runtime/multica/issue-remote-delivery-queue.test.ts
+  h_851b282587dcc2 5
+src/main/runtime/multica/issue-remote-delivery.test.ts
+  h_851b282587dcc2 11
+src/main/runtime/multica/issue-remote-result.test.ts
+  h_851b282587dcc2 4
+src/main/runtime/multica/role-plugin-session-source.test.ts
+  h_851b282587dcc2 14
+src/main/runtime/rpc/methods/agent-launch-admission.test.ts
+  h_851b282587dcc2 10-14
+src/main/runtime/rpc/methods/assistant-output-preview.test-fixture.ts
+  h_851b282587dcc2 41
+src/main/runtime/rpc/methods/assistant-resources.test.ts
+  h_851b282587dcc2 14
+src/main/runtime/rpc/methods/issue-list-subscription.test.ts
+  h_851b282587dcc2 9
+src/main/runtime/rpc/methods/issue-sedimentation-source-proof.test.ts
+  h_851b282587dcc2 9
+src/main/runtime/rpc/methods/issue-subscription.test.ts
+  h_851b282587dcc2 10
+src/main/runtime/rpc/methods/mission.test.ts
+  h_851b282587dcc2 26
+src/main/runtime/rpc/orchestration-session-transition-admission.test.ts
+  h_851b282587dcc2 17
+src/main/runtime/runtime-rpc-issue-draft-session.test.ts
+  h_851b282587dcc2 9
+src/main/runtime/runtime-rpc-mobile-issues.test.ts
+  h_851b282587dcc2 6
+src/main/runtime/runtime-rpc-mobile-role-lark.test.ts
+  h_851b282587dcc2 15
+src/main/runtime/session-share-delivery.test.ts
+  h_851b282587dcc2 6
+src/main/runtime/structured-worker-terminal-refusal.test.ts
+  h_851b282587dcc2 14-15
+src/main/shared-context/proxy-rpc.test.ts
+  h_851b282587dcc2 18
+src/packages/dots-runtime/test/paired-execution.test.ts
+  h_851b282587dcc2 15
+src/renderer/src/components/native-chat/NativeChatQueuedMessageCard.frozen-context.test.tsx
+  h_851b282587dcc2 14
+src/renderer/src/components/native-chat/cloud-session-display-order.test.ts
+  h_851b282587dcc2 12
+src/renderer/src/components/settings/repository-host-setup-options.test.ts
+  h_851b282587dcc2 7
+src/renderer/src/runtime/runtime-rpc-subscribe.test.ts
+  h_851b282587dcc2 4
+src/renderer/src/runtime/sync-runtime-graph-plugin-panel-tabs.test.ts
+  h_851b282587dcc2 3
+src/renderer/src/store/slices/editor/git/hydrated-editor-session-state.test.ts
+  h_851b282587dcc2 4
+src/shared/multica/issue-run-usage-contract.test.ts
+  h_851b282587dcc2 6
+src/shared/multica/issue-sedimentation-build-capabilities.test.ts
+  h_851b282587dcc2 26-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "790f1ae965359b4a68169b0f4cb4b04091682982",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

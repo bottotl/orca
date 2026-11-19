@@ -1,0 +1,22 @@
+evidence/REPORT.md
+  s_0419b595aae242::t_bca9408a46c05a 49-54
+evidence/HOSTS.md
+  s_0419b595aae242::t_c2e7cfb2f4b57b 35,39
+  s_0419b595aae242::t_9e4af842a2a5fc 26-34,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "366ba0e8a1e72ead9fae5eb15ec86dcb6b33b465",
+  "prompts": {},
+  "sessions": {
+    "s_0419b595aae242": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "a56e1090-d8db-480a-a27c-a39034c2cce5",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

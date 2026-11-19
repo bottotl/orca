@@ -1,0 +1,27 @@
+skill-guides/baymax-cli/references/product-issues.md
+  s_af69a8fcb5bc8e::t_5f2a13d8c6a55c 17
+src/cli/bundled-skill-guides.ts
+  s_af69a8fcb5bc8e::t_c13ffe5d8a0ac1 1887
+src/cli/handlers/tasks-issue-foundation.test.ts
+  s_af69a8fcb5bc8e::t_50d1b2e4e86895 203-264
+src/main/runtime/rpc/methods/issue-dots-context.ts
+  s_af69a8fcb5bc8e::t_ee719a55dcb275 1-2,77-85,88-91
+src/main/runtime/rpc/methods/issue-dots-foundation.ts
+  s_af69a8fcb5bc8e::t_b9a69c2e755b84 67-71,74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f79dc2181e2bcad98528c6062ae363832f3eddd1",
+  "prompts": {},
+  "sessions": {
+    "s_af69a8fcb5bc8e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a0a6-fce5-7530-a6a6-08b3ff1574ef",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

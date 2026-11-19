@@ -1,0 +1,19 @@
+README.md
+  s_8d7f8e6e7c9b40::t_59cc74e0b8ece2 178-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "55b8c8d8b799c4132cf8d2be92ad5990ef853e4a",
+  "prompts": {},
+  "sessions": {
+    "s_8d7f8e6e7c9b40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13da0-7cf3-7c02-81b2-c79d04ceed02",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

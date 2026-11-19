@@ -1,0 +1,89 @@
+src/renderer/src/components/multica/roles/roles-view-store.ts
+  s_b351d229b55a49::t_20a2dd97e061b8 5,10,13-14,17,20,22-30
+src/renderer/src/components/group-chat/GroupConversationRoleSlotCard.tsx
+  s_deb99fef590571::t_14a6b79f314923 6,20,54-63
+src/renderer/src/components/multica/roles/role-project-access.tsx
+  s_deb99fef590571::t_14a6b79f314923 189-192,198
+src/cli/specs/role-lending.ts
+  s_b351d229b55a49::t_b4d804dfd88245 4-57
+src/cli/role-lending-handler-group.ts
+  s_b351d229b55a49::t_94f3a6fac10efa 6-11
+src/cli/handlers/role-lending.test.ts
+  s_b351d229b55a49::t_8e537f11141652 42-44
+  s_b351d229b55a49::t_b4aac52975203c 11-41,45-87
+src/renderer/src/components/multica/roles/open-roles-view.ts
+  s_b351d229b55a49::t_2f7d01cd69b60d 2,5-6,8,10
+src/main/runtime/rpc/methods/role-discovery.ts
+  s_deb99fef590571::t_14a6b79f314923 38-42,45
+  s_b351d229b55a49::t_6640005ea3abee 43-44
+src/renderer/src/components/group-chat/group-conversation-role-selection.test.ts
+  s_deb99fef590571::t_14a6b79f314923 15-21,32-38,54-68
+src/shared/group-chat/group-conversation.ts
+  s_deb99fef590571::t_14a6b79f314923 137
+src/cli/handlers/role-lending.ts
+  s_b351d229b55a49::t_8e537f11141652 65-66,254-257
+  s_9fd34965468141::t_6933b9c493c5b1 1,6-7,10-64,67-86,95-100,102-109
+  s_b351d229b55a49::t_dd355ebe98f93e 251-253,258-278
+  s_b351d229b55a49::t_a2766bcdeb7789 87-94,101
+src/renderer/src/components/group-chat/group-conversation-role-selection.ts
+  s_deb99fef590571::t_14a6b79f314923 8-21,42-45
+src/renderer/src/components/team/TeamPage.tsx
+  s_b351d229b55a49::t_7111a09c1d1eee 143-150
+  s_b351d229b55a49::t_058851f639a5a2 16-17
+src/renderer/src/components/multica/roles/role-manager.tsx
+  s_b351d229b55a49::t_8e537f11141652 121-123
+  s_b351d229b55a49::t_0580349645052b 33
+src/renderer/src/components/group-chat/GroupConversationCreateForm.tsx
+  s_deb99fef590571::t_14a6b79f314923 5-12,37-38,48,118-119
+src/renderer/src/components/group-chat/GroupRoleField.tsx
+  s_b351d229b55a49::t_4fff6ba78c2f6c 64-65
+  s_deb99fef590571::t_14a6b79f314923 31,172-177
+  s_b351d229b55a49::t_ef3d0c2a15ee1b 127
+  s_b351d229b55a49::t_33a6fa3dfaf735 86-88
+  s_b351d229b55a49::t_64afcdc647c265 255-303
+  s_b351d229b55a49::t_894811e37ccca6 24
+  s_b351d229b55a49::t_8e537f11141652 139,145
+  s_b351d229b55a49::t_8cfe330365a9d5 135-138,140-144,146-149,164
+  s_b351d229b55a49::t_f8054ee5896e16 33,35
+  s_b351d229b55a49::t_33d5b8c5c1f6ad 304-311
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_deb99fef590571::t_14a6b79f314923 4,10-15,53,74,76,112-117,123-124
+src/shared/multica/role-lending.ts
+  s_deb99fef590571::t_14a6b79f314923 87-88,95-96
+  s_b351d229b55a49::t_a49301ca77fd0c 78-79,89-90,97-98
+src/renderer/src/components/multica/roles/role-collaboration-panel.tsx
+  s_b351d229b55a49::t_8923a7f69b6ba6 145,147-149
+  s_b351d229b55a49::t_574a66c1a7433c 182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "14f6a60330d13765526209b9f1c46fdc79bb9c94",
+  "prompts": {},
+  "sessions": {
+    "s_9fd34965468141": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "cd7a7bb5-f3db-482a-9920-1efbd9006d00",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_b351d229b55a49": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8a52b261-3548-46ce-b004-e6423bb9ee77",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_deb99fef590571": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2f6a2289-0755-4661-9df1-f24a74de2d31",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

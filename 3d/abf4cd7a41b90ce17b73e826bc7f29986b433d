@@ -1,0 +1,25 @@
+src/main/runtime/orchestration/db/messages/message-inbox.ts
+  s_0bcb0e458aa445::t_065e7bf8f46a8b 252-257,266
+src/packages/dots-runtime/STOCK_ISSUE.json
+  s_0bcb0e458aa445::t_b08174e0ef5f34 4
+src/packages/dots-runtime/src/xingyun-collection/collect.ts
+  s_0bcb0e458aa445::t_76601b7579b4f1 1-10
+src/packages/dots-runtime/src/xingyun-collection/retention.ts
+  s_0bcb0e458aa445::t_366164b1bce8fb 1-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3dabf4cd7a41b90ce17b73e826bc7f29986b433d",
+  "prompts": {},
+  "sessions": {
+    "s_0bcb0e458aa445": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f14f-0d0b-7fe0-8c79-f72a5e9e2143",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@zbmac-kw4fxwh96j.0.40.255.10.in-addr.arpa>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+src/packages/dots-runtime/src/joycode.ts
+  s_1c3de324693762::t_b86bb10c7fc9dd 37-39,44-49
+src/packages/dots-runtime/src/main.ts
+  s_1c3de324693762::t_c75d8bbf3497af 165-167
+src/packages/dots-runtime/test/workbench-joycode.test.mjs
+  s_1c3de324693762::t_672d0ebdf5555c 1-116
+src/shared/joycode-runtime-gateway.ts
+  s_1c3de324693762::t_c3e185cc273166 4,11,15-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "609cb9884292f9a2d343f3bd2ac27632c165ad2a",
+  "prompts": {},
+  "sessions": {
+    "s_1c3de324693762": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee73-9f8e-7d80-8e3f-9f0b717ef073",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

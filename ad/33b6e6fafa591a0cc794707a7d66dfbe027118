@@ -1,0 +1,123 @@
+src/main/runtime/multica/role-store.test.ts
+  s_bc7ce21b83a41b::t_f67adf380d5036 20,53-83,86,101-102
+src/cli/index.ts
+  s_bc7ce21b83a41b::t_3dd6d4c585358c 204-211,223-229
+src/cli/runtime/app-launch/ensure-local-runtime.test.ts
+  s_bc7ce21b83a41b::t_32b912283f0fd2 1-177
+src/cli/runtime/app-launch/ensure-local-runtime.ts
+  s_bc7ce21b83a41b::t_020a3a2da612cc 1-136
+src/cli/runtime/client.ts
+  s_bc7ce21b83a41b::t_fa2d46bea169c9 85-86,191
+src/cli/runtime/profile/metadata.ts
+  s_bc7ce21b83a41b::t_fc6c8e377706e0 17-19,31-41
+src/main/acp/acp-role-launch.ts
+  s_bc7ce21b83a41b::t_8343237f0f68e7 1,22
+src/main/index.ts
+  s_bc7ce21b83a41b::t_9b08abb0eef3f6 98-100,219
+src/main/runtime/multica/issue-cloud-browser-command.ts
+  s_bc7ce21b83a41b::t_6ac2af15f99045 1,46-47
+src/main/runtime/multica/issue-cloud-request.ts
+  s_bc7ce21b83a41b::t_cd4bbee9475c13 97-105
+src/main/runtime/multica/issue-cloud-role-template-path.test.ts
+  s_bc7ce21b83a41b::t_ba9633c13c05bc 1-15
+src/main/runtime/multica/issue-role-launch.ts
+  s_bc7ce21b83a41b::t_31f418475048f7 1,26
+src/main/runtime/multica/role-store.ts
+  s_bc7ce21b83a41b::t_ba5bf822f2b276 6-13,53-56,93,195-197,201-203
+src/main/runtime/rpc/methods/roles.ts
+  s_bc7ce21b83a41b::t_2f55d16ef12de4 26,135,137-139,202
+src/main/startup/main-process-ipc-bootstrap.ts
+  s_bc7ce21b83a41b::t_52c71485a909b7 92
+src/main/startup/main-process-state.ts
+  s_bc7ce21b83a41b::t_8a97ada1bffcf0 1,52,167-169
+src/main/startup/open-routing/orca-deep-link-url.ts
+  s_bc7ce21b83a41b::t_a64bda9ec4f31a 1,7-11
+src/preload/api/window-ui/ui-bridge-state-and-menu-commands.ts
+  s_bc7ce21b83a41b::t_b37048d816bfd7 61-66
+src/preload/api/window-ui/ui-command-event-api.ts
+  s_bc7ce21b83a41b::t_ae2d0dee2ecf2d 96-97
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_bc7ce21b83a41b::t_be022b7dfa22b6 45-50,55,59-62,87-89,167-168
+src/renderer/src/components/multica/roles/role-digital-employee-card.tsx
+  s_bc7ce21b83a41b::t_91a02c4f5db05f 1,44,59,70,111-115,199-209,215,225
+src/renderer/src/components/multica/roles/role-digital-employee-toolbar.tsx
+  s_bc7ce21b83a41b::t_7d86361db6ddca 29,45,148-150,152-156
+src/renderer/src/components/multica/roles/role-host-detail.tsx
+  s_bc7ce21b83a41b::t_78d34c5485be2f 1-127
+src/renderer/src/components/multica/roles/role-host-manager.tsx
+  s_bc7ce21b83a41b::t_51a86cd61dccee 1-3,11-16,50-51,58,72,89-97,105-112,220-253,288,303,309,311-321,340,348-357,362-369,389-396
+src/renderer/src/components/multica/roles/role-host-role-list-view.tsx
+  s_bc7ce21b83a41b::t_20c6890e71e56e 25-26,49,77,133-134
+src/renderer/src/components/multica/roles/role-host-template-workflow.tsx
+  s_bc7ce21b83a41b::t_b1eb1ba31727b3 1-173
+src/renderer/src/components/multica/roles/role-list-cards.tsx
+  s_bc7ce21b83a41b::t_00bd93147c8607 19,34,70
+src/renderer/src/components/multica/roles/role-list.tsx
+  s_bc7ce21b83a41b::t_f00aff4721b196 27,36,49,57,177-178,233
+src/renderer/src/components/multica/roles/role-manager.test.tsx
+  s_bc7ce21b83a41b::t_ccd1c3baa63cd4 23-30,45,157,172-173,188-254
+src/renderer/src/components/multica/roles/role-manager.tsx
+  s_bc7ce21b83a41b::t_ff57eef81d04fb 59
+src/renderer/src/components/multica/roles/role-template-recruit-recovery.ts
+  s_bc7ce21b83a41b::t_5856fbef18c8f6 1-45
+src/renderer/src/components/multica/roles/role-template-recruit.tsx
+  s_bc7ce21b83a41b::t_ba20aaf5dae896 1-240
+src/renderer/src/components/multica/roles/roles-view-store.ts
+  s_bc7ce21b83a41b::t_fbc81cf9445fe3 10-11,23
+src/renderer/src/components/multica/roles/use-incoming-role-requests.ts
+  s_bc7ce21b83a41b::t_9d41460e3d3d43 1-31
+src/renderer/src/components/sidebar/SidebarNav.tsx
+  s_bc7ce21b83a41b::t_d1cba262a22a7a 31,161-167
+src/renderer/src/components/team/TeamPage.tsx
+  s_bc7ce21b83a41b::t_69cc8b5eb1dfee 186-190
+src/renderer/src/hooks/ipc-events/settings-sidebar-ipc-bridge.ts
+  s_bc7ce21b83a41b::t_d30d8be075cb32 1-3,59-73
+src/renderer/src/runtime/multica-role-client.ts
+  s_bc7ce21b83a41b::t_7436e7f13db260 63-64
+src/renderer/src/runtime/role-template-client.ts
+  s_bc7ce21b83a41b::t_d02740bed823e7 1-25
+src/renderer/src/web/CloudGroupChatShell.tsx
+  s_bc7ce21b83a41b::t_c5ed059c714336 16,86-101
+src/renderer/src/web/CloudIssuesShell.test.tsx
+  s_bc7ce21b83a41b::t_486df770c4c86c 10-14,17-18,149-158
+src/renderer/src/web/CloudIssuesShell.tsx
+  s_bc7ce21b83a41b::t_d9e80c485d6e96 1-8,28-68,91,171-174
+src/renderer/src/web/CloudRoleTemplateMarketplace.test.tsx
+  s_bc7ce21b83a41b::t_917e819db8c820 1-68
+src/renderer/src/web/CloudRoleTemplateMarketplace.tsx
+  s_bc7ce21b83a41b::t_7934b265dc31ec 1-397
+src/renderer/src/web/CloudRoleTemplateOwner.test.tsx
+  s_bc7ce21b83a41b::t_f6a2f31d4c9fdc 1-40
+src/renderer/src/web/CloudRoleTemplateOwner.tsx
+  s_bc7ce21b83a41b::t_3b65db0ad650e6 1-249
+src/renderer/src/web/CloudWorkbench.tsx
+  s_bc7ce21b83a41b::t_c42bd89504dd0f 1,24,39,209-222,356-366
+src/renderer/src/web/CloudWorkbenchDotsPanel.test.tsx
+  s_bc7ce21b83a41b::t_b5da995e82f229 1-53
+src/renderer/src/web/CloudWorkbenchDotsPanel.tsx
+  s_bc7ce21b83a41b::t_4c8fd6b791b3f3 12,19,27-44,50-51,58,67-78
+src/renderer/src/web/cloud-workbench-route.ts
+  s_bc7ce21b83a41b::t_34e316f52a26f7 60-62
+src/shared/multica/issue-cloud-browser.ts
+  s_bc7ce21b83a41b::t_7d0436547e61e1 1,82
+src/shared/multica/role-template-marketplace.ts
+  s_bc7ce21b83a41b::t_c4e76e7d3b822b 1-125
+src/shared/multica/role.ts
+  s_bc7ce21b83a41b::t_28265330d66656 40-46,50-51,77-83,91-92,95,112-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ad33b6e6fafa591a0cc794707a7d66dfbe027118",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

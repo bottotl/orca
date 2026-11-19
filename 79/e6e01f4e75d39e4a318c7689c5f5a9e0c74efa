@@ -1,0 +1,112 @@
+mobile/src/i18n/locales/zh.json
+  s_bc7ce21b83a41b::t_e909f96cc03919 3941,4101
+mobile/src/i18n/locales/ru.json
+  s_bc7ce21b83a41b::t_e909f96cc03919 4139,4299
+mobile/src/i18n/locales/es.json
+  s_bc7ce21b83a41b::t_e909f96cc03919 4041,4201
+mobile/src/i18n/locales/zh-Hant.json
+  s_bc7ce21b83a41b::t_e909f96cc03919 3939,4099
+mobile/src/i18n/locales/fr.json
+  s_bc7ce21b83a41b::t_e909f96cc03919 4040,4201
+mobile/src/i18n/locales/tr.json
+  s_bc7ce21b83a41b::t_e909f96cc03919 3943,4103
+src/main/automations/automation-run-turn-evidence.test.ts
+  s_bc7ce21b83a41b::t_9a46afe7916b3c 2-7,9,15-73,103
+  s_bc7ce21b83a41b::t_02f68a4757667d 1,8,10-14,74-102
+mobile/src/i18n/locales/en.json
+  s_bc7ce21b83a41b::t_e909f96cc03919 4831,4946
+mobile/src/i18n/locales/de.json
+  s_bc7ce21b83a41b::t_e909f96cc03919 3941,4103
+src/main/automations/automation-run-context.test.ts
+  s_bc7ce21b83a41b::t_7d7756d04f4dcf 1-64
+mobile/src/i18n/locales/pt.json
+  s_bc7ce21b83a41b::t_e909f96cc03919 4041,4201
+mobile/src/i18n/locales/ko.json
+  s_bc7ce21b83a41b::t_e909f96cc03919 3939,4099
+src/renderer/src/components/automations/runs/automation-run-error-copy.ts
+  s_bc7ce21b83a41b::t_d0715bc3be7726 87-91
+mobile/src/i18n/locales/ja.json
+  s_bc7ce21b83a41b::t_e909f96cc03919 3938,4099
+mobile/src/automations/AutomationManager.tsx
+  s_bc7ce21b83a41b::t_0dde9c4bd072bc 371
+mobile/src/automations/automation-run-presentation.ts
+  s_bc7ce21b83a41b::t_04450524c9c095 14,143-147
+src/main/automations/dispatch/automation-launch-runner.ts
+  s_bc7ce21b83a41b::t_709829f38b3295 14,114-118
+src/main/automations/launch/automation-run-prompt.ts
+  s_bc7ce21b83a41b::t_0f450e49476839 1-28
+src/main/automations/runtime-automation-service.ts
+  s_bc7ce21b83a41b::t_f0138fa1b5dacb 56-60
+src/main/automations/testing/automation-execution.test-fixture.ts
+  s_bc7ce21b83a41b::t_8c52061799a082 1-49
+src/renderer/src/components/automations/automation-page-parts.tsx
+  s_bc7ce21b83a41b::t_14b2fffb505284 97
+src/renderer/src/components/automations/listing/automation-list-last-run.ts
+  s_bc7ce21b83a41b::t_493e1f03744a6e 19,59
+src/renderer/src/components/automations/runs/AutomationRunDetailsPage.tsx
+  s_bc7ce21b83a41b::t_2464177b021849 226-233
+src/renderer/src/components/automations/runs/AutomationRunStatusDot.tsx
+  s_bc7ce21b83a41b::t_c6c4d042ae3dd2 25
+src/shared/automations/history/automation-run-failure-copy.ts
+  s_bc7ce21b83a41b::t_f7b213195645bd 35-36
+src/main/automations/observation/automation-run-agent-evidence.ts
+  s_149ed4ee5fac57::t_afec1703d1eee1 15,35-36,71-74,78-108,196-204,209-227
+src/main/automations/observation/automation-terminal-output.ts
+  s_59ab1ea03b5e54::t_81aae488d5ec2c 1-14
+src/main/automations/observation/runtime-terminal-run-observer.ts
+  s_bc7ce21b83a41b::t_55819e5756cded 1,14-15,63-64,66-68,80,85-92,193,320-326
+src/renderer/src/i18n/locales/de.json
+  s_bc7ce21b83a41b::t_f9a0ef62585397 17426-17427,22391
+src/renderer/src/i18n/locales/en.json
+  s_bc7ce21b83a41b::t_f27d0ff014946d 19238-19239,29498
+src/renderer/src/i18n/locales/es.json
+  s_bc7ce21b83a41b::t_0db2bc7a26959d 17164-17165,22825
+src/renderer/src/i18n/locales/fr.json
+  s_bc7ce21b83a41b::t_94dcad07a94b7f 17390,22825
+src/renderer/src/i18n/locales/ja.json
+  s_bc7ce21b83a41b::t_78b31d3b63817f 16743-16744,22143
+src/renderer/src/i18n/locales/ko.json
+  s_bc7ce21b83a41b::t_1e0e6232d5935c 16744-16745,22144
+src/renderer/src/i18n/locales/pt.json
+  s_bc7ce21b83a41b::t_c2378457ad5159 14191-14192,22796
+src/renderer/src/i18n/locales/ru.json
+  s_bc7ce21b83a41b::t_e5b191e2c3ef79 17940-17941,23135
+src/renderer/src/i18n/locales/tr.json
+  s_bc7ce21b83a41b::t_994d2313905c12 17410-17411,22372
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_bc7ce21b83a41b::t_f0ec7a3181cc2a 17197-17198,22068
+src/renderer/src/i18n/locales/zh.json
+  s_bc7ce21b83a41b::t_3f8e11f30538cc 16902-16903,22414
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "79e6e01f4e75d39e4a318c7689c5f5a9e0c74efa",
+  "prompts": {},
+  "sessions": {
+    "s_149ed4ee5fac57": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edcf-04f2-7562-ab4f-dcac9bebb460",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_59ab1ea03b5e54": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edce-bf73-7311-bc42-4a7f8cedbb09",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

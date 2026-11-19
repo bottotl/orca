@@ -1,0 +1,19 @@
+config/scripts/mobile-web-app/session/mobile-web-app-native-chat-visual-frame.test.mjs
+  s_bc7ce21b83a41b::t_e0e58fe01792c6 81-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d7e2b6ca7aaed9ba7ce3d4f9d92af2ee27fe4064",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

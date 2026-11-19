@@ -1,0 +1,34 @@
+src/main/codex/structured/launch/codex-structured-launch-resolution.test.ts
+  s_bc7ce21b83a41b::t_14bc8acaffd2b4 75,81
+src/main/runtime/runtime-rpc-mobile-issue-sedimentation.test.ts
+  s_bc7ce21b83a41b::t_cdcc01ef003ec2 1,27-28,43,46,55,80
+src/main/runtime/structured-agent-launch-context.test.ts
+  s_bc7ce21b83a41b::t_14bc8acaffd2b4 48-49,54,91,98,107,167-169,282,301,317,331
+src/main/runtime/rpc/methods/issue-review-attachments.test.ts
+  s_bc7ce21b83a41b::t_cdcc01ef003ec2 1,20-22
+src/main/claude/claude-structured-launch-capabilities.test.ts
+  s_bc7ce21b83a41b::t_14bc8acaffd2b4 119,122-126
+  s_bc7ce21b83a41b::t_aaa08f871ee8f9 132,134
+src/main/runtime/rpc/methods/issue-comment-mutation.test.ts
+  s_bc7ce21b83a41b::t_cdcc01ef003ec2 1,15
+  s_bc7ce21b83a41b::t_10a568dd2acd0e 16
+src/main/runtime/rpc/methods/issue-knowledge-binding.test.ts
+  s_bc7ce21b83a41b::t_cdcc01ef003ec2 1,14
+  s_bc7ce21b83a41b::t_f2546853f3fb9a 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e89a524c838b1b92bc0b25f1e78d4867ea48b275",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

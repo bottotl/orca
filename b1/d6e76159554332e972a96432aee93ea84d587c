@@ -1,0 +1,35 @@
+src/shared/xingyun/external-xingyun-host.ts
+  s_58a8accfb9e0ea::t_e78182db6450c0 174-177
+src/shared/xingyun/joytest-cli-readiness.ts
+  s_58a8accfb9e0ea::t_e78182db6450c0 1,52-55
+src/main/runtime/rpc/methods/o2.ts
+  s_58a8accfb9e0ea::t_e78182db6450c0 20
+src/renderer/src/components/xingyun/XingyunConnectionSetup.tsx
+  s_58a8accfb9e0ea::t_e78182db6450c0 1-2,5-6,10,12,15,19,21-22,25-29,31-34,37-39
+src/renderer/src/components/xingyun/XingyunTaskContent.tsx
+  s_58a8accfb9e0ea::t_e78182db6450c0 259,262-266,268,316
+src/shared/xingyun/xingyun-cli-process.ts
+  s_58a8accfb9e0ea::t_e78182db6450c0 16-18
+src/main/xingyun/xingyun-host-tool.ts
+  s_58a8accfb9e0ea::t_e78182db6450c0 2,10
+src/shared/coding/external-cli.ts
+  s_58a8accfb9e0ea::t_e78182db6450c0 1,45-48
+src/renderer/src/components/settings/XingyunCliSetup.tsx
+  s_58a8accfb9e0ea::t_e78182db6450c0 5-6,52-53,63-65,70-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "b1d6e76159554332e972a96432aee93ea84d587c",
+  "prompts": {},
+  "sessions": {
+    "s_58a8accfb9e0ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f19f-90ae-7913-91f2-322dac0f2d4b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

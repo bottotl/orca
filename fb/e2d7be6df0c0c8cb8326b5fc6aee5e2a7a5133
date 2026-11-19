@@ -1,0 +1,29 @@
+src/renderer/src/i18n/locales/zh.json
+  s_58a8accfb9e0ea::t_83704315f07fb8 23154-23157,24685
+src/renderer/src/components/xingyun/XingyunConnectionSetup.tsx
+  s_58a8accfb9e0ea::t_83704315f07fb8 46
+src/renderer/src/components/settings/JdToolsAgentInstall.tsx
+  s_58a8accfb9e0ea::t_83704315f07fb8 147,164-165,174
+src/renderer/src/components/settings/JdToolCheckResults.tsx
+  s_58a8accfb9e0ea::t_83704315f07fb8 24,29,65
+src/renderer/src/i18n/locales/en.json
+  s_58a8accfb9e0ea::t_83704315f07fb8 30320-30323
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_58a8accfb9e0ea::t_83704315f07fb8 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "fbe2d7be6df0c0c8cb8326b5fc6aee5e2a7a5133",
+  "prompts": {},
+  "sessions": {
+    "s_58a8accfb9e0ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f19f-90ae-7913-91f2-322dac0f2d4b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+src/renderer/src/components/group-chat/GroupConversationJme.tsx
+  s_67019f5776c9c5::t_bb22fb053946a0 39,43-65,73-92
+  s_67019f5776c9c5::t_68aa098939c312 93-94
+src/renderer/src/components/group-chat/group-conversation-jme-lender-proxy.test.ts
+  s_67019f5776c9c5::t_95b391d4f5c7c3 2-3,46-94
+  s_67019f5776c9c5::t_e3074ecdc12e7e 95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2ceecc8c7e40db6ba56d926f5e094204e5c1f678",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

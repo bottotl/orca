@@ -1,0 +1,25 @@
+src/renderer/src/components/native-chat/composer/editor/native-chat-composer-composition.test.tsx
+  s_0a859326e30ed0::t_75e0a50443ae09 95
+src/renderer/src/i18n/en-runtime-required.json
+  s_0a859326e30ed0::t_75e0a50443ae09 2377-2379
+src/renderer/src/components/dots/sidebar/DotsSidebar.tsx
+  s_0a859326e30ed0::t_75e0a50443ae09 67-79
+src/renderer/src/components/dots/avatar/DotsAvatar.tsx
+  s_0a859326e30ed0::t_75e0a50443ae09 11-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "64606cd9027c91d96c3a4705adaf64b7b479b9bf",
+  "prompts": {},
+  "sessions": {
+    "s_0a859326e30ed0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f8a5-ac97-7f03-aa84-d44a070f8ac7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

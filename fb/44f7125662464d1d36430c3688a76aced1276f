@@ -1,0 +1,23 @@
+src/packages/dots-runtime/src/jdme-summary-watch.ts
+  s_67019f5776c9c5::t_b82966410e7294 8,200-212
+  s_67019f5776c9c5::t_ed7470624daa44 132,139,160,172-177,216,270
+src/packages/dots-runtime/test/jdme-summary-watch.test.mjs
+  s_67019f5776c9c5::t_b82966410e7294 9-36,84-89,98-101,173,218,220,270-276,286
+  s_67019f5776c9c5::t_225a0d4a72c80e 46-48,135-137,235-237
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fb44f7125662464d1d36430c3688a76aced1276f",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

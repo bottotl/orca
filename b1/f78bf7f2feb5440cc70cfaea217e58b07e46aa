@@ -1,0 +1,20 @@
+tests/e2e/native-chat-startup-option-pickers.unit.test.ts
+  s_67019f5776c9c5::t_80e5c7373ff260 21
+  s_67019f5776c9c5::t_b6ccff59728a1f 6,22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b1f78bf7f2feb5440cc70cfaea217e58b07e46aa",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

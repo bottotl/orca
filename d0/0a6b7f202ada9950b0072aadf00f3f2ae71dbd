@@ -1,0 +1,55 @@
+src/main/jd-sso/jdme-o2-login.ts
+  s_9697e1b208eae3::t_a7752ed4fd8b55 1,16-17,19-21
+  s_9697e1b208eae3::t_8f0365ddc9de24 18,22
+src/renderer/src/components/magpie/use-magpie-setup.ts
+  s_9697e1b208eae3::t_7926f50f3a44a9 74-79
+  s_9697e1b208eae3::t_8f0365ddc9de24 4-7
+src/renderer/src/i18n/locales/en.json
+  s_9697e1b208eae3::t_13adcde8447898 30268
+src/renderer/src/components/settings/XingyunCliSetup.tsx
+  s_9697e1b208eae3::t_13adcde8447898 60,86-90
+  s_9697e1b208eae3::t_a7752ed4fd8b55 81,93
+  s_9697e1b208eae3::t_7926f50f3a44a9 78,82-85,91-92
+src/main/runtime/rpc/methods/o2.ts
+  s_9697e1b208eae3::t_a7752ed4fd8b55 27-30,32
+src/renderer/src/components/xingyun/XingyunTaskContent.test.tsx
+  s_9697e1b208eae3::t_7926f50f3a44a9 522-523
+  s_9697e1b208eae3::t_32064407bef18e 9,480,537-540,544
+  s_9697e1b208eae3::t_13adcde8447898 74-77,483-489,521,541-542
+src/main/jd-sso/jd-tool-sso-regression.test.ts
+  s_9697e1b208eae3::t_167d3ab0873550 4-35,37-63,71,73-82,87-95,97-118,129-144,148-171,208-210,247-250,252-261,271-285,290-291,311-322,324-325,327-346,350-355,359-385,396-400,402-403,410-412,416-418
+  s_9697e1b208eae3::t_8f0365ddc9de24 1-3,64-70,83-84,86,96,119-128,145-147,172-178,181-193,195-207,211-246,251,262-270,286-289,292-310,323,326,347-349,356-358,386-395,404-409,413-415
+  s_9697e1b208eae3::t_ad705e0264a94e 36,72,85,179-180,194,401
+src/renderer/src/components/status-bar/O2AuthStatusSegment.test.tsx
+  s_9697e1b208eae3::t_9788b6d385667d 47,110-117
+src/renderer/src/components/xingyun/XingyunConnectionSetup.tsx
+  s_9697e1b208eae3::t_7926f50f3a44a9 59
+  s_9697e1b208eae3::t_a7752ed4fd8b55 50,58,60
+  s_9697e1b208eae3::t_d010b50bbe9bc2 1-2,26-27,29-31
+src/renderer/src/components/settings/XingyunO2SignIn.tsx
+  s_9697e1b208eae3::t_8f0365ddc9de24 2-5
+  s_9697e1b208eae3::t_d010b50bbe9bc2 1,33,47-48
+  s_9697e1b208eae3::t_7926f50f3a44a9 6,45-46,49-53,68,99
+src/renderer/src/components/status-bar/use-o2-auth-status.ts
+  s_9697e1b208eae3::t_9788b6d385667d 5-9,91-94,101
+src/renderer/src/runtime/o2-sign-in-completion.ts
+  s_9697e1b208eae3::t_d010b50bbe9bc2 1-17
+src/main/runtime/rpc/methods/o2.test.ts
+  s_9697e1b208eae3::t_a7752ed4fd8b55 47,51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "d00a6b7f202ada9950b0072aadf00f3f2ae71dbd",
+  "prompts": {},
+  "sessions": {
+    "s_9697e1b208eae3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff37-aa74-74c1-9fd4-d4a34e20a4cc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

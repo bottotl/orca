@@ -1,0 +1,41 @@
+src/main/jdme-sandbox-slots/jdme-dots-conversation.test.ts
+  s_3765819b803b8a::t_118d9ce2bb8c6a 375-383,418-419,427-429
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_3765819b803b8a::t_4668087704ee8d 142-150
+src/main/native-chat/agent-session-wire/structured-agent-session-host-deletion.ts
+  s_3765819b803b8a::t_af79e1fb42fa40 5,9-12,14,20-26,31,41-42,45,48-52,54-55,58-95,98-99,104-107,112-119
+src/main/runtime/rpc/methods/role-private-sessions.test.ts
+  s_3765819b803b8a::t_e8eddd62e7fa30 6,110-115,191,219-257
+src/main/runtime/rpc/methods/role-status.ts
+  s_3765819b803b8a::t_c95f56eef714b8 85,88-90,94-99,103-105
+src/packages/dots-runtime/src/desktop-worklines.ts
+  s_3765819b803b8a::t_c6a2feba615992 41-42,56,108-110
+src/renderer/src/components/dots/DotsWorklineDeleteDialog.test.tsx
+  s_3765819b803b8a::t_67c3983e59b0a9 1-47
+src/renderer/src/components/dots/DotsWorklineDeleteDialog.tsx
+  s_3765819b803b8a::t_f1a8f6069551d4 1-78
+src/renderer/src/runtime/multica-role-client.ts
+  s_3765819b803b8a::t_ac76d6d7528706 1,65-74
+src/shared/dots-conversation.ts
+  s_3765819b803b8a::t_bd9058776a7a8d 264
+src/shared/dots-desktop-conversation-client.ts
+  s_3765819b803b8a::t_f02faa04d6b5cf 19,27-28,39,140-145
+src/shared/multica/role-status.ts
+  s_3765819b803b8a::t_0140eb39197e7f 59-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4f7fae619528b21020ecd1a7c0db04015ee89ce3",
+  "prompts": {},
+  "sessions": {
+    "s_3765819b803b8a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a203df-5a0d-7381-ac0e-72418315d932",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

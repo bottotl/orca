@@ -1,0 +1,83 @@
+src/cli/workspaces/knowledge.ts
+  s_a6fc48a2270ec7::t_000aa36ef5b91b 1-2,6,8-9,12-22,24-31,33,35-38,41,53-73
+  s_a6fc48a2270ec7::t_bb0cb9340257de 39-40,42-52
+resources/skills/released-digests.json
+  s_a6fc48a2270ec7::t_aa5673128b5c58 27,73
+src/main/bmkb-bridge/bmkb-bridge-runtime.ts
+  s_a6fc48a2270ec7::t_bb0cb9340257de 20
+src/main/bmkb-bridge/bmkb-query-process.ts
+  s_a6fc48a2270ec7::t_dc5a0c31bf63ce 1-3,5-18,20-26,28-48
+resources/skills/current-manifest.json
+  s_a6fc48a2270ec7::t_aa5673128b5c58 23,27,30-32,103,107,110-112
+tests/e2e/bmkb-knowledge-cli.spec.ts
+  s_a6fc48a2270ec7::t_246c27b19ec300 1-5,7,16,18-29,31-34,39-57,65-80,82-84,88-90,97-109
+  s_a6fc48a2270ec7::t_bb0cb9340257de 58-64,85-87,91-96
+  s_a6fc48a2270ec7::t_106d2b4c50570f 10,14-15,17,30
+src/cli/specs/knowledge.ts
+  s_a6fc48a2270ec7::t_000aa36ef5b91b 6-8,12,14-16,20-22
+docs/jd-tool-entry-support.md
+  s_a6fc48a2270ec7::t_aa5673128b5c58 14,31
+src/shared/bmkb-query.ts
+  s_a6fc48a2270ec7::t_000aa36ef5b91b 2,10-35
+  s_a6fc48a2270ec7::t_bb0cb9340257de 4-8
+src/main/jd-sso/jdme-erp-silent-o2-refresh.ts
+  s_a6fc48a2270ec7::t_dc5a0c31bf63ce 64
+docs/readme/team-knowledge.md
+  s_a6fc48a2270ec7::t_bb0cb9340257de 4-5
+src/main/runtime/rpc/methods/knowledge.ts
+  s_a6fc48a2270ec7::t_dc5a0c31bf63ce 1-3,5,9,11-15
+src/renderer/src/components/settings/jd-setup-navigation.ts
+  s_a6fc48a2270ec7::t_bb0cb9340257de 31-34
+  s_a6fc48a2270ec7::t_6368d248b11e89 6,13,22-30,35-36
+src/renderer/src/components/settings/JdSetupChecklist.tsx
+  s_a6fc48a2270ec7::t_6368d248b11e89 122
+src/main/ipc/jd-sso-handlers.ts
+  s_a6fc48a2270ec7::t_dc5a0c31bf63ce 12,100-104,171
+src/main/orca-profiles/cloud-auth/profile-cloud-service.ts
+  s_a6fc48a2270ec7::t_dc5a0c31bf63ce 83
+  s_a6fc48a2270ec7::t_6bb8bc5823f88d 110,112
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_a6fc48a2270ec7::t_aa5673128b5c58 27,1290
+src/cli/workspaces/knowledge.test.ts
+  s_a6fc48a2270ec7::t_bb0cb9340257de 105-143,145-151,157,167-168,179,197-200,221,223-226,250,276-281,301-308
+  s_a6fc48a2270ec7::t_6dad4daca0686f 27-37,39-41,152-156,158-166,169-178,180-188,190-193,201-207,209-216,218-219,227-240,242-249,251-255,257-274,282-299
+src/cli/knowledge-handler-group.ts
+  s_a6fc48a2270ec7::t_000aa36ef5b91b 5
+src/main/bmkb-bridge/bmkb-bridge-first-start.ts
+  s_a6fc48a2270ec7::t_21a1c5922be495 170-171
+  s_a6fc48a2270ec7::t_27dbee35f7436a 71-72,93,119,152,161-169,172-177
+src/renderer/src/components/settings/jd-setup-navigation.test.ts
+  s_a6fc48a2270ec7::t_bb0cb9340257de 46-53
+src/main/node-runtime/jd-tool-setup.ts
+  s_a6fc48a2270ec7::t_6368d248b11e89 148
+src/main/bmkb-bridge/bmkb-host-preparation.ts
+  s_a6fc48a2270ec7::t_bb0cb9340257de 85-86
+  s_a6fc48a2270ec7::t_6368d248b11e89 92
+  s_a6fc48a2270ec7::t_d6aca847cab1af 26
+  s_a6fc48a2270ec7::t_dc5a0c31bf63ce 1,3-16,18-21,23-25,27-42,44-52,55-61,63-68,70-84,87-91,93-109,111-116,118-122
+src/main/jd-sso/jdme-o2-login.ts
+  s_a6fc48a2270ec7::t_dc5a0c31bf63ce 87-90,94
+src/main/orca-profiles/profile-cloud-login-ticket.ts
+  s_a6fc48a2270ec7::t_dc5a0c31bf63ce 18,27
+src/main/bmkb-bridge/bmkb-bridge.ts
+  s_a6fc48a2270ec7::t_d6aca847cab1af 124
+  s_a6fc48a2270ec7::t_27dbee35f7436a 117-123,125-133,136-139,143-147,149-153,155,161-164,168,177,180-187,189-195,197-198,200
+  s_a6fc48a2270ec7::t_21a1c5922be495 18-21,52,140-142,148,154,165,178,188
+  s_a6fc48a2270ec7::t_bb0cb9340257de 134-135,156-160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "4322485bbb49e1a11c22cd6e5010786ee9894e91",
+  "prompts": {},
+  "sessions": {
+    "s_a6fc48a2270ec7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20141-49cc-7c11-b83b-1168442528b2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

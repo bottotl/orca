@@ -1,0 +1,69 @@
+config/scripts/orcad-distribution/template/compact-packaged-jd-tools.cjs
+  s_4f26cf88309d19::t_2bf533421117f8 1-82
+src/main/orcad/artifact-slots/orcad-artifact-source-verification.ts
+  s_4f26cf88309d19::t_2bf533421117f8 17-22,44-46,81,107,110-114
+src/renderer/src/components/dots/avatar/dabai-launcher-state-label.ts
+  s_4f26cf88309d19::t_2bf533421117f8 2,4-7
+config/scripts/orcad-distribution/template/packaged-orcad-template.cjs
+  s_4f26cf88309d19::t_2bf533421117f8 28-29,143-145
+src/main/automations/runtime-automation-consolidation.test-support.ts
+  s_4f26cf88309d19::t_2bf533421117f8 43
+src/main/orca-profiles/project-transfer/profile-project-transfer.test.ts
+  s_4f26cf88309d19::t_2bf533421117f8 219
+src/packages/dots-runtime/src/desktop-app-catalog.ts
+  s_4f26cf88309d19::t_2bf533421117f8 70-71,94
+src/main/dots-memory/memory-consolidation-runner.test.ts
+  s_4f26cf88309d19::t_2bf533421117f8 115
+src/packages/dots-runtime/src/jdme-robot-profile.ts
+  s_4f26cf88309d19::t_2bf533421117f8 15-18
+src/packages/dots-runtime/src/profile.ts
+  s_4f26cf88309d19::t_2bf533421117f8 10,38,92,282
+src/shared/remote-runtime/orcad-distribution/orcad-artifacts.ts
+  s_4f26cf88309d19::t_2bf533421117f8 173
+src/main/orcad/artifact-slots/orcad-artifact-materializer.test.ts
+  s_4f26cf88309d19::t_2bf533421117f8 1,439-473
+config/scripts/desktop-distribution/runtime-verification/electron-builder-config.test.mjs
+  s_4f26cf88309d19::t_2bf533421117f8 73-105
+src/packages/dots-runtime/src/desktop-worklines.ts
+  s_4f26cf88309d19::t_2bf533421117f8 46,73,75,217-218,256
+config/scripts/orcad-distribution/template/verify-packaged-orcad-template.cjs
+  s_4f26cf88309d19::t_2bf533421117f8 130-140,142-154,168-171,210,212
+src/main/dots-memory/memory-consolidation-runner.test-support.ts
+  s_4f26cf88309d19::t_2bf533421117f8 24,56,84
+config/scripts/desktop-distribution/macos/mac-update-zip-budget.cjs
+  s_4f26cf88309d19::t_2bf533421117f8 1-36
+src/main/orcad/artifact-slots/orcad-artifact-materializer.ts
+  s_4f26cf88309d19::t_2bf533421117f8 2-4,146-160
+config/jenkins/studio/daily_input_candidate.py
+  s_4f26cf88309d19::t_2bf533421117f8 113-119
+src/main/orcad/artifact-slots/orcad-template-artifact-inventory.ts
+  s_4f26cf88309d19::t_2bf533421117f8 60-73
+src/main/orcad/artifact-slots/orcad-template-manifest.ts
+  s_4f26cf88309d19::t_2bf533421117f8 7-8,24-40
+src/packages/dots-runtime/test/profile.test.mjs
+  s_4f26cf88309d19::t_2bf533421117f8 76-81,97-105
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_4f26cf88309d19::t_2bf533421117f8 30-31,107-113,123-124
+config/scripts/orcad-distribution/template/compact-packaged-jd-tools.test.mjs
+  s_4f26cf88309d19::t_2bf533421117f8 1-104
+src/packages/dots-runtime/test/from-issue-bridge.test.ts
+  s_4f26cf88309d19::t_2bf533421117f8 243-312
+config/electron-builder.config.cjs
+  s_4f26cf88309d19::t_2bf533421117f8 1-3,305-306,442-444,955-957
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "ef75e9ef2c4eba0f973a14102bba60f1e0abc351",
+  "prompts": {},
+  "sessions": {
+    "s_4f26cf88309d19": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2026f-6cd3-7fa3-8c78-0eb87e7f0968",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

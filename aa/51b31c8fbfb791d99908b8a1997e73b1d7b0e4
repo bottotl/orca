@@ -1,0 +1,23 @@
+src/packages/dots-runtime/src/desktop-workline-deletion.ts
+  s_3765819b803b8a::t_730aa9e5c7b8e0 1-82
+src/packages/dots-runtime/src/desktop-worklines.test.ts
+  s_3765819b803b8a::t_15d0d0c87c03fc 1-111
+src/packages/dots-runtime/src/desktop-worklines.ts
+  s_3765819b803b8a::t_3f1f5f47b5349a 12,47,65,67,85-98,161,260
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "aa51b31c8fbfb791d99908b8a1997e73b1d7b0e4",
+  "prompts": {},
+  "sessions": {
+    "s_3765819b803b8a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a203df-5a0d-7381-ac0e-72418315d932",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

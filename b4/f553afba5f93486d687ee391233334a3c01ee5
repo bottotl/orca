@@ -1,0 +1,147 @@
+src/main/jdme-sandbox-slots/jdme-dots-conversation.test.ts
+  s_671be3cb184baf::t_a37829f4570e7e 355-418
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_671be3cb184baf::t_c0425fb78b1c41 7,89-94,97,99-124,134-168
+src/main/runtime/rpc/methods/role-status.ts
+  s_671be3cb184baf::t_3b005f773e38fa 47,60-74
+src/packages/dots-runtime/src/desktop-worklines.ts
+  s_671be3cb184baf::t_10601b3b7f33f8 1-270
+src/packages/dots-runtime/test/desktop-workline-probe.mjs
+  s_671be3cb184baf::t_b016526d8aa12c 1-112
+src/packages/dots-runtime/test/runtime.test.mjs
+  s_671be3cb184baf::t_08cd2e26669c0d 20,227-228,490-492
+src/preload/api/jd-sso-api.ts
+  s_671be3cb184baf::t_fb29f8fe740cb3 5
+src/preload/api/jd-sso-bridge.ts
+  s_671be3cb184baf::t_38220415ca775c 13
+src/renderer/src/components/dots/CloudDotsChat.tsx
+  s_671be3cb184baf::t_bdfe4b1674a3a7 3,31,36,42-45
+src/renderer/src/components/dots/DotsCloudMainChat.tsx
+  s_671be3cb184baf::t_3072632a6b3574 3,6-7,12-22,36-46
+src/renderer/src/components/dots/DotsLegacyWorklines.tsx
+  s_671be3cb184baf::t_f97f9d87f1d230 1-103
+src/renderer/src/components/dots/DotsPrivateRoleConversation.tsx
+  s_671be3cb184baf::t_c446d7fc200b6c 3,7,12,15,18-19,22,27,30,34-48
+src/renderer/src/components/dots/DotsWorklineCreateDialog.tsx
+  s_671be3cb184baf::t_0829376348d989 1-282
+src/renderer/src/components/dots/DotsWorklineMarketplace.tsx
+  s_671be3cb184baf::t_5d9a93d7d33f18 1-32
+src/renderer/src/components/dots/avatar/workline-avatar-color.ts
+  s_671be3cb184baf::t_c6d2c4377ffa43 1-109
+src/renderer/src/components/dots/connections/DotsAppIcon.tsx
+  s_671be3cb184baf::t_ad95be69953f22 1-30
+src/renderer/src/components/dots/connections/DotsConnectedApps.test.tsx
+  s_671be3cb184baf::t_86dbcd60eea25e 1-131
+src/renderer/src/components/dots/connections/dots-app-source.ts
+  s_671be3cb184baf::t_bba3ed24bcb027 1-83
+src/renderer/src/components/dots/connections/dots-connected-apps.css
+  s_671be3cb184baf::t_c36eff2fc38cba 1-175
+src/renderer/src/components/dots/connections/icons/alert-inbox.svg
+  s_671be3cb184baf::t_dce0d855b385cb 1-2
+src/renderer/src/components/dots/connections/icons/dsh-bundle.svg
+  s_671be3cb184baf::t_10f92d04169d5b 1-2
+src/renderer/src/components/dots/connections/icons/superagent.svg
+  s_671be3cb184baf::t_c7874c6a3fb43f 1-2
+src/renderer/src/components/dots/dots-workline-appearance.ts
+  s_671be3cb184baf::t_2d212721ad5b2a 1-75
+src/renderer/src/components/dots/sidebar/DotsAccountMenu.test.tsx
+  s_671be3cb184baf::t_7739c1bbd780ce 1-88
+src/renderer/src/components/dots/sidebar/DotsAccountMenu.tsx
+  s_671be3cb184baf::t_bf4a1fca0f7ffb 1-169
+src/renderer/src/components/dots/sidebar/DotsSessionRow.tsx
+  s_671be3cb184baf::t_90b30f42aa0b06 3-5,11,13,18-33
+src/renderer/src/components/dots/sidebar/DotsSidebar.tsx
+  s_671be3cb184baf::t_4ef3e4cfda8e90 2-3,5-7,12,20-26,32-38,42,46-49,53,58,66-77,96-98,103-115,135-140
+src/renderer/src/components/dots/sidebar/DotsWorklineAppearance.test.tsx
+  s_671be3cb184baf::t_74310904b526fb 1-65
+src/renderer/src/components/dots/sidebar/DotsWorklineOrganization.test.tsx
+  s_671be3cb184baf::t_6f7706014b55f3 1-58
+src/renderer/src/components/dots/sidebar/DotsWorklineSidebarRows.tsx
+  s_671be3cb184baf::t_e50558fffafbbe 1-65
+src/renderer/src/components/ui/button.tsx
+  s_671be3cb184baf::t_1324744986411e 22
+src/renderer/src/components/ui/dialog.tsx
+  s_671be3cb184baf::t_08beef95c7f28a 58-59
+src/renderer/src/dabai-dots.tsx
+  s_671be3cb184baf::t_fe635662a9f045 2-3,12,14-15,17-22,24-30,33-34,39,44-53,55-67,69-70,73,76-124,128-130,142,145,156,166-169,172-178,180-184,188-226,251-296,299,308,314,317-319,324,341-366
+src/renderer/src/i18n/en-runtime-required.json
+  s_671be3cb184baf::t_30b8afe739a496 2376-2405
+src/renderer/src/runtime/native-chat/naming/structured-conversation-name.ts
+  s_671be3cb184baf::t_ada86166c45700 42-49
+src/shared/dots-conversation-client-contract.ts
+  s_671be3cb184baf::t_63515b3ec72ff3 10,34-35
+src/shared/dots-conversation.ts
+  s_671be3cb184baf::t_69d1da68ff9c4b 9-29,60-61,239-265,283-284,286-290
+src/shared/dots-desktop-conversation-client.ts
+  s_671be3cb184baf::t_800e2efa280ae2 4,8,18,29-41,48-50,121-146
+src/shared/dots-timeline.ts
+  s_671be3cb184baf::t_ae923d9221f8c1 1-18
+src/shared/multica/role-status.ts
+  s_671be3cb184baf::t_729ead10ef5f34 11
+src/main/ipc/jd-sso-handlers.ts
+  s_671be3cb184baf::t_2f55730fff62c5 95,194-204,206,232,267-273
+src/main/node-runtime/jingme-unread-summary.ts
+  s_671be3cb184baf::t_607a6325252f33 30,57-74
+src/packages/dots-runtime/src/desktop-app-catalog.ts
+  s_671be3cb184baf::t_6b9e3171fbdbe7 1-105
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_671be3cb184baf::t_62be844ebf0a27 21-22,43,106-117
+src/renderer/src/components/dots/DotsWorklineCreateDialog.test.tsx
+  s_671be3cb184baf::t_f3487510673b67 1-82
+src/renderer/src/components/dots/IndependentDotsConversation.tsx
+  s_671be3cb184baf::t_f19d1c06321bb4 1,30-32,60-62,70-72,108-109,124-125,127,204
+src/renderer/src/components/dots/avatar/DotsAvatar.tsx
+  s_671be3cb184baf::t_15ac85d7e1ebcd 16,22,57
+src/renderer/src/components/dots/connections/DotsConnectedApps.tsx
+  s_671be3cb184baf::t_c0c4a0cea28b23 1-399
+src/renderer/src/components/dots/sidebar/DotsWorklineOrganization.tsx
+  s_671be3cb184baf::t_9b69447061a37c 1-216
+src/renderer/src/components/dots/sidebar/dots-sidebar.css
+  s_671be3cb184baf::t_2933268f9b6f50 49-54,326-330
+src/renderer/src/components/multica/role-icon.tsx
+  s_671be3cb184baf::t_df876c286a7be9 7,26-28,31-37
+src/renderer/src/components/plugins/page/PluginContributionActionPanel.tsx
+  s_671be3cb184baf::t_d6366d3190f0ed 2,12-14,33,38-40
+src/renderer/src/components/plugins/state/plugin-try-action.ts
+  s_671be3cb184baf::t_28d66f59df1bd5 4-7,117-121
+src/renderer/src/components/sidebar/PluginNavigationEntries.test.tsx
+  s_671be3cb184baf::t_9e20f257b18ba6 2-3,6-10,15,23,36-66,71-77,82-83,86,90,92-107
+src/renderer/src/components/sidebar/SidebarNav.test.tsx
+  s_671be3cb184baf::t_debe72fa0c25c0 1-52
+src/renderer/src/components/sidebar/SidebarNav.tsx
+  s_671be3cb184baf::t_5367cfe5667e25 30,177
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_671be3cb184baf::t_5f1d8b386fb125 20615-20616,22577-22587,22590,22595,22602-22603,22606
+src/renderer/src/i18n/locales/zh.json
+  s_671be3cb184baf::t_528db9a1467d5e 20875-20876,24390-24458,24462,24467,24474-24475,24478
+src/renderer/src/store/plugins/catalog/plugin-contribution-catalog.ts
+  s_671be3cb184baf::t_f7b6a3332ed50b 4,42-48,90,107-108
+src/renderer/src/web/CloudRoleTemplateMarketplace.tsx
+  s_671be3cb184baf::t_3b8d27adcf4944 21-22,30-34,124,134,140,143,157,162-165,167-183,185-218,358-362,372-386
+src/renderer/src/web/CloudWorkbenchDotsPanel.test.tsx
+  s_671be3cb184baf::t_e7f21325251b3c 20,25,40
+src/renderer/src/web/CloudWorkbenchDotsPanel.tsx
+  s_671be3cb184baf::t_0bf3482338c0c5 39,63,75
+src/renderer/src/web/cloud-workbench-route.test.ts
+  s_671be3cb184baf::t_be504c181bdf90 104,110
+src/shared/plugins/frames/plugin-tab-key.ts
+  s_671be3cb184baf::t_eb22c284c84a7a 19-23
+tools/joyme-bridge/collect-summary.py
+  s_671be3cb184baf::t_f3b875b8ac8775 38-55,170-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b4f553afba5f93486d687ee391233334a3c01ee5",
+  "prompts": {},
+  "sessions": {
+    "s_671be3cb184baf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0f-b02c-7532-b1de-f4794fa9a10b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "unknown"
+    }
+  }
+}

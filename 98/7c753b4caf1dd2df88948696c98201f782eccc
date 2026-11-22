@@ -1,0 +1,44 @@
+src/renderer/src/components/dots/DotsWorklineCreateDialog.test.tsx
+  s_671be3cb184baf::t_c50acf95dd31a3 6,10,15-20,26-27,35-48
+  s_671be3cb184baf::t_0d35c68da1fbce 49-53
+src/renderer/src/components/multica/role-icon.tsx
+  s_671be3cb184baf::t_48f05e17813c6a 7,26-28,31-37
+src/renderer/src/components/dots/sidebar/DotsSessionRow.tsx
+  s_671be3cb184baf::t_48f05e17813c6a 5,21
+src/renderer/src/components/dots/sidebar/DotsWorklineAppearance.test.tsx
+  s_671be3cb184baf::t_c50acf95dd31a3 48
+src/renderer/src/components/dots/avatar/workline-avatar-color.ts
+  s_671be3cb184baf::t_714be0e7df1461 30,94
+  s_671be3cb184baf::t_9b5b86aecfdfa0 1-29,31-72,74,76-93,95-109
+  s_671be3cb184baf::t_8b7b24430e803c 73,75
+src/renderer/src/dabai-dots.tsx
+  s_671be3cb184baf::t_cf638545225c4d 18,168,190-215
+  s_671be3cb184baf::t_f3b64361c0a10e 295-297
+src/renderer/src/components/dots/sidebar/DotsSidebar.tsx
+  s_671be3cb184baf::t_befacd6c8f7801 22,35,101-113
+  s_671be3cb184baf::t_99168e66f05231 56-57
+src/renderer/src/components/dots/avatar/DotsAvatar.tsx
+  s_671be3cb184baf::t_48f05e17813c6a 16,22,57
+src/renderer/src/components/dots/sidebar/dots-sidebar.css
+  s_671be3cb184baf::t_cf638545225c4d 49-54
+src/renderer/src/components/dots/sidebar/DotsWorklineSidebarRows.tsx
+  s_671be3cb184baf::t_cf638545225c4d 36-37,51
+src/renderer/src/components/dots/DotsWorklineCreateDialog.tsx
+  s_671be3cb184baf::t_e50873bf4e5374 1-6,20-28,49-50,52-59,62-78,87-102,118-121,131-136,143,150,152-161,163-170,172-174,181-259,261-262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "987c753b4caf1dd2df88948696c98201f782eccc",
+  "prompts": {},
+  "sessions": {
+    "s_671be3cb184baf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0f-b02c-7532-b1de-f4794fa9a10b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

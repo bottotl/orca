@@ -1,0 +1,19 @@
+src/main/orcad/orcad-managed-account.test.ts
+  s_b287b36cdcfda0::t_466dfeade0892b 12,15,28,41-42,44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f47bac0d5f113da3fc1a3310f852d229cc7905c7",
+  "prompts": {},
+  "sessions": {
+    "s_b287b36cdcfda0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf24-76c2-7533-bc3e-6759cc0a7d38",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

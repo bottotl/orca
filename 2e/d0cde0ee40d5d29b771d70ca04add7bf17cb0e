@@ -1,0 +1,75 @@
+src/main/claude-usage/fixtures/readiness-assistant.jsonl
+  s_2ff52d3bb17e33::t_466bc06987b442 1
+src/main/claude-usage/persisted-projection-validation.ts
+  s_2ff52d3bb17e33::t_855b5454bd310f 10,91-103
+src/main/claude-usage/store-checkpoint-persistence.test.ts
+  s_2ff52d3bb17e33::t_10ac0bc13ed562 6,46-47,52,65-67
+src/main/claude-usage/transcript-record-parser.ts
+  s_2ff52d3bb17e33::t_7f0b5968559332 8-9,49-52,158-163
+src/main/claude-usage/transcript-tuple-append.test.ts
+  s_2ff52d3bb17e33::t_46cc65c5e0b026 210,226-230,243-244
+src/main/claude-usage/transcript-usage-projection.ts
+  s_2ff52d3bb17e33::t_1e49b803f7ac33 6,26-27,129-134,153-156,168-189,211
+src/main/claude-usage/types.ts
+  s_2ff52d3bb17e33::t_51083e79816dee 77-78,122-138
+src/main/codex-usage/fixtures/README.md
+  s_8f816cf1d19c7f::t_26e15d623f67d6 1-13
+src/main/codex-usage/fixtures/native-token-count.scrubbed.jsonl
+  s_57ab9ac1f3a48a::t_59331110653d47 1-4
+src/main/claude-usage/claude-source-identity.test.ts
+  s_2ff52d3bb17e33::t_4e13ef82ca4e79 1-200
+src/main/claude-usage/fixtures/readiness-provenance.json
+  s_2ff52d3bb17e33::t_333ed611c3f163 1-11
+src/main/claude-usage/transcript-projection-integrity.ts
+  s_2ff52d3bb17e33::t_3dd70ffe219796 75-84
+src/main/codex-usage/codex-rollout-file-parse.ts
+  s_2ff52d3bb17e33::t_ce35ed51092f1e 19,81-83,121,155,198
+src/main/codex-usage/codex-rollout-resume-state.ts
+  s_2ff52d3bb17e33::t_e0fca13d6ac20c 32-34
+src/main/codex-usage/codex-source-fixture-scanner.test.ts
+  s_2ff52d3bb17e33::t_e1682b00717254 1-82
+src/main/codex-usage/codex-source-identity.test.ts
+  s_2ff52d3bb17e33::t_bfff50309d6597 1-150
+src/main/codex-usage/codex-usage-provider.ts
+  s_2ff52d3bb17e33::t_0fe0c18908b0d8 9-10
+src/main/codex-usage/codex-usage-record-parser.ts
+  s_2ff52d3bb17e33::t_8038626f2a7c35 23-25,83-87,96-97,104-121,182-185
+src/main/codex-usage/scanner.test.ts
+  s_2ff52d3bb17e33::t_71281f06f3f08d 103-106
+src/main/codex-usage/store-persistence.test.ts
+  s_2ff52d3bb17e33::t_b307aa0255ab6e 91,105,125
+src/main/codex-usage/types.ts
+  s_2ff52d3bb17e33::t_d4c49628612eac 41-43,128-129,159-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2ed0cde0ee40d5d29b771d70ca04add7bf17cb0e",
+  "prompts": {},
+  "sessions": {
+    "s_2ff52d3bb17e33": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "864dfd90-a93a-4ce1-98cf-aedf5a6b0216",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_57ab9ac1f3a48a": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "7aa1e829-e05f-4d32-928d-ddca3cf8350f",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_8f816cf1d19c7f": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "17d026e1-9f14-47cb-9760-f70ef30e5ee9",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+src/cli/index-automation-setup.test.ts
+  h_851b282587dcc2 3-7
+src/main/claude/structured/launch/claude-structured-launch-resolution.test.ts
+  h_851b282587dcc2 26-35,270-275
+src/main/github/client-pr-lookup-coalescing.test.ts
+  h_851b282587dcc2 1,40-41
+src/main/pty/shell-startup/legacy-terminal-shim-dir.test.ts
+  h_851b282587dcc2 24-29
+src/renderer/src/components/settings/session-history/SessionHistorySettingsPane.test.tsx
+  h_851b282587dcc2 12-52
+src/renderer/src/components/sidebar/workspace-visibility/dialog/WorktreeVisibilityDialog.test.tsx
+  h_851b282587dcc2 13-38
+src/renderer/src/components/skills/SkillInstallManagementDialog.test.tsx
+  h_851b282587dcc2 14-22
+src/renderer/src/components/skills/setup/AgentSkillSetupPanel.test.tsx
+  h_851b282587dcc2 14-34
+src/renderer/src/components/unexpected-signout/unexpected-signout-card.test.tsx
+  h_851b282587dcc2 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fffcab3048f0eff0cf89b7469e91f4b05f25ea64",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

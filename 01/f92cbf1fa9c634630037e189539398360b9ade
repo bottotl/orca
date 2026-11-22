@@ -1,0 +1,18 @@
+config/scripts/baymax-jss-publisher.mjs
+  h_851b282587dcc2 274-280
+config/scripts/baymax-linux-runtime-release.mjs
+  h_851b282587dcc2 408
+config/scripts/baymax-linux-runtime-release.test.mjs
+  h_851b282587dcc2 163-166,387-402
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "01f92cbf1fa9c634630037e189539398360b9ade",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+docs/dots-independent-runtime-progress.md
+  s_30429c100cec99::t_c1e1c46c571891 658
+src/main/jdme-sandbox-slots/owner-task-service.ts
+  s_26df9c168a2335::t_cdd4e69d9d3358 23-31,55-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fdd7fe16e922ae9419504ea7ae0c9f79d77e4ac6",
+  "prompts": {},
+  "sessions": {
+    "s_26df9c168a2335": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca41-6c5b-7cf1-b061-de2be1b3becd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_30429c100cec99": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca2c-ec70-79a2-a682-bd488b2911e1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

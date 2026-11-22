@@ -1,0 +1,39 @@
+mobile/src/transport/connection/mobile-runtime-client-capabilities.ts
+  s_8c09ec36e73f57::t_30067e4b5ed12c 56,151
+src/main/ipc/desktop-renderer-runtime-capabilities.ts
+  s_8c09ec36e73f57::t_ff3fbf16193090 20,122
+src/main/runtime/assistant-memory-mcp-launch.ts
+  s_0f3aa9f0f34cef::t_4623c167b60608 39
+src/main/runtime/plugin-assistant-default-agent.test.ts
+  s_8c09ec36e73f57::t_e2f59c2b3e15d7 8,21,27-28,71-79
+src/main/runtime/plugin-assistant-default-agent.ts
+  s_8c09ec36e73f57::t_178698b588cf34 14,24-28,34,38
+src/main/runtime/rpc/methods/assistant.test.ts
+  s_8c09ec36e73f57::t_5d00eef205e758 3,142
+src/shared/assistant-agent.ts
+  s_8c09ec36e73f57::t_ce000db7b14cfe 3-4,23-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a242a218226ff2085ab56dffe935e759efc4818d",
+  "prompts": {},
+  "sessions": {
+    "s_0f3aa9f0f34cef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e9a8-3ed9-7951-9bb5-a06038974b3e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_8c09ec36e73f57": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e9a6-3633-75c0-930e-4815915ebf9b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

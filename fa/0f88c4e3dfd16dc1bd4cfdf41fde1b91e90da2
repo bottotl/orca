@@ -1,0 +1,24 @@
+config/scripts/baymax-dev.mjs
+  s_a98c837db6464e::t_a6f406f2e41f73 6-7,11
+config/scripts/baymax-dev
+  s_a98c837db6464e::t_a6f406f2e41f73 12
+config/scripts/baymax-dev.test.mjs
+  s_a98c837db6464e::t_07575d3f472675 1-8,12-46
+  s_a98c837db6464e::t_f6bca38b00be8d 9-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fa0f88c4e3dfd16dc1bd4cfdf41fde1b91e90da2",
+  "prompts": {},
+  "sessions": {
+    "s_a98c837db6464e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca49-6163-7db0-bb3b-50cf238aa5f5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

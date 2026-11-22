@@ -1,0 +1,25 @@
+src/main/ipc/runtime-environments/runtime-environment-abortable-requests.ts
+  s_5cc4f9aee4bf45::t_6826f2711f2c79 80
+src/main/ipc/runtime-environments/runtime-environment-request-connections.test.ts
+  s_5cc4f9aee4bf45::t_2f4f1d1d3cc058 163,172
+src/main/ipc/runtime-environments/runtime-environment-runtime-pinned-send.ts
+  s_5cc4f9aee4bf45::t_1ea35b82f6ee22 65
+src/main/ipc/runtime-environments/runtime-environment-unreachable-hint.ts
+  s_5cc4f9aee4bf45::t_ced785fde86a1b 10-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5779fee066b5e4c14f37dd08547062b853ad3f39",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

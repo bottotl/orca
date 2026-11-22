@@ -1,0 +1,23 @@
+src/main/acp/turns/acp-from-issue-turn-directive.test.ts
+  s_4ee0898c83ffb2::t_11eca597eff8f4 1-27
+src/main/acp/turns/acp-from-issue-turn-directive.ts
+  s_4ee0898c83ffb2::t_b56e70db1f7a65 1-27
+src/main/acp/turns/acp-prompt-content.ts
+  s_4ee0898c83ffb2::t_090e1956add230 26,204-206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7dcf1eac64540510ee25af1b3f23ae467aecb3c6",
+  "prompts": {},
+  "sessions": {
+    "s_4ee0898c83ffb2": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "263b00ea-0ce9-4df4-90dd-1a83efee8d1a",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

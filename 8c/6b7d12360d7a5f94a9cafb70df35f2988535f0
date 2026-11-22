@@ -1,0 +1,21 @@
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  s_9cf736f1f5afcf::t_0bcbfd55de4964 111-113
+src/renderer/src/components/team/TeamPage.tsx
+  s_9cf736f1f5afcf::t_316e0936a57593 22,160-163,184,200-201
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8c6b7d12360d7a5f94a9cafb70df35f2988535f0",
+  "prompts": {},
+  "sessions": {
+    "s_9cf736f1f5afcf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce10-5601-7093-9482-cb2d6d1d4a04",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

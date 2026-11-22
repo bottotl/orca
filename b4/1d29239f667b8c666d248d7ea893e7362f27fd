@@ -1,0 +1,22 @@
+src/main/runtime/group-chat/group-routed-issue-inputs.ts
+  s_67019f5776c9c5::t_df9a4d69bf18d4 246,248-250
+src/main/runtime/group-chat/group-routed-issue-inputs.test.ts
+  s_67019f5776c9c5::t_b5b3b8de85f261 12,22-25,67,72,83,106
+  s_67019f5776c9c5::t_a13cefc5a83ecd 108-109,114-126,131-132,139-199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b41d29239f667b8c666d248d7ea893e7362f27fd",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

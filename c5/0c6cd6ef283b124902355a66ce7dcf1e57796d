@@ -1,0 +1,19 @@
+src/main/orcad/artifact-slots/orcad-artifact-identity.ts
+  s_67019f5776c9c5::t_995f3d47c68b84 2-3,51-52,54,59-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c50c6cd6ef283b124902355a66ce7dcf1e57796d",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

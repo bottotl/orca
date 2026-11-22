@@ -1,0 +1,22 @@
+src/shared/group-chat/group-conversation-request.test.ts
+  s_67019f5776c9c5::t_2ed704abe335b2 29
+  s_67019f5776c9c5::t_3f6819c54230c1 14-28,30-51
+src/shared/group-chat/jme-private-conversation-request.ts
+  s_67019f5776c9c5::t_3f6819c54230c1 14,36-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "29f4e5d996e91519ddc59bee6d8e470b0e964f8a",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

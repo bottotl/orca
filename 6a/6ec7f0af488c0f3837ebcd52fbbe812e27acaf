@@ -1,0 +1,70 @@
+skill-guides/dots-from-issue/references/operations.md
+  s_2a03141bc849a7::t_16e192e379e302 15
+src/main/acp/turns/acp-prompt-content.ts
+  s_2a03141bc849a7::t_69776170121f7e 204
+src/cli/bundled-skill-guides.ts
+  s_2a03141bc849a7::t_16e192e379e302 2729-2730,2775
+  s_2a03141bc849a7::t_2bf8998631a210 2719,7241
+src/shared/from-issue/from-issue-message-text.ts
+  s_2a03141bc849a7::t_16e192e379e302 1-4
+src/packages/dots-runtime/src/main.ts
+  s_2a03141bc849a7::t_69776170121f7e 147
+src/packages/dots-runtime/src/from-issue-paired-cli.ts
+  s_2a03141bc849a7::t_3cee2a7e1a2a9f 113
+src/packages/dots-runtime/src/conversation-request.ts
+  s_2a03141bc849a7::t_69776170121f7e 19,64,66
+src/main/runtime/from-issue/run-from-issue-on-host.ts
+  s_2a03141bc849a7::t_16e192e379e302 6,10,151,173
+src/shared/dots-history-native-chat-projection.ts
+  s_2a03141bc849a7::t_16e192e379e302 1,96-98
+src/main/dots-local/dots-local-conversation.ts
+  s_2a03141bc849a7::t_69776170121f7e 118
+src/shared/from-issue/from-issue-confirmation-grant.test.ts
+  s_2a03141bc849a7::t_3cee2a7e1a2a9f 111-121
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_2a03141bc849a7::t_69776170121f7e 86
+skill-guides/dots-from-issue.md
+  s_2a03141bc849a7::t_16e192e379e302 13-14
+  s_2a03141bc849a7::t_aae6b14e3bdbfa 3
+src/shared/from-issue/from-issue-confirmation-grant.ts
+  s_2a03141bc849a7::t_16e192e379e302 10,57,78
+  s_2a03141bc849a7::t_3cee2a7e1a2a9f 96
+resources/skills/current-manifest.json
+  s_2a03141bc849a7::t_fa270a0c565c8d 55,59,62-64
+skills/dots-from-issue/SKILL.md
+  s_2a03141bc849a7::t_edd4fa1daa9fd7 3
+src/main/dots-local/dots-local-conversation.test.ts
+  s_2a03141bc849a7::t_1552a318f650c6 34,39-40
+src/packages/dots-runtime/UPSTREAM.json
+  s_2a03141bc849a7::t_ca50d63368903b 5,94,100,257
+src/packages/dots-runtime/upstream
+  s_6037d23fd4eb3a::t_6889d4a0420452 1
+src/shared/bundled-skill-install-projections.ts
+  s_2a03141bc849a7::t_6a33bd9781c861 19
+src/shared/dots-history-native-chat-projection.test.ts
+  s_2a03141bc849a7::t_2385c259587c5c 5-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6a6ec7f0af488c0f3837ebcd52fbbe812e27acaf",
+  "prompts": {},
+  "sessions": {
+    "s_2a03141bc849a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d3b1-1eb5-7731-8f23-8fe9eb1ff448",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_6037d23fd4eb3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce50-e4d8-7fc3-8818-e7564afa6b25",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+examples/plugins/aiops-alerts/orca-plugin.json
+  s_8c09ec36e73f57::t_26c83d65e8f967 1-9,11,30-32
+  s_8c09ec36e73f57::t_d702116ba154ca 12-29
+  s_8c09ec36e73f57::t_e5ebd35c3eecfe 10
+examples/plugins/aiops-alerts/src/panel.tsx
+  s_8c09ec36e73f57::t_26c83d65e8f967 1-155
+examples/plugins/aiops-alerts/tsconfig.json
+  s_8c09ec36e73f57::t_d702116ba154ca 1-7
+examples/plugins/aiops-alerts/worker/source.mjs
+  s_8c09ec36e73f57::t_26c83d65e8f967 1-19,23-81
+  s_8c09ec36e73f57::t_249829fd976756 20-22
+  s_8c09ec36e73f57::t_ce7540620af098 82-84
+examples/plugins/aiops-alerts/src/protocol.ts
+  s_8c09ec36e73f57::t_26c83d65e8f967 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2acc8f6963937a0d153d4bb8853afeede11f14fd",
+  "prompts": {},
+  "sessions": {
+    "s_8c09ec36e73f57": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e9a6-3633-75c0-930e-4815915ebf9b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

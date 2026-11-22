@@ -1,0 +1,19 @@
+src/main/runtime/mobile-cloud-relay/desktop-relay-account-advertise.test.ts
+  s_8d72c15822336d::t_58e2ab57c5f9cb 1,9-10,13,15-18,43-53,57,66,73,81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "eb965e8ad8701c9ff7c0232876969d93688d3234",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

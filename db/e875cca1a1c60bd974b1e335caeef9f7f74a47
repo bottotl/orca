@@ -1,0 +1,64 @@
+docs/dots-external-channel-plugins.md
+  h_3e97fd1e211a54 42,44,68-73
+docs/reference/plugin-catalog.md
+  h_3e97fd1e211a54 65-68,111-112
+docs/reference/plugin-host-api.md
+  h_3e97fd1e211a54 5,28,32-39,42-45,51-53,103-106,113,212-219,246,249,257,268-307,324-339,345,396-419,433,545,577,585,593,625,633,641,649,812-843,853-854
+docs/reference/plugin-manifest.md
+  h_3e97fd1e211a54 47,81,108,256
+docs/reference/plugin-theme-tokens.md
+  h_3e97fd1e211a54 53,59,66
+docs/schemas/plugins/orca-catalog.v2.schema.json
+  h_3e97fd1e211a54 4,9,17,27,47,64,74,104,184,190,210,217,244,264,274,336,345,352,357-364,376-379,384,393,409,431,460,584-585,599,617
+docs/schemas/plugins/orca-plugin.v2.schema.json
+  h_3e97fd1e211a54 602-606,905,1722,1749,1767
+examples/plugins/aiops-alerts/README.md
+  h_3e97fd1e211a54 1,3
+src/main/plugins/discovery/plugin-list-projection.ts
+  h_3e97fd1e211a54 219
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  h_3e97fd1e211a54 19,115
+src/renderer/src/components/plugins/page/PluginNavigationPage.tsx
+  h_3e97fd1e211a54 1-12,14-16,18-21,23,25
+src/renderer/src/components/right-sidebar/activity-bar/use-right-sidebar-activity-items.ts
+  h_3e97fd1e211a54 62-64
+src/renderer/src/components/sidebar/PluginNavigationEntries.test.tsx
+  h_3e97fd1e211a54 1-38
+src/renderer/src/components/sidebar/PluginNavigationEntries.tsx
+  h_3e97fd1e211a54 1-44
+src/renderer/src/components/sidebar/SidebarNav.tsx
+  h_3e97fd1e211a54 1,276
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 31982-31983
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 24685-24686
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  h_3e97fd1e211a54 149,240-241
+src/renderer/src/store/slices/ui/ui-slice-hydration-sanitizers.ts
+  h_3e97fd1e211a54 174
+src/renderer/src/store/slices/ui/ui-slice-view-actions.ts
+  h_3e97fd1e211a54 119-120
+src/shared/plugins/contributions/plugin-panel-contribution.ts
+  h_3e97fd1e211a54 103-111
+src/shared/plugins/plugin-list-entry.ts
+  h_3e97fd1e211a54 17-18
+src/shared/rpc-contract/client-ui/client-ui-params.ts
+  h_3e97fd1e211a54 131-132
+src/shared/top-level-view.ts
+  h_3e97fd1e211a54 20-21
+src/shared/ui-chrome-types.ts
+  h_3e97fd1e211a54 141
+vendor/jft0m-plugin-jd
+  h_3e97fd1e211a54 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "dbe875cca1a1c60bd974b1e335caeef9f7f74a47",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

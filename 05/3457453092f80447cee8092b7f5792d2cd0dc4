@@ -1,0 +1,32 @@
+config/scripts/baymax-jss-publisher.mjs
+  h_851b282587dcc2 8,128-129,134-142,166-297
+config/scripts/baymax-linux-runtime-qualification.mjs
+  h_851b282587dcc2 1-286
+config/scripts/baymax-linux-runtime-release.mjs
+  h_851b282587dcc2 1-416
+config/scripts/baymax-linux-runtime-release.test.mjs
+  h_851b282587dcc2 1-532
+config/scripts/baymax-runtime-update-artifacts.mjs
+  h_851b282587dcc2 1,3-4,25-31,33-38,40-41,64-74,76-79,81-129,152,171
+config/scripts/baymax-runtime-update-artifacts.test.mjs
+  h_851b282587dcc2 30-79
+config/scripts/publish-baymax-linux-runtime.mjs
+  h_851b282587dcc2 1-105
+config/scripts/publish-baymax-release.mjs
+  h_851b282587dcc2 19,41-51,63-64
+config/scripts/qualify-baymax-linux-runtime.mjs
+  h_851b282587dcc2 1-40
+docs/readme/linux-runtime-release.md
+  h_851b282587dcc2 1-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "053457453092f80447cee8092b7f5792d2cd0dc4",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

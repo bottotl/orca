@@ -1,0 +1,21 @@
+src/shared/group-chat/group-thread-rename.test.ts
+  s_fd528823e8d35d::t_b3f4cb47f0d225 74-83
+src/shared/group-chat/group-thread-rename.ts
+  s_fd528823e8d35d::t_a196ac2fc5d7dd 12-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2c3202fcf308cbfa9ac380a2cf3daff5657c1961",
+  "prompts": {},
+  "sessions": {
+    "s_fd528823e8d35d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

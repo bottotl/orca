@@ -1,0 +1,25 @@
+skill-guides/dots-from-issue/references/operations.md
+  s_bb136521f9bac0::t_806d86acccd97b 3,12,30
+skill-guides/dots-from-issue/references/mapping.md
+  s_bb136521f9bac0::t_806d86acccd97b 3
+skill-guides/dots-from-issue.md
+  s_bb136521f9bac0::t_806d86acccd97b 8-10,12
+src/cli/bundled-skill-guides.ts
+  s_bb136521f9bac0::t_1c976195bcf107 2666-2668,2670,2688,2701,2710,2728
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0687f888eebc7e7adfe85963aa9bd96876029f57",
+  "prompts": {},
+  "sessions": {
+    "s_bb136521f9bac0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce83-c0bb-7b81-a9c8-8110d8bbd0f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

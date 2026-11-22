@@ -1,0 +1,23 @@
+src/main/runtime/dots-router-issue-agent.test.ts
+  s_ee04f76e4548e6::t_fbb7df07058fb5 1-114
+src/main/runtime/dots-router-issue-agent.ts
+  s_ee04f76e4548e6::t_de4bd58a19efe2 1-69
+src/main/runtime/dots-router-pending-poll-host.ts
+  s_ee04f76e4548e6::t_4513b39fa5b7bb 1-2,180-197
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a75e8265b5932013422fb531f534d993fff6cc1f",
+  "prompts": {},
+  "sessions": {
+    "s_ee04f76e4548e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3ba-c7bc-73b0-9e73-014152cc410d",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

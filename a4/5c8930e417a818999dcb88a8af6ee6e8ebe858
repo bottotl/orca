@@ -1,0 +1,25 @@
+src/cli/bundled-skill-guides.ts
+  s_2cf2aa8f4dc998::t_701fc5f094f4fd 2721,2727-2728,2737
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_2cf2aa8f4dc998::t_701fc5f094f4fd 233
+skill-guides/dots-from-issue/references/operations.md
+  s_2cf2aa8f4dc998::t_701fc5f094f4fd 9,15-16,25
+src/shared/from-issue/from-issue-turn-directive.ts
+  s_2cf2aa8f4dc998::t_701fc5f094f4fd 23-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a45c8930e417a818999dcb88a8af6ee6e8ebe858",
+  "prompts": {},
+  "sessions": {
+    "s_2cf2aa8f4dc998": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf0e-a5fe-78c2-9c64-c877debad251",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

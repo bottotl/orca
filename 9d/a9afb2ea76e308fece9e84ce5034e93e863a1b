@@ -1,0 +1,62 @@
+src/cli/handlers/mission.test.ts
+  s_c658dd74842a54::t_d9adbd7cca0b81 15-24,44,50,58
+  s_c658dd74842a54::t_8593039d117137 25-43,45-49,51-57,59-60
+src/main/runtime/mission/mission-upstream-branch.test.ts
+  s_c658dd74842a54::t_8d075658419161 1-94
+  s_c658dd74842a54::t_b877a63bc64b16 95-141
+  s_c658dd74842a54::t_3139597bd6e31c 142-358
+src/main/runtime/rpc/methods/mission-upstream-branch.ts
+  s_c658dd74842a54::t_b6e729f508100f 1-16
+  s_c658dd74842a54::t_74b7e73ea2cbac 17-20
+src/main/runtime/mission/mission-upstream-branch.ts
+  s_c658dd74842a54::t_4eb16845abbd9e 1-81
+  s_c658dd74842a54::t_6888d8ff977bb9 82-203
+src/main/runtime/mission/mission-upstream-git.ts
+  s_c658dd74842a54::t_01b3edf96e2c9e 1-69
+  s_c658dd74842a54::t_669eb46a423e45 70-126
+src/shared/mission-upstream-branch.ts
+  s_c658dd74842a54::t_01b3edf96e2c9e 1-37
+src/main/runtime/mission/mission-upstream-repository.ts
+  s_c658dd74842a54::t_4eb16845abbd9e 1-62
+  s_c658dd74842a54::t_51deec5c229404 63-131
+docs/readme/mission-upstream-branch.md
+  s_c658dd74842a54::t_a514d685cac008 1-19
+src/cli/handlers/mission.ts
+  s_c658dd74842a54::t_501c4d470cd523 1,60-70
+src/cli/mission-handler-group.ts
+  s_c658dd74842a54::t_f42688b77ef5fd 6
+src/cli/specs/mission.ts
+  s_c658dd74842a54::t_98540f1669f48a 3-12
+src/main/runtime/orca-runtime-get-structured-agent-session-create-support.ts
+  s_c658dd74842a54::t_67d13458020ebc 2-3,146-159
+src/main/runtime/rpc/methods/index.ts
+  s_c658dd74842a54::t_59e7a8f7c1a1bb 74,115
+src/main/runtime/rpc/methods/mission.test.ts
+  s_c658dd74842a54::t_2706bda27e331c 22,69,105-147
+src/shared/mission-profile-pack.test.ts
+  s_c658dd74842a54::t_a73b21468ad0db 153-167
+src/shared/mission-profile-pack.ts
+  s_c658dd74842a54::t_104d5e7cf6b3b0 2,48
+src/shared/mission-runtime-capabilities.ts
+  s_c658dd74842a54::t_2e7f7d831ae401 1-2,19
+src/shared/mission-upstream-capability.ts
+  s_c658dd74842a54::t_2704155e7425ca 1
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_c658dd74842a54::t_648a6b196f9012 54,1172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9da9afb2ea76e308fece9e84ce5034e93e863a1b",
+  "prompts": {},
+  "sessions": {
+    "s_c658dd74842a54": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13e35-0742-7392-8731-e14eadc2939f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

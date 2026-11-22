@@ -1,0 +1,25 @@
+src/main/runtime/multica/issue-comment-delivery-recovery.ts
+  s_5cc4f9aee4bf45::t_f2f921a0fd7680 70,74,77,96,189,203,241
+src/main/runtime/runtime-native-issue-cloud.ts
+  s_5cc4f9aee4bf45::t_3cc68e992129d8 22-24,30,34,136-138,152-161,165,167
+src/main/runtime/multica/issue-cloud-host-service.ts
+  s_5cc4f9aee4bf45::t_b9c8f60b9f307c 27-28,82,132-135,143,145-147,150-153,194-195,216
+src/main/runtime/structured-agent-session-background-services.ts
+  s_5cc4f9aee4bf45::t_f2f921a0fd7680 73-83,85,88-94,96-107,124,128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "931e9be55711f3a22567070ea3a0048e8619db48",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

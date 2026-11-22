@@ -1,0 +1,141 @@
+src/main/dots-memory/memory-consolidation-maintenance-real-cli.test.ts
+  s_5cc4f9aee4bf45::t_8d0a077ab78f66 37-38,54,67-68,163,205,289,339
+src/main/dots-memory/memory-consolidation-codex-real-cli.test.ts
+  s_5cc4f9aee4bf45::t_8d0a077ab78f66 38-39,55,67-68,163,206,293,374
+src/main/runtime/plugin-assistant-native.ts
+  s_5cc4f9aee4bf45::t_cbc85f07cd3955 1,4-5,12,14-18,20-33,38-42,45,48,51-59,61-64,70-75,78-91
+  s_5cc4f9aee4bf45::t_179adc553ca74c 92-93
+src/main/runtime/plugin-assistant-native.test.ts
+  s_5cc4f9aee4bf45::t_fcec4ea8c98d10 57,164-166,226,317,344,357,362,376,522,599,756-758,773
+  s_5cc4f9aee4bf45::t_dd7586576ada9f 174-175,185,195,201,206,212,220,254,267,316,343,361,375,394,425,433,465,473,481,483,496,521,523,557,572,624,649,689,755,759,771
+src/main/runtime/assistant-deletion-automations.test.ts
+  s_5cc4f9aee4bf45::t_0c09ee88426110 70,96,136
+  s_5cc4f9aee4bf45::t_cb7fbfeaef99bd 31,46
+src/main/runtime/assistant-work-model-selection.ts
+  s_5cc4f9aee4bf45::t_cbc85f07cd3955 81
+  s_5cc4f9aee4bf45::t_9a135d46cf7009 73,84
+src/main/runtime/plugin-assistant-service-initialization.ts
+  s_5cc4f9aee4bf45::t_cbc85f07cd3955 1-48,52-275
+  s_5cc4f9aee4bf45::t_7af2fa6badc4c5 49-51
+src/main/runtime/terminal/wait/plugin-workspace-access.ts
+  s_5cc4f9aee4bf45::t_0c09ee88426110 43,46,48
+  s_5cc4f9aee4bf45::t_b8b0b09ac4a9ff 8-9,23-24,30-31,36-37,39-40
+src/main/automations/assistant-event-terminal-rpc.test.ts
+  s_5cc4f9aee4bf45::t_30154992a362b2 132
+src/main/automations/runtime-automation-consolidation.test-support.ts
+  s_5cc4f9aee4bf45::t_ce85ced3146c62 85
+src/main/automations/runtime-automation-memory.test.ts
+  s_5cc4f9aee4bf45::t_757e2ec27501f1 61-62,68-69,197,202,255-259
+src/main/automations/runtime-automation-service.ts
+  s_5cc4f9aee4bf45::t_f34ad6cb3296aa 30,37,51,53
+src/main/orcad/orcad-automations.ts
+  s_5cc4f9aee4bf45::t_e5593225906123 11,15-16
+src/main/plugins/assistant-product-catalog.ts
+  s_5cc4f9aee4bf45::t_1ba935c8632721 31-35
+src/main/plugins/assistant-wake-invocation.test.ts
+  s_5cc4f9aee4bf45::t_5324f6276ddbc0 53
+src/main/plugins/plugin-assistant-access-binding.ts
+  s_5cc4f9aee4bf45::t_e921f014c3c31c 17-19,26-27,38-43
+src/main/plugins/workers/plugin-host-service-bindings.ts
+  s_5cc4f9aee4bf45::t_a5c66c27116e64 32-33
+src/main/runtime/assistant-memory-capabilities.test.ts
+  s_5cc4f9aee4bf45::t_d0759e583d0e7d 25-26,32-33
+src/main/runtime/assistant-memory-consolidation.ts
+  s_5cc4f9aee4bf45::t_526622f590c5e1 4,17,20,30,42,54,84,89,92
+src/main/runtime/assistant-memory-maintenance.ts
+  s_5cc4f9aee4bf45::t_3b57ee191cc786 17,20-21,23,26-27,30
+src/main/runtime/assistant-memory-mcp-launch.ts
+  s_5cc4f9aee4bf45::t_d4d0f3661de583 38-41,49,73,77-78
+src/main/runtime/cloud-dots-defaults.ts
+  s_5cc4f9aee4bf45::t_940632c09bb2d4 34
+src/main/runtime/cloud-dots-work-context.ts
+  s_5cc4f9aee4bf45::t_22085a915ae014 39,85
+src/main/runtime/dots-router-mcp-launch.ts
+  s_5cc4f9aee4bf45::t_582ffcc89e6090 22,26,30-36
+src/main/runtime/dots-watchdog-observation.ts
+  s_5cc4f9aee4bf45::t_ac38887231bfbb 22
+src/main/runtime/lark-installation-context.ts
+  s_5cc4f9aee4bf45::t_6191180f2ca5d4 11-12
+src/main/runtime/multica/issue-dots-launch-context.ts
+  s_5cc4f9aee4bf45::t_8c7b2248b925c6 38
+src/main/runtime/plugin-assistant-launch-instructions.ts
+  s_5cc4f9aee4bf45::t_13e67d21d37752 25,44,64,76-80
+src/main/runtime/role-lark-dots-channel.ts
+  s_5cc4f9aee4bf45::t_b695be9f04dcb8 14,22-62,64-80,83,90
+src/main/runtime/role-lark-dots-target.test.ts
+  s_5cc4f9aee4bf45::t_9735dba96032f0 100,102
+src/main/runtime/role-lark-dots-target.ts
+  s_5cc4f9aee4bf45::t_6ea03e6176cbfa 16,25
+src/main/runtime/rpc/methods/agent-launch-work-model.test.ts
+  s_5cc4f9aee4bf45::t_3411a0a986055a 61
+src/main/runtime/rpc/methods/assistant-cards.ts
+  s_5cc4f9aee4bf45::t_354295cb8b8cfd 29,31,56
+src/main/runtime/rpc/methods/assistant-event-subscription.ts
+  s_5cc4f9aee4bf45::t_080dfabb672c88 23,31,40
+src/main/runtime/rpc/methods/assistant-facade.ts
+  s_5cc4f9aee4bf45::t_6ad03b24552b39 40
+src/main/runtime/rpc/methods/assistant-memory.ts
+  s_5cc4f9aee4bf45::t_8e69933250255c 84,86,93,95,108,110,122,124,135,137,151,153,165,167,182-185,193,195,207,209,221,223
+src/main/runtime/rpc/methods/assistant-monitor.ts
+  s_5cc4f9aee4bf45::t_8630dc7103d56c 18-19,48,50
+src/main/runtime/rpc/methods/assistant-profile.ts
+  s_5cc4f9aee4bf45::t_b62be1f3e8a7fa 18,20,32-36
+src/main/runtime/rpc/methods/assistant-schedule.ts
+  s_5cc4f9aee4bf45::t_f3ea7092132c4d 50
+src/main/runtime/rpc/methods/assistant-source-follow-up.ts
+  s_5cc4f9aee4bf45::t_fc24de87e17302 21,23
+src/main/runtime/rpc/methods/assistant-source.ts
+  s_5cc4f9aee4bf45::t_332909e68efcad 18,20
+src/main/runtime/rpc/methods/assistant-strategies.ts
+  s_5cc4f9aee4bf45::t_7338c0c6ebb887 16,18
+src/main/runtime/rpc/methods/assistant-wake.ts
+  s_5cc4f9aee4bf45::t_f45b9777254f51 24,26
+src/main/runtime/rpc/methods/assistant.ts
+  s_5cc4f9aee4bf45::t_f90a5a4ec92c43 97-106,133-143
+src/main/runtime/rpc/methods/issue-dots-context.ts
+  s_5cc4f9aee4bf45::t_d71c021b7278f7 34,45
+src/main/runtime/rpc/methods/issue-dots-start.ts
+  s_5cc4f9aee4bf45::t_9dfbb80b72b6e2 16-18
+src/main/runtime/rpc/methods/magpie-inference.ts
+  s_5cc4f9aee4bf45::t_b25aca5b3db4f8 25,35,86-90
+src/main/runtime/runtime-assistant-automations.ts
+  s_5cc4f9aee4bf45::t_b7edbb53150722 61-62,67,75,79,110,119,133,140,224
+src/main/runtime/runtime-assistant-schedule-assessment.ts
+  s_5cc4f9aee4bf45::t_883c4c95a3b315 6,37
+src/main/runtime/runtime-jme-receivers.ts
+  s_5cc4f9aee4bf45::t_144161806c415d 23,34,42,50
+src/main/runtime/structured-agent-mcp-launch.ts
+  s_5cc4f9aee4bf45::t_84b848d4c52943 25,50
+src/main/startup/main-process-automations.ts
+  s_5cc4f9aee4bf45::t_616c9354453edb 5,13
+tests/e2e/helpers/automation-chat-reuse-test-harness.ts
+  s_5cc4f9aee4bf45::t_572db427c7179c 57,126,157
+src/main/orcad/orcad-entry.ts
+  s_5cc4f9aee4bf45::t_888fe26a8958e4 311
+src/main/plugins/plugin-assistant-journal-session-remap.ts
+  s_5cc4f9aee4bf45::t_402d4de4f1bb7f 1,109,112,117-122
+src/main/plugins/plugin-assistant-profile-binding.test.ts
+  s_5cc4f9aee4bf45::t_dad075c576a860 83,103,120,126,164
+src/main/plugins/plugin-assistant-profile-binding.ts
+  s_5cc4f9aee4bf45::t_2aec09726c2802 2,23,25,47,49,55,130,133,138-143,182,185,190-195,199,220,233,235,237,240,247-249,255,259-261,267-269
+src/main/runtime/workspaces/workspace-structured-session-host.ts
+  s_5cc4f9aee4bf45::t_fb534913c017c6 104-106
+src/main/startup/main-process-ready-runtime.ts
+  s_5cc4f9aee4bf45::t_47d6cb2199c552 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d1a198b5131f991804acd449440bd6637ceb6b77",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

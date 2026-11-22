@@ -1,0 +1,23 @@
+src/renderer/src/web/cloud-workbench-native-execution.test.ts
+  s_4ed2ad986a9386::t_6583d7632ca167 12-23,106-108
+  s_4ed2ad986a9386::t_c0d6e4b119659c 6,39-71,84-90
+  s_4ed2ad986a9386::t_6476221383f365 91-92,109-110
+src/renderer/src/web/cloud-workbench-native-execution.ts
+  s_4ed2ad986a9386::t_6583d7632ca167 4,21-25,27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0153077b9aefd0d7bc889d28388d837b09c7775a",
+  "prompts": {},
+  "sessions": {
+    "s_4ed2ad986a9386": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a11f-198b-7c31-87a3-cf6e643f8d63",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

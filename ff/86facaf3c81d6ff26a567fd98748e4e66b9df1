@@ -1,0 +1,47 @@
+mobile/src/i18n/locales/en.json
+  s_73ba0016f4defc::t_501ba0d8151dc5 6238
+src/shared/dots-localization/configuration-view.ts
+  s_73ba0016f4defc::t_b5d53d0abb8396 77-81
+src/renderer/src/components/dots/use-dots-first-configuration-targets.ts
+  s_73ba0016f4defc::t_c5829bfabc8a98 9-27,47,95,97
+src/renderer/src/components/dots/use-dots-first-configuration-auto-open.ts
+  s_73ba0016f4defc::t_872e4f76261843 11
+  s_73ba0016f4defc::t_4137a793a1a291 100,102
+src/renderer/src/web/cloud-dots-conversation-client.ts
+  s_73ba0016f4defc::t_6c614bb990afb9 92-104,106,108-112
+src/renderer/src/components/dots/DotsFirstConfiguration.tsx
+  s_73ba0016f4defc::t_7aa02b0af2bfb0 20
+  s_73ba0016f4defc::t_8854212dfb32af 75-89
+src/shared/dots-api-configuration.ts
+  s_73ba0016f4defc::t_6b4a6f1ce3dde9 46,49
+src/renderer/src/components/dots/dots-first-configuration-failure.test.ts
+  s_73ba0016f4defc::t_a64f5557efaef6 1-29
+src/renderer/src/components/dots/use-dots-first-configuration-facts.ts
+  s_73ba0016f4defc::t_a3312b477623b5 1-119
+mobile/src/i18n/locales/zh.json
+  s_73ba0016f4defc::t_501ba0d8151dc5 4278
+src/renderer/src/components/dots/dots-first-configuration-failure.ts
+  s_73ba0016f4defc::t_4e64adcbb43b52 1-44
+src/shared/dots-conversation.ts
+  s_73ba0016f4defc::t_3edc34c6b9d58f 215-218
+src/renderer/src/i18n/locales/en.json
+  s_73ba0016f4defc::t_f859a3d63c31f6 29821
+src/renderer/src/i18n/locales/zh.json
+  s_73ba0016f4defc::t_8f0d2af2e96a68 24511
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ff86facaf3c81d6ff26a567fd98748e4e66b9df1",
+  "prompts": {},
+  "sessions": {
+    "s_73ba0016f4defc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "73202a70-7427-4186-a732-eafe6e57ef6e",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

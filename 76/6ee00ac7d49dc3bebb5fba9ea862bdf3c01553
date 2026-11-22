@@ -1,0 +1,76 @@
+config/scripts/diagnostics/memory-soak/README.md
+  h_3e97fd1e211a54 1-38
+config/scripts/diagnostics/memory-soak/RESULTS.md
+  h_3e97fd1e211a54 1-42
+config/scripts/diagnostics/memory-soak/capture-heap.mjs
+  h_3e97fd1e211a54 1-41
+config/scripts/diagnostics/memory-soak/guard-process-tree.mjs
+  h_3e97fd1e211a54 1-162
+config/scripts/diagnostics/memory-soak/guard-process-tree.test.mjs
+  h_3e97fd1e211a54 1-117
+config/scripts/diagnostics/memory-soak/launch.mjs
+  h_3e97fd1e211a54 1-200
+config/scripts/diagnostics/memory-soak/launch.test.mjs
+  h_3e97fd1e211a54 1-164
+config/scripts/diagnostics/memory-soak/owned-dev.mjs
+  h_3e97fd1e211a54 1-41
+config/scripts/diagnostics/memory-soak/renderer-metrics.mjs
+  h_3e97fd1e211a54 1-45
+config/scripts/diagnostics/memory-soak/report-metrics.mjs
+  h_3e97fd1e211a54 1-108
+config/scripts/diagnostics/memory-soak/run-soak.mjs
+  h_3e97fd1e211a54 1-124
+config/scripts/diagnostics/memory-soak/summarize-heaps.mjs
+  h_3e97fd1e211a54 1-73
+src/renderer/src/components/group-chat/GroupConversationCreateForm.tsx
+  h_3e97fd1e211a54 131,134-138,140,143
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  h_3e97fd1e211a54 2,137-140,158-166
+src/renderer/src/components/group-chat/GroupConversationDialog.test.tsx
+  h_3e97fd1e211a54 48,84
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  h_3e97fd1e211a54 105-109
+src/renderer/src/components/group-chat/GroupConversationMember.fixture.tsx
+  h_3e97fd1e211a54 64-65,106,155-171
+src/renderer/src/components/group-chat/GroupConversationMember.test.tsx
+  h_3e97fd1e211a54 10,99-182
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  h_3e97fd1e211a54 53-54,120,122,128,130-137
+src/renderer/src/components/group-chat/GroupConversationMembersList.tsx
+  h_3e97fd1e211a54 1,41,56-67,97-101,104
+src/renderer/src/components/group-chat/group-conversation-role-selection.test.ts
+  h_3e97fd1e211a54 4-5,62,67-116
+src/renderer/src/components/group-chat/group-conversation-role-selection.ts
+  h_3e97fd1e211a54 3-4,46-47,50,53-57,59-61,63-69
+src/renderer/src/components/group-chat/use-group-conversation.test.ts
+  h_3e97fd1e211a54 63-91
+src/renderer/src/components/group-chat/use-group-execution.ts
+  h_3e97fd1e211a54 1,257
+src/renderer/src/components/group-chat/use-group-message-live-status.test.tsx
+  h_3e97fd1e211a54 1-283
+src/renderer/src/components/group-chat/use-group-message-live-status.ts
+  h_3e97fd1e211a54 2,66,101-103,105,178-180,183-186,214-217,222,251,253,257,265
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackDialog.fixture.tsx
+  h_3e97fd1e211a54 1-41
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackDialog.tsx
+  h_3e97fd1e211a54 27,42-44,127,168-227,229-234,247-292
+src/renderer/src/components/sidebar/sidebar-feedback/SidebarFeedbackDialog.test.tsx
+  h_3e97fd1e211a54 28,40,60,78,85,93,103-147
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 3-7,29456-29459,29474,29476
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 3-7,24171-24174,24189,24191
+src/shared/plugins/languages/protected-copy-keys.json
+  h_3e97fd1e211a54 1159-1161,1163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "766ee00ac7d49dc3bebb5fba9ea862bdf3c01553",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

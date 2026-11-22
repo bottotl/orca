@@ -1,0 +1,26 @@
+src/renderer/src/components/group-chat/GroupConversationDissolveControls.tsx
+  h_3e97fd1e211a54 191,226,265,275
+src/renderer/src/components/group-chat/GroupSquadDissolveAction.tsx
+  h_3e97fd1e211a54 1,30,43,45-48
+src/renderer/src/components/group-chat/GroupSquadRenameAction.tsx
+  h_3e97fd1e211a54 1,41,67-69
+src/renderer/src/components/group-chat/GroupThreadCardActions.tsx
+  h_3e97fd1e211a54 1,69-73,83-87,99,109,133,135-139,149,152-154
+src/renderer/src/components/group-chat/GroupThreadRenameDialog.tsx
+  h_3e97fd1e211a54 38,53-55
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 29456-29474
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 24171-24189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6469ab9e97d376ee032e42942747b566575f0902",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

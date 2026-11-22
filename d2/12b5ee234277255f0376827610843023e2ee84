@@ -1,0 +1,36 @@
+src/main/runtime/group-chat/group-conversation-squad-queued-attempts.test.ts
+  s_9cc6145d5a7d9a::t_3a2bab96d9a45a 1-36,41,45
+  s_9cc6145d5a7d9a::t_36155ea7bc0e27 37-40,42-44
+src/main/runtime/group-chat/group-conversation-squad-queued-attempts.ts
+  s_9cc6145d5a7d9a::t_71e438e176db9b 18-30
+src/renderer/src/i18n/locales/en.json
+  s_9cc6145d5a7d9a::t_93aaaaaacbc059 4815-4816
+src/renderer/src/i18n/locales/zh.json
+  s_9cc6145d5a7d9a::t_93aaaaaacbc059 4013-4014
+config/scripts/development/launch/run-electron-vite-dev.mjs
+  s_9cc6145d5a7d9a::t_71e438e176db9b 483-490
+  s_9cc6145d5a7d9a::t_0881535c3868c9 2,491-495
+src/renderer/src/components/status-bar/ssh-status-segment-copy.ts
+  s_9cc6145d5a7d9a::t_93aaaaaacbc059 5-7
+  s_9cc6145d5a7d9a::t_908d8efe8c8e08 8-12
+src/main/runtime/multica/issue-cloud-host-service.test.ts
+  s_9cc6145d5a7d9a::t_c38b5f49f4cb79 27-32
+src/main/runtime/multica/issue-cloud-host-service.ts
+  s_9cc6145d5a7d9a::t_2c033d7c6249ff 1,82,84,86-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d212b5ee234277255f0376827610843023e2ee84",
+  "prompts": {},
+  "sessions": {
+    "s_9cc6145d5a7d9a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca44-f4a4-7b20-86c7-b3ff80beaf0f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

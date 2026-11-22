@@ -1,0 +1,37 @@
+src/cli/handlers/from-issue.ts
+  s_4f36354f1976fa::t_a77e14a6ab128c 29-30,147-165
+src/renderer/src/components/dots/CloudDotsChat.tsx
+  s_4f36354f1976fa::t_7bbc171fc9412d 2,140,214-218
+src/renderer/src/components/dots/FromIssueConfirmationActions.tsx
+  s_4f36354f1976fa::t_7bbc171fc9412d 3-5,7-13,15-32
+  s_4f36354f1976fa::t_2bb0f79bd486ba 14
+  s_4f36354f1976fa::t_36c7d264d10c8f 1-2,6,33-50
+src/cli/handlers/from-issue-native-preview.test.ts
+  s_4f36354f1976fa::t_66002eb0bab1d2 1-46
+src/main/runtime/from-issue/run-from-issue-on-host.ts
+  s_4f36354f1976fa::t_2a8662431672a2 146
+  s_4f36354f1976fa::t_e9f34ebdc59cd8 8,154
+  s_4f36354f1976fa::t_e83813eebc9c2f 147
+  s_4f36354f1976fa::t_7bbc171fc9412d 149-151
+  s_4f36354f1976fa::t_a77e14a6ab128c 6-7,9-10,145,148,152-153,155-157
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_4f36354f1976fa::t_2bb0f79bd486ba 323
+  s_4f36354f1976fa::t_7bbc171fc9412d 3
+  s_4f36354f1976fa::t_656d9f709a0bb7 324-327
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f0cddb27d22d1bfb5888bb218fbb2fb18f37c6cf",
+  "prompts": {},
+  "sessions": {
+    "s_4f36354f1976fa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf38-dfff-71c3-889e-4c32bf5da9d7",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

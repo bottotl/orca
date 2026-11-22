@@ -1,0 +1,26 @@
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_0a859326e30ed0::t_e0d64436b7e458 22714-22723
+src/renderer/src/i18n/locales/zh.json
+  s_0a859326e30ed0::t_e0d64436b7e458 24624-24633
+src/renderer/src/i18n/locales/en.json
+  s_0a859326e30ed0::t_08b485a50071c4 31799-31808
+src/renderer/src/components/dots/plans/DotsPlanPanel.tsx
+  s_0a859326e30ed0::t_18fc0876a81000 82-84
+  s_0a859326e30ed0::t_bb14cf64494d70 77,80-81,85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "e9d289ecd47e2f59ab387bf56d51c5c81e17d1db",
+  "prompts": {},
+  "sessions": {
+    "s_0a859326e30ed0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f8a5-ac97-7f03-aa84-d44a070f8ac7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

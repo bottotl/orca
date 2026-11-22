@@ -1,0 +1,59 @@
+src/renderer/src/components/magpie/OxygenModelConnectButton.tsx
+  s_5cc4f9aee4bf45::t_c34278418bd741 1,60-88,90-91
+src/renderer/src/components/multica/use-issue-person-profiles.ts
+  s_5cc4f9aee4bf45::t_c34278418bd741 20-23,30-36
+src/renderer/src/components/expert-teams/SharedTeamSlotAccessPanel.tsx
+  s_5cc4f9aee4bf45::t_c34278418bd741 204-233,235-237,242-250,252
+src/renderer/src/components/multica/roles/role-avatar-field.tsx
+  s_5cc4f9aee4bf45::t_c34278418bd741 1,52-73,75
+src/renderer/src/components/multica/my-issues/batch-action-toolbar.tsx
+  s_5cc4f9aee4bf45::t_c34278418bd741 1,41-52,54-64,66-68,70
+src/renderer/src/components/magpie/JoyCodeModelConnectButton.tsx
+  s_5cc4f9aee4bf45::t_c34278418bd741 1,60-88,90-91
+src/renderer/src/components/group-chat/group-thread-host-capability.ts
+  s_5cc4f9aee4bf45::t_cdf16a4b0ecf60 1-12
+src/renderer/src/components/group-chat/use-group-execution.ts
+  s_5cc4f9aee4bf45::t_c58869c9987522 1-2,134,207-244,246
+src/renderer/src/components/missions/issue-board-host-availability.ts
+  s_5cc4f9aee4bf45::t_a23c96d33b0ed8 22-30
+src/renderer/src/components/missions/use-issue-board.ts
+  s_5cc4f9aee4bf45::t_0a97dfafebd4b2 18-21,114,175
+src/renderer/src/components/multica/use-created-issue-jme-group.tsx
+  s_5cc4f9aee4bf45::t_8b293ef986e6d1 1,25-30,32-34,36-44,46-47,49-70,73-77,79
+src/renderer/src/components/multica/use-host-issue-remote-actions.ts
+  s_5cc4f9aee4bf45::t_c66ca78c9c8e28 1,39-59,61-72,74-85,87-101,103-124,128
+src/renderer/src/components/multica/use-host-issue.ts
+  s_5cc4f9aee4bf45::t_f44c7667d02f98 1,214-222,224-237,239
+src/renderer/src/components/multica/use-issue-comment-delivery.ts
+  s_5cc4f9aee4bf45::t_d20b6d798ea77f 1,72-105,107
+src/renderer/src/components/multica/use-issue-remote-execution.ts
+  s_5cc4f9aee4bf45::t_00c4b34e1f7f9e 1,93-100,102-108,110-112,114-139
+src/renderer/src/components/native-chat/MulticaChatSession.tsx
+  s_5cc4f9aee4bf45::t_3ea42df0d6dd59 1,47-48,50-91,93
+src/renderer/src/components/native-chat/use-multica-chat-session-send.ts
+  s_5cc4f9aee4bf45::t_157c590e9e683b 34,43-46,49
+src/renderer/src/components/native-chat/use-multica-chat-session.ts
+  s_5cc4f9aee4bf45::t_030c8fcdb56275 1,87-97,100-104,106-123,126-128,131-132,134-147,149,152
+src/renderer/src/components/shared-context/use-shared-context-resource.ts
+  s_5cc4f9aee4bf45::t_5863bba379c42f 1,38-46,48-60,62
+src/renderer/src/lib/async-action-cleanup.ts
+  s_5cc4f9aee4bf45::t_97c5d19d152c5e 1,12-21
+src/renderer/src/web/CloudWorkbenchComputer.tsx
+  s_5cc4f9aee4bf45::t_f41d87155757ec 1,41-43,47-49,53,55,57-63,65-106,108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a1408306dde8b7ba765dd68fff55ed2ca9b4b572",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

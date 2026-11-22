@@ -1,0 +1,18 @@
+config/main-sync-fs-baseline.txt
+  h_851b282587dcc2 113,621
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 29124-29125
+src/renderer/src/store/projects/coding-cloud-clone-error.test.ts
+  h_851b282587dcc2 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a7ce51e0f088258ccaf83c10372422ec5325e3f6",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+src/main/runtime/rpc/server/pairing/network/pairing-network-interfaces.ts
+  s_98d4975231d480::t_ea023a56c8bf56 4-5,86,88-91
+src/shared/pairing-address-auto-selection.test.ts
+  s_98d4975231d480::t_e92d42e63c4a00 76-87
+src/shared/pairing-address-auto-selection.ts
+  s_98d4975231d480::t_d21a7130df6d99 31-39,50-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6c341a4974b3ddfcd5d817d61b010790a4c8670a",
+  "prompts": {},
+  "sessions": {
+    "s_98d4975231d480": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "a7218eeb-caf6-4dc2-abd9-a211606eaec6",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+src/main/runtime/runtime-rpc-mobile-role-configuration.test.ts
+  s_ba7352ed045b99::t_ed256980ab3568 190,256,298
+src/shared/remote-runtime/protocol/protocol-version.ts
+  s_5882c39453ffc3::t_29905d2386a7d8 1,99
+src/shared/remote-runtime/protocol/web-runtime-client-capabilities.ts
+  s_5882c39453ffc3::t_914ee20954398c 2-3,29-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c6bb2855cc57be554e26e81b78d4a7b0850ee9f2",
+  "prompts": {},
+  "sessions": {
+    "s_5882c39453ffc3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e83e-a77f-79e1-a569-c43a8b61f412",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_ba7352ed045b99": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e893-cc21-7cb0-92b6-53931004c127",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

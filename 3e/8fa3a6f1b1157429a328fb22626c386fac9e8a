@@ -1,0 +1,43 @@
+src/main/orcad/orcad-multica-daemon-client.ts
+  s_7e57966c39f990::t_78c2c41c19c72d 40-52,59-60,67-68
+src/main/orcad/orcad-multica-daemon-task-exec.test.ts
+  s_7e57966c39f990::t_139119203d787a 1-3,8-10,14-15,20-90
+src/main/orcad/orcad-multica-daemon-task-exec.ts
+  s_7e57966c39f990::t_b3a196f5998e54 1-5,7,16-127,129-130,132-173
+src/main/orcad/orcad-multica-repocache.ts
+  s_7e57966c39f990::t_ac09a77f011c50 1-127
+src/main/runtime/multica/host-role-cloud-sync.ts
+  s_7e57966c39f990::t_bebd88bceeae5f 16,111-118
+src/main/runtime/multica/role-cloud-projection-bindings.test.ts
+  s_7e57966c39f990::t_b50f9060034ff9 1-36
+src/main/runtime/multica/role-cloud-projection-bindings.ts
+  s_7e57966c39f990::t_89df808301b7be 1-88
+src/renderer/src/components/multica/roles/cloud-my-host-roles-browse.tsx
+  s_7e57966c39f990::t_aa7253e96ce6f0 127-141
+src/renderer/src/components/multica/roles/role-detail-page.tsx
+  s_7e57966c39f990::t_bce81317e6eed6 159-163,205-209,211-216
+src/renderer/src/components/multica/roles/role-list.tsx
+  s_7e57966c39f990::t_1f7bd79352962c 299-303,309
+src/shared/multica/my-host-roles.ts
+  s_7e57966c39f990::t_ac9d1e10d3bdc1 6-19,31-36,88-90
+src/shared/multica/role-cloud-projection-label.test.ts
+  s_7e57966c39f990::t_f4dbeb68c59923 1-11
+src/shared/multica/role-cloud-projection-label.ts
+  s_7e57966c39f990::t_b1ab8c77365ebc 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3e8fa3a6f1b1157429a328fb22626c386fac9e8a",
+  "prompts": {},
+  "sessions": {
+    "s_7e57966c39f990": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6035304e-e9bf-4e02-b9f9-7c5316b0914a",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

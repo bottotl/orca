@@ -1,0 +1,46 @@
+src/renderer/src/web/paired-root.tsx
+  s_8d72c15822336d::t_19739fcd0267fe 79,83,127-133
+src/main/runtime/workspaces/process-listing/runtime-worktree-ps-summaries.ts
+  s_8d72c15822336d::t_d80cb4608f8552 65-70,108
+src/main/native-chat/agent-session-wire/structured-agent-session-entry-delegates.ts
+  s_8d72c15822336d::t_b029434a9a9396 25
+src/main/runtime/mobile-desktop-relay/mobile-desktop-relay-phone-forward.ts
+  s_8d72c15822336d::t_b029434a9a9396 11,30-31
+src/main/claude/claude-rewind-transcript.ts
+  s_8d72c15822336d::t_d80cb4608f8552 142
+src/main/orcad/orcad-multica-repocache.ts
+  s_8d72c15822336d::t_0fb45cdc3d0791 9,34-36
+src/main/plugins/plugin-cli-update.ts
+  s_8d72c15822336d::t_b029434a9a9396 50-51
+  s_8d72c15822336d::t_003f0c45533681 52-54
+src/main/runtime/rpc/dispatcher-unary-call.ts
+  s_8d72c15822336d::t_b029434a9a9396 67-68
+src/preload/api/runtime-api.ts
+  s_8d72c15822336d::t_19739fcd0267fe 122
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-path-policy-control.tsx
+  s_8d72c15822336d::t_19739fcd0267fe 17,20-23,38
+src/shared/remote-runtime/connection/race-direct-endpoint-upgrade.ts
+  s_8d72c15822336d::t_f77c50945d3b42 132
+src/shared/remote-runtime/requests/remote-runtime-dial-log.ts
+  s_8d72c15822336d::t_92b0e787990da9 16
+src/shared/remote-runtime/requests/remote-runtime-path-connector.ts
+  s_8d72c15822336d::t_522c053da73c84 184
+src/shared/remote-runtime/requests/remote-runtime-request-websocket.ts
+  s_8d72c15822336d::t_1dcfb74467bcc4 57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0ce4fb8e655535f199bb71f3050f9dcf40cb799d",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

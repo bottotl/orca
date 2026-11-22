@@ -1,0 +1,165 @@
+src/renderer/src/components/browser-pane/remote-host-control/remote-host-browser-control-notice.ts
+  s_5cc4f9aee4bf45::t_bf91a094e71f28 24,53
+src/renderer/src/components/dots/DotsPage.tsx
+  s_5cc4f9aee4bf45::t_1aa59145456fab 300
+src/renderer/src/components/editor/git-graph/git-graph-commit-action-copy.ts
+  s_5cc4f9aee4bf45::t_b79daec87cabd4 20
+src/renderer/src/components/editor/git-graph/git-graph-filter.tsx
+  s_5cc4f9aee4bf45::t_0255902de5e591 218
+src/renderer/src/components/feature-wall/agent-capability-setup-rows.tsx
+  s_5cc4f9aee4bf45::t_ee1bbfdc1ceda6 25,41
+src/renderer/src/components/group-chat/GroupCloudBorrowedRolePanel.tsx
+  s_5cc4f9aee4bf45::t_35898eef9a4d12 60,65,76
+src/renderer/src/components/group-chat/GroupConversationCreateForm.tsx
+  s_5cc4f9aee4bf45::t_b92909f660b39e 120
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_5cc4f9aee4bf45::t_c7fa2178c2c4c2 191,220,261-264
+src/renderer/src/components/group-chat/GroupConversationDetailsHeader.tsx
+  s_5cc4f9aee4bf45::t_36cf64957364e6 39-42,84
+src/renderer/src/components/group-chat/GroupConversationJme.tsx
+  s_5cc4f9aee4bf45::t_4ff17d07ac42a7 87
+src/renderer/src/components/group-chat/GroupConversationLiveFeed.tsx
+  s_5cc4f9aee4bf45::t_ef91731db0667f 80
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  s_5cc4f9aee4bf45::t_0a2f1a468720da 111-113
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_5cc4f9aee4bf45::t_5ff24751b070ce 79-80,85,95,101-105,131,133
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_5cc4f9aee4bf45::t_af4742ffc9e47e 223,228,233,243,251,257,261,269,314,336-337,385
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  s_5cc4f9aee4bf45::t_a1eff1574b1c1c 103,107-110
+src/renderer/src/components/group-chat/GroupExecutionErrorNotice.tsx
+  s_5cc4f9aee4bf45::t_4f579c3e0cb99b 13-16,35,44
+src/renderer/src/components/group-chat/GroupMessageSender.tsx
+  s_5cc4f9aee4bf45::t_0025b5dfef48ad 16,22
+src/renderer/src/components/group-chat/GroupMyHostsRolePanel.tsx
+  s_5cc4f9aee4bf45::t_25825359f83cb6 88,133,185
+src/renderer/src/components/group-chat/GroupThreadNavigation.tsx
+  s_5cc4f9aee4bf45::t_eae356d93598c8 38,121
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  s_5cc4f9aee4bf45::t_f744765de95041 88-92,109-111,122,128,164,195,216,240,259,262,267,272,277
+src/renderer/src/components/group-chat/group-role-borrowed-select.ts
+  s_5cc4f9aee4bf45::t_324d1fddd53f6b 12,15,18,20
+src/renderer/src/components/macos-update-requirement/MacosUpdateRequirementDialog.tsx
+  s_5cc4f9aee4bf45::t_b1e2107fab5f96 65,72,85,113
+src/renderer/src/components/maintenance/update-card/UpdateCardStateContent.tsx
+  s_5cc4f9aee4bf45::t_38b795b5e2c14e 72
+src/renderer/src/components/multica/roles/cloud-digital-employee-browse.tsx
+  s_5cc4f9aee4bf45::t_c2e3ad28372429 184,189,225,241
+src/renderer/src/components/multica/roles/cloud-my-host-roles-browse.tsx
+  s_5cc4f9aee4bf45::t_c4015cda23cfe1 52,58,75,79,83,93,108,118-119,124,159-160
+src/renderer/src/components/multica/roles/role-avatar-gallery.tsx
+  s_5cc4f9aee4bf45::t_98174a8c0ae1ac 40-43
+src/renderer/src/components/multica/roles/role-collaboration-chrome.tsx
+  s_5cc4f9aee4bf45::t_3a182d30282b72 86,91,96,121,126,160
+src/renderer/src/components/multica/roles/role-collaboration-lists.tsx
+  s_5cc4f9aee4bf45::t_421ff3a0ef6551 66,78-79,85,89,116,128,132,168,171,173,196,204,206,210-213,219,223,234,267,270,274,282,285,302,310,323,326,328,345
+src/renderer/src/components/multica/roles/role-collaboration-panel-view.tsx
+  s_5cc4f9aee4bf45::t_d5850292867436 86,89,97,104-105,109,117,119-122,131,136,156,158,161,164
+src/renderer/src/components/multica/roles/role-collaboration-status.ts
+  s_5cc4f9aee4bf45::t_358bdb736756a8 31,34,36,61,64,67,69,87,92-93,95,113,117-120
+src/renderer/src/components/multica/roles/role-custom-args.tsx
+  s_5cc4f9aee4bf45::t_6e9443e22727a0 52
+src/renderer/src/components/multica/roles/role-digital-employee-card.tsx
+  s_5cc4f9aee4bf45::t_54223719cd984a 86,95,177-178
+src/renderer/src/components/multica/roles/role-digital-employee-toolbar.tsx
+  s_5cc4f9aee4bf45::t_e30619d88a85c2 141,144
+src/renderer/src/components/multica/roles/role-integrations.tsx
+  s_5cc4f9aee4bf45::t_2d403e3c1ef474 122,137-140
+src/renderer/src/components/multica/roles/role-list-cards.tsx
+  s_5cc4f9aee4bf45::t_d6a021c6d442bd 47
+src/renderer/src/components/multica/roles/role-list-cells.tsx
+  s_5cc4f9aee4bf45::t_a4c4ff2e87f661 18,21,23,37,44,50,53
+src/renderer/src/components/multica/roles/role-list-row-actions.tsx
+  s_5cc4f9aee4bf45::t_aca2949794fee1 39,48,52
+src/renderer/src/components/multica/roles/role-list-table.tsx
+  s_5cc4f9aee4bf45::t_183ce40d6466c5 60,69,72,75,78,85,92,99,102,108,162,171-175
+src/renderer/src/components/multica/roles/role-list-toolbar.tsx
+  s_5cc4f9aee4bf45::t_8ea3495ef9d3ae 75,98-99,109,113,120-121,127,131,143,147,152,158,164,170,174-175,178,180
+src/renderer/src/components/multica/roles/role-list.tsx
+  s_5cc4f9aee4bf45::t_3b65bcda92e81d 133-134,179,197,202,207
+src/renderer/src/components/multica/roles/role-manager.tsx
+  s_5cc4f9aee4bf45::t_7a933a6e74f3ab 32,58
+src/renderer/src/components/multica/roles/role-nav.tsx
+  s_5cc4f9aee4bf45::t_e1ed39ba30562e 87
+src/renderer/src/components/multica/roles/role-plugin-install.tsx
+  s_5cc4f9aee4bf45::t_3b2c79fb4c4d43 130
+src/renderer/src/components/multica/roles/role-project-access.tsx
+  s_5cc4f9aee4bf45::t_7b44a6b9e81b5b 210,272
+src/renderer/src/components/multica/roles/role-properties-panel.tsx
+  s_5cc4f9aee4bf45::t_8f3bc791f089dc 52
+src/renderer/src/components/multica/roles/role-request-review.tsx
+  s_5cc4f9aee4bf45::t_5ac9cbf8a788e5 57,61,84
+src/renderer/src/components/multica/roles/role-work-sections.tsx
+  s_5cc4f9aee4bf45::t_33c14b4875423f 38,40
+src/renderer/src/components/multica/roles/role-xteam-skills.tsx
+  s_5cc4f9aee4bf45::t_1e701def8bac55 192
+src/renderer/src/components/plugins/presentation/plugin-consent-copy.ts
+  s_5cc4f9aee4bf45::t_7c7bf653887473 32
+src/renderer/src/components/settings/accounts/codex/accounts-pane-codex-section.tsx
+  s_5cc4f9aee4bf45::t_29eb158444c4d8 75
+src/renderer/src/components/settings/mobile/pairing/MobilePairedDevicesSection.tsx
+  s_5cc4f9aee4bf45::t_be761ff0799ef8 51,58
+src/renderer/src/components/settings/updates/GeneralUpdateSettingsSection.tsx
+  s_5cc4f9aee4bf45::t_aae5f15144b5c6 210
+src/renderer/src/components/status-bar/remote-host-connection-status.ts
+  s_5cc4f9aee4bf45::t_94f7c724b62ee2 96,101
+src/renderer/src/components/team/TeamPage.tsx
+  s_5cc4f9aee4bf45::t_45517292523beb 24,163,184,200-201
+src/renderer/src/components/terminal-pane/errors/terminal-error-display.ts
+  s_5cc4f9aee4bf45::t_6fb4552f75f3e8 134,168,172,179,191
+src/renderer/src/components/terminal-pane/pty-transport/remote-runtime/recovery/TerminalRemoteRuntimeReconnectBanner.tsx
+  s_5cc4f9aee4bf45::t_9170ec7e6651ba 71,75
+src/renderer/src/i18n/en-runtime-required.json
+  s_5cc4f9aee4bf45::t_dcffe23125d7f6 804,1275,2114
+src/renderer/src/i18n/locales/de.json
+  s_5cc4f9aee4bf45::t_ad35ab93b37723 6183
+src/renderer/src/i18n/locales/en.json
+  s_5cc4f9aee4bf45::t_cf40345bd7a242 607,1275,6328,6512,8642,19489-19490,22122,22179,22231,22234,22371,22399,22450,24433,26128,29114,29503,29757,29759,29763,29862,29992
+src/renderer/src/i18n/locales/es.json
+  s_5cc4f9aee4bf45::t_256afcb31fce8f 5783,7894,8745
+src/renderer/src/i18n/locales/fr.json
+  s_5cc4f9aee4bf45::t_287680131fd5bc 6023,8155,9012
+src/renderer/src/i18n/locales/ja.json
+  s_5cc4f9aee4bf45::t_88b2f59882b7b6 5540,7640,8490
+src/renderer/src/i18n/locales/ko.json
+  s_5cc4f9aee4bf45::t_fe75c73d9561c8 5540,7603,8453
+src/renderer/src/i18n/locales/pt.json
+  s_5cc4f9aee4bf45::t_e0bb1c3353fa36 1475,7335,11688
+src/renderer/src/i18n/locales/ru.json
+  s_5cc4f9aee4bf45::t_eee54aeb089461 6467
+src/renderer/src/i18n/locales/tr.json
+  s_5cc4f9aee4bf45::t_a40655ed6e08eb 6167
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_5cc4f9aee4bf45::t_f2c3e7ea6aa1b0 6027
+src/renderer/src/i18n/locales/zh.json
+  s_5cc4f9aee4bf45::t_fc38f7cef699a3 5587,7654,19271,21114,23996,24188,24223,24225,24381,24477,24538,24729,24859
+src/renderer/src/lib/git-graph-tab.ts
+  s_5cc4f9aee4bf45::t_aee4bd87eaee6d 117
+src/renderer/src/runtime/source-control/git/git-commit-actions-capability.ts
+  s_5cc4f9aee4bf45::t_1dcf6699d207ed 33
+src/renderer/src/ssh/ssh-host-setup-remedy-copy.ts
+  s_5cc4f9aee4bf45::t_a7c779bd7c33c6 14,19,24,29
+src/renderer/src/web/CloudGroupChatShell.tsx
+  s_5cc4f9aee4bf45::t_860accccc0a3b0 81
+src/renderer/src/web/web-runtime-client-error.ts
+  s_5cc4f9aee4bf45::t_02e4c8611cb7bd 72
+src/shared/dots-localization/configuration-view.ts
+  s_5cc4f9aee4bf45::t_4cf05692b59bd9 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "182dc2aba1998e35e7d3b2948dcd8bd483d9a5df",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

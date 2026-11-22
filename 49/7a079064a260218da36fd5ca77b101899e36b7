@@ -1,0 +1,33 @@
+src/main/bmkb-bridge/bmkb-bridge-library.ts
+  s_a035b20469b6cb::t_812ca0174d2892 96,98,177
+src/main/bmkb-bridge/bmkb-bridge-mcp.test.ts
+  s_a035b20469b6cb::t_2a7e3ee1f6eed9 50,57,62,67,77,82-87,92
+src/main/bmkb-bridge/bmkb-bridge-mcp.ts
+  s_a035b20469b6cb::t_7af2e41549ff33 3,20-22,27
+src/main/runtime/bmkb-mcp-launch.test.ts
+  s_a035b20469b6cb::t_b312f6de7b72cb 51,63-64,69,87
+src/main/runtime/bmkb-mcp-launch.ts
+  s_a035b20469b6cb::t_ae6e444d5fddc1 10-13
+src/main/runtime/structured-agent-mcp-launch.ts
+  s_a035b20469b6cb::t_fc881835963096 25,50
+src/main/runtime/terminal/launch/terminal-agent-bmkb-mcp-config.ts
+  s_a035b20469b6cb::t_72e3681c4a738c 67
+src/main/runtime/workspaces/workspace-structured-session-host.ts
+  s_a035b20469b6cb::t_aa1754ce5b21ff 102,106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "497a079064a260218da36fd5ca77b101899e36b7",
+  "prompts": {},
+  "sessions": {
+    "s_a035b20469b6cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1c5-30d6-7492-863b-e94168906c87",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@zbmac-kw4fxwh96j.0.40.255.10.in-addr.arpa>"
+    }
+  }
+}

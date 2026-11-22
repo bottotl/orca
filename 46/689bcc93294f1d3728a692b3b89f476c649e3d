@@ -1,0 +1,23 @@
+src/renderer/src/web/CloudRoleTemplateOwner.test.tsx
+  s_bc7ce21b83a41b::t_fb0b33de904698 2-4,8-14
+  s_bc7ce21b83a41b::t_0c7cc167082938 15
+src/renderer/src/web/CloudRoleTemplateMarketplace.test.tsx
+  s_bc7ce21b83a41b::t_fb0b33de904698 2-4,8-14,71-75,77,79
+  s_bc7ce21b83a41b::t_20cfb5cae31e69 76,78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "46689bcc93294f1d3728a692b3b89f476c649e3d",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

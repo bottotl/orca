@@ -1,0 +1,26 @@
+src/shared/agent-session-caller-method.ts
+  s_4937023feae624::t_6613e16b1b4a1e 16-17
+src/cli/runtime/assistant-session-envelope.test.ts
+  s_4937023feae624::t_6613e16b1b4a1e 59,65-68,137-143,145
+  s_4937023feae624::t_ae8d9ff7865ffb 144
+docs/dots-general-implementation.md
+  s_4937023feae624::t_047e8f43efe047 17
+docs/dots-v5-cloud-release.md
+  s_4937023feae624::t_8bfd2ca6e08125 42-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dcce36d362a078a7854f0f039cd915879d3d42a9",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

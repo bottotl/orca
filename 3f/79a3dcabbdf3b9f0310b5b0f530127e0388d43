@@ -1,0 +1,26 @@
+src/main/runtime/rpc/server/runtime-rpc-lifecycle.ts
+  s_8d72c15822336d::t_05e609664718cd 301-302
+  s_8d72c15822336d::t_b7e20baf76c966 290-300,303-307
+src/main/runtime/rpc/server/runtime-rpc-mobile-socket-wiring-construct.ts
+  s_8d72c15822336d::t_b7e20baf76c966 26,28,39,43,69,82,99,110
+  s_8d72c15822336d::t_d7f3cd7e57c344 25
+src/main/runtime/rpc/methods/orchestration/worker/local-worker-start-dispatch-run.ts
+  s_8d72c15822336d::t_0b4a2f1a9a25da 26-50
+  s_8d72c15822336d::t_488992e328da4e 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3f79a3dcabbdf3b9f0310b5b0f530127e0388d43",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

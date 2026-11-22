@@ -1,0 +1,28 @@
+src/renderer/src/components/worktree-jump/group-search-access-loss.test.tsx
+  h_3e97fd1e211a54 1-212
+src/renderer/src/components/worktree-jump/use-group-content-search.test.tsx
+  h_3e97fd1e211a54 6,30,40,51
+src/renderer/src/components/worktree-jump/use-group-content-search.ts
+  h_3e97fd1e211a54 10-11,58-62,76
+src/renderer/src/components/worktree-jump/use-group-palette-selection.test.tsx
+  h_3e97fd1e211a54 14,47,67,83-88
+src/renderer/src/components/worktree-jump/use-group-palette-selection.ts
+  h_3e97fd1e211a54 9-10,14-15,20,36-39,43-45,78-79,89
+src/renderer/src/components/worktree-jump/use-worktree-jump-palette-controller.ts
+  h_3e97fd1e211a54 137
+src/renderer/src/components/worktree-jump/use-worktree-jump-palette-group-search.ts
+  h_3e97fd1e211a54 3,19-21,27-44,51-55,57-58,62-63,72,75-76,79-90,92-93
+src/renderer/src/components/worktree-jump/use-worktree-jump-palette-selection-actions.ts
+  h_3e97fd1e211a54 2,31-34,39,66-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "05b1825cd71949ca8d0c90a6cebc09f830c77d2b",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

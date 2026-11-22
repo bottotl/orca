@@ -1,0 +1,22 @@
+src/renderer/src/runtime/group-conversation-client.ts
+  s_2beb75e398de40::t_4cd32201557567 264
+  s_2beb75e398de40::t_44ff197ce7f080 39,41
+src/shared/group-chat/group-conversation-request.ts
+  s_2beb75e398de40::t_fd157e8c8ee80e 285
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7a3e39ae6fd3400184fe95a602893dbdccc87a96",
+  "prompts": {},
+  "sessions": {
+    "s_2beb75e398de40": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8bf8dc0d-5626-4115-a1f4-33a2583eceb0",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

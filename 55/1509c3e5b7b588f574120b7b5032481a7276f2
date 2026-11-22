@@ -1,0 +1,27 @@
+src/renderer/src/components/dots/DotsPage.tsx
+  s_981669101c9b9a::t_e7e89bcbff368d 320
+src/renderer/src/components/dots/NativeAssistantActivity.tsx
+  s_981669101c9b9a::t_82845833863268 37,39-42,49,71-76,136,138,144-149,152-155
+src/renderer/src/components/dots/NativeAssistantOverview.fixture.tsx
+  s_981669101c9b9a::t_0caea8cedf649f 1-110
+src/renderer/src/components/dots/NativeAssistantOverview.tsx
+  s_981669101c9b9a::t_3901f23aaec02c 62-67,85-86,98,123-124,141,162,166,199-203,213,219,245-251,254
+src/renderer/src/components/dots/NativeAssistantWorkModel.tsx
+  s_981669101c9b9a::t_06d07e22cb7c3a 203,222,226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "551509c3e5b7b588f574120b7b5032481a7276f2",
+  "prompts": {},
+  "sessions": {
+    "s_981669101c9b9a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a028-a4d6-7fd0-8ade-389ce9e00249",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/main/automations/assistant-event-task-delivery.test.ts
+  s_4937023feae624::t_d58b0e5738c828 27,29,34,74,110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f1d8688ed12919af7d87251e3f459436831c8698",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

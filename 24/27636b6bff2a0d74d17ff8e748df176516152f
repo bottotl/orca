@@ -1,0 +1,60 @@
+src/main/runtime/mission/mission-store.ts
+  s_5cc4f9aee4bf45::t_eeb01e2a2c5c42 242-243
+  s_5cc4f9aee4bf45::t_272f40af929789 230-231
+  s_5cc4f9aee4bf45::t_1306c60eeb78e6 3,15-21,132,137,141-146,152,154,156,228-229,232-239,241,244-258
+src/main/runtime/mission/mission-store.test.ts
+  s_5cc4f9aee4bf45::t_eeb01e2a2c5c42 164-169,174-175,178-183
+  s_5cc4f9aee4bf45::t_601e40820ecd7c 30-31,62-63,89-91,100-101,103,108,113,115-116,123,125-126,128,132,140,155-156,162,188,191-194,200-201
+src/main/runtime/mission/mission-start.ts
+  s_5cc4f9aee4bf45::t_66aa7d6aa7c97d 26
+src/main/runtime/mission/mission-workspace-cleanup.test.ts
+  s_5cc4f9aee4bf45::t_10b335b4655a9b 37-38,69,94,105,115,120,138-140,156,158,171-172,194-195,206,211,216,230
+src/main/runtime/mission/xingyun-mission-creation.test.ts
+  s_5cc4f9aee4bf45::t_96a2ac95fb3167 145,159
+src/main/runtime/mission/xingyun-mission-creation.ts
+  s_5cc4f9aee4bf45::t_0de7e103382c4b 103
+src/main/runtime/mission/xingyun-mission-progression.ts
+  s_5cc4f9aee4bf45::t_1291d12e268c11 78
+src/main/runtime/mission/xingyun-mission-scheduler.test.ts
+  s_5cc4f9aee4bf45::t_f36ac42ba507a8 57-83
+src/main/runtime/rpc/methods/mission-controller.test.ts
+  s_5cc4f9aee4bf45::t_c2693fc7607084 145,368
+src/main/runtime/rpc/methods/mission-delegation-create.ts
+  s_5cc4f9aee4bf45::t_3808c1fe998731 65
+src/main/runtime/rpc/methods/mission-delegation-message.ts
+  s_5cc4f9aee4bf45::t_85f3c01a8b4e62 59,80
+src/main/runtime/rpc/methods/mission-delegation-report.test.ts
+  s_5cc4f9aee4bf45::t_3f6b7e2c5e8431 44
+src/main/runtime/rpc/methods/mission-delegation.ts
+  s_5cc4f9aee4bf45::t_006406784e54c5 63,138
+src/main/runtime/rpc/methods/mission-edit.ts
+  s_5cc4f9aee4bf45::t_355a315287acd2 36
+src/main/runtime/rpc/methods/mission-execution-preparation.ts
+  s_5cc4f9aee4bf45::t_622af457efbcb2 127
+src/main/runtime/rpc/methods/mission-profile.test.ts
+  s_5cc4f9aee4bf45::t_dfbf450de8ab18 114,170
+src/main/runtime/rpc/methods/mission-resources.ts
+  s_5cc4f9aee4bf45::t_275890bfc1b489 36,130
+src/main/runtime/rpc/methods/mission-sedimentation.ts
+  s_5cc4f9aee4bf45::t_20da2f044bf570 74,81,110-139,141
+src/main/runtime/rpc/methods/mission.test.ts
+  s_5cc4f9aee4bf45::t_0b253574e5613c 112,148-160,170,195,262,285,299,390,448,467,541,552,568,614
+src/main/runtime/rpc/methods/mission.ts
+  s_5cc4f9aee4bf45::t_7a937aaaefade6 70,155,169,196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2427636b6bff2a0d74d17ff8e748df176516152f",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

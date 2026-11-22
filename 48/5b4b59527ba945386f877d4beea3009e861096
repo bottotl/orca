@@ -1,0 +1,88 @@
+src/renderer/src/components/dots/DotsBackendMigration.tsx
+  s_bc94baed5c408a::t_43729441cc0084 52-54
+  s_bc94baed5c408a::t_59818de9a6c090 1,26-27,51,55-56,232-240
+src/main/runtime/cloud-dots-migration-http-fixture.ts
+  s_bc94baed5c408a::t_1c804560d6695f 3-5,37-38,45-70,72-74,76-78,80-83,85-89
+  s_bc94baed5c408a::t_8ede059c72f573 71,75,79,84,90-104
+src/main/runtime/runtime-rpc/runtime-rpc-mobile-method-routing.ts
+  s_14ce6e44274e30::t_c6d49905772900 83
+src/packages/dots-runtime/test/native-migration-fixture.mjs
+  s_14ce6e44274e30::t_980881984892b9 1-10,14-45,49-53,55-68
+  s_14ce6e44274e30::t_59e9aa79c3cb04 11-13,46-48
+  s_14ce6e44274e30::t_b9d7c654f3b69a 54
+src/main/plugins/cloud-dots-plan-definition.ts
+  s_bc94baed5c408a::t_9df33807134fe8 11
+  s_14ce6e44274e30::t_c6d49905772900 1-10,12-32
+src/renderer/src/components/dots/DotsPlanTarget.tsx
+  s_bc94baed5c408a::t_43729441cc0084 32-34,40-53,58,103-105
+  s_14ce6e44274e30::t_b3f2e78263f122 76-79
+  s_bc94baed5c408a::t_c2dca3150ab41f 85-89,93,128
+  s_14ce6e44274e30::t_3d8d55cf1d1d1b 1-31,35-39,54-57,59-75,80-84,90-92,94-102,106-127,129-133
+docs/dots-independent-runtime-progress.md
+  s_14ce6e44274e30::t_79806904c940c4 408-415
+src/packages/dots-runtime/test/runtime.test.mjs
+  s_14ce6e44274e30::t_48a5e79ec63696 10,30-31,224,343
+  s_14ce6e44274e30::t_f00853413bfcb4 344-346
+src/main/plugins/cloud-dots-migration-inspection.ts
+  s_14ce6e44274e30::t_c6d49905772900 1,65
+src/main/plugins/cloud-dots-plan-preparation.ts
+  s_14ce6e44274e30::t_c6d49905772900 4,8
+  s_bc94baed5c408a::t_f15ec615f1efbc 1-3,5-7,9-95
+src/shared/dots-backend-migration.ts
+  s_bc94baed5c408a::t_f15ec615f1efbc 4-36,42-44,69
+src/main/runtime/rpc/methods/assistant.ts
+  s_14ce6e44274e30::t_c6d49905772900 1,4-7,93-129
+  s_bc94baed5c408a::t_c90fbb84aaec30 130-131
+src/main/runtime/rpc/session-host-identity-method.ts
+  s_14ce6e44274e30::t_c6d49905772900 4
+src/main/runtime/cloud-dots-defaults.test.ts
+  s_bc94baed5c408a::t_03e1de0740963e 1,434
+  s_bc94baed5c408a::t_aa872a9b12e720 428-433,435-437,439
+  s_bc94baed5c408a::t_c2f6c26189be9b 438
+src/renderer/src/components/dots/DotsBackendMigration.fixture.tsx
+  s_bc94baed5c408a::t_6630aabd6f5c8a 13,30,64-74,78
+  s_bc94baed5c408a::t_411f3cc1d51f5a 75-77,79-86,128
+src/renderer/src/runtime/runtime-assistant-client.ts
+  s_14ce6e44274e30::t_c6d49905772900 1,99-103
+src/main/runtime/cloud-dots-plan-preparation-fixture.ts
+  s_bc94baed5c408a::t_03e1de0740963e 1-18,20,60-61,126,159-160,162-163,165
+  s_bc94baed5c408a::t_3c1b7f1663e34c 111
+  s_bc94baed5c408a::t_664c9b53491b78 19,30,138-140
+  s_bc94baed5c408a::t_2c7fc0519e141c 21-29,31-59,62-110,112-125,127-137,141-158,161,164
+src/renderer/src/i18n/locales/en.json
+  s_14ce6e44274e30::t_8e2fb4deb1ea72 28895-28899
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_14ce6e44274e30::t_3b8f0cfb1b0bc7 22890-22894
+src/renderer/src/i18n/locales/zh.json
+  s_14ce6e44274e30::t_ce26eb58eb1988 23984-23988
+src/shared/dots-migration-session.ts
+  s_bc94baed5c408a::t_74401c7d580e06 9-13,99-134
+src/shared/plugins/languages/protected-copy-keys.json
+  s_14ce6e44274e30::t_d6d07602e8ed99 1096-1099
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_bc94baed5c408a::t_6ed6db4ca9559f 52,1159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "485b4b59527ba945386f877d4beea3009e861096",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_bc94baed5c408a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a6-09cc-7140-a939-17da26e248cd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

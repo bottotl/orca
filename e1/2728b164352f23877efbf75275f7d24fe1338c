@@ -1,0 +1,35 @@
+issues-web-client-evidence/REPORT.md
+  s_7990be529998ac::t_4046e39db4c1a7 5,9-11,13,15,17,19,21-54,57
+  s_6649a7b52027fb::t_5686d29f659f83 1-4,6-8,12,14,16,18,20,55-56
+issues-web-client-evidence/vite.acceptance.config.ts
+  s_7990be529998ac::t_436e332c5b98fe 5-35
+  s_7990be529998ac::t_2d5b4ae669cd74 1-4,36
+issues-web-client-evidence/role-result.json
+  s_7990be529998ac::t_201732b336e604 1-15
+issues-web-client-evidence/squad-result.json
+  s_7990be529998ac::t_bf59dffb442663 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e12728b164352f23877efbf75275f7d24fe1338c",
+  "prompts": {},
+  "sessions": {
+    "s_6649a7b52027fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca4d-4149-7331-acf2-b4014a4f378f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_7990be529998ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca50-7721-7c32-b6a1-c634ebe60093",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

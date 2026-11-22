@@ -1,0 +1,19 @@
+src/main/plugins/plugin-assistant-profile-binding.ts
+  s_a14d82f4e56cdb::t_82afd046003b6b 55-65,73,75-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "77fffd94c17f9f5faf99aab71824a9a702378918",
+  "prompts": {},
+  "sessions": {
+    "s_a14d82f4e56cdb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8dd-d48f-76f2-84d2-485a26734ccf",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

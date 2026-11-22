@@ -1,0 +1,29 @@
+skill-guides/baymax-cli.md
+  s_10c39c43aa9fc1::t_d00bdfcba1feed 37-42
+skill-guides/baymax-cli/references/integrations.md
+  s_10c39c43aa9fc1::t_badf41601f4959 279-282,326-335
+skill-stubs/baymax-cli.md
+  s_10c39c43aa9fc1::t_82b582b12c9e0f 15-20
+skills/baymax-cli/SKILL.md
+  s_10c39c43aa9fc1::t_d0ed8a88f5dfa2 50-55
+src/cli/bundled-skill-guides.ts
+  s_10c39c43aa9fc1::t_944bf8a68055ed 18,21,39
+src/shared/bundled-skill-install-projections.ts
+  s_10c39c43aa9fc1::t_b1c8dae9d3e5ce 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "27faaaf644b7eeea821e8771d42c939a2fa24996",
+  "prompts": {},
+  "sessions": {
+    "s_10c39c43aa9fc1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18ac8-a917-7041-8aa3-84a4c203783b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+src/main/jd-sso/jd-sso-service.test.ts
+  s_b136c8af383441::t_e3b4147895e3f1 39-55
+src/main/jd-sso/jd-sso-service.ts
+  s_b136c8af383441::t_2c1738c95302b6 117-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fce928bdfb12efb1427070f2a657d38ac14cec22",
+  "prompts": {},
+  "sessions": {
+    "s_b136c8af383441": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a169c6-0a9d-7950-80bd-892505e562a6",
+        "model": "GPT-6-Luna-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

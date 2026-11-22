@@ -1,0 +1,22 @@
+src/main/automations/assistant-event-task-delivery.test.ts
+  s_4937023feae624::t_f57b3e415c1b97 286
+  s_4937023feae624::t_caed5d2a83c798 220-226,228-229,231-233,238,288-296
+src/main/runtime/assistant-event-worker-input.ts
+  s_4937023feae624::t_caed5d2a83c798 102,119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "488110c711411c8cab9462f1bc23c1bc67641a00",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

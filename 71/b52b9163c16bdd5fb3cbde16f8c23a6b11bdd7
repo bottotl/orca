@@ -1,0 +1,24 @@
+src/main/runtime/runtime-native-issue-cloud.ts
+  s_8d72c15822336d::t_56224e23fdb291 22,28,36,132,135,147-163,167-168
+src/main/runtime/multica/issue-sedimentation-checkpoint-poll.ts
+  s_8d72c15822336d::t_6822bb063d5dd8 177-185
+  s_8d72c15822336d::t_9410193a8a0988 158,163,167,175-176,187-190
+src/main/ipc/o2-skill-ipc.ts
+  s_8d72c15822336d::t_fe005f30cfe182 48-67,70-71,73,75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "71b52b9163c16bdd5fb3cbde16f8c23a6b11bdd7",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

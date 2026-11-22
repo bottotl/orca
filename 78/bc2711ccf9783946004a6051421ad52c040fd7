@@ -1,0 +1,138 @@
+src/main/jme/jme-connection-store.ts
+  s_5cc4f9aee4bf45::t_56a663e23cd29c 79,82,85
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 63-66,80,83,86
+  s_5cc4f9aee4bf45::t_5c906c2afb3681 22-23,31,33,69,88,91,138,154,156,170
+src/main/jme/jme-native-event-flow.test.ts
+  s_5cc4f9aee4bf45::t_e5aff4a268b5ce 231-241
+  s_5cc4f9aee4bf45::t_80d20b8330ebf6 57,69-75,242
+src/main/plugins/cloud-dots-migration-inspection.ts
+  s_5cc4f9aee4bf45::t_9c6532d02a7ec1 21,93,104
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 35-56,61-79,81-92
+src/main/jme/jme-assistant-channels.test.ts
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 82
+  s_5cc4f9aee4bf45::t_798720691496e2 80,99,116,118,120,127,130,133-134,137-138,147,149,178-179,184,190-192,197,213,217,222
+src/main/automations/assistant-automation-engine.ts
+  s_5cc4f9aee4bf45::t_fd25210f354555 220-228
+src/main/jme/jme-connection-store.test.ts
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 84,114,120,123,135-136,140,168,170,219-223,251-252,257-266,275-276,292
+  s_5cc4f9aee4bf45::t_56a663e23cd29c 82,112,131,147,156-157,162-164,166,173-180,182,184,201-204,206,208,226,228,233-236,240,242,244-247,250,274,282,284-285,287-289,291,294,296,298,301,307-309,312,314-315
+  s_5cc4f9aee4bf45::t_ce8dc6b67b629f 213-215,218,267-268
+src/main/jme/jme-connection-store-fixture.test-support.ts
+  s_5cc4f9aee4bf45::t_56a663e23cd29c 20,50
+src/main/runtime/role-channel-conversations.ts
+  s_5cc4f9aee4bf45::t_fd25210f354555 77,93
+src/main/runtime/rpc/methods/jme-connections.ts
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 36,45,71,79,88,97
+src/main/jme/jme-local-file-contract.test.ts
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 46-48,61-62,68-69,81-82,95-100,105-107,122-127,132,141
+  s_5cc4f9aee4bf45::t_56a663e23cd29c 39,41,53,64,70,72,75,85,88,110,115,130
+  s_5cc4f9aee4bf45::t_fd25210f354555 57-58
+  s_5cc4f9aee4bf45::t_75515d87ebfc42 67,80,93-94,121,128-129
+src/main/runtime/dots-source-collection/cloud-dots-collection-scope.ts
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 8-18
+  s_5cc4f9aee4bf45::t_645f5211a0d65b 7
+src/main/native-chat/agent-session-wire/operations/structured-agent-session-host-mutations.ts
+  s_5cc4f9aee4bf45::t_fd25210f354555 137
+src/main/jme/jme-assistant-channel-sync.ts
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 50-64
+  s_5cc4f9aee4bf45::t_6101c57de56fd3 1,29,65-67,142,165,226-227,246-247
+src/main/runtime/plugin-assistant-service-initialization.ts
+  s_5cc4f9aee4bf45::t_fd25210f354555 130-131,165
+src/main/runtime/runtime-assistant-monitor-source.ts
+  s_5cc4f9aee4bf45::t_56a663e23cd29c 30
+src/main/jme/jme-assistant-replies.ts
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 90,92-96
+  s_5cc4f9aee4bf45::t_9108eee8a7b09a 81
+src/main/automations/assistant-once-wake-fixture.ts
+  s_5cc4f9aee4bf45::t_dc5a60e536a276 26-43
+src/main/jme/jme-connection-maintenance.ts
+  s_5cc4f9aee4bf45::t_56a663e23cd29c 80-81,84
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 46,56,90,107,111,119,130,141,144,166,172
+  s_5cc4f9aee4bf45::t_f967ea83a8947c 14,44
+src/main/plugins/plugin-assistant-record.ts
+  s_5cc4f9aee4bf45::t_fd25210f354555 120-121
+src/main/runtime/jme-assistant-monitors.ts
+  s_5cc4f9aee4bf45::t_9c6532d02a7ec1 58,64,202,211,213-220
+  s_5cc4f9aee4bf45::t_645f5211a0d65b 20,210
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 31,47,83-114,175,189
+  s_5cc4f9aee4bf45::t_56a663e23cd29c 163
+src/main/jme/jme-connection-reply-update.test.ts
+  s_5cc4f9aee4bf45::t_56a663e23cd29c 29,36,45,65,103-104,117-118,133-134,207-208
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 37,53,60,80-85,91-96,110,127-128,159-167,171,180-182,187,191,195,216
+  s_5cc4f9aee4bf45::t_65b2b5286cd36e 77,79,97-101,126,147-149,154-158,215
+src/main/runtime/rpc/methods/jme-connections.test.ts
+  s_5cc4f9aee4bf45::t_56a663e23cd29c 42
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 10
+src/main/jme/jme-connection-maintenance.test.ts
+  s_5cc4f9aee4bf45::t_56a663e23cd29c 20,23-24,31,60,74,78,97-98,132-133,220,240
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 32,44,47,62,68,75,86-89,99,106,137-138,143-163,165,229
+  s_5cc4f9aee4bf45::t_4300f693a62212 72,83,85,90-91,123,125-127,136,225,243,245,249
+src/main/plugins/cloud-dots-retirement.ts
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 57
+src/main/jme/jme-assistant-receiver.ts
+  s_5cc4f9aee4bf45::t_644749729e3b51 6-10,45-47,93,99,112,197,202-204,209-221,230,261,264-266,268,272
+src/main/runtime/dots-source-collection/dots-source-collection-entry.ts
+  s_5cc4f9aee4bf45::t_9c6532d02a7ec1 30
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 48-51
+  s_5cc4f9aee4bf45::t_adcf5682bd8d7a 42,47,114
+src/main/jme/jme-conversation-sync-preference.ts
+  s_5cc4f9aee4bf45::t_645f5211a0d65b 16,90
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 25,83
+src/main/plugins/cloud-dots-plan-preparation.ts
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 21
+src/main/jme/jme-assistant-channels.ts
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 22-53,56-87,89-90
+  s_5cc4f9aee4bf45::t_9c6532d02a7ec1 15,21
+src/main/runtime/jme-assistant-monitors.test.ts
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 193,199,217,227,291-297,353,357-359,403,420-422,462,497
+  s_5cc4f9aee4bf45::t_282b8610bcc43c 501,503,508,513
+  s_5cc4f9aee4bf45::t_29fa5f3e68ae0e 482,496
+  s_5cc4f9aee4bf45::t_82444a36982995 36-37,41,57,113,129,169
+src/main/automations/automation-conversation-target.ts
+  s_5cc4f9aee4bf45::t_fd25210f354555 25-26,108-119
+src/main/runtime/runtime-rpc-mobile-role-jme.test.ts
+  s_5cc4f9aee4bf45::t_56a663e23cd29c 170
+src/main/runtime/dots-source-collection/runtime-dots-source-collection.ts
+  s_5cc4f9aee4bf45::t_9c6532d02a7ec1 20
+src/main/runtime/role-jme-channels.ts
+  s_5cc4f9aee4bf45::t_56a663e23cd29c 59-61
+src/main/runtime/runtime-jme-receivers.ts
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 11-14,19,35
+src/main/runtime/runtime-assistant-automations.ts
+  s_5cc4f9aee4bf45::t_a48fd3547e3d71 74
+  s_5cc4f9aee4bf45::t_5d00c0741e03ae 81,90-103
+src/main/jme/jme-assistant-channel-sync.test.ts
+  s_5cc4f9aee4bf45::t_1dd387e38b7873 139,372
+src/main/jme/jme-assistant-receiver.test.ts
+  s_5cc4f9aee4bf45::t_b7c187c54be01d 65-67,339,366,402,425
+src/main/jme/jme-assistant-replies.test.ts
+  s_5cc4f9aee4bf45::t_40008784ebb7c9 95
+src/main/jme/jme-connection-file.ts
+  s_5cc4f9aee4bf45::t_88810384934bfa 1,3-4,62-63,68,75,79,95,106-107,123,125-126,149,151,153-155,162,165,173,183
+src/main/jme/jme-inbound-contract-fixture.ts
+  s_5cc4f9aee4bf45::t_5d994900e12687 69-71
+src/main/jme/jme-receiver-route.ts
+  s_5cc4f9aee4bf45::t_37ae91b8d8ab22 28-65
+src/main/runtime/role-channel-conversations.test.ts
+  s_5cc4f9aee4bf45::t_63638a580de283 69-73,75,111,200-205
+src/main/runtime/role-jme-channels.test.ts
+  s_5cc4f9aee4bf45::t_fc064e40eeec7c 54,139
+src/main/runtime/role-lark-host-flow.test.ts
+  s_5cc4f9aee4bf45::t_4fd730c8329ce8 178
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "78bc2711ccf9783946004a6051421ad52c040fd7",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

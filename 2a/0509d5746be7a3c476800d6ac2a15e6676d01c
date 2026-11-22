@@ -1,0 +1,51 @@
+src/main/runtime/rpc/methods/assistant-event-subscription.ts
+  s_8d72c15822336d::t_10b49112ee24e9 10
+src/main/runtime/rpc/server/runtime-rpc-device-scope.ts
+  s_8d72c15822336d::t_10b49112ee24e9 1
+src/main/runtime/assistant-event-worker-input.ts
+  s_8d72c15822336d::t_10b49112ee24e9 2
+src/main/runtime/rpc/methods/orchestration/worker/local-worker-start-dispatch-run.ts
+  s_8d72c15822336d::t_10b49112ee24e9 23
+src/main/runtime/rpc/mobile-context-proxy-socket.test.ts
+  s_8d72c15822336d::t_10b49112ee24e9 10-11
+src/main/plugins/plugin-startup-budget.test.ts
+  s_8d72c15822336d::t_10b49112ee24e9 13-14
+src/main/ipc/ssh/ssh-target-crud-handlers.ts
+  s_bb136521f9bac0::t_e58a4bce811c7e 5-8
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-attach-flow-input.ts
+  s_bb136521f9bac0::t_a1803cb15ed64a 1-3
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-attach-flow.ts
+  s_bb136521f9bac0::t_c222192dbc86aa 4-5
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-create.ts
+  s_bb136521f9bac0::t_d3bc37fb8b55a7 1
+src/main/runtime/repositories/runtime-project-group-controller.ts
+  s_bb136521f9bac0::t_4a1eb123e5cf80 1
+src/main/runtime/rpc/methods/orchestration/structured-workers/structured-worker-tab-retirement.test.ts
+  s_bb136521f9bac0::t_60a7851a652a84 1-2
+src/main/runtime/rpc/orchestration-session-caller.test.ts
+  s_bb136521f9bac0::t_fda7023d78d445 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2a0509d5746be7a3c476800d6ac2a15e6676d01c",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bb136521f9bac0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce83-c0bb-7b81-a9c8-8110d8bbd0f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/packages/dots-runtime/test/paired-execution.test.ts
+  s_0bcb0e458aa445::t_a348027d314d9f 90-106,108-145,147-185,187-215,217-225,227,229-231,233-239,241-265,267,269-293,295-302,304-307,309-312,314,316-327,330,334,336-340,342-346,348-369,371-374,376-456,459-479,481-484
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d2ad2c763c82a203254a6c3f17aa651ea2139d1b",
+  "prompts": {},
+  "sessions": {
+    "s_0bcb0e458aa445": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f14f-0d0b-7fe0-8c79-f72a5e9e2143",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@zbmac-kw4fxwh96j.0.40.255.10.in-addr.arpa>"
+    }
+  }
+}

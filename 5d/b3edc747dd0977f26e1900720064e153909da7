@@ -1,0 +1,27 @@
+src/main/acp/turns/acp-from-issue-turn-directive.test.ts
+  s_8dbdb3ecbd8427::t_d71b92b072bd17 10-18,22-25,31-33
+src/main/acp/turns/acp-from-issue-turn-directive.ts
+  s_8dbdb3ecbd8427::t_3bd477214f9224 9,16
+src/main/acp/turns/acp-prompt-content.ts
+  s_8dbdb3ecbd8427::t_c4e2353c336aa8 1,209
+src/main/runtime/from-issue/from-issue-session-scope.ts
+  s_8dbdb3ecbd8427::t_f4590e2e017deb 1-14
+src/main/runtime/from-issue/run-from-issue-on-host.ts
+  s_8dbdb3ecbd8427::t_03864da902a947 1,273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5db3edc747dd0977f26e1900720064e153909da7",
+  "prompts": {},
+  "sessions": {
+    "s_8dbdb3ecbd8427": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d02b-0cf0-7eb0-b033-b84ccf8b3a63",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

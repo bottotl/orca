@@ -1,0 +1,21 @@
+src/main/dots-memory/memory-daily-recall.test.ts
+  s_bc7ce21b83a41b::t_6182061a172b94 190-197,199,232-238
+src/main/ports/darwin-port-scan-lifetime.test.ts
+  s_bc7ce21b83a41b::t_98bc5b8a02c22a 58-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bc5d8d9b57681a34bb9a57e860f5ef806ee4ad2f",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+src/main/runtime/role-lending-integration.test.ts
+  s_bb136521f9bac0::t_2f561a2bcaf760 276
+  s_bb136521f9bac0::t_c552968fb40bc9 242-244
+src/main/runtime/role-lending-cloud.test-fixture.ts
+  s_8d72c15822336d::t_4623d8461b42f7 33-39,61
+tests/e2e/web-runtime-session-terminal-host-authority.unit.test.ts
+  s_8d72c15822336d::t_b48f91989fb681 182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "85db554507aab54210bf0847e3de716a340f9e12",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bb136521f9bac0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce83-c0bb-7b81-a9c8-8110d8bbd0f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

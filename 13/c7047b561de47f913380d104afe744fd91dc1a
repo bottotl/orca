@@ -1,0 +1,25 @@
+src/renderer/src/components/multica/roles/role-collaboration-chrome.tsx
+  s_9cf736f1f5afcf::t_65f0c9875e5c8a 84-87,92,97,121,126,160
+src/renderer/src/components/multica/roles/role-collaboration-lists.tsx
+  s_9cf736f1f5afcf::t_9d050b6012d20e 65,77-78,84,88,115,127,131,166,169,171,194,202,204,208-211,217,221,232,264,267,271,279,282,299-300,308,321,324,326,343
+src/renderer/src/components/multica/roles/role-digital-employee-card.tsx
+  s_9cf736f1f5afcf::t_b1ed78cc6ad6cf 85,94,178-179
+src/renderer/src/components/multica/roles/role-list-table.tsx
+  s_9cf736f1f5afcf::t_f40e28e999a62b 59,68,71,74,77,84,91,98,101,107,161,171-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "13c7047b561de47f913380d104afe744fd91dc1a",
+  "prompts": {},
+  "sessions": {
+    "s_9cf736f1f5afcf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce10-5601-7093-9482-cb2d6d1d4a04",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

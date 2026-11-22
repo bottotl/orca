@@ -1,0 +1,30 @@
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  h_3e97fd1e211a54 18,256
+src/renderer/src/components/group-chat/GroupConversationMember.fixture.tsx
+  h_3e97fd1e211a54 5-6,66-68,70-72,74-81,127
+src/renderer/src/components/group-chat/GroupConversationMember.test.tsx
+  h_3e97fd1e211a54 1-97
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  h_3e97fd1e211a54 1,6,16,52,60,74,89-118,124-207
+src/renderer/src/components/group-chat/GroupConversationMemberToolbar.tsx
+  h_3e97fd1e211a54 1-83
+src/renderer/src/components/group-chat/GroupConversationMembersList.tsx
+  h_3e97fd1e211a54 5-7,29,43-52,54-95,97-110,112
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 29432-29438
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 24147-24153
+src/shared/plugins/languages/protected-copy-keys.json
+  h_3e97fd1e211a54 1145,1217-1218,1263
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6575bc441a8a85a526a410556f63927cc68ce45d",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

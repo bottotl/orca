@@ -1,0 +1,27 @@
+src/main/runtime/mobile-cloud-relay/desktop-relay-service-installer.test.ts
+  s_5cc4f9aee4bf45::t_4ec4ea9a9376fb 2,6,8,12,16-27,35,48,51,53,58,90,102-120
+src/main/orcad/orcad-managed-relay.test.ts
+  s_5cc4f9aee4bf45::t_149c1521ad546a 34,38,40,47,50,53
+src/main/orcad/orcad-managed-relay.ts
+  s_5cc4f9aee4bf45::t_65e975dcf19fe4 1-2,25-26,28,36,40,51,68-69,81
+src/main/orcad/orcad-relay.ts
+  s_5cc4f9aee4bf45::t_86700e9e7ec73e 27,32
+src/main/runtime/mobile-cloud-relay/desktop-relay-service-installer.ts
+  s_5cc4f9aee4bf45::t_e7dc8694d00df4 15,49-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c505e3b0454d3c4a2964e180b2d151d5feb6c82a",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

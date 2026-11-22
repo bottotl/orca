@@ -1,0 +1,41 @@
+src/cli/handlers/from-issue-dots.ts
+  s_de892ab3350a2e::t_f89f59962709b3 22,86,148,164,185
+src/cli/handlers/from-issue-output.ts
+  s_de892ab3350a2e::t_f89f59962709b3 1-6
+src/cli/handlers/from-issue.ts
+  s_de892ab3350a2e::t_f89f59962709b3 15,92,113,143,174
+src/cli/handlers/from-issue-apply-folder-members.ts
+  s_de892ab3350a2e::t_77c22b25b798a3 37-44,57-83
+src/cli/handlers/from-issue-apply-runtime.test.ts
+  s_de892ab3350a2e::t_0205d8accb9f39 236,246-250,264,274-277,305-309,341-351
+  s_de892ab3350a2e::t_1627bc8c829a7a 429-432
+  s_de892ab3350a2e::t_f89f59962709b3 218,226
+  s_de892ab3350a2e::t_5b0c347f1fdaa2 400
+src/cli/handlers/from-issue-native-preview.test.ts
+  s_de892ab3350a2e::t_33fae120052bb6 1-3,5,10,15-58
+  s_0b19adbf590956::t_ef53ff187eda46 59-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "139ff30df616fb6fd5cdeadb4679aae033270bd2",
+  "prompts": {},
+  "sessions": {
+    "s_0b19adbf590956": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3b5-52da-72b0-89d3-61c456d8aee0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_de892ab3350a2e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3b4-e306-7220-bb47-719470d2a27b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

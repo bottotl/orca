@@ -1,0 +1,20 @@
+src/main/runtime/plugin-assistant-federated-control.test.ts
+  h_851b282587dcc2 129-130
+src/main/runtime/plugin-assistant-federated-read.test.ts
+  h_851b282587dcc2 27-28
+src/main/runtime/plugin-assistant-remote-outputs.test.ts
+  h_851b282587dcc2 109,111,118-119,127-128,130
+src/main/runtime/plugin-assistant-tasks.test.ts
+  h_851b282587dcc2 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a4ccd0ed92ac222f79ed4872e741f339978b532a",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

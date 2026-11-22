@@ -1,0 +1,38 @@
+src/renderer/src/i18n/en-runtime-required.json
+  h_851b282587dcc2 804,1140-1141,1275,2114
+src/renderer/src/i18n/locales/de.json
+  h_851b282587dcc2 6183
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 607,6513,8643,29123,29845-29848,29871,30067-30079
+src/renderer/src/i18n/locales/es.json
+  h_851b282587dcc2 5783,7894,8745
+src/renderer/src/i18n/locales/fr.json
+  h_851b282587dcc2 6023,8155,9012
+src/renderer/src/i18n/locales/ja.json
+  h_851b282587dcc2 5540,7640,8490
+src/renderer/src/i18n/locales/ko.json
+  h_851b282587dcc2 5540,7603,8453
+src/renderer/src/i18n/locales/pt.json
+  h_851b282587dcc2 1475,7335,11688
+src/renderer/src/i18n/locales/ru.json
+  h_851b282587dcc2 6467
+src/renderer/src/i18n/locales/tr.json
+  h_851b282587dcc2 6167
+src/renderer/src/i18n/locales/zh-Hant.json
+  h_851b282587dcc2 6027
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 5587,7654,24225,24741
+src/shared/plugins/languages/protected-copy-keys.json
+  h_851b282587dcc2 1204,1209-1211,1213,1216,1263-1282,1314
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6bee747b864e0c8a7be8d99ff5bb3b3f762b3cd1",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

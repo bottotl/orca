@@ -1,0 +1,64 @@
+src/renderer/src/components/group-chat/GroupConversationIdentity.tsx
+  s_28c92f6f5efacc::t_5a1cd88e7dd47a 10-14
+  s_28c92f6f5efacc::t_7dd115c3c144ee 16-17
+src/renderer/src/components/team/TeamPage.tsx
+  s_28c92f6f5efacc::t_7dd115c3c144ee 21,177,180,185-187,189-190,204,212
+  s_28c92f6f5efacc::t_5a1cd88e7dd47a 181-184,191-195,205-209
+src/renderer/src/components/group-chat/GroupConversationDetailsHeader.tsx
+  s_28c92f6f5efacc::t_7dd115c3c144ee 49-51,68
+src/renderer/src/components/group-chat/GroupSpacePicker.tsx
+  s_28c92f6f5efacc::t_7dd115c3c144ee 2,102,115,137-138,166
+  s_28c92f6f5efacc::t_5a1cd88e7dd47a 117-123,131-136
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  s_28c92f6f5efacc::t_a1cd930695c401 159,276-277
+  s_28c92f6f5efacc::t_7dd115c3c144ee 3,110,289-290
+  s_28c92f6f5efacc::t_5a1cd88e7dd47a 111-116,120-122,124,126-129,131,133-158,160-214,216-233,235,237-273,275,278-284,286-288,291-304
+src/renderer/src/components/group-chat/group-conversation-squad-toolbar.tsx
+  s_28c92f6f5efacc::t_7dd115c3c144ee 24,26,34,43,51
+src/renderer/src/components/group-chat/GroupMessageSender.tsx
+  s_28c92f6f5efacc::t_7dd115c3c144ee 28,30
+src/renderer/src/components/group-chat/group-conversation-thread-column.tsx
+  s_28c92f6f5efacc::t_7dd115c3c144ee 27
+  s_28c92f6f5efacc::t_5a1cd88e7dd47a 26
+  s_28c92f6f5efacc::t_c80629aefb8f2c 38,48
+src/renderer/src/components/group-chat/group-direct-contact-list.tsx
+  s_28c92f6f5efacc::t_7dd115c3c144ee 31,35
+  s_28c92f6f5efacc::t_5a1cd88e7dd47a 43-45
+src/renderer/src/components/group-chat/GroupChatLayout.tsx
+  s_28c92f6f5efacc::t_7dd115c3c144ee 37
+  s_28c92f6f5efacc::t_5a1cd88e7dd47a 63
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  s_28c92f6f5efacc::t_7dd115c3c144ee 54
+  s_28c92f6f5efacc::t_911839d55c5793 64
+src/renderer/src/components/group-chat/GroupThreadNavigation.tsx
+  s_28c92f6f5efacc::t_7dd115c3c144ee 9,24-25,27,111,140,142,150,157,160,175-176,182,187
+  s_28c92f6f5efacc::t_5a1cd88e7dd47a 112-114,116-118,188-196
+  s_28c92f6f5efacc::t_5eff6d4ccfb7a0 115
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_28c92f6f5efacc::t_7dd115c3c144ee 88-89,115,118,130,148,184
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_28c92f6f5efacc::t_7dd115c3c144ee 238,294,310,320,325,365
+  s_28c92f6f5efacc::t_5a1cd88e7dd47a 366-376,378-382
+resources/licenses/circle/NOTICE
+  s_28c92f6f5efacc::t_bc4a076c6bc5be 6-7
+src/renderer/src/assets/main.css
+  s_28c92f6f5efacc::t_ceb521281b5981 137-141,261-265,387-391,3904-3925
+src/renderer/src/components/group-chat/GroupChatAvatar.tsx
+  s_28c92f6f5efacc::t_df36f77fca942d 14-20,25-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0c436ee56a258f577070b25fc9290965bce14a78",
+  "prompts": {},
+  "sessions": {
+    "s_28c92f6f5efacc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d022-14a1-7601-bf14-cc63bd85ba68",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

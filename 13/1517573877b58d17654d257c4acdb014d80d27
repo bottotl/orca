@@ -1,0 +1,21 @@
+src/main/plugins/plugin-assistant-profile-binding.test.ts
+  s_3e186bff080414::t_a5b06766615305 76,80-84
+src/main/plugins/plugin-assistant-profile-binding.ts
+  s_3e186bff080414::t_f4899e51c7f943 78-80,92-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "131517573877b58d17654d257c4acdb014d80d27",
+  "prompts": {},
+  "sessions": {
+    "s_3e186bff080414": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "eb9037aa-02d7-4f69-99d4-3bfa96b0d570",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

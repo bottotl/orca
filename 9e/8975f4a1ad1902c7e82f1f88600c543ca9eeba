@@ -1,0 +1,23 @@
+src/renderer/src/components/sidebar/worktree-list/rows/virtual-row-dispatch.tsx
+  s_ca86c4e1a4e85d::t_a0843f597c9498 271-272,278
+src/renderer/src/components/sidebar/worktree-list/rows/folder-row.tsx
+  s_ca86c4e1a4e85d::t_a0843f597c9498 31,90-91,95,120,128-130,159-162
+src/renderer/src/components/sidebar/worktree-list/rows/item-row.tsx
+  s_ca86c4e1a4e85d::t_a0843f597c9498 23,64-70,74-83,85-90,102-103,110-111,115,117-121,177-178
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9e8975f4a1ad1902c7e82f1f88600c543ca9eeba",
+  "prompts": {},
+  "sessions": {
+    "s_ca86c4e1a4e85d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6da63aaf-eaa5-40cd-9754-55cdb35a8a91",
+        "model": "opendesign/deepseek-v4.1-flash"
+      },
+      "human_author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

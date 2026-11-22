@@ -1,0 +1,31 @@
+src/cli/handlers/session.test.ts
+  s_82190654fae5fe::t_eef0018a13d7e9 324-338,341,344-345
+src/main/runtime/group-chat/group-conversation-history.test.ts
+  s_82190654fae5fe::t_91c35c6987592b 6-7,58,77-129
+src/main/runtime/multica/issue-cloud-request.ts
+  s_82190654fae5fe::t_c3d23aeafa7e3b 106,135
+src/cli/format.ts
+  s_82190654fae5fe::t_d5cc11e6f8a298 62-63,66-72
+src/cli/handlers/session.ts
+  s_82190654fae5fe::t_1be19d1425a79e 135-139
+src/cli/specs/session.ts
+  s_82190654fae5fe::t_b4cd40a9183be4 46
+src/main/runtime/group-chat/group-conversation-history.ts
+  s_82190654fae5fe::t_5c4e08d4438d1d 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "45d303a78afe13958b4d3aabe5f8e851cef659f4",
+  "prompts": {},
+  "sessions": {
+    "s_82190654fae5fe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d084-fe2b-7411-93f2-f78a42d77cdf",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

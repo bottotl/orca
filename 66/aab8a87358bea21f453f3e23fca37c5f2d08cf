@@ -1,0 +1,29 @@
+src/main/managed-server/docker/docker-orcad-update-command.ts
+  s_a66c3a851dff60::t_bb3443fc84accb 23
+src/main/managed-server/docker/docker-orcad-bootstrap-plan.ts
+  s_a66c3a851dff60::t_320df92c09693e 87
+  s_a66c3a851dff60::t_ef06712dcb4d0a 20
+src/main/managed-server/docker/docker-orcad-update-pairing.test.ts
+  s_a66c3a851dff60::t_702e6e29b75bd9 1-53
+src/main/managed-server/docker/docker-orcad-deploy.ts
+  s_a66c3a851dff60::t_205b34dd693fe8 71-99
+  s_a66c3a851dff60::t_d30e0a0e3f5d95 37,113
+src/main/managed-server/docker/docker-orcad-update-pairing.ts
+  s_a66c3a851dff60::t_40147c94077853 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "66aab8a87358bea21f453f3e23fca37c5f2d08cf",
+  "prompts": {},
+  "sessions": {
+    "s_a66c3a851dff60": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6f04e997-6501-47a2-b5c6-d81ec8f6b7ac",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

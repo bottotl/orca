@@ -1,0 +1,27 @@
+config/scripts/preflight/changed-checks/changed-unit-test-invocation.mjs
+  s_5cc4f9aee4bf45::t_5c636dec123144 1-6
+config/scripts/preflight/changed-checks/changed-unit-test-invocation.test.mjs
+  s_5cc4f9aee4bf45::t_3e8237c72e046c 1-15
+config/scripts/preflight/changed-checks/check-changed.mjs
+  s_5cc4f9aee4bf45::t_5d588c94f8908d 1-2,5,144,164-167,247-248,250-256,258,275-278
+config/scripts/test-runtime/execution-policy/vitest-related-input.mjs
+  s_5cc4f9aee4bf45::t_1019294b734a19 1-18
+config/vitest.config.ts
+  s_5cc4f9aee4bf45::t_50124f8a6db3aa 1,172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "03f4af9af40365ef245809d06926dba41e312241",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

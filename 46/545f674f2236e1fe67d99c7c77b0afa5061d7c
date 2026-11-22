@@ -1,0 +1,21 @@
+src/main/ipc/crash-reporting/crash-feedback-submit.test.ts
+  s_b287b36cdcfda0::t_78386605ed5d57 3-9,11-14,24,102-132
+src/main/ipc/crash-reporting/crash-reporting-submission.ts
+  s_b287b36cdcfda0::t_78386605ed5d57 49,94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "46545f674f2236e1fe67d99c7c77b0afa5061d7c",
+  "prompts": {},
+  "sessions": {
+    "s_b287b36cdcfda0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf24-76c2-7533-bc3e-6759cc0a7d38",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

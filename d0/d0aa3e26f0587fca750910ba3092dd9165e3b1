@@ -1,0 +1,24 @@
+docs/dots-memory-worker-boundary.md
+  h_3e97fd1e211a54 103-138
+src/main/dots-memory/memory-index-worker-entry.ts
+  h_3e97fd1e211a54 1,115-116,126-128
+src/main/dots-memory/memory-index-worker-protocol.ts
+  h_3e97fd1e211a54 52
+src/main/dots-memory/memory-owner-archive.test.ts
+  h_3e97fd1e211a54 3-4,63-90
+src/main/dots-memory/memory-read-schema.ts
+  h_3e97fd1e211a54 23-33
+src/main/dots-memory/memory-search-snapshot.ts
+  h_3e97fd1e211a54 28-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d0d0aa3e26f0587fca750910ba3092dd9165e3b1",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

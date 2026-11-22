@@ -1,0 +1,1933 @@
+chrome-extension/onex-task-import/options.html
+  s_0a6f84d100d2fc::t_8c088a3335f0cc 1
+chrome-extension/onex-task-import/popup.html
+  s_0a6f84d100d2fc::t_b2cfcda6a23974 1
+config/build-plugins/main-locale-subset.ts
+  s_0a6f84d100d2fc::t_178b49803c3317 46-48
+config/scripts/build/mobile-web-app/verify-mobile-web-app-bundle.mjs
+  s_0a6f84d100d2fc::t_0950c5cc75d2aa 34-35
+config/scripts/development/electron-bundle-cache/macos-network-usage-descriptions.cjs
+  s_0a6f84d100d2fc::t_41811a7112153f 1
+mobile/pnpm-lock.yaml
+  s_0a6f84d100d2fc::t_82fd748e8a518c 202,205,226,232,235,238,250,262,268,274,277,283,286,289-292,307,328,331,334,337,340,343,346,349,352,355,368-370,401,425,428,1437,1445-1448,1610,1626,1630,1634,1638,1642,1646,1650,1705,1758,1872,1876,1880,1884,1888,1914,1952,1966,1974,2004-2010,2525,2541,2559,2597,2601,2607,2785-2802,2831-2842,2958,2991,3017-3019,3321-3323,3340,3367,3408-3418,3499-3502,3536,3679,3693-3696,3725-3728,3745,3767,3789-3792,3835-3837,3850-3853,3855,3859-3861,4098-4101,4103,4108,4136-4138,4156,4169-4172,4226-4229,4247,4425,4441,4449,4456,4465,4469,4492,4496,4755-4760,4791,4826,4846,4850,4854,4874-4877,4899-4903,4937,4956,4968,4993-4995,5030-5032,5051,5063,5084,5103,5121-5124,5137,5141,5185,5240,5287,5333,5337,5341,5345,5353,5357,5361,5368,5383,5387,5423,5443,5453,5457,5461,5465,5498,5507-5510,5537,5540,5543,5546,5566,5590,5757,5767,5780,5823-5826,5828,5893,5901,5909,5917,5925,5933,5941,5949,5957,5965,5974,5983,5991,6000,6034,6037-6040,6055-6062,6067-6070,6085-6087,6130-6132,6137-6141,6151,6154-6157,6172,6231,6243,6288,6296,6307,6311,6347-6350,6375,6408,6416,6461,6626-6629,6682,6686,6700,6806-6808,6846-6848,6868-6873,6908,7005-7007,7025,7029,7037,7084-7087,7098,7190-7198,7214,7255,7312,7347-7349,7358-7364,7366,7538-7540,7542,7610-7616,7623,7639-7642,7644,7653-7670,7683,7685,7717,7722,7726,7730,7783,7785,7787,7789-7791,7794,7796,7798,7800-7802,7805,7807,7812,7814,7819,7821,7824,7832,7834,7837,7839,7842,7844,7847,7849,7852,7854-7855,7857,7859,7861-7862,7864,7878,7880,7882-7883,7885,7887,7889-7890,7892,7894-7895,7897,7899,7901-7902,7904,7906,7908,7911,7913,7928,7931,7934,7937,7968,7970,7972,7974,7976,7979,7981,7984,7986,7988,7990,7992,7994-7995,7997,7999,8001,8003,8005-8006,8008,8010,8012,8015,8017,8020,8022,8024,8026,8029,8031,8034,8036,8039,8041,8044,8046,8049,8051,8054,8056,8059,8061,8064,8066,8069,8071,8074,8076,8079,8081,8084,8086,8089,8091,8094,8096,8099,8101,8104,8106,8109,8111,8114,8116,8119,8121,8124,8126,8129,8131,8134,8136,8139,8141,8144,8146,8149,8151,8154,8156-8157,8160,8162,8165,8167,8169-8170,8172,8174,8176-8177,8179,8181-8182,8184,8186,8188-8189,8191,8193,8195,8198,8200,8203,8205,8208,8210-8211,8214,8216-8217,8220,8222-8223,8226,8228,8233-8234,8236,8238,8243-8244,8246,8248,8252,8254,8256,8258,8260,8262,8264,8266-8267,8270,8272,8275,8277-8278,8281,8283,8286,8288,8290,8292,8294,8297,8299,8302,8304,8306,8308,8310,8312,8314,8316,8318,8320,8322,8324,8326,8328,8331,8333,8335,8338,8340,8343,8345,8348,8350,8353,8355-8356,8359,8361-8362,8365,8367-8368,8371,8373-8374,8377,8379,8381-8382,8385,8387-8388,8391,8393-8394,8397,8399,8402,8404,8407,8409,8412,8414,8417,8419,8422-8424,8426,8428,8430,8432,8434,8437,8439,8442,8444,8446,8448,8450,8452,8454,8456,8459,8461-8462,8465,8467-8468,8471,8473,8475,8478,8480,8482,8485,8487,8490,8492,8495,8497,8500,8502-8503,8505,8507,8510,8512,8515,8517,8520,8522,8525,8527,8529,8531,8534,8536,8538,8540,8543,8545,8549,8551,8554,8556,8559,8561-8562,8565,8567,8570,8572-8573,8575-8577,8580,8582-8583,8585-8587,8590,8592,8595,8597,8599,8601,8603,8606,8608,8611,8613,8616,8618,8620,8622-8623,8625,8627,8629,8631-8632,8634,8636,8639,8641-8642,8645,8647-8648,8651,8653-8654,8657,8659-8660,8663,8666,8670-8734,8738,8740,8745,8747,8750-8753,8755,8757,8760-8762,8778,8786,8788,8796,8798,8806,8829-8832,8915,8917,8920,8922,8927,8930,8941,8944,8964,8967-8968,8970-8971,8973,8979-8981,8997,8999,9026-9027,9045,9052,9061,9068,9081,9083,9086,9096,9098,9101,9118,9123,9125,9127,9129,9131,9134,9137,9140,9143,9145,9149,9157,9159,9189,9191,9196,9198,9200,9202,9208,9210-9211,9217,9227,9234,9236,9238,9241-9242,9251-9252,9256,9260,9262,9298,9300-9301,9303,9306-9307,9314,9317-9318,9322,9325-9326,9330,9332-9335,9339-9340,9357,9359,9361,9429,9432,9434,9443,9448-9451,9456,9481,9484,9497,9500,9504,9509,9519,9521,9526,9560,9562,9565,9611-9629,9639,9641,9643,9955,9958,9962,9964-9965,9969,9971-9972,9976,9978-9979,9983-10024,10026,10028,10031-10072,10074,10076,10079-10110,10112,10115,10117,10125,10127,10135,10137,10145,10148,10155,10176,10193,10195-10196,10200,10203,10216,10221,10225,10227-10228,10231-10233,10250,10252,10255-10256,10260,10262-10263,10266-10268,10274,10281,10349-10361,10375,10377,10382,10388-10395,10610-10611,10641,10644,10646-10647,10649,10655,10659,10661-10662,10665,10669,10681,10684-10687,10693,10695,10699,10706,10708,10711-10712,10818,10825,10845-10846,10876,10878,10920-10928,11020,11022-11023,11025-11026,11035,11040,11050-11056,11059-11060,11063,11065-11066,11069,11071-11072,11075,11077-11078,11098,11100,11104-11123,11126-11141,11145-11146,11151,11155,11158-11173,11177-11178,11183,11187,11189,11191,11299-11306,11342-11343,11407-11408,11456-11457,11472-11480,11486,11494-11496,11498,11759,11767-11773,11803-11804,11823-11824,11875-11878,12050,12052,12055,12057,12059,12061-12070,12089,12093-12094,12099,12101,12103-12104,12106,12108,12112,12121,12123,12135,12141,12143,12145-12146,12156,12158-12159,12166,12168,12173,12175,12177,12179,12187,12218,12220,12222,12225,12235,12249,12310,12312,12314-12316,12318,12325,12329,12332,12334,12336,12340,12342,12344,12346,12348-12350,12354,12358,12368,12374,12378,12383,12385,12387-12388,12390,12392,12395,12397,12399,12401,12405,12409,12413,12416,12418,12420,12423,12429,12432,12434,12437,12443,12449,12452,12454-12457,12460,12464,12466,12468,12470,12472,12498,12500,12507,12511,12513,12517,12520,12522,12525,12527,12529,12533,12535-12536,12540-12542,12544,12546-12550,12552,12559-12562,12570,12572-12574,12583,12587,12589-12590,12594,12597-12598,12600,12603-12604,12606,12609,12611-12612,12617,12619-12624,12627-12633,12636,12638-12642,12644-12645,12648,12652-12654,12689,12691,12766-12769,12790-12801,12887-12888,12924-12925,12984,12987-12988,12990,12992-12993,12995,12998,13012-13015,13202,13204,13210,13212,13224,13226,13250,13253,13259,13264-13265,13275,13277,13281,13284,13287,13294,13296,13299-13300,13306,13311,13319,13349,13358-13360,13374,13376,13379-13383,13385,13388,13457,13462,13465,13479,13484,13496,13503,13507,13510,13523,13528,13530,13532-13533,13536,13538,13575,13579,13604,13606,13609-13610,13618-13619,13633,13638,13647-13648,13879,13882-13883,13894-13897,13971,13973,13979,13981,13995,13999,14002,14006,14015,14030,14051,14053,14063,14065,14103,14105,14115,14117,14131,14140,14145,14147,14150,14154,14156,14159,14165,14171-14172,14175-14176,14185,14191-14192,14195-14196,14206,14210,14215,14224-14225,14229,14232,14234,14251,14255,14260,14269-14270,14274,14277,14279,14316-14317,14330-14335,14338-14342,14351-14352,14372,14374,14381-14389,14392-14395,14409-14415,14635-14636,14774,14781,14783,14786,14788,14794,14796,14799-14801,14804,14807,14809,14813,14816,14821,14823,14827,14838,14844-14858,14861,14864,14868-14869,14873,14877,14888,14955-14960,15167-15168,15207-15208,15239-15246,15391-15394,15454-15462,15537,15541,15550,15552,15555-15574,15734-15735,15740-15743,15763,15774,15779,15782,15793,15798,15889-15892,15934-15937,15964-15965,15972-15977
+mobile/src/agents/use-agent-activity-writes.ts
+  s_0a6f84d100d2fc::t_360a32b2c92df2 2
+mobile/src/app-update/app-store-update-source.ts
+  s_0a6f84d100d2fc::t_3a283812cdacff 1
+mobile/src/app-update/github-release-update-source.ts
+  s_0a6f84d100d2fc::t_da9c1c4f031a42 1
+mobile/src/cloud-account/native-cloud-account-contract.ts
+  s_0a6f84d100d2fc::t_3a1e59df547ee4 1
+mobile/src/cloud-account/native-cloud-account-http.ts
+  s_0a6f84d100d2fc::t_0116b924410ceb 1
+mobile/src/components/mobile-folder-workspace-preparation.ts
+  s_0a6f84d100d2fc::t_a6ef845c1b7893 1
+mobile/src/components/use-new-workspace-role-session.ts
+  s_0a6f84d100d2fc::t_c2ebdeb2e679a0 3
+mobile/src/dots/MobileIndependentDotsConversation.tsx
+  s_0a6f84d100d2fc::t_80ad9c3abe3653 7
+mobile/src/dots/mobile-assistant-agent-switch-storage.ts
+  s_0a6f84d100d2fc::t_2fb080ed8fa42f 2
+mobile/src/dots/mobile-assistant-archive-operations.ts
+  s_0a6f84d100d2fc::t_ad7b1699f75132 1
+mobile/src/dots/mobile-assistant-operations.ts
+  s_0a6f84d100d2fc::t_00c32501f04939 1
+mobile/src/dots/mobile-independent-dots-client.ts
+  s_0a6f84d100d2fc::t_a849d2ac9d4581 1
+mobile/src/mobile-web-shell/bridge-host-errors.ts
+  s_0a6f84d100d2fc::t_fbe10ca4d03056 1
+mobile/src/mobile-web-shell/bridge/bridge-cloud-session-storage.ts
+  s_0a6f84d100d2fc::t_17e098d8e49387 1
+mobile/src/mobile-web-shell/bridge/bridge-knowledge-recovery-verbs.ts
+  s_0a6f84d100d2fc::t_fe4907174c6540 1
+mobile/src/mobile-web-shell/bridge/bridge-sedimentation-recovery-verbs.ts
+  s_0a6f84d100d2fc::t_bc38c90fa3ea50 1
+mobile/src/mobile-web-shell/generation-host-order.ts
+  s_0a6f84d100d2fc::t_17a972d7184fa8 1
+mobile/src/mobile-web-shell/mobile-web-shell-update-failure-log.ts
+  s_0a6f84d100d2fc::t_44442b713cc2e0 1
+mobile/src/mobile-web-shell/page-safe-area-insets.ts
+  s_0a6f84d100d2fc::t_a35b9959b876ae 2
+mobile/src/notifications/notification-reply-schema.ts
+  s_0a6f84d100d2fc::t_7059a8d57bd815 1
+mobile/src/pairing/mobile-relay-pairing-journal.ts
+  s_0a6f84d100d2fc::t_e9354007b7a114 3
+mobile/src/pairing/pairing-ticket-exchange.ts
+  s_0a6f84d100d2fc::t_d186fc8753e1d1 2
+mobile/src/plugins/mobile-graph-review-operations.ts
+  s_0a6f84d100d2fc::t_227231e892436e 1
+mobile/src/roles/mobile-role-builder-operations.ts
+  s_0a6f84d100d2fc::t_b0cf364ae83bbb 1
+mobile/src/roles/mobile-role-environment-operations.ts
+  s_0a6f84d100d2fc::t_c4cbe7499a3a4c 1
+mobile/src/roles/mobile-role-jme-operations.ts
+  s_0a6f84d100d2fc::t_30bfa5306b7f49 1
+mobile/src/roles/mobile-role-lark-operations.ts
+  s_0a6f84d100d2fc::t_d496a7346fbe1b 1
+mobile/src/roles/mobile-role-lark-replies.ts
+  s_0a6f84d100d2fc::t_576ac8c44c265c 1
+mobile/src/roles/mobile-role-management-operations.ts
+  s_0a6f84d100d2fc::t_82b4f2e1ff4da5 2
+mobile/src/session/mobile-cloud-chat-client.ts
+  s_0a6f84d100d2fc::t_30b1b1a215c291 1
+mobile/src/session/mobile-knowledge-recovery-record.ts
+  s_0a6f84d100d2fc::t_cf9ad0c67dd95b 1
+mobile/src/session/mobile-native-chat-source-draft.ts
+  s_0a6f84d100d2fc::t_7601b36007608d 2
+mobile/src/session/mobile-native-chat-target.ts
+  s_0a6f84d100d2fc::t_da03920fa46750 1
+mobile/src/session/mobile-session-read-operations.ts
+  s_0a6f84d100d2fc::t_348dd50e44c321 1-2
+mobile/src/session/mobile-terminal-records.ts
+  s_0a6f84d100d2fc::t_01203fc307a89d 1
+mobile/src/session/mobile-terminal-target.ts
+  s_0a6f84d100d2fc::t_9778f82d954dee 1
+mobile/src/session/use-mobile-cloud-session-create.ts
+  s_0a6f84d100d2fc::t_d9062ae9ad044c 2
+mobile/src/session/use-mobile-cloud-session-draft.ts
+  s_0a6f84d100d2fc::t_2afbaa2dbe9751 3
+mobile/src/session/use-mobile-cloud-session-send.ts
+  s_0a6f84d100d2fc::t_4aaf2775fc7dd9 4
+mobile/src/session/use-mobile-cloud-session.ts
+  s_0a6f84d100d2fc::t_44679627f76e8c 10
+mobile/src/shared-context/MobileSharedContextBindings.tsx
+  s_0a6f84d100d2fc::t_cb33318fda8c90 5
+mobile/src/shared-context/mobile-context-proxy-rpc.ts
+  s_0a6f84d100d2fc::t_f74c7f790aee9b 1
+mobile/src/shared-context/mobile-shared-context-client.ts
+  s_0a6f84d100d2fc::t_8bd01d4f37065b 1
+mobile/src/shared-context/mobile-shared-context-scope.ts
+  s_0a6f84d100d2fc::t_8bef132cd5d5a1 1
+mobile/src/shared-context/use-mobile-shared-context.ts
+  s_0a6f84d100d2fc::t_f53a696e9e8261 2
+mobile/src/stats/home-stats-summary-read.ts
+  s_0a6f84d100d2fc::t_f9925b2e5157cd 1
+mobile/src/storage/app-update-preferences.ts
+  s_0a6f84d100d2fc::t_4135b75b75b692 2
+mobile/src/tasks/mobile-issue-knowledge-binding.ts
+  s_0a6f84d100d2fc::t_a7f262aff8dc26 1
+mobile/src/tasks/mobile-issue-native-session-navigation.ts
+  s_0a6f84d100d2fc::t_60977e02384144 1
+mobile/src/tasks/mobile-issue-project-workspaces.ts
+  s_0a6f84d100d2fc::t_e5f7af9d4d78c4 1
+mobile/src/tasks/mobile-issue-remote-operations.ts
+  s_0a6f84d100d2fc::t_a93bccb5e61ce4 1
+mobile/src/tasks/mobile-issue-sedimentation-operations.ts
+  s_0a6f84d100d2fc::t_b82a4e61d3298f 1
+mobile/src/tasks/mobile-issue-session-operations.ts
+  s_0a6f84d100d2fc::t_308aa0a7476050 1
+mobile/src/tasks/mobile-sedimentation-recovery-record.ts
+  s_0a6f84d100d2fc::t_48d8e6b3039d5e 1
+mobile/src/tasks/mobile-sedimentation-remote-client.ts
+  s_0a6f84d100d2fc::t_32899d8756ba52 1
+mobile/src/tasks/multica-issue-reply-schemas.ts
+  s_0a6f84d100d2fc::t_91bb9363713ea8 8
+mobile/src/tasks/multica-issue-rpc-operations.ts
+  s_0a6f84d100d2fc::t_a9df755d062b3b 3
+mobile/src/tasks/use-mobile-issue-batch-update.ts
+  s_0a6f84d100d2fc::t_befb77edfd4d0e 9-10
+mobile/src/tasks/use-mobile-issue-projects.ts
+  s_0a6f84d100d2fc::t_68064001b07045 2
+mobile/src/tasks/use-mobile-issue-run-history.ts
+  s_0a6f84d100d2fc::t_b3ddad5d048b93 1
+mobile/src/tasks/use-mobile-task-source-visibility.ts
+  s_0a6f84d100d2fc::t_c35fbb83cc4b2b 2-3
+mobile/src/transport/base64-byte-codec.ts
+  s_0a6f84d100d2fc::t_6aafe6c22545db 1
+mobile/src/transport/client-context.ts
+  s_0a6f84d100d2fc::t_0d315e9d03f7bb 1
+mobile/src/transport/client-context.web.ts
+  s_0a6f84d100d2fc::t_c639c9fd005269 1
+mobile/src/transport/execution-host-scoped-rpc-client.ts
+  s_0a6f84d100d2fc::t_3403d90da84c20 1
+mobile/src/transport/host-client-hooks.ts
+  s_0a6f84d100d2fc::t_c3e3b7f919ccbf 1
+mobile/src/transport/host-status-gates.ts
+  s_0a6f84d100d2fc::t_130c0174173094 1
+mobile/src/transport/host-status-probe-operations.ts
+  s_0a6f84d100d2fc::t_53a7fd010591b6 1
+mobile/src/transport/host-store.ts
+  s_0a6f84d100d2fc::t_52d596a40a1a8d 1
+mobile/src/transport/hosts/host-profile.ts
+  s_0a6f84d100d2fc::t_33ce0ccdcf1f7b 1
+mobile/src/transport/hosts/mobile-relay-credential-bundle.ts
+  s_0a6f84d100d2fc::t_d3d5de7e6ab608 2
+mobile/src/transport/hosts/mobile-relay-host-overlay.ts
+  s_0a6f84d100d2fc::t_eb531901d12313 1
+mobile/src/transport/mobile-endpoint-supervisor-test-fakes.ts
+  s_0a6f84d100d2fc::t_89e508430c8037 1
+mobile/src/transport/mobile-method-unavailable.ts
+  s_0a6f84d100d2fc::t_36402966246241 1
+mobile/src/transport/relay/mobile-relay-direct-upgrade-journal.ts
+  s_0a6f84d100d2fc::t_f3573746b7bddf 2
+mobile/src/transport/relay/mobile-relay-resume-director.ts
+  s_0a6f84d100d2fc::t_cc6ecb044a7a19 1
+mobile/src/transport/rpc-client-request-tracker.ts
+  s_0a6f84d100d2fc::t_a3de6a783c877c 1
+mobile/src/transport/rpc-client.ts
+  s_0a6f84d100d2fc::t_71896008c04022 1
+mobile/src/transport/rpc-operation-result-reader.ts
+  s_0a6f84d100d2fc::t_fea33c4c2fca3c 1
+mobile/src/transport/rpc-operation-sender.ts
+  s_0a6f84d100d2fc::t_2dfc51b1b206f5 1
+mobile/src/transport/rpc-operation.ts
+  s_0a6f84d100d2fc::t_cef0d3fc57ce64 1
+mobile/src/transport/rpc-params-contract.ts
+  s_0a6f84d100d2fc::t_8e08631154cb63 1
+mobile/src/transport/rpc/rpc-client-server-subscription.ts
+  s_0a6f84d100d2fc::t_61d7c14d6197dc 1
+mobile/src/transport/rpc/rpc-operation-test-families.ts
+  s_0a6f84d100d2fc::t_c2a16bb402eec7 1
+mobile/src/transport/stable-logical-rpc-client.ts
+  s_0a6f84d100d2fc::t_91139371da5b23 1
+mobile/src/transport/stable-logical-rpc-subscriptions.ts
+  s_0a6f84d100d2fc::t_a38f886725ce08 3
+mobile/src/transport/timer-scheduler.ts
+  s_0a6f84d100d2fc::t_50f8b663e1c6ab 1
+mobile/src/transport/use-workspace-client.ts
+  s_0a6f84d100d2fc::t_5e900d326b643b 1
+mobile/src/transport/web-bundle/mobile-web-bundle-reply-schemas.ts
+  s_0a6f84d100d2fc::t_017a15a06c373f 1
+mobile/src/xteam/xteam-browser-target.ts
+  s_0a6f84d100d2fc::t_dd9496405d823d 1
+src/main/acp/acp-errors.ts
+  s_0a6f84d100d2fc::t_c90d86d022e3e6 1
+src/main/acp/acp-timeline-requests.ts
+  s_0a6f84d100d2fc::t_95244fc9bb1a0c 1-2
+src/main/acp/native-chat/agent-session-wire/structured-agent-session-launch-admission.ts
+  s_0a6f84d100d2fc::t_49c58654229176 1
+src/main/agent-hooks/first-work-generation-target.ts
+  s_0a6f84d100d2fc::t_3b94927a9e6f67 1
+src/main/agent-hooks/first-work-rename-runtime.ts
+  s_0a6f84d100d2fc::t_c029e045eeb39a 1
+src/main/agent-hooks/first-work-structured-session-rename.ts
+  s_0a6f84d100d2fc::t_7708f24c9815e8 1
+src/main/browser/extensions/browser-extension-commands.ts
+  s_0a6f84d100d2fc::t_df9c1c496ef966 11
+src/main/browser/xteam-browser-cookie-source.ts
+  s_0a6f84d100d2fc::t_0d34d901178da5 7
+src/main/claude/structured/claude-structured-session-state.ts
+  s_0a6f84d100d2fc::t_0deb3707bdfce2 281
+src/main/codex/structured/session-lifecycle/codex-structured-session-state.ts
+  s_0a6f84d100d2fc::t_4f135ac40eb1dc 327
+src/main/daemon/daemon-process-inspection.ts
+  s_0a6f84d100d2fc::t_3d1d6ec5b24c5e 1
+src/main/daemon/daemon-provider-routing.ts
+  s_0a6f84d100d2fc::t_7dc581058024e3 1
+src/main/daemon/daemon-provider-state.ts
+  s_0a6f84d100d2fc::t_7008a5202ce00e 1
+src/main/daemon/providers/adapter/daemon-pty-adapter.ts
+  s_0a6f84d100d2fc::t_72e2c49c15919f 1
+src/main/ipc/runtime-environments/runtime-environment-usage-record.ts
+  s_0a6f84d100d2fc::t_e8bd624d27dc91 1
+src/main/native-chat/agent-session-journal/journal-host-database.ts
+  s_0a6f84d100d2fc::t_fa633006b7b100 1
+src/main/native-chat/agent-session-journal/journal-open.ts
+  s_0a6f84d100d2fc::t_519b9df1647039 1-2
+src/main/native-chat/agent-session-journal/journal-outcome-codec.ts
+  s_0a6f84d100d2fc::t_f2232d3f0529db 1
+src/main/native-chat/agent-session-journal/journal-outcome-format-1.ts
+  s_0a6f84d100d2fc::t_fdfb1232e1b634 1
+src/main/native-chat/agent-session-journal/journal-outcome-format.ts
+  s_0a6f84d100d2fc::t_29ff5f0dcd5f13 1
+src/main/native-chat/agent-session-journal/journal-render-item.ts
+  s_0a6f84d100d2fc::t_1be4fe1d72f404 1
+src/main/native-chat/agent-session-journal/journal-row-schema.ts
+  s_0a6f84d100d2fc::t_f0b9138db0d737 1
+src/main/native-chat/agent-session-journal/journal-row-table.ts
+  s_0a6f84d100d2fc::t_ea3750373e2f60 1
+src/main/native-chat/agent-session-wire/agent-session-history-page.ts
+  s_0a6f84d100d2fc::t_30196782413189 1
+src/main/native-chat/agent-session-wire/agent-session-item-wire-form.ts
+  s_0a6f84d100d2fc::t_78061025eb975d 1
+src/main/native-chat/agent-session-wire/agent-session-journal/journal-stop-note-projection.ts
+  s_0a6f84d100d2fc::t_e5b3f3f7b78af2 1
+src/main/native-chat/agent-session-wire/at-rest-command-catalog.ts
+  s_0a6f84d100d2fc::t_b842bf1b266cf0 1
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-host-instance.ts
+  s_0a6f84d100d2fc::t_dc9ac834295368 1
+src/main/native-chat/agent-session-wire/structured-agent-session-adapter.ts
+  s_0a6f84d100d2fc::t_0cf3440830a08d 1-2
+src/main/native-chat/agent-session-wire/structured-agent-session-agent-start.ts
+  s_0a6f84d100d2fc::t_61e8d2b4b8e869 1
+src/main/native-chat/agent-session-wire/structured-agent-session-background-task-channel.ts
+  s_0a6f84d100d2fc::t_87bf749ce44c11 1
+src/main/native-chat/agent-session-wire/structured-agent-session-conversation-lifetime.ts
+  s_0a6f84d100d2fc::t_d7d105fa9741b7 1
+src/main/native-chat/agent-session-wire/structured-agent-session-conversation-open.ts
+  s_0a6f84d100d2fc::t_125d3bcc66b1f6 1
+src/main/native-chat/agent-session-wire/structured-agent-session-event-recovery.ts
+  s_0a6f84d100d2fc::t_1d34f21e48cf4f 1
+src/main/native-chat/agent-session-wire/structured-agent-session-host-current-work.ts
+  s_0a6f84d100d2fc::t_de33c6d671b006 1
+src/main/native-chat/agent-session-wire/structured-agent-session-host-delivery.ts
+  s_0a6f84d100d2fc::t_3d72c9d86b5b94 1
+src/main/native-chat/agent-session-wire/structured-agent-session-host-lifetime.ts
+  s_0a6f84d100d2fc::t_99c52fc5d48875 1
+src/main/native-chat/agent-session-wire/structured-agent-session-host-mutations.ts
+  s_0a6f84d100d2fc::t_3ab43b69b7b326 1
+src/main/native-chat/agent-session-wire/structured-agent-session-host-runtime-state.ts
+  s_0a6f84d100d2fc::t_c04985333ca5fc 1
+src/main/native-chat/agent-session-wire/structured-agent-session-input-admission.ts
+  s_0a6f84d100d2fc::t_6799b31d1afe22 1
+src/main/native-chat/agent-session-wire/structured-agent-session-late-dispatch.ts
+  s_0a6f84d100d2fc::t_18c3f15234d362 1
+src/main/native-chat/agent-session-wire/structured-agent-session-logger.ts
+  s_0a6f84d100d2fc::t_aef6bdcb3cf7e1 1
+src/main/native-chat/agent-session-wire/structured-agent-session-message-options.ts
+  s_0a6f84d100d2fc::t_28cc7636d9e1de 1
+src/main/native-chat/agent-session-wire/structured-agent-session-mutation-admits-now.ts
+  s_0a6f84d100d2fc::t_996bcf19c45edb 1
+src/main/native-chat/agent-session-wire/structured-agent-session-option-error.ts
+  s_0a6f84d100d2fc::t_3f21960af98f46 1
+src/main/native-chat/agent-session-wire/structured-agent-session-options-read.ts
+  s_0a6f84d100d2fc::t_acfcaf84a62e54 1-6
+src/main/native-chat/agent-session-wire/structured-agent-session-provider-child.ts
+  s_0a6f84d100d2fc::t_e41b2c0b837e08 1
+src/main/native-chat/agent-session-wire/structured-agent-session-registry.ts
+  s_0a6f84d100d2fc::t_ad95310f236ba3 1
+src/main/native-chat/agent-session-wire/structured-agent-session-restart-reconcile.ts
+  s_0a6f84d100d2fc::t_d6c71a1ee1f89a 1
+src/main/native-chat/agent-session-wire/structured-agent-session-restart-resume-host.ts
+  s_0a6f84d100d2fc::t_09c9c9ed6daeed 1
+src/main/native-chat/agent-session-wire/structured-agent-session-restart-resume-wiring.ts
+  s_0a6f84d100d2fc::t_726dc0020ceb2a 1
+src/main/native-chat/agent-session-wire/structured-agent-session-reveal.ts
+  s_0a6f84d100d2fc::t_ccb55540024c2f 1
+src/main/native-chat/agent-session-wire/structured-agent-session-send-settlement.ts
+  s_0a6f84d100d2fc::t_56a2eb96e9b84e 1
+src/main/native-chat/agent-session-wire/structured-provider-session-ownership.ts
+  s_0a6f84d100d2fc::t_e45c61f1f031a8 1
+src/main/native-chat/shared-context/delivery-admission.ts
+  s_0a6f84d100d2fc::t_740227b2fc46ca 1
+src/main/native-chat/shared/agent-session/journal/agent-session-journal-producer.ts
+  s_0a6f84d100d2fc::t_48da84020ea378 1
+src/main/native-chat/shared/remote-runtime/remote-runtime-memory-limits.ts
+  s_0a6f84d100d2fc::t_dc054e10323255 1
+src/main/persistence/loading-store/write-flush-barriers.ts
+  s_0a6f84d100d2fc::t_59a573bd2e4744 50-52
+src/main/plugins/workers/plugin-host-appearance-method-bindings.ts
+  s_0a6f84d100d2fc::t_fddce959bf3439 1-26
+src/main/plugins/workers/plugin-host-method-bindings.ts
+  s_0a6f84d100d2fc::t_8c4325456e62f4 25-28,97-98,223
+src/main/plugins/workers/plugin-host-service-bindings.ts
+  s_0a6f84d100d2fc::t_9a9cb37a276b69 109
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  s_0a6f84d100d2fc::t_2f9a73c6096ed9 195
+src/main/runtime/host-descriptor.ts
+  s_0a6f84d100d2fc::t_2be849ea3d3c54 1
+src/main/runtime/mobile-desktop-relay/mobile-desktop-relay-phone-forward.ts
+  s_0a6f84d100d2fc::t_ebb6259c7aa621 19-24
+src/main/runtime/multica/cloud-workspace-candidates.ts
+  s_0a6f84d100d2fc::t_494cf59fcd8269 7
+src/main/runtime/orca-runtime-core.ts
+  s_0a6f84d100d2fc::t_559da04881907a 1-8
+src/main/runtime/orca-runtime-exports.ts
+  s_0a6f84d100d2fc::t_48f763e42a0c89 32-33,37-40,44
+src/main/runtime/orca-runtime-terminal-projection.ts
+  s_0a6f84d100d2fc::t_ad87581929341b 1
+src/main/runtime/orchestration/canonical-orca-session-id.ts
+  s_0a6f84d100d2fc::t_c9c7c2a614888e 1
+src/main/runtime/orchestration/chat-worker-turn-stops.ts
+  s_0a6f84d100d2fc::t_bd8467a8ff2e72 1
+src/main/runtime/orchestration/db/contract-constants.ts
+  s_0a6f84d100d2fc::t_a533c8ee7b9ff1 1-2
+src/main/runtime/orchestration/federation-worker-report-payload.ts
+  s_0a6f84d100d2fc::t_ef90e1761605b3 1
+src/main/runtime/orchestration/formatter.ts
+  s_0a6f84d100d2fc::t_b0ce3805a0eb8f 1
+src/main/runtime/orchestration/mailbox/structured-mail/worker-terminal-ownership.ts
+  s_0a6f84d100d2fc::t_0185504759ff52 1
+src/main/runtime/orchestration/preamble.ts
+  s_0a6f84d100d2fc::t_f12d87c37d8fc1 1
+src/main/runtime/orchestration/structured-session-lineage.ts
+  s_0a6f84d100d2fc::t_755d37da5cbcb1 1
+src/main/runtime/orchestration/structured-session-mail-address.ts
+  s_0a6f84d100d2fc::t_e14b8f25fb566c 1
+src/main/runtime/orchestration/worker-auto-release-activity.ts
+  s_0a6f84d100d2fc::t_55e25abd22d350 1
+src/main/runtime/orchestration/worker-report-observation.ts
+  s_0a6f84d100d2fc::t_8203a5b9ac2196 1
+src/main/runtime/orchestration/worker-terminal-ownership.ts
+  s_0a6f84d100d2fc::t_59dfb59d1c8307 1
+src/main/runtime/rpc/methods/agent-launch-replay.ts
+  s_0a6f84d100d2fc::t_b60ac0464d8691 1
+src/main/runtime/rpc/methods/agent-launch.ts
+  s_0a6f84d100d2fc::t_8aa6f342fe5ef2 1-2
+src/main/runtime/rpc/methods/mobile-relay-hosts.ts
+  s_0a6f84d100d2fc::t_063513cc597572 1
+src/main/runtime/rpc/methods/orchestration-caller-workspace.ts
+  s_0a6f84d100d2fc::t_39d12bf51008af 1
+src/main/runtime/rpc/methods/orchestration-structured-worker-lifecycle.ts
+  s_0a6f84d100d2fc::t_6f85843afc00cd 1
+src/main/runtime/rpc/methods/orchestration-structured-worker-session.ts
+  s_0a6f84d100d2fc::t_a5d5ebdb21a81a 1
+src/main/runtime/rpc/methods/plugins.ts
+  s_0a6f84d100d2fc::t_0bdd5d1e270c5f 1
+src/main/runtime/rpc/methods/skills.ts
+  s_0a6f84d100d2fc::t_8647a5d3308677 1
+src/main/runtime/rpc/methods/structured-agent-session-agents.ts
+  s_0a6f84d100d2fc::t_991dcc4c7ed124 1
+src/main/runtime/rpc/methods/structured-agent-session-create-handler.ts
+  s_0a6f84d100d2fc::t_d235eb49113da4 1
+src/main/runtime/rpc/methods/structured-agent-session-create.ts
+  s_0a6f84d100d2fc::t_a1a9919aae6f98 1
+src/main/runtime/rpc/methods/structured-agent-session-gate.ts
+  s_0a6f84d100d2fc::t_94ef585aa4509c 1
+src/main/runtime/rpc/methods/structured-agent-session-policy.ts
+  s_0a6f84d100d2fc::t_db06aaa0bda48e 1
+src/main/runtime/rpc/methods/structured-agent-session-precommit-refusal.ts
+  s_0a6f84d100d2fc::t_d9aed268f09474 1
+src/main/runtime/rpc/methods/structured-agent-session-send-compatibility.ts
+  s_0a6f84d100d2fc::t_03d969400259c4 1
+src/main/runtime/rpc/methods/structured-agent-session-status-stream.ts
+  s_0a6f84d100d2fc::t_ded931a4a47eec 1
+src/main/runtime/runtime-git-command-target.ts
+  s_0a6f84d100d2fc::t_1b46fcfd35ecf4 1
+src/main/runtime/runtime-project-group-dependencies.ts
+  s_0a6f84d100d2fc::t_e764c431bf8740 12
+src/main/runtime/runtime-relative-paths.ts
+  s_0a6f84d100d2fc::t_b38c2068a2a791 1
+src/main/runtime/runtime-visible-catalog.ts
+  s_0a6f84d100d2fc::t_f1ff501370258a 1
+src/main/runtime/runtime-worktree-path-identity.ts
+  s_0a6f84d100d2fc::t_6aa46122488587 1
+src/main/runtime/runtime-worktree-scan-cache.ts
+  s_0a6f84d100d2fc::t_032c11eb9469e3 1
+src/main/runtime/structured-agent-account-home.ts
+  s_0a6f84d100d2fc::t_d9ab6ac37a73b8 1
+src/main/runtime/structured-agent-launch-support.ts
+  s_0a6f84d100d2fc::t_0b33c71191ef74 1
+src/main/runtime/structured-agent-runtime-metadata.ts
+  s_0a6f84d100d2fc::t_7c77edaea98558 1
+src/main/runtime/structured-chat-naming-runtime.ts
+  s_0a6f84d100d2fc::t_9bd43fe90dff5b 1
+src/main/runtime/structured-worker-authority.ts
+  s_0a6f84d100d2fc::t_7c81f1a97881c7 1
+src/main/runtime/structured-worker-custody.ts
+  s_0a6f84d100d2fc::t_a34d828a4ed138 1
+src/main/runtime/structured-worker-identity.ts
+  s_0a6f84d100d2fc::t_930530d4641c43 1
+src/main/runtime/terminal-tail-buffer.ts
+  s_0a6f84d100d2fc::t_f4c76f917ebd5d 1
+src/main/runtime/terminal-tail-redraw-buffer.ts
+  s_0a6f84d100d2fc::t_d671abe22e5dde 1
+src/main/runtime/terminal-tail-restore-seed.ts
+  s_0a6f84d100d2fc::t_dd38f1c5c1bad7 1
+src/main/runtime/terminal-tail-state.ts
+  s_0a6f84d100d2fc::t_6c589ca8ea8d1f 1
+src/main/runtime/terminal-wait-tail-state.ts
+  s_0a6f84d100d2fc::t_1f242b8398c715 1
+src/main/runtime/workspace-notification-mute.ts
+  s_0a6f84d100d2fc::t_5bf424819c47f6 1
+src/main/runtime/workspaces/catalog/runtime-worktree-path-matching.ts
+  s_0a6f84d100d2fc::t_67b94013548e81 1
+src/main/runtime/workspaces/workspace-process-listing-dependencies.ts
+  s_0a6f84d100d2fc::t_596c1a0ec20179 1-144
+src/main/runtime/workspaces/workspace-process-listing.ts
+  s_0a6f84d100d2fc::t_7f274c021bd99e 1
+src/main/runtime/wsl-host-windows-drive-guard.ts
+  s_0a6f84d100d2fc::t_0213a9e3713186 1
+src/main/shared/agent-launch/contracts/agent-launch-runtime-capability.ts
+  s_0a6f84d100d2fc::t_a81862fe836541 1
+src/main/shared/agent-session/failures/agent-session-wire-refusals.ts
+  s_0a6f84d100d2fc::t_6836098f7341c8 1
+src/main/shared/new-workspace/worktree-create-collision.ts
+  s_0a6f84d100d2fc::t_e5ba513661965b 1
+src/main/shared/remote-runtime/pairing/mobile-relay-pairing-offer.ts
+  s_0a6f84d100d2fc::t_8e5d353b4a5bf2 1
+src/main/shared/remote-runtime/pairing/pairing.ts
+  s_0a6f84d100d2fc::t_5281d2de75646d 1
+src/main/skills/package-archive/skill-package-identity.ts
+  s_0a6f84d100d2fc::t_7ae099753c8494 1
+src/main/skills/skill-client-mediated-transfer.ts
+  s_0a6f84d100d2fc::t_026386896430b4 1
+src/main/skills/skill-discovery-target.ts
+  s_0a6f84d100d2fc::t_bed6b49114e770 1
+src/main/skills/skill-filesystem-retry.ts
+  s_0a6f84d100d2fc::t_173b6d611ff993 1
+src/main/skills/skill-install-filesystem.ts
+  s_0a6f84d100d2fc::t_2ef3e92bed4618 1
+src/main/skills/skill-install-lock.ts
+  s_0a6f84d100d2fc::t_e0e32a1c6d97e8 1
+src/main/skills/skill-install-operation-error.ts
+  s_0a6f84d100d2fc::t_f0e52c70978a8b 1
+src/main/skills/skill-install-provenance.ts
+  s_0a6f84d100d2fc::t_202c27edd7896c 1
+src/main/skills/skill-install-service.ts
+  s_0a6f84d100d2fc::t_1caaa1c08b8c73 1
+src/main/skills/skill-package-creation.ts
+  s_0a6f84d100d2fc::t_77ce192ac8ee66 1
+src/main/skills/skill-package-identity.ts
+  s_0a6f84d100d2fc::t_f59e961a91d68f 1
+src/main/skills/skill-placement-reconciliation.ts
+  s_0a6f84d100d2fc::t_77fd9b16283762 1
+src/main/skills/skill-remote-install-cancellation.ts
+  s_0a6f84d100d2fc::t_4bcff535b9d17f 1
+src/main/ssh/connection/ssh-connection-generation.ts
+  s_0a6f84d100d2fc::t_41632fe92a2cf5 1
+src/main/ssh/connection/ssh-connection-store.ts
+  s_0a6f84d100d2fc::t_ca1f5f7651a9f6 1-2
+src/main/ssh/orcad-fenced-stop.ts
+  s_0a6f84d100d2fc::t_6f8de01bdf782d 1
+src/main/ssh/orcad-migration-scrollback-retention-wiring.ts
+  s_0a6f84d100d2fc::t_bc9cfd7d875464 1
+src/main/ssh/orcad-migration-source-retention.ts
+  s_0a6f84d100d2fc::t_0a26fa1819083e 1
+src/main/ssh/orcad-retained-source.ts
+  s_0a6f84d100d2fc::t_bf8332018c32b9 1
+src/main/ssh/orcad-tunneled-pairing.ts
+  s_0a6f84d100d2fc::t_c4dd4e93b18757 1
+src/main/ssh/runtime-ssh-target-fingerprint.ts
+  s_0a6f84d100d2fc::t_ba2f4c9c0a24fb 1
+src/main/ssh/ssh-provider-authority.ts
+  s_0a6f84d100d2fc::t_1e5d3dc461ee3c 1
+src/packages/dots-runtime/src/first-configuration.ts
+  s_0a6f84d100d2fc::t_9fe5fcc06ba10f 14
+src/packages/dots-runtime/src/idle-wake.ts
+  s_0a6f84d100d2fc::t_5f916133b71dcb 6
+src/packages/dots-runtime/src/jdme-channel.ts
+  s_0a6f84d100d2fc::t_59e86402b7af4a 1
+src/packages/dots-runtime/src/magpie.ts
+  s_0a6f84d100d2fc::t_2322675aef8242 3
+src/packages/dots-runtime/src/paired-execution.ts
+  s_0a6f84d100d2fc::t_9f64e9313e08eb 2
+src/packages/dots-runtime/src/profile.ts
+  s_0a6f84d100d2fc::t_aa398fe13d63c1 5
+src/packages/dots-runtime/src/xingyun-collection/observation-cursor.ts
+  s_0a6f84d100d2fc::t_7deb9e07097e1c 3
+src/packages/dots-runtime/src/xingyun-collection/state-store.ts
+  s_0a6f84d100d2fc::t_995dec5d8d998a 10
+src/packages/dots-runtime/src/xingyun-watch.ts
+  s_0a6f84d100d2fc::t_5f6d97bd12283a 6
+src/renderer/src/components/missions/use-mission-journey.ts
+  s_0a6f84d100d2fc::t_390b594d2937c9 6
+src/renderer/src/components/multica/issue-run-transcript-toolbar.tsx
+  s_0a6f84d100d2fc::t_87131dc15a286c 14
+src/renderer/src/components/multica/session-issue-knowledge-recovery.tsx
+  s_0a6f84d100d2fc::t_102c69ebc1ea0c 7
+src/renderer/src/components/native-chat/AssistantConversationCard.tsx
+  s_0a6f84d100d2fc::t_64c1531fe9c76f 14-15
+src/renderer/src/components/native-chat/MulticaChatSession.tsx
+  s_0a6f84d100d2fc::t_b831866e4d70d2 16-17
+src/renderer/src/components/native-chat/MulticaCloudConversation.tsx
+  s_0a6f84d100d2fc::t_01d1ec7d26b421 15,18
+src/renderer/src/components/native-chat/NativeChatAssistantCards.tsx
+  s_0a6f84d100d2fc::t_55556a41bedfe7 2,19
+src/renderer/src/components/native-chat/NativeChatMessageRow.tsx
+  s_0a6f84d100d2fc::t_ae269ab573b6e1 1
+src/renderer/src/components/native-chat/NativeChatModelCombobox.tsx
+  s_0a6f84d100d2fc::t_1473f994635b65 1
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.tsx
+  s_0a6f84d100d2fc::t_230c4a658f16ab 1,11
+src/renderer/src/components/native-chat/native-chat-file-link-toasts.ts
+  s_0a6f84d100d2fc::t_6fbbe460a1f8e4 1
+src/renderer/src/components/native-chat/native-chat-find-visibility.ts
+  s_0a6f84d100d2fc::t_5e9fb474486e10 1
+src/renderer/src/components/native-chat/native-chat-launch-draft-source.ts
+  s_0a6f84d100d2fc::t_e1ee34114bcd4b 1
+src/renderer/src/components/native-chat/native-chat-tool-line-label.ts
+  s_0a6f84d100d2fc::t_a72594d43df6dc 1
+src/renderer/src/components/native-chat/pane/routing/StructuredAgentSessionPaneOverlayLayer.tsx
+  s_0a6f84d100d2fc::t_faa95347e087d7 1
+src/renderer/src/components/native-chat/session/structured/delivery/structured-agent-session-message-sender.ts
+  s_0a6f84d100d2fc::t_a59c2fb4a6e81d 28
+src/renderer/src/components/native-chat/session/structured/delivery/structured-agent-session-send-runtime.ts
+  s_0a6f84d100d2fc::t_04ed8d9f1a94c4 23
+src/renderer/src/components/native-chat/structured-agent-session-knowledge-hydration.ts
+  s_0a6f84d100d2fc::t_d51a408e5316ec 6
+src/renderer/src/components/native-chat/structured-agent-session-knowledge-recheck.ts
+  s_0a6f84d100d2fc::t_ddba2edd12403d 5,14
+src/renderer/src/components/native-chat/structured-agent-session-knowledge-settlement.ts
+  s_0a6f84d100d2fc::t_0ac4685fc8c403 12
+src/renderer/src/components/native-chat/structured-agent-session-message-projection.ts
+  s_0a6f84d100d2fc::t_5b2933705a6c13 1
+src/renderer/src/components/native-chat/structured-agent-session-operation-id.ts
+  s_0a6f84d100d2fc::t_9c21e66532fd3f 1
+src/renderer/src/components/native-chat/use-native-chat-find-matches.ts
+  s_0a6f84d100d2fc::t_00e9117912078c 1
+src/renderer/src/components/native-chat/use-structured-agent-session-read.ts
+  s_0a6f84d100d2fc::t_c598def5f7bf7f 1
+src/renderer/src/components/onex/OnexImportDialog.tsx
+  s_0a6f84d100d2fc::t_e6235c9e389ddd 29
+src/renderer/src/components/oxygense/OxygenSeRuntimeReload.tsx
+  s_0a6f84d100d2fc::t_c4ad1956c9379e 11
+src/renderer/src/components/status-bar/use-usage-account-owner.ts
+  s_0a6f84d100d2fc::t_f89674e58d0f8f 4
+src/renderer/src/components/terminal-pane/TerminalPaneErrorPortal.tsx
+  s_0a6f84d100d2fc::t_d02717052f3426 3-5,9
+src/renderer/src/components/terminal-pane/links/handles/terminal-handle-links.ts
+  s_0a6f84d100d2fc::t_17306525542157 28
+src/renderer/src/components/terminal-pane/pty-transport/remote-runtime/recovery/TerminalPaneRecoveryPortals.tsx
+  s_0a6f84d100d2fc::t_4d90658d04189b 1
+src/renderer/src/components/terminal-pane/terminal-file-open-routing.ts
+  s_0a6f84d100d2fc::t_583e48282f4ecb 1
+src/renderer/src/components/terminal-pane/terminal-handle-links.ts
+  s_0a6f84d100d2fc::t_3cb462c2cb05c9 1
+src/renderer/src/hooks/use-execution-host-registry.ts
+  s_0a6f84d100d2fc::t_388dbdfd2133a0 3
+src/renderer/src/i18n/locales/en.json
+  s_0a6f84d100d2fc::t_15833b41bd8a2d 19461-19462
+src/renderer/src/i18n/locales/zh.json
+  s_0a6f84d100d2fc::t_fa7d5c20a4b68d 14407,16221-16224
+src/renderer/src/lib/agent-session-launch-plan.ts
+  s_0a6f84d100d2fc::t_4665718ca76abb 1
+src/renderer/src/lib/http-link-destinations.ts
+  s_0a6f84d100d2fc::t_93a71990d0f4ad 1
+src/renderer/src/lib/launch-agent-in-new-tab.ts
+  s_0a6f84d100d2fc::t_2c967dac00fe80 1
+src/renderer/src/lib/launch-agent-tab-prompt-paste.ts
+  s_0a6f84d100d2fc::t_a2e4ba2fa50311 1
+src/renderer/src/lib/native-chat-launch-prompt.ts
+  s_0a6f84d100d2fc::t_5eb4d8c681f8b1 1
+src/renderer/src/lib/pending-worktree-creation.ts
+  s_0a6f84d100d2fc::t_2ff1ec40692df9 1
+src/renderer/src/lib/worktree-activation.ts
+  s_0a6f84d100d2fc::t_488085ccc7384b 1
+src/renderer/src/lib/worktree-creation-flow.ts
+  s_0a6f84d100d2fc::t_393be2699e65b6 1
+src/renderer/src/lib/worktree-runtime-owner.ts
+  s_0a6f84d100d2fc::t_39bad6bd8277f7 1
+src/renderer/src/runtime/agent-session-create-operation.ts
+  s_0a6f84d100d2fc::t_1c5625abacf6f7 1
+src/renderer/src/runtime/agent-session-keyboard-capability.ts
+  s_0a6f84d100d2fc::t_264e780567a80f 1
+src/renderer/src/runtime/host-model-catalog-snapshots.ts
+  s_0a6f84d100d2fc::t_e5d4188255fc2b 1
+src/renderer/src/runtime/host-structured-agent-availability.ts
+  s_0a6f84d100d2fc::t_fa02bb0547f3ff 1
+src/renderer/src/runtime/host-structured-agents.ts
+  s_0a6f84d100d2fc::t_dcbb4d8022b751 1
+src/renderer/src/runtime/layout-apply-send.ts
+  s_0a6f84d100d2fc::t_d6dec5e2de7c2c 1
+src/renderer/src/runtime/layout-apply-test-transport.test-fixture.ts
+  s_0a6f84d100d2fc::t_06e34b1c9a9fd8 1
+src/renderer/src/runtime/layout-plugin-panel-view-compatibility.ts
+  s_0a6f84d100d2fc::t_cb09100461b3ab 3
+src/renderer/src/runtime/local-runtime-capabilities.ts
+  s_0a6f84d100d2fc::t_296be47118b3ee 1
+src/renderer/src/runtime/main-loaded-layout-frames.test-fixture.ts
+  s_0a6f84d100d2fc::t_e1a142a771a9b3 1
+src/renderer/src/runtime/original-issue-request-identity.ts
+  s_0a6f84d100d2fc::t_4b06ec30b508ee 4
+src/renderer/src/runtime/remote-agent-session-launch.ts
+  s_0a6f84d100d2fc::t_e96c0bafeffb8f 1
+src/renderer/src/runtime/remote-runtime-terminal-multiplexer.ts
+  s_0a6f84d100d2fc::t_45b007649eb7f2 1
+src/renderer/src/runtime/remote-server-update-coordinator.ts
+  s_0a6f84d100d2fc::t_b2b86e0a3c2989 1
+src/renderer/src/runtime/runtime-client-target.ts
+  s_0a6f84d100d2fc::t_769ffb853379f3 1
+src/renderer/src/runtime/runtime-compatibility-test-fixture.ts
+  s_0a6f84d100d2fc::t_e8fa7d5b1190b8 1
+src/renderer/src/runtime/runtime-environment-pairing-refresh.ts
+  s_0a6f84d100d2fc::t_67e353137c2946 1
+src/renderer/src/runtime/runtime-environment-revision.ts
+  s_0a6f84d100d2fc::t_cac5e62fd3124a 1
+src/renderer/src/runtime/runtime-hooks-client.ts
+  s_0a6f84d100d2fc::t_176c480137dae8 1
+src/renderer/src/runtime/runtime-provider-accounts-client.ts
+  s_0a6f84d100d2fc::t_c835aa9a367edc 1
+src/renderer/src/runtime/runtime-rpc-result.ts
+  s_0a6f84d100d2fc::t_f3f296d32f6ff2 1
+src/renderer/src/runtime/runtime-rpc-subscribe.ts
+  s_0a6f84d100d2fc::t_f230f129a26746 1
+src/renderer/src/runtime/runtime-server-directory-browser.ts
+  s_0a6f84d100d2fc::t_dbcbb987840cd2 1
+src/renderer/src/runtime/runtime-workspace-attachment-capabilities.ts
+  s_0a6f84d100d2fc::t_84358c2caf5694 1
+src/renderer/src/runtime/runtime-worktree-selector.ts
+  s_0a6f84d100d2fc::t_f696fe0a9f1f6f 1
+src/renderer/src/runtime/structured-agent-session-client.ts
+  s_0a6f84d100d2fc::t_53262a55538817 1
+src/renderer/src/runtime/structured-agent-session-host-capability.ts
+  s_0a6f84d100d2fc::t_3455cb8a9dfc56 1
+src/renderer/src/runtime/structured-agent-session-owner.ts
+  s_0a6f84d100d2fc::t_3def566c4ca6c6 1
+src/renderer/src/runtime/structured-agent-session-status-feed.ts
+  s_0a6f84d100d2fc::t_80a2d09f1bd20f 1
+src/renderer/src/runtime/use-host-structured-agent.ts
+  s_0a6f84d100d2fc::t_01f5fb83b57544 1
+src/renderer/src/runtime/use-managed-runtime-install.ts
+  s_0a6f84d100d2fc::t_ffc775ec276c88 1
+src/renderer/src/runtime/use-runtime-session-mirror-environment-key.ts
+  s_0a6f84d100d2fc::t_6ca3bcbc81c294 1
+src/renderer/src/runtime/use-worktree-runtime-target.ts
+  s_0a6f84d100d2fc::t_575b62bc89940f 1
+src/renderer/src/runtime/web-runtime-session-snapshot.ts
+  s_0a6f84d100d2fc::t_c66a3d2362e278 1
+src/renderer/src/runtime/workspace-layout/commands/layout-apply-call.ts
+  s_0a6f84d100d2fc::t_b0736286d74764 1,5
+src/renderer/src/store/floating-workspace-panel-selector.ts
+  s_0a6f84d100d2fc::t_5768fe6ec67a4b 1
+src/renderer/src/store/host-catalog-fencing.ts
+  s_0a6f84d100d2fc::t_5d9941adbdecd9 1-4
+src/renderer/src/store/plugin-panels.ts
+  s_0a6f84d100d2fc::t_ddd3d031b9c423 1
+src/renderer/src/store/slices/browser-slice-test-harness.ts
+  s_0a6f84d100d2fc::t_d6a4746b65ab26 1
+src/renderer/src/store/slices/browser/browser-host-state.ts
+  s_0a6f84d100d2fc::t_b485b1c1fe88ff 1
+src/renderer/src/store/slices/editor.ts
+  s_0a6f84d100d2fc::t_ccf426d8ff8256 1
+src/renderer/src/store/slices/project-group-owner-routing.ts
+  s_0a6f84d100d2fc::t_865a58926836b3 1
+src/renderer/src/store/slices/runtime-status.ts
+  s_0a6f84d100d2fc::t_750a54be7f30ba 1
+src/renderer/src/store/slices/store-test-helpers.ts
+  s_0a6f84d100d2fc::t_21c9d33bf521a7 1-2
+src/renderer/src/store/slices/tabs-slice-test-harness.ts
+  s_0a6f84d100d2fc::t_8f27ddc0842faf 1
+src/renderer/src/store/slices/terminal-tab-retirement.ts
+  s_0a6f84d100d2fc::t_31623211086118 1
+src/renderer/src/store/slices/worktree-helpers.ts
+  s_0a6f84d100d2fc::t_d84e11b891cea1 1
+src/renderer/src/store/slices/worktrees-slice-test-fixtures.ts
+  s_0a6f84d100d2fc::t_2dd62755958fcb 1-3
+src/renderer/src/store/slices/worktrees/teardown/removed-active-runtime-workspace.ts
+  s_0a6f84d100d2fc::t_f4cf0d323733cc 1
+src/renderer/src/store/workspace-record-selectors.ts
+  s_0a6f84d100d2fc::t_cc4f67962f9e34 1-4
+src/renderer/src/web/ExternalEmbedApp.tsx
+  s_0a6f84d100d2fc::t_894d45eb470b8d 12-13,17-18,23
+src/shared/__fixtures__/pre-qoder-search-request.ts
+  s_0a6f84d100d2fc::t_c2ed3aab758a31 3
+src/shared/agent-launch/startup/host-account-launch-env.ts
+  s_0a6f84d100d2fc::t_6e54a1730864fb 3
+src/shared/agent-session-conditional-display.ts
+  s_0a6f84d100d2fc::t_befffccb33af6a 1
+src/shared/agent-session/agent-session-agent-availability.ts
+  s_0a6f84d100d2fc::t_7881f5acd2fa85 8
+src/shared/agent-session/journal/agent-session-journal-submission-schema.ts
+  s_0a6f84d100d2fc::t_a54ed335e4342c 3
+src/shared/agent-session/lifecycle/agent-session-acquired-account.ts
+  s_0a6f84d100d2fc::t_f5689adc359784 1
+src/shared/agent-session/lifecycle/agent-session-resume-marker.ts
+  s_0a6f84d100d2fc::t_23fcd07349b607 4
+src/shared/agent-session/view/agent-session-answered-turn-schema.ts
+  s_0a6f84d100d2fc::t_1c0a26d64f68c4 1
+src/shared/agent-skill-sharing-contract.ts
+  s_0a6f84d100d2fc::t_338196ba66b637 1
+src/shared/agent-workspace-context.ts
+  s_0a6f84d100d2fc::t_59c688c72e21a6 1
+src/shared/ai-vault/contracts/ai-vault-chat-fork-contract.ts
+  s_0a6f84d100d2fc::t_4ed48125cba58a 1
+src/shared/ai-vault/contracts/ai-vault-runtime-session-delete.ts
+  s_0a6f84d100d2fc::t_a4ce662fa708f4 1
+src/shared/ai-vault/contracts/ai-vault-session-account-home.ts
+  s_0a6f84d100d2fc::t_18b12c45a58975 1
+src/shared/ai-vault/search/ai-vault-search-contract.ts
+  s_0a6f84d100d2fc::t_ca88b82f0bdafc 2
+src/shared/ai-vault/search/ai-vault-search-scope.ts
+  s_0a6f84d100d2fc::t_f54788c51d7b64 1
+src/shared/ai-vault/search/ai-vault-search-settings.ts
+  s_0a6f84d100d2fc::t_0db9048a08dcb2 1
+src/shared/antigravity-chat-auth-config.ts
+  s_0a6f84d100d2fc::t_e515e20136d1d3 1
+src/shared/antigravity-generation-stream.ts
+  s_0a6f84d100d2fc::t_39b29e176e9154 1
+src/shared/assistant-agent-switch.ts
+  s_0a6f84d100d2fc::t_8e18acb6d8c333 1
+src/shared/assistant-agent.ts
+  s_0a6f84d100d2fc::t_d023009cbf47cb 1
+src/shared/assistant-api.ts
+  s_0a6f84d100d2fc::t_cb3bf7d13df003 3
+src/shared/assistant-cards.ts
+  s_0a6f84d100d2fc::t_e38a38d3b85f78 1
+src/shared/assistant-event-legacy-github.ts
+  s_0a6f84d100d2fc::t_4f8d6bbc3addf2 1
+src/shared/assistant-event-plugin-observation.ts
+  s_0a6f84d100d2fc::t_3ac2fc5d05fdce 1
+src/shared/assistant-event-subscription.ts
+  s_0a6f84d100d2fc::t_8ddd8c834b488d 1
+src/shared/assistant-event-trigger.ts
+  s_0a6f84d100d2fc::t_212cbfc671fe8d 1
+src/shared/assistant-memory-source-evidence.ts
+  s_0a6f84d100d2fc::t_7b15b27deee3fd 1
+src/shared/assistant-owner-archive.ts
+  s_0a6f84d100d2fc::t_9ba4f720dda3b1 1
+src/shared/assistant-owner.ts
+  s_0a6f84d100d2fc::t_fe2425ef554e75 1
+src/shared/assistant-run-execution.ts
+  s_0a6f84d100d2fc::t_e579b3b252b6b2 1
+src/shared/assistant-schedule-end.ts
+  s_0a6f84d100d2fc::t_1a97d39670e7b6 1
+src/shared/assistant-schedule-notification.ts
+  s_0a6f84d100d2fc::t_3bb362057527ef 1
+src/shared/assistant-schedule-window.ts
+  s_0a6f84d100d2fc::t_71c639469427ac 1
+src/shared/assistant-strategies.ts
+  s_0a6f84d100d2fc::t_9bdcaeb41ac0ff 1
+src/shared/assistant-task-reference.ts
+  s_0a6f84d100d2fc::t_2c323e407be1d2 1
+src/shared/assistant-timeline.ts
+  s_0a6f84d100d2fc::t_4d0a6c1e0802cf 1
+src/shared/assistant-wake-schedule.ts
+  s_0a6f84d100d2fc::t_1e14f634d36e7b 1
+src/shared/automation-list-scope.ts
+  s_0a6f84d100d2fc::t_e6e33e3563874a 1
+src/shared/automation-run-cursor.ts
+  s_0a6f84d100d2fc::t_a6843bc533b9bc 1
+src/shared/automation-runtime-capabilities.ts
+  s_0a6f84d100d2fc::t_54ec7f0598b5dc 1
+src/shared/automation-schedule-occurrences.ts
+  s_0a6f84d100d2fc::t_e3f8f292a82f54 1
+src/shared/automation-schedule-parsing.ts
+  s_0a6f84d100d2fc::t_0d5e8660f1b26c 1
+src/shared/automation-zoned-occurrences.ts
+  s_0a6f84d100d2fc::t_a8ffa7b3f4d558 1
+src/shared/automations/launch/automation-launch-setup.ts
+  s_0a6f84d100d2fc::t_e035e4e8bb7389 5-6
+src/shared/automations/scheduling/automation-zoned-occurrences.ts
+  s_0a6f84d100d2fc::t_7273e591d18d23 1-2,4-6,8-11,13-21,23-28,32-53,55-66,69-106,108
+src/shared/bounded-secure-json-file.ts
+  s_0a6f84d100d2fc::t_7afda4b47d8b1d 1
+src/shared/browser/client-hosting/browser-client-automation-protocol.ts
+  s_0a6f84d100d2fc::t_f31965beb0a7d6 1
+src/shared/browser/client-hosting/browser-client-file-channel-protocol.ts
+  s_0a6f84d100d2fc::t_ff4c5951695bc8 1
+src/shared/browser/client-hosting/browser-client-host-placement.ts
+  s_0a6f84d100d2fc::t_a1f30bb1e1af53 1
+src/shared/browser/client-hosting/browser-client-host-protocol.ts
+  s_0a6f84d100d2fc::t_8d22604be1f13a 5
+src/shared/browser/client-hosting/browser-client-host-request-protocol.ts
+  s_0a6f84d100d2fc::t_a69de05504ae19 2
+src/shared/browser/client-hosting/browser-client-page-metadata-protocol.ts
+  s_0a6f84d100d2fc::t_7afd04a761968a 1
+src/shared/browser/client-hosting/browser-client-page-renderer-protocol.ts
+  s_0a6f84d100d2fc::t_8fe7389982b52b 1
+src/shared/browser/client-hosting/browser-client-profile-switch-protocol.ts
+  s_0a6f84d100d2fc::t_172352d2c2678e 1
+src/shared/browser/client-hosting/browser-network-execution-host.ts
+  s_0a6f84d100d2fc::t_d5546b02cf927c 1
+src/shared/bundled-skill-plan.ts
+  s_0a6f84d100d2fc::t_cb4210bc5e5325 1
+src/shared/claude-agent-view.ts
+  s_0a6f84d100d2fc::t_a4f580e12861dc 1
+src/shared/cloud-dots-work-context.ts
+  s_0a6f84d100d2fc::t_6a74a62d9d0246 1
+src/shared/coding/cli-readiness.ts
+  s_0a6f84d100d2fc::t_a27952e900835f 1
+src/shared/coding/coding-contract.ts
+  s_0a6f84d100d2fc::t_2845f518ce8f48 1
+src/shared/coding/coding-o2-sso.ts
+  s_0a6f84d100d2fc::t_cd270a837a7754 1
+src/shared/coding/coding-output.ts
+  s_0a6f84d100d2fc::t_b887405a0f26e7 1
+src/shared/coding/coding-review-contract.ts
+  s_0a6f84d100d2fc::t_865e3d4ae4492d 1
+src/shared/coding/coding-review-output.ts
+  s_0a6f84d100d2fc::t_f1ddc474b78160 1
+src/shared/coding/coding-service.ts
+  s_0a6f84d100d2fc::t_c31064d442e97a 2
+src/shared/connector-cloud-contract.ts
+  s_0a6f84d100d2fc::t_9e59a316ebe67b 2
+src/shared/delegation-session.ts
+  s_0a6f84d100d2fc::t_2dbae82429f1c1 1
+src/shared/desktop-browser-bridge-protocol.ts
+  s_0a6f84d100d2fc::t_56b5de678af112 2
+src/shared/dots-api-configuration.ts
+  s_0a6f84d100d2fc::t_bf8e80a5298384 1
+src/shared/dots-backend-migration.ts
+  s_0a6f84d100d2fc::t_368a419d42b412 1
+src/shared/dots-conversation.ts
+  s_0a6f84d100d2fc::t_88f96578ce39ed 8
+src/shared/dots-desktop-conversation-client.ts
+  s_0a6f84d100d2fc::t_eebaf1a553657d 3
+src/shared/dots-source-follow-up.ts
+  s_0a6f84d100d2fc::t_8e9da63052cbe4 2
+src/shared/editor-formatter.ts
+  s_0a6f84d100d2fc::t_7d64e7373acd7f 1
+src/shared/ephemeral-vm-recipes.ts
+  s_0a6f84d100d2fc::t_9a1f7ff1d93cf3 1
+src/shared/ephemeral-vm-runtime-feature-store.ts
+  s_0a6f84d100d2fc::t_33bb307e082ea2 3
+src/shared/ephemeral-vm-runtime-write-ahead-store.ts
+  s_0a6f84d100d2fc::t_e566fbb2852cdb 2
+src/shared/ephemeral-vm-runtimes.ts
+  s_0a6f84d100d2fc::t_4469ee330e5b9a 1
+src/shared/execution-host/execution-host-registry.ts
+  s_0a6f84d100d2fc::t_8110f4ccbf6881 30
+src/shared/expert-team.ts
+  s_0a6f84d100d2fc::t_6f47aed5676aef 1
+src/shared/external-embed-contract.ts
+  s_0a6f84d100d2fc::t_b29b74846fede0 1
+src/shared/gh-star-source.ts
+  s_0a6f84d100d2fc::t_148e8243fff312 1
+src/shared/github/exact-work-item-operation.ts
+  s_0a6f84d100d2fc::t_43a8fecc3f6c22 1
+src/shared/group-chat-jme.ts
+  s_0a6f84d100d2fc::t_fac6e5594291d1 1
+src/shared/group-chat/group-attachment.ts
+  s_0a6f84d100d2fc::t_0d6718e0bdc0ea 1
+src/shared/group-chat/group-conversation-dissolve.ts
+  s_0a6f84d100d2fc::t_c9681ea0f526bf 1
+src/shared/group-chat/group-conversation-request.ts
+  s_0a6f84d100d2fc::t_5a91c7bafc6b16 1
+src/shared/group-chat/group-conversation-thread.ts
+  s_0a6f84d100d2fc::t_06729790181ce3 1
+src/shared/group-chat/group-conversation.ts
+  s_0a6f84d100d2fc::t_e69eea2b5a1d02 2
+src/shared/group-chat/group-thread-command.ts
+  s_0a6f84d100d2fc::t_96939507a644ed 1
+src/shared/group-chat/group-thread-session.ts
+  s_0a6f84d100d2fc::t_7a9790c2eb1f8f 1
+src/shared/group-chat/squad-task.ts
+  s_0a6f84d100d2fc::t_d2939e97de45b8 9
+src/shared/integration-diagnostics.ts
+  s_0a6f84d100d2fc::t_04ace455bf2394 1
+src/shared/isolated-folder-workspace.ts
+  s_0a6f84d100d2fc::t_84f29e675899b0 1
+src/shared/jd-email-connection.ts
+  s_0a6f84d100d2fc::t_96641ab7659256 1
+src/shared/jd-tool-status.ts
+  s_0a6f84d100d2fc::t_23a4f72cc1db66 1
+src/shared/jdme-device-login.ts
+  s_0a6f84d100d2fc::t_350b157bf57cbd 1
+src/shared/jdme-sandbox-actions.ts
+  s_0a6f84d100d2fc::t_91a81420a9f0a0 1
+src/shared/jdme-sandbox-build-log.ts
+  s_0a6f84d100d2fc::t_e12465a0da1d72 1
+src/shared/jdme-sandbox-client/jdme-sandbox-slot-transport.ts
+  s_0a6f84d100d2fc::t_88c20de1ee842d 1
+src/shared/jdme-sandbox-os.ts
+  s_0a6f84d100d2fc::t_a97e68c5930bf3 1
+src/shared/jdme-sandbox-slot-access.ts
+  s_0a6f84d100d2fc::t_98747ceffb90d0 1
+src/shared/jdme-sandbox-slots.ts
+  s_0a6f84d100d2fc::t_230188f2e0ec88 1
+src/shared/jira/jira-favourite-filters.ts
+  s_0a6f84d100d2fc::t_d73e7a886b3db5 1
+src/shared/jme-assistant-monitor.ts
+  s_0a6f84d100d2fc::t_1aaeb18b1a227f 2
+src/shared/jme-assistant-reply.ts
+  s_0a6f84d100d2fc::t_b983cd96d238a2 1
+src/shared/jme-channel-sync.ts
+  s_0a6f84d100d2fc::t_4754bbcf403527 1
+src/shared/jme-connection.ts
+  s_0a6f84d100d2fc::t_0efffdd63edd59 1
+src/shared/jme-robot-connection.ts
+  s_0a6f84d100d2fc::t_d723d84871b0da 1
+src/shared/joyspace/joyspace-artifact.ts
+  s_0a6f84d100d2fc::t_5bb43ed1d0e1ca 3
+src/shared/joyspace/joyspace-html-attachment.ts
+  s_0a6f84d100d2fc::t_6e1fab9eeec94d 1
+src/shared/joyspace/joyspace-space.ts
+  s_0a6f84d100d2fc::t_0fc95954feebe9 1
+src/shared/kimi-generation-output.ts
+  s_0a6f84d100d2fc::t_f74e5924781a39 1
+src/shared/knowledge-navigation.ts
+  s_0a6f84d100d2fc::t_23e4caa9b713e5 1
+src/shared/knowledge-readiness.ts
+  s_0a6f84d100d2fc::t_eee72c89e14c8a 1
+src/shared/knowledge-sedimentation.ts
+  s_0a6f84d100d2fc::t_141cecb52140af 1
+src/shared/knowledge-source-check.ts
+  s_0a6f84d100d2fc::t_d5f75d9058733f 1
+src/shared/knowledge-update-stage.ts
+  s_0a6f84d100d2fc::t_f222120870ef2f 1
+src/shared/linear-integration-policy.ts
+  s_0a6f84d100d2fc::t_68202cc8baf47a 1
+src/shared/magpie-catalog.ts
+  s_0a6f84d100d2fc::t_351f2b9dd6a823 1
+src/shared/magpie-gateway.ts
+  s_0a6f84d100d2fc::t_4d789c0447a15b 4
+src/shared/magpie-gateways.ts
+  s_0a6f84d100d2fc::t_468571252c2d33 1
+src/shared/magpie-inference.ts
+  s_0a6f84d100d2fc::t_a8e655bb68e25a 3
+src/shared/managed-data-account-environment.ts
+  s_0a6f84d100d2fc::t_c0ba7c8a4022c3 1
+src/shared/managed-jdme-account-input.ts
+  s_0a6f84d100d2fc::t_ef9a65e2e1f176 2
+src/shared/mission-artifact-evidence.ts
+  s_0a6f84d100d2fc::t_247b679608961d 1
+src/shared/mission-delegation-params.ts
+  s_0a6f84d100d2fc::t_cd11f528baba69 2
+src/shared/mission-delegation.ts
+  s_0a6f84d100d2fc::t_9de653f7e26313 6
+src/shared/mission-profile-pack.ts
+  s_0a6f84d100d2fc::t_e4fdbb2d2c3299 1
+src/shared/mission-profile.ts
+  s_0a6f84d100d2fc::t_fe4412d47b5cb3 5
+src/shared/mission-upstream-branch.ts
+  s_0a6f84d100d2fc::t_a1b939303c0b9a 1
+src/shared/mission.ts
+  s_0a6f84d100d2fc::t_60b4179656bd79 3
+src/shared/mobile-relay-host-identity.ts
+  s_0a6f84d100d2fc::t_76faf5046d67db 1
+src/shared/mobile-web-bundle/bundle-rpc-contract.ts
+  s_0a6f84d100d2fc::t_19b89a24cfb4da 1
+src/shared/multica/chat-session-bridge.ts
+  s_0a6f84d100d2fc::t_00afa3b5133495 1
+src/shared/multica/chat-session-contract.ts
+  s_0a6f84d100d2fc::t_5fb885252cb439 1
+src/shared/multica/chat-session-outbox.ts
+  s_0a6f84d100d2fc::t_5162cd81fa732b 1
+src/shared/multica/chat-session-runtime-contract.ts
+  s_0a6f84d100d2fc::t_dc5a47d9e42535 1
+src/shared/multica/chat-task-live-projection.ts
+  s_0a6f84d100d2fc::t_d290154a07b2c1 1
+src/shared/multica/cloud-catalog-grant.ts
+  s_0a6f84d100d2fc::t_82ffcbad1b7875 1
+src/shared/multica/cloud-execution-workspace.ts
+  s_0a6f84d100d2fc::t_ac954bb54aaeeb 1
+src/shared/multica/cloud-native-execution.ts
+  s_0a6f84d100d2fc::t_6b9ff0c3964e53 1
+src/shared/multica/cloud-personal-workspace.ts
+  s_0a6f84d100d2fc::t_41bc8ab47c86f3 1
+src/shared/multica/cloud-project-issue-client.ts
+  s_0a6f84d100d2fc::t_330544d45c2308 1
+src/shared/multica/cloud-project-session-contract.ts
+  s_0a6f84d100d2fc::t_07cd32781aaab4 1
+src/shared/multica/cloud-project-session-grant.ts
+  s_0a6f84d100d2fc::t_f186d1c42fad47 1
+src/shared/multica/cloud-project-session-read.ts
+  s_0a6f84d100d2fc::t_5ac0c9f629142e 1
+src/shared/multica/cloud-project.ts
+  s_0a6f84d100d2fc::t_a439607339c59b 1
+src/shared/multica/cloud-workspace-publish.ts
+  s_0a6f84d100d2fc::t_c5874b00f208f1 1
+src/shared/multica/issue-accepted-run-contract.ts
+  s_0a6f84d100d2fc::t_72afb5d90097fe 1
+src/shared/multica/issue-agent-status.ts
+  s_0a6f84d100d2fc::t_7bfe97976590e7 1
+src/shared/multica/issue-analytics-query.ts
+  s_0a6f84d100d2fc::t_8668d927bb353f 1
+src/shared/multica/issue-analytics.ts
+  s_0a6f84d100d2fc::t_b30f41370f0789 1
+src/shared/multica/issue-attachment-update.ts
+  s_0a6f84d100d2fc::t_6218cfda627bdb 1
+src/shared/multica/issue-cloud-browser.ts
+  s_0a6f84d100d2fc::t_3ac64a8fa4a978 3
+src/shared/multica/issue-cloud-execution-contract.ts
+  s_0a6f84d100d2fc::t_c4b2d7da75a7ca 1
+src/shared/multica/issue-cloud-host-contract.ts
+  s_0a6f84d100d2fc::t_a3090007a4b9a8 1
+src/shared/multica/issue-cloud-jdme-execution.ts
+  s_0a6f84d100d2fc::t_7ffbf564df2559 1
+src/shared/multica/issue-cloud-jme.ts
+  s_0a6f84d100d2fc::t_963808c48b502c 1
+src/shared/multica/issue-comment-link.ts
+  s_0a6f84d100d2fc::t_dfeafc8722894b 1
+src/shared/multica/issue-comment-list.ts
+  s_0a6f84d100d2fc::t_a2f658a3da56d8 1
+src/shared/multica/issue-comment-mutation.ts
+  s_0a6f84d100d2fc::t_e434d449634008 1
+src/shared/multica/issue-comment-run-control.ts
+  s_0a6f84d100d2fc::t_f79722118190de 2
+src/shared/multica/issue-comment-run-remote.ts
+  s_0a6f84d100d2fc::t_5f68f573c45a58 1
+src/shared/multica/issue-create.ts
+  s_0a6f84d100d2fc::t_cdb9f5d4666f8a 3
+src/shared/multica/issue-delete.ts
+  s_0a6f84d100d2fc::t_9c561dbbd4f858 1
+src/shared/multica/issue-document-attachment.ts
+  s_0a6f84d100d2fc::t_9e09207534186d 1
+src/shared/multica/issue-dots-foundation.ts
+  s_0a6f84d100d2fc::t_eb4404e3caf0e9 1
+src/shared/multica/issue-draft-session.ts
+  s_0a6f84d100d2fc::t_cbace2d28c7cee 1
+src/shared/multica/issue-events.ts
+  s_0a6f84d100d2fc::t_8cec7b4fc22363 1
+src/shared/multica/issue-human-request-route.ts
+  s_0a6f84d100d2fc::t_ebfe5657c0019b 1
+src/shared/multica/issue-jme-diagnostics.ts
+  s_0a6f84d100d2fc::t_550ac53a93dcfb 1
+src/shared/multica/issue-jme-inbox.ts
+  s_0a6f84d100d2fc::t_1fd8964111dae1 1
+src/shared/multica/issue-jme-managed.ts
+  s_0a6f84d100d2fc::t_00b2c3894d6d2c 1
+src/shared/multica/issue-jme-rpc.ts
+  s_0a6f84d100d2fc::t_483a50e11bbf41 1
+src/shared/multica/issue-jme.ts
+  s_0a6f84d100d2fc::t_eff5190466e6d3 1
+src/shared/multica/issue-knowledge-candidate.ts
+  s_0a6f84d100d2fc::t_221638b8de32c0 1
+src/shared/multica/issue-knowledge-send-execution.ts
+  s_0a6f84d100d2fc::t_cd5e3042702471 1
+src/shared/multica/issue-knowledge-send.ts
+  s_0a6f84d100d2fc::t_152586fe659c31 2
+src/shared/multica/issue-knowledge.ts
+  s_0a6f84d100d2fc::t_9a403a2e458e24 1
+src/shared/multica/issue-list-events.ts
+  s_0a6f84d100d2fc::t_65723857c386f9 1
+src/shared/multica/issue-list.ts
+  s_0a6f84d100d2fc::t_8fdeb338bd8852 1
+src/shared/multica/issue-menu-properties.ts
+  s_0a6f84d100d2fc::t_4550b3102b961e 1
+src/shared/multica/issue-project.ts
+  s_0a6f84d100d2fc::t_234c665d403814 1
+src/shared/multica/issue-remote-attachment-directory.ts
+  s_0a6f84d100d2fc::t_1125b92fa31e92 1
+src/shared/multica/issue-remote-comment.ts
+  s_0a6f84d100d2fc::t_9eb871345d6482 4
+src/shared/multica/issue-remote-delivery.ts
+  s_0a6f84d100d2fc::t_0faf5fa2782c98 1
+src/shared/multica/issue-remote-execution.ts
+  s_0a6f84d100d2fc::t_03c7c2f2b7dd34 1
+src/shared/multica/issue-remote-knowledge-binding.ts
+  s_0a6f84d100d2fc::t_df463feed88a2c 1
+src/shared/multica/issue-remote-knowledge.ts
+  s_0a6f84d100d2fc::t_4002229acec649 1
+src/shared/multica/issue-remote-native-input.ts
+  s_0a6f84d100d2fc::t_ce9a55821fb135 1
+src/shared/multica/issue-remote-targets.ts
+  s_0a6f84d100d2fc::t_f47f2b2f686039 1
+src/shared/multica/issue-remote-workspace.ts
+  s_0a6f84d100d2fc::t_b18133d3ab18a5 1
+src/shared/multica/issue-review-attachment-directory.ts
+  s_0a6f84d100d2fc::t_2785ce12164327 1
+src/shared/multica/issue-review-attachment.ts
+  s_0a6f84d100d2fc::t_f94711ed99d426 2
+src/shared/multica/issue-rpc.ts
+  s_0a6f84d100d2fc::t_6b4c7e45091aa1 4
+src/shared/multica/issue-run-history.ts
+  s_0a6f84d100d2fc::t_c9dcc44ae7dac9 1
+src/shared/multica/issue-run-sedimentation-sources.ts
+  s_0a6f84d100d2fc::t_754b528ea514c8 1
+src/shared/multica/issue-run-usage-query.ts
+  s_0a6f84d100d2fc::t_3a22f8926194a6 1
+src/shared/multica/issue-run-usage-reply.ts
+  s_0a6f84d100d2fc::t_c2487a011a4cce 1
+src/shared/multica/issue-run-usage.ts
+  s_0a6f84d100d2fc::t_88bbf95ced7e30 1
+src/shared/multica/issue-sedimentation-prepare-checkpoint.ts
+  s_0a6f84d100d2fc::t_1599369ca7007c 1
+src/shared/multica/issue-sedimentation-prepare.ts
+  s_0a6f84d100d2fc::t_60fe184cffe6b9 3
+src/shared/multica/issue-sedimentation-read.ts
+  s_0a6f84d100d2fc::t_81db4829a9ab4b 1
+src/shared/multica/issue-sedimentation-recovery.ts
+  s_0a6f84d100d2fc::t_f01d0a24ba516c 1
+src/shared/multica/issue-sedimentation-remote-options.ts
+  s_0a6f84d100d2fc::t_b546a19a8f4e15 1
+src/shared/multica/issue-sedimentation-remote-preparation.ts
+  s_0a6f84d100d2fc::t_948292ca9a747e 1
+src/shared/multica/issue-sedimentation-remote-report.ts
+  s_0a6f84d100d2fc::t_237f2587500bbc 1
+src/shared/multica/issue-sedimentation-remote-reservation.ts
+  s_0a6f84d100d2fc::t_0e661a824037f0 1
+src/shared/multica/issue-sedimentation-remote-run.ts
+  s_0a6f84d100d2fc::t_e50351415d0120 1
+src/shared/multica/issue-sedimentation-remote-source.ts
+  s_0a6f84d100d2fc::t_18e585c344757a 1
+src/shared/multica/issue-sedimentation-remote-start.ts
+  s_0a6f84d100d2fc::t_afb353bb53470a 1
+src/shared/multica/issue-sedimentation-report.ts
+  s_0a6f84d100d2fc::t_f148f5fb0bd275 1
+src/shared/multica/issue-sedimentation-source.ts
+  s_0a6f84d100d2fc::t_1f1cb567ef822b 1
+src/shared/multica/issue-sedimentation-start-selection.ts
+  s_0a6f84d100d2fc::t_a75a2a37b0d166 1
+src/shared/multica/issue-sedimentation.ts
+  s_0a6f84d100d2fc::t_066d405006f198 1
+src/shared/multica/issue-session.ts
+  s_0a6f84d100d2fc::t_97f3ef3ce9cb3e 1
+src/shared/multica/issue-skill-candidate-adoption.ts
+  s_0a6f84d100d2fc::t_e3bdd90413fcc9 1
+src/shared/multica/issue-source-context.ts
+  s_0a6f84d100d2fc::t_957f3548bc14bf 1
+src/shared/multica/issue-update.ts
+  s_0a6f84d100d2fc::t_e2da9a5b5b7dfb 2
+src/shared/multica/issue-work-method-delivery.ts
+  s_0a6f84d100d2fc::t_10fbb6a51046c5 1
+src/shared/multica/issue-write-trigger.ts
+  s_0a6f84d100d2fc::t_6a34de5861080b 1
+src/shared/multica/issue-xteam.ts
+  s_0a6f84d100d2fc::t_d73d60805810de 1
+src/shared/multica/native-issue-cloud.ts
+  s_0a6f84d100d2fc::t_225846f87d8257 4
+src/shared/multica/native-issue-records.ts
+  s_0a6f84d100d2fc::t_fa50b0d14c2b6e 4
+src/shared/multica/role-builder.ts
+  s_0a6f84d100d2fc::t_184dfe4dc6205a 2
+src/shared/multica/role-capabilities.ts
+  s_0a6f84d100d2fc::t_dbe2e9b9614f1d 2
+src/shared/multica/role-channel.ts
+  s_0a6f84d100d2fc::t_e4427f6550fd84 1
+src/shared/multica/role-environment.ts
+  s_0a6f84d100d2fc::t_8da30077749319 1
+src/shared/multica/role-lark.ts
+  s_0a6f84d100d2fc::t_1b1386013bc357 2
+src/shared/multica/role-lending.ts
+  s_0a6f84d100d2fc::t_c950304e9d9c18 2
+src/shared/multica/role-plugin.ts
+  s_0a6f84d100d2fc::t_c7238d8656d0c4 1
+src/shared/multica/role-runtime.ts
+  s_0a6f84d100d2fc::t_2aa4d46e3f1594 1
+src/shared/multica/role-status.ts
+  s_0a6f84d100d2fc::t_056b4c4c7cc564 2
+src/shared/multica/role-work-method-resources.ts
+  s_0a6f84d100d2fc::t_6055a11b8d9ae3 1
+src/shared/multica/role.ts
+  s_0a6f84d100d2fc::t_1f65acb01dd438 2
+src/shared/multica/shared-team-commands.ts
+  s_0a6f84d100d2fc::t_a1967354584cdb 1
+src/shared/multica/shared-team.ts
+  s_0a6f84d100d2fc::t_fdab2951490c16 1
+src/shared/multica/team-execution-binding.ts
+  s_0a6f84d100d2fc::t_105731c31d5b71 1
+src/shared/node-bounded-file-reader.ts
+  s_0a6f84d100d2fc::t_6dd3f86b802688 1
+src/shared/node-bounded-json-stringify.ts
+  s_0a6f84d100d2fc::t_40d4ff9c03bf92 1
+src/shared/o2-auth-status.ts
+  s_0a6f84d100d2fc::t_163b878d1c162c 1
+src/shared/o2-install-status.ts
+  s_0a6f84d100d2fc::t_d91b04fb30bd3c 1
+src/shared/o2-skill-contract.ts
+  s_0a6f84d100d2fc::t_023d62cd132489 1
+src/shared/o2-sso-credential.ts
+  s_0a6f84d100d2fc::t_4b606e8ab6c7c4 4
+src/shared/onex-import.ts
+  s_0a6f84d100d2fc::t_e588bf69c9bbe8 1
+src/shared/onex-inbox.ts
+  s_0a6f84d100d2fc::t_8cb89b828209b6 1
+src/shared/onex-task-context.ts
+  s_0a6f84d100d2fc::t_93deea3e1d581a 1
+src/shared/openclaw/memory-forget-contract.ts
+  s_0a6f84d100d2fc::t_5a898269bfebf1 1
+src/shared/openclaw/memory-precise-edit-contract.ts
+  s_0a6f84d100d2fc::t_b33fc0be778623 2
+src/shared/openclaw/memory-promote-explain-contract.ts
+  s_0a6f84d100d2fc::t_7cef7553f9751d 1
+src/shared/openclaw/memory-runtime-contract.ts
+  s_0a6f84d100d2fc::t_ab0ccf34747666 1
+src/shared/opencli-contract.ts
+  s_0a6f84d100d2fc::t_cc65cdbdd1dc02 1
+src/shared/opencli-install-contract.ts
+  s_0a6f84d100d2fc::t_cf2aa3abd3be6e 1
+src/shared/opencli/opencli-install-service.ts
+  s_0a6f84d100d2fc::t_43460c43acc537 2
+src/shared/opencode-generation-output.ts
+  s_0a6f84d100d2fc::t_d65edb1a413795 1
+src/shared/orcad-idle-exit.ts
+  s_0a6f84d100d2fc::t_caa7e438898120 2
+src/shared/orcad-migration/orcad-migration-blob-transfer.ts
+  s_0a6f84d100d2fc::t_3e02cce2b42491 3
+src/shared/orcad-migration/orcad-migration-scrollback.ts
+  s_0a6f84d100d2fc::t_c3271e68c666a5 1
+src/shared/orcad-migration/orcad-migration-source-cutover.ts
+  s_0a6f84d100d2fc::t_a9022f3a2d0080 2
+src/shared/orcad-migration/orcad-migration-terminal-history.ts
+  s_0a6f84d100d2fc::t_fbfca8cef295e8 6
+src/shared/orcad-migration/orcad-migration-terminal-restore-hints.ts
+  s_0a6f84d100d2fc::t_2eb1ffb1eea175 2
+src/shared/orcad-peer-desktops-contract.ts
+  s_0a6f84d100d2fc::t_2a6c162c9a335e 1
+src/shared/orcad-profile-preflight.ts
+  s_0a6f84d100d2fc::t_b546f833a17a69 1
+src/shared/orcad-stop-request.ts
+  s_0a6f84d100d2fc::t_0ea3531a04240c 2
+src/shared/orcad-terminal-census.ts
+  s_0a6f84d100d2fc::t_f2ef711b1c1894 3
+src/shared/orcad-unexpected-exit.ts
+  s_0a6f84d100d2fc::t_748379db5a1432 1
+src/shared/orchestration-rpc-contract.ts
+  s_0a6f84d100d2fc::t_b82abf84aa23c9 1
+src/shared/orchestration/orchestration-crew.ts
+  s_0a6f84d100d2fc::t_c8e20f43c3e3d1 1
+src/shared/orchestration/orchestration-removed-work.ts
+  s_0a6f84d100d2fc::t_42aa6d5c23fb98 1
+src/shared/orchestration/workers/orchestration-worker-stop-receipt.ts
+  s_0a6f84d100d2fc::t_d059e36c38ce31 1
+src/shared/oxygen-bff-session.ts
+  s_0a6f84d100d2fc::t_d15b6143b2d85c 2
+src/shared/oxygense-connection.ts
+  s_0a6f84d100d2fc::t_8c94ce4bc00c8a 1
+src/shared/oxygense-execution.ts
+  s_0a6f84d100d2fc::t_ca0cc99782ff75 1
+src/shared/oxygense-projection.ts
+  s_0a6f84d100d2fc::t_e6a8ef484e5411 1
+src/shared/paired-runtime-relay.ts
+  s_0a6f84d100d2fc::t_368ce043528293 1
+src/shared/pending-runtime-repo-removal.ts
+  s_0a6f84d100d2fc::t_a41fc87764df5b 1
+src/shared/plugins/approval/plugin-consent-request.ts
+  s_0a6f84d100d2fc::t_22223487d37bd6 1
+src/shared/plugins/artifacts/plugin-icon-theme-artifact.ts
+  s_0a6f84d100d2fc::t_3fd14c535de7ba 1
+src/shared/plugins/artifacts/plugin-syntax-artifact.ts
+  s_0a6f84d100d2fc::t_aba1ac8d1b2c36 1
+src/shared/plugins/artifacts/plugin-terminal-theme-artifact.ts
+  s_0a6f84d100d2fc::t_02ffa48cad9c05 1
+src/shared/plugins/artifacts/plugin-theme-artifact.ts
+  s_0a6f84d100d2fc::t_1a21850c73ff40 1
+src/shared/plugins/artifacts/plugin-theme-background.ts
+  s_0a6f84d100d2fc::t_3a7a066193e296 1
+src/shared/plugins/artifacts/plugin-vm-recipe-artifact.ts
+  s_0a6f84d100d2fc::t_5734c2a6f80a77 1
+src/shared/plugins/assistant-product.ts
+  s_0a6f84d100d2fc::t_ba2f99b24208f7 1
+src/shared/plugins/authoring/plugin-strict-artifact-checks.ts
+  s_0a6f84d100d2fc::t_65ef14fc13a930 1
+src/shared/plugins/capabilities/plugin-capabilities.ts
+  s_0a6f84d100d2fc::t_45d0a792140e57 1
+src/shared/plugins/catalog/plugin-catalog-release.ts
+  s_0a6f84d100d2fc::t_24f87f7c0935b8 1
+src/shared/plugins/catalog/plugin-catalog.ts
+  s_0a6f84d100d2fc::t_09027b53379e3c 1
+src/shared/plugins/catalog/plugin-detail-fields.ts
+  s_0a6f84d100d2fc::t_78483590606967 1
+src/shared/plugins/catalog/plugin-install-stats.ts
+  s_0a6f84d100d2fc::t_d7c8d51ceff179 1
+src/shared/plugins/catalog/plugin-kill-list.ts
+  s_0a6f84d100d2fc::t_cbe0fbfb20dcf6 1
+src/shared/plugins/catalog/plugin-marketplace-legacy.ts
+  s_0a6f84d100d2fc::t_c53022db47500c 1
+src/shared/plugins/catalog/plugin-marketplace.ts
+  s_0a6f84d100d2fc::t_e12288aa18d47b 1
+src/shared/plugins/contributions/plugin-command-contribution.ts
+  s_0a6f84d100d2fc::t_5d8b4a4a783384 1
+src/shared/plugins/contributions/plugin-content-pack-contributions.ts
+  s_0a6f84d100d2fc::t_bb31573b97d39a 1
+src/shared/plugins/contributions/plugin-contribution-points.ts
+  s_0a6f84d100d2fc::t_a44184742adc31 1
+src/shared/plugins/contributions/plugin-contribution-summary.ts
+  s_0a6f84d100d2fc::t_754b846ed3b1e8 1
+src/shared/plugins/contributions/plugin-custom-editor-contribution.ts
+  s_0a6f84d100d2fc::t_b2243dacf439f5 1
+src/shared/plugins/contributions/plugin-event-contribution.ts
+  s_0a6f84d100d2fc::t_42a148f17b4856 1
+src/shared/plugins/contributions/plugin-execution-profile.ts
+  s_0a6f84d100d2fc::t_4b78259363d9c0 1
+src/shared/plugins/contributions/plugin-file-match.ts
+  s_0a6f84d100d2fc::t_da349e2d5e5468 1
+src/shared/plugins/contributions/plugin-file-type.ts
+  s_0a6f84d100d2fc::t_7ae50cf9e3deb5 1
+src/shared/plugins/contributions/plugin-font-contribution.ts
+  s_0a6f84d100d2fc::t_45eb10108b9d45 1
+src/shared/plugins/contributions/plugin-hook-contribution.ts
+  s_0a6f84d100d2fc::t_0457c6bdf104e2 1
+src/shared/plugins/contributions/plugin-new-file-contribution.ts
+  s_0a6f84d100d2fc::t_2f5baa63fdd7d0 1
+src/shared/plugins/contributions/plugin-panel-contribution.ts
+  s_0a6f84d100d2fc::t_df131affc6319f 1
+src/shared/plugins/contributions/plugin-settings-contribution.ts
+  s_0a6f84d100d2fc::t_e3b8eb985278ce 1
+src/shared/plugins/contributions/plugin-status-bar-item-contribution.ts
+  s_0a6f84d100d2fc::t_70712577612753 1-2
+src/shared/plugins/declarative/plugin-declarative-box-props.ts
+  s_0a6f84d100d2fc::t_ef125bc02892f4 1
+src/shared/plugins/declarative/plugin-declarative-catalog.ts
+  s_0a6f84d100d2fc::t_945aea1ea6786e 1
+src/shared/plugins/declarative/plugin-declarative-content-props.ts
+  s_0a6f84d100d2fc::t_2e23beecea49ef 1
+src/shared/plugins/declarative/plugin-declarative-data-props.ts
+  s_0a6f84d100d2fc::t_358c4ddb19f08d 1
+src/shared/plugins/declarative/plugin-declarative-form-props.ts
+  s_0a6f84d100d2fc::t_a5381601a7f870 1
+src/shared/plugins/declarative/plugin-declarative-layout-props.ts
+  s_0a6f84d100d2fc::t_b034078db83d4a 1
+src/shared/plugins/declarative/plugin-declarative-messages.ts
+  s_0a6f84d100d2fc::t_b1ca128e0d4fca 1
+src/shared/plugins/declarative/plugin-declarative-panel-state.ts
+  s_0a6f84d100d2fc::t_6660dac8ec421a 1
+src/shared/plugins/declarative/plugin-declarative-prop-schemas.ts
+  s_0a6f84d100d2fc::t_99dec516988482 1
+src/shared/plugins/declarative/plugin-declarative-relative-time.ts
+  s_0a6f84d100d2fc::t_5ddd9818fde7bd 1
+src/shared/plugins/events/plugin-events.ts
+  s_0a6f84d100d2fc::t_336c9923ebbcf6 1
+src/shared/plugins/events/plugin-hook-payloads.ts
+  s_0a6f84d100d2fc::t_7c49a7c44be1bf 1
+src/shared/plugins/frames/plugin-custom-editor-bridge.ts
+  s_0a6f84d100d2fc::t_cbd49679838d1c 1
+src/shared/plugins/frames/plugin-frame-bridge.ts
+  s_0a6f84d100d2fc::t_b44127bc7001bc 1
+src/shared/plugins/frames/plugin-protocol.ts
+  s_0a6f84d100d2fc::t_24acf83427e787 1
+src/shared/plugins/images/plugin-image-fields.ts
+  s_0a6f84d100d2fc::t_7344f240339928 1
+src/shared/plugins/images/plugin-manifest-catalog-images.ts
+  s_0a6f84d100d2fc::t_60c94e7ba6c366 1
+src/shared/plugins/installation/plugin-install-lockfile.ts
+  s_0a6f84d100d2fc::t_ab766b545e322f 2
+src/shared/plugins/manifest/plugin-engine-floor.ts
+  s_0a6f84d100d2fc::t_14c661f8161da7 1-2
+src/shared/plugins/manifest/plugin-json-schema.ts
+  s_0a6f84d100d2fc::t_370aa95932023a 1
+src/shared/plugins/manifest/plugin-manifest-engine-range.ts
+  s_0a6f84d100d2fc::t_c9b8d36ff87e7f 1
+src/shared/plugins/manifest/plugin-manifest-fields.ts
+  s_0a6f84d100d2fc::t_4adc09574d12d9 1
+src/shared/plugins/manifest/plugin-manifest.ts
+  s_0a6f84d100d2fc::t_3532d8866696e0 1
+src/shared/plugins/plugin-assistant-avatar.ts
+  s_0a6f84d100d2fc::t_f36e8fa98f91a1 1
+src/shared/plugins/plugin-assistant-channel-contract.ts
+  s_0a6f84d100d2fc::t_1a5df6588115cf 1
+src/shared/plugins/plugin-assistant-contract.ts
+  s_0a6f84d100d2fc::t_3ff79a0b6fe068 3
+src/shared/plugins/plugin-assistant-monitor-contract.ts
+  s_0a6f84d100d2fc::t_910081d7bb2d33 1
+src/shared/plugins/plugin-assistant-output-contract.ts
+  s_0a6f84d100d2fc::t_931f41a3281b2b 1
+src/shared/plugins/plugin-assistant-rule-contract.ts
+  s_0a6f84d100d2fc::t_95052641ca90bf 1
+src/shared/plugins/plugin-assistant-schedule-contract.ts
+  s_0a6f84d100d2fc::t_04d54f68e5db45 6
+src/shared/plugins/plugin-assistant-selection.ts
+  s_0a6f84d100d2fc::t_e40d40efcf106a 1
+src/shared/plugins/plugin-assistant-server-contract.ts
+  s_0a6f84d100d2fc::t_dc18da2af89406 1
+src/shared/plugins/plugin-assistant-wake-contract.ts
+  s_0a6f84d100d2fc::t_8f8c9dbe5133f2 2
+src/shared/plugins/plugin-command-confirmation.ts
+  s_0a6f84d100d2fc::t_6e788a87806ea5 1
+src/shared/plugins/plugin-execution-contract.ts
+  s_0a6f84d100d2fc::t_d8f63c480f5660 1
+src/shared/plugins/plugin-host-protocol.ts
+  s_0a6f84d100d2fc::t_5b3cb9d6b81bd3 1
+src/shared/plugins/plugin-mission-profile-edit.ts
+  s_0a6f84d100d2fc::t_0d1df1b12f1846 1
+src/shared/plugins/plugin-native-action-contract.ts
+  s_0a6f84d100d2fc::t_59458a0d1690ce 1
+src/shared/plugins/plugin-native-api-specs.ts
+  s_0a6f84d100d2fc::t_aeac04cf3b0612 2
+src/shared/plugins/plugin-npm-source.ts
+  s_0a6f84d100d2fc::t_c94da0a67fea71 1
+src/shared/plugins/plugin-operation-progress.ts
+  s_0a6f84d100d2fc::t_ccb205853706f7 1
+src/shared/plugins/plugin-panel-bridge.ts
+  s_0a6f84d100d2fc::t_8ab8b11a4f0ebd 2
+src/shared/plugins/plugin-review-catalog.ts
+  s_0a6f84d100d2fc::t_27e8dbe7caf4d4 1
+src/shared/plugins/view/plugin-editor-shot-acts.ts
+  s_0a6f84d100d2fc::t_9ac1d29fcaa964 1
+src/shared/plugins/view/plugin-shot-acts.ts
+  s_0a6f84d100d2fc::t_59d63e062fefa4 1
+src/shared/plugins/workers/plugin-host-api-appearance.ts
+  s_0a6f84d100d2fc::t_d6a8aa05aedf84 1
+src/shared/plugins/workers/plugin-host-api-major.ts
+  s_0a6f84d100d2fc::t_c6b58cc6022d21 1
+src/shared/plugins/workers/plugin-host-api-panel-methods.ts
+  s_0a6f84d100d2fc::t_9bc9eb758533c0 1
+src/shared/plugins/workers/plugin-host-api-status-bar.ts
+  s_0a6f84d100d2fc::t_e9af1ab15d886f 1
+src/shared/plugins/workers/plugin-host-api-storage-schemas.ts
+  s_0a6f84d100d2fc::t_2d7c6df283eec0 1
+src/shared/plugins/workers/plugin-host-api-workspace-methods.ts
+  s_0a6f84d100d2fc::t_642b829c56a19b 1
+src/shared/plugins/workers/plugin-host-api.ts
+  s_0a6f84d100d2fc::t_4e92e823ed7180 1
+src/shared/plugins/workers/plugin-host-assistant-methods.ts
+  s_0a6f84d100d2fc::t_ca170870760593 1
+src/shared/plugins/workers/plugin-host-local-methods.ts
+  s_0a6f84d100d2fc::t_e090479d7ee384 1
+src/shared/plugins/workers/plugin-host-protocol.ts
+  s_0a6f84d100d2fc::t_23750276832ec0 1
+src/shared/plugins/workers/plugin-host-scheduled-assistant-methods.ts
+  s_0a6f84d100d2fc::t_2e41afa471ccfa 5
+src/shared/plugins/workers/plugin-panel-bridge-protocol.ts
+  s_0a6f84d100d2fc::t_1384ca1dbffd1f 1
+src/shared/plugins/workers/plugin-schema-type-text.ts
+  s_0a6f84d100d2fc::t_2afe5d28a34a4c 1
+src/shared/plugins/workers/plugin-worker-hooks.ts
+  s_0a6f84d100d2fc::t_81e6f67d4e9fde 1
+src/shared/profile-cloud-auth.ts
+  s_0a6f84d100d2fc::t_5f2b475763bc62 1
+src/shared/profile-state-recovery-command.ts
+  s_0a6f84d100d2fc::t_c5e1429e54b78f 1
+src/shared/project-move-pause.ts
+  s_0a6f84d100d2fc::t_7d961945bcb1d3 1
+src/shared/project-section-catalog-schema.ts
+  s_0a6f84d100d2fc::t_85d86ce0cd308e 2-3
+src/shared/remote-runtime/host-catalog/runtime-access-endpoint.ts
+  s_0a6f84d100d2fc::t_08ce00c1cbfe20 1
+src/shared/remote-runtime/host-catalog/runtime-environment-gateway-contract.ts
+  s_0a6f84d100d2fc::t_72e8f322994333 1
+src/shared/remote-runtime/host-catalog/runtime-environment-reconciliation-record.ts
+  s_0a6f84d100d2fc::t_cedd92f299f54b 1
+src/shared/remote-runtime/host-catalog/runtime-environments.ts
+  s_0a6f84d100d2fc::t_4ac1bf0c725d33 1
+src/shared/remote-runtime/host-catalog/wsl-host-deployment-link.ts
+  s_0a6f84d100d2fc::t_2c39105d34c7ed 1
+src/shared/remote-runtime/host-store/runtime-environment-shipped-store.test-fixture.ts
+  s_0a6f84d100d2fc::t_ec44daace4ce51 2
+src/shared/remote-runtime/host-store/runtime-environment-sidecar.ts
+  s_0a6f84d100d2fc::t_5c6ab69790ea48 3
+src/shared/remote-runtime/host-store/runtime-environment-store-records.ts
+  s_0a6f84d100d2fc::t_aa5c2813dfff42 3
+src/shared/remote-runtime/host-store/wsl-host-deployment-store.ts
+  s_0a6f84d100d2fc::t_53d874f1e1e368 3
+src/shared/remote-runtime/pairing/device-key-registration-contract.ts
+  s_0a6f84d100d2fc::t_486a2379fd1e63 1
+src/shared/remote-runtime/pairing/pairing-create-offer-contract.ts
+  s_0a6f84d100d2fc::t_d4b985f132eb71 1
+src/shared/remote-runtime/pairing/ticket-exchange-contract.ts
+  s_0a6f84d100d2fc::t_95f3ea16d3cedb 1
+src/shared/remote-runtime/relay/mobile-relay-credential-contract.ts
+  s_0a6f84d100d2fc::t_89304338fc2368 1
+src/shared/remote-runtime/relay/mobile-relay-phone-protocol.ts
+  s_0a6f84d100d2fc::t_d068df94cfd6ca 1
+src/shared/remote-runtime/requests/remote-runtime-subscription-transport.ts
+  s_0a6f84d100d2fc::t_6a894424b92cfb 54-56,287-288
+src/shared/rpc-contract/accounts-params.ts
+  s_0a6f84d100d2fc::t_6f52289a65ece4 1
+src/shared/rpc-contract/agent-activity-params.ts
+  s_0a6f84d100d2fc::t_b08bc0997fb530 1
+src/shared/rpc-contract/agent-hooks-params.ts
+  s_0a6f84d100d2fc::t_98db97ce082bf8 1
+src/shared/rpc-contract/agent-launch-params.pre-observation.test-fixture.ts
+  s_0a6f84d100d2fc::t_f0e092b53a6edf 6
+src/shared/rpc-contract/agent-launch-params.ts
+  s_0a6f84d100d2fc::t_64abdfae629629 5
+src/shared/rpc-contract/agent-session-attachment-params.ts
+  s_0a6f84d100d2fc::t_c082a8dc0ee4b6 1
+src/shared/rpc-contract/agent-session-current-requests-params.ts
+  s_0a6f84d100d2fc::t_bf802daa54a1cd 1
+src/shared/rpc-contract/agent-session-visual-params.ts
+  s_0a6f84d100d2fc::t_a723e005dda8ac 1
+src/shared/rpc-contract/ai-vault-params.ts
+  s_0a6f84d100d2fc::t_00fbb4bafc87fe 1
+src/shared/rpc-contract/antigravity-accounts-params.ts
+  s_0a6f84d100d2fc::t_e8a6655ce3d63e 1
+src/shared/rpc-contract/artifacts-params.ts
+  s_0a6f84d100d2fc::t_c15b91f23ee696 1
+src/shared/rpc-contract/assistant-event-subscription-params.ts
+  s_0a6f84d100d2fc::t_8775edbb52c302 1
+src/shared/rpc-contract/assistant-monitor-params.ts
+  s_0a6f84d100d2fc::t_cbdef050504260 2
+src/shared/rpc-contract/assistant-observation-params.ts
+  s_0a6f84d100d2fc::t_c494daa134f9f4 1
+src/shared/rpc-contract/assistant-profile-params.ts
+  s_0a6f84d100d2fc::t_c9ed1037d2498f 1
+src/shared/rpc-contract/assistant-schedule-params.ts
+  s_0a6f84d100d2fc::t_fd56a2da0de815 6
+src/shared/rpc-contract/assistant-source-follow-up-params.ts
+  s_0a6f84d100d2fc::t_58ca63910dbe6d 2
+src/shared/rpc-contract/assistant-source-read-params.ts
+  s_0a6f84d100d2fc::t_c1eaa67f915799 1
+src/shared/rpc-contract/assistant-wake-params.ts
+  s_0a6f84d100d2fc::t_410f4b0ad410fc 2
+src/shared/rpc-contract/browser-extension-params.ts
+  s_0a6f84d100d2fc::t_f55878389f63c4 1
+src/shared/rpc-contract/browser-extras-params.ts
+  s_0a6f84d100d2fc::t_5c0a634d8cda45 1
+src/shared/rpc-contract/browser-identity-params.ts
+  s_0a6f84d100d2fc::t_202f5eeb75f25a 1
+src/shared/rpc-contract/browser-observation-params.ts
+  s_0a6f84d100d2fc::t_9ab5e05d4d34d9 1
+src/shared/rpc-contract/browser-params.ts
+  s_0a6f84d100d2fc::t_63a94c067400c1 1
+src/shared/rpc-contract/browser-screencast-params.ts
+  s_0a6f84d100d2fc::t_446b3629aecc6e 1
+src/shared/rpc-contract/browser-tab-create-params.ts
+  s_0a6f84d100d2fc::t_961ae729f213a4 1
+src/shared/rpc-contract/client-events-params.ts
+  s_0a6f84d100d2fc::t_a56311fe92c658 1
+src/shared/rpc-contract/client-settings-params.ts
+  s_0a6f84d100d2fc::t_1c25ffec4a187b 1
+src/shared/rpc-contract/client-ui-params.ts
+  s_0a6f84d100d2fc::t_f1d923831c87e0 2
+src/shared/rpc-contract/client-ui-workspace-filter-fields-params.ts
+  s_0a6f84d100d2fc::t_afedbffa2a433e 1
+src/shared/rpc-contract/client-workspace-view-params.ts
+  s_0a6f84d100d2fc::t_b0ae12ed39351b 1
+src/shared/rpc-contract/clipboard-params.ts
+  s_0a6f84d100d2fc::t_9b731120171692 1
+src/shared/rpc-contract/computer-params.ts
+  s_0a6f84d100d2fc::t_037e75d5f49d15 1
+src/shared/rpc-contract/computer-schemas-params.ts
+  s_0a6f84d100d2fc::t_98b3dbaac08497 1
+src/shared/rpc-contract/connector-params.ts
+  s_0a6f84d100d2fc::t_a52da7d11bb29e 1
+src/shared/rpc-contract/emulator-params.ts
+  s_0a6f84d100d2fc::t_548f88978e34fe 1
+src/shared/rpc-contract/files-mutation-params.ts
+  s_0a6f84d100d2fc::t_a2aaea665617bd 1
+src/shared/rpc-contract/files-params.ts
+  s_0a6f84d100d2fc::t_567826c1e6d29d 3
+src/shared/rpc-contract/files-staged-save-params.ts
+  s_0a6f84d100d2fc::t_f8e0cde64a828f 1
+src/shared/rpc-contract/files-target-params.ts
+  s_0a6f84d100d2fc::t_f4a3de8d14b29f 1
+src/shared/rpc-contract/files-terminal-artifact-params.ts
+  s_0a6f84d100d2fc::t_5baddfcfb79566 1
+src/shared/rpc-contract/folder-workspace-params.ts
+  s_0a6f84d100d2fc::t_02b7020fcd2c1f 1
+src/shared/rpc-contract/git-admission-tier-params.ts
+  s_0a6f84d100d2fc::t_531dc5babc5ea3 1
+src/shared/rpc-contract/git-params.ts
+  s_0a6f84d100d2fc::t_30644225e4dabb 3
+src/shared/rpc-contract/github-account-binding-params.ts
+  s_0a6f84d100d2fc::t_fd22ef93619294 1
+src/shared/rpc-contract/github-attachment-params.ts
+  s_0a6f84d100d2fc::t_93821bcd02111d 1
+src/shared/rpc-contract/github-issue-params.ts
+  s_0a6f84d100d2fc::t_82276ef67a9747 1
+src/shared/rpc-contract/github-issue-update-params.ts
+  s_0a6f84d100d2fc::t_8ac8f45f0acdb8 1
+src/shared/rpc-contract/github-project-params.ts
+  s_0a6f84d100d2fc::t_ed40f1e8325dd3 1
+src/shared/rpc-contract/github-pull-request-params.ts
+  s_0a6f84d100d2fc::t_909e48e3d80192 1
+src/shared/rpc-contract/github-pull-request-update-params.ts
+  s_0a6f84d100d2fc::t_702a4f9b3d8242 1
+src/shared/rpc-contract/github-repo-target-params.ts
+  s_0a6f84d100d2fc::t_ac03a68b767ce5 1
+src/shared/rpc-contract/github-repo-work-item-params.ts
+  s_0a6f84d100d2fc::t_61f6b4b730a11f 1
+src/shared/rpc-contract/gitlab-params.ts
+  s_0a6f84d100d2fc::t_f39f68a87578c1 1
+src/shared/rpc-contract/group-chat-params.ts
+  s_0a6f84d100d2fc::t_a729460495f7d5 1
+src/shared/rpc-contract/hosted-review-params.ts
+  s_0a6f84d100d2fc::t_61ce44445494b5 1
+src/shared/rpc-contract/jira-favourite-filter-params.ts
+  s_0a6f84d100d2fc::t_f0a22053f959ee 1
+src/shared/rpc-contract/jira-params.ts
+  s_0a6f84d100d2fc::t_51510af8f84038 2
+src/shared/rpc-contract/jira-quick-filter-params.ts
+  s_0a6f84d100d2fc::t_bd11226e312600 1
+src/shared/rpc-contract/jira-saved-filter-params.ts
+  s_0a6f84d100d2fc::t_33479b898aaad4 2
+src/shared/rpc-contract/launch-source-param.ts
+  s_0a6f84d100d2fc::t_7972211c48fab3 1
+src/shared/rpc-contract/linear-agent-access-params.ts
+  s_0a6f84d100d2fc::t_24f61a80109ecc 2
+src/shared/rpc-contract/linear-issue-attribute-filter-params.ts
+  s_0a6f84d100d2fc::t_fe375609012a0d 1
+src/shared/rpc-contract/linear-issue-list-params.ts
+  s_0a6f84d100d2fc::t_bb5172d6785cb3 1
+src/shared/rpc-contract/linear-params.ts
+  s_0a6f84d100d2fc::t_4d2ef2eb2bf0fa 1
+src/shared/rpc-contract/linear-project-create-params.ts
+  s_0a6f84d100d2fc::t_17ed2b0a225929 1
+src/shared/rpc-contract/link-preview-params.ts
+  s_0a6f84d100d2fc::t_92a7db32d354c2 1
+src/shared/rpc-contract/managed-runtime-install-params.ts
+  s_0a6f84d100d2fc::t_70434bd8e9acd4 1
+src/shared/rpc-contract/managed-server-params.ts
+  s_0a6f84d100d2fc::t_bec4ced3453251 1
+src/shared/rpc-contract/native-chat-params.ts
+  s_0a6f84d100d2fc::t_5bd3ab96700d4b 1
+src/shared/rpc-contract/notifications-params.ts
+  s_0a6f84d100d2fc::t_3a8111e1aa3ac3 1
+src/shared/rpc-contract/orcad-migration-params.ts
+  s_0a6f84d100d2fc::t_6fc5ce7e59f0ae 1
+src/shared/rpc-contract/orchestration-federation-control-params.ts
+  s_0a6f84d100d2fc::t_8f482c9ae06428 1
+src/shared/rpc-contract/orchestration-federation-relay-params.ts
+  s_0a6f84d100d2fc::t_60e5c40f226010 1
+src/shared/rpc-contract/orchestration-federation-start-params.ts
+  s_0a6f84d100d2fc::t_bf36ac8c0a3f13 1
+src/shared/rpc-contract/orchestration-gates-params.ts
+  s_0a6f84d100d2fc::t_d0f043c978bd58 1
+src/shared/rpc-contract/orchestration-params.ts
+  s_0a6f84d100d2fc::t_a80a8eb5573e1c 1
+src/shared/rpc-contract/orchestration-runs-mutation-request-show-params.ts
+  s_0a6f84d100d2fc::t_62b960f84bdd64 1
+src/shared/rpc-contract/orchestration-runs-params.ts
+  s_0a6f84d100d2fc::t_aedad90a890d53 1
+src/shared/rpc-contract/orchestration-worker-control-params.ts
+  s_0a6f84d100d2fc::t_4c9898b2d11716 1
+src/shared/rpc-contract/orchestration-worker-release-params.ts
+  s_0a6f84d100d2fc::t_2891984632bd48 1
+src/shared/rpc-contract/orchestration-worker-release-schemas-params.ts
+  s_0a6f84d100d2fc::t_cdee52454be3be 1
+src/shared/rpc-contract/orchestration-worker-start-params.ts
+  s_0a6f84d100d2fc::t_0149460d55714c 1
+src/shared/rpc-contract/orchestration-worker-stop-params.ts
+  s_0a6f84d100d2fc::t_b466abe1740552 1
+src/shared/rpc-contract/plugins-params.ts
+  s_0a6f84d100d2fc::t_e2dd033899ad91 1
+src/shared/rpc-contract/preflight-params.ts
+  s_0a6f84d100d2fc::t_a0d0bb67eac906 1
+src/shared/rpc-contract/project-runtime-params.ts
+  s_0a6f84d100d2fc::t_0fa9d203f31cdf 1
+src/shared/rpc-contract/recipe-vm-wake-params.ts
+  s_0a6f84d100d2fc::t_db0251f6fded1e 1
+src/shared/rpc-contract/reference-params.ts
+  s_0a6f84d100d2fc::t_759a117a0761ba 1
+src/shared/rpc-contract/repo-params.ts
+  s_0a6f84d100d2fc::t_1f41055e15f636 1
+src/shared/rpc-contract/repo-update-params.ts
+  s_0a6f84d100d2fc::t_ca0e8c8626772b 1
+src/shared/rpc-contract/runtime-client-capabilities-params.ts
+  s_0a6f84d100d2fc::t_1d36a1e53e2ec4 1
+src/shared/rpc-contract/session-tabs-params.ts
+  s_0a6f84d100d2fc::t_8a87479e28ef87 1
+src/shared/rpc-contract/session-tabs-schemas-params.ts
+  s_0a6f84d100d2fc::t_a942ecbb796bb6 1
+src/shared/rpc-contract/session-terminal-scrollback-params.ts
+  s_0a6f84d100d2fc::t_412ff2b5c61480 1
+src/shared/rpc-contract/sidebar-session-params.ts
+  s_0a6f84d100d2fc::t_2c3280694bdca2 1
+src/shared/rpc-contract/skills-params.ts
+  s_0a6f84d100d2fc::t_9b92c0889cb0fd 1
+src/shared/rpc-contract/ssh-params.ts
+  s_0a6f84d100d2fc::t_eb25e1ef3242d7 1
+src/shared/rpc-contract/status-params.ts
+  s_0a6f84d100d2fc::t_f61a44065cdcc6 1
+src/shared/rpc-contract/structured-agent-session-continue-params.ts
+  s_0a6f84d100d2fc::t_e1cb5323116e01 1
+src/shared/rpc-contract/structured-agent-session-history-params.ts
+  s_0a6f84d100d2fc::t_faa6425bbe9031 1
+src/shared/rpc-contract/structured-agent-session-queued-edit-params.ts
+  s_0a6f84d100d2fc::t_ac8a33167271ab 1
+src/shared/rpc-contract/structured-agent-session-rename-params.ts
+  s_0a6f84d100d2fc::t_ed2fe274762922 3
+src/shared/rpc-contract/task-resume-state-params.ts
+  s_0a6f84d100d2fc::t_8754fbfd66f6ea 1
+src/shared/rpc-contract/terminal-daemon-params.ts
+  s_0a6f84d100d2fc::t_f70eb319b65b08 1
+src/shared/rpc-contract/terminal-limit-params.ts
+  s_0a6f84d100d2fc::t_736210fd56a135 1
+src/shared/rpc-contract/terminal-orphan-params.ts
+  s_0a6f84d100d2fc::t_f15730b37f7b89 1
+src/shared/rpc-contract/terminal-quick-command-params.ts
+  s_0a6f84d100d2fc::t_f9449cfabc7694 1
+src/shared/rpc-contract/terminal-stream-params.ts
+  s_0a6f84d100d2fc::t_6c35abe8877137 1
+src/shared/rpc-contract/terminal-viewport-methods-params.ts
+  s_0a6f84d100d2fc::t_51dbb5a22f8ce8 1
+src/shared/rpc-contract/terminal-viewport-schemas-params.ts
+  s_0a6f84d100d2fc::t_539e0b79d46e3a 1
+src/shared/rpc-contract/updater-params.ts
+  s_0a6f84d100d2fc::t_aa4f4679725629 1
+src/shared/rpc-contract/usage-credentials-params.ts
+  s_0a6f84d100d2fc::t_a0e430094f5986 1
+src/shared/rpc-contract/usage-limit-continue-params.ts
+  s_0a6f84d100d2fc::t_1ef8f64e7738d2 1
+src/shared/rpc-contract/workspace-cleanup-ui-params.ts
+  s_0a6f84d100d2fc::t_5abf597090dc83 1
+src/shared/rpc-contract/workspace-layout-editor-file-params.ts
+  s_0a6f84d100d2fc::t_81b1b360e213e4 1
+src/shared/rpc-contract/workspace-layout-held-panes-params.ts
+  s_0a6f84d100d2fc::t_e2b38041f4b6c3 2
+src/shared/rpc-contract/workspace-layout-params.ts
+  s_0a6f84d100d2fc::t_bad995c31d46d0 1
+src/shared/rpc-contract/workspace-layout-ratio-params.ts
+  s_0a6f84d100d2fc::t_9f762b68e95481 1
+src/shared/rpc-contract/workspace-layout-rename-tabs-params.ts
+  s_0a6f84d100d2fc::t_7fe6496ef2b55a 1
+src/shared/rpc-contract/workspace-layout-sleep-wake-params.ts
+  s_0a6f84d100d2fc::t_226baaec2e2cb6 1
+src/shared/rpc-contract/workspace-layout-terminal-tab-params.ts
+  s_0a6f84d100d2fc::t_deb9393825c02f 1
+src/shared/rpc-contract/workspace-ports-params.ts
+  s_0a6f84d100d2fc::t_202c1ffbd8fd78 1
+src/shared/rpc-contract/workspace-view-collapse-params.ts
+  s_0a6f84d100d2fc::t_294a7122ec4d37 1
+src/shared/rpc-contract/worktree-create-params.pre-observation.test-fixture.ts
+  s_0a6f84d100d2fc::t_73932361eb9d58 2
+src/shared/rpc-contract/worktree-create-params.ts
+  s_0a6f84d100d2fc::t_95f20f52c9352b 1
+src/shared/rpc-contract/worktree-provisioned-root-params.ts
+  s_0a6f84d100d2fc::t_4abd87865371c1 1
+src/shared/rpc-contract/worktree-visibility-defaults-params.ts
+  s_0a6f84d100d2fc::t_1889ca9ccbcaa4 1
+src/shared/runtime-owner-pairing-contract.ts
+  s_0a6f84d100d2fc::t_441d7ebb591542 1
+src/shared/runtime-rpc-envelope.ts
+  s_0a6f84d100d2fc::t_790897a57138c6 2
+src/shared/runtime-ssh-access.ts
+  s_0a6f84d100d2fc::t_759fdee3a587ea 1
+src/shared/secure-file.ts
+  s_0a6f84d100d2fc::t_179b1f2d5adbd7 1
+src/shared/secure-path-windows-acl.ts
+  s_0a6f84d100d2fc::t_4b19c1801f9761 1
+src/shared/session-share-contract.ts
+  s_0a6f84d100d2fc::t_308c43f4e8ff03 2
+src/shared/shared-context/binding.ts
+  s_0a6f84d100d2fc::t_183e67d4474799 1
+src/shared/shared-context/bridge.ts
+  s_0a6f84d100d2fc::t_ec23f5b05bfb81 1
+src/shared/shared-context/contract.ts
+  s_0a6f84d100d2fc::t_f3d332adc3771e 1
+src/shared/shared-context/proxy-grant.ts
+  s_0a6f84d100d2fc::t_7a23bb3bee5a22 1
+src/shared/shared-context/response.ts
+  s_0a6f84d100d2fc::t_1be383a690619e 1
+src/shared/shared-context/snapshot.ts
+  s_0a6f84d100d2fc::t_19e02ecb446088 1
+src/shared/sidebar-list/folder-workspace-lanes.ts
+  s_0a6f84d100d2fc::t_84fb09a38e3c03 44
+src/shared/sidebar-list/folder-workspace-occurrences.ts
+  s_0a6f84d100d2fc::t_9a3f73c0b3bb8f 34-36,56-60,62
+src/shared/sidebar-list/paired-server-catalog.ts
+  s_0a6f84d100d2fc::t_4b6dcd47e9d91a 1
+src/shared/sidebar-list/paired-server-rows.ts
+  s_0a6f84d100d2fc::t_aca3835df5ada5 143-157
+src/shared/sidebar-list/pinned-group-rows.ts
+  s_0a6f84d100d2fc::t_eb39158791f6c3 18
+src/shared/sidebar-list/sidebar-feed-index.ts
+  s_0a6f84d100d2fc::t_b8d4e35125d4ea 19
+src/shared/sidebar-list/sidebar-feed-rows.ts
+  s_0a6f84d100d2fc::t_3325705e5f4580 151
+src/shared/sidebar-list/sidebar-row-plan.ts
+  s_0a6f84d100d2fc::t_8ea0223da0f3c7 27-32,93-110,179
+src/shared/sidebar-list/workspace-lifecycle-hints.ts
+  s_0a6f84d100d2fc::t_8314eead17fd6f 1
+src/shared/sidebar-list/workspace-live-content.ts
+  s_0a6f84d100d2fc::t_67df33ecf905d7 1
+src/shared/skill-bundle-install-contract.ts
+  s_0a6f84d100d2fc::t_730c993d1accb5 1
+src/shared/skill-bundle-manifest.ts
+  s_0a6f84d100d2fc::t_8d2cb14935afa9 2
+src/shared/skill-delete-contract.ts
+  s_0a6f84d100d2fc::t_53b5edeb9b0dec 1
+src/shared/skill-install-contract.ts
+  s_0a6f84d100d2fc::t_a5b49b7d80c959 1
+src/shared/skill-install-failure.ts
+  s_0a6f84d100d2fc::t_307ef8eba14de9 1
+src/shared/skill-package-manifest.ts
+  s_0a6f84d100d2fc::t_df50f0bb9a54bf 2
+src/shared/skill-upload-session-contract.ts
+  s_0a6f84d100d2fc::t_61ba783fba8b27 1
+src/shared/skills.ts
+  s_0a6f84d100d2fc::t_25e21df0021b89 1
+src/shared/ssh-credential-prompt.ts
+  s_0a6f84d100d2fc::t_e4c94a1e23cf39 1
+src/shared/star-nag-telemetry.ts
+  s_0a6f84d100d2fc::t_ea4bf5e4e6d8fd 1
+src/shared/task-source-context.ts
+  s_0a6f84d100d2fc::t_f369efffa23348 1
+src/shared/team-knowledge-consumption.ts
+  s_0a6f84d100d2fc::t_1acdd33db0e62c 1
+src/shared/team-knowledge.ts
+  s_0a6f84d100d2fc::t_7b3b243aa2d025 1
+src/shared/telemetry-agent-dashboard-event-schemas.ts
+  s_0a6f84d100d2fc::t_9df7ef3d3c9474 1
+src/shared/telemetry-agent-token-usage-schema.ts
+  s_0a6f84d100d2fc::t_7dd42f08ed6595 1
+src/shared/telemetry-app-event-schemas.ts
+  s_0a6f84d100d2fc::t_f3f77ecac32c53 1
+src/shared/telemetry-daemon-event-schemas.ts
+  s_0a6f84d100d2fc::t_4c1fe59107da0c 1
+src/shared/telemetry-event-classification.ts
+  s_0a6f84d100d2fc::t_63c6a62caae660 1
+src/shared/telemetry-feature-education-event-schemas.ts
+  s_0a6f84d100d2fc::t_a85f07ca309ff6 1
+src/shared/telemetry-native-feature-event-schemas.ts
+  s_0a6f84d100d2fc::t_217ec0c8b1642c 1
+src/shared/telemetry-onboarding-event-schemas.ts
+  s_0a6f84d100d2fc::t_e3c8dd9697792a 1
+src/shared/telemetry-onboarding-foundation-schemas.ts
+  s_0a6f84d100d2fc::t_e4e8870c4afc7a 1
+src/shared/telemetry-onboarding-language-schemas.ts
+  s_0a6f84d100d2fc::t_14faa295be44be 1
+src/shared/telemetry-plugin-event-schemas.ts
+  s_0a6f84d100d2fc::t_23f2c1682e8fbb 1
+src/shared/telemetry-property-schemas.ts
+  s_0a6f84d100d2fc::t_c39b8651ec7415 1
+src/shared/telemetry-protected-milestone-schemas.ts
+  s_0a6f84d100d2fc::t_60c912a24abc92 1
+src/shared/telemetry-repository-event-schemas.ts
+  s_0a6f84d100d2fc::t_8f602b23c3cd33 1
+src/shared/telemetry-ssh-host-server-event-schemas.ts
+  s_0a6f84d100d2fc::t_1d06b7c5f13588 1
+src/shared/telemetry-ssh-runtime-event-schemas.ts
+  s_0a6f84d100d2fc::t_cb3e2fc677f492 1
+src/shared/telemetry-workspace-create-schemas.ts
+  s_0a6f84d100d2fc::t_f8b27f4eb5af17 1
+src/shared/telemetry-wsl-move-event-schemas.ts
+  s_0a6f84d100d2fc::t_d7d75f3d0b57d4 1
+src/shared/telemetry-wsl-usage-event-schemas.ts
+  s_0a6f84d100d2fc::t_118136bec9f902 1
+src/shared/terminal-share-contract.ts
+  s_0a6f84d100d2fc::t_52901f6f95af9a 1
+src/shared/terminal/pty/admission/automatic-work-run-marker.ts
+  s_0a6f84d100d2fc::t_d2443a88e066d6 2
+src/shared/terminal/pty/lifecycle/terminal-attachment-launch-result.ts
+  s_0a6f84d100d2fc::t_a7e8601b3e32f5 1
+src/shared/terminal/runtime-policy/terminal-unavailable-cause.ts
+  s_0a6f84d100d2fc::t_a960381b277eff 4
+src/shared/work-items/linear-integration-policy.ts
+  s_0a6f84d100d2fc::t_70b04617c66023 1-5
+src/shared/worker-terminal-host-scope.ts
+  s_0a6f84d100d2fc::t_8d8c76992535ce 1
+src/shared/workspace-cards/card-template-schema.ts
+  s_0a6f84d100d2fc::t_8dde83b332e238 1
+src/shared/workspace-knowledge-input.ts
+  s_0a6f84d100d2fc::t_edbbc6c76e528e 1
+src/shared/workspace-layout/closed-terminal-panes.ts
+  s_0a6f84d100d2fc::t_8774fcc4188348 1
+src/shared/workspace-layout/closed-terminal-tab-tombstones.ts
+  s_0a6f84d100d2fc::t_7a7d00ad71487f 1
+src/shared/workspace-layout/paired-terminal-tab-close-intent.ts
+  s_0a6f84d100d2fc::t_c52a3eb7edbbe1 1
+src/shared/workspace-layout/terminal-layout-snapshot-schema.ts
+  s_0a6f84d100d2fc::t_423c7dffd48859 1
+src/shared/workspace-layout/terminal-pane-placement.ts
+  s_0a6f84d100d2fc::t_6c9f569a157634 1
+src/shared/workspace-layout/terminal-surface-tombstone-schema.ts
+  s_0a6f84d100d2fc::t_65377d43af40af 1
+src/shared/workspace-layout/terminal-tab-id-schema.ts
+  s_0a6f84d100d2fc::t_eb4b16ef121a73 1
+src/shared/workspace-lineage-edge.ts
+  s_0a6f84d100d2fc::t_db152e5740b28c 1
+src/shared/workspace-session/client-hosted-browser-close-intent.ts
+  s_0a6f84d100d2fc::t_08bb586fb9fb21 1
+src/shared/workspace-session/client-hosted-browser-page-record.ts
+  s_0a6f84d100d2fc::t_eab092b2d0df92 1
+src/shared/workspace-session/workspace-session-browser-schema.ts
+  s_0a6f84d100d2fc::t_519bb031dc5cb3 1
+src/shared/workspace-session/workspace-session-close-intent-schema.ts
+  s_0a6f84d100d2fc::t_19789c2ab83690 1
+src/shared/workspace-session/workspace-session-editor-schema.ts
+  s_0a6f84d100d2fc::t_f74dbc25d745d5 1
+src/shared/workspace-session/workspace-session-schema.ts
+  s_0a6f84d100d2fc::t_80a9f029cf4ad5 2
+src/shared/workspace-session/workspace-session-sleeping-agents.ts
+  s_0a6f84d100d2fc::t_f557a4d2e4bd28 1
+src/shared/workspace-session/workspace-session-tab-type-schema.ts
+  s_0a6f84d100d2fc::t_93e8d13135911f 1
+src/shared/worktree/hosted-review-links.ts
+  s_0a6f84d100d2fc::t_78157f9ca30441 34-36
+src/shared/wsl-hosts-policy.ts
+  s_0a6f84d100d2fc::t_4c5950473dea1c 1
+src/shared/wsl-move/wsl-move-browser-cookie-copy.ts
+  s_0a6f84d100d2fc::t_df0130b6ef4fb7 5
+src/shared/wsl-move/wsl-move-cutover.ts
+  s_0a6f84d100d2fc::t_8c675b95567ad4 2
+src/shared/wsl-move/wsl-move-request.ts
+  s_0a6f84d100d2fc::t_598c6bc6be43bd 2
+src/shared/xingyun-contract.ts
+  s_0a6f84d100d2fc::t_5ffdca5143c60e 3
+src/shared/xingyun-mission-dispatch.ts
+  s_0a6f84d100d2fc::t_69d070d96e3b2f 1
+src/shared/xingyun-requirement.ts
+  s_0a6f84d100d2fc::t_977bb89021083c 1
+src/shared/xingyun-source-operation.ts
+  s_0a6f84d100d2fc::t_3a5ebc379d6e7d 1
+src/shared/xingyun/joytest-defect-source.ts
+  s_0a6f84d100d2fc::t_85d17caef4b2e0 1
+src/shared/xingyun/xingyun-cli-output.ts
+  s_0a6f84d100d2fc::t_e89ae45575825f 1
+src/shared/xingyun/xingyun-cli-process.ts
+  s_0a6f84d100d2fc::t_3a9210d59fd7b6 1
+src/shared/xingyun/xingyun-cli-service.ts
+  s_0a6f84d100d2fc::t_6187c1436189a8 2
+src/shared/xingyun/xingyun-jd-task-list.ts
+  s_0a6f84d100d2fc::t_06d9fcb78d6c3b 1
+src/shared/xingyun/xingyun-opencli-defects.ts
+  s_0a6f84d100d2fc::t_c85cffb4f5e75d 1
+src/shared/xteam-browser-session.ts
+  s_0a6f84d100d2fc::t_b13c702e3935e4 1
+src/shared/xteam-contract.ts
+  s_0a6f84d100d2fc::t_fc9d042bed2610 1
+src/shared/xteam-skill-contract.ts
+  s_0a6f84d100d2fc::t_b183160b0f2abe 1
+src/shared/zero-design-mcp.ts
+  s_0a6f84d100d2fc::t_38fcd534a2ee6f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "61c084aba13860235f1491c0b47a603e02b3b105",
+  "prompts": {},
+  "sessions": {
+    "s_0a6f84d100d2fc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d60d2dca-713e-4829-a6f6-317415062910",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

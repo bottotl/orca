@@ -1,0 +1,21 @@
+src/cli/specs/pair.ts
+  s_cef3ba87418c98::t_70d8038981f4fe 10,24,33
+src/main/runtime/rpc/server/pairing/pairing-offer-requests.ts
+  s_cef3ba87418c98::t_e50107e3130017 37-46,175-199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "50d49d78c9e33def62fa2f248845e7a69b9a6f11",
+  "prompts": {},
+  "sessions": {
+    "s_cef3ba87418c98": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "62fff03a-7abb-4385-be98-8088b44318f0",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

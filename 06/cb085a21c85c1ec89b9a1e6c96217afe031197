@@ -1,0 +1,219 @@
+src/main/runtime/rpc/methods/index.ts
+  s_a8334d9bd3ac52::t_528a0a5087c65a 64,182
+src/main/runtime/rpc/methods/external-cli-integrations.ts
+  s_a8334d9bd3ac52::t_528a0a5087c65a 1-11
+src/main/runtime/rpc/methods/oxygense.ts
+  s_cf5e36c8943794::t_074db885adf198 35-41
+  s_cf5e36c8943794::t_ceb15c6b957ec2 1-5,7-11,13-17,21-30,34,42-44
+  s_cf5e36c8943794::t_52f8fc1affe1ce 18-20,31-33
+  s_a8334d9bd3ac52::t_f0a998e60a20e5 6,12
+src/cli/specs/oxygense.ts
+  s_a8334d9bd3ac52::t_d10992e3136914 1-14
+src/main/runtime/structured-agent-launch-sources.ts
+  s_a8334d9bd3ac52::t_fe6b6d297138bc 1,33-36
+  s_8f7966db905c98::t_0855227c0ebc98 37-38
+src/main/oxygense/oxygense-projection-reader.ts
+  s_a8334d9bd3ac52::t_6de9c89cf5fb92 5
+  s_cf5e36c8943794::t_ceb15c6b957ec2 20
+  s_a8334d9bd3ac52::t_04c473b9e072de 32-33,45-47,57-60,69-72,79,85-87,92-94,115-118,128-140
+  s_a8334d9bd3ac52::t_b5fe4137dd6ffb 1-4,6-18,21-31,34-44,48-56,61-68,73,98-99,105-114,119-127,141-143
+  s_a8334d9bd3ac52::t_e029047e18030c 74-78
+  s_a8334d9bd3ac52::t_7b4bdc9e709f12 80-84
+  s_a8334d9bd3ac52::t_84dbf2074b7acb 88-91
+  s_a8334d9bd3ac52::t_7301758e82b652 95-97
+  s_a8334d9bd3ac52::t_0cade727e5b484 100-104
+src/cli/handlers/oxygense.ts
+  s_a8334d9bd3ac52::t_d10992e3136914 1-8
+src/cli/handler-group-manifest.ts
+  s_a8334d9bd3ac52::t_d10992e3136914 1,29
+src/renderer/src/i18n/locales/en.json
+  s_cf5e36c8943794::t_4bf86a18854748 28525,28544-28547
+  s_cf5e36c8943794::t_d4c6033f08ba24 28523-28524
+  s_cf5e36c8943794::t_64f5844d0e71f9 28526-28528,28541-28543
+  s_cf5e36c8943794::t_90aaf06dfcf2c1 28548-28550
+docs/oxygense-integration-probe-20261105.json
+  s_a8334d9bd3ac52::t_76da136e1fc9f9 1-188,191-198,203,222,259-260
+  s_a8334d9bd3ac52::t_e53c77ba52dc26 218,229-245
+  s_a8334d9bd3ac52::t_450c8294899e85 189-190
+  s_a8334d9bd3ac52::t_2dd208570065d7 199-202,204-217,219-221,223-228,246-258
+src/main/oxygense/oxygense-connection.ts
+  s_a8334d9bd3ac52::t_d9127299553bec 75-76
+  s_a8334d9bd3ac52::t_ae799a985a1814 98,216,295
+  s_cf5e36c8943794::t_074db885adf198 14-20
+  s_a8334d9bd3ac52::t_f1ea5365e6b1e7 29-30,51-52,84,154-170,172-186,250,259-260
+  s_a8334d9bd3ac52::t_f308d0545270ba 38
+  s_cf5e36c8943794::t_96fccc87ae2a05 64,81,93,290
+  s_a8334d9bd3ac52::t_ebe389194c5686 296-297
+  s_cf5e36c8943794::t_47e5766d236ab2 3,23,59,257,273,288
+  s_cf5e36c8943794::t_fbd87827e4aa80 1-2,4,7,13,21-22,24-27,31,35,41-43,47,61,70-71,74,77-78,82,85-87,94,101-106,110,118-122,131,137-148,151-153,187-190,193,200,220,223,244-248,262-263,291,298-299
+  s_cf5e36c8943794::t_ceb15c6b957ec2 8-12,32-34,36-37,40,44-46,49-50,53-58,60,63,80,96-97,99-100,107-109,111-117,123-130,150,171,196-199,201-215,217-219,224-243,249,261,264-270,275-287,289,292-294
+  s_a8334d9bd3ac52::t_d05617a17d29bc 65-69,88-92,132-136
+  s_a8334d9bd3ac52::t_723d7ec2e06a52 5-6,28,39,48,62,72-73,79,83,95,149,191-192,194-195,221-222,251-256,258,271-272,274
+src/cli/specs/index.ts
+  s_a8334d9bd3ac52::t_d10992e3136914 1,57
+src/renderer/src/components/oxygense/OxygenSeIssueDetail.tsx
+  s_a8334d9bd3ac52::t_04c473b9e072de 11-14,16-20,22,25-29,40,42-43,45,48-49,51-57,87-91,93-98,100,103-109,112-113,115-116,120-121,123,126-131
+  s_a8334d9bd3ac52::t_dd61a90f6f2490 4,10,15,21,31-32,34,36,46,63-65,67-70,72-78,80-83
+  s_a8334d9bd3ac52::t_b5fe4137dd6ffb 2-3,5-9,23-24,30,37-39,47,58-62,84-86,101-102,110-111,117-119,124-125,132-140
+  s_a8334d9bd3ac52::t_7e043d931b0ab4 1,33,35,41,44,50,66,71,79,92,99,114,122
+src/renderer/src/runtime/oxygense-projection-client.ts
+  s_a8334d9bd3ac52::t_b5fe4137dd6ffb 1,6-7,12-15,25
+  s_a8334d9bd3ac52::t_04c473b9e072de 2-5,8-11,16-24
+src/shared/oxygense-connection.ts
+  s_cf5e36c8943794::t_fbd87827e4aa80 1-2,11-12,18-21,43-44
+  s_a8334d9bd3ac52::t_d05617a17d29bc 22-29,32-33
+  s_a8334d9bd3ac52::t_f1ea5365e6b1e7 30-31,34-35
+  s_cf5e36c8943794::t_ceb15c6b957ec2 3-10,13-17,36-42
+src/main/runtime/rpc/methods/oxygense-execution.ts
+  s_cf5e36c8943794::t_4f64ca74462ec7 3
+  s_a8334d9bd3ac52::t_fe6b6d297138bc 2,4,11-18,22-49
+  s_a8334d9bd3ac52::t_783a384f471eee 5-10,19-21
+  s_cf5e36c8943794::t_73c14a874fb3d5 1
+src/shared/oxygense-projection.ts
+  s_a8334d9bd3ac52::t_b5fe4137dd6ffb 1,3-6,8,16-44,79-89,91-97
+  s_cf5e36c8943794::t_fbd87827e4aa80 2,7,90
+  s_a8334d9bd3ac52::t_04c473b9e072de 9-10,15,45-78
+  s_a8334d9bd3ac52::t_9a966d27245274 11-14
+src/cli/oxygense/native-task.ts
+  s_cf5e36c8943794::t_04f214bec038eb 1,61
+  s_8f7966db905c98::t_0d87dd6c437070 30-34,82-84
+  s_a8334d9bd3ac52::t_e680997bede5e7 2-9,12-29,35-37,41-57,68,77,79,81,85-87,89-96,98,102-111,113-127,133-146,150-177,182-186,190-208,212,214-230
+  s_a8334d9bd3ac52::t_6c24e8c2035dfc 38-40,78,99-101,149,178-180,187-189,209-211,213
+  s_cf5e36c8943794::t_47e5766d236ab2 11,62-67,132
+  s_cf5e36c8943794::t_14b9910ec33293 72-73
+  s_cf5e36c8943794::t_ceb15c6b957ec2 97
+  s_a8334d9bd3ac52::t_7f6deb954479c2 10,58-60,69-71,74-76,80,88,112,128-131,147-148,181
+src/cli/oxygense/codex-protocol.ts
+  s_a8334d9bd3ac52::t_d10992e3136914 3
+  s_a8334d9bd3ac52::t_6c24e8c2035dfc 26-123,142,165,167,169-195,198,200,212,223,225,229,236,238
+  s_cf5e36c8943794::t_14b9910ec33293 139,141,143-162
+  s_cf5e36c8943794::t_04f214bec038eb 216-222
+  s_cf5e36c8943794::t_17a3164290a5f1 1-2,4-25,124-138,140,163-164,166,168,196-197,199,201-211,213-215,224,226-228,230-235,237,239-244
+docs/oxygense-next-agent-prompt.md
+  s_a8334d9bd3ac52::t_679567ce0df85e 24,28
+  s_a8334d9bd3ac52::t_57223f69d0034f 1-23,25-27,29-81
+docs/oxygense-integration-research.md
+  s_a8334d9bd3ac52::t_450c8294899e85 169
+  s_cf5e36c8943794::t_594cc950eb01b5 174-181
+  s_cf5e36c8943794::t_9c3be7e883b858 182-195
+  s_a8334d9bd3ac52::t_e53c77ba52dc26 210-211
+  s_a8334d9bd3ac52::t_76da136e1fc9f9 1-168,170-173
+  s_a8334d9bd3ac52::t_679567ce0df85e 212-225
+  s_a8334d9bd3ac52::t_031ad7632c3baa 196-209,226-227
+src/cli/oxygense/host-readiness.ts
+  s_cf5e36c8943794::t_04f214bec038eb 2-20,24-38
+  s_cf5e36c8943794::t_f59ca5b24e3356 1,21-23
+src/cli/index.ts
+  s_a8334d9bd3ac52::t_6de9c89cf5fb92 49
+  s_a8334d9bd3ac52::t_6c24e8c2035dfc 47
+  s_8f7966db905c98::t_0a0946f29a6f98 48,50-55
+src/main/oxygense/oxygense-connection.test.ts
+  s_cf5e36c8943794::t_9c3be7e883b858 1-29,87,90-91,96-107
+  s_cf5e36c8943794::t_47e5766d236ab2 64
+  s_a8334d9bd3ac52::t_d99e97152dffdd 30-63,65-86,88-89,92-95,108-131
+src/main/oxygense/oxygense-task-context.ts
+  s_a8334d9bd3ac52::t_6c24e8c2035dfc 107-109,115-117
+  s_a8334d9bd3ac52::t_fe6b6d297138bc 2-20,22,25-85,120,124-126,128-129,133
+  s_a8334d9bd3ac52::t_783a384f471eee 1,21,23-24,88-106,110-114,118-119,123,131-132
+  s_a8334d9bd3ac52::t_11730013f7c932 86-87,121-122,127,130
+src/renderer/src/components/oxygense/use-oxygense-projection.ts
+  s_a8334d9bd3ac52::t_04c473b9e072de 2-49
+  s_a8334d9bd3ac52::t_a0c99f50894fef 1
+.gitignore
+  s_a8334d9bd3ac52::t_57223f69d0034f 108
+  s_a8334d9bd3ac52::t_d4a1c8913db532 106-107
+src/main/runtime/structured-agent-launch-composition.ts
+  s_a8334d9bd3ac52::t_fe6b6d297138bc 41-42,206-209
+src/renderer/src/components/oxygense/OxygenSeRuntimeReload.tsx
+  s_a8334d9bd3ac52::t_d9127299553bec 1-23,26-62,64-72,74-84,86-88,90,93-106,108-115,117-118,120-140
+  s_a8334d9bd3ac52::t_458136fde93d84 24-25,63,73,85,89,91-92,107,116,119
+src/cli/oxygense-handler-group.ts
+  s_a8334d9bd3ac52::t_d10992e3136914 1-7
+src/cli/oxygense/host-readiness.test.ts
+  s_8f7966db905c98::t_1ab5e238d402f5 1-117
+src/renderer/src/components/oxygense/OxygenSeComments.tsx
+  s_a8334d9bd3ac52::t_04c473b9e072de 9-15,20-27,32-44,50-59,65-69,79-82,85-87
+  s_a8334d9bd3ac52::t_b5fe4137dd6ffb 2-8,16-18,29-31,45-49,60-64,70-78,83-84,88-93
+  s_a8334d9bd3ac52::t_99a7ee10508053 1,19,28
+src/renderer/src/i18n/locales/zh.json
+  s_cf5e36c8943794::t_4bf86a18854748 23649,23671-23674
+  s_cf5e36c8943794::t_8fab72137af5f7 23650-23652,23668-23670
+  s_cf5e36c8943794::t_184c5046031e13 23675-23677
+src/shared/oxygense-execution.ts
+  s_a8334d9bd3ac52::t_fe6b6d297138bc 1-16,18-23
+  s_a8334d9bd3ac52::t_eddcb3d34abfe5 17,24-35
+src/renderer/src/components/multica/roles/role-manager.tsx
+  s_cf5e36c8943794::t_ceb15c6b957ec2 1,60-73,105-112,283-284,301-302,306-309
+  s_cf5e36c8943794::t_52f8fc1affe1ce 282,290-300,303
+  s_a8334d9bd3ac52::t_d05617a17d29bc 285-286,288-289
+  s_a8334d9bd3ac52::t_44c93b04d8cd85 178,287
+src/renderer/src/components/oxygense/OxygenSeConnection.tsx
+  s_a8334d9bd3ac52::t_d9127299553bec 1,48-50,111-113,115-126,128-129,133-148,157-163,258-270
+  s_cf5e36c8943794::t_52f8fc1affe1ce 3
+  s_a8334d9bd3ac52::t_d05617a17d29bc 4-5,9,17,20-21,32-47,51,53-55,57-60,63-72,78-80,82-90,92,94-107,109-110,130-131,152,154-156,164-190,192,196-203,205-210,212-214,216-227,229-231,233-235,237-242,244-254,256-257,271-273
+  s_cf5e36c8943794::t_ceb15c6b957ec2 6-8,10-16,18-19,22-24,27-31,52,62,73-77,132,195,211,274-276
+  s_a8334d9bd3ac52::t_ab7021a07a3959 2,25-26,56,61,81,91,93,108,114,127,149-151,153,191,193-194,204,215,228,232,236,243,255
+src/main/oxygense/oxygense-projection-reader.test.ts
+  s_a8334d9bd3ac52::t_52ea1148190698 1-35,101-102,112
+  s_a8334d9bd3ac52::t_49080832c48147 36-38,98-100
+  s_a8334d9bd3ac52::t_4bd95a5b480622 103-105,109-111
+  s_a8334d9bd3ac52::t_d12943852458d6 113-115
+  s_a8334d9bd3ac52::t_dda3cec6d104fe 39-97,106-108,116-138
+src/main/runtime/rpc/methods/registered-rpc-method.ts
+  s_a8334d9bd3ac52::t_5d95f18fd4d588 50,186
+docs/multica-task-collaboration-architecture.md
+  s_a8334d9bd3ac52::t_4c1ef20e461ed2 7-8
+src/renderer/src/components/multica/roles/role-manager.test.tsx
+  s_cf5e36c8943794::t_8cfe7feb30cad7 508-548
+  s_cf5e36c8943794::t_051714e71806d8 506-507,549-551
+src/renderer/src/components/oxygense/use-oxygense-connection.ts
+  s_a8334d9bd3ac52::t_d05617a17d29bc 4-7,13-16,23-27,29-34,40-50,53-58,62-82
+  s_a8334d9bd3ac52::t_ae799a985a1814 1-3,8-12,17-22,28,35-39,51-52,59-61,83-84
+src/renderer/src/components/oxygense/OxygenSeConnectionStatus.tsx
+  s_a8334d9bd3ac52::t_d05617a17d29bc 1-22,24-25,27-35,37-42,44-45,47-74
+  s_a8334d9bd3ac52::t_ca97460753cc6f 23,26,36,43,46
+src/main/oxygense/oxygense-cli-command.ts
+  s_a8334d9bd3ac52::t_dd8162e7fd5003 1-23
+src/main/oxygense/oxygense-task-context.test.ts
+  s_a8334d9bd3ac52::t_c235916461b4ff 1-95
+src/main/startup/cli-command-names.ts
+  s_8f7966db905c98::t_115fcb1c664146 3-4
+src/renderer/src/components/oxygense/OxygenSeRoleSelection.tsx
+  s_a8334d9bd3ac52::t_8433789bea0fec 1-81
+src/renderer/src/components/oxygense/OxygenSeRuntimeReload.test.tsx
+  s_a8334d9bd3ac52::t_50e0eb1bee059f 1-70
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_cf5e36c8943794::t_06d4c41af3e079 255-256,1834-1836
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "06cb085a21c85c1ec89b9a1e6c96217afe031197",
+  "prompts": {},
+  "sessions": {
+    "s_8f7966db905c98": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ab1d-f753-7f71-bc7e-5fc2e2141939",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a8334d9bd3ac52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa88-eb1a-78e3-87be-e65cf3c43e95",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_cf5e36c8943794": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ab65-fcf0-74a0-9c12-a20dba9ceb77",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

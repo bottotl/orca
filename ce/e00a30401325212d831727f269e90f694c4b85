@@ -1,0 +1,60 @@
+docs/dots-memory-worker-boundary.md
+  h_3e97fd1e211a54 212-226
+src/main/dots-memory/memory-database-snapshot.ts
+  h_3e97fd1e211a54 16,154-171
+src/main/dots-memory/memory-database-worker-dispatch.ts
+  h_3e97fd1e211a54 15,46-47
+src/main/dots-memory/memory-database-worker-entry.ts
+  h_3e97fd1e211a54 5,60
+src/main/dots-memory/memory-effect-admission.ts
+  h_3e97fd1e211a54 68,92-96,98-99,101,105,136-150
+src/main/dots-memory/memory-file-commit.ts
+  h_3e97fd1e211a54 8
+src/main/dots-memory/memory-file-mutation.ts
+  h_3e97fd1e211a54 1,52,54
+src/main/dots-memory/memory-file-precise-edit-execution.ts
+  h_3e97fd1e211a54 83-84,89
+src/main/dots-memory/memory-file-store.ts
+  h_3e97fd1e211a54 259,263
+src/main/dots-memory/memory-file-write-invocation.ts
+  h_3e97fd1e211a54 90-93,112-132,170-171,174-181,210
+src/main/dots-memory/memory-file-write-rpc.test.ts
+  h_3e97fd1e211a54 1,437-452,454-475,477-530,532-547,549,551-556,558-567,569-591,594
+src/main/dots-memory/memory-file-write-tool.ts
+  h_3e97fd1e211a54 12,23
+src/main/dots-memory/memory-forget-worker-command.ts
+  h_3e97fd1e211a54 46,48-53,55-58
+src/main/dots-memory/memory-mutation-context.ts
+  h_3e97fd1e211a54 1,15
+src/main/dots-memory/memory-native-forget.ts
+  h_3e97fd1e211a54 13-14,24,76,78-86
+src/main/dots-memory/memory-public-workflow.test.ts
+  h_3e97fd1e211a54 1,159-184,186-190,192-219
+src/main/dots-memory/memory-session.test-fixture.ts
+  h_3e97fd1e211a54 21
+src/main/dots-memory/memory-state-worker-entry.ts
+  h_3e97fd1e211a54 49
+src/main/dots-memory/memory-state-worker-protocol.ts
+  h_3e97fd1e211a54 36
+src/main/dots-memory/memory-state-worker.test-fixture.ts
+  h_3e97fd1e211a54 12,14,56-59,99-106
+src/main/dots-memory/memory-state-worker.ts
+  h_3e97fd1e211a54 107
+src/main/dots-memory/memory-store.ts
+  h_3e97fd1e211a54 1,25-38,46-47,49-56
+src/main/plugins/assistant-agent-switch-controller.test.ts
+  h_3e97fd1e211a54 1,5,292-314
+src/main/plugins/assistant-agent-switch-controller.ts
+  h_3e97fd1e211a54 1-2,70-79,81-91,93-100,102-106,230,242-272
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cee00a30401325212d831727f269e90f694c4b85",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

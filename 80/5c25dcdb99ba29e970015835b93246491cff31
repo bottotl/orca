@@ -1,0 +1,25 @@
+src/renderer/src/components/group-chat/GroupExecutionErrorNotice.tsx
+  s_e3e384ba201d6c::t_1e8cc6b36bc5ff 12
+src/main/ipc/runtime-environments/runtime-environment-pairing-verification.ts
+  s_e3e384ba201d6c::t_1e8cc6b36bc5ff 260
+src/renderer/src/i18n/locales/en.json
+  s_e3e384ba201d6c::t_1e8cc6b36bc5ff 29432
+src/renderer/src/i18n/locales/zh.json
+  s_e3e384ba201d6c::t_1e8cc6b36bc5ff 24147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "805c25dcdb99ba29e970015835b93246491cff31",
+  "prompts": {},
+  "sessions": {
+    "s_e3e384ba201d6c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca9a-870a-7c93-aed9-8b4949fe738e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

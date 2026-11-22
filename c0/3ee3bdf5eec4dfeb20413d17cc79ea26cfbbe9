@@ -1,0 +1,42 @@
+docs/dots-external-channel-plugins.md
+  h_3e97fd1e211a54 42,44,47,60,66,68-71
+examples/plugins/aiops-alerts/README.md
+  h_3e97fd1e211a54 5,7
+examples/plugins/aiops-alerts/orca-plugin.json
+  h_3e97fd1e211a54 8-10,24-31
+examples/plugins/aiops-alerts/worker/source.mjs
+  h_3e97fd1e211a54 4-6,8,12
+resources/plugins/types/orca-host.d.ts
+  h_3e97fd1e211a54 63-64
+src/main/jd-sso/jdme-o2-device-approval.ts
+  h_3e97fd1e211a54 1-48
+src/main/jd-sso/jdme-o2-login.ts
+  h_3e97fd1e211a54 1,67
+src/main/plugins/plugin-dots-channel-service.test.ts
+  h_3e97fd1e211a54 1-73
+src/main/plugins/plugin-dots-channel-service.ts
+  h_3e97fd1e211a54 1-61
+src/main/plugins/workers/plugin-host-local-bindings.ts
+  h_3e97fd1e211a54 1-2,33-39
+src/main/runtime/multica/issue-cloud-request.ts
+  h_3e97fd1e211a54 78-84
+src/shared/plugins/capabilities/plugin-capabilities.ts
+  h_3e97fd1e211a54 17,46,95-96
+src/shared/plugins/installation/plugin-host-version.ts
+  h_3e97fd1e211a54 1,21
+src/shared/plugins/plugin-dots-channel-contract.ts
+  h_3e97fd1e211a54 1-32
+src/shared/plugins/workers/plugin-host-api.ts
+  h_3e97fd1e211a54 1,227-236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c03ee3bdf5eec4dfeb20413d17cc79ea26cfbbe9",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

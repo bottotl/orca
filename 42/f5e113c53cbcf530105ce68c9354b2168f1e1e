@@ -1,0 +1,23 @@
+src/renderer/src/components/settings/page/use-settings-store-model.ts
+  s_ca86c4e1a4e85d::t_ef927a878059e0 35
+  s_ca86c4e1a4e85d::t_fa535e31d10d13 50-54
+  s_ca86c4e1a4e85d::t_b9d67ccf98baaf 168-170,172-173
+src/renderer/src/components/settings/page/settings-load-performance.ts
+  s_ca86c4e1a4e85d::t_de64986838657c 32-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "42f5e113c53cbcf530105ce68c9354b2168f1e1e",
+  "prompts": {},
+  "sessions": {
+    "s_ca86c4e1a4e85d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6da63aaf-eaa5-40cd-9754-55cdb35a8a91",
+        "model": "opendesign/deepseek-v4.1-flash"
+      },
+      "human_author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

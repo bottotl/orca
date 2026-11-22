@@ -1,0 +1,23 @@
+src/main/runtime/repositories/folder-workspace-unique-id-mutation.ts
+  s_5cc4f9aee4bf45::t_4f51b1e688db69 12
+src/main/runtime/repositories/folder-workspace-deletion.ts
+  s_5cc4f9aee4bf45::t_4f51b1e688db69 30,44-47
+src/main/runtime/construction/runtime-host-repository-catalog-controllers.ts
+  s_5cc4f9aee4bf45::t_31c0e76b8d8ceb 11,25,27-30,33,35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3ed3c5119ea8551ef5162b45a01e623c674fa836",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

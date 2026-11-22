@@ -1,0 +1,47 @@
+src/renderer/src/components/missions/mission-board-dots.css
+  s_67019f5776c9c5::t_a472d98a6b800a 87
+  s_67019f5776c9c5::t_cacef9f24f1ae9 50,54,59-61,65,70,77,81
+  s_67019f5776c9c5::t_d6e05bbe8958b2 9,44,95,103,107,111
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_67019f5776c9c5::t_cacef9f24f1ae9 195,296
+src/renderer/src/i18n/locales/zh.json
+  s_67019f5776c9c5::t_cacef9f24f1ae9 24437
+src/renderer/src/components/missions/MissionDelegationCard.tsx
+  s_67019f5776c9c5::t_a472d98a6b800a 125
+  s_67019f5776c9c5::t_c5812eb4aea6c3 134
+src/renderer/src/components/missions/MissionDetail.tsx
+  s_67019f5776c9c5::t_a472d98a6b800a 59-61
+src/renderer/src/components/dots/IndependentDotsConversation.tsx
+  s_67019f5776c9c5::t_cacef9f24f1ae9 128
+src/renderer/src/components/dots/plans/DotsPlanPanel.tsx
+  s_67019f5776c9c5::t_eba3a44c687e65 113,133,135-140
+  s_67019f5776c9c5::t_cacef9f24f1ae9 143,181,183,231
+src/renderer/src/i18n/locales/en.json
+  s_67019f5776c9c5::t_cacef9f24f1ae9 31599
+src/renderer/src/components/missions/MissionConversationFrame.tsx
+  s_67019f5776c9c5::t_a472d98a6b800a 91,115,121
+src/renderer/src/components/dots/DotsPrivateRoleConversation.tsx
+  s_67019f5776c9c5::t_ce40ede074f36d 187
+src/renderer/src/components/dots/DotsProductSections.tsx
+  s_67019f5776c9c5::t_df22533e3e96f1 7
+src/renderer/src/components/dots/NativeAssistantOverview.fixture.tsx
+  s_67019f5776c9c5::t_714673e46d82d9 319,332,350,363,378
+src/renderer/src/components/dots/chat/dots-chat.css
+  s_67019f5776c9c5::t_1ed183a1a22961 144,174,198-199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5c7ea2b06818e6714b42de85b68a85d8fdc22b12",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

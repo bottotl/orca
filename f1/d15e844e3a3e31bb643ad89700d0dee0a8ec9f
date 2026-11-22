@@ -1,0 +1,110 @@
+src/renderer/src/components/new-workspace/use-isolated-workspace-preview.ts
+  s_bc81ea575c0e64::t_ce44d878dcd52b 78-85
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,89
+src/renderer/src/components/dots/CloudDotsOverview.tsx
+  s_bc81ea575c0e64::t_ce44d878dcd52b 65-70
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,71
+src/renderer/src/components/stats/use-issue-analytics.ts
+  s_bc81ea575c0e64::t_ce44d878dcd52b 85-90
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,94
+src/renderer/src/components/sidebar/KnowledgeSidebarEntry.tsx
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,66
+  s_bc81ea575c0e64::t_ce44d878dcd52b 57-62
+src/renderer/src/components/group-chat/GroupConversationLeaderDecisions.tsx
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,53
+  s_bc81ea575c0e64::t_ce44d878dcd52b 45-52
+src/renderer/src/components/jdme-sandbox-slots/use-jdme-sandbox-base-images.ts
+  s_bc81ea575c0e64::t_ce44d878dcd52b 93-98
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,99
+src/renderer/src/components/status-bar/use-o2-auth-status.ts
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,93
+  s_bc81ea575c0e64::t_ce44d878dcd52b 82-87
+src/renderer/src/components/multica/issue-run-summary-header.tsx
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,50
+  s_bc81ea575c0e64::t_ce44d878dcd52b 44-49
+src/renderer/src/components/multica/use-native-cloud-issue.ts
+  s_bc81ea575c0e64::t_ce44d878dcd52b 69-78
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,79
+src/renderer/src/components/onex/OnexImportProgress.tsx
+  s_bc81ea575c0e64::t_ce44d878dcd52b 47-56
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,60
+src/renderer/src/components/multica/host-issue-followers.tsx
+  s_bc81ea575c0e64::t_ce44d878dcd52b 32-41
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,42
+src/renderer/src/components/multica/issue-run-activity.tsx
+  s_bc81ea575c0e64::t_ce44d878dcd52b 51-56
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,57
+src/renderer/src/components/dots/use-dots-tickets.ts
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,98
+  s_bc81ea575c0e64::t_ce44d878dcd52b 90-95
+src/renderer/src/components/dots/use-native-assistant.ts
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,224
+  s_bc81ea575c0e64::t_ce44d878dcd52b 212-217
+src/renderer/src/components/jdme-sandbox-slots/use-jdme-sandbox-slots.ts
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,238
+  s_bc81ea575c0e64::t_ce44d878dcd52b 213-227
+src/renderer/src/components/missions/MissionWorkspacePane.tsx
+  s_bc81ea575c0e64::t_ce44d878dcd52b 43-48
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,51
+src/renderer/src/components/multica/xteam-conversation.tsx
+  s_bc81ea575c0e64::t_ce44d878dcd52b 136-141
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,144
+src/renderer/src/components/missions/MissionConversationFrame.tsx
+  s_bc81ea575c0e64::t_ce44d878dcd52b 76-83
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,86
+src/renderer/src/components/multica/issue-review-attachments.tsx
+  s_bc81ea575c0e64::t_ce44d878dcd52b 97-102
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,105
+src/renderer/src/components/multica/use-issue-run-usage.ts
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,108
+  s_bc81ea575c0e64::t_ce44d878dcd52b 99-104
+src/renderer/src/components/coding/use-coding-connection.ts
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,167
+  s_bc81ea575c0e64::t_ce44d878dcd52b 123-130
+src/renderer/src/components/onex/OnexImportEntry.tsx
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,49
+  s_bc81ea575c0e64::t_ce44d878dcd52b 40-45
+src/renderer/src/components/missions/use-oxygense-board.ts
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,241
+  s_bc81ea575c0e64::t_ce44d878dcd52b 231-240
+src/renderer/src/lib/window-visibility-interval.ts
+  s_bc81ea575c0e64::t_74856f775d6d1e 26-27,82,86-88,121
+src/renderer/src/components/missions/MissionOpenSpecCard.tsx
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,63
+  s_bc81ea575c0e64::t_ce44d878dcd52b 55-60
+src/renderer/src/components/dots/use-native-assistant-agent-switch.ts
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,101
+  s_bc81ea575c0e64::t_ce44d878dcd52b 95-100
+src/renderer/src/components/missions/use-native-cloud-board.ts
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,91
+  s_bc81ea575c0e64::t_ce44d878dcd52b 81-90
+src/renderer/src/components/native-chat/NativeChatAssistantCards.tsx
+  s_bc81ea575c0e64::t_ce44d878dcd52b 123-128
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,108,115,132
+src/renderer/src/components/multica/issue-run-live-refresh.ts
+  s_bc81ea575c0e64::t_ce44d878dcd52b 109-114
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,119
+src/renderer/src/web/preload-api/web-runtime-host-catalog.ts
+  s_bc81ea575c0e64::t_ce44d878dcd52b 185-192
+  s_bc81ea575c0e64::t_753c97105b657f 197
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,27
+src/renderer/src/components/group-chat/GroupConversationSquadTasks.tsx
+  s_bc81ea575c0e64::t_74856f775d6d1e 1,74
+  s_bc81ea575c0e64::t_ce44d878dcd52b 66-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f1d15e844e3a3e31bb643ad89700d0dee0a8ec9f",
+  "prompts": {},
+  "sessions": {
+    "s_bc81ea575c0e64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca69-c2dc-7c51-8ff0-a8d56b5dbe30",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

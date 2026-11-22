@@ -1,0 +1,21 @@
+tools/joyme-bridge/summary_auth.py
+  s_67019f5776c9c5::t_5571c15165ca17 5,10,15-32,38
+tools/joyme-bridge/test-summary-auth.py
+  s_67019f5776c9c5::t_5571c15165ca17 15,18,22-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5cf90a54f1b4856842cd71a1de63de8154980845",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+src/renderer/src/components/xingyun/XingyunTaskContent.test.tsx
+  s_58a8accfb9e0ea::t_c0ac9c17a77fe9 201-203,312-313,321,449-450,466
+src/main/xingyun/xingyun-read-cache.test.ts
+  s_58a8accfb9e0ea::t_c0ac9c17a77fe9 145-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "851d0550ff2de2870554403d696fd67c808cb75f",
+  "prompts": {},
+  "sessions": {
+    "s_58a8accfb9e0ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f19f-90ae-7913-91f2-322dac0f2d4b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

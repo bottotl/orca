@@ -1,0 +1,51 @@
+resources/skills/current-manifest.json
+  s_b0124e1400bdf4::t_99fc683c8abf09 327,331,334-336
+resources/skills/released-digests.json
+  s_b0124e1400bdf4::t_d9243a0120d3e0 252-253
+skill-guides/xteam-context.md
+  s_b0124e1400bdf4::t_a600e43601d05e 18-21,25-32,51-59,70-95,100-101
+skills/xteam-context/SKILL.md
+  s_b0124e1400bdf4::t_af841b31b74479 18-21,25-32,51-59,70-95,100-101
+src/cli/bundled-skill-guides.ts
+  s_b0124e1400bdf4::t_1651cae978d6f0 6938-6941,6945-6952,6971-6979,6990-7015,7020-7021
+src/cli/handlers/xteam.ts
+  s_b0124e1400bdf4::t_7fa3f32e61f9ab 5,7,14,111-136
+src/cli/specs/xteam.ts
+  s_b0124e1400bdf4::t_e6026ae21c3edd 62-103
+src/cli/xteam-handler-group.ts
+  s_b0124e1400bdf4::t_381ac936ea5a77 5-13
+src/main/runtime/rpc/methods/xteam.ts
+  s_b0124e1400bdf4::t_5bc6478043718c 10,13,20,22,102-113
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_b0124e1400bdf4::t_7b5f354044800d 34
+src/main/xteam/group-chat-xteam-space-context.test.ts
+  s_b0124e1400bdf4::t_3504efa1750a69 11-13,15,22-23
+src/main/xteam/group-chat-xteam-space-context.ts
+  s_b0124e1400bdf4::t_15ce3ce85c7de1 14,16-21,23
+src/main/xteam/xteam-codesearch-client.test.ts
+  s_b0124e1400bdf4::t_5c4ed003e6e963 1-99
+src/main/xteam/xteam-codesearch-client.ts
+  s_b0124e1400bdf4::t_4593fc8c799857 1-276
+src/main/xteam/xteam-project-context.ts
+  s_b0124e1400bdf4::t_6b726f1fa92191 10,12,15,154-219
+src/shared/bundled-skill-install-projections.ts
+  s_b0124e1400bdf4::t_709ceda673a1d7 83
+src/shared/xteam-contract.ts
+  s_b0124e1400bdf4::t_1a576bd20a36d6 72-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "61d8b892c78a538d6f8e78729810e5ae46685114",
+  "prompts": {},
+  "sessions": {
+    "s_b0124e1400bdf4": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "5db8d8ea-367e-4ba5-84c8-24b810152c0a",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

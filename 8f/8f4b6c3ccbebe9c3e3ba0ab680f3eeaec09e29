@@ -1,0 +1,32 @@
+docs/dots-native-plugin-delivery.md
+  h_3e97fd1e211a54 34-35
+src/packages/dots-runtime/scripts/native-issue-extension.mjs
+  h_3e97fd1e211a54 14-35,112
+src/packages/dots-runtime/src/magpie.ts
+  h_3e97fd1e211a54 65
+src/packages/dots-runtime/src/native-issue-bridge.ts
+  h_3e97fd1e211a54 58,62-66
+src/packages/dots-runtime/src/native-issue-queue.ts
+  h_3e97fd1e211a54 169,203-207,301-303
+src/packages/dots-runtime/src/native-issue-status.ts
+  h_3e97fd1e211a54 47,94-99
+src/packages/dots-runtime/src/native-owner-completion.ts
+  h_3e97fd1e211a54 36,114-116
+src/packages/dots-runtime/src/profile.ts
+  h_3e97fd1e211a54 24-37,40,51,109-111,118-120,192-197,202,247-249
+src/packages/dots-runtime/test/native-issue-queue.test.mjs
+  h_3e97fd1e211a54 8,32,75,91,93-98,169-173,207-216
+vendor/jft0m-plugin-jd
+  h_3e97fd1e211a54 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8f8f4b6c3ccbebe9c3e3ba0ab680f3eeaec09e29",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

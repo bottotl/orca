@@ -1,0 +1,272 @@
+src/cli/specs/diagnostics.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 6-10,15
+  s_0643b760ff1ef0::t_baa3052da940a8 5
+src/preload/api/repos-bridge.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 11-12
+src/cli/handlers/from-issue-read.test.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 68,73-92,110,215-219,225,345,376
+src/shared/orca-cli-shell-path.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 1-19
+src/cli/handlers/core.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 16,55-73,110,116
+src/renderer/src/i18n/locales/zh.json
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 23530,23565,23613-23620,23684
+src/main/acp/joycode-app-server-launch.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 7-9,42,59-60,65-79
+src/cli/handlers/from-issue-read.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 6,25-27,39-43,45-46,48-73,94-106,113-116,198-199,233,236-238,254-255,263-265
+src/shared/from-issue/space-candidates.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 25-28
+package.json
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 179
+.github/workflows/adhoc-mac-build.yml
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 418
+src/shared/managed-tool-install.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 1-2,13-14,19-21,23-33,41-43,78
+src/renderer/src/i18n/locales/en.json
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 22722,28673,28708,28756-28763,28828
+src/shared/multica/role.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 10,85
+.github/workflows/release-mac-build.yml
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 17,232
+src/renderer/src/components/settings/ExternalCliSetup.tsx
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 1,126-128,130,141-145,157,165,167-171
+skill-guides/dots-from-issue.md
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 23
+config/scripts/desktop-distribution/macos/build-mac-notarization-overlap.test.mjs
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 29,36,38,42-46,51,53-61,65-69,72,75-77,81,96,100,102-103,118,124
+src/main/startup/main-process-runtime-launch.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 1,235-237
+src/packages/dots-runtime/src/independent-process-env.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 2,24,26-27
+src/main/xingyun/ssh-xingyun-cli.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 3,15-19,21
+src/renderer/src/components/settings/XingyunCliSetup.test.tsx
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 3,22-24,119-120,125-126,128,130,134-140
+src/packages/dots-runtime/src/paired-execution.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 1,76
+src/shared/from-issue/apply.test.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 147-148
+src/packages/dots-runtime/src/from-issue-paired-cli.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 5,13,32-40,42,80-91,95-97
+src/shared/xingyun/xingyun-cli-output.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 10-17,29,31,47,82-83
+src/shared/xteam-contract.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 12-15
+src/cli/core-handler-groups.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 61
+src/cli/handlers/from-issue-apply-runtime.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 18-21,76,88-93,100
+src/main/jd-sso/jdme-o2-login.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 5-8,19-31,33-34
+src/main/node-runtime/managed-tool-install.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 7-12,25-27,43,49-88,103-112,128
+  s_0643b760ff1ef0::t_10bfc14c5f6738 6
+src/cli/bundled-skill-guides.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 1672-1675,1801-1808,2742
+src/main/runtime/agent-session/protection/dots-role-execution-policy.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 6-7,97
+config/scripts/desktop-distribution/macos/verify-macos-release-env.mjs
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 3,8-23,30,33
+src/renderer/src/components/settings/JdSetupChecklist.test.tsx
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 20,30-35
+src/renderer/src/runtime/runtime-xingyun-client.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 6,68-70
+src/shared/from-issue/apply.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 22,168-169
+src/renderer/src/components/settings/JoytestCliSetup.test.tsx
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 3,7-8,15-40
+src/packages/dots-runtime/src/container-from-issue.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 5-8,22-42,66,73-78,81,84,97,117
+src/shared/dots-role-tool-policy.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 23-48,72-74
+src/shared/from-issue/types.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 10,160
+src/cli/handlers/from-issue-host-preview.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 4,15-16,18-22
+skill-guides/baymax-cli/references/integrations.md
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 367-370,496-505,508-512
+src/shared/from-issue/preview.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 188,194,200-208
+config/scripts/desktop-distribution/macos/build-mac-local.mjs
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 35-43,47
+src/shared/opencli/opencli-command.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 65-66
+src/main/acp/joycode-app-server-launch.test.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 136,143
+src/main/daemon/daemon-xingyun-service.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 3,11
+src/renderer/src/components/settings/JdToolsAgentInstall.test.tsx
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 30-31,40,80-81,89-93,137,139,142-143,148-153,155,158-162,164-166
+src/shared/oxygen-cli-venv.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 2,18-20
+src/shared/xingyun-contract.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 6-8,67
+src/shared/xingyun/xingyun-cli-process.test.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 63-66,70
+src/renderer/src/components/settings/JdToolsAgentInstall.tsx
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 1-4,6-14,16-21,28-70,72-123
+src/main/runtime/rpc/methods/xteam.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 14-15,48,54-55
+src/shared/xingyun/xingyun-opencli-defects.test.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 45,211-212
+src/shared/xingyun/xingyun-source-guidance.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 2
+src/main/ipc/pty/host-env/assembly.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 15,297
+src/renderer/src/components/settings/JdSetupChecklist.tsx
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 133
+src/shared/xingyun/xingyun-cli-process.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 16
+src/cli/handlers/core-xingyun.test.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 7,15,47-71,73-79,81-87,89
+src/shared/xingyun/xingyun-o2-cli-invoke.test.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 13
+src/shared/dots-role-tool-policy.test.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 2,46-56
+  s_0643b760ff1ef0::t_954e1c1d8493d9 57
+config/scripts/desktop-distribution/macos/build-mac-notarization-overlap.mjs
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 5,25,36-38,55,59-60,62,74,77,85-86,96,135
+src/main/codex/structured/launch/codex-structured-child-environment.test.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 186
+src/main/coding/external-cli-discovery.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 4,14-18
+  s_0643b760ff1ef0::t_dedd9ba740793a 19
+src/shared/xingyun/xingyun-o2-cli-invoke.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 5-9,34-35,37,42-54,64-68
+src/shared/xingyun/xingyun-workitem-list.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 5,20,93
+src/main/daemon/providers/adapter/daemon-pty-adapter.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 2-5,45-47
+  s_0643b760ff1ef0::t_f551b26e3ea5aa 1
+src/main/runtime/rpc/methods/host-management/diagnostics.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 3,9-14
+src/main/xingyun/local-xingyun-cli.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 6,10,12
+src/renderer/src/components/status-bar/O2AuthStatusSegment.tsx
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 14,121,124
+src/main/runtime/agent-session/environment/structured-session-child-env.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 20,115
+src/packages/dots-runtime/src/xingyun-watch.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 9,59-67
+config/electron-builder.config.cjs
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 98,475-481
+  s_0643b760ff1ef0::t_10859742ce55da 482
+src/main/o2/oxygen-cli-install.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 1-2,6,10-22,25,74
+src/main/runtime/rpc/methods/xteam-spaces.test.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 10,34
+src/main/xingyun/local-xingyun-cli.test.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 8-9,12,20,37-42
+  s_0643b760ff1ef0::t_c2c35951b2b0f5 43
+src/main/ipc/xingyun.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 1,12
+src/shared/from-issue/work-item.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 1-2,43,56,58-59,61-67,144-145,192-193,195-203,225-226
+src/packages/dots-runtime/test/xingyun-collection-loop.test.mjs
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 3,50-63,77-87
+src/renderer/src/components/status-bar/O2AuthStatusSegment.test.tsx
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 31,230-245
+src/shared/node-cli-command-resolution.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 1-6,170-172,177-180
+src/renderer/src/components/settings/XingyunO2SignIn.tsx
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 17-18,23,30
+src/main/daemon/pty-subprocess/spawn-environment.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 4,216-218
+src/shared/xingyun/joytest-defect-source.test.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 21,34-36,49,74-77,82,88-91,94,105-108,138,174,176-179
+config/tsconfig.node.json
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 49-55
+src/preload/api/repository-api.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 1-2,44-45
+src/shared/xingyun/xingyun-dots-source-read.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 26,39,42-44
+src/main/opencli/opencli-command.test.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 30-37
+src/main/runtime/rpc/methods/o2.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 7,32-34
+.github/workflows/daily-mac-build.yml
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 177,305
+src/main/pty/shell-startup/zsh-startup-wrapper-builder.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 1,158
+src/renderer/src/components/settings/OxygenCliInstallGuide.tsx
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 13,114,118-119,121-122
+src/renderer/src/components/settings/JoytestCliSetup.tsx
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 6-7,25,47,65-67
+src/shared/xingyun/joytest-defect-source.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 15-16,18,34-35,63-69,107,109-112,142-143,186,200-208
+src/shared/xingyun/xingyun-opencli-defects.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 18-19,45,95-96,275-276
+src/cli/specs/from-issue.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 19,46
+src/cli/task-source-read.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 3,30-32
+.github/workflows/hourly-mac-build.yml
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 171,284
+src/shared/from-issue/list-role-completions.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 45,61
+docs/readme/baymax-updates.md
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 100-106,123,179,186-191,197,204
+src/cli/handlers/diagnostics.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 1-5,17-26,29-31
+src/main/runtime/rpc/methods/roles.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 1,33,123,220-222,278
+src/main/xingyun/joytest-create.ts
+  s_0643b760ff1ef0::t_a78683ecfaa1e6 12,32
+config/scripts/desktop-distribution/macos/package-jd-tools.mjs
+  s_0643b760ff1ef0::t_45ebc84e62db0a 1-142
+src/main/__fixtures__/shell-wrapper-snapshots/daemon-bash-rcfile.txt
+  s_0643b760ff1ef0::t_50fd87ea21e333 35-45
+src/main/__fixtures__/shell-wrapper-snapshots/daemon-zsh-zshenv.txt
+  s_0643b760ff1ef0::t_024520fc79b552 102-112,283-288
+src/main/__fixtures__/shell-wrapper-snapshots/local-bash-rcfile.txt
+  s_0643b760ff1ef0::t_0de6dbe2ff2180 30-40
+src/main/__fixtures__/shell-wrapper-snapshots/local-zsh-zshenv.txt
+  s_0643b760ff1ef0::t_f44ea5c7a97f9f 131-141,312-317
+src/main/ipc/managed-tool-install.ts
+  s_0643b760ff1ef0::t_774b1e3db600b2 1-34
+src/main/node-runtime/jd-npm-bundle.ts
+  s_0643b760ff1ef0::t_2de67bc5e0f8c6 1-102
+src/main/node-runtime/jd-tool-runtime-assets.ts
+  s_0643b760ff1ef0::t_2275b4ccc99e57 1-125
+src/main/node-runtime/jd-tool-setup.ts
+  s_0643b760ff1ef0::t_3e8aa4e5a8a44b 1-230
+src/main/node-runtime/prepare-bundled-jd-tools.ts
+  s_0643b760ff1ef0::t_f8d0b51c8ebcdf 1-29
+src/main/opencli/mount-jd-opencli-adapters.ts
+  s_0643b760ff1ef0::t_7c4723bd75b976 1-65
+src/main/xingyun/xingyun-host-tool.ts
+  s_0643b760ff1ef0::t_f880ca7cb0e45d 1-19
+src/packages/dots-runtime/src/container-xteam.ts
+  s_0643b760ff1ef0::t_609110305ce38f 1-30
+src/renderer/src/components/settings/ManagedToolInstallButton.tsx
+  s_0643b760ff1ef0::t_08033305ee21b8 1-87
+src/shared/jd-npm-packages.ts
+  s_0643b760ff1ef0::t_467f78c6349670 1-14
+src/shared/jd-tool-child-path.ts
+  s_0643b760ff1ef0::t_2cbd6414bc78f6 1-28
+src/shared/jd-tool-runtime-pins.ts
+  s_0643b760ff1ef0::t_a99af06eff8437 1-86
+src/shared/jd-tool-setup.ts
+  s_0643b760ff1ef0::t_209aa40567cd6e 1-25
+src/shared/jd-zsh-plugins.ts
+  s_0643b760ff1ef0::t_d02f967aeb6cd6 1-23
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_0643b760ff1ef0::t_bdff4d130e7020 2232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "96e81dd1bd67c35387d16a60253545e213e906ac",
+  "prompts": {},
+  "sessions": {
+    "s_0643b760ff1ef0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d3c0-207d-70a3-9916-351612c84fd4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

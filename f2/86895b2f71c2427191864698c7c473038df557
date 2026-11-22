@@ -1,0 +1,25 @@
+src/main/magpie/joycode-credential.ts
+  s_5cc4f9aee4bf45::t_28f5cb631881f1 1,33,35,38-39,49-51,55,58,61,90,95,114,129,131,135
+src/main/magpie/gateway-service.ts
+  s_5cc4f9aee4bf45::t_28f5cb631881f1 280
+src/main/magpie/joycode-credential.test.ts
+  s_5cc4f9aee4bf45::t_28f5cb631881f1 55,59
+src/main/magpie/joycode-gateway-sync.ts
+  s_5cc4f9aee4bf45::t_28f5cb631881f1 41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f286895b2f71c2427191864698c7c473038df557",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

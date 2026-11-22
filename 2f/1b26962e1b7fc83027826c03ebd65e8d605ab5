@@ -1,0 +1,29 @@
+src/packages/dots-runtime/UPSTREAM.json
+  s_6abc8d5754d78e::t_360464ae46c552 5,82,247
+src/packages/dots-runtime/upstream
+  s_6037d23fd4eb3a::t_b47915406f4fce 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2f1b26962e1b7fc83027826c03ebd65e8d605ab5",
+  "prompts": {},
+  "sessions": {
+    "s_6037d23fd4eb3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce50-e4d8-7fc3-8818-e7564afa6b25",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_6abc8d5754d78e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d048-ea22-7922-8c2e-ad6ec484baf1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

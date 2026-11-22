@@ -1,0 +1,580 @@
+src/renderer/src/store/slices/hosted-review-cache-identity.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 14,61
+src/renderer/src/components/new-workspace/smart-workspace-localized-options.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 2,52-54
+src/shared/workspace-name.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 50-51,141,166-168,181
+src/renderer/src/components/new-workspace/use-isolated-workspace-composer.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-3,20-23,49,168-169,199-212,231
+src/main/source-control/hosted-review-bitbucket.integration.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 123,132,191,208
+src/renderer/src/components/xingyun/XingyunWorkspaceCell.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-82
+src/shared/worktree/types.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 23-33,45,50-52,146
+src/main/coding/coding-forge-provider.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-86
+src/renderer/src/components/settings/OxygenCliInstallGuide.test.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 2-3,6-19,41,52-82
+src/shared/coding/coding-review-service.test.ts
+  s_6ad40112d2f3b3::t_08660ea118b507 5,7
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-4,6,8-165
+src/renderer/src/components/sidebar/WorktreeMetaDialogDraft.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 58-63,246-250
+src/renderer/src/components/new-workspace/smart-workspace-name-field-surface.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 73-83
+src/renderer/src/components/settings/settings-setup-workflow-section-renderers.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 87,89-90
+src/renderer/src/store/github/visible-hosted-review-refresh-ownership.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 44
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 88-90
+src/renderer/src/components/right-sidebar/source-control/review/remote-repo.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 54-56
+src/renderer/src/hooks/composer-state/issue-source-actions.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 34,165-166,294
+src/main/plugins/plugin-mission-profile-preview.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-24
+src/renderer/src/components/right-sidebar/use-hosted-review-actions.ts
+  s_6ad40112d2f3b3::t_2c95d1e8c1ebb8 3,102-103,105-108,210-211,214,216-218,222-225
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 22,101,104,109-119,145,176-177,209,212-213,215,219-221,226-235
+  s_6ad40112d2f3b3::t_6cad59f004c381 270
+  s_6ad40112d2f3b3::t_5c5784dd85e10e 140
+src/renderer/src/components/sidebar/folder-workspace-composer-helpers.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 30-31
+src/renderer/src/components/coding/coding-review-client.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-35
+src/renderer/src/components/status-bar/CliDoctorStatusRow.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-64
+src/renderer/src/store/slices/worktrees/listing/worktree-slice-types.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 85
+src/shared/wsl-executable-path.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-16
+tests/e2e/coding-merge-request.spec.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-186
+src/main/runtime/mission/mission-installed-profiles.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-114
+src/shared/rpc-contract/worktree-create-params.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 45
+src/renderer/src/components/xingyun/xingyun-delegation-workspace-choice.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-48
+src/renderer/src/components/xingyun/XingyunItemList.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,40,55-57
+src/shared/mission-profile-pack.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-119
+src/renderer/src/components/right-sidebar/checks-panel/use-checks-panel-controller-state.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 263
+src/renderer/src/components/right-sidebar/source-control/review/use-hosted-review-created.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 33,50,85,148
+src/renderer/src/lib/linked-work-item-context.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-2,203-206,211
+src/shared/coding/coding-review-output.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-100
+src/main/o2/o2-auth-status.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,3-60
+  s_6ad40112d2f3b3::t_08660ea118b507 2
+src/main/runtime/rpc/methods/worktree.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 173
+src/shared/coding/coding-review-service.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 2-189
+  s_6ad40112d2f3b3::t_08660ea118b507 1
+docs/readme/jd-coding.md
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 26-35
+src/renderer/src/components/xingyun/xingyun-workspace-actions.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-111
+src/main/runtime/rpc/methods/index.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,7,93,143
+src/shared/worktree/meta-persisted-defaults.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 25
+src/main/plugins/plugin-npm-registry.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-107
+src/renderer/src/components/sidebar/worktree-attachment-editing.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 46,63-66,72-77,153-155,186-196,211-217,246-260
+src/renderer/src/i18n/locales/fr.json
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1192,8452,14894
+src/shared/rpc-contract/hosted-review-params.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 18,36
+src/shared/workspace-attachment-absorber-chain.ts
+  s_6ad40112d2f3b3::t_32443b3d88f3e0 1-19
+src/main/runtime/rpc/methods/o2.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-19
+src/renderer/src/components/settings/OxygenCliInstallGuide.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 10,18-20,32-49,56-81,89-112
+src/renderer/src/components/coding/CodingMergeRequestDetails.test.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-110
+src/main/plugins/plugin-npm-archive.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-76
+src/main/plugins/plugin-mutation-queue.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-21
+src/main/runtime/rpc/methods/plugins.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 45-48
+src/main/plugins/plugin-npm-install.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-90
+src/renderer/src/components/sidebar/workspace-reference-details.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 128-134
+src/shared/mission-profile.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 4-24,34-35,97-104,107-111,126-127
+src/renderer/src/components/right-sidebar/checks-panel/active-content.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-2,115-152
+  s_6ad40112d2f3b3::t_ac01ce51fc22b1 153
+src/renderer/src/components/settings/PluginConsentDialog.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 10,58,228
+src/shared/o2-install-status.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-10
+src/renderer/src/components/xingyun/XingyunWorkspaceDialog.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-160
+src/shared/worktree/meta-types.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 51
+src/renderer/src/components/right-sidebar/checks-panel/use-checks-panel-manual-refresh.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 20,40,174,185,193-195,244,364,377
+src/main/ipc/worktree-remote.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 532,604,612
+src/shared/workspace-attachment-capabilities.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 4-5,8-9
+tests/e2e/xingyun-workspace-association.spec.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-102
+src/renderer/src/components/missions/MissionProfileConfiguration.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-110
+src/renderer/src/store/slices/hosted-review-cache-state.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 245
+src/shared/xingyun-workspace-attachment.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-83
+src/shared/coding/external-coding-host.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 4-5,14-29
+src/renderer/src/lib/worktree-palette-evidence.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 208-214
+src/renderer/src/components/right-sidebar/parent-pr-checks-rows.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 116-119,296,308
+src/renderer/src/components/right-sidebar/checks-panel/check-and-review-action-dependencies.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 11
+src/main/o2/o2-install-status.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 2-81
+  s_6ad40112d2f3b3::t_08660ea118b507 1
+src/shared/new-workspace/workspace-source.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 52-53,201-213,231-236
+src/cli/mission-handler-group.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 20
+src/renderer/src/components/settings/IntegrationsPane.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 4,10
+src/renderer/src/components/missions/MissionProfileEditor.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,11-16,27,41,83-88
+src/renderer/src/components/right-sidebar/source-control/review/use-review-flows.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 44,78,149
+src/main/coding/ssh-coding.test.ts
+  s_6ad40112d2f3b3::t_2c95d1e8c1ebb8 25
+src/renderer/src/components/right-sidebar/checks-panel-review.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 16,34,37-38,46
+src/shared/new-workspace/external-workspace-source.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-40
+src/main/plugins/plugin-npm-install.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-163
+src/renderer/src/components/new-workspace/work-item-source-selection.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,28-30
+src/renderer/src/components/xingyun/XingyunDelegationDialog.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 82-96
+src/shared/opencli-install-contract.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 7
+src/renderer/src/i18n/locales/ko.json
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1091,8293,14781
+src/renderer/src/components/right-sidebar/checks-panel/review-state-dependencies.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 12
+src/renderer/src/lib/pending-worktree-creation.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 102
+src/renderer/src/runtime/runtime-workspace-attachment-capabilities.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-52
+src/main/runtime/rpc/methods/coding.ts
+  s_6ad40112d2f3b3::t_6cad59f004c381 4,13
+src/main/runtime/mission/mission-delivery-gates.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 12-14,36-66
+  s_6ad40112d2f3b3::t_ce24e2c72a8a6c 67
+src/main/plugins/plugin-install-trust.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 23-25
+src/shared/mission-profile-pack.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-190
+src/shared/o2-auth-status.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-19
+src/wsl-guest/coding-handler.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 9,15-19
+src/renderer/src/hooks/composer-state/external-source-actions.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-97
+src/shared/plugins/plugin-npm-source.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-68
+src/shared/plugins/plugin-manifest.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 2,115,129-130
+src/main/wsl/wsl-executable-path.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1
+src/renderer/src/components/right-sidebar/source-control/review/use-hosted-review-eligibility.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 35,63,124,197
+src/renderer/src/components/right-sidebar/source-control/review/use-review-context.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 108,127
+src/renderer/src/components/right-sidebar/use-hosted-review-actions.test.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 10-12,62,65,342-393
+  s_6ad40112d2f3b3::t_2b4cc140f99bc5 394
+src/renderer/src/components/right-sidebar/checks-panel/use-checks-panel-review-state.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 51,139,189,193
+src/renderer/src/components/right-sidebar/parent-pr-checks-hosted-review-cache.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 37,77-78,92
+src/renderer/src/store/slices/worktrees/metadata/hosted-review-link-mutation.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 19,31,171
+src/renderer/src/store/slices/worktree-listing-branch-switch.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 23
+src/renderer/src/components/coding/coding-host-client.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 8,24-26,36
+src/renderer/src/components/right-sidebar/source-control/review/use-hosted-review-provider-hint.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 37,55,96,109,122,144
+src/main/o2/o2-auth-status.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,3-5,7-76
+  s_6ad40112d2f3b3::t_08660ea118b507 2,6
+src/cli/handlers/mission.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,58
+src/renderer/src/components/status-bar/O2AuthStatusSegment.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-6,9-39,41-152
+  s_6ad40112d2f3b3::t_c00bf9cd01ea3f 7-8,40
+src/renderer/src/i18n/locales/ja.json
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1091,8330,14788
+src/renderer/src/i18n/locales/zh.json
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 2-109,677,682,1149-1150,1156-1161,1207,3043,3055,3280,3284-3285,3378-3379,3821-3822,3857,4205-4212,4711,4720,4728,4735-4739,5183-5184,5202-5203,5228,5231-5232,5234,5239-5245,5992,5995-6001,6356,6420-6423,6633,6681,6686,8394-8395,8439,8609-8612,8620,8624-8625,8654-8657,8660-8662,8665-8668,8674,8676-8677,8699-8700,8709-8714,8742,8745,11598,12108,12528-12529,12534-12535,12543-12547,12549,12560,12562-12565,12597-12610,14989-14990,15073,17921-17942,18051-18053,18155,18212-18213,18435,18572,18575,18596,18598-18600,18649-18650,19319-19322,19451-19452,19644-19646,19657,19780-19796,19858-19866,19876-19897
+  s_6ad40112d2f3b3::t_cae829537f645b 19898-19908
+src/main/runtime/rpc/methods/hosted-review.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 45,141
+src/main/o2/cli-doctor-status.test.ts
+  s_6ad40112d2f3b3::t_08660ea118b507 2,6
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,3-5,7-140
+src/renderer/src/components/feature-wall/feature-wall-setup-checklist-localized-copy.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 65,69
+src/main/runtime/runtime-managed-worktree-create-types.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 37
+src/main/plugins/plugin-install.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1
+src/main/coding/coding-forge-provider.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-206
+src/main/runtime/rpc/methods/worktree-create-args.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 37
+src/renderer/src/components/activity/activity-thread-hover-card.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 124,161
+src/renderer/src/i18n/hosted-review-localized-copy.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 26,31-34
+src/shared/plugins/plugin-consent-fingerprint.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 6-8,17-18
+src/main/plugins/plugin-artifact-validation.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-4,64-69,181-198
+src/renderer/src/components/cmd-j/worktree-checks-review-index.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 71,83
+src/renderer/src/components/xingyun/XingyunLinkedWorkspaceRow.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-43
+src/renderer/src/components/new-workspace/smart-workspace-source-row-content.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 4-5,33-39,75-81,109-111
+src/renderer/src/components/sidebar/worktree-review-helpers.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 9,13-15
+src/shared/new-workspace/smart-workspace-source-results.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 21-30,50-51
+src/renderer/src/components/settings/OpenCliAdapterInstall.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 93,95-96,112-115
+config/scripts/jd-tools-ui-smoke.mjs
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-204
+src/shared/workspace-attachment-normalization.ts
+  s_6ad40112d2f3b3::t_32443b3d88f3e0 2
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 29-32,40-46,49,57-64,77-87,92-94,132-136,146,159-161,166
+  s_6ad40112d2f3b3::t_1eb22fda1667c0 1,7,304
+src/renderer/src/components/right-sidebar/checks-panel/use-checks-panel-git-status-effects.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 54,89,317,361
+src/renderer/src/components/missions/MissionProfilePicker.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 23-24,61-66,103-107
+src/main/plugins/plugin-npm-archive.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-40
+src/renderer/src/components/right-sidebar/source-control/review/use-linked-reviews.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 47,59,81,92,144
+src/renderer/src/components/right-sidebar/parent-pr-checks-github-pr-cache.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 94
+src/renderer/src/components/settings/JdToolInstallGuides.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-136
+src/shared/coding/coding-contract.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 3-7,13-14,17-19,43,53
+src/renderer/src/components/xingyun/use-xingyun-workspace.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-75,79-224
+  s_6ad40112d2f3b3::t_3637a907a35be8 76-78
+src/shared/pull-request-generation.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 49
+src/renderer/src/components/new-workspace/use-smart-workspace-name-field-controller.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 17
+src/main/source-control/hosted-review-creation.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 41-49
+src/main/o2/o2-install-status.test.ts
+  s_6ad40112d2f3b3::t_08660ea118b507 2,11
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,3-10,12-80
+src/shared/joyspace/joyspace-artifact.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 9-10
+src/preload/api/plugin-host-api.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 56-57,71
+src/renderer/src/components/sidebar/worktree-attachment-editing.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 5,74-91
+  s_6ad40112d2f3b3::t_f0131fa242e87c 92
+src/renderer/src/components/sidebar/use-worktree-card-secondary-details.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 41,67-68,184,191,217-218
+  s_6ad40112d2f3b3::t_b8680bd39d6157 219
+src/renderer/src/hooks/settings-navigation-capability-sections.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 192,194-195
+src/main/source-control/hosted-review-creation-provider.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-4,82-89,136-148
+src/main/source-control/hosted-review.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 29-37
+src/renderer/src/components/status-bar/StatusBarSurface.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 38,131,262-265
+src/renderer/src/i18n/locales/en.json
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 2-108,863-864,1332-1333,1339-1344,1390,3273,3285,3509,3627-3628,4032-4034,4064-4066,4091,4889,4897,4906,4914-4918,5466-5467,5484,5526,5529-5530,5532,5537-5543,6272-6273,6276-6281,6594,6658-6661,6912,6964,6969,8722-8723,8767,8937-8940,8948,8952-8953,8975-8976,8984-8987,8990-8992,8995-8998,9004-9006,9008-9009,9035-9039,9074,9077,11854,11978,12757-12758,12763-12764,12772-12776,12778,12789,12791-12794,12874-12887,13733-13734,15269-15270,15359,15363,17887-17888,18169-18190,18338-18340,18457,18506,18546-18547,18886-18887,18890,18901,18914,18916-18918,18944,19428-19431,19584-19585,19671-19673,19684,19818-19831,19998-20014,20076-20084,20094
+  s_6ad40112d2f3b3::t_cf7849b915e6cb 20095-20109
+src/main/coding/ssh-coding.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 9,17-28
+src/main/runtime/isolated-workspace-git-fixture.ts
+  s_6ad40112d2f3b3::t_ea39d67b49f9b3 13-17
+src/shared/folder-workspace-worktree.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 87
+src/renderer/src/store/slices/worktrees/metadata/workspace-attachment-review-selection.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 11,35
+src/main/runtime/rpc/methods/mission-delegation.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-4,76,79-83,85-91,98-100,102-103
+src/main/runtime/rpc/methods/plugin-packages.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-56
+src/main/runtime/rpc/methods/mission-resources.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,146,148-153
+src/renderer/src/components/right-sidebar/source-control/review/hosted-review-push-target.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 58
+src/renderer/src/hooks/composer-state/composer-source-model.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,59
+src/renderer/src/components/settings/PluginMissionProfileConsentPreview.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-36
+src/main/plugins/plugin-npm-registry.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-93
+src/renderer/src/components/feature-wall/ConnectIntegrationsList.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 10,137-171
+  s_6ad40112d2f3b3::t_9e097a676bdf10 172-174
+src/renderer/src/components/workspace-cleanup/workspace-cleanup-facet-labels.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 106-107
+src/renderer/src/components/new-workspace/smart-workspace-name-field-model.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-2,31-34,56-65,72-77,127-129
+src/renderer/src/hooks/composer-state/composer-source-state-contract.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 43
+src/main/ipc/hosted-review.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 125
+src/renderer/src/components/settings/MissionProfilePackageSettings.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-253
+src/shared/floating-workspace-worktree.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 41
+src/main/source-control/hosted-review.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 17-18,45,66
+src/renderer/src/hooks/composer-state/derived-model.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 19
+src/shared/xingyun-workspace-attachment.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-46
+src/renderer/src/components/settings/PluginConsentProvenance.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 10
+src/main/plugins/plugin-mission-profile-registry.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-112
+src/main/source-control/hosted-review-branch-cache.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 86,109
+src/renderer/src/store/slices/hosted-review.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 254
+src/renderer/src/web/preload-api/web-worktrees-api.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 86
+src/renderer/src/components/right-sidebar/active-checks-status.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 116
+src/renderer/src/components/sidebar/WorktreeReferenceStack.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 2,17-19,56-61
+src/renderer/src/store/slices/worktrees/create/create-worktree.ts
+  s_6ad40112d2f3b3::t_6cad59f004c381 204-206
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1
+src/main/runtime/mission/mission-profiles.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-2,65-66,68-79,85-129,132-145,181,212,240,277,283-288
+src/renderer/src/components/right-sidebar/checks-panel-git-status-snapshot.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 13,90
+src/renderer/src/components/settings/use-oxygen-cli-install-status.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,4-16,18-65
+  s_6ad40112d2f3b3::t_4577a23368a03c 2-3,17
+src/renderer/src/components/sidebar/worktree-card-pr-display.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 29,45,65-66,77,96,102,110,165-167
+src/renderer/src/components/status-bar/O2AuthStatusSegment.test.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-170
+src/renderer/src/store/github/visible-hosted-review-refresh-targets.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 109,116
+src/main/ipc/worktree-linked-work-item-metadata.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 10,23
+src/main/source-control/hosted-review-creation.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 134
+src/renderer/src/components/new-workspace/use-work-item-source-search.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 2-3,46-49,53,80,89,121,161-176,180-193
+  s_6ad40112d2f3b3::t_6cad59f004c381 51-52
+  s_6ad40112d2f3b3::t_bab679cb3738f2 1,50
+src/shared/new-workspace/smart-workspace-url-source-results.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 22-23
+src/shared/workspace-linked-item.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 15-16,31,36-38,55-66,68-71
+src/main/runtime/runtime-hosted-review-commands.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 115,132,161
+src/shared/mission-runtime-capabilities.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-2,11-12
+src/renderer/src/components/right-sidebar/checks-panel/use-checks-panel-review-link-actions.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 63-70,138-142,149,159-160,168,171
+src/shared/new-workspace/smart-workspace-command-value.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 10
+src/main/ipc/worktrees/folder-workspace-model.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 55
+src/renderer/src/components/new-workspace/use-smart-workspace-name-field-actions.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 50,56,80-93,126,132
+src/main/plugins/plugin-content-pack-registry.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,18,77,79,104-105
+src/renderer/src/store/slices/worktrees/session/worktree-terminal-reference.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 234
+src/shared/worktree/create-types.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 126
+src/renderer/src/components/right-sidebar/source-control/review/primary-create-pr-intent-action.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 28,45-46
+  s_6ad40112d2f3b3::t_c2613cb67cea62 47
+src/renderer/src/components/new-workspace/use-external-workspace-source.test.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-107
+src/main/plugins/plugin-package-service.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-95
+src/renderer/src/components/right-sidebar/checks-panel/use-checks-panel-entry-refresh-and-title-actions.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 25,82,107,117,134,148,210-218,229,259,264,274
+src/renderer/src/components/right-sidebar/checks-panel/use-checks-panel-context-state.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 201,206-207,213,223,233,345
+src/renderer/src/runtime/runtime-xingyun-client.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,43-44,46
+src/renderer/src/store/slices/hosted-review-card-refresh.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 21,41
+src/renderer/src/components/sidebar/use-worktree-card-review-details.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 123,129,136,189,220
+src/shared/new-workspace/external-workspace-source.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-46
+src/renderer/src/components/xingyun/xingyun-workspace-actions.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-95
+src/renderer/src/hooks/composer-state/composer-card-props.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 57,163
+src/renderer/src/hooks/composer-state/workspace-identity-state.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,134-141
+src/renderer/src/lib/ephemeral-vm-worktree-creation.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 124
+src/renderer/src/components/right-sidebar/source-control/review/suppressed-github-pr.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 15,52
+src/renderer/src/components/right-sidebar/hosted-review-coding-actions.ts
+  s_6ad40112d2f3b3::t_2c95d1e8c1ebb8 1-11,13-24
+  s_6ad40112d2f3b3::t_cda28fc91bbdaf 12
+src/renderer/src/i18n/locales/es.json
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1091,8308,14791
+src/renderer/src/components/settings/integrations-search.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 6-23
+  s_6ad40112d2f3b3::t_35c196379dae7a 5
+src/renderer/src/components/right-sidebar/checks-panel/manual-refresh-dependencies.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 52
+src/shared/hosted-review-creation-providers.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 4,17
+src/renderer/src/components/settings/PluginMarketplaceBrowser.test.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 75-76
+src/renderer/src/components/feature-wall/ConnectIntegrationsList.test.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 48-50,62-72
+  s_6ad40112d2f3b3::t_4ca2b146e859c3 73-74
+src/shared/hosted-review.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 10,23,53,70,211
+src/shared/mission-profile-configuration.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-34
+src/renderer/src/components/coding/CodingMergeRequestDetails.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-267
+src/renderer/src/components/right-sidebar/source-control/review/use-create-pr-intent-flows.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 47,98
+src/renderer/src/components/xingyun/XingyunTaskContent.test.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 10-11
+src/main/runtime/rpc/methods/hosted-review.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 30,56
+src/renderer/src/components/sidebar/use-worktree-card-controller.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 69,148
+src/cli/specs/mission.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 23
+src/main/source-control/forge-provider.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,319
+src/renderer/src/components/sidebar/use-worktree-card-lifecycle-effects.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 21,44,86,103
+src/main/o2/cli-doctor-status.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,3-111
+  s_6ad40112d2f3b3::t_08660ea118b507 2
+src/shared/plugins/plugin-install-lockfile.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,56
+src/main/source-control/hosted-review-creation-eligibility.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 41-44
+src/renderer/src/runtime/runtime-workspace-attachment-capabilities.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,4-5,12-17,22-35
+src/shared/joyspace/joyspace-url.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-14
+src/renderer/src/components/new-workspace/use-smart-workspace-field-availability.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 68-71
+src/shared/plugins/plugin-manifest-contribution-validation.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 18,64
+src/renderer/src/runtime/runtime-profile-package-client.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-44
+src/main/runtime/selected-review-branch.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 11,36-38,88,96
+src/renderer/src/components/new-workspace/new-workspace-composer-card-props.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,83
+src/main/source-control/hosted-review-execution-host-routing.test.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 63-71
+src/renderer/src/components/right-sidebar/source-control-created-review-link.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 8,17,31-32
+src/renderer/src/components/right-sidebar/checks-panel/use-checks-panel-created-review.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 30,44,82,127
+src/shared/workspace-attachment-legacy.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 12-13
+src/main/plugins/plugin-list-projection.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 18,68-69,80,152-159,168,176,198-199,227-229
+src/renderer/src/components/right-sidebar/checks-panel/use-checks-panel-check-and-review-actions.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 44,202,309
+src/renderer/src/components/right-sidebar/source-control/review/use-create-pr-intent-probes.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 31,50,112,147
+src/shared/rpc-contract/worktree-params.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 132
+src/renderer/src/components/new-workspace/smart-workspace-name-field-copy.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 81-87,89-90,92,94-95,97,99-100,102-115
+src/renderer/src/components/right-sidebar/source-control/review/manual-review-url.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 30,42,54-60,75,89,177-178
+src/renderer/src/components/xingyun/use-xingyun-delegation.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-10,13-17,19,25,40-46,123-129,254-267,270-273,277-278
+src/shared/feature-wall-setup-steps.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 61-64
+src/renderer/src/components/right-sidebar/HostedReviewActions.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 58-60,84-94,132
+src/shared/coding/coding-review-contract.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-79
+src/renderer/src/components/new-workspace/use-external-workspace-source.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1-145
+src/renderer/src/components/right-sidebar/parent-pr-checks-refresh.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 23,135,196
+src/renderer/src/hooks/composer-state/composer-card-contract.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 75
+src/renderer/src/components/new-workspace/NewWorkspaceComposerNameSection.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 12,22,51,62,129-131
+src/main/runtime/runtime-folder-workspace.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 56
+src/renderer/src/components/new-workspace/smart-workspace-name-input-surface.tsx
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 1,210-215
+src/shared/workspace-attachments.ts
+  s_6ad40112d2f3b3::t_daa87bcf694ec2 56-60
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_6ad40112d2f3b3::t_b6b4360b80d6d4 66,73,1154-1155,1216-1217
+src/shared/workspace-attachment-linked-item.ts
+  s_6ad40112d2f3b3::t_803e1853986815 1-16
+src/shared/workspace-reference-identity.ts
+  s_6ad40112d2f3b3::t_a8735a9afef0bd 192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b5ec98b8b2b65098c03f62162e9c999e5bc5e8d5",
+  "prompts": {},
+  "sessions": {
+    "s_6ad40112d2f3b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f78-ce2e-7813-bc7c-bfadcfd38738",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

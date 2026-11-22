@@ -1,0 +1,18 @@
+src/main/ipc/source-control/gitlab.test.ts
+  h_851b282587dcc2 401-402,560,576
+src/renderer/src/components/multica/issue-native-session-reveal.test.ts
+  h_851b282587dcc2 1,61-77
+src/renderer/src/store/slices/worktrees/metadata/worktree-meta-hosted-review.test.ts
+  h_851b282587dcc2 128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5e31f3b0c79aa245c9a42aebdf4977e44f4905c9",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

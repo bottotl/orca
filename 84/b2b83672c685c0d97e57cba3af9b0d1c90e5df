@@ -1,0 +1,19 @@
+src/renderer/src/i18n/en-runtime-required.json
+  s_0a7b6d02409b66::t_189714ede9b36b 721-726,938-945,1530-1534,2399-2401,2498-2500,2606-2669,2688-2698
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "84b2b83672c685c0d97e57cba3af9b0d1c90e5df",
+  "prompts": {},
+  "sessions": {
+    "s_0a7b6d02409b66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f3bc-d347-7c81-99fa-b42a3490dc59",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+docs/dots-memory-worker-boundary.md
+  h_3e97fd1e211a54 72-73
+src/main/dots-memory/memory-consolidation-proposal.test.ts
+  h_3e97fd1e211a54 3,368
+src/main/dots-memory/memory-consolidation-proposal.ts
+  h_3e97fd1e211a54 8,73
+src/main/dots-memory/memory-daily-recall-source.ts
+  h_3e97fd1e211a54 5,29
+src/main/dots-memory/memory-database-snapshot.ts
+  h_3e97fd1e211a54 16,112-121,142
+src/main/dots-memory/memory-database-worker-dispatch.ts
+  h_3e97fd1e211a54 13,41-42
+src/main/dots-memory/memory-database-worker-entry.ts
+  h_3e97fd1e211a54 5-6,57
+src/main/dots-memory/memory-dsh-consolidation-source.ts
+  h_3e97fd1e211a54 25,103,110-111
+src/main/dots-memory/memory-entry-source-exclusion.test.ts
+  h_3e97fd1e211a54 110
+src/main/dots-memory/memory-file-admission.ts
+  h_3e97fd1e211a54 2-7,47-48,109,124,159-181
+src/main/dots-memory/memory-file-entry-source.ts
+  h_3e97fd1e211a54 66
+src/main/dots-memory/memory-file-read.ts
+  h_3e97fd1e211a54 59-70
+src/main/dots-memory/memory-file-store.ts
+  h_3e97fd1e211a54 24,133
+src/main/dots-memory/memory-journal-candidate.test-fixture.ts
+  h_3e97fd1e211a54 101
+src/main/dots-memory/memory-owner-archive.ts
+  h_3e97fd1e211a54 41
+src/main/dots-memory/memory-qualified-core-files.ts
+  h_3e97fd1e211a54 99,107-108
+src/main/dots-memory/memory-read-snapshot-protocol.ts
+  h_3e97fd1e211a54 34-50,81
+src/main/dots-memory/memory-read-snapshot-worker.ts
+  h_3e97fd1e211a54 43-53
+src/main/dots-memory/memory-state-worker-entry.ts
+  h_3e97fd1e211a54 52-53
+src/main/dots-memory/memory-state-worker-protocol.ts
+  h_3e97fd1e211a54 2,40
+src/main/dots-memory/memory-state-worker.ts
+  h_3e97fd1e211a54 101-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "230689ad003d7b2d0123c1c45e030952145b5829",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+src/main/plugins/cloud-dots-retirement.ts
+  s_5aba054692f26a::t_eda02d02f6b91a 93-103
+  s_5aba054692f26a::t_f9fe89352edfca 111-112
+  s_5aba054692f26a::t_b36dece001e518 18
+src/packages/dots-runtime/README.md
+  s_5aba054692f26a::t_9f8c45c9566f37 354-358,361-362
+src/main/runtime/legacy-cloud-dots.ts
+  s_5aba054692f26a::t_fcc3babb4b0a48 18-46
+src/main/jme/cloud-dots-channel.ts
+  s_5aba054692f26a::t_d1217262a84fe1 30-35
+src/main/runtime/legacy-cloud-dots.test.ts
+  s_5aba054692f26a::t_3ed5d790fb87c9 2-7,37-58,60,62
+  s_5aba054692f26a::t_dbad510396f9d4 59,61,63
+src/main/managed-server/docker/docker-orcad-host-transport.ts
+  s_5aba054692f26a::t_edbad517f49f6d 74-77,82-92
+src/packages/dots-runtime/src/xingyun-watch.ts
+  s_5aba054692f26a::t_4718c812847e1b 1-58
+  s_5aba054692f26a::t_d504ee6f6802b4 59-60
+src/main/runtime/runtime-assistant-automations.ts
+  s_5aba054692f26a::t_99d515aa4b35b8 10
+  s_5aba054692f26a::t_6cb356f48cec0a 181
+  s_5aba054692f26a::t_003fa3edae7da3 167-168,190
+src/packages/dots-runtime/test/xingyun-collection-loop.test.mjs
+  s_5aba054692f26a::t_75e28e34646156 3,7,20,28,39
+  s_5aba054692f26a::t_dfaa62f2c5dfd7 1-2,4-6,8-19,21-27,29-38,40-79
+src/main/jme/cloud-dots-retirement-ack.ts
+  s_5aba054692f26a::t_6619a4eacbe124 1-19
+src/packages/dots-runtime/src/profile.ts
+  s_5aba054692f26a::t_c6dde99add9ff0 132-144
+src/main/runtime/dots-watchdog-observation.ts
+  s_5aba054692f26a::t_87295d1bf5e0df 12,22-31
+src/packages/dots-runtime/src/xingyun-collection-loop.ts
+  s_5aba054692f26a::t_ab3101b7be81d5 1-65
+src/packages/dots-runtime/scripts/build.mjs
+  s_5aba054692f26a::t_b32fe8d2ba9ee4 88-89
+  s_5aba054692f26a::t_b219a71ee689d8 32-42,60
+src/main/runtime/cloud-dots-defaults.ts
+  s_5aba054692f26a::t_d18d4160d274e1 245
+  s_5aba054692f26a::t_21851c675d0793 14
+src/packages/dots-runtime/src/xingyun-collection-api.ts
+  s_5aba054692f26a::t_9f2ae79fdd8320 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c0992bd358a9e0c011a8aaec7169e46e09aa90ce",
+  "prompts": {},
+  "sessions": {
+    "s_5aba054692f26a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "08579970-b954-464d-b182-2cb7f91ec8b4",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

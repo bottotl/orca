@@ -1,0 +1,111 @@
+src/main/persistence/applying-settings/settings-update.ts
+  s_4162b8ef050ff7::t_f0b536729ecd61 2,93
+src/renderer/src/components/multica/roles/role-mcp-configuration.tsx
+  s_4162b8ef050ff7::t_a78a4410a2e5c5 85-89
+  s_4162b8ef050ff7::t_60b424a7e8187f 1,81-84,90-92
+src/renderer/src/components/settings/jd-setup-navigation.ts
+  s_4162b8ef050ff7::t_60b424a7e8187f 11-12
+src/main/runtime/structured-agent-mcp-launch.test.ts
+  s_4162b8ef050ff7::t_40c70d76adbce1 1,153-156,167-171,182-187
+  s_4162b8ef050ff7::t_b44bffd1f0043b 157-166,172-181
+src/main/runtime/zero-design-mcp-settings.test.ts
+  s_4162b8ef050ff7::t_44e2a6ef28c315 11-13,25-27
+  s_4162b8ef050ff7::t_1d009936b245af 1-10,14-24,28
+src/shared/zero-design-mcp.ts
+  s_4162b8ef050ff7::t_a78a4410a2e5c5 5-13,15-20,26-31
+  s_4162b8ef050ff7::t_f5dbf540adaa83 1-4,14,21-22,25,32-36
+  s_4162b8ef050ff7::t_e56b13ee6fcdc7 23-24
+  s_4162b8ef050ff7::t_f0b536729ecd61 37-38
+src/shared/rpc-contract/client-settings-params.ts
+  s_4162b8ef050ff7::t_2d0c2fcc71c160 2,90
+src/main/zero-design/zero-design-mcp-probe.ts
+  s_4162b8ef050ff7::t_ee7942b10f9ba0 1-21
+src/renderer/src/components/settings/jd-setup-steps.ts
+  s_4162b8ef050ff7::t_60b424a7e8187f 56
+src/main/runtime/assistant-memory-mcp-launch.ts
+  s_4162b8ef050ff7::t_ee294469a68492 23,72
+src/renderer/src/components/settings/ZeroDesignMcpCard.test.tsx
+  s_4162b8ef050ff7::t_b7183bc1edafca 1-10,14-19,26-28,35,39,44-47,53,55-56
+  s_4162b8ef050ff7::t_2602cde9866fe9 11-13,20-25,29-34,36-38,41-43,48-52
+  s_4162b8ef050ff7::t_f0b536729ecd61 54
+  s_4162b8ef050ff7::t_11146460656378 40
+src/main/runtime/structured-agent-runtime-registrations.ts
+  s_4162b8ef050ff7::t_ee294469a68492 156,160,215
+  s_4162b8ef050ff7::t_27f494060e5ef0 153-155
+  s_4162b8ef050ff7::t_8e30e8d4e4dbb6 157-159
+  s_4162b8ef050ff7::t_e79c1237ad10aa 212-214
+  s_cd942f441a4f24::t_682a1480313fd3 86-87,151-152,165-166,202-211
+src/main/runtime/runtime-client-settings-shape.ts
+  s_4162b8ef050ff7::t_2d0c2fcc71c160 9,57
+src/main/runtime/zero-design-mcp-launch.test.ts
+  s_4162b8ef050ff7::t_b7183bc1edafca 1-2,7-10,23-25,30-34
+  s_4162b8ef050ff7::t_b44bffd1f0043b 3-6,11-22,26-29,35-42
+src/main/runtime/rpc/methods/zero-design.ts
+  s_4162b8ef050ff7::t_ee7942b10f9ba0 2-8,10-12
+  s_4162b8ef050ff7::t_f0b536729ecd61 1,9
+src/main/acp/acp-structured-session-adapter.test.ts
+  s_4162b8ef050ff7::t_b44bffd1f0043b 46-66
+  s_4162b8ef050ff7::t_40c70d76adbce1 67
+src/main/runtime/runtime-client-settings.ts
+  s_4162b8ef050ff7::t_2d0c2fcc71c160 1,56
+src/main/runtime/structured-agent-mcp-launch.ts
+  s_4162b8ef050ff7::t_ee294469a68492 52
+  s_4162b8ef050ff7::t_583be9a25b148c 49-51
+  s_cd942f441a4f24::t_85c0e9ac68cffc 1,8,15-21,33-34,65-67
+src/main/runtime/runtime-store-contract.ts
+  s_4162b8ef050ff7::t_2d0c2fcc71c160 179
+src/main/runtime/zero-design-mcp-launch.ts
+  s_4162b8ef050ff7::t_ee7942b10f9ba0 1-16
+src/renderer/src/components/settings/JdSetupChecklist.tsx
+  s_4162b8ef050ff7::t_60b424a7e8187f 1,103-104,236,243-248
+src/main/zero-design/zero-design-mcp-probe.test.ts
+  s_4162b8ef050ff7::t_b7183bc1edafca 1-16,20-21,25,30-33,37-40,44-45,49,54-55,59-60
+  s_4162b8ef050ff7::t_b44bffd1f0043b 17-19,22-24,26-29,34-36,41-43,46-48,50-53,56-58
+src/renderer/src/components/settings/integrations-search.ts
+  s_4162b8ef050ff7::t_60b424a7e8187f 6-10
+  s_4162b8ef050ff7::t_f85d0fbe11863d 5
+src/shared/global-settings-base.ts
+  s_4162b8ef050ff7::t_e56b13ee6fcdc7 1,9-10
+src/main/persistence/applying-settings/chat-settings-update.ts
+  s_4162b8ef050ff7::t_3aeb17e853d493 1-4,8-9,13-18
+  s_4162b8ef050ff7::t_b44bffd1f0043b 5-7,10-12
+src/main/runtime/rpc/methods/client-ui.ts
+  s_4162b8ef050ff7::t_1473effeaf49a6 1,45
+src/renderer/src/components/settings/ZeroDesignMcpCard.tsx
+  s_4162b8ef050ff7::t_67d28e8c19d28e 1-8,10-23,26-36,40-49,53,62-70,79-81,85-86,92-93,95-113,116-118,128-129,136-138,141-142,154,165,180-185
+  s_4162b8ef050ff7::t_2602cde9866fe9 50-52,55-57
+  s_4162b8ef050ff7::t_a78a4410a2e5c5 9,24-25,37-39,54,58-61,71-78,82-84,87-91,114-115,119-127,130-135,139-140,143-153,155-164,166-179
+  s_4162b8ef050ff7::t_d11f87f243a549 94
+src/main/acp/acp-structured-handshake.ts
+  s_cd942f441a4f24::t_21ad9b017fe1e5 67-70,104
+src/main/acp/acp-structured-launch-resolution.ts
+  s_cd942f441a4f24::t_d0c724aac9214e 7,46
+src/main/runtime/workspaces/workspace-process-listing.ts
+  s_cd942f441a4f24::t_c2835e05f762e9 2,256-259
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_cd942f441a4f24::t_4d1243737d4ba1 873,1894-1895
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "77330d356830d8da079be2829b8fb474b03b1db3",
+  "prompts": {},
+  "sessions": {
+    "s_4162b8ef050ff7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18125-f007-73c0-bd7b-15b29973827b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_cd942f441a4f24": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18142-372f-7e43-8f28-58b684ef3f56",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

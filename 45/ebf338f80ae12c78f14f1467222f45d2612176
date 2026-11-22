@@ -1,0 +1,22 @@
+src/main/runtime/remote-runtime-relay-capabilities.integration.test.ts
+  h_3e97fd1e211a54 2,28,100-113
+src/renderer/src/components/oxygense/OxygenSeConnection.tsx
+  h_3e97fd1e211a54 1,73-74
+src/renderer/src/components/oxygense/OxygenSeConnectionStatus.tsx
+  h_3e97fd1e211a54 1-5,12,18,24-33,83-104,107-134
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 28605-28611
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 23697-23703
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "45ebf338f80ae12c78f14f1467222f45d2612176",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

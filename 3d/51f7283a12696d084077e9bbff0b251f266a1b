@@ -1,0 +1,34 @@
+src/shared/xteam-contract.ts
+  s_c87b0bfb5b2188::t_4964a0b4722a43 9-13
+src/renderer/src/components/xteam/XTeamSpacePicker.tsx
+  s_c87b0bfb5b2188::t_c734034b0c9306 12-118
+  s_c87b0bfb5b2188::t_9daed2b1c605aa 1-11,119-155
+src/main/runtime/rpc/methods/xteam.ts
+  s_c87b0bfb5b2188::t_4964a0b4722a43 9,18,21-35
+src/renderer/src/components/xteam/XTeamSpaceDialog.test.tsx
+  s_c87b0bfb5b2188::t_15f9cc38299c35 42,61,73-74,92-95,97,100-127
+  s_c87b0bfb5b2188::t_813bb652257b6c 23-41,51-54,58-60,67-72,77,79,81,96,98-99
+src/renderer/src/components/xteam/XTeamSpaceDialog.tsx
+  s_c87b0bfb5b2188::t_9eaec490d418b0 10,28,62,105,111,115,154-161,163
+  s_c87b0bfb5b2188::t_f19454b28e056b 14
+src/main/runtime/rpc/methods/xteam-spaces.test.ts
+  s_c87b0bfb5b2188::t_c9345273094bc2 1-41
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_c87b0bfb5b2188::t_14feefa22c7fd0 872-877,1899
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3d51f7283a12696d084077e9bbff0b251f266a1b",
+  "prompts": {},
+  "sessions": {
+    "s_c87b0bfb5b2188": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a181b6-e286-74f0-a176-c5e71b2acd8c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

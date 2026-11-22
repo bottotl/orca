@@ -1,0 +1,30 @@
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackDialog.tsx
+  h_3e97fd1e211a54 241-244
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackList.test.tsx
+  h_3e97fd1e211a54 46-80
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackList.tsx
+  h_3e97fd1e211a54 26-34,40-41,52,60-63,77,90,109-118
+src/renderer/src/components/sidebar/sidebar-feedback/SidebarFeedbackDialog.test.tsx
+  h_3e97fd1e211a54 83
+src/renderer/src/i18n/en-runtime-required.json
+  h_3e97fd1e211a54 2355-2359
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 8-10,25
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 8-10,25
+src/shared/public-feedback-contract.test.ts
+  h_3e97fd1e211a54 1-39
+src/shared/public-feedback-contract.ts
+  h_3e97fd1e211a54 3-34,42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1c243d85bc12b3d09c4219d85c870df0b0e45a21",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

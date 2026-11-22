@@ -1,0 +1,43 @@
+src/main/ipc/pty/pty-ipc-test-harness.ts
+  s_8d72c15822336d::t_2534596be817ec 11-12,14-16
+src/main/ipc/runtime-environments/runtime-environment-request-connections.test.ts
+  s_bb136521f9bac0::t_7704b8e59ddec4 163,172
+src/main/onex/onex-import-git.test.ts
+  s_bb136521f9bac0::t_0d19450f648a6c 72-74
+src/main/plugins/plugin-jd-workbench-live.test.ts
+  s_bb136521f9bac0::t_6f0f6b656613f9 27-28
+src/main/plugins/plugin-marketplace-installer.test.ts
+  s_bb136521f9bac0::t_8b16d373309093 92-93
+src/main/runtime/terminal/artifacts/file-grants.test.ts
+  s_bb136521f9bac0::t_57428169491cf8 14
+src/main/runtime/terminal/artifacts/local-artifact-read.test.ts
+  s_bb136521f9bac0::t_b2ef1ed49632cd 27-28
+src/main/xteam/xteam-client.ts
+  s_8d72c15822336d::t_f6976650f157bf 31
+src/shared/session-wait/session-wait-condition.test.ts
+  s_bb136521f9bac0::t_fcc4a36cdcdb4e 74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6d7b11126f3b7e90aef92d2967212b5fa4fe3de4",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bb136521f9bac0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce83-c0bb-7b81-a9c8-8110d8bbd0f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

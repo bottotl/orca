@@ -1,0 +1,46 @@
+src/main/runtime/multica/issue-source-context-store.ts
+  s_5cc4f9aee4bf45::t_abc991a0d6fd3b 1-4,15-37,39,46,50,55
+  s_5cc4f9aee4bf45::t_74cc4bc21579bc 38,40-45,47-49,51-54
+src/main/runtime/multica/issue-work-method-start.test.ts
+  s_5cc4f9aee4bf45::t_abc991a0d6fd3b 22
+  s_5cc4f9aee4bf45::t_87e48c630c8612 1,70,78-80
+src/main/runtime/multica/issue-source-context-attachments.test.ts
+  s_5cc4f9aee4bf45::t_59572e8cef149e 100-107,132
+  s_5cc4f9aee4bf45::t_86048795e6f27e 88-94,98-99,128-131,140-146
+src/main/runtime/multica/issue-create.ts
+  s_5cc4f9aee4bf45::t_dfc4d832b601d6 1,14-18,20,27,29
+src/main/runtime/multica/issue-draft-session-store.test.ts
+  s_5cc4f9aee4bf45::t_5590414c616a3b 72-73
+src/main/runtime/multica/issue-draft-session-store.ts
+  s_5cc4f9aee4bf45::t_8487a25f018fdf 53
+src/main/runtime/multica/issue-host-store.ts
+  s_5cc4f9aee4bf45::t_bbcf43065e1004 1,153-154,199
+src/main/runtime/multica/issue-source-context-attachments.ts
+  s_5cc4f9aee4bf45::t_c3138ddf8d51e9 2,19,22,27-32,61-66
+src/main/runtime/multica/issue-source-context-capture.test.ts
+  s_5cc4f9aee4bf45::t_1a1928b32e6859 131,151-152
+src/main/runtime/multica/issue-store.ts
+  s_5cc4f9aee4bf45::t_adeacff13049b5 1,136-137,147-148
+src/main/runtime/rpc/methods/issue-create.ts
+  s_5cc4f9aee4bf45::t_1c89f6676efd50 85,111-112
+src/main/runtime/rpc/methods/issue-dots-foundation.ts
+  s_5cc4f9aee4bf45::t_f7f616aa7046a2 46-58
+src/main/runtime/rpc/methods/issue.ts
+  s_5cc4f9aee4bf45::t_93041d01640dc6 122-128,162-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4dbcba75048a9a8f9bad34ca6960efe882959093",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

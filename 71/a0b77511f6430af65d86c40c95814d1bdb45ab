@@ -1,0 +1,46 @@
+src/renderer/src/components/multica/roles/role-collaboration-lists.tsx
+  s_2e0c2fdf6a31fd::t_1cdc7ab1be9bef 246-247,253,257
+src/renderer/src/components/multica/roles/role-collaboration-panel.test.tsx
+  s_2e0c2fdf6a31fd::t_1cdc7ab1be9bef 90-93,133-136,165-168,238-240,243-272
+src/renderer/src/components/multica/roles/role-collaboration-sample-data.ts
+  s_2e0c2fdf6a31fd::t_1cdc7ab1be9bef 1-146
+src/renderer/src/components/multica/roles/role-collaboration-panel.fixture.tsx
+  s_2e0c2fdf6a31fd::t_1cdc7ab1be9bef 1-86
+src/renderer/src/components/multica/roles/role-collaboration-status.test.ts
+  s_2e0c2fdf6a31fd::t_1cdc7ab1be9bef 3,48-56
+  s_2e0c2fdf6a31fd::t_16c162fe7c4aeb 57
+src/renderer/src/components/multica/roles/role-collaboration-panel.tsx
+  s_2e0c2fdf6a31fd::t_1cdc7ab1be9bef 6,14-21,27-28,36-37,44-45,51-58,60-61,63,65-75,77-91,100-118,123,126-129,134-147,149-150,155-175,179-181
+  s_2e0c2fdf6a31fd::t_65e77bf6106820 176-178
+src/renderer/src/components/multica/roles/role-collaboration-chrome.tsx
+  s_2e0c2fdf6a31fd::t_1cdc7ab1be9bef 3,7,76-127
+  s_2e0c2fdf6a31fd::t_d2d2eb2ca6ea0d 128
+src/renderer/src/components/multica/roles/role-collaboration-status.ts
+  s_2e0c2fdf6a31fd::t_1cdc7ab1be9bef 3,11-14,115-126,134,137-139,141-149
+src/renderer/src/components/multica/roles/role-collaboration-panel-view.tsx
+  s_2e0c2fdf6a31fd::t_dbefc6b2404277 57,81
+  s_2e0c2fdf6a31fd::t_1cdc7ab1be9bef 1-56,58-80,82-175,183-231
+  s_2e0c2fdf6a31fd::t_88539358e66b9f 176-182
+src/renderer/src/i18n/locales/en.json
+  s_2e0c2fdf6a31fd::t_1cdc7ab1be9bef 29278-29283
+src/renderer/src/i18n/locales/zh.json
+  s_2e0c2fdf6a31fd::t_1cdc7ab1be9bef 23938-23943
+src/renderer/src/components/multica/roles/role-host-manager.tsx
+  s_2e0c2fdf6a31fd::t_1cdc7ab1be9bef 97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "71a0b77511f6430af65d86c40c95814d1bdb45ab",
+  "prompts": {},
+  "sessions": {
+    "s_2e0c2fdf6a31fd": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "b55231ac-5d5a-40f4-bec9-cddec599628d",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

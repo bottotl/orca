@@ -1,0 +1,45 @@
+src/main/runtime/plugin-assistant-remote-task-open.ts
+  s_8d72c15822336d::t_c0b5d2db6c27ed 4
+src/main/runtime/rpc/methods/orchestration/federation/role-federated-worker.ts
+  s_8d72c15822336d::t_c0b5d2db6c27ed 8
+src/main/runtime/rpc/methods/registered-rpc-method.ts
+  s_8d72c15822336d::t_c0b5d2db6c27ed 3-5,8-9,40,42,44-48,51-52,93-96,106-110,113-114,117-123,125-130,132,136,139-140,144
+src/main/runtime/runtime-workspace-reference-file.ts
+  s_8d72c15822336d::t_c0b5d2db6c27ed 5
+src/main/skills/skill-install-package-input.ts
+  s_8d72c15822336d::t_c0b5d2db6c27ed 4
+src/main/runtime/orchestration/db/runs/run-session-scope.ts
+  s_8d72c15822336d::t_c0b5d2db6c27ed 4
+src/main/runtime/orchestration/structured-mailbox-pointer-ownership.ts
+  s_8d72c15822336d::t_c0b5d2db6c27ed 1
+src/main/runtime/rpc/methods/orchestration/worker/floating-worker-directory.test.ts
+  s_8d72c15822336d::t_c0b5d2db6c27ed 6
+src/main/runtime/orchestration/structured-session-mailbox-addresses.ts
+  s_8d72c15822336d::t_c0b5d2db6c27ed 2
+src/main/runtime/rpc/methods/agent-launch/agent-launch-cwd-resources.test.ts
+  s_8d72c15822336d::t_c0b5d2db6c27ed 2
+src/main/runtime/rpc/methods/orchestration/federation/remote-attachment-exit-release.ts
+  s_8d72c15822336d::t_c0b5d2db6c27ed 3
+src/main/native-chat/agent-session-wire/structured-agent-session-context-input.ts
+  s_8d72c15822336d::t_c0b5d2db6c27ed 11
+src/main/runtime/plugin-assistant-remote-reports.ts
+  s_8d72c15822336d::t_c0b5d2db6c27ed 17
+src/main/runtime/rpc/methods/orchestration/messaging/check-run-history.ts
+  s_8d72c15822336d::t_c0b5d2db6c27ed 1-2,4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "08efb2e33d975b4abbf1540585ddc6e1e658cbf5",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

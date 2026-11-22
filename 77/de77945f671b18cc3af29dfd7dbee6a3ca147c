@@ -1,0 +1,45 @@
+src/renderer/src/components/multica/issue-run-usage-panel.test.tsx
+  s_38d887bcd9134a::t_ac8b7b67644190 1-103
+src/renderer/src/components/multica/use-issue-run-usage.ts
+  s_38d887bcd9134a::t_afbdd7e51486b1 1-110
+src/renderer/src/components/multica/issue-run-usage-panel.tsx
+  s_38d887bcd9134a::t_ac8b7b67644190 1-104
+tests/e2e/helpers/issue-run-usage-fixture.ts
+  s_38d887bcd9134a::t_bb470257930f98 6
+  s_38d887bcd9134a::t_613e9e100eb610 1-5,7-205
+src/renderer/src/components/multica/use-issue-run-usage.test.tsx
+  s_38d887bcd9134a::t_ac8b7b67644190 13-283
+  s_38d887bcd9134a::t_0a7c26b2cd63bd 1-12,284-289
+tests/e2e/helpers/issue-run-exploration-fixture.ts
+  s_38d887bcd9134a::t_c2d51b1bec0322 30,44
+src/renderer/src/components/multica/issue-comment-work-details.tsx
+  s_38d887bcd9134a::t_282884489d4f2b 31,73
+tests/e2e/helpers/issue-run-usage-journal.ts
+  s_9071538115cbf4::t_0dea2ee8209503 1-259
+tests/e2e/issue-run-usage.spec.ts
+  s_9071538115cbf4::t_cb6f7f2ca8371e 1-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "77de77945f671b18cc3af29dfd7dbee6a3ca147c",
+  "prompts": {},
+  "sessions": {
+    "s_38d887bcd9134a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1778a-a10f-7e21-a364-dc69951eb75e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_9071538115cbf4": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "178b51fe-c490-44ae-a229-b0c87db1298b",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

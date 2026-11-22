@@ -1,0 +1,44 @@
+src/main/acp/joycode-app-server-adapter.ts
+  s_96c50e0a12d35e::t_3219c573411183 68
+src/main/acp/session/acp-structured-session-adapter.test.ts
+  s_96c50e0a12d35e::t_d70a35224beafb 37-59,61
+  s_96c50e0a12d35e::t_61e9d1c6b7885a 60,62-67
+src/main/runtime/agent-session/protection/structured-runtime-protection.ts
+  s_96c50e0a12d35e::t_f9e81ec7f7f434 1-3,8-10,15-17
+  s_96c50e0a12d35e::t_1a6449dadbcfc2 4-7,11-14
+src/main/runtime/agent-session/protection/joycode-acp-runtime-protection.ts
+  s_96c50e0a12d35e::t_42ddf32f7a898e 1-8,16-25
+  s_96c50e0a12d35e::t_1a6449dadbcfc2 9-15
+src/main/acp/session/acp-structured-session-adapter-deps.ts
+  s_96c50e0a12d35e::t_f9e81ec7f7f434 18,25
+src/main/runtime/agent-session/protection/joycode-runtime-protection.ts
+  s_96c50e0a12d35e::t_3219c573411183 17,33-34,72-75,77-78,96-97,107-108,112
+  s_96c50e0a12d35e::t_1a6449dadbcfc2 30-32,109-111
+src/main/acp/launch/acp-structured-launch-preparation.ts
+  s_96c50e0a12d35e::t_f9e81ec7f7f434 15,22-23,28-29
+  s_96c50e0a12d35e::t_1a6449dadbcfc2 16-19
+src/main/acp/session/acp-structured-session-adapter.ts
+  s_96c50e0a12d35e::t_f9e81ec7f7f434 82,243,245,247
+  s_96c50e0a12d35e::t_1a6449dadbcfc2 119-122,246
+  s_96c50e0a12d35e::t_4393810a822630 248-249,265
+src/main/runtime/agent-session/installation/structured-agent-runtime-registrations.ts
+  s_96c50e0a12d35e::t_42ddf32f7a898e 2,193,249,251-252
+  s_96c50e0a12d35e::t_1a6449dadbcfc2 181-182,250
+  s_96c50e0a12d35e::t_3d921f2cbfd5ee 253-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6e254392d1f7c7ad853a37d44c21f5bdead4a6eb",
+  "prompts": {},
+  "sessions": {
+    "s_96c50e0a12d35e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf8a-a1ce-7732-8e72-7136eabf1be9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

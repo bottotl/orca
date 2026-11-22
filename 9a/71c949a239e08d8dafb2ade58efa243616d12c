@@ -1,0 +1,20 @@
+src/main/git/repo-detection.test.ts
+  s_1feb922a22fbbd::t_715fcba9fe30e1 13,21-23
+  s_1feb922a22fbbd::t_3d1b13e7f2fdfe 24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9a71c949a239e08d8dafb2ade58efa243616d12c",
+  "prompts": {},
+  "sessions": {
+    "s_1feb922a22fbbd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a765-08e0-7941-a5b6-30a20eb9362a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

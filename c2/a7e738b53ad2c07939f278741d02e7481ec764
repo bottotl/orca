@@ -1,0 +1,29 @@
+src/renderer/src/web/CloudIssuesShell.test.tsx
+  s_dbc8043f028fc7::t_8be3808158e3e9 1-111
+src/renderer/src/web/CloudIssuesShell.tsx
+  s_dbc8043f028fc7::t_b292c9437d67e9 1-125
+src/renderer/src/web/CloudWorkbench.tsx
+  s_dbc8043f028fc7::t_6655b9265109e4 15-19,24,127-128,130,140,143,178-202
+src/renderer/src/web/cloud-workbench-main.tsx
+  s_dbc8043f028fc7::t_a2a07985a2eddc 5,20-23,26
+src/renderer/src/web/cloud-workbench-route.test.ts
+  s_dbc8043f028fc7::t_1aa2cb3e8a8e74 4,10,34-36,39,49,55,59-62,65
+src/renderer/src/web/cloud-workbench-route.ts
+  s_dbc8043f028fc7::t_9ffbe23a856ca7 5,15-18,20,26-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c2a7e738b53ad2c07939f278741d02e7481ec764",
+  "prompts": {},
+  "sessions": {
+    "s_dbc8043f028fc7": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "4ad52fbb-537a-47d3-ba1b-5a13215fed23",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

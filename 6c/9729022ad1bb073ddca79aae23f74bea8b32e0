@@ -1,0 +1,46 @@
+docs/dots-memory-worker-boundary.md
+  h_3e97fd1e211a54 354-356
+src/main/dots-memory/memory-entry-lineage-database.ts
+  h_3e97fd1e211a54 15,48-49,51-61,63-79,81-84,86-89
+src/main/dots-memory/memory-entry-origin-database.ts
+  h_3e97fd1e211a54 5,45-59,61-63,65-72
+src/main/dots-memory/memory-entry-origins.test.ts
+  h_3e97fd1e211a54 5-6
+src/main/dots-memory/memory-entry-source-lineage.test.ts
+  h_3e97fd1e211a54 13-14
+src/main/dots-memory/memory-file-mutation.ts
+  h_3e97fd1e211a54 139
+src/main/dots-memory/memory-file-source-publication.ts
+  h_3e97fd1e211a54 21,55
+src/main/dots-memory/memory-file-store.ts
+  h_3e97fd1e211a54 8
+src/main/dots-memory/memory-forget-backend.test.ts
+  h_3e97fd1e211a54 6-7
+src/main/dots-memory/memory-forget-driver.test.ts
+  h_3e97fd1e211a54 13-14
+src/main/dots-memory/memory-forget-worker-command.ts
+  h_3e97fd1e211a54 77-81
+src/main/dots-memory/memory-forget-worker-entry.ts
+  h_3e97fd1e211a54 1-2,20,28,33-37,105-125,150,153,243,247,253-257,262-265,281
+src/main/dots-memory/memory-lineage-worker-commands.ts
+  h_3e97fd1e211a54 10
+src/main/dots-memory/memory-source-reservation-worker.ts
+  h_3e97fd1e211a54 12,16
+src/main/dots-memory/memory-tombstone-batches.ts
+  h_3e97fd1e211a54 1-25
+src/main/dots-memory/memory-tool-source-state.ts
+  h_3e97fd1e211a54 53,55
+src/main/dots-memory/openclaw/memory-fts-triggers.ts
+  h_3e97fd1e211a54 63-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6c9729022ad1bb073ddca79aae23f74bea8b32e0",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

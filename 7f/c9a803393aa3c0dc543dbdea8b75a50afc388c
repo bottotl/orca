@@ -1,0 +1,33 @@
+src/renderer/src/i18n/locales/zh.json
+  s_42dee7ea0d672a::t_ea164b94cfc3d1 23922-23925
+src/renderer/src/components/multica/cloud-issue-jme-panel.tsx
+  s_42dee7ea0d672a::t_819789d9dcddaa 202-203,210-217,224-226
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_42dee7ea0d672a::t_ea164b94cfc3d1 22827-22830
+src/renderer/src/i18n/locales/en.json
+  s_b7ecde3d172382::t_650e8d34e66bdd 28833-28836
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7fc9a803393aa3c0dc543dbdea8b75a50afc388c",
+  "prompts": {},
+  "sessions": {
+    "s_42dee7ea0d672a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b3b2-233a-7d02-8df6-00460538f490",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_b7ecde3d172382": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b3e7-dccb-7b20-a4d9-092a36274579",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+mobile/src/dots/MobileAssistantArchive.web.test.tsx
+  s_76ed623280475f::t_02a0e27f44a224 12-20,24-30,32-34,37-55,65-71
+  s_942a0cc53039a7::t_773f92a9d97a95 1-11,21-23,31,35-36,56-64,72
+tests/e2e/assistant-owner-archive.unit.test.ts
+  s_942a0cc53039a7::t_c40dea30c20bca 163,170-175,185,191-193,209,213-215
+  s_14ce6e44274e30::t_099cfcc9cc12c9 164,205-208,217
+  s_942a0cc53039a7::t_bfa66b0ddc5a80 166-169
+  s_942a0cc53039a7::t_6d46f6c402576e 159-160,216
+  s_942a0cc53039a7::t_b89f7ef6d48877 198-204
+  s_76ed623280475f::t_6f36a04a1d4b08 176-184,186-190,194-196,210-212
+  s_76ed623280475f::t_02a0e27f44a224 51-53
+  s_14ce6e44274e30::t_0ae5f01ef093cf 54-57,158,161-162,165,197
+src/main/runtime/runtime-rpc/runtime-rpc-mobile-method-routing.ts
+  s_33b07f620bbb4d::t_c30e706c077458 96-97
+mobile/src/dots/MobileAssistantOverview.tsx
+  s_942a0cc53039a7::t_99d234d40f2041 14,146
+mobile/src/dots/MobileAssistantArchive.tsx
+  s_942a0cc53039a7::t_bfa66b0ddc5a80 233-234
+  s_942a0cc53039a7::t_5fd770b30724ca 10,18
+  s_942a0cc53039a7::t_123d13bfa40457 4-7,13-17,23-40,61,67-70,72-161,163-167,170-203,209-232
+  s_942a0cc53039a7::t_16419bd7bf7bd6 45-47,57-59,62-64,162,168-169
+  s_942a0cc53039a7::t_6d46f6c402576e 9,71
+  s_942a0cc53039a7::t_43e310b59f82a5 208
+  s_942a0cc53039a7::t_f9df55c4f98e6a 48-53
+  s_942a0cc53039a7::t_cce3760c02690f 1-3,8,11-12,19-22,41-44,54-56,60,65-66,204-207,235
+mobile/src/dots/mobile-assistant-archive-operations.ts
+  s_942a0cc53039a7::t_123d13bfa40457 11-36,40-41
+  s_942a0cc53039a7::t_16419bd7bf7bd6 37-39,43-52
+  s_942a0cc53039a7::t_3089188dae8cac 1-10,42,53-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "15614840066930f17ede13ef821f8ac8a1b1d57d",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_33b07f620bbb4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a5-6729-7872-b721-e71c21073ccc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_76ed623280475f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b34d-56b0-7151-8799-be2e2a711842",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_942a0cc53039a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a6-b0da-7313-9839-12a2f868cbd6",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

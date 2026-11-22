@@ -1,0 +1,58 @@
+.gitmodules
+  h_3e97fd1e211a54 4-6
+src/main/plugins/catalog/plugin-certified-jd-marketplace.test.ts
+  h_3e97fd1e211a54 1-55
+src/main/plugins/catalog/plugin-marketplace-projection.ts
+  h_3e97fd1e211a54 1,142-147,194-196
+src/main/plugins/catalog/plugin-marketplace-provenance.ts
+  h_3e97fd1e211a54 1,15-20
+src/main/plugins/catalog/plugin-marketplace-service.ts
+  h_3e97fd1e211a54 1,135-140
+src/main/plugins/plugin-marketplace-defaults.ts
+  h_3e97fd1e211a54 4-7,68-69
+src/renderer/src/components/plugins/catalog/PluginCardAction.tsx
+  h_3e97fd1e211a54 1,25,27-30
+src/renderer/src/components/plugins/catalog/PluginCatalogGroups.tsx
+  h_3e97fd1e211a54 1,218-225
+src/renderer/src/components/plugins/catalog/plugin-catalog-source-priority.test.ts
+  h_3e97fd1e211a54 1-40
+src/renderer/src/components/plugins/catalog/plugin-catalog-source-priority.ts
+  h_3e97fd1e211a54 1-11
+src/renderer/src/components/plugins/list/PluginManager.tsx
+  h_3e97fd1e211a54 384-390
+src/renderer/src/components/plugins/state/use-plugin-install-action.ts
+  h_3e97fd1e211a54 1,158-162,164,172
+src/renderer/src/components/settings/AgentToolSetup.tsx
+  h_3e97fd1e211a54 3,60-61,68,128-146
+src/renderer/src/components/settings/JdIosWorkbenchExtensionCard.tsx
+  h_3e97fd1e211a54 21
+src/renderer/src/components/settings/JdSelectedDomainInstall.tsx
+  h_3e97fd1e211a54 1-42
+src/renderer/src/components/settings/JdToolsAgentInstall.test.tsx
+  h_3e97fd1e211a54 260-270
+src/renderer/src/components/settings/JdToolsAgentInstall.tsx
+  h_3e97fd1e211a54 1-5,35-41,50,77-94,142-171
+src/renderer/src/components/settings/install-jd-ios-workbench.test.ts
+  h_3e97fd1e211a54 1-59
+src/renderer/src/components/settings/install-jd-ios-workbench.ts
+  h_3e97fd1e211a54 1-82
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 2-7,30382
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 2-7,23210
+src/shared/plugins/catalog/plugin-certified-jd-source.ts
+  h_3e97fd1e211a54 1-6
+vendor/jft0m-plugin-jd
+  h_3e97fd1e211a54 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "758dec6ce3c4f9c99d51896e7f64ba3fb7660fdb",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+src/main/plugins/plugin-startup-budget.test.ts
+  s_5cc4f9aee4bf45::t_80614c5488273a 84,97-99
+  s_5cc4f9aee4bf45::t_af4f7b00bdaedb 12-13
+src/main/plugins/catalog/plugin-marketplace-installer.test.ts
+  s_5cc4f9aee4bf45::t_36e161aab85e06 312-324
+src/main/plugins/plugin-cli-install-candidates.ts
+  s_5cc4f9aee4bf45::t_5ca505c9da2eb5 33
+src/main/plugins/plugin-cli-install.ts
+  s_5cc4f9aee4bf45::t_092a94846f5997 130-131,139-142
+src/main/plugins/plugin-cli-update.ts
+  s_5cc4f9aee4bf45::t_e87f7142f136eb 48-52,54
+src/main/plugins/plugin-jd-workbench-live.test.ts
+  s_5cc4f9aee4bf45::t_35be9973c8ad4b 27-28
+src/main/plugins/plugin-marketplace-installer.test.ts
+  s_5cc4f9aee4bf45::t_caa7c1534be849 92-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "176cf3b3a541ad7f86a957f65da15ec118540c4d",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

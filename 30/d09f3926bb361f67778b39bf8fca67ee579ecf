@@ -1,0 +1,30 @@
+src/shared/joycode-runtime-client.test.ts
+  s_96c50e0a12d35e::t_5e36aec4d20567 5,8,10,16-40
+  s_96c50e0a12d35e::t_1784ce47db8902 41-42
+src/shared/joycode-runtime-gateway.ts
+  s_96c50e0a12d35e::t_9c2d39d3d5ea2c 12,26,30-31,38,74-78
+  s_96c50e0a12d35e::t_ede94d46187deb 79
+src/main/runtime/agent-session/launch/structured-agent-launch-support.ts
+  s_96c50e0a12d35e::t_ed21eda7855bdf 89,93-104
+src/packages/dots-runtime/src/main.ts
+  s_96c50e0a12d35e::t_aa7da90adbc203 168-174
+src/main/runtime/agent-session/protection/joycode-runtime-protection.ts
+  s_96c50e0a12d35e::t_9c2d39d3d5ea2c 74-76
+  s_96c50e0a12d35e::t_a107833e8281e7 90-98,103-105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "30d09f3926bb361f67778b39bf8fca67ee579ecf",
+  "prompts": {},
+  "sessions": {
+    "s_96c50e0a12d35e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf8a-a1ce-7732-8e72-7136eabf1be9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

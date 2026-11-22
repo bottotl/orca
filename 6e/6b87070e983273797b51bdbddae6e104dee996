@@ -1,0 +1,25 @@
+src/shared/managed-tool-install.ts
+  s_96c50e0a12d35e::t_11df36e75ae356 4-12,23-24
+src/cli/specs/diagnostics.ts
+  s_96c50e0a12d35e::t_11df36e75ae356 9
+src/main/node-runtime/managed-tool-install.ts
+  s_96c50e0a12d35e::t_c6e82a0cd117c4 28
+src/shared/managed-tool-resolution.test.ts
+  s_96c50e0a12d35e::t_d57296cbef2689 59-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6e6b87070e983273797b51bdbddae6e104dee996",
+  "prompts": {},
+  "sessions": {
+    "s_96c50e0a12d35e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf8a-a1ce-7732-8e72-7136eabf1be9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

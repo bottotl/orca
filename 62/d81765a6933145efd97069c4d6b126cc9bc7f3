@@ -1,0 +1,65 @@
+src/shared/group-chat/squad-task.ts
+  s_40f05588b93437::t_c735c36d0cb953 81-84
+  s_40f05588b93437::t_6a07873eaa2c55 1-24,37-80,85-134
+  s_40f05588b93437::t_648017d53118be 25-36
+src/main/runtime/group-chat/group-conversation-squad-drain.ts
+  s_40f05588b93437::t_baf2887e2c248b 7
+  s_40f05588b93437::t_d38913fbe672c6 1-6,8-139,156,177-240,242-245,247-262,264
+  s_40f05588b93437::t_986eb45180f031 140-155,157-176,241,246
+  s_795715e3b89386::t_e7e5e64f11485b 263
+src/main/runtime/multica/issue-cloud-request.ts
+  s_40f05588b93437::t_d02617c3d41322 90-92
+src/renderer/src/components/group-chat/GroupConversationSquadTasks.tsx
+  s_40f05588b93437::t_37fa3785e4c3bb 1-12,14-32,34-80,83-120,124,126-129,131-133,135-141,145,147-154,156-158,160-166,168-170,172-214
+  s_40f05588b93437::t_0dc978519a5226 13,33,81-82,121-123,125,130,134,142-144,146,155,159,167,171
+  s_795715e3b89386::t_c53838b100fee0 215-217
+src/renderer/src/components/group-chat/use-group-execution.ts
+  s_40f05588b93437::t_b280e2fbdc0b3f 133-136,139-146
+  s_40f05588b93437::t_6c6d8997ff8952 260
+src/renderer/src/components/group-chat/group-conversation-tasks-panel.tsx
+  s_40f05588b93437::t_ce2708198732d4 1-18
+src/shared/group-chat/group-conversation-request.ts
+  s_40f05588b93437::t_2234a727adaba4 262-269
+  s_40f05588b93437::t_ae2ae5f34c8895 20
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_40f05588b93437::t_0ab74ed3e17956 23
+  s_40f05588b93437::t_5b001b464082fa 286
+src/shared/rpc-contract/group-chat-params.ts
+  s_40f05588b93437::t_705c59742a2f98 3-5
+src/renderer/src/runtime/group-conversation-client.ts
+  s_40f05588b93437::t_49a1d187fc0b74 169-173
+  s_40f05588b93437::t_edacafffcb525a 32-36
+  s_40f05588b93437::t_0711296c5b5093 148-168,174-187
+src/main/runtime/rpc/session-host-identity-method.ts
+  s_40f05588b93437::t_90108943a6a20e 11
+src/main/runtime/rpc/methods/group-chat.ts
+  s_40f05588b93437::t_82cc005f5c41fe 64-69
+  s_40f05588b93437::t_d997ffedce0402 8,19
+src/shared/group-chat/group-conversation.ts
+  s_40f05588b93437::t_bae8331505b88e 135
+  s_40f05588b93437::t_3591b57f9667d2 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "62d81765a6933145efd97069c4d6b126cc9bc7f3",
+  "prompts": {},
+  "sessions": {
+    "s_40f05588b93437": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6fc919dd-2be0-4865-a3b2-07d06ac5eaee",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_795715e3b89386": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "b35bcd9e-4a5b-4138-aec9-ea5bbda736ff",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

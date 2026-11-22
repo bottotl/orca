@@ -1,0 +1,29 @@
+src/renderer/src/components/native-chat/composer/controls/NativeChatComposerWorkspace.tsx
+  s_fd69ae9dd83994::t_e0a770729e5932 33-34
+src/renderer/src/web/paired-root.tsx
+  s_fd69ae9dd83994::t_e0a770729e5932 79
+src/renderer/src/components/group-chat/squad-shared-container-store.ts
+  s_fd69ae9dd83994::t_e0a770729e5932 9,46
+src/renderer/src/components/automations/AutomationListLocalRowMenus.tsx
+  s_fd69ae9dd83994::t_e0a770729e5932 37
+src/renderer/src/web/cloud-workbench-dots-command.ts
+  s_fd69ae9dd83994::t_e0a770729e5932 13
+src/shared/group-chat/squad-shared-containers.ts
+  s_fd69ae9dd83994::t_e0a770729e5932 81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "18ed62486bf287f3d1cb61e95b58a16a7446fd51",
+  "prompts": {},
+  "sessions": {
+    "s_fd69ae9dd83994": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cabf-feb9-7c21-b195-10795aff26ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

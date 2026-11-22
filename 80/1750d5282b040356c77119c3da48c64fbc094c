@@ -1,0 +1,21 @@
+src/renderer/src/components/multica/roles/role-host-list-actions.ts
+  s_94fb171718dac2::t_ea7bb2a992546f 15-16
+src/renderer/src/components/multica/roles/role-host-role-list-view.tsx
+  s_94fb171718dac2::t_22bd03e389ef09 5,130-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "801750d5282b040356c77119c3da48c64fbc094c",
+  "prompts": {},
+  "sessions": {
+    "s_94fb171718dac2": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "dfa39f55-0a72-4bf7-a71d-8448b6d3caba",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

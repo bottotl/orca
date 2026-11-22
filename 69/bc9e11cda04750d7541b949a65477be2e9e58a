@@ -1,0 +1,22 @@
+src/renderer/src/components/settings/advanced/new-worktree-card-style-search-entry.ts
+  s_ca86c4e1a4e85d::t_84331596a17cce 8-9,12
+src/renderer/src/components/settings/advanced/ExperimentalPane.tsx
+  s_ca86c4e1a4e85d::t_d85feeeb03918d 210,214-215,225,231-232,245-246
+  s_ca86c4e1a4e85d::t_484dcbfe2740c4 211,226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "69bc9e11cda04750d7541b949a65477be2e9e58a",
+  "prompts": {},
+  "sessions": {
+    "s_ca86c4e1a4e85d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6da63aaf-eaa5-40cd-9754-55cdb35a8a91",
+        "model": "opendesign/deepseek-v4.1-flash"
+      },
+      "human_author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

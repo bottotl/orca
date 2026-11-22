@@ -1,0 +1,27 @@
+src/main/runtime/multica/issue-run-native-inputs.ts
+  s_bc7ce21b83a41b::t_cf67f13422c286 142
+src/main/runtime/multica/issue-completed-input-anchor.ts
+  s_bc7ce21b83a41b::t_cf67f13422c286 44
+src/main/runtime/multica/issue-reply-writer-binding.ts
+  s_bc7ce21b83a41b::t_cf67f13422c286 56
+src/main/runtime/multica/issue-run-reply-binding.ts
+  s_bc7ce21b83a41b::t_cf67f13422c286 114,118,125-126
+src/main/runtime/multica/issue-run-history-inputs.ts
+  s_bc7ce21b83a41b::t_cf67f13422c286 32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d134d90378d09923388bc48ef88c4569ac56cc54",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

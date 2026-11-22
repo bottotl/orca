@@ -1,0 +1,45 @@
+src/renderer/src/components/delegation/DelegationConversationFrame.tsx
+  s_5cc4f9aee4bf45::t_f6e82b7ebb7635 1,49,62,76,83-85,93,100,104,125,178,195,214,217,227
+src/renderer/src/components/missions/MissionActions.tsx
+  s_5cc4f9aee4bf45::t_84a5eb9cdc5446 1,3,5,30-33,41-43,52,54,60,70,105,111-115
+src/renderer/src/components/missions/MissionDelegationCard.tsx
+  s_5cc4f9aee4bf45::t_9b5182ad5ab752 1,7,43-46,59-62,64,76,87,165,214,228,247,291,297
+src/renderer/src/components/missions/MissionDraftEditor.tsx
+  s_5cc4f9aee4bf45::t_cee86cef937972 1,3,30,34-36,43,48,50,90,98,110,125
+src/renderer/src/components/missions/MissionExecutionTargetPanel.tsx
+  s_5cc4f9aee4bf45::t_21e2ef042fdf60 1,5,54-56,85-87,100,103,106,140,159
+src/renderer/src/components/missions/MissionOpenSpecCard.tsx
+  s_5cc4f9aee4bf45::t_c82d7d1dbc7a45 1,6,37,93-95,102,108,111,117,149,174
+src/renderer/src/components/missions/MissionSedimentationPanel.tsx
+  s_5cc4f9aee4bf45::t_9781ba74f672d9 1,5,74,83-85,91,96,99,125-127,146
+src/renderer/src/components/multica/roles/draft-session-setup.tsx
+  s_5cc4f9aee4bf45::t_239230d2a59922 1,7,56,65-66,76,82,84,106,127,145,155
+src/renderer/src/components/multica/roles/role-builder-workspace.tsx
+  s_5cc4f9aee4bf45::t_ee2c0b2510dea2 1,5,64-66,112-114,120,122,198
+src/renderer/src/components/multica/roles/role-environment-panel.tsx
+  s_5cc4f9aee4bf45::t_efeca2797f4480 1,62,67,69,109-110,125,132,135,144,193,209,223,232
+src/renderer/src/components/multica/roles/role-jme-bind.tsx
+  s_5cc4f9aee4bf45::t_32e82b5787b23d 1,5,41,43-44,46,65,69,73,100,107,123,128
+src/renderer/src/components/multica/roles/role-lark-bind.tsx
+  s_5cc4f9aee4bf45::t_2208893f539942 1,4,41,43-44,46,65,69,73,94,101,117,122
+src/renderer/src/components/multica/roles/role-lark-dots-bind.tsx
+  s_5cc4f9aee4bf45::t_9941a12bce5559 1,4,33,35-37,45,49,53,77,92,95
+src/renderer/src/hooks/use-operation-state.ts
+  s_5cc4f9aee4bf45::t_c8b58ed5c557ef 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "afcb623500054fe546331f230a0a9c9b57335370",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

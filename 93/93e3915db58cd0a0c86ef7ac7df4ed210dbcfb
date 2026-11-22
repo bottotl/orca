@@ -1,0 +1,43 @@
+src/main/persistence/profile-state/dev-preferences-import.test.ts
+  s_b287b36cdcfda0::t_a5f73571fe481e 89,102,108-110,129-131,136,139-145,149,152,156-158,162,168,173-175,178-188,190,194,197,201,204,207,210,215,218,221,229,235,241-243
+src/main/agent-hooks/server/server-lifecycle.ts
+  s_8d72c15822336d::t_bb3a2dc57981b6 47-51
+  s_b287b36cdcfda0::t_d4fcfaa792881a 46
+src/shared/secure-storage/secure-file.ts
+  s_8d72c15822336d::t_0723e1b12f8644 127
+src/main/agent-hooks/server/testing/http/server-startup-lifecycle.test.ts
+  s_8d72c15822336d::t_3ed01aab0f6d5b 56-62,69,73,88,90,103,105,133,135
+src/cli/handlers/profile-state.ts
+  s_8d72c15822336d::t_913698d5c725a7 130
+src/main/cli/linux-terminal-orca-cli-shim.ts
+  s_b287b36cdcfda0::t_d3b04d0e8252a3 78-82,97,113-116,123
+src/main/agent-hooks/server/server-runtime-env.ts
+  s_8d72c15822336d::t_bb3a2dc57981b6 1,57-61,63,67-74
+src/main/persistence/profile-state/dev-preferences-import.ts
+  s_8d72c15822336d::t_cf5bf45bc1dbcd 188-189,207,211
+  s_b287b36cdcfda0::t_a5f73571fe481e 1,40,44-46,50-51,56-57,70-71,163,166,175,187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9393e3915db58cd0a0c86ef7ac7df4ed210dbcfb",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b287b36cdcfda0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf24-76c2-7533-bc3e-6759cc0a7d38",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

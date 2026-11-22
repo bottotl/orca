@@ -1,0 +1,19 @@
+src/cli/index.ts
+  s_96d8e642f60cc3::t_a2402312ec60ce 102-106,250-265
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "278f64a8ed7e7f25077d4eedc2f1c87ddf8643df",
+  "prompts": {},
+  "sessions": {
+    "s_96d8e642f60cc3": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8bb2fba6-4eb8-477d-8cf6-ca590380685c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

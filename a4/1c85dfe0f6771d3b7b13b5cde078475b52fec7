@@ -1,0 +1,24 @@
+config/scripts/issue-knowledge-mobile-relay.test-fixture.mjs
+  h_851b282587dcc2 20
+config/scripts/issue-knowledge-node-relay-acceptance.test.mjs
+  h_851b282587dcc2 44
+config/scripts/issue-knowledge-send-relay-acceptance.test.mjs
+  h_851b282587dcc2 54
+config/scripts/issue-remote-knowledge-binding-acceptance.test.mjs
+  h_851b282587dcc2 51
+config/scripts/mobile-metro-issue-capabilities.mjs
+  h_851b282587dcc2 22-24
+config/scripts/orcad-fs-safe-compat.test.mjs
+  h_851b282587dcc2 6,13-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a41c85dfe0f6771d3b7b13b5cde078475b52fec7",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

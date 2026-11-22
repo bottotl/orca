@@ -1,0 +1,19 @@
+src/main/runtime/rpc/dispatcher-unary-call.ts
+  s_1506f69eb88553::t_0449e248afe090 67-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fe3d686db1683fccf4f6eb8e47d374e522e8c79f",
+  "prompts": {},
+  "sessions": {
+    "s_1506f69eb88553": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cacb-c10c-7f30-9109-7d5a2ff75d98",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

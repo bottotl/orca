@@ -1,0 +1,55 @@
+src/main/runtime/multica/issue-property-activities.ts
+  s_77b313a463dcc4::t_cc4b6ff493004f 1-37
+src/main/runtime/multica/issue-run-terminal-adjacent.test.ts
+  s_474eaac1345e89::t_5968344c68de3c 1-232
+src/main/runtime/multica/issue-store.test.ts
+  s_77b313a463dcc4::t_f7a42f8449ca5b 55-96
+src/renderer/src/components/multica/issue-activity-block.test.tsx
+  s_77b313a463dcc4::t_760078b6aec950 7-36
+src/main/runtime/multica/issue-run-result-recovery.ts
+  s_a1e85bee155c19::t_1811f04ddc6a49 9,11-13,26,37,42-62,109,170,178
+src/main/runtime/multica/issue-run-terminal-proof.ts
+  s_474eaac1345e89::t_172c638adb9933 1-39
+src/main/runtime/multica/issue-run-terminal-recovery.test.ts
+  s_474eaac1345e89::t_374af1d5727098 1-213
+src/main/runtime/multica/issue-run-terminal-store.ts
+  s_474eaac1345e89::t_19324cbcaee6c1 1-90
+src/main/runtime/multica/issue-store.ts
+  s_474eaac1345e89::t_f59e13d197f9e9 18,217-220,225
+src/main/runtime/rpc/methods/issue-update.test.ts
+  s_474eaac1345e89::t_4491d76098c1bb 75-77
+src/shared/multica/issue-activity-label.ts
+  s_474eaac1345e89::t_6aca055332c9df 21-23,37-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "244b85b48261982a64c22c33df16ca967eb192ea",
+  "prompts": {},
+  "sessions": {
+    "s_474eaac1345e89": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "04f15f53-888e-4410-bb97-4f0f551e329a",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_77b313a463dcc4": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "66f38439-0ecc-4b2e-b47b-bfd843a95724",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a1e85bee155c19": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a177b9-070c-7083-af3c-f0f9c9882b19",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

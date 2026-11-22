@@ -1,0 +1,25 @@
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_d0d0b9975fccd9::t_1bbd7f680a2e32 205-209,212,228
+src/renderer/src/components/group-chat/GroupExecutionErrorNotice.tsx
+  s_d0d0b9975fccd9::t_da515809e6aad5 6-16,21,30,39,42
+src/renderer/src/components/group-chat/direct-role-contact.ts
+  s_d0d0b9975fccd9::t_670d1eb45c6e3c 56-57
+src/renderer/src/components/group-chat/seed-direct-contacts-from-conversations.ts
+  s_d0d0b9975fccd9::t_2849c75a1b0795 18,23,25-28,40-42,44-48,50-62,64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3c5932648319de37b877914f6b81121253e8147a",
+  "prompts": {},
+  "sessions": {
+    "s_d0d0b9975fccd9": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "cbf4df6d-b232-463c-9381-f1cf0e7056d3",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

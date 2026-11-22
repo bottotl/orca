@@ -1,0 +1,33 @@
+src/renderer/src/web/bootstrap-web-chat-ui-language.test.ts
+  s_1cbbb03b78b91a::t_1b3d8bc9377f20 1-51
+src/renderer/src/web/CloudGroupChatShell.tsx
+  s_76dce24488ce82::t_1674c1e12054cb 3,15,57
+src/renderer/src/web/bootstrap-web-chat-ui-language.ts
+  s_1cbbb03b78b91a::t_9c456d05c787d6 1-31
+src/renderer/src/web/cloud-workbench-main.tsx
+  s_76dce24488ce82::t_f6eac3c19c3e08 4-5,7,19-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c840e8320b49e3a8b85ef0716762c247bb77a749",
+  "prompts": {},
+  "sessions": {
+    "s_1cbbb03b78b91a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "b11e7b1a-c21d-45cc-871f-11081c7ff0cd",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_76dce24488ce82": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d82c4ec3-066f-4081-9ebb-6f7fb487a8c4",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

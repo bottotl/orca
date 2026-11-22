@@ -1,0 +1,49 @@
+docs/design/dots-apm-architecture.md
+  s_1c3de324693762::t_720628d88142ce 1-74
+src/main/runtime/rpc/methods/dots-native-run-control.ts
+  s_1c3de324693762::t_a14563d48322e1 20
+src/main/runtime/rpc/methods/issue-create.ts
+  s_1c3de324693762::t_054ff093e6b97b 67-77,93-101,107
+src/main/runtime/rpc/methods/issue-write-trigger.test-fixture.ts
+  s_1c3de324693762::t_9079db9e702175 1-2,105-106,109-117
+src/main/runtime/rpc/methods/issue-write-trigger.test.ts
+  s_1c3de324693762::t_0cfa9a0299332b 69-101
+src/main/runtime/rpc/methods/issue.ts
+  s_1c3de324693762::t_61fec32ea7b6fb 1-2,171-187
+src/packages/dots-runtime/scripts/build.mjs
+  s_1c3de324693762::t_ffa6c9bf04dfb2 163
+src/packages/dots-runtime/src/apm-repair-main.ts
+  s_1c3de324693762::t_a4e9666dd3d221 1-81
+src/packages/dots-runtime/src/builtin-plugins.ts
+  s_1c3de324693762::t_628793df825250 8-13,18,61,64-65
+src/packages/dots-runtime/src/channel-watch.ts
+  s_1c3de324693762::t_a4aae4aa15ea66 119,125-126
+src/packages/dots-runtime/src/native-issue-bridge.ts
+  s_1c3de324693762::t_5d82e43430c39e 11-14,54-87
+src/packages/dots-runtime/src/plugin-channel-client.ts
+  s_1c3de324693762::t_cc7bccee7d4f94 17-20,79-90
+src/packages/dots-runtime/src/profile.ts
+  s_1c3de324693762::t_4a7bd6410c54b7 227-247,249
+src/shared/multica/issue-create.ts
+  s_1c3de324693762::t_b322540761b0d0 73-80,84-85
+src/shared/multica/issue-rpc.ts
+  s_1c3de324693762::t_a16861f1b78fa8 12,27-30
+vendor/jft0m-plugin-jd
+  s_1c3de324693762::t_a2036bca314b12 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "caa9be373bd1fa1e08f8e3bf379894ed2b269a07",
+  "prompts": {},
+  "sessions": {
+    "s_1c3de324693762": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee73-9f8e-7d80-8e3f-9f0b717ef073",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

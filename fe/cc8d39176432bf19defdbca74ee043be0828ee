@@ -1,0 +1,25 @@
+src/packages/dots-runtime/src/jdme-summary-card-route.ts
+  s_67019f5776c9c5::t_82aad0d448ee46 7,148-161,163,165,172
+src/packages/dots-runtime/src/jdme-summary-state.ts
+  s_67019f5776c9c5::t_33226f0b9e13fc 28-33
+src/packages/dots-runtime/test/jdme-summary-card-route.test.mjs
+  s_67019f5776c9c5::t_ce2faa657e4ecc 27-28,40-43,108-113
+src/packages/dots-runtime/test/jdme-summary-state.test.mjs
+  s_67019f5776c9c5::t_fc868ae562e307 79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fecc8d39176432bf19defdbca74ee043be0828ee",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

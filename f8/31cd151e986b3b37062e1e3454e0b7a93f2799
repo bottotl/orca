@@ -1,0 +1,39 @@
+src/main/runtime/from-issue/from-issue-role-completion-reporter.ts
+  s_8d72c15822336d::t_9995f3651fc923 172-173,182-184,237-244,253
+src/main/orcad/orcad-multica-daemon-runtime.ts
+  s_8d72c15822336d::t_8d747300a896f7 75,77,81,86,113,115,125,128,132-147,156-157
+src/main/orcad/orcad-multica-daemon-runtime.test.ts
+  s_8d72c15822336d::t_695c5bda6d5acc 6,62
+src/main/runtime/mission/xingyun-mission-scheduler.ts
+  s_8d72c15822336d::t_9995f3651fc923 26-27,32,36-50,54-55,85-86
+src/main/lark/lark-ws-connection.ts
+  s_8d72c15822336d::t_8d747300a896f7 29,35,87-98
+src/main/runtime/multica/issue-comment-delivery-recovery.ts
+  s_8d72c15822336d::t_b01f826663a7cb 95
+src/main/runtime/multica/issue-cloud-host-service.ts
+  s_8d72c15822336d::t_9435a5bb6f17e8 80,129,131-132,134,138-140,143-145,206
+  s_8d72c15822336d::t_88d01147f43495 141-142
+src/main/runtime/multica/issue-remote-comment-recovery.ts
+  s_8d72c15822336d::t_3e94bb528e4e57 189,282-285,298
+src/main/runtime/structured-agent-session-background-services.ts
+  s_8d72c15822336d::t_b01f826663a7cb 72-77,86-98,105-110,129-130
+  s_8d72c15822336d::t_feb8e507b73a4b 78-79,84-85,99-104
+src/main/jme/jme-channel-loop.ts
+  s_8d72c15822336d::t_8d747300a896f7 13-14,98,101,110-123,125,129,132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f831cd151e986b3b37062e1e3454e0b7a93f2799",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

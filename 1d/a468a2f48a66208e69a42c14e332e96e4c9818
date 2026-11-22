@@ -1,0 +1,45 @@
+src/renderer/src/components/dots/DesktopIndependentDots.tsx
+  s_4c61012a1250ae::t_140f93176f44b7 19,73-75,80
+src/renderer/src/components/dots/IndependentDotsConversation.tsx
+  s_4c61012a1250ae::t_1a8f11daa7d529 71,159-161
+  s_4c61012a1250ae::t_140f93176f44b7 27,52,59,70,72-74,110,113
+src/main/dots-local/dots-local-conversation.ts
+  s_4c61012a1250ae::t_140f93176f44b7 79-81,164
+src/renderer/src/components/dots/DotsPage.tsx
+  s_4c61012a1250ae::t_1a8f11daa7d529 68-70
+  s_4c61012a1250ae::t_140f93176f44b7 40-41
+src/renderer/src/components/dots/use-dots-independent-source.ts
+  s_4c61012a1250ae::t_140f93176f44b7 9,67
+src/packages/dots-runtime/README.md
+  s_4c61012a1250ae::t_92bc099c0c5f5a 475-485
+src/shared/from-issue/independent-dots-local-config.ts
+  s_4c61012a1250ae::t_140f93176f44b7 6,25,28
+src/renderer/src/i18n/locales/en.json
+  s_0643b760ff1ef0::t_c33a2ee43ec750 26262-26263,29894-29895
+src/shared/from-issue/independent-dots-local-config.test.ts
+  s_4c61012a1250ae::t_0f91cce7292cb0 1-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1da468a2f48a66208e69a42c14e332e96e4c9818",
+  "prompts": {},
+  "sessions": {
+    "s_0643b760ff1ef0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d3c0-207d-70a3-9916-351612c84fd4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_4c61012a1250ae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d3d3-f573-76a2-98e0-f4370aa23d07",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

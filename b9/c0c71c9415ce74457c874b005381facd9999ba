@@ -1,0 +1,50 @@
+src/cli/command-suggestion.test.ts
+  h_851b282587dcc2 6
+src/cli/runtime/launch.test.ts
+  h_851b282587dcc2 21,23
+src/main/codex/structured/launch/codex-structured-launch-resolution.test.ts
+  h_851b282587dcc2 20
+src/main/managed-server/install/orcad-remote-launch.test.ts
+  h_851b282587dcc2 23
+src/main/native-chat/agent-session-wire/structured-agent-session-activation.test.ts
+  h_851b282587dcc2 13
+src/main/native-chat/agent-session-wire/structured-agent-session-queued-orchestration-wake.test.ts
+  h_851b282587dcc2 14
+src/main/runtime/multica/issue-run-usage-real-cli.test.ts
+  h_851b282587dcc2 22
+src/main/runtime/orchestration/terminal-authority/structured-sessions/structured-worker-cleared-session.test.ts
+  h_851b282587dcc2 3-4
+src/main/runtime/rpc/methods/mobile-folder-workspace-preparation.test.ts
+  h_851b282587dcc2 9
+src/main/runtime/rpc/orchestration-main-switch-mailbox.test.ts
+  h_851b282587dcc2 16
+src/main/runtime/runtime-forge-task-cache.test.ts
+  h_851b282587dcc2 5,15-16
+src/main/runtime/runtime-rpc-account-relay-transport.test.ts
+  h_851b282587dcc2 15,20
+src/main/runtime/runtime-rpc-mobile-role-jme.test.ts
+  h_851b282587dcc2 23,28-29
+src/main/runtime/runtime-rpc-mobile-xingyun.test.ts
+  h_851b282587dcc2 9-11
+src/main/runtime/runtime-rpc-remote-issues.test.ts
+  h_851b282587dcc2 8-9
+src/renderer/src/components/native-chat/structured-agent-session-knowledge-send.test.ts
+  h_851b282587dcc2 52,58
+src/renderer/src/components/sidebar/workspace-actions/deletion/preserved-branch-batch-toast.test.tsx
+  h_851b282587dcc2 11,94-104
+src/renderer/src/lib/windows-terminal-capabilities.test.ts
+  h_851b282587dcc2 1-5,19
+src/shared/remote-runtime/remote-runtime-client.test.ts
+  h_851b282587dcc2 22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b9c0c71c9415ce74457c874b005381facd9999ba",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

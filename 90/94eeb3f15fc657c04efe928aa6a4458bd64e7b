@@ -1,0 +1,285 @@
+src/renderer/src/i18n/locales/zh.json
+  s_bc7ce21b83a41b::t_169410a2c514f1 24304-24308
+src/main/ipc/jd-sso-handlers.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 12-22,32-33,42-71,102,104-105,112,116,120,122
+src/packages/dots-runtime/src/xingyun-daily-schedule.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 51-55,109-115
+src/main/ipc/register-core-handlers/register-core-handlers.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 208-212
+src/main/bmkb-bridge/bmkb-bridge-isolation.test.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-71
+src/main/runtime/rpc/methods/dots-native-run-control.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 20
+src/renderer/src/web/CloudWorkbenchDotsPanel.test.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 16
+src/main/runtime/rpc/methods/issue-create.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 67-81,97-104
+  s_bc7ce21b83a41b::t_db1814cfb57ccb 105-107,113
+src/main/bmkb-bridge/bmkb-bridge-status.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-343
+src/main/bmkb-bridge/bmkb-bridge-status.test.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-168
+src/packages/dots-runtime/scripts/build.mjs
+  s_bc7ce21b83a41b::t_169410a2c514f1 41,163
+src/renderer/src/runtime/role-template-client.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 17-18
+skills/bmkb-quickref/SKILL.md
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-15
+electron.vite.config.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 57-59,254
+src/renderer/src/i18n/locales/fr.json
+  s_bc7ce21b83a41b::t_169410a2c514f1 23433-23438
+src/main/runtime/terminal/launch/terminal-agent-bmkb-mcp-config.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-175
+src/main/bmkb-bridge/bmkb-bridge-library.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-312
+src/main/bmkb-bridge/bmkb-bridge-inject.test.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-97
+src/main/ipc/pty/spawn-options-assembly-bmkb-mcp.test.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-88
+src/main/runtime/bmkb-mcp-launch.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-25
+src/packages/dots-runtime/src/channel-watch.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 119,125-126
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 62,69
+src/renderer/src/i18n/locales/de.json
+  s_bc7ce21b83a41b::t_169410a2c514f1 22875-22880
+src/main/ipc/pty/spawn-options-assembly.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 32,187-195
+src/renderer/src/components/group-chat/group-conversation-thread-column.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 22-38
+src/packages/dots-runtime/src/main.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 15-16,165-167,210-223,225-228,230,233-243
+src/main/node-runtime/jd-npm-update.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 35-37
+src/packages/dots-runtime/test/workbench-joycode.test.mjs
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-116
+src/renderer/src/components/group-chat/GroupChatLayout.fixture.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 67
+src/main/runtime/workspaces/workspace-structured-session-host.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 6,105-106
+src/packages/dots-runtime/src/joycode.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 37-39,44-49
+src/packages/dots-runtime/test/native-owner-completion.test.mjs
+  s_bc7ce21b83a41b::t_169410a2c514f1 16
+src/renderer/src/components/multica/roles/role-template-recruit.test.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-53
+src/renderer/src/i18n/locales/ru.json
+  s_bc7ce21b83a41b::t_169410a2c514f1 23619-23624
+src/packages/dots-runtime/src/native-issue-executors.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-4
+src/renderer/src/i18n/locales/ko.json
+  s_bc7ce21b83a41b::t_169410a2c514f1 22752-22757
+src/renderer/src/components/group-chat/group-conversation-side-panel.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 26-43
+src/main/bmkb-bridge/bmkb-bridge-enroll.test.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-451
+src/renderer/src/i18n/locales/pt.json
+  s_bc7ce21b83a41b::t_169410a2c514f1 23252-23257
+src/shared/multica/role-template-marketplace.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 41-49,79-85,109
+src/cli/specs/diagnostics.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 15
+src/renderer/src/i18n/locales/ja.json
+  s_bc7ce21b83a41b::t_169410a2c514f1 22751-22756
+src/renderer/src/components/team/TeamPage.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 196
+src/shared/bmkb-bridge-config.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-345
+src/packages/dots-runtime/test/native-issue-executors.test.mjs
+  s_bc7ce21b83a41b::t_169410a2c514f1 3,89,114-137
+  s_bc7ce21b83a41b::t_4f13c0df5db9dd 138
+src/renderer/src/i18n/locales/tr.json
+  s_bc7ce21b83a41b::t_169410a2c514f1 22856-22861
+src/main/bmkb-bridge/bmkb-bridge-provision.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-333
+README.md
+  s_bc7ce21b83a41b::t_169410a2c514f1 427-432
+src/renderer/src/i18n/locales/en.json
+  s_bc7ce21b83a41b::t_169410a2c514f1 31503-31507
+src/packages/dots-runtime/test/profile.test.mjs
+  s_bc7ce21b83a41b::t_169410a2c514f1 102-133
+src/renderer/src/runtime/role-template-marketplace-config.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-2
+src/renderer/src/web/CloudRoleTemplateOwner.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 34
+src/main/bmkb-bridge/bmkb-bridge-runtime.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-63
+src/main/bmkb-bridge/bmkb-bridge-enroll.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-294
+src/main/runtime/multica/issue-cloud-request.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 97-107
+src/renderer/src/components/group-chat/GroupChatLayout.test.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-53
+src/packages/dots-runtime/src/apm-repair-main.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-80
+  s_bc7ce21b83a41b::t_377c0beb4b8649 81-111
+src/main/runtime/bmkb-mcp-launch.test.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-97
+tools/joyme-bridge/collect-summary.py
+  s_bc7ce21b83a41b::t_169410a2c514f1 14-19,42-47,52-57
+src/renderer/src/components/multica/roles/role-host-manager.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 1,83-84,89,236-237,381
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_bc7ce21b83a41b::t_169410a2c514f1 22535-22538
+src/main/runtime/terminal/launch/terminal-agent-bmkb-mcp-config.test.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-152
+src/packages/dots-runtime/src/builtin-plugin-profile.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 2-4,44-105
+  s_bc7ce21b83a41b::t_5ff53e3b5b2b0a 1,106-117
+src/shared/jd-npm-packages.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 19-34
+src/main/node-runtime/managed-tool-install.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 23,36-53,118,123-128,165-166,171,256-259,267-269,271-277,280,286,288-289,312
+src/renderer/src/components/multica/roles/roles-view-store.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 10-11,25
+src/main/bmkb-bridge/bmkb-bridge-mcp.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-44
+src/packages/dots-runtime/test/native-issue-queue.test.mjs
+  s_bc7ce21b83a41b::t_169410a2c514f1 8,50-51,117-119,219-233
+  s_bc7ce21b83a41b::t_b1991cac1265f0 234
+src/renderer/src/components/group-chat/GroupChatLayout.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 1,5-7,11-12
+src/main/bmkb-bridge/bmkb-bridge-inject.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-101
+src/renderer/src/components/multica/roles/role-list-cards.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 1,7,43-52,70-75
+src/renderer/src/i18n/locales/es.json
+  s_bc7ce21b83a41b::t_169410a2c514f1 23433-23438
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 16
+src/main/bmkb-bridge/bmkb-bridge-library.test.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-210
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 262-264
+src/packages/dots-runtime/test/native-issue-isolation.test.mjs
+  s_bc7ce21b83a41b::t_169410a2c514f1 8
+src/renderer/src/lib/right-sidebar-visibility.test.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 42-43
+src/main/bmkb-bridge/bmkb-bridge-provision.test.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-235
+src/renderer/src/web/CloudGroupChatShell.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 1,88-94
+src/renderer/src/web/CloudRoleTemplateMarketplace.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 96-99,288-303,305-316,318-329
+src/shared/joycode-runtime-gateway.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 4,11,15-20
+src/shared/multica/issue-create.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 73-80,84-85
+tools/joyme-bridge/test-collect-summary.py
+  s_bc7ce21b83a41b::t_169410a2c514f1 17
+src/packages/dots-runtime/src/jdme-summary-watch.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 36,45-46,244-247,255-256
+src/packages/dots-runtime/test/jdme-group-source.test.mjs
+  s_bc7ce21b83a41b::t_169410a2c514f1 72-73,89-90,102-104
+tools/joyme-bridge/scripts/_gateway.py
+  s_bc7ce21b83a41b::t_169410a2c514f1 9-10
+src/main/bmkb-bridge/bmkb-bridge-first-start.test.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-207
+src/packages/dots-runtime/src/profile.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-8,69-72,227-237
+  s_bc7ce21b83a41b::t_69fba05ae60d04 238,240
+src/renderer/src/web/CloudGroupChatShell.test.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 91-96
+src/renderer/src/web/CloudRoleTemplateOwner.test.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 25,29,39
+src/packages/dots-runtime/src/xingyun-watch.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 28-32,258-270,272-287
+src/renderer/src/components/multica/roles/role-template-recruit.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 53-54,71,82,88-98,108,130,164-168,232-244
+src/main/runtime/rpc/methods/issue-write-trigger.test.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 69-101,109
+  s_bc7ce21b83a41b::t_6438cd8897364f 102-108,110-114
+src/shared/multica/issue-rpc.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 12,27-30
+src/renderer/src/components/multica/roles/role-host-template-workflow.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 42-43,50,58-62,66,97-111
+src/packages/dots-runtime/src/native-issue-bridge.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 11-14,54-86
+  s_bc7ce21b83a41b::t_7101f5e53844ac 87-92
+src/main/bmkb-bridge/bmkb-bridge-first-start.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-226
+src/main/runtime/multica/role-store.test.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 84-111
+src/main/runtime/rpc/methods/issue-write-trigger.test-fixture.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-2,105-106,109-117
+src/renderer/src/web/CloudWorkbenchDotsPanel.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 2,8,69-85,87-105
+src/packages/dots-runtime/src/builtin-plugins.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 8-13,18,55,61,64-65,118
+src/renderer/src/components/multica/roles/role-manager.test.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 207,241,247-249,255-300
+  s_bc7ce21b83a41b::t_374e1759255d85 301-302
+src/renderer/src/web/CloudWorkbench.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 1,173,208
+src/packages/dots-runtime/UPSTREAM.json
+  s_bc7ce21b83a41b::t_169410a2c514f1 5,71,87,154-155,168,191
+src/renderer/src/components/right-sidebar/visibility/right-sidebar-visibility.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 20-21
+src/packages/dots-runtime/test/xingyun-schedule-lifecycle.test.mjs
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-45
+src/renderer/src/components/multica/roles/role-digital-employee-card.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 72-73,113
+src/main/bmkb-bridge/bmkb-bridge-mcp.test.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-88
+src/renderer/src/components/group-chat/group-conversation-squad-toolbar.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 28
+src/renderer/src/components/group-chat/GroupThreadNavigation.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 118-122
+src/renderer/src/web/CloudRoleTemplateMarketplace.test.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 33-34,42-43,47-49
+src/packages/dots-runtime/src/plugin-channel-client.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 17-27,86-97
+src/main/runtime/rpc/methods/issue.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-2,171-187,192
+  s_bc7ce21b83a41b::t_0c91e4591565fe 188-191,193-195
+src/packages/dots-runtime/src/native-issue-queue-state.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-38
+src/main/bmkb-bridge/bmkb-bridge-config.test.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-79
+src/types/build-constants.d.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 10-14
+src/packages/dots-runtime/src/native-issue-queue.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 1-8,68-70,88,123-126,178-184,199-201,293
+src/shared/managed-tool-install.ts
+  s_bc7ce21b83a41b::t_169410a2c514f1 17,75-76
+src/renderer/src/web/CloudWorkbench.test.tsx
+  s_bc7ce21b83a41b::t_169410a2c514f1 6,251-255,260
+docs/design/dots-apm-architecture.md
+  s_bc7ce21b83a41b::t_d722d3be6573b2 1-75
+docs/dots-native-plugin-delivery.md
+  s_bc7ce21b83a41b::t_185aa10132ea48 29-30,85,87,89,96-154
+resources/skills/current-manifest.json
+  s_bc7ce21b83a41b::t_ac146b57d2411b 36-51
+resources/skills/released-digests.json
+  s_bc7ce21b83a41b::t_4505320edf3014 29-32
+src/packages/dots-runtime/upstream
+  s_9a53bb13870056::t_01bb94c9b58fb3 1
+vendor/jft0m-plugin-jd
+  s_bc7ce21b83a41b::t_f65d70dab4434a 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9094eeb3f15fc657c04efe928aa6a4458bd64e7b",
+  "prompts": {},
+  "sessions": {
+    "s_9a53bb13870056": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e89c-052e-7f60-a455-655536572d22",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

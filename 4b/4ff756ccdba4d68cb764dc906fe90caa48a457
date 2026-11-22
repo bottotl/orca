@@ -1,0 +1,21 @@
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_0f3aa9f0f34cef::t_a17df7e5543a86 174,280
+src/renderer/src/components/multica/my-issues/my-issues-page.tsx
+  s_0f3aa9f0f34cef::t_412e044dcbb20c 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4b4ff756ccdba4d68cb764dc906fe90caa48a457",
+  "prompts": {},
+  "sessions": {
+    "s_0f3aa9f0f34cef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e9a8-3ed9-7951-9bb5-a06038974b3e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

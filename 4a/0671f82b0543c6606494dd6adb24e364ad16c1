@@ -1,0 +1,19 @@
+src/renderer/src/components/multica/issue-progression-assignment.ts
+  s_7990be529998ac::t_eea7385385b4ae 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4a0671f82b0543c6606494dd6adb24e364ad16c1",
+  "prompts": {},
+  "sessions": {
+    "s_7990be529998ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca50-7721-7c32-b6a1-c634ebe60093",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

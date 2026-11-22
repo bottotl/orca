@@ -1,0 +1,24 @@
+src/renderer/src/components/team/TeamPage.tsx
+  h_851b282587dcc2 18-21,37-39,56-57,96-97,103,106-119,121-123,125,144,172,176,189,192-224,293-294,325
+src/renderer/src/components/team/team-created-conversation.test.tsx
+  h_851b282587dcc2 287-308
+src/renderer/src/components/team/use-team-conversation-route.test.ts
+  h_851b282587dcc2 103-145
+src/renderer/src/components/team/use-team-conversation-route.ts
+  h_851b282587dcc2 2-5,9-10,19-20,34-39,42,50-54,62,76,78-91,93,95-100
+src/renderer/src/web/CloudGroupChatShell.tsx
+  h_851b282587dcc2 126-130
+src/renderer/src/web/cloud-workbench-route.ts
+  h_851b282587dcc2 53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0794f3ba14492c3ff44fce41983e303a4d80389e",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,127 @@
+src/main/dots-memory/memory-entry-exclusion-rpc.test-support.ts
+  s_5cc4f9aee4bf45::t_2fa71e2ae95bbf 174-177
+  s_5cc4f9aee4bf45::t_edcf858f5d0ef3 1
+  s_5cc4f9aee4bf45::t_c4b377566a807f 40,158
+src/main/dots-memory/memory-owner-archive.ts
+  s_5cc4f9aee4bf45::t_3bf4d0e2e5e307 1,33
+src/main/dots-memory/memory-entry-exclusion-rpc.test.ts
+  s_5cc4f9aee4bf45::t_403dd54e831a09 106,241
+  s_5cc4f9aee4bf45::t_2fa71e2ae95bbf 168
+  s_5cc4f9aee4bf45::t_fd42074022a2df 201
+src/packages/dots-runtime/src/memory-engine.ts
+  s_5cc4f9aee4bf45::t_ea52a639a68d73 1,26,54,82
+  s_5cc4f9aee4bf45::t_385d96f147116a 273,277
+src/packages/dots-runtime/src/memory-engine.test.ts
+  s_5cc4f9aee4bf45::t_ea52a639a68d73 69,90
+src/main/dots-memory/memory-file-write-rpc.test.ts
+  s_5cc4f9aee4bf45::t_edcf858f5d0ef3 1,171-184,212-215
+  s_5cc4f9aee4bf45::t_46543e18aea5d8 221,588-596
+src/main/dots-memory/memory-entry-source-exclusion.test.ts
+  s_5cc4f9aee4bf45::t_2fa71e2ae95bbf 370,376,505-506
+  s_5cc4f9aee4bf45::t_3bf4d0e2e5e307 1,106
+  s_5cc4f9aee4bf45::t_b09b605882fd3d 515,526
+src/main/dots-memory/memory-file-edit-tool.test.ts
+  s_5cc4f9aee4bf45::t_edcf858f5d0ef3 1,100-103,172-175
+src/main/dots-memory/memory-source-sync-admission.test.ts
+  s_5cc4f9aee4bf45::t_3bf4d0e2e5e307 1,16,20,64
+  s_5cc4f9aee4bf45::t_5c1760ca06223a 91
+src/main/dots-memory/memory-entry-precise-edit.test.ts
+  s_5cc4f9aee4bf45::t_2fa71e2ae95bbf 76,172
+  s_5cc4f9aee4bf45::t_403dd54e831a09 115,195,266
+src/main/dots-memory/memory-artifact-write-store.test.ts
+  s_5cc4f9aee4bf45::t_ea52a639a68d73 1,62,69-73
+  s_5cc4f9aee4bf45::t_a7378ac2817663 126
+src/main/dots-memory/memory-tool-derived-origin-stdio.test-support.ts
+  s_5cc4f9aee4bf45::t_edcf858f5d0ef3 1,117-120
+src/main/dots-memory/memory-entry-precise-edit-core.test.ts
+  s_5cc4f9aee4bf45::t_2fa71e2ae95bbf 55
+  s_5cc4f9aee4bf45::t_16bffd2e45e785 54,56,87,118
+src/main/dots-memory/memory-journal-candidate.test-fixture.ts
+  s_5cc4f9aee4bf45::t_3bf4d0e2e5e307 1,97
+src/main/dots-memory/memory-file-write-tool.test.ts
+  s_5cc4f9aee4bf45::t_edcf858f5d0ef3 1,55,78-81,116-119
+src/main/dots-memory/openclaw/UPSTREAM.json
+  s_5cc4f9aee4bf45::t_7ff21b2d0f75fa 1052-1053,1094-1095
+  s_5cc4f9aee4bf45::t_4493e755d05ff0 976-977,1045-1046
+src/main/dots-memory/memory-consolidation-real-cli.test.ts
+  s_5cc4f9aee4bf45::t_2fa71e2ae95bbf 5,22-23,38-39
+  s_5cc4f9aee4bf45::t_17ea4b6b8e70be 62,108-117,166-176
+src/main/dots-memory/memory-artifact-provenance.ts
+  s_5cc4f9aee4bf45::t_6066f8fa8d3947 7,92,95
+src/main/dots-memory/memory-consolidation-apply.test.ts
+  s_5cc4f9aee4bf45::t_229452a60c40d5 56,126,204,213,239,269,283,310
+src/main/dots-memory/memory-consolidation-codex-real-cli.test.ts
+  s_5cc4f9aee4bf45::t_18b7520ffe369e 294-302,377-386
+src/main/dots-memory/memory-consolidation-history.test.ts
+  s_5cc4f9aee4bf45::t_3666418aec1cb8 44
+src/main/dots-memory/memory-consolidation-maintenance-real-cli.test.ts
+  s_5cc4f9aee4bf45::t_449426611e52c8 290-298,342-351
+src/main/dots-memory/memory-consolidation-proposal.test.ts
+  s_5cc4f9aee4bf45::t_a46b60009504ab 108,177,219,254,398
+src/main/dots-memory/memory-consolidation-proposal.ts
+  s_5cc4f9aee4bf45::t_451a4e27bdccf3 46
+src/main/dots-memory/memory-core-real-cli.test.ts
+  s_5cc4f9aee4bf45::t_cdbf7bcb3af9aa 126-127
+src/main/dots-memory/memory-core-receipt.ts
+  s_5cc4f9aee4bf45::t_7224b911fa79b8 1,109-112
+src/main/dots-memory/memory-core-snapshot.test.ts
+  s_5cc4f9aee4bf45::t_f6b88970113109 32-33,44,58,69,78,91-92,108,118,131,148,154,160,162,173,178,189,195,217,220
+src/main/dots-memory/memory-core-snapshot.ts
+  s_5cc4f9aee4bf45::t_8fe1ee4896c7fc 1,28,32-34,78-84,88
+src/main/dots-memory/memory-daily-recall-source.ts
+  s_5cc4f9aee4bf45::t_4b32486665fdf9 22
+src/main/dots-memory/memory-file-admission.ts
+  s_5cc4f9aee4bf45::t_bfc749eea19847 52
+src/main/dots-memory/memory-file-entry-source.ts
+  s_5cc4f9aee4bf45::t_7882ce286d4274 1-4,52,61,122-125
+src/main/dots-memory/memory-file-excluded-source-carry.ts
+  s_5cc4f9aee4bf45::t_016cd7727a63e3 26
+src/main/dots-memory/memory-file-mutation.ts
+  s_5cc4f9aee4bf45::t_be8a1d5d489655 194
+src/main/dots-memory/memory-file-store.ts
+  s_5cc4f9aee4bf45::t_50f8693b82bb9d 1,50-56,68-69,124,210,241
+src/main/dots-memory/memory-file-write-receipt.ts
+  s_5cc4f9aee4bf45::t_a3a9ca89a876d1 20,50,94
+src/main/dots-memory/memory-forget-rpc.test.ts
+  s_5cc4f9aee4bf45::t_52fd56c6a7a0fa 99,106,141,182
+src/main/dots-memory/memory-forget-stdio.test.ts
+  s_5cc4f9aee4bf45::t_d415b78349c4aa 198
+src/main/dots-memory/memory-mutation-context.ts
+  s_5cc4f9aee4bf45::t_c51cbafa43ad39 10
+src/main/dots-memory/memory-public-workflow.test.ts
+  s_5cc4f9aee4bf45::t_61f7d2701e730d 113,115,155,202,251,270
+src/main/dots-memory/memory-qualified-core-files.ts
+  s_5cc4f9aee4bf45::t_3c7361b3a5b8fe 1,30,52,85,99
+src/main/dots-memory/memory-store.ts
+  s_5cc4f9aee4bf45::t_e832d97a25987c 1,23-29
+src/main/dots-memory/memory-workspace-files.ts
+  s_5cc4f9aee4bf45::t_a34e9acfe8a75e 95,147
+src/main/dots-memory/openclaw/memory-artifact-provenance.ts
+  s_5cc4f9aee4bf45::t_72e25424c189da 2,33-39,41-42,48,75,78-87,93,146,160
+src/main/dots-memory/openclaw/memory-artifact-write-provenance.ts
+  s_5cc4f9aee4bf45::t_dc01d924da7d78 42,104
+src/main/runtime/assistant-memory-core-context.test.ts
+  s_5cc4f9aee4bf45::t_3820b7163d38ff 31,42,68,71,73-75,78,85,130-131,143,173-174,189,201,203,205,230,240,243,245,257,261
+src/main/runtime/assistant-memory-core-context.ts
+  s_5cc4f9aee4bf45::t_27d8956b5e2d3b 13,18,28,42,44-45
+src/main/runtime/assistant-memory-switch.test-fixture.ts
+  s_5cc4f9aee4bf45::t_0ed89efdb72fa8 73
+src/main/runtime/plugin-assistant-launch-instructions.ts
+  s_5cc4f9aee4bf45::t_604d11efe941c5 48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e1169b22d5d1b11401af2bb90c5cb456cee0622e",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

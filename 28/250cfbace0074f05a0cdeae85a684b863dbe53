@@ -1,0 +1,55 @@
+src/renderer/src/components/dots/CloudDotsChat.tsx
+  s_5292b67447ad6b::t_137b665112a882 10
+  s_5292b67447ad6b::t_44859de7e676b1 223-231
+  s_5292b67447ad6b::t_42745c976be5e8 14,40,48,119,141,216-222,232-234
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_5292b67447ad6b::t_9deedf6b0ca16c 14,111-113,196,200-203
+  s_5292b67447ad6b::t_45d300564643b7 197-199
+  s_5292b67447ad6b::t_e4afc323e645e1 217
+src/packages/dots-runtime/test/from-issue-bridge.test.ts
+  s_ae11bbbfc25735::t_0a9d4a579618eb 140
+  s_5292b67447ad6b::t_e7c722ee52f3f8 7,33-36,39,100-139,141-163
+src/shared/from-issue/from-issue-confirmation.ts
+  s_5292b67447ad6b::t_3bd916b37972c0 9
+  s_5292b67447ad6b::t_81afce7e0f36a6 1-8,10-23
+src/shared/from-issue/from-issue-turn-directive.ts
+  s_5292b67447ad6b::t_9deedf6b0ca16c 47-49
+skill-guides/dots-from-issue.md
+  s_5292b67447ad6b::t_324f5f5f135091 27-30,45,55-56
+skills/dots-from-issue/SKILL.md
+  s_5292b67447ad6b::t_d7782f258d5357 27-30,45,55-56
+src/cli/bundled-skill-guides.ts
+  s_5292b67447ad6b::t_16f7f72129ee5e 2685-2688,2703,2713-2714
+src/cli/handlers/from-issue-cli-auth.ts
+  s_5292b67447ad6b::t_4e8c39ef79992e 17,38-40
+src/shared/bundled-skill-install-projections.ts
+  s_5292b67447ad6b::t_fbc39f24a27a05 19
+src/shared/xingyun/xingyun-o2-cli-invoke.test.ts
+  s_5292b67447ad6b::t_c2443c22c24f1a 1-6,8-34
+src/shared/xingyun/xingyun-o2-cli-invoke.ts
+  s_5292b67447ad6b::t_dcbf649ce8429a 41-42,44-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "28250cfbace0074f05a0cdeae85a684b863dbe53",
+  "prompts": {},
+  "sessions": {
+    "s_5292b67447ad6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cdb2-582c-7532-925a-8e669480d95c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_ae11bbbfc25735": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cdba-71f7-7830-972d-28b2be17200e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

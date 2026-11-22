@@ -1,0 +1,20 @@
+src/main/plugins/discovery/plugin-list-projection.ts
+  h_3e97fd1e211a54 2,175
+src/renderer/src/components/right-sidebar/visibility/right-sidebar-visibility.ts
+  h_3e97fd1e211a54 19
+src/shared/plugins/catalog/plugin-certified-jd-source.test.ts
+  h_3e97fd1e211a54 1-39
+src/shared/plugins/catalog/plugin-certified-jd-source.ts
+  h_3e97fd1e211a54 2,8-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cb51500c3118c06905615f7bc89cffa66ee9ec63",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

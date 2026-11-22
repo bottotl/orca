@@ -1,0 +1,21 @@
+config/flaky-test-pattern-baseline.txt
+  s_5cc4f9aee4bf45::t_4033cb7abaff3f 8-9,11-12,44,66,75,128,139,147,155,161,169-170,181,185,200,220,237,243,249,253,263,277,289,299,374,409,417,447,460,473,475,477,481,500,523,530-531,533,536-538,546-547,549,551,553,556,559,561,567,570,574,577,580-584,592-594,600,604,614,616,629,654,657-658,663-664,675,688,690,706,722-725,738,746,748,754,762,774,781,792-793,891,918,933,998
+src/renderer/src/components/multica/roles/role-list.test.tsx
+  s_5cc4f9aee4bf45::t_4033cb7abaff3f 38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a7f55fd8622ab57be278a6bbe4b09b870bfe8583",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

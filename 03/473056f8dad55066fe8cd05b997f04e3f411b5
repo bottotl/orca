@@ -1,0 +1,21 @@
+src/renderer/src/web/cloud-workbench-dots-command.ts
+  s_bb136521f9bac0::t_7bffaf316c9f41 13
+src/renderer/src/components/skills/setup/AgentSkillSetupPanel.test.tsx
+  s_bb136521f9bac0::t_7bffaf316c9f41 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "03473056f8dad55066fe8cd05b997f04e3f411b5",
+  "prompts": {},
+  "sessions": {
+    "s_bb136521f9bac0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce83-c0bb-7b81-a9c8-8110d8bbd0f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

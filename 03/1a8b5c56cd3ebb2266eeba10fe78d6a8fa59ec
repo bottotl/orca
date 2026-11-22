@@ -1,0 +1,21 @@
+src/renderer/src/components/native-chat/native-chat-inference-source.ts
+  s_bb136521f9bac0::t_337a5c91168e42 1,10-13,15
+src/renderer/src/components/settings/XingyunO2SignIn.tsx
+  s_bb136521f9bac0::t_337a5c91168e42 36,39-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "031a8b5c56cd3ebb2266eeba10fe78d6a8fa59ec",
+  "prompts": {},
+  "sessions": {
+    "s_bb136521f9bac0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce83-c0bb-7b81-a9c8-8110d8bbd0f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

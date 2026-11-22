@@ -1,0 +1,21 @@
+src/main/dots-memory/memory-search-schema-concurrency.test.ts
+  s_0851cb218bf1d7::t_c57ddfeee14933 55,68,88-133
+src/main/dots-memory/memory-sqlite-diagnostics.test.ts
+  s_0851cb218bf1d7::t_c57ddfeee14933 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d53bfd60152c9601a72f2e2b63f596bf758e183c",
+  "prompts": {},
+  "sessions": {
+    "s_0851cb218bf1d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a05d-93a6-79f3-91ee-5a1f05b2072c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

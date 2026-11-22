@@ -1,0 +1,27 @@
+src/packages/dots-runtime/scripts/build.mjs
+  s_2de0804c93b797::t_462b37105700b9 116-128
+src/packages/dots-runtime/src/from-issue-paired-cli.ts
+  s_2de0804c93b797::t_f72d57cc1be8ed 12-34,36-46,48-53,55-57,59-77,80-94,96-116,119-130,132-137,141-144
+src/packages/dots-runtime/src/from-issue-submission.ts
+  s_2de0804c93b797::t_42c5fd2e13eea2 1-3,10-26,41-50,52-53
+src/packages/dots-runtime/src/main.ts
+  s_2de0804c93b797::t_1d4c08411c3b31 235
+src/packages/dots-runtime/src/profile.ts
+  s_2de0804c93b797::t_0fe163bb0f5d8a 243-244,246-251
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5cf24b02877d9c29fe64ffce9d95b5f7eb70c7cd",
+  "prompts": {},
+  "sessions": {
+    "s_2de0804c93b797": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "3970b46d-1b48-41fc-a992-4f03ea0bbc3f",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

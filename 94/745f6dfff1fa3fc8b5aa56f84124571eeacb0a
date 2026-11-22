@@ -1,0 +1,69 @@
+mobile/src/pairing/pairing-candidate-race.ts
+  s_96d8e642f60cc3::t_7beadafd75d145 1-6,37,39,41-44,49-55,57-62,64-67
+mobile/src/transport/connection/host-path-memory.ts
+  s_96d8e642f60cc3::t_083dfcb9239ca0 3-8,10,21,33
+mobile/src/transport/connection/logical-client-cutover-error.ts
+  s_96d8e642f60cc3::t_e867540dbec5e6 2-5,7,9,17
+mobile/src/transport/connection/mobile-endpoint-hysteresis.ts
+  s_96d8e642f60cc3::t_c655113eb70026 1-4
+mobile/src/transport/relay/mobile-direct-return-probe.ts
+  s_96d8e642f60cc3::t_fb1acba5f9267f 10-11
+src/main/runtime/rpc/core.ts
+  s_96d8e642f60cc3::t_0f6892cbe67875 19-22,61-63
+src/main/runtime/rpc/methods/pairing/pairing.ts
+  s_96d8e642f60cc3::t_d9ce407b81e696 21-24,76-87
+src/main/runtime/rpc/rpc-caller-scope.test.ts
+  s_96d8e642f60cc3::t_ac7de505b7989d 54
+src/main/runtime/rpc/rpc-caller-scope.ts
+  s_96d8e642f60cc3::t_16625f2bcb0973 41-46
+src/main/runtime/rpc/server/pairing/direct-candidates.ts
+  s_96d8e642f60cc3::t_5d9f0b8499a5b4 1-111
+src/main/runtime/rpc/server/runtime-rpc-mobile-paired-desktop-methods.ts
+  s_96d8e642f60cc3::t_876470f5ade5fd 20
+src/main/runtime/rpc/server/runtime-rpc-websocket-dispatch.ts
+  s_96d8e642f60cc3::t_1de437ad437eb0 7-13,197-218
+src/shared/remote-runtime/connection/direct-probe-timeout.ts
+  s_96d8e642f60cc3::t_310be6c1f4d1d3 1-12
+src/shared/remote-runtime/connection/direct-return-hysteresis.test.ts
+  s_96d8e642f60cc3::t_a35dabd5d08daf 1-26
+src/shared/remote-runtime/connection/direct-return-hysteresis.ts
+  s_96d8e642f60cc3::t_5686bb46cda63d 1-93
+src/shared/remote-runtime/connection/endpoint-candidate-race.test.ts
+  s_96d8e642f60cc3::t_1ca9cc2590f51a 1-52
+src/shared/remote-runtime/connection/endpoint-candidate-race.ts
+  s_96d8e642f60cc3::t_5d27b8446dd090 1-76
+src/shared/remote-runtime/connection/host-good-path.ts
+  s_96d8e642f60cc3::t_853d62fcff665e 1-38
+src/shared/remote-runtime/connection/logical-client-cutover-error.ts
+  s_96d8e642f60cc3::t_d29eaf0c39d1a2 1-13
+src/shared/remote-runtime/connection/runtime-path-diagnostics.ts
+  s_96d8e642f60cc3::t_b37c86c35fed44 1-28
+src/shared/remote-runtime/connection/runtime-path-policy.ts
+  s_96d8e642f60cc3::t_196852ed9d1bed 1-13
+src/shared/remote-runtime/connection/runtime-path-status.ts
+  s_96d8e642f60cc3::t_4b6e8bdf4a5b6e 1-55
+src/shared/remote-runtime/pairing/direct-candidates-attestation.test.ts
+  s_96d8e642f60cc3::t_a0e07bc9c77e40 1-54
+src/shared/remote-runtime/pairing/direct-candidates-attestation.ts
+  s_96d8e642f60cc3::t_7fd204bb241ac9 1-148
+src/shared/remote-runtime/pairing/direct-candidates-contract.ts
+  s_96d8e642f60cc3::t_c29300258654e1 1-43
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_96d8e642f60cc3::t_2ce6736f09dac0 288,1056-1057,1059-1060,1938,2260-2261,2263-2264
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "94745f6dfff1fa3fc8b5aa56f84124571eeacb0a",
+  "prompts": {},
+  "sessions": {
+    "s_96d8e642f60cc3": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8bb2fba6-4eb8-477d-8cf6-ca590380685c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

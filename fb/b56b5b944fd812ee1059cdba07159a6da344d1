@@ -1,0 +1,33 @@
+src/main/shared-context/proxy-binding-source.test.ts
+  s_5cc4f9aee4bf45::t_b35acaabf7de6d 44,52
+  s_5cc4f9aee4bf45::t_9c3158e37c14e3 142,144
+src/main/orca-profiles/profile-cloud-service.ts
+  s_5cc4f9aee4bf45::t_b35acaabf7de6d 200
+  s_5cc4f9aee4bf45::t_6c8557d83df801 202
+src/main/artifacts/artifact-cloud-service.test.ts
+  s_5cc4f9aee4bf45::t_475020e3262adb 368,395
+src/main/orca-profiles/profile-cloud-session-owner.ts
+  s_5cc4f9aee4bf45::t_93fa9f161612bc 119,123,125,128,130,135,139,148
+src/main/orca-profiles/profile-cloud-session-refresh.ts
+  s_5cc4f9aee4bf45::t_3279694b5fea90 54,58-59,213,237,274
+src/main/shared-context/profile-cache-retirement.ts
+  s_5cc4f9aee4bf45::t_d144b272a607aa 1,4,6-13,15,20,22
+src/main/shared-context/resolve-input.test.ts
+  s_5cc4f9aee4bf45::t_8c03d5f01706ff 194
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fbb56b5b944fd812ee1059cdba07159a6da344d1",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

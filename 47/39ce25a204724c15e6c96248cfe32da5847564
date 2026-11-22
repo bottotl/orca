@@ -1,0 +1,31 @@
+src/shared/bmkb-preparation.ts
+  s_f8b01552210a27::t_f0f25b3258e2b9 8
+src/main/bmkb-bridge/bmkb-bridge-status.ts
+  s_f8b01552210a27::t_f0f25b3258e2b9 20
+src/cli/workspaces/knowledge.ts
+  s_f8b01552210a27::t_f0f25b3258e2b9 50-51
+src/main/bmkb-bridge/bmkb-bridge-enroll.test.ts
+  s_f8b01552210a27::t_f0f25b3258e2b9 163,183
+src/cli/workspaces/knowledge.test.ts
+  s_f8b01552210a27::t_eb155e9e3f6ffd 198-214
+src/main/bmkb-bridge/bmkb-bridge-enroll.ts
+  s_f8b01552210a27::t_f0f25b3258e2b9 247
+src/main/bmkb-bridge/bmkb-bridge.ts
+  s_f8b01552210a27::t_f0f25b3258e2b9 200-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "4739ce25a204724c15e6c96248cfe32da5847564",
+  "prompts": {},
+  "sessions": {
+    "s_f8b01552210a27": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20177-c189-7bd1-ac41-9474ff14badd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

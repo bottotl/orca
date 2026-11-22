@@ -1,0 +1,75 @@
+src/shared/bmkb-preparation.ts
+  s_60788964ac8693::t_18e4bf2039d655 6
+  s_60788964ac8693::t_1763b37d906155 1-5,7-8
+src/renderer/src/components/agent/AgentLaunchSetupButton.tsx
+  s_60788964ac8693::t_fe8623d027e003 1,33,35,50,68,123,133-138
+  s_60788964ac8693::t_75bbe29dcead49 110,132
+src/renderer/src/components/agent/AgentLaunchSetupButton.bmkb.test.tsx
+  s_60788964ac8693::t_60ef3fea8ea3e2 1-12,14-20,23,26-45,48-73,77-80,84-85,89-92,100,102-103,105
+  s_60788964ac8693::t_18e4bf2039d655 13,24-25,46-47,81-83,104
+  s_60788964ac8693::t_4077547ffc2291 21-22,74-76,86-88,93-99,101
+src/renderer/src/components/agent/AgentLaunchSetupFooter.tsx
+  s_60788964ac8693::t_5cb27f94ae179c 2,4,119,126-131,133-134,172-181
+  s_60788964ac8693::t_db0e03998586b0 164-168
+src/renderer/src/components/agent/launch-chat-with-bmkb.ts
+  s_60788964ac8693::t_fe8623d027e003 1-5,7-19,30-42,45-46,51-57,59-88
+  s_60788964ac8693::t_4077547ffc2291 6,47-50
+  s_60788964ac8693::t_18e4bf2039d655 20-29,43-44,58
+src/renderer/src/components/agent/AgentLaunchSetupPanel.tsx
+  s_60788964ac8693::t_470de26e2dce1a 151-152
+  s_60788964ac8693::t_5cb27f94ae179c 395
+  s_60788964ac8693::t_fe8623d027e003 65
+src/main/bmkb-bridge/bmkb-bridge-isolation.test.ts
+  s_60788964ac8693::t_5cb27f94ae179c 12
+src/main/bmkb-bridge/bmkb-bridge-mcp.ts
+  s_60788964ac8693::t_b5a73eaa5e15cb 55-61
+  s_60788964ac8693::t_1763b37d906155 6,35,62
+src/main/bmkb-bridge/bmkb-bridge-enroll.test.ts
+  s_60788964ac8693::t_5cb27f94ae179c 8
+docs/jd-tool-entry-support.md
+  s_60788964ac8693::t_1fd3a3c7d5367c 14
+src/main/bmkb-bridge/bmkb-bridge-preparation.test.ts
+  s_60788964ac8693::t_4077547ffc2291 10
+  s_60788964ac8693::t_60ef3fea8ea3e2 7-9,62,88-111,113,115
+  s_60788964ac8693::t_b9418430b2c85a 1-6,12-61,63-86,114,116-126,128-155
+  s_60788964ac8693::t_5cb27f94ae179c 11
+  s_60788964ac8693::t_18e4bf2039d655 87,112,127
+src/main/ipc/jd-sso-handlers.test.ts
+  s_60788964ac8693::t_4077547ffc2291 101,112-116
+src/renderer/src/components/tab-bar/TabBarCreateEntryRow.tsx
+  s_60788964ac8693::t_fe8623d027e003 1,194-199
+src/main/ipc/jd-sso-handlers.ts
+  s_60788964ac8693::t_b5a73eaa5e15cb 32,97,195-197,199-205
+  s_60788964ac8693::t_18e4bf2039d655 198
+  s_60788964ac8693::t_5cb27f94ae179c 12
+src/main/bmkb-bridge/bmkb-bridge.ts
+  s_60788964ac8693::t_5cb27f94ae179c 1-236
+src/preload/api/jd-sso-bridge.ts
+  s_60788964ac8693::t_b5a73eaa5e15cb 13
+src/main/bmkb-bridge/bmkb-bridge-status.ts
+  s_60788964ac8693::t_5cb27f94ae179c 5,7
+src/preload/api/jd-sso-api.ts
+  s_60788964ac8693::t_b5a73eaa5e15cb 1,6
+src/renderer/src/i18n/locales/en.json
+  s_60788964ac8693::t_18e4bf2039d655 32187-32197
+src/main/bmkb-bridge/bmkb-bridge-first-start.ts
+  s_60788964ac8693::t_75bbe29dcead49 150
+  s_60788964ac8693::t_1763b37d906155 72,96-100,115-117,148-149,151-156
+  s_60788964ac8693::t_4077547ffc2291 118-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "ba85feb5fc51f081a9cc12fa085bfe5ad2d4ade3",
+  "prompts": {},
+  "sessions": {
+    "s_60788964ac8693": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a200d6-0994-7e20-92be-d8bd3a9b6d88",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

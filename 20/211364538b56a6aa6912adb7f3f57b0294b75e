@@ -1,0 +1,23 @@
+src/main/runtime/rpc/methods/issue-dots-foundation.ts
+  s_bfee3bf85b8dc4::t_93fdd139f8d3ac 69-72,74,128-132
+src/main/runtime/rpc/methods/issue-dots-context.ts
+  s_bfee3bf85b8dc4::t_93fdd139f8d3ac 78-89
+src/cli/workspaces/tasks-issue-foundation.test.ts
+  s_bfee3bf85b8dc4::t_93fdd139f8d3ac 96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "20211364538b56a6aa6912adb7f3f57b0294b75e",
+  "prompts": {},
+  "sessions": {
+    "s_bfee3bf85b8dc4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2067e-7d0a-7ef1-aac5-617523a173a8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

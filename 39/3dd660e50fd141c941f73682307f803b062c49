@@ -1,0 +1,197 @@
+cloud/packages/connector-contract/package.json
+  s_dda0d36f74921a::t_d1e7b01490fbd5 24-45
+config/scripts/workspace-package-build/build-workspace-packages.mjs
+  s_dda0d36f74921a::t_e7b7c0208386d6 17-21
+config/tsconfig.cli.json
+  s_dda0d36f74921a::t_dd31272a663d02 29
+pnpm-lock.yaml
+  s_dda0d36f74921a::t_f163ab97f11d19 230-232,250,298,560,764-798,12475,12478-12479,12977,12980-12981,13953,13956-13957,14874-14875,14887-14890,18162,19832,20224,23876,23878,23883,24211,25052,25054,25536,25552,25559-25560,26219,27392,27401
+pnpm-workspace.yaml
+  s_dda0d36f74921a::t_4a1230ebadb046 9-10
+src/cli/format.ts
+  s_dda0d36f74921a::t_dd45ae6a7dc074 48-49
+src/cli/output/cli-error.ts
+  s_dda0d36f74921a::t_170bd26fe743c7 22-23,25
+src/cli/runtime/app-launch/ensure-local-runtime.ts
+  s_dda0d36f74921a::t_6ec02ed6226e3e 66
+src/main/acp/joycode-app-server-launch.ts
+  s_dda0d36f74921a::t_fc6a19abbd9f10 106
+src/main/acp/launch/acp-structured-launch-resolution.ts
+  s_dda0d36f74921a::t_09164f9dae5707 1
+src/main/agent-hooks/first-work/first-work-rename-verdicts.ts
+  s_dda0d36f74921a::t_7218f58532d1f5 60-62,67
+src/main/automations/automation-service.ts
+  s_dda0d36f74921a::t_39e6a1b0c888a1 129
+src/main/automations/automation-workspace-settle.ts
+  s_dda0d36f74921a::t_af9c51e617de3e 27
+src/main/automations/dispatch/dispatch-refusal.ts
+  s_dda0d36f74921a::t_f0d23d34009670 176
+src/main/bots/bot-work-remote-workspace.ts
+  s_dda0d36f74921a::t_3d452b9eb09350 88
+src/main/bots/bot-work-runtime.ts
+  s_dda0d36f74921a::t_791fcacb8bd211 212-213
+src/main/claude/claude-structured-sdk-options.ts
+  s_dda0d36f74921a::t_458ea7172cbcda 7
+src/main/claude/structured/launch/claude-structured-message-options.ts
+  s_dda0d36f74921a::t_d4bc501bab5a87 1
+src/main/cli/launchers/linux-terminal-orca-cli-shim.ts
+  s_dda0d36f74921a::t_e78e7cfff01ac9 1-9
+src/main/codex-accounts/runtime-home/routing/runtime-home-service-launch.ts
+  s_dda0d36f74921a::t_15392bcb798c14 102
+src/main/codex/configuration/settings/codex-config-mirror.ts
+  s_dda0d36f74921a::t_aa1c512e549045 81,120-124,255-256
+src/main/composio/composio-events-ingress.ts
+  s_dda0d36f74921a::t_21b8a2d68b3628 7
+src/main/connector-cloud/bots-cloud-client.ts
+  s_dda0d36f74921a::t_9ba177ae74a8b1 40
+src/main/connector-cloud/connector-connect-trips.ts
+  s_dda0d36f74921a::t_d2f99ae33e31cf 10
+src/main/connector-cloud/connector-connect.ts
+  s_dda0d36f74921a::t_d6e5202e46ae76 13,18
+src/main/dots-memory/memory-index-worker.ts
+  s_dda0d36f74921a::t_5c34bfdb8c8156 63-64
+src/main/dots-memory/memory-state-worker.ts
+  s_dda0d36f74921a::t_d1fb2ee710ffff 63-64,76,102
+src/main/hermes/hermes-transcript-import.ts
+  s_dda0d36f74921a::t_c61d64ee9d8d33 79
+src/main/ipc/pty/host-env/inherited-orca-identity-env.ts
+  s_dda0d36f74921a::t_1f6bb18cf551f9 16,31
+src/main/ipc/ssh/ssh-ipc-context.ts
+  s_dda0d36f74921a::t_3ae8db1ffebdd7 1,29-34
+src/main/ipc/ssh/ssh.ts
+  s_dda0d36f74921a::t_289ced989c25a1 1,75,161
+src/main/jira/jira-issue-mapping.ts
+  s_dda0d36f74921a::t_588c12c1622543 188
+src/main/jira/markdown-adf.ts
+  s_dda0d36f74921a::t_1a31867830d5bd 38
+src/main/linear/accounts/linear-login-store.ts
+  s_dda0d36f74921a::t_32e2e34a083709 12,23
+src/main/native-chat/agent-session-journal/journal-domain-display-closure.ts
+  s_dda0d36f74921a::t_106e7686a7ea92 64
+src/main/native-chat/agent-session-journal/journal-evidence-worker.ts
+  s_dda0d36f74921a::t_b0699363b0814e 53-54
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-create-entry.ts
+  s_dda0d36f74921a::t_e423a2ce932b02 2,10,13
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-create.ts
+  s_dda0d36f74921a::t_b12f5572dd04db 1,171-174,196,268,278
+src/main/native-chat/agent-session-wire/structured-agent-session-host-initialization.ts
+  s_dda0d36f74921a::t_4761599bd7de9c 135
+src/main/o2/o2-chrome-credential-worker.ts
+  s_dda0d36f74921a::t_42bd893f40a7d4 24
+src/main/orca-profiles/cloud-session/profile-cloud-session-refresh.ts
+  s_dda0d36f74921a::t_bfe8b8a1d95be6 29-42
+src/main/orca-profiles/profile-cloud-login-ticket.ts
+  s_dda0d36f74921a::t_09e1640ea635cc 33
+src/main/plugins/plugin-assistant-profile-binding-worker.ts
+  s_dda0d36f74921a::t_556ee72acd3c82 45-46
+src/main/projections/assistant-projection-worker.ts
+  s_dda0d36f74921a::t_9f8fc23ac979e9 58-59
+src/main/pty/shell-startup/wsl-orca-env.ts
+  s_dda0d36f74921a::t_4ba4de29df2f29 18
+src/main/runtime/agent-session/environment/runtime-account-controller.ts
+  s_dda0d36f74921a::t_d86e69c33ca848 299-311,313,315,317
+src/main/runtime/agent-session/installation/structured-agent-session-runtime.ts
+  s_dda0d36f74921a::t_b7e10f651be0b7 186
+src/main/runtime/assistant-memory-journal-host.ts
+  s_dda0d36f74921a::t_61709991cb3da2 4
+src/main/runtime/dots-router-issue-maintenance.test.ts
+  s_dda0d36f74921a::t_48c2633370c819 15
+src/main/runtime/dots-router-issue-maintenance.ts
+  s_dda0d36f74921a::t_092592f03f78a6 4,21
+src/main/runtime/dots-router-local-machine.test.ts
+  s_dda0d36f74921a::t_8394530a49a378 6
+src/main/runtime/dots-router-local-machine.ts
+  s_dda0d36f74921a::t_e9049892ced483 2,17
+src/main/runtime/dots-router-pending-poll-host.ts
+  s_dda0d36f74921a::t_43a6b82706b236 35,156,221
+src/main/runtime/group-chat/group-routed-issue-questions.ts
+  s_dda0d36f74921a::t_e7b6e01b6d5f09 51-54
+src/main/runtime/hosts/platform-probe/host-descriptor.ts
+  s_dda0d36f74921a::t_f0ffe83e503a4f 2,37-40,62-73
+src/main/runtime/multica/issue-schema-worker.ts
+  s_dda0d36f74921a::t_76ea301489ad29 40-41
+src/main/runtime/orca-runtime.ts
+  s_dda0d36f74921a::t_923c2ac2fe998a 1-2,108-109
+src/main/runtime/orchestration/federation/runtime-federation-operations.ts
+  s_dda0d36f74921a::t_9ac38dde6ad227 10-19,22,66,71
+src/main/runtime/orchestration/legacy-remote-home/federated-worker-start.ts
+  s_dda0d36f74921a::t_f5e2da9d66c116 31-32
+src/main/runtime/orchestration/mailbox/structured-pointer/structured-mailbox-pointer-delivery.ts
+  s_dda0d36f74921a::t_5b68c1563389e3 1
+src/main/runtime/rpc/core.ts
+  s_dda0d36f74921a::t_eaddfb3e6dc30f 146
+src/main/runtime/rpc/dispatcher.ts
+  s_dda0d36f74921a::t_94131f94c8d4d7 31-34
+src/main/runtime/rpc/methods/bots-agent-choices.ts
+  s_dda0d36f74921a::t_3fba89098f6070 84
+src/main/runtime/rpc/methods/bots-connect.ts
+  s_dda0d36f74921a::t_2794cf34d74a0e 19
+src/main/runtime/rpc/methods/orchestration/messaging/check-direct.ts
+  s_dda0d36f74921a::t_14a06bbe89e602 102
+src/main/runtime/rpc/orchestration/callers/orchestration-acting-session-record.ts
+  s_dda0d36f74921a::t_0dd54e627ae4bd 35
+src/main/runtime/runtime-project-group-dependencies.ts
+  s_dda0d36f74921a::t_e1ae835ede1edb 37-38
+src/main/runtime/workspaces/process-listing/workspace-process-listing.ts
+  s_dda0d36f74921a::t_9a2d3f423ad917 1,68-69
+src/main/runtime/workspaces/workspace-structured-session-host.ts
+  s_dda0d36f74921a::t_654d7867dc4c1a 24,183-191
+src/main/skills/bundled-skill-install/bundled-skill-plan.ts
+  s_dda0d36f74921a::t_03a8f08aff5e12 31
+src/main/startup/connector-link-deep-link.ts
+  s_dda0d36f74921a::t_faacbbbd6378fd 3
+src/main/startup/main-process-state.ts
+  s_dda0d36f74921a::t_c8ba8d675c0f7a 42
+src/main/webhooks/webhook-call-file.ts
+  s_dda0d36f74921a::t_dce1d52067550c 8
+src/main/webhooks/webhook-call-runs.ts
+  s_dda0d36f74921a::t_4de03a4f75aae7 14
+src/main/webhooks/webhook-cloud-routes.ts
+  s_dda0d36f74921a::t_f166bfd9515bae 3
+src/main/webhooks/webhook-host-service.ts
+  s_dda0d36f74921a::t_1f806d19ead4fa 6
+src/main/webhooks/webhook-rule-check.ts
+  s_dda0d36f74921a::t_31cc4811b7e71e 5
+src/main/worker-threads/worker-thread-roles.ts
+  s_dda0d36f74921a::t_4a0d7508aa79f3 4,16,18,22-26,30
+src/renderer/src/components/dots/console/DotsConsoleRecordActions.tsx
+  s_dda0d36f74921a::t_0f5bc3723d3d4a 3
+src/renderer/src/components/floating-terminal/trigger/FloatingTerminalToggleButton.tsx
+  s_dda0d36f74921a::t_5eac7d03cb1fb5 97-99,204-206
+src/renderer/src/components/floating-terminal/trigger/floating-terminal-trigger-position.ts
+  s_dda0d36f74921a::t_39387669c437f9 6,107-140
+src/renderer/src/components/new-workspace/use-composer-quick-agent.ts
+  s_dda0d36f74921a::t_e907bceb2312aa 11
+src/renderer/src/components/sidebar/chrome/SidebarNav.tsx
+  s_dda0d36f74921a::t_fea465f529947c 27
+src/renderer/src/components/sidebar/workspace-actions/deletion/RemoveFolderDialog.tsx
+  s_dda0d36f74921a::t_e894fb764a3f70 20
+src/renderer/src/web/preload-api/workspaces/web-worktree-attachment-write-support.ts
+  s_dda0d36f74921a::t_61255088e9a434 11
+src/shared/agent-session/journal/agent-session-journal-types.ts
+  s_dda0d36f74921a::t_339fdb56031fad 486-491
+src/shared/bots/bot-activity-model.ts
+  s_dda0d36f74921a::t_c5f2eb800c22f1 204,208
+src/shared/native-chat/input/commands/native-chat-agent-profiles.ts
+  s_dda0d36f74921a::t_56b8cb3b438c0e 69-74
+src/shared/settings/global-settings-base.ts
+  s_dda0d36f74921a::t_638c5fb99ad47f 1-5,50-51,84-87
+src/shared/terminal/input/terminal-composer-draft.ts
+  s_dda0d36f74921a::t_292f17dcb52fa7 125-134,145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "393dd660e50fd141c941f73682307f803b062c49",
+  "prompts": {},
+  "sessions": {
+    "s_dda0d36f74921a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20649-718b-7a43-9675-e52ae942f690",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

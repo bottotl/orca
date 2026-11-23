@@ -1,0 +1,20 @@
+config/scripts/build/mobile-web-app/verify-mobile-web-app-bundle.mjs
+  h_3e97fd1e211a54 37-38
+src/main/ipc/ssh/ssh.ts
+  h_3e97fd1e211a54 32,34
+src/main/pty/shell-startup/wsl-orca-env.ts
+  h_3e97fd1e211a54 18-21
+src/renderer/src/components/sidebar/workspace-actions/deletion/RemoveFolderDialog.tsx
+  h_3e97fd1e211a54 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5742867813c17521273de108cf3e6ccd2f01562a",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+src/cli/workspaces/tasks-issue-foundation.ts
+  s_bfee3bf85b8dc4::t_02242908cdf833 20
+src/main/runtime/rpc/methods/issue-dots-context.ts
+  s_bfee3bf85b8dc4::t_02242908cdf833 77
+skill-guides/baymax-cli.md
+  s_bfee3bf85b8dc4::t_988ab82f480b97 26
+src/shared/multica/issue-dots-foundation.ts
+  s_bfee3bf85b8dc4::t_02242908cdf833 16
+src/main/runtime/rpc/methods/issue-dots-foundation.ts
+  s_bfee3bf85b8dc4::t_02242908cdf833 39,41,59,62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "684b9021cea857d70c219bfd978c4b7be0e22cc8",
+  "prompts": {},
+  "sessions": {
+    "s_bfee3bf85b8dc4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2067e-7d0a-7ef1-aac5-617523a173a8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

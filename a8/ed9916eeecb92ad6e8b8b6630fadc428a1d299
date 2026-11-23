@@ -1,0 +1,88 @@
+config/scripts/development/web-client/dev-web-client-freshness.mjs
+  s_ca86c4e1a4e85d::t_e955a35aac53a5 6
+  s_ca86c4e1a4e85d::t_69d549fe9ff014 7-9
+  s_ca86c4e1a4e85d::t_228d272cab1cb2 10-11
+config/vite.fixtures.config.ts
+  s_ca86c4e1a4e85d::t_83a27f8240354e 3
+config/electron-builder.config.cjs
+  s_ca86c4e1a4e85d::t_8bbbd492db31eb 350
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_ca86c4e1a4e85d::t_59defeb70a3d8a 7
+  s_ca86c4e1a4e85d::t_cb0ad3b4cd3358 162
+src/shared/group-chat/group-member-session-bind-operation-id.ts
+  s_ca86c4e1a4e85d::t_b7d7b5b78c0f7a 1,8,11-26,37
+  s_ca86c4e1a4e85d::t_9585ec03200fde 2-7,9-10,27-36
+config/scripts/development/web-client/dev-web-client-freshness.test.mjs
+  s_ca86c4e1a4e85d::t_b18b0f4680b983 26
+src/main/runtime/group-chat/group-conversation-squad-drain.ts
+  s_ca86c4e1a4e85d::t_5cc47f0cd9a5e3 4
+  s_ca86c4e1a4e85d::t_d906e4a3006c8d 115
+src/renderer/src/components/native-chat/viewport/find/use-native-chat-find-matches.ts
+  s_ca86c4e1a4e85d::t_b8333cde349af9 8,11,16
+src/shared/remote-runtime/remote-runtime-sealed-frame.ts
+  s_ca86c4e1a4e85d::t_42a88d50a5825f 6-8,10-11
+  s_ca86c4e1a4e85d::t_d9fbcc74bc87cb 65-66,69,71
+  s_ca86c4e1a4e85d::t_07bee976ce411f 9
+  s_ca86c4e1a4e85d::t_4c7acb5d44ffff 67-68
+package.json
+  s_ca86c4e1a4e85d::t_f69bbcf1816f65 122
+src/main/index.ts
+  s_ca86c4e1a4e85d::t_6c5b77f73b163b 1
+src/shared/remote-runtime/e2ee/paired-e2ee-compressed-frame.ts
+  s_ca86c4e1a4e85d::t_0750b2be056770 13-23,27-28
+src/main/plugins/assistant-source-follow-up-session-invocation.ts
+  s_ca86c4e1a4e85d::t_aa76936ef225af 7
+config/scripts/development/web-client/prepare-dev-web-client.mjs
+  s_ca86c4e1a4e85d::t_8b191630d6b9c7 50
+src/cli/index.ts
+  s_ca86c4e1a4e85d::t_620532696175b5 2
+src/shared/group-chat/group-member-session-bind.ts
+  s_ca86c4e1a4e85d::t_baca1ef785e81a 12-13
+  s_ca86c4e1a4e85d::t_c768a910e1ea52 32
+src/renderer/src/web/CloudWorkbenchDotsPanel.test.tsx
+  s_ca86c4e1a4e85d::t_8a9caa908caa23 16
+src/shared/remote-runtime/requests/remote-runtime-subscription-frame-router.test.ts
+  s_ca86c4e1a4e85d::t_7d89c7dac7ede3 8-9
+  s_ca86c4e1a4e85d::t_44ad8fb28d81c8 10-12
+  s_ca86c4e1a4e85d::t_1dda3649c53579 16
+config/scripts/web-build/execution/run-vite-web-build.mjs
+  s_ca86c4e1a4e85d::t_073b92ece859f1 16
+config/knip.json
+  s_ca86c4e1a4e85d::t_7ebc46605b80ef 35
+src/shared/remote-runtime/e2ee/node/register-node-compressed-frame-codec.ts
+  s_ca86c4e1a4e85d::t_d37860d66dc6ba 2
+  s_ca86c4e1a4e85d::t_05df7980542b4e 1,3-5
+src/shared/dots-source-follow-up-operation-id.ts
+  s_ca86c4e1a4e85d::t_4fd486214d711d 1-11
+src/shared/group-chat/group-member-session-bind.test.ts
+  s_ca86c4e1a4e85d::t_a0047702e99077 118
+  s_ca86c4e1a4e85d::t_b4c7fa91505c12 125-131
+  s_ca86c4e1a4e85d::t_f7a176db180c8c 2-3
+  s_ca86c4e1a4e85d::t_f70b2da56cc3d6 51-58
+src/renderer/src/components/editor/markdown-preview/search/markdown-preview-search.ts
+  s_ca86c4e1a4e85d::t_4f75d6bd5607de 9
+  s_ca86c4e1a4e85d::t_0d5afde41f0e78 27,32
+vite.web.config.mts
+  s_ca86c4e1a4e85d::t_aad118acdf8174 1-49
+docs/agents-md-refs/component-fixtures.md
+  s_ca86c4e1a4e85d::t_1889b5f7f5ae82 44
+src/renderer/src/lib/text-search/text-search-highlight-styles.ts
+  s_ca86c4e1a4e85d::t_fe0bb43057dca6 3-4,30-41
+  s_ca86c4e1a4e85d::t_687415b968dd33 1-2,5-29,42-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a8ed9916eeecb92ad6e8b8b6630fadc428a1d299",
+  "prompts": {},
+  "sessions": {
+    "s_ca86c4e1a4e85d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6da63aaf-eaa5-40cd-9754-55cdb35a8a91",
+        "model": "deepseek/deepseek-flash"
+      },
+      "human_author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

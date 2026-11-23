@@ -1,0 +1,32 @@
+src/cli/orchestration/recovery/orchestration-mutation-recovery.ts
+  s_ca86c4e1a4e85d::t_b115d87a8e59fe 253
+src/main/runtime/rpc/methods/preflight/installed-agents.integration.test.ts
+  s_ca86c4e1a4e85d::t_028e95d78630ea 82-88
+  s_ca86c4e1a4e85d::t_730510eef11c43 12
+  s_ca86c4e1a4e85d::t_a6caaa2882b107 135-137,140
+src/cli/orchestration/recovery/orchestration-mutation-recovery.test.ts
+  s_ca86c4e1a4e85d::t_deab8a6d44f6b7 242
+  s_ca86c4e1a4e85d::t_abe1e26dfc550b 254
+src/cli/index-workspace-owner-choice.test.ts
+  s_ca86c4e1a4e85d::t_6a772a4a0d83f5 118
+  s_ca86c4e1a4e85d::t_2fb904b29b9f00 328
+  s_ca86c4e1a4e85d::t_9e17cf06e86d37 360
+src/cli/handlers/agent-hooks.test.ts
+  s_ca86c4e1a4e85d::t_07c890a422f824 150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3b16f2b1a128d3e8de6ba2595bdb94f47501b540",
+  "prompts": {},
+  "sessions": {
+    "s_ca86c4e1a4e85d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6da63aaf-eaa5-40cd-9754-55cdb35a8a91",
+        "model": "deepseek/deepseek-flash"
+      },
+      "human_author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

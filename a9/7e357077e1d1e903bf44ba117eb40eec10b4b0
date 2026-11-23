@@ -1,0 +1,40 @@
+src/renderer/src/store/slices/right-sidebar/right-sidebar-route.ts
+  s_ca86c4e1a4e85d::t_ba84f7adc8fd0e 44-45
+src/shared/rpc-contract/client-ui/client-ui-params.ts
+  s_ca86c4e1a4e85d::t_ba84f7adc8fd0e 51-52
+src/shared/ui-chrome-types.ts
+  s_ca86c4e1a4e85d::t_ba84f7adc8fd0e 109
+src/renderer/src/components/right-sidebar/right-sidebar-panel-content.tsx
+  s_ca86c4e1a4e85d::t_ba84f7adc8fd0e 23,56
+src/renderer/src/components/right-sidebar/project-status/use-project-status.ts
+  s_ca86c4e1a4e85d::t_e81a19eeee8c21 1-100,104-151,153-173,175
+  s_ca86c4e1a4e85d::t_dc91f961a3fdf7 101-103,174
+  s_ca86c4e1a4e85d::t_c11f6f8c8cea14 152
+src/renderer/src/components/right-sidebar/project-status/ProjectStatusPanel.tsx
+  s_ca86c4e1a4e85d::t_e9e2364712b759 1-171
+src/renderer/src/components/right-sidebar/activity-bar/use-right-sidebar-activity-items.ts
+  s_ca86c4e1a4e85d::t_fb416fa50012bc 2,119-123
+  s_ca86c4e1a4e85d::t_38c9ff5fdf9704 124
+src/renderer/src/components/right-sidebar/project-status/project-status-model.ts
+  s_ca86c4e1a4e85d::t_7613cc085ad594 8
+  s_ca86c4e1a4e85d::t_baf0dfe5ad9160 1-5
+  s_ca86c4e1a4e85d::t_4a4b76bdabd4c7 6-7,9-83
+src/renderer/src/components/right-sidebar/project-status/ProjectStatusTab.tsx
+  s_ca86c4e1a4e85d::t_e5d309351d0cd7 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a97e357077e1d1e903bf44ba117eb40eec10b4b0",
+  "prompts": {},
+  "sessions": {
+    "s_ca86c4e1a4e85d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6da63aaf-eaa5-40cd-9754-55cdb35a8a91",
+        "model": "opendesign/deepseek-v4.1-flash"
+      },
+      "human_author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

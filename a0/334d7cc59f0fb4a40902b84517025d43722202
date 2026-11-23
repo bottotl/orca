@@ -1,0 +1,26 @@
+src/main/dots-memory/memory-consolidation-apply.ts
+  h_3e97fd1e211a54 133,142-145
+src/main/dots-memory/memory-entry-lineage-database.ts
+  h_3e97fd1e211a54 1,5,12-15,29-30,63-103,140
+src/main/dots-memory/memory-entry-source-lineage.test.ts
+  h_3e97fd1e211a54 6,138-169
+src/main/dots-memory/memory-entry-source-lineage.ts
+  h_3e97fd1e211a54 31-32,68
+src/main/dots-memory/memory-forget-worker-command.ts
+  h_3e97fd1e211a54 8-9,38-49
+src/main/dots-memory/memory-forget-worker-entry.ts
+  h_3e97fd1e211a54 1,66-69,115-123
+src/main/dots-memory/memory-lineage-worker-commands.ts
+  h_3e97fd1e211a54 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a0334d7cc59f0fb4a40902b84517025d43722202",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

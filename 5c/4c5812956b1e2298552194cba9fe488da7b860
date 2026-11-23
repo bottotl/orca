@@ -1,0 +1,206 @@
+src/main/ipc/jd-sso-handlers.ts
+  s_c4f79bf207df0f::t_c7fa9903c0d0d5 194,205,224,259,263
+  s_c4f79bf207df0f::t_cfefa6d105ff6a 93-99,196-198,260-261
+  s_c4f79bf207df0f::t_efaa172385fc89 193,195,199-202
+  s_c4f79bf207df0f::t_3e5bab3568df5e 203,262,264-265
+src/renderer/src/components/dots/connections/DotsConnectedApps.test.tsx
+  s_8e9068f2439de4::t_7568c398b48b1f 2,4,18-27,29,31-32,38-39,47-49,73,75-79,81-100,104,106-116,118-120
+src/renderer/src/components/dots/sidebar/dots-sidebar.css
+  s_671be3cb184baf::t_1d7a9bb5f9d277 313-319
+  s_671be3cb184baf::t_dfa20adbf9cd24 320-324
+src/shared/dots-desktop-conversation-client.ts
+  s_671be3cb184baf::t_ee385a09d33e60 18,29-30,36-41,48-50,121-144
+  s_671be3cb184baf::t_2c63c70a8f5b3d 31-35
+  s_671be3cb184baf::t_b77372b6a3d469 4,8,145
+src/shared/multica/role-status.ts
+  s_671be3cb184baf::t_edfcda430723e6 11
+src/renderer/src/i18n/locales/zh.json
+  s_671be3cb184baf::t_9ff6ef623a950e 2-19
+src/main/jdme-sandbox-slots/dots-cloud-apps.ts
+  s_671be3cb184baf::t_2c63c70a8f5b3d 11-13
+  s_8e9068f2439de4::t_2a3a0f123b48a2 22-23
+  s_671be3cb184baf::t_1d4c5d90d8d602 1-10,14-21,24
+src/main/jdme-sandbox-slots/dots-cloud-worklines.ts
+  s_671be3cb184baf::t_2c63c70a8f5b3d 4-178
+  s_671be3cb184baf::t_70395c7cbbb446 1-3,179-180
+src/renderer/src/dabai-dots.tsx
+  s_671be3cb184baf::t_ec3b97146f14cd 17,19,26,71,109-111,153,178-179,181-182,186,195-199,201-203,234,236-244,262-263,265-267,271
+  s_671be3cb184baf::t_2c63c70a8f5b3d 161-173,228-232,245-261,322-329
+  s_671be3cb184baf::t_bbc7cccd6ead4a 2-3,14-15,22-24,72-108,154-160,194,200,320-321,330-338
+  s_671be3cb184baf::t_a53c7754386c1b 34,64,177,187-190
+  s_c4f79bf207df0f::t_efaa172385fc89 41
+  s_c4f79bf207df0f::t_cfefa6d105ff6a 42-44
+  s_671be3cb184baf::t_10e8d4535bd371 20-21,316-319,339-341
+src/preload/api/jd-sso-api.ts
+  s_c4f79bf207df0f::t_efaa172385fc89 5
+src/renderer/src/components/dots/DotsWorklineMarketplace.tsx
+  s_ca4f70636ebb8d::t_a61300d1720a28 1-23,29-32
+  s_671be3cb184baf::t_88deb1b3cc0a4b 24-27
+  s_671be3cb184baf::t_1c25353d2d7334 28
+src/renderer/src/components/dots/DotsWorklineCreateDialog.tsx
+  s_671be3cb184baf::t_697758bb617d59 64,84,133
+  s_671be3cb184baf::t_37f4e275d7c638 79-81
+  s_671be3cb184baf::t_748b37ed4a4efc 48-53,65-68,76-78,82-83,85-91,93-95,99-101,114-119,123-127
+  s_671be3cb184baf::t_edfcda430723e6 46
+  s_671be3cb184baf::t_6de5aed647cd9c 1-45,47,54-63,69-75,92,96-98,102-113,120-122,128-132,134-140
+src/main/jdme-sandbox-slots/dots-cloud-frame.ts
+  s_671be3cb184baf::t_2c63c70a8f5b3d 4-53
+  s_671be3cb184baf::t_03a15eb25c91b0 1-3,54-94
+src/renderer/src/components/dots/connections/dots-app-source-frame.ts
+  s_8e9068f2439de4::t_2a3a0f123b48a2 36,66
+  s_8e9068f2439de4::t_71586c47bce675 3-8,61-65
+src/renderer/src/components/multica/roles/role-avatar-shapes.ts
+  s_671be3cb184baf::t_9ff6ef623a950e 1-99
+src/renderer/src/components/dots/sidebar/DotsSidebar.tsx
+  s_671be3cb184baf::t_a53c7754386c1b 6,39,46
+  s_671be3cb184baf::t_14769609aef679 19,21,24,30-31,33,43-45,54,93-95,119,121
+  s_671be3cb184baf::t_10e8d4535bd371 5,7,20,32,50,63-74
+  s_671be3cb184baf::t_9209c105a5c03b 11
+src/renderer/src/components/multica/roles/role-avatar-gallery.tsx
+  s_671be3cb184baf::t_9ff6ef623a950e 3-4,40,44-59,61-76
+src/renderer/src/components/dots/avatar/avatar-shapes.ts
+  s_671be3cb184baf::t_9ff6ef623a950e 1-66
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_671be3cb184baf::t_9ff6ef623a950e 2-19
+src/renderer/src/components/dots/connections/DotsConnectedApps.tsx
+  s_8e9068f2439de4::t_39f921553da33f 14-20,38,41,46-47,55,60,73,78,80,83-87,111-113,133-140,142-150,156-159,166,169,173,179-183,190,199-200,202-208,210,215,221-226,228-247,290-294,313,316-317,319,321-325,339,342-350,353-360
+  s_8e9068f2439de4::t_1187ccdaa06e4f 302-305,351-352
+  s_c4f79bf207df0f::t_cfefa6d105ff6a 25-33,249,299-301,307-309,337
+  s_8e9068f2439de4::t_ffe1555e942e8b 21
+  s_c4f79bf207df0f::t_523ccef386560d 24
+  s_8e9068f2439de4::t_bd69ec9d6a39f0 340-341
+  s_8e9068f2439de4::t_710b1c7ce9fde3 361-362
+  s_ca4f70636ebb8d::t_c4427a99941756 2,248,254,281,297,326-336,338
+src/renderer/src/components/dots/connections/dots-app-source-frame.test.ts
+  s_8e9068f2439de4::t_a36d1051ba3eb6 1-35
+src/renderer/src/components/multica/roles/role-avatar-grid-keyboard.ts
+  s_671be3cb184baf::t_9ff6ef623a950e 1-35
+src/renderer/src/components/multica/roles/role-avatar-preset-button.tsx
+  s_671be3cb184baf::t_9ff6ef623a950e 1-42
+src/preload/api/jd-sso-bridge.ts
+  s_c4f79bf207df0f::t_efaa172385fc89 10
+src/renderer/src/components/dots/sidebar/DotsRoleRow.tsx
+  s_671be3cb184baf::t_1d7a9bb5f9d277 2,15-21
+src/renderer/src/components/dots/sidebar/DotsSessionRow.tsx
+  s_671be3cb184baf::t_dfa20adbf9cd24 3-4,10,12,22-29
+  s_671be3cb184baf::t_748b37ed4a4efc 17-21,30-32
+src/renderer/src/components/multica/role-icon.tsx
+  s_671be3cb184baf::t_9ff6ef623a950e 1,5-7,13-15,21-22,24-41,43,46-47
+src/renderer/src/components/dots/connections/dots-app-source.ts
+  s_8e9068f2439de4::t_84d05e7bcce3d7 43-46
+  s_8e9068f2439de4::t_71586c47bce675 40-42,47-51
+  s_8e9068f2439de4::t_2a3a0f123b48a2 17-18,23-39,53-55,68,70-71,75-79,81
+  s_8e9068f2439de4::t_f47af065a67eda 52
+  s_8e9068f2439de4::t_1187ccdaa06e4f 62,72-74
+  s_8e9068f2439de4::t_508c0da1d2451c 11-12
+src/renderer/src/components/dots/DotsWorklineCreateDialog.test.tsx
+  s_671be3cb184baf::t_cf994e16c8e0ad 1-29
+src/main/runtime/rpc/methods/role-status.ts
+  s_671be3cb184baf::t_edfcda430723e6 60-74
+  s_671be3cb184baf::t_7eb84475b4975e 47
+tools/joyme-bridge/collect-summary.py
+  s_c4f79bf207df0f::t_efaa172385fc89 38-55,170-171
+src/shared/dots-conversation.ts
+  s_671be3cb184baf::t_899805bd9bc4d8 237-244,255-257,275-276
+  s_671be3cb184baf::t_2c63c70a8f5b3d 245-254
+  s_67019f5776c9c5::t_20cfce4f8c350c 278-279,282
+  s_671be3cb184baf::t_1e39cf00947ee6 9,19-20,58-59,280-281
+src/renderer/src/runtime/native-chat/naming/structured-conversation-name.ts
+  s_671be3cb184baf::t_748b37ed4a4efc 44-46
+  s_671be3cb184baf::t_edfcda430723e6 42-43,47-49
+src/renderer/src/components/dots/IndependentDotsConversation.tsx
+  s_671be3cb184baf::t_9209c105a5c03b 31,60,69,105,122,124
+src/renderer/src/i18n/locales/en.json
+  s_671be3cb184baf::t_9ff6ef623a950e 2-19
+src/renderer/src/web/CloudRoleTemplateMarketplace.tsx
+  s_ca4f70636ebb8d::t_32a53c75b0d320 357-361,371-385
+  s_ca4f70636ebb8d::t_a61300d1720a28 21-22,30-34,124,134,140,143,157,162-165,167-183
+  s_671be3cb184baf::t_1c25353d2d7334 185-217
+src/renderer/src/components/dots/avatar/DotsAvatar.tsx
+  s_671be3cb184baf::t_9ff6ef623a950e 5-10,14-22,24-25,35,39-43,51-89
+src/renderer/src/components/dots/DotsCloudMainChat.tsx
+  s_671be3cb184baf::t_9209c105a5c03b 6-7,14-15,19,40
+src/shared/dots-timeline.ts
+  s_67019f5776c9c5::t_1ea41d755d26f4 2,4-9,17-18
+  s_671be3cb184baf::t_506f013b707519 1,3,10-16
+src/main/node-runtime/jingme-unread-summary.ts
+  s_c4f79bf207df0f::t_cfefa6d105ff6a 63-67
+  s_c4f79bf207df0f::t_efaa172385fc89 30,57-62,68-74
+src/renderer/src/components/multica/roles/role-avatar-presets.ts
+  s_671be3cb184baf::t_9ff6ef623a950e 1-2,24-30,52-53
+src/renderer/src/components/dots/DotsLegacyWorklines.tsx
+  s_671be3cb184baf::t_dfa20adbf9cd24 121
+  s_671be3cb184baf::t_7eb84475b4975e 26
+  s_671be3cb184baf::t_14769609aef679 1-3,8-11,13-25,27-37,39-111,113,124
+  s_671be3cb184baf::t_edfcda430723e6 4-7,12,38,112,114,116-120,122
+  s_671be3cb184baf::t_32700c6ec3c617 115
+  s_671be3cb184baf::t_f5bbb55b0a81aa 123
+src/renderer/src/components/dots/connections/icons/dsh-bundle.svg
+  s_c4f79bf207df0f::t_8ebd94be4e1435 1-2
+src/renderer/src/components/dots/sidebar/DotsSidebarMark.tsx
+  s_671be3cb184baf::t_1d7a9bb5f9d277 8-9,14,17-23,25
+src/renderer/src/components/dots/connections/dots-connected-apps.css
+  s_c4f79bf207df0f::t_3fb39935a48931 1-13,15-21,23-100,129-130,134,172-180
+src/renderer/src/components/dots/connections/icons/alert-inbox.svg
+  s_c4f79bf207df0f::t_8877659bc4eac6 1-2
+src/renderer/src/components/dots/connections/icons/superagent.svg
+  s_c4f79bf207df0f::t_24af90bebaf07c 1-2
+src/renderer/src/components/dots/sidebar/DotsAccountMenu.tsx
+  s_c4f79bf207df0f::t_f35cc983180d3e 2,84-85,88,92-99,106,121-135,143-147
+src/main/jdme-sandbox-slots/dots-cloud-worklines.test.ts
+  s_671be3cb184baf::t_d906cb16bc62ef 1-108
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_671be3cb184baf::t_b7019ff30a2d2d 42-49,96-101,104
+src/renderer/src/components/dots/DotsPrivateRoleConversation.tsx
+  s_671be3cb184baf::t_d7485a5c54b811 3,7,12,15,18-19,22,27,30,34-48
+src/renderer/src/components/dots/connections/DotsAppIcon.tsx
+  s_ca4f70636ebb8d::t_69a60f77abb143 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5c4c5812956b1e2298552194cba9fe488da7b860",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_671be3cb184baf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0f-b02c-7532-b1de-f4794fa9a10b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_8e9068f2439de4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff11-ea1c-7b41-bae2-3ba0ace391ce",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_c4f79bf207df0f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fe72-d9b6-77d3-bd47-fd1030026919",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_ca4f70636ebb8d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff12-ca70-7ae0-897e-ddd7ba73e0bb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+src/renderer/src/components/sidebar/PluginNavigationEntries.test.tsx
+  s_671be3cb184baf::t_aad826a9ed1e52 56
+src/renderer/src/components/sidebar/SidebarNav.test.tsx
+  s_671be3cb184baf::t_10517b65e8e44a 31,35,43-53
+src/renderer/src/components/sidebar/SidebarNav.tsx
+  s_671be3cb184baf::t_34c5ce55481ea2 27,93-95,162-186
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1f1760d887321178e2f169589836b2f99d7f56d8",
+  "prompts": {},
+  "sessions": {
+    "s_671be3cb184baf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0f-b02c-7532-b1de-f4794fa9a10b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "unknown"
+    }
+  }
+}

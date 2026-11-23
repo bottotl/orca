@@ -1,0 +1,57 @@
+src/renderer/src/dabai-dots.tsx
+  s_b22e9b60b7d575::t_04fbc88449c2a8 13-14,19,83-86,196-200,246-250,252,269,382,385
+vendor/jft0m-plugin-jd
+  s_35c07c4162acfc::t_6a8eb4556e8210 1
+src/main/jdme-sandbox-slots/jdme-dots-conversation.test.ts
+  s_b22e9b60b7d575::t_0af65393641ed3 419-442
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_b22e9b60b7d575::t_bb55c9b6a2184a 99,169-186,189
+src/packages/dots-runtime/scripts/build.mjs
+  s_b22e9b60b7d575::t_5ece1fddec2581 65-70,77-81,89-91,93
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_b22e9b60b7d575::t_5ad39995358785 21,108
+src/packages/dots-runtime/src/jdme-summary-card-route.ts
+  s_b22e9b60b7d575::t_31021e55a54597 63,71
+src/packages/dots-runtime/test/packaged-integrations.test.mjs
+  s_b22e9b60b7d575::t_bef87b704be146 13
+src/renderer/src/components/dots/CloudDotsChat.tsx
+  s_b22e9b60b7d575::t_950a9374989bc4 34-35,43,188,222,239
+src/renderer/src/components/dots/DotsCloudMainChat.tsx
+  s_b22e9b60b7d575::t_5f580c81d9c985 1,4-7,18,23,32-40,44,54
+src/renderer/src/components/dots/DotsProductSections.tsx
+  s_b22e9b60b7d575::t_6ea01da5147ed9 1,25-39
+src/renderer/src/components/dots/IndependentDotsConversation.product.test.tsx
+  s_b22e9b60b7d575::t_2a172b897feb5a 2,5-10,73-116
+src/renderer/src/components/dots/IndependentDotsConversation.tsx
+  s_b22e9b60b7d575::t_888e783cabc156 24-28,36,66,76,101,114,120-135,142
+src/renderer/src/components/dots/sidebar/DotsSidebar.tsx
+  s_b22e9b60b7d575::t_71d92f6de667a1 5,12-19,33-34,48,140-150
+src/shared/dots-conversation.ts
+  s_b22e9b60b7d575::t_8ef22b9819a38d 1,12,266-269
+src/shared/dots-desktop-conversation-client.ts
+  s_b22e9b60b7d575::t_a23db5911ba54b 30-33,131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e0415fc91ed82acb3144c2f90ebfe3beb253e1c2",
+  "prompts": {},
+  "sessions": {
+    "s_35c07c4162acfc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6ca-b3a8-7c31-8bab-36ef937efe70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_b22e9b60b7d575": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20635-fc84-7dc2-8351-9b8a5e031b8b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

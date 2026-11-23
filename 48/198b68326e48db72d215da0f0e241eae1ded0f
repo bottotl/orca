@@ -1,0 +1,16 @@
+config/scripts/orcad-distribution/server-bundle/orcad-worker-artifacts.test.mjs
+  h_3e97fd1e211a54 1-21
+src/shared/remote-runtime/orcad-distribution/orcad-artifacts.ts
+  h_3e97fd1e211a54 267,277-283
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "48198b68326e48db72d215da0f0e241eae1ded0f",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

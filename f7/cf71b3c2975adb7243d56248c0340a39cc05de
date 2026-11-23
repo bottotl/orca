@@ -1,0 +1,101 @@
+src/main/jdme-sandbox-slots/jdme-dots-conversation.test.ts
+  s_43cd2f43500439::t_1245e1777120e3 375-383,418-419,427-429
+  s_3765819b803b8a::t_84f39349cc6ce5 375-383,418-419,427-429
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_43cd2f43500439::t_b0fa3d3dbedb6b 142-150
+  s_3fb360d7c32d12::t_38fc0e32bbe37c 142-150
+src/main/native-chat/agent-session-wire/structured-agent-session-host-deletion.ts
+  s_43cd2f43500439::t_fc9efe2f0e0246 5,9-12,14,20-26,31,41-42,45,48-52,54-55,58-95,98-99,104-107,112-119
+  s_3fb360d7c32d12::t_4267b7014b7d37 5,9-12,14,20-26,31,41-42,45,48-52,54-55,58-95,98-99,104-107,112-119
+src/main/runtime/rpc/methods/role-private-sessions.test.ts
+  s_43cd2f43500439::t_9a84a1c39dac8e 6,110-115,191,219-257
+  s_3fb360d7c32d12::t_2f7e25fb44b200 6,110-115,191,219-257
+src/main/runtime/rpc/methods/role-status.ts
+  s_43cd2f43500439::t_65b70face3ab87 85,88-90,94-99,103-105
+  s_3fb360d7c32d12::t_de6a0aa7ed9a40 85,88-90,94-99,103-105
+src/packages/dots-runtime/src/desktop-worklines.ts
+  s_43cd2f43500439::t_9ff80b258f851e 41-42,57,109-111
+  s_85582c650d4df2::t_b30414f337e35e 41-42,57,109-111
+src/renderer/src/components/dots/DotsWorklineDeleteDialog.test.tsx
+  s_43cd2f43500439::t_906d4b7527ea37 1-47
+  s_c20d7740a92e03::t_13dfcfd7eb0160 1-47
+src/renderer/src/components/dots/DotsWorklineDeleteDialog.tsx
+  s_43cd2f43500439::t_f96eec81fc5ef5 1-78
+  s_3fb360d7c32d12::t_85f5d2cc5841d5 1-78
+src/renderer/src/runtime/multica-role-client.ts
+  s_43cd2f43500439::t_52483fc3604f6c 1,65-74
+  s_baebd4aaa78535::t_7af8fa4eaf1de3 1,65-74
+src/shared/dots-conversation.ts
+  s_43cd2f43500439::t_3f528a0ac67426 264
+  s_c5b965e3624e5e::t_47e90eb52981ca 264
+src/shared/dots-desktop-conversation-client.ts
+  s_43cd2f43500439::t_b5b8acffa1d924 19,27-28,39,140-145
+  s_c5b965e3624e5e::t_4b3cd48c834b3f 19,27-28,39,140-145
+src/shared/multica/role-status.ts
+  s_43cd2f43500439::t_1e2fdb09e6cf14 59-62
+  s_3fb360d7c32d12::t_77619847b602c4 59-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f7cf71b3c2975adb7243d56248c0340a39cc05de",
+  "prompts": {},
+  "sessions": {
+    "s_3765819b803b8a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a203df-5a0d-7381-ac0e-72418315d932",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_3fb360d7c32d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a203e5-d661-7072-9700-75c2fe372801",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_43cd2f43500439": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a203b4-9244-7cf1-b616-234249348d6c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_85582c650d4df2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a203e5-355b-7740-8a19-a79b9da65cee",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_baebd4aaa78535": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20280-fd39-7c20-9e38-d670c719e4c9",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_c20d7740a92e03": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f9cc-9609-7e30-bbeb-622adf5f40eb",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_c5b965e3624e5e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20322-6c23-7360-bf5c-cecb90213f3d",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

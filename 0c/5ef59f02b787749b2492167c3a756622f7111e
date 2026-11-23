@@ -1,0 +1,19 @@
+src/shared/plugins/artifacts/plugin-language-pack-artifact.test.ts
+  s_3765819b803b8a::t_dce09a50464d95 22,29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0c5ef59f02b787749b2492167c3a756622f7111e",
+  "prompts": {},
+  "sessions": {
+    "s_3765819b803b8a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a203df-5a0d-7381-ac0e-72418315d932",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

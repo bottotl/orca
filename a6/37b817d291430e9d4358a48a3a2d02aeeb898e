@@ -1,0 +1,63 @@
+src/shared/multica/role-status.ts
+  s_b9cfc254862292::t_38a1c5b291b49b 10-13,57
+src/main/runtime/rpc/methods/role-status.ts
+  s_b9cfc254862292::t_38a1c5b291b49b 1-2,8,62-64,74-78,80-85,87-90
+  s_b9cfc254862292::t_b159f75993f74f 163
+  s_5b57512e04a7bd::t_f1497486c89c30 46,50-51,79,86
+src/main/runtime/group-chat/group-conversation-squad-drain.ts
+  s_5b57512e04a7bd::t_f1497486c89c30 138-139
+src/main/runtime/multica/dots-system-role.ts
+  s_5b57512e04a7bd::t_f1497486c89c30 3,84-92,94-97,99-103,105-113,120
+src/main/runtime/rpc/methods/roles.ts
+  s_5b57512e04a7bd::t_f1497486c89c30 7,132,216-220,296-298,300,303
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_5b57512e04a7bd::t_f1e5240b099985 225-229,2100
+src/renderer/src/components/group-chat/GroupOwnedRolePanel.tsx
+  s_5b57512e04a7bd::t_b90d66f4028ed7 1,38,82-85
+src/main/runtime/group-chat/group-delivery-role-start.ts
+  s_5b57512e04a7bd::t_f1497486c89c30 35-36
+src/main/runtime/multica/role-schema.ts
+  s_5b57512e04a7bd::t_f1497486c89c30 12-15
+src/main/runtime/rpc/methods/role-private-sessions.test.ts
+  s_5b57512e04a7bd::t_bcfe5ba17fa9ce 1,157-193
+  s_b9cfc254862292::t_38a1c5b291b49b 84-93
+  s_c63f6233285050::t_2ef9ea5a5cfc89 94-101
+src/main/runtime/rpc/methods/structured-sessions/creation/structured-agent-session-create-handler.ts
+  s_5b57512e04a7bd::t_f1497486c89c30 67-68,81,84,90-91,111
+src/main/runtime/multica/role-store.ts
+  s_5b57512e04a7bd::t_f1497486c89c30 286-307,309-310
+src/renderer/src/components/group-chat/GroupRoleField.tsx
+  s_5b57512e04a7bd::t_b90d66f4028ed7 3,61-65,96,254-256,263,274
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "a637b817d291430e9d4358a48a3a2d02aeeb898e",
+  "prompts": {},
+  "sessions": {
+    "s_5b57512e04a7bd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f820-e2f0-7ef3-aa8f-537e875c27f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_b9cfc254862292": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f76c-f10c-78f3-a9d8-874a7118748a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_c63f6233285050": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f77a-e088-7083-9609-54f3b4c46b0a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

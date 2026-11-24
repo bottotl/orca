@@ -1,0 +1,37 @@
+src/renderer/src/components/dots/DotsBotSettings.tsx
+  s_671be3cb184baf::t_d2610eca2a7a3b 1-63
+src/renderer/src/components/dots/DotsTemplateCatalog.tsx
+  s_671be3cb184baf::t_970d7d191c14a7 1-161
+src/renderer/src/components/dots/DotsTemplateDraft.test.tsx
+  s_671be3cb184baf::t_3a360d50e31d61 1-63
+src/renderer/src/components/dots/DotsTemplateDraft.tsx
+  s_671be3cb184baf::t_5ab4d875123330 1-267
+src/renderer/src/components/dots/sidebar/DotsWorklineOrganization.tsx
+  s_671be3cb184baf::t_fcb0ef1b52ca24 2,29-35,125-130
+src/renderer/src/components/dots/sidebar/DotsWorklineSidebarRows.tsx
+  s_671be3cb184baf::t_9e8bc1e45adaf1 6,34-35,44,59-66
+src/renderer/src/i18n/locales/en.json
+  s_671be3cb184baf::t_788ba98179095b 32236-32262
+src/renderer/src/i18n/locales/zh.json
+  s_671be3cb184baf::t_63b184477ac0b3 24963-24989
+src/renderer/src/web/CloudRoleTemplateMarketplace.test.tsx
+  s_671be3cb184baf::t_c00ab8d18d4b97 85-108
+src/renderer/src/web/CloudRoleTemplateMarketplace.tsx
+  s_671be3cb184baf::t_af94ca86aeb44d 2,130,193,340-350,365
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d2d1fb4e3cf20c1dd76e117f1034b36f09ffad99",
+  "prompts": {},
+  "sessions": {
+    "s_671be3cb184baf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0f-b02c-7532-b1de-f4794fa9a10b",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

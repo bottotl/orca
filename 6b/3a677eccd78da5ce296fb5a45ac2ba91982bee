@@ -1,0 +1,77 @@
+src/main/codex/structured/launch/codex-structured-child-environment.test.ts
+  s_bb4dce271b0f0d::t_17673502dffce5 218-220
+  s_bb4dce271b0f0d::t_64fdde6758036b 76-77,89,111,212-217,221-233
+tools/joyme-bridge/connector_operations.py
+  s_bb4dce271b0f0d::t_8f6d2660fa629b 1-9,11-38,40-60
+  s_bb4dce271b0f0d::t_a8e4121fd44e93 10,39
+config/scripts/orcad-distribution/jd-tools/package-jd-tools.mjs
+  s_bb4dce271b0f0d::t_954b22d75d2c35 1,46-59,62
+config/electron-builder.config.cjs
+  s_bb4dce271b0f0d::t_954b22d75d2c35 193-200
+src/cli/specs/bot-jdme.ts
+  s_bb4dce271b0f0d::t_77b7e946ee66e8 1-24
+src/renderer/src/components/settings/bots/BotJdmeConnectorRow.tsx
+  s_bb4dce271b0f0d::t_954b22d75d2c35 31,36,52,104,107-117,120-129,165-174,176-210,231-232
+  s_bb4dce271b0f0d::t_4ad44310c767a2 30,37,96,211-230
+src/main/bots/jdme/jdme-bot-host.ts
+  s_bb4dce271b0f0d::t_4ad44310c767a2 30,34,246-247,249-257,280-283
+  s_bb4dce271b0f0d::t_77b7e946ee66e8 2
+src/main/bots/bot-preamble.ts
+  s_bb4dce271b0f0d::t_954b22d75d2c35 29
+src/cli/bots/bot-jdme.ts
+  s_bb4dce271b0f0d::t_77b7e946ee66e8 1-29,31-43
+src/cli/specs/bot.ts
+  s_bb4dce271b0f0d::t_77b7e946ee66e8 12,140
+tools/joyme-bridge/bot-connector.py
+  s_bb4dce271b0f0d::t_a8e4121fd44e93 1-72,74-88,90,92-97,100-109,113,115-122,124-163,168-186
+  s_bb4dce271b0f0d::t_5bdfbc438c49d1 73,98-99,110-112,114,164-167
+src/main/runtime/agent-session/environment/structured-session-child-env.ts
+  s_bb4dce271b0f0d::t_f32fd393794a5f 109,151-152
+  s_bb4dce271b0f0d::t_5acd93faebc4ae 153
+src/main/runtime/rpc/methods/bots-jdme.ts
+  s_bb4dce271b0f0d::t_77b7e946ee66e8 1-8,10-18,21-28,34-35,42,48-49,53-105
+  s_bb4dce271b0f0d::t_4ad44310c767a2 19-20,29-33
+src/main/node-runtime/jingme-bot-bridge.ts
+  s_bb4dce271b0f0d::t_77b7e946ee66e8 1-18,22-132
+tools/joyme-bridge/scripts/_gateway.py
+  s_bb4dce271b0f0d::t_a8e4121fd44e93 46-47,778-780
+  s_bb4dce271b0f0d::t_5bdfbc438c49d1 859-860
+src/cli/bots/bot-handler-groups.ts
+  s_bb4dce271b0f0d::t_77b7e946ee66e8 72-75
+src/shared/bots/bot-business-connector-settings.ts
+  s_bb4dce271b0f0d::t_77b7e946ee66e8 12
+src/shared/bots/bot-jdme-connections.ts
+  s_bb4dce271b0f0d::t_4ad44310c767a2 7
+src/renderer/src/components/bots/apps/bot-business-apps.ts
+  s_bb4dce271b0f0d::t_5bdfbc438c49d1 57
+tools/joyme-bridge/scripts/robot.py
+  s_bb4dce271b0f0d::t_a8e4121fd44e93 6,32-33,35-40,177,561
+src/main/runtime/rpc/methods/bots-connectors.ts
+  s_bb4dce271b0f0d::t_4ad44310c767a2 79-80,90-92
+  s_bb4dce271b0f0d::t_954b22d75d2c35 17-18,50-59,78,81-89,93-96,112-117
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_bb4dce271b0f0d::t_f1acfa68e64364 456,1714,1716
+src/shared/rpc-contract/bots-jdme-params.ts
+  s_bb4dce271b0f0d::t_4ad44310c767a2 11-12
+  s_bb4dce271b0f0d::t_77b7e946ee66e8 14-34
+src/main/runtime/rpc/methods/bots-items-write-support.ts
+  s_bb4dce271b0f0d::t_ad949c31c7905c 13,40,43-49
+tools/joyme-bridge/scripts/joyspace_realtime.py
+  s_bb4dce271b0f0d::t_5bdfbc438c49d1 115-121,148-155,164,216,656,972,1176,1325,1464,1601,1912
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "6b3a677eccd78da5ce296fb5a45ac2ba91982bee",
+  "prompts": {},
+  "sessions": {
+    "s_bb4dce271b0f0d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20b89-90ba-7542-ab2a-35b4ee3cb6d0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

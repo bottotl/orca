@@ -1,0 +1,25 @@
+src/renderer/src/components/multica/create-issue-bot-field.tsx
+  s_35da751f121f93::t_f84c7c56e826d1 18-20,25-26,49,67-77
+src/main/runtime/rpc/methods/bots-issue-routing-rules.ts
+  s_35da751f121f93::t_f84c7c56e826d1 58
+src/renderer/src/components/settings/bots/BotIssueRoutingConnectorRow.tsx
+  s_35da751f121f93::t_f84c7c56e826d1 7-10,30,126-145
+src/main/runtime/rpc/methods/bots-issue-routing.test.ts
+  s_35da751f121f93::t_b192b844b675c4 2-4,6,12,115-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "01d58413545387737bb4240c094bc793f5c8a1ed",
+  "prompts": {},
+  "sessions": {
+    "s_35da751f121f93": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21298-d0d5-7112-9509-d1c58641e5d7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

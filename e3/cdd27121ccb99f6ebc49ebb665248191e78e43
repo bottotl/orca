@@ -1,0 +1,21 @@
+src/renderer/src/components/bots/templates/BotTemplateDetail.tsx
+  s_7c5f33025fc379::t_34276dd3c5cae5 10,38-39,45-47,49,64,68,79,90-92,117,120,132-133,136,147,150,153,156
+src/renderer/src/components/bots/templates/BotTemplatesDialog.tsx
+  s_7c5f33025fc379::t_7c7c57d4cc64db 102-103,206,324,326-332,334
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e3cdd27121ccb99f6ebc49ebb665248191e78e43",
+  "prompts": {},
+  "sessions": {
+    "s_7c5f33025fc379": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2129b-2c94-7961-9ace-cd7f58f184c6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@zbmac-kw4fxwh96j.0.40.255.10.in-addr.arpa>"
+    }
+  }
+}

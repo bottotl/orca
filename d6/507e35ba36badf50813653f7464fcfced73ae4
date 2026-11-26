@@ -1,0 +1,25 @@
+src/renderer/src/components/status-bar/JdToolsHealthSegment.tsx
+  s_f3ead849d6128f::t_e92cf8398bda50 224-228,230,254-257,276-291,293,299-300,315,322-324,354
+src/renderer/src/components/status-bar/jd-tools-health-build-sources.ts
+  s_f3ead849d6128f::t_bfcbbb87463fee 1-305
+src/renderer/src/components/status-bar/jd-tools-health-build.ts
+  s_f3ead849d6128f::t_4c117b0dae9689 6,8-18,35-36
+src/renderer/src/components/status-bar/jd-tools-health.test.ts
+  s_f3ead849d6128f::t_7277b040013b17 9-10,15,96-120,127,132-139,146,148-155,201-239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d6507e35ba36badf50813653f7464fcfced73ae4",
+  "prompts": {},
+  "sessions": {
+    "s_f3ead849d6128f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2184c-2552-7f41-a19f-671cc58f20b4",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

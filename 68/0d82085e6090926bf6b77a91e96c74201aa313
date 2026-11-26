@@ -1,0 +1,21 @@
+baymax-release/README.md
+  s_3696db0d86a39c::t_4faa04bfb40fac 13-16
+config/jenkins/baymax/install_full_release.py
+  s_3696db0d86a39c::t_407a5d5b0dc8ed 32-64,75-79,113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "680d82085e6090926bf6b77a91e96c74201aa313",
+  "prompts": {},
+  "sessions": {
+    "s_3696db0d86a39c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2168d-1fc6-7923-99f2-359a830b610a",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

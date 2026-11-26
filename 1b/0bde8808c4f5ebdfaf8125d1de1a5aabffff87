@@ -1,0 +1,86 @@
+src/renderer/src/i18n/locales/ko.json
+  s_8e08a1b13c2e92::t_72194fd952a435 2-5,7-8
+  s_8e08a1b13c2e92::t_76560893451d2c 6,9-30
+src/renderer/src/i18n/locales/zh.json
+  s_8e08a1b13c2e92::t_72194fd952a435 30651-30652
+  s_8e08a1b13c2e92::t_76560893451d2c 30653-30654
+  s_8e08a1b13c2e92::t_8fb70332ee0399 30658
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_8e08a1b13c2e92::t_72194fd952a435 2-5,7-8
+  s_8e08a1b13c2e92::t_76560893451d2c 6,9-30
+src/renderer/src/i18n/locales/en.json
+  s_8e08a1b13c2e92::t_72194fd952a435 37890-37891
+  s_8e08a1b13c2e92::t_8fb70332ee0399 37897
+  s_8e08a1b13c2e92::t_76560893451d2c 37892-37893
+src/cli/handlers/diagnostics.ts
+  s_8e08a1b13c2e92::t_394a3cc7fbf17f 22-25,27,43,66-75
+src/cli/specs/diagnostics.ts
+  s_8e08a1b13c2e92::t_394a3cc7fbf17f 8-9
+src/renderer/src/i18n/locales/ru.json
+  s_8e08a1b13c2e92::t_72194fd952a435 2-5,7-8
+  s_8e08a1b13c2e92::t_76560893451d2c 6,9-30
+src/renderer/src/i18n/locales/pt.json
+  s_8e08a1b13c2e92::t_72194fd952a435 2-5,7-8
+  s_8e08a1b13c2e92::t_76560893451d2c 6,9-30
+tools/joyme-bridge/collect-summary.py
+  s_8e08a1b13c2e92::t_394a3cc7fbf17f 113,115,119,129-144,147-148
+src/renderer/src/components/status-bar/ManagedToolInstallSegment.test.tsx
+  s_1a66bf23b3ca70::t_211487b71176fa 95-156
+src/renderer/src/i18n/locales/fr.json
+  s_8e08a1b13c2e92::t_76560893451d2c 6,9-30
+  s_8e08a1b13c2e92::t_72194fd952a435 2-5,7-8
+src/renderer/src/i18n/locales/de.json
+  s_8e08a1b13c2e92::t_72194fd952a435 2-5,7-8
+  s_8e08a1b13c2e92::t_76560893451d2c 6,9-30
+src/renderer/src/i18n/locales/ja.json
+  s_8e08a1b13c2e92::t_72194fd952a435 2-5,7-8
+  s_8e08a1b13c2e92::t_76560893451d2c 6,9-30
+tools/joyme-bridge/summary_auth.py
+  s_8e08a1b13c2e92::t_394a3cc7fbf17f 94-101,107
+src/renderer/src/i18n/locales/es.json
+  s_8e08a1b13c2e92::t_72194fd952a435 2-5,7-8
+  s_8e08a1b13c2e92::t_76560893451d2c 6,9-30
+src/main/opencli/mount-jd-opencli-adapters.ts
+  s_8e08a1b13c2e92::t_394a3cc7fbf17f 22-26,29-31
+src/main/node-runtime/jd-tool-setup.ts
+  s_8e08a1b13c2e92::t_394a3cc7fbf17f 36-37,43-45,49,51-52,64-65,102,123
+src/renderer/src/components/status-bar/ManagedToolInstallSegment.tsx
+  s_8e08a1b13c2e92::t_72194fd952a435 53-58
+  s_8e08a1b13c2e92::t_8fb70332ee0399 135
+  s_8e08a1b13c2e92::t_3f7f2bf62921e9 112-114,324-328
+src/main/node-runtime/prepare-bundled-jd-tools.ts
+  s_8e08a1b13c2e92::t_394a3cc7fbf17f 8-9,45
+src/renderer/src/i18n/locales/tr.json
+  s_8e08a1b13c2e92::t_72194fd952a435 2-5,7-8
+  s_8e08a1b13c2e92::t_76560893451d2c 6,9-30
+src/main/runtime/rpc/methods/o2.test.ts
+  s_8e08a1b13c2e92::t_394a3cc7fbf17f 2,19-25,61-64
+src/main/runtime/rpc/methods/host-management/diagnostics.ts
+  s_8e08a1b13c2e92::t_394a3cc7fbf17f 13,35,39,42
+src/main/runtime/rpc/methods/o2.ts
+  s_8e08a1b13c2e92::t_394a3cc7fbf17f 13-14,53-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "1b0bde8808c4f5ebdfaf8125d1de1a5aabffff87",
+  "prompts": {},
+  "sessions": {
+    "s_1a66bf23b3ca70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c4-490a-7e40-bc73-ca63a8f443b6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_8e08a1b13c2e92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215b7-e251-70b0-968a-d3f8702be2ed",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

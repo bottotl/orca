@@ -1,0 +1,19 @@
+src/renderer/src/components/dots/DotsMigrationHosts.fixture.tsx
+  s_67019f5776c9c5::t_6a108607876ba3 127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2a594538e729f2d0cb006945e5223ce219160eb2",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

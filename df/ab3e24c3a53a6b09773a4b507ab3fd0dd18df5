@@ -1,0 +1,92 @@
+src/main/runtime/plugin-assistant-launch-instructions.ts
+  s_9944325b95d61a::t_74c5d7003d2743 67-68
+mobile/src/i18n/locales/en.json
+  s_9944325b95d61a::t_74c5d7003d2743 6068-6078,6791-6796
+src/main/skills/bundled-skill-install/dots-main-skill-placement.ts
+  s_9944325b95d61a::t_74c5d7003d2743 2,28
+src/main/bots/bot-template-create.ts
+  s_9944325b95d61a::t_74c5d7003d2743 1-2,39,42,48-82,108,111,125-136,138-142,152
+src/shared/bots/bot-template-catalog/main-dot.ts
+  s_9944325b95d61a::t_74c5d7003d2743 1-77
+src/shared/bots/bot-template-view.ts
+  s_9944325b95d61a::t_74c5d7003d2743 34-39
+src/shared/bots/bot-templates.ts
+  s_9944325b95d61a::t_74c5d7003d2743 10,46,100-101,134
+src/cli/workspaces/from-issue-native-preview.test.ts
+  s_9944325b95d61a::t_b089cdef091654 124
+  s_9944325b95d61a::t_74c5d7003d2743 61,83,98-123
+src/main/runtime/plugin-assistant-capability-instructions.test.ts
+  s_9944325b95d61a::t_74c5d7003d2743 1-31
+src/main/runtime/dots-router-mcp-launch.ts
+  s_9944325b95d61a::t_74c5d7003d2743 20,27
+src/cli/workspaces/from-issue.ts
+  s_9944325b95d61a::t_74c5d7003d2743 15,63-79,86-94,97,137,162-165,181-184
+mobile/src/i18n/locales/zh.json
+  s_9944325b95d61a::t_74c5d7003d2743 6318-6328,6893-6898
+src/renderer/src/i18n/locales/en.json
+  s_9944325b95d61a::t_74c5d7003d2743 33638-33648,35044-35049
+src/cli/skills/bundled-skill-guides.ts
+  s_9944325b95d61a::t_74c5d7003d2743 3157,3159,3163-3167,3171-3172,3209
+src/renderer/src/i18n/locales/zh.json
+  s_9944325b95d61a::t_74c5d7003d2743 27326-27336,29979-29984
+src/packages/dots-runtime/scripts/build.mjs
+  s_9944325b95d61a::t_74c5d7003d2743 6,158
+src/main/runtime/from-issue/run-from-issue-on-host.test.ts
+  s_9944325b95d61a::t_74c5d7003d2743 192,197-202
+src/shared/bots/bot-template-catalog/dots-personal-default-history.json
+  s_9944325b95d61a::t_74c5d7003d2743 1-7
+src/packages/dots-runtime/scripts/package-personal-prompts.mjs
+  s_9944325b95d61a::t_74c5d7003d2743 1-87
+src/shared/bots/bot-template-catalog/dots-from-issue.ts
+  s_9944325b95d61a::t_74c5d7003d2743 1-17
+skill-guides/dots-from-issue.md
+  s_9944325b95d61a::t_74c5d7003d2743 12,14,18-22,26-27
+src/packages/dots-runtime/src/profile.ts
+  s_9944325b95d61a::t_74c5d7003d2743 1,142
+src/main/runtime/plugin-assistant-capability-instructions.ts
+  s_9944325b95d61a::t_74c5d7003d2743 1-12,25-26,28-31,34,37,39-40,42-44,46
+src/shared/bots/bot-template-catalog/dots-personal-defaults.ts
+  s_9944325b95d61a::t_74c5d7003d2743 1-120
+src/shared/bots/bot-template-text.ts
+  s_9944325b95d61a::t_74c5d7003d2743 155-160
+docs/dots-main-bot-template-migration.md
+  s_9944325b95d61a::t_8ddcf86097c435 1-41
+src/cli/specs/from-issue.ts
+  s_9944325b95d61a::t_74c5d7003d2743 6-8,18-19,49-50,86-87
+src/packages/dots-runtime/src/from-issue-skill-seed.test.ts
+  s_9944325b95d61a::t_74c5d7003d2743 38-43
+src/main/runtime/rpc/methods/bots-create.ts
+  s_9944325b95d61a::t_74c5d7003d2743 47
+src/shared/dots-router-tools.ts
+  s_9944325b95d61a::t_74c5d7003d2743 2-5
+src/shared/from-issue/from-issue-confirmation-grant.test.ts
+  s_9944325b95d61a::t_74c5d7003d2743 73-77
+src/main/runtime/from-issue/run-from-issue-on-host.ts
+  s_9944325b95d61a::t_74c5d7003d2743 94
+src/packages/dots-runtime/src/from-issue-skill-seed.ts
+  s_9944325b95d61a::t_74c5d7003d2743 5,7-8,10,16-17,41,52-55
+  s_9944325b95d61a::t_34cdd789a2ced8 56
+src/shared/bots/bot-template-guide-files.ts
+  s_9944325b95d61a::t_74c5d7003d2743 1-15
+skill-guides/dots-from-issue/references/operations.md
+  s_9944325b95d61a::t_74c5d7003d2743 15
+src/main/bots/sharing/bot-share-create.test.ts
+  s_9944325b95d61a::t_74c5d7003d2743 264-272
+  s_9944325b95d61a::t_2509662350cfae 263
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "dfab3e24c3a53a6b09773a4b507ab3fd0dd18df5",
+  "prompts": {},
+  "sessions": {
+    "s_9944325b95d61a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212d0-c0ec-7460-a5af-7d1ee7ad78c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

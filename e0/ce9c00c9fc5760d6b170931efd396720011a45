@@ -1,0 +1,37 @@
+src/renderer/src/components/oxygense/OxygenSeConnectionStatus.tsx
+  s_e59b96f4ca7bc7::t_e96ef47d81c0a0 9,20,48
+src/renderer/src/components/missions/use-oxygense-board.ts
+  s_e59b96f4ca7bc7::t_e86492515b43fb 11,47-52,120,131,138,158-163,239,274
+src/renderer/src/runtime/oxygense-projection-client.ts
+  s_e59b96f4ca7bc7::t_ece6cf7a1011ba 8,13-22,25,27-28
+src/renderer/src/components/missions/IssueBoardHostNotices.tsx
+  s_e59b96f4ca7bc7::t_2b55ec1b0883d1 8,22,33,35,47
+src/renderer/src/components/missions/mission-board-created-issue.test.tsx
+  s_e59b96f4ca7bc7::t_0a10e277eb653c 18-21,26-28,65-68,70-71,141-143,150-162,173-175,181-182,194-212,217-221,233-247,252-253,256-258
+  s_e59b96f4ca7bc7::t_259838c3c5f9b3 124-126,130-131
+  s_e59b96f4ca7bc7::t_31df9f9b12fc4c 22,69,127-129,163-172,213-216,222-232
+  s_e59b96f4ca7bc7::t_2542798a31a1da 176-180,183-193,248-251,254-255
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_e59b96f4ca7bc7::t_f11ebf0c8a7c56 365,367
+docs/jd-tool-entry-support.md
+  s_e59b96f4ca7bc7::t_fc4465684a0a93 3-34
+src/renderer/src/components/missions/oxygense-board-notice.tsx
+  s_e59b96f4ca7bc7::t_3d277f30ef53d4 1,4-11,16,22,24,30-35,40-42,94-140,142-162
+  s_e59b96f4ca7bc7::t_25715c1917a9dc 141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "e0ce9c00c9fc5760d6b170931efd396720011a45",
+  "prompts": {},
+  "sessions": {
+    "s_e59b96f4ca7bc7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a200ca-1831-7a70-96b3-a3df3fbdd007",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+src/renderer/src/i18n/locales/en.json
+  s_3765819b803b8a::t_3d8b5adc3dc006 31634-31639
+src/renderer/src/components/dots/sidebar/DotsWorklineSidebarRows.tsx
+  s_3765819b803b8a::t_8a23f0484e3a15 4,8,38,44,48,61,65,69-71,73,86-88,102-108,125-151
+  s_3765819b803b8a::t_7f3097d54deb92 12,52,72,97-98,118
+  s_3765819b803b8a::t_c08a0e78655447 99-100
+  s_3765819b803b8a::t_c28ab55a1e0fb5 109-111,115-117
+  s_3765819b803b8a::t_c1a880edd3970c 119-120
+  s_3765819b803b8a::t_40a043d84a6276 152-154
+  s_3765819b803b8a::t_bd60a3150238c9 112-114,155-156
+src/renderer/src/i18n/locales/zh.json
+  s_3765819b803b8a::t_0c6b14b2cdcf48 24462-24467
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_3765819b803b8a::t_54c2f17c932abf 22609-22614
+  s_3765819b803b8a::t_670a27926391ff 22616-22619,22624-22630
+src/renderer/src/components/dots/sidebar/DotsWorklineAppearance.test.tsx
+  s_3765819b803b8a::t_0e4edae18822bc 66-99,103-106
+  s_3765819b803b8a::t_7f3097d54deb92 28
+  s_3765819b803b8a::t_7c0b2ac1d7a37e 100-102
+src/renderer/src/components/dots/sidebar/DotsWorklineOrganization.tsx
+  s_3765819b803b8a::t_0877cc3192e369 16,33,159-164
+  s_3765819b803b8a::t_35869d94e80f21 1,60,183-185,228,233-237
+  s_3765819b803b8a::t_d48de836f27df0 165-166
+src/renderer/src/components/dots/sidebar/DotsWorklineOrganization.test.tsx
+  s_3765819b803b8a::t_b50c840b2e0176 29-31,95-97
+src/renderer/src/components/dots/DotsLocalWorklines.tsx
+  s_3765819b803b8a::t_0877cc3192e369 1,18,46,58,68,79-93
+src/renderer/src/dabai-dots.tsx
+  s_3765819b803b8a::t_34a35531c415a8 30-31,101-102,171,289
+  s_3765819b803b8a::t_4c5c550c8d3f6e 160-170,172-179,263,272,279
+  s_3765819b803b8a::t_55d7361c9756c6 297
+src/renderer/src/components/dots/use-dots-cloud-worklines.ts
+  s_3765819b803b8a::t_34a35531c415a8 1-67
+src/renderer/src/components/dots/dots-private-role-session.ts
+  s_3765819b803b8a::t_0877cc3192e369 153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0a864d18bc1a2607d150334f9c54ea57b40f4c36",
+  "prompts": {},
+  "sessions": {
+    "s_3765819b803b8a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a203df-5a0d-7381-ac0e-72418315d932",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

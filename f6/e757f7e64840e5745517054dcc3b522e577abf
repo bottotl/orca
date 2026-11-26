@@ -1,0 +1,39 @@
+src/shared/group-chat/group-conversation.ts
+  s_67019f5776c9c5::t_183a394602e2c4 155
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_67019f5776c9c5::t_183a394602e2c4 2-3,5,69,235-240,275-285
+  s_67019f5776c9c5::t_a647c36b065253 286
+src/renderer/src/components/group-chat/GroupJmeMirrorDialog.tsx
+  s_67019f5776c9c5::t_183a394602e2c4 1-89,91-93,95-107
+  s_67019f5776c9c5::t_5a67bac9201c06 90
+  s_67019f5776c9c5::t_8e436cc80fc939 94
+  s_67019f5776c9c5::t_8a72d351358a2b 108-110
+src/shared/group-chat/group-conversation-request.ts
+  s_67019f5776c9c5::t_183a394602e2c4 229-234
+src/renderer/src/runtime/group-conversation-jme-client.ts
+  s_67019f5776c9c5::t_183a394602e2c4 6,14-18
+src/renderer/src/i18n/locales/en.json
+  s_67019f5776c9c5::t_dbcdd82137adcd 31118-31122
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_67019f5776c9c5::t_244ca7e70feeca 22470-22474
+src/renderer/src/i18n/locales/zh.json
+  s_67019f5776c9c5::t_60c3c99f0b8460 23972-23976
+src/shared/group-chat/group-conversation-request.test.ts
+  s_67019f5776c9c5::t_a2b67ce7464472 11-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f6e757f7e64840e5745517054dcc3b522e577abf",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+src/main/runtime/multica/role-loan-create.ts
+  s_bfee3bf85b8dc4::t_28bea730092eed 10
+  s_bfee3bf85b8dc4::t_b94937ce0fb300 7-9
+  s_bfee3bf85b8dc4::t_eca3fb8b6f1853 11-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "38f0c877c3e3fe8d17027b7b860f8812e19c161a",
+  "prompts": {},
+  "sessions": {
+    "s_bfee3bf85b8dc4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2067e-7d0a-7ef1-aac5-617523a173a8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+baymax-release/jenkins/notarize-baymax-mac.py
+  s_55b971db7eebb2::t_a6afe39fa1e28e 8,13-14,22,27,29,39-64,82,85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8bc3b7db7c363855c12cfe1b35114511e0584e47",
+  "prompts": {},
+  "sessions": {
+    "s_55b971db7eebb2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2168e-7b71-7531-86b5-8d2484e412c0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

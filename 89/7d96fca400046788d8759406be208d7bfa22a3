@@ -1,0 +1,99 @@
+src/main/runtime/rpc/methods/bots-issue-routing-rules.test.ts
+  s_9944325b95d61a::t_89b9b1c4a74386 8-9,13,19,22,29,37-41,47-59,135-141,152
+  s_9944325b95d61a::t_9376153c1f0b3b 27-28,43-46
+  s_9944325b95d61a::t_838a4b307bc814 144-146
+  s_9944325b95d61a::t_074ffed31ab48e 83
+  s_9944325b95d61a::t_c3a67057d2eca4 30-36,42,60-61,132-134,142-143,147-151,153-164
+src/main/bots/bot-structured-session-wiring.test.ts
+  s_9944325b95d61a::t_572f242a057ddb 9,31-41
+src/main/bots/sharing/bot-share-create.test.ts
+  s_9944325b95d61a::t_97f5ea1f1aee04 406
+src/cli/specs/bot-issue-routing.ts
+  s_9944325b95d61a::t_88898c0312601c 8,19-20,25
+src/cli/workspaces/from-issue-native-preview.test.ts
+  s_9944325b95d61a::t_8a84355889bfe3 5
+  s_9944325b95d61a::t_3e2226fa632161 127-148
+  s_9944325b95d61a::t_07b86a9df694ab 126
+src/shared/from-issue/from-issue-confirmation-grant.ts
+  s_9944325b95d61a::t_a8e870317c184f 64
+src/shared/bots/bot-template-catalog/main-dot.ts
+  s_9944325b95d61a::t_2766f9ee6b9a90 63-66,79-80
+  s_9944325b95d61a::t_3e97d57f6910e3 9-13,55,60
+src/cli/bots/bot-connectors.ts
+  s_9944325b95d61a::t_88898c0312601c 23-30,41-42,45-51,96-97,99-100
+  s_9944325b95d61a::t_42254d89580d65 1,93-95,98,101,103,108
+src/main/bots/xingyun/bot-xingyun-route.test.ts
+  s_9944325b95d61a::t_a8e870317c184f 88-113
+  s_9944325b95d61a::t_97f5ea1f1aee04 7-12
+skill-guides/baymax-cli/references/issue-handoff.md
+  s_9944325b95d61a::t_97f5ea1f1aee04 9-12,14-16
+  s_9944325b95d61a::t_0a18677d796441 5-8,13,17
+src/shared/multica/issue-routing-rules.ts
+  s_9944325b95d61a::t_88898c0312601c 39-41
+src/main/bots/bot-own-skills.ts
+  s_9944325b95d61a::t_572f242a057ddb 6,16-17,104-132
+  s_9944325b95d61a::t_a179b03f437612 133-134
+src/main/runtime/rpc/methods/bots-issue-routing-rules.ts
+  s_9944325b95d61a::t_88898c0312601c 1-2,5-9,11,36-122,182-192,194-206,212-214,216,218-219
+  s_9944325b95d61a::t_8a84355889bfe3 3,193
+  s_9944325b95d61a::t_e819302431cede 207-210
+src/cli/skills/bundled-skill-guides.ts
+  s_9944325b95d61a::t_97f5ea1f1aee04 125,2074,2324-2331,2333-2335
+  s_9944325b95d61a::t_c9d3bc91a02e46 2332,2336
+mobile/src/i18n/locales/en.json
+  s_9944325b95d61a::t_97f5ea1f1aee04 6080
+skills/baymax-work-intent/SKILL.md
+  s_9944325b95d61a::t_572f242a057ddb 1-17,19-20,23-29,31-32,34-36,38-39
+  s_9944325b95d61a::t_74b651119dcec3 18,21-22,30,33,37
+src/shared/agent-session-caller-method.ts
+  s_9944325b95d61a::t_88898c0312601c 21-22
+src/renderer/src/i18n/locales/zh.json
+  s_9944325b95d61a::t_97f5ea1f1aee04 27492
+src/main/runtime/rpc/methods/from-issue-run.ts
+  s_9944325b95d61a::t_8a84355889bfe3 1-2,15-31
+  s_9944325b95d61a::t_2766f9ee6b9a90 3
+src/main/bots/xingyun/bot-xingyun-route.ts
+  s_9944325b95d61a::t_d893950d4dd1bb 4,25-39,42-46,48,51-53,55-59,104-108
+src/main/bots/bot-structured-session-wiring.ts
+  s_9944325b95d61a::t_572f242a057ddb 23,187-188
+src/renderer/src/i18n/locales/en.json
+  s_9944325b95d61a::t_97f5ea1f1aee04 33821
+mobile/src/i18n/locales/zh.json
+  s_9944325b95d61a::t_97f5ea1f1aee04 6330
+skill-guides/baymax-cli/references/integrations.md
+  s_9944325b95d61a::t_97f5ea1f1aee04 317
+src/cli/workspaces/from-issue.ts
+  s_9944325b95d61a::t_8a84355889bfe3 16-19,86-88,187-189
+  s_9944325b95d61a::t_2766f9ee6b9a90 3,161-163
+src/shared/bots/bot-xingyun-kickoff.ts
+  s_9944325b95d61a::t_2766f9ee6b9a90 1
+  s_9944325b95d61a::t_a60b31221e4e21 2
+skill-guides/baymax-cli.md
+  s_9944325b95d61a::t_97f5ea1f1aee04 108
+resources/skills/current-manifest.json
+  s_9944325b95d61a::t_d8d462acf828be 52-67
+resources/skills/released-digests.json
+  s_9944325b95d61a::t_e436fe1adfc0bd 35-36,37-40
+src/cli/specs/bot.ts
+  s_9944325b95d61a::t_f753fdb00f0cee 161-162
+src/main/bots/bot-preamble.ts
+  s_9944325b95d61a::t_e90ec0d6bec9aa 18,43
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_9944325b95d61a::t_379a36ef1c78d9 175,179,1730,1734
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "897d96fca400046788d8759406be208d7bfa22a3",
+  "prompts": {},
+  "sessions": {
+    "s_9944325b95d61a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212d0-c0ec-7460-a5af-7d1ee7ad78c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

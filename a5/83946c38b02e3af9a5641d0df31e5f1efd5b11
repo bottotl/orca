@@ -1,0 +1,23 @@
+mobile/src/i18n/locales/en.json
+  s_c32a044929448f::t_afb5db63fcaf8a 6258-6267
+src/renderer/src/i18n/locales/en.json
+  s_c32a044929448f::t_64fdccc541b0b1 34004-34013
+src/shared/bots/bot-template-catalog/baymax.ts
+  s_c32a044929448f::t_a9f4c9041d4f61 99-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a583946c38b02e3af9a5641d0df31e5f1efd5b11",
+  "prompts": {},
+  "sessions": {
+    "s_c32a044929448f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bcb-a229-70a1-840e-d24a2f87b5d4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

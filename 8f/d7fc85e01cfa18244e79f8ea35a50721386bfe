@@ -1,0 +1,22 @@
+src/renderer/src/web/cloud-workbench-dots-command.ts
+  s_d6724bb850060a::t_33974f208874c5 2,45-46
+src/renderer/src/web/CloudWorkbenchDots.test.tsx
+  s_d6724bb850060a::t_33974f208874c5 7,247-284
+  s_d6724bb850060a::t_def1a4729bd85c 285-287
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8fd7fc85e01cfa18244e79f8ea35a50721386bfe",
+  "prompts": {},
+  "sessions": {
+    "s_d6724bb850060a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21aaa-236a-7bd1-8522-46bf04d7cba5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

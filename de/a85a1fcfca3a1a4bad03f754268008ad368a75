@@ -1,0 +1,21 @@
+src/renderer/src/components/app-rail/app-rail-layout.ts
+  s_d77cd8b4979801::t_8a7fbd019180e5 36-38
+src/renderer/src/components/app-rail/app-rail-destinations.test.ts
+  s_d77cd8b4979801::t_8a7fbd019180e5 7,59-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "dea85a1fcfca3a1a4bad03f754268008ad368a75",
+  "prompts": {},
+  "sessions": {
+    "s_d77cd8b4979801": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21be0-500d-75e3-b988-662ba63ebb33",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

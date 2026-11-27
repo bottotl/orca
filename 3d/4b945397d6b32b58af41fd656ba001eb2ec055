@@ -1,0 +1,25 @@
+src/packages/dots-runtime/CHANNELS.md
+  s_250baa35c7b710::t_ea21d92787087d 7,9,24,81,83
+src/packages/dots-runtime/src/channel-profile.ts
+  s_250baa35c7b710::t_ea21d92787087d 5
+src/packages/dots-runtime/test/group-channel-cloud-fixture.mjs
+  s_250baa35c7b710::t_ba77419f3609d5 1-20
+src/packages/dots-runtime/test/group-channel-runtime.test.mjs
+  s_250baa35c7b710::t_f8f66a0c5dd33f 1,59,265-266,406
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3d4b945397d6b32b58af41fd656ba001eb2ec055",
+  "prompts": {},
+  "sessions": {
+    "s_250baa35c7b710": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21b51-2f4e-7f33-8ccc-0f46d0f92996",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

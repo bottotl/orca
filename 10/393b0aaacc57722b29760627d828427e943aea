@@ -1,0 +1,23 @@
+tools/background-task/README.md
+  s_e4f8f72b47f4f2::t_3fa28691a5ac70 27
+docs/upstream-sync-prompt.md
+  s_e4f8f72b47f4f2::t_a8b326e71c3329 30
+tools/background-task/native-session-delivery.mjs
+  s_e4f8f72b47f4f2::t_71b62ae3ae9432 10-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "10393b0aaacc57722b29760627d828427e943aea",
+  "prompts": {},
+  "sessions": {
+    "s_e4f8f72b47f4f2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a45ab9a2-2659-478c-a017-8eee1c16299f",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

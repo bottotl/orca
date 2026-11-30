@@ -1,0 +1,32 @@
+src/main/backend-desktop/backend-desktop-capabilities.ts
+  h_851b282587dcc2 6,34
+src/main/backend/usage-service.test.ts
+  h_851b282587dcc2 1,4-6,8-39,41-45,79-172
+src/main/claude-usage/store.test.ts
+  h_851b282587dcc2 5,24-48,108-115
+src/main/codex-usage/store-persistence.test.ts
+  h_851b282587dcc2 5,25,30-58,113-114,121,131
+src/main/codex-usage/store-test-harness.ts
+  h_851b282587dcc2 7-9,18-92
+src/main/startup/main-process-observers.ts
+  h_851b282587dcc2 27-29,162-165
+src/main/startup/main-process-preflight.ts
+  h_851b282587dcc2 315
+src/main/startup/main-process-state.ts
+  h_851b282587dcc2 4-5,84-85,87-94
+src/main/usage/desktop-usage-store-host.ts
+  h_851b282587dcc2 1-47
+src/main/usage/issue-usage-tracking-preference.ts
+  h_851b282587dcc2 4,24-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e53b7e25ef80acb65b5a6d765134c0a9b901541e",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

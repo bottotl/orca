@@ -1,0 +1,37 @@
+mobile/src/i18n/en-runtime-required.json
+  s_3e38f2aa4508da::t_7e75a7d9c0d109 800-809
+  s_3e38f2aa4508da::t_44b24b1437080a 810
+src/cli/bots/bot-templates.test.ts
+  s_3e38f2aa4508da::t_382767f4fb3420 7-13,19,29
+src/shared/bots/bot-template-catalog/baymax.ts
+  s_3e38f2aa4508da::t_382767f4fb3420 61-62,72
+  s_3e38f2aa4508da::t_1fa76bac223a9c 50-60,63-71,73-95
+  s_3e38f2aa4508da::t_c35665c7415f7d 49
+src/shared/bots/bot-templates.ts
+  s_3e38f2aa4508da::t_382767f4fb3420 31
+src/main/bots/sharing/bot-share-create.test.ts
+  s_3e38f2aa4508da::t_382767f4fb3420 428-436
+  s_3e38f2aa4508da::t_da836973d36e56 427
+mobile/src/i18n/locales/en.json
+  s_3e38f2aa4508da::t_4225ccc7d507ee 6247-6257
+src/renderer/src/i18n/en-runtime-required.json
+  s_3e38f2aa4508da::t_d9702e3f00a9ce 2586-2596
+src/renderer/src/i18n/locales/en.json
+  s_3e38f2aa4508da::t_9effb203cecbe8 33988-33998
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "567774528327206923022bf1a061b42dabb20774",
+  "prompts": {},
+  "sessions": {
+    "s_3e38f2aa4508da": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a217cc-5119-7ed1-89fa-35b3a4bc37f1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

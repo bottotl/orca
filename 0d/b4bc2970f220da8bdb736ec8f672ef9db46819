@@ -1,0 +1,33 @@
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_bfee3bf85b8dc4::t_f7d9aa122a5ce9 70,176
+  s_bfee3bf85b8dc4::t_7dc683acae4ef7 374
+src/renderer/src/components/dots/DotsBotWorklineConversation.tsx
+  s_bfee3bf85b8dc4::t_c3c013a08f7e9b 3,34,36,53-67
+src/renderer/src/components/native-chat/native-chat-bot-kickoff-view.ts
+  s_bfee3bf85b8dc4::t_f7d9aa122a5ce9 6-7,45-46
+  s_bfee3bf85b8dc4::t_663e428d813478 47-49
+src/renderer/src/components/bots/use-bot-chat-composer-room.tsx
+  s_bfee3bf85b8dc4::t_c3c013a08f7e9b 49,125
+src/renderer/src/components/native-chat/pane/ownership/use-native-chat-tab-owner.ts
+  s_bfee3bf85b8dc4::t_c3c013a08f7e9b 1,5-9,12,14-15
+src/renderer/src/components/dots/DotsBotWorklineConversation.test.tsx
+  s_bfee3bf85b8dc4::t_3e548d95232aa7 20,36-56
+  s_bfee3bf85b8dc4::t_bbaafe27f8570c 1-19,21-35
+  s_bfee3bf85b8dc4::t_2c6ea4b35f14a6 57-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0db4bc2970f220da8bdb736ec8f672ef9db46819",
+  "prompts": {},
+  "sessions": {
+    "s_bfee3bf85b8dc4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2067e-7d0a-7ef1-aac5-617523a173a8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/shared/rpc-contract/bots-params.ts
+  s_5bc98632fbe4d2::t_d5d942fbcbe0ca 41,72-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "44877a7c6564ac0810e2bfac8a654efcd16a6a37",
+  "prompts": {},
+  "sessions": {
+    "s_5bc98632fbe4d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c02-c40a-7b42-924e-94689965a8cc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

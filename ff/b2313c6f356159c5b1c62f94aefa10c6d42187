@@ -1,0 +1,21 @@
+src/renderer/src/components/dots/DotsWorklineCreateDialog.tsx
+  s_671be3cb184baf::t_81cec6aa32083e 132,134,143-164,176,264-275
+src/renderer/src/components/ui/dialog.tsx
+  s_671be3cb184baf::t_81cec6aa32083e 58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ffb2313c6f356159c5b1c62f94aefa10c6d42187",
+  "prompts": {},
+  "sessions": {
+    "s_671be3cb184baf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0f-b02c-7532-b1de-f4794fa9a10b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

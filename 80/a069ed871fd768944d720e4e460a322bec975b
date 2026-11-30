@@ -1,0 +1,30 @@
+src/main/dots-memory/memory-artifact-write-store.ts
+  h_3e97fd1e211a54 1,31-35,107-108
+src/main/dots-memory/memory-file-mutation.ts
+  h_3e97fd1e211a54 37,68-69,81-88,104-106,152,171,211,222,238,244,249,271,276,292
+src/main/dots-memory/memory-file-publication-worker.ts
+  h_3e97fd1e211a54 210-231
+src/main/dots-memory/memory-file-write-rpc.test.ts
+  h_3e97fd1e211a54 261-289
+src/main/dots-memory/memory-read-snapshot-protocol.ts
+  h_3e97fd1e211a54 37
+src/main/dots-memory/memory-state-worker-entry.ts
+  h_3e97fd1e211a54 1-4,145
+src/main/dots-memory/memory-state-worker-protocol.ts
+  h_3e97fd1e211a54 10,150-156
+src/main/dots-memory/memory-write-replay-worker.ts
+  h_3e97fd1e211a54 23-25
+src/main/dots-memory/memory-write-replay.ts
+  h_3e97fd1e211a54 1,4-8,10-13,23,27,48-49,60-61,72-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "80a069ed871fd768944d720e4e460a322bec975b",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

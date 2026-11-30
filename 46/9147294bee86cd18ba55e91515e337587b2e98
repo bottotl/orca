@@ -1,0 +1,73 @@
+config/scripts/export-xteam-waker-roles.mjs
+  s_b0124e1400bdf4::t_2d5e2a9176bac6 1-210
+src/main/ipc/xteam-skill-ipc.ts
+  s_b0124e1400bdf4::t_4d05f2e6a9dac7 1,4,9-26,30-36
+src/main/runtime/multica/builtin-xteam-waker-role-installation.ts
+  s_b0124e1400bdf4::t_70b07aad69cd48 1-90
+src/main/runtime/multica/builtin-xteam-waker-role-pack.test.ts
+  s_b0124e1400bdf4::t_eaf228442a0358 1-32
+src/main/runtime/multica/builtin-xteam-waker-role-pack.ts
+  s_b0124e1400bdf4::t_9f802084bc6eb3 1-107
+src/main/runtime/multica/builtin-xteam-waker-roles/manifest.json
+  s_b0124e1400bdf4::t_9cc396ca0aa51c 1-50
+src/main/runtime/multica/builtin-xteam-waker-roles/roles/xteam-pm.json
+  s_b0124e1400bdf4::t_1f2c667c57c0e1 1-16
+src/main/runtime/multica/role-builtin-installation.test.ts
+  s_b0124e1400bdf4::t_db459f3871bdb6 112,116
+src/main/runtime/multica/role-builtin-skills.ts
+  s_b0124e1400bdf4::t_cdb8358ad4843d 4,18-19
+src/main/runtime/multica/role-default-installation.test.ts
+  s_b0124e1400bdf4::t_99204410a29c9f 32,38-42
+src/main/runtime/multica/role-default-installation.ts
+  s_b0124e1400bdf4::t_4a43fcbae450cf 5,28
+src/main/runtime/multica/role-skill-launch.ts
+  s_b0124e1400bdf4::t_dce1dfaa306017 18,20,37-39,81-94,96-100
+src/main/runtime/runtime-rpc-mobile-role-builder.test.ts
+  s_b0124e1400bdf4::t_ec25a7d9fe4bb6 22
+src/main/runtime/runtime-rpc-mobile-role-configuration.test.ts
+  s_b0124e1400bdf4::t_a7cd6f389ac279 125
+src/main/xteam/xteam-skill-client.test.ts
+  s_b0124e1400bdf4::t_fce4d8201a3a19 4,20-101
+src/main/xteam/xteam-skill-client.ts
+  s_b0124e1400bdf4::t_3f75cfd62424f9 2-8,12-38,45-98
+src/main/xteam/xteam-skill-service.ts
+  s_b0124e1400bdf4::t_da0af07afd6dd2 9,11,52-59
+src/preload/api/xteam-skill-bridge.ts
+  s_b0124e1400bdf4::t_9791440b91a734 4-5
+src/renderer/src/components/multica/roles/role-configuration-panel.tsx
+  s_b0124e1400bdf4::t_f63f82844da676 152-175
+src/renderer/src/components/multica/roles/role-host-manager.tsx
+  s_b0124e1400bdf4::t_201da0a828d197 138-139,319
+src/renderer/src/components/multica/roles/role-skill-market-dialog.tsx
+  s_b0124e1400bdf4::t_c5569a4506cdda 1-343
+src/renderer/src/components/multica/roles/role-skill-market-install.test.ts
+  s_b0124e1400bdf4::t_b721a5f51fe941 1-30
+src/renderer/src/components/multica/roles/role-skill-market-install.ts
+  s_b0124e1400bdf4::t_6398c81abcfa0e 1-176
+src/renderer/src/components/multica/roles/role-xteam-skills.tsx
+  s_b0124e1400bdf4::t_68d1b16f2ba8d4 2,4-11,13-19,23-24,27-28,31-177,181,183-192,194-202,204-246,248
+src/renderer/src/components/multica/roles/use-role-capability-catalog.ts
+  s_b0124e1400bdf4::t_acbef9ede91b2d 70-95
+src/shared/multica/builtin-jd-roles.ts
+  s_b0124e1400bdf4::t_272709c1c7af0c 1-2,21-25
+src/shared/multica/builtin-xteam-waker-roles.ts
+  s_b0124e1400bdf4::t_8f72e82ce09778 1-15
+src/shared/xteam-skill-contract.ts
+  s_b0124e1400bdf4::t_1468eb7dd98c81 11-49,51-52,57,62,67,72-82,102-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "469147294bee86cd18ba55e91515e337587b2e98",
+  "prompts": {},
+  "sessions": {
+    "s_b0124e1400bdf4": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "5db8d8ea-367e-4ba5-84c8-24b810152c0a",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+config/scripts/skills/bundle-generation/generate-bundled-skill-guides.mjs
+  s_5c288f8a39c3f5::t_783c685402d0d7 23,48
+resources/skills/current-manifest.json
+  s_5c288f8a39c3f5::t_a97d081718133e 52-67,343,347,350-352
+resources/skills/released-digests.json
+  s_5c288f8a39c3f5::t_c63e5086af7a40 46-48,257
+skill-guides/dots-from-issue.md
+  s_5c288f8a39c3f5::t_8e8ebe9d60c7d8 1-82
+skills/dots-from-issue/SKILL.md
+  s_5c288f8a39c3f5::t_174c23c13c325c 1-82
+src/cli/bundled-skill-guides.ts
+  s_5c288f8a39c3f5::t_1df7bdc9ddab13 2636-2722,7081-7087,7143-7149
+src/cli/from-issue-handler-group.ts
+  s_5c288f8a39c3f5::t_adea53e73bb0a1 1-7
+src/cli/handler-group-manifest.ts
+  s_5c288f8a39c3f5::t_f22985a5370bf3 6,39
+src/cli/handlers/from-issue-apply-runtime.ts
+  s_5c288f8a39c3f5::t_f0a4dbef1794e4 1-141
+src/cli/handlers/from-issue-cli-auth.ts
+  s_5c288f8a39c3f5::t_2223c25282d9d3 1-84
+src/cli/handlers/from-issue-read.ts
+  s_5c288f8a39c3f5::t_95651932e34a66 1-257
+src/cli/handlers/from-issue.ts
+  s_5c288f8a39c3f5::t_09b399fa2e9c3d 1-257
+src/cli/specs/from-issue.ts
+  s_5c288f8a39c3f5::t_4808a4c2024d32 1-78
+src/cli/specs/index.ts
+  s_5c288f8a39c3f5::t_fc8661cb7ffb2a 5,107
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_5c288f8a39c3f5::t_402a077d854ae8 17,35
+src/main/startup/cli-command-names.ts
+  s_5c288f8a39c3f5::t_f490fb01fd43bc 32
+src/shared/bundled-skill-install-projections.ts
+  s_5c288f8a39c3f5::t_55a077a171e2e0 17-20,87
+src/shared/from-issue/apply.test.ts
+  s_5c288f8a39c3f5::t_54fd590540cbbc 1-181
+src/shared/from-issue/apply.ts
+  s_5c288f8a39c3f5::t_178fea72bfef8a 1-254
+src/shared/from-issue/index.ts
+  s_5c288f8a39c3f5::t_2812b23b149526 1-40
+src/shared/from-issue/mapping.test.ts
+  s_5c288f8a39c3f5::t_2ccfa84e62d832 1-127
+src/shared/from-issue/preview.ts
+  s_5c288f8a39c3f5::t_18aa8ad298667c 1-212
+src/shared/from-issue/repo-candidates.ts
+  s_5c288f8a39c3f5::t_70e4a6b29b2d5c 1-136
+src/shared/from-issue/role-candidates.ts
+  s_5c288f8a39c3f5::t_08a9cc84ece141 1-83
+src/shared/from-issue/space-candidates.ts
+  s_5c288f8a39c3f5::t_f2269dbad12da3 1-186
+src/shared/from-issue/types.ts
+  s_5c288f8a39c3f5::t_af309d7225f780 1-213
+src/shared/from-issue/work-item.ts
+  s_5c288f8a39c3f5::t_0116e71bfc8296 1-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f67d7dabe77beb1e7999655d7c73cea9526ec2a9",
+  "prompts": {},
+  "sessions": {
+    "s_5c288f8a39c3f5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7267e4a8-c42f-4e8d-9733-4c018181ac1a",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+src/main/runtime/multica/role-store.ts
+  s_baebd4aaa78535::t_3ef194b53df41f 301,304,308
+src/main/runtime/rpc/methods/role-private-sessions.test.ts
+  s_baebd4aaa78535::t_65278f0a36e68d 211-213
+src/main/runtime/rpc/methods/role-status.ts
+  s_baebd4aaa78535::t_ffe5e5ec39abbb 52-54,56-60,67,91
+src/renderer/src/components/dots/CloudDotsChat.test.tsx
+  s_baebd4aaa78535::t_67c26f9595f857 111,127-130
+src/renderer/src/components/dots/CloudDotsChat.tsx
+  s_baebd4aaa78535::t_29f9df90b6fbb5 32-33,39,203-208,238,247-267
+src/renderer/src/components/dots/DotsLocalWorklines.tsx
+  s_baebd4aaa78535::t_5a300063d1e200 7,9-10,24-27,29-32,55-67,70,73,78-79
+src/renderer/src/components/dots/DotsPrivateRoleConversation.tsx
+  s_baebd4aaa78535::t_04b1347fa716a8 7,15
+src/renderer/src/components/dots/dots-private-role-session.test.ts
+  s_baebd4aaa78535::t_ac924caf3b42f2 1-84
+src/renderer/src/components/dots/dots-private-role-session.ts
+  s_baebd4aaa78535::t_1052bc4bc12bb2 12-19,23,32,54,56-58,60-61,69,79-127
+src/renderer/src/components/dots/dots-workline-appearance.ts
+  s_baebd4aaa78535::t_03ebef172e104c 9,33,39-41,65
+src/renderer/src/components/dots/sidebar/DotsWorklineSidebarRows.tsx
+  s_baebd4aaa78535::t_5f61d3bcc430cc 8-32,42-44,57-59,64-67,70-83,97,104
+src/renderer/src/dabai-dots.tsx
+  s_baebd4aaa78535::t_19b2978f90fec3 18-20,25,76-81,88-99,177-186,197-200,202-208,210-216,232-233,261,273-283,287,293,360-362,364-379,381
+src/renderer/src/i18n/locales/en.json
+  s_baebd4aaa78535::t_d057710c72f523 31602,31618-31619,31650
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_baebd4aaa78535::t_59905a8dcc404f 22581,22587-22588,22593
+src/renderer/src/i18n/locales/zh.json
+  s_baebd4aaa78535::t_8274d5c099347a 24430,24446-24447,24465
+src/shared/multica/role-status.ts
+  s_baebd4aaa78535::t_097b80714edd90 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4da30e3fc77504b7361e8e81eb420491e2c05fc1",
+  "prompts": {},
+  "sessions": {
+    "s_baebd4aaa78535": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20280-fd39-7c20-9e38-d670c719e4c9",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

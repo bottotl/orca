@@ -1,0 +1,26 @@
+src/renderer/src/web/web-runtime-client-error.ts
+  s_11052d107c3764::t_2ccb38067aaaf6 22
+  s_11052d107c3764::t_113f5d23638f26 8,14-15,29-48,51-52
+src/renderer/src/web/web-runtime-connection-auth.ts
+  s_11052d107c3764::t_b1be2db2017eaa 9,41,73,109-113
+src/renderer/src/web/web-runtime-connection-socket.ts
+  s_11052d107c3764::t_e7f79c5b4f8dbd 87-88,90
+src/renderer/src/web/web-runtime-relay-refusal.test.ts
+  s_11052d107c3764::t_4ae55ed5a8a611 1-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "18dd64287e400be2fdb0b68bee2cd3617bad48b5",
+  "prompts": {},
+  "sessions": {
+    "s_11052d107c3764": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b3b8-29fd-7db2-9be7-9b7d32813acd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

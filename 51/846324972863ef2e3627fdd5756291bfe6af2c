@@ -1,0 +1,276 @@
+src/main/bots/alert-inbox/bot-alert-events.test.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-123
+src/main/automations/native-connector-events.test-fixture.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-94
+src/packages/dots-runtime/src/xingyun-collection/daily-advance-run.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 5
+src/renderer/src/components/settings/bots/BotAlertInboxConnectorRow.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-73,75-164
+  s_bb4dce271b0f0d::t_9267ae8b0c9f6e 74
+src/main/automations/bot-event-checkpoints.ts
+  s_bb4dce271b0f0d::t_5906dbd279b3af 1,4,8,10,19-24
+  s_bb4dce271b0f0d::t_5d179c612555a7 2-3,5-7,9,11-18,25
+src/main/bots/alert-inbox/bot-alert-events.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-65,67-119,121-129
+  s_bb4dce271b0f0d::t_5906dbd279b3af 66,120
+src/main/runtime/rpc/methods/bots-apm.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-92
+src/packages/dots-runtime/src/xingyun-collection/machine-involvement.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1,4-21
+src/renderer/src/components/settings/bots/BotBusinessReadConnectorRow.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-74,76-164
+  s_bb4dce271b0f0d::t_9267ae8b0c9f6e 75
+src/main/runtime/group-chat/group-delivery-first-send.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 60
+src/main/runtime/rpc/methods/bots-items-worker-origin.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 9-10,22,46,54-88
+src/renderer/src/components/settings/bots/BotWorkerConnectorRow.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-70,72-144
+  s_bb4dce271b0f0d::t_9267ae8b0c9f6e 71
+src/main/runtime/group-chat/group-delivery-bot.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 165,169
+src/main/cli/launchers/dev-cli-launcher-path.ts
+  s_bb4dce271b0f0d::t_5906dbd279b3af 1-7
+src/main/pi/rpc-launch.test.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 85,103,108
+src/main/webhooks/webhook-rule-check.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 6-7
+src/main/runtime/rpc/methods/bots-issue-routing.test.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-109
+src/main/bots/apm/bot-apm-events.test.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-109
+src/main/bots/bot-work-runtime.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 3,83,93-100,109,125-126
+src/main/runtime/agent-session/environment/structured-session-child-env.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 33,57,63,68,86,89,97,107,126-134,185,188,190
+src/main/runtime/rpc/automation-rules-for-client.test.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-34
+src/main/runtime/multica/issue-agent-reply-authorization.test.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 297,299
+src/cli/runtime/connection/websocket-transport.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 26-32,43-47
+src/shared/automations/automation-run-message.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 62-67
+src/renderer/src/components/bots/apps/BotAppsCatalogLayout.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-59
+src/renderer/src/components/group-chat/GroupConversationMemberToolbar.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 3,51
+src/main/runtime/rpc/methods/bots-items-worker-origin.test.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 3,6-8,39-43,51-56
+src/renderer/src/components/bots/apps/BotBusinessAppStep.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-70
+src/shared/agent-session/host-to-agent-text-budget.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1,3,27,29,32,46,61,75-85
+src/cli/automations/automation-event-trigger-spec.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 6-7,15-16,20,27,45-51,108-110,134-142,225-227,240-245
+src/main/runtime/rpc/methods/bots-issue-routing.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-141
+src/main/ipc/wsl/wsl-move-host-wiring.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 5,46-48
+src/renderer/src/components/bots/bot-automation-when.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 119-137
+src/packages/dots-runtime/src/xingyun-collection/natural-day.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1
+src/main/bots/apm/bot-apm-events.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-104,106-171,173-181
+  s_bb4dce271b0f0d::t_5906dbd279b3af 105,172
+src/renderer/src/components/bots/apps/bot-business-apps.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-60
+src/main/ipc/runtime-environments/runtime-environment-request-connections.test.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 200-204
+src/main/cli/launchers/orca-cli-child-path.ts
+  s_bb4dce271b0f0d::t_5906dbd279b3af 10,45-46
+src/renderer/src/components/team/team-created-conversation.test.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 154
+src/main/host/local-secret-retirement.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 2,6,8,10,12-16,22-33
+src/renderer/src/components/bots/apps/BotAppsRows.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 21-39
+src/main/bots/xingyun/bot-xingyun-events.test.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-123
+src/cli/automations/automation-event-trigger-options.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-150
+src/main/runtime/orca-runtime-bots.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 352-358,364-368
+src/renderer/src/components/bots/apps/bot-app-catalog.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 7,9,18-19,23-24
+src/cli/bot-automation-eval/bot-automation-eval-grading.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 6,73
+src/renderer/src/components/group-chat/GroupBotMemberDialog.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 50,93,118,193,210,230
+src/renderer/src/components/automations/details/automation-wont-fire.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 64-74
+src/renderer/src/components/multica/roles/role-bot-avatar-field.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 1,35-37,75-77
+src/main/bots/issue-routing/bot-issue-events.ts
+  s_bb4dce271b0f0d::t_5906dbd279b3af 131,171
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-130,132-170,172-183
+config/scripts/locale-catalog/locale-ko-key-overrides.json
+  s_bb4dce271b0f0d::t_5d179c612555a7 9,12,15,27,33,42,48,99,108,228,258,267,276,279,294,303,309,447,495,498,501,507,510,621,630,633,660,717,726,729,732,795,798,921,954,1050,1185,1218,1236,1242,1260,1281,1386,1437,1440,1443,1491,1506,1509,1548,1551,1575,1617,1698,1752,1983,2013,2028,2031,2076,2199,2361,2364,2403,2766,2769,2805,2862,2964,3051,3060,3069,3078,3081,3090,3111,3180,3540,3714,3726,3786,3825,3828,3834,3858,3861
+src/main/runtime/rpc/google-rules-for-client.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-4,7-13,17-22,25,28,30-39
+src/main/bots/xingyun/bot-xingyun-events.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 2-18,20-31,33,35-97,99-128,131-132
+  s_bb4dce271b0f0d::t_5906dbd279b3af 1,19,32,34,98,129-130
+src/packages/dots-runtime/src/xingyun-collection/daily-advance.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1
+src/shared/agent-hook-listener/pane-provider-session.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 81-90,92,132
+src/main/runtime/rpc/methods/bots-connectors.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 10-11,14-17,49-58,77-78,92-156
+src/shared/xingyun/daily/natural-day.ts
+  s_bb4dce271b0f0d::t_87a6a8fb124aad 1-21
+src/shared/plugins/languages/protected-copy-keys.json
+  s_bb4dce271b0f0d::t_87a6a8fb124aad 1853,1858,2265
+src/packages/dots-runtime/test/xingyun-daily-advance.test.mjs
+  s_bb4dce271b0f0d::t_9267ae8b0c9f6e 104,202
+src/renderer/src/components/settings/bots/BotApmEventScopeForm.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-109
+src/cli/cli-output-budget.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-2,4-5,104,110-118,129-130
+src/main/automations/bot-automation-service-wiring.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 7-11,59-63
+src/main/runtime/agent-session/launch/compose-structured-agent-launch.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 215,222
+src/renderer/src/i18n/en-runtime-required.json
+  s_bb4dce271b0f0d::t_87a6a8fb124aad 7-8,20-22,799,802-804,807,809-810,813,833,849,1027,1030,1033,1305,1675-1676,1693,1829-1830,1836,1852-1854,1897-1906,1918,1920-1928,2025-2040,2051-2052,2059-2060,2062-2069,2080,2090-2095,2134-2137,2140-2153,2214-2216,2224-2228,2236-2245,2247-2252,2259,2740-2741,2744,2746-2748,2783-2789,2975-2976,3369-3380,3446-3449,3634-3637,3649-3650,3655-3656,3662-3668,3881-3888,3896-3897,3901,3966-3967,3978,4082-4091,4130-4133,4362-4363,4371-4372,4375-4376,4382-4383,4386-4387,4393-4395,4397-4398,4895-4896,4904
+src/packages/dots-runtime/src/xingyun-collection/item-helpers.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 2
+src/shared/automation-event-triggers.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 44-49,88-91,98-122,125,132,267
+src/main/connector-cloud/connector-triggers.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 9,16,48-51,103-104
+src/main/ipc/runtime-environments/runtime-environment-shared-control-connections.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 63-64
+config/main-blocking-helper-baseline.txt
+  s_bb4dce271b0f0d::t_2e26a667127c0b 1886
+src/main/browser/extensions/installation/browser-extension-package-files.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 60,62,70-75,77,79
+src/main/cli/xingyun-cli-sso-shim.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1,27,30-32
+src/renderer/src/components/settings/GeneralUpdateSettingsSection.test.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 93
+src/renderer/src/components/bots/templates/DesktopBotTemplatesDialog.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 6,10,28
+src/packages/dots-runtime/src/xingyun-demand-get.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1
+src/renderer/src/components/bots/NewBotDialog.test.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 267,272,276,312,569-570,572,745-746,748
+src/renderer/src/components/group-chat/GroupConversationMember.test.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 82,84-85
+src/main/browser/extensions/installation/browser-extension-web-accessible-resources.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 44,47-48,55-58,60-81
+src/shared/automations/automation-chat-row.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 28-33
+src/shared/agent-session/host-to-agent-text-budget.test.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 19-20,27,31
+src/main/bots/alert-inbox/bot-alert-feed.test.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-28
+src/main/automations/bot-event-checks.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-35
+src/cli/discovery/help.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 147-149
+src/main/bots/worker-connector/bot-worker-events.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-74
+src/main/runtime/integrations/automations/runtime-automation-bot-update.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 75
+src/main/automations/automation-event-prompt.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 15-20
+src/shared/automation-event-rule-validation.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-138
+src/renderer/src/components/settings/bots/BotIssueRoutingConnectorRow.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-73,75-183
+  s_bb4dce271b0f0d::t_9267ae8b0c9f6e 74
+src/shared/xingyun/daily/daily-advance.ts
+  s_bb4dce271b0f0d::t_9267ae8b0c9f6e 12-19,124-143
+  s_bb4dce271b0f0d::t_5906dbd279b3af 115-121
+src/renderer/src/components/bots/sharing/BotShareFlow.test.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 303,508
+src/shared/xingyun/daily/daily-advance-run.ts
+  s_bb4dce271b0f0d::t_9267ae8b0c9f6e 7-169,271-276
+  s_bb4dce271b0f0d::t_5906dbd279b3af 267-270
+src/cli/specs/automations.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 175
+src/cli/specs/bot.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 117-146
+src/main/runtime/rpc/methods/orchestration/worker/worker-start-method.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 28,220,222
+src/renderer/src/components/bots/apps/BotAppCategoryIcon.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 4,15
+src/packages/dots-runtime/src/xingyun-collection/machine-involvement-hosts.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1
+src/main/bots/apm/bot-apm-command.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-35
+src/main/bots/alert-inbox/bot-alert-feed.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-94
+src/main/bots/worker-connector/bot-worker-events.test.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-115
+src/cli/bots/bot-connectors.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 2,5-8,16-97
+config/main-blocking-sqlite-baseline.txt
+  s_bb4dce271b0f0d::t_5d179c612555a7 45
+src/main/bots/xingyun/bot-xingyun-account.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-8
+src/main/runtime/queued-session-wake.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 39
+src/main/runtime/rpc/methods/bots-alert-inbox.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-80
+src/main/runtime/integrations/automations/runtime-automation-target.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 8-10,170,172-174,178-186,205,209,216
+src/renderer/src/components/bots/apps/BotAppsCatalog.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 33-34,45-46,48-54,61,115,120-123,167-172,259-265,338-343,346-359,370-378,399-407
+src/main/codex/structured/launch/codex-structured-child-environment.test.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 54-62,97,99,127,212
+src/main/runtime/rpc/methods/automations/automations.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 22,111
+src/renderer/src/components/oxygense/OxygenSeRegistrationDialogContent.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 22
+src/main/runtime/rpc/methods/bots-xingyun.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-69
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_bb4dce271b0f0d::t_87a6a8fb124aad 387-391,427-431,508-509,1610-1615,1678-1680,1764-1768
+src/cli/bots/bot-handler-groups.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 61
+src/main/bots/xingyun/bot-xingyun-daily.ts
+  s_bb4dce271b0f0d::t_5906dbd279b3af 5-6,27
+  s_bb4dce271b0f0d::t_86d1912420a819 28-33
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-4,7-26,34-49
+src/cli/automations/automation-event-words.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 58-68
+src/main/runtime/rpc/methods/rpc-method-registry.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 111-115,171-175
+src/main/runtime/rpc/methods/bots-worker.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 1-53
+src/main/runtime/agent-session/environment/structured-session-child-env.test-support.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 6,9-17
+src/main/credentials/integration-credential-file.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 2,27
+src/renderer/src/components/native-chat/automation-run/automation-run-wording.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 27-31,125-129
+src/renderer/src/components/settings/bots/BotConnectorsSection.tsx
+  s_bb4dce271b0f0d::t_5d179c612555a7 3-6,163-185,205-231
+src/main/acp/discovery/acp-model-catalog-probe.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 145
+src/main/runtime/integrations/automations/runtime-automation-controller.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 145
+src/packages/dots-runtime/src/xingyun-watch.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 36-38
+src/main/browser/extensions/installation/browser-extension-load-directory.ts
+  s_bb4dce271b0f0d::t_5d179c612555a7 217,220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "51846324972863ef2e3627fdd5756291bfe6af2c",
+  "prompts": {},
+  "sessions": {
+    "s_bb4dce271b0f0d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20b89-90ba-7542-ab2a-35b4ee3cb6d0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

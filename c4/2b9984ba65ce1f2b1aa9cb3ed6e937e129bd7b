@@ -1,0 +1,54 @@
+config/main-blocking-helper-baseline.txt
+  s_74db4ae10b6a41::t_490d6a240d37bf 321,1287,1311,1507,1517,1617,1858
+config/jenkins/baymax/install_full_release.py
+  s_74db4ae10b6a41::t_490d6a240d37bf 32-64,75-79,113
+src/main/foreign-sqlite-readers/foreign-sqlite-reader-worker.test-fixture.ts
+  s_74db4ae10b6a41::t_490d6a240d37bf 37-39
+baymax-release/README.md
+  s_74db4ae10b6a41::t_490d6a240d37bf 9-16
+src/renderer/src/components/xingyun/XingyunIssueDialog.tsx
+  s_74db4ae10b6a41::t_490d6a240d37bf 5,12-15,18-21,60-74,81-84,97-105,109-113,115-116,151-156,239-265,274-280,303-310
+  s_74db4ae10b6a41::t_fc53d092417789 311
+src/main/xingyun/xingyun-read-cache.test.ts
+  s_74db4ae10b6a41::t_490d6a240d37bf 6,19-20,149-172
+  s_74db4ae10b6a41::t_c2fb4e329f429b 173-174
+src/main/foreign-sqlite-readers/foreign-sqlite-reader-client.ts
+  s_74db4ae10b6a41::t_490d6a240d37bf 1,41,52,151-154,174-179,218-225,246
+src/main/foreign-sqlite-readers/readers/xingyun-cache.ts
+  s_74db4ae10b6a41::t_490d6a240d37bf 1-38
+src/main/xingyun/xingyun-read-cache.ts
+  s_74db4ae10b6a41::t_490d6a240d37bf 3,6,12,44-49,79-85,102,104-106,108-109,111,113,117,120-122,125-133,135-143
+src/main/foreign-sqlite-readers/foreign-sqlite-reader-protocol.ts
+  s_74db4ae10b6a41::t_490d6a240d37bf 6-7,27
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_74db4ae10b6a41::t_490d6a240d37bf 354
+src/renderer/src/components/xingyun/xingyun-issue-materials.ts
+  s_74db4ae10b6a41::t_490d6a240d37bf 23-32,38,84-89,95-103,110,114,123-127,146
+src/main/foreign-sqlite-readers/foreign-sqlite-reader-spawn.ts
+  s_74db4ae10b6a41::t_490d6a240d37bf 1,8-11,14,22-25,82-87
+  s_74db4ae10b6a41::t_d17708e84f09d1 88
+src/main/xingyun/xingyun-cache-storage.ts
+  s_74db4ae10b6a41::t_490d6a240d37bf 1-8
+src/renderer/src/components/multica/create-issue-dialog.tsx
+  s_74db4ae10b6a41::t_490d6a240d37bf 59-60,62
+src/renderer/src/components/xingyun/XingyunIssueDialog.test.tsx
+  s_74db4ae10b6a41::t_490d6a240d37bf 2,4,353-369,376,384-419,422,427-444
+src/main/foreign-sqlite-readers/foreign-sqlite-reader-dispatch.ts
+  s_74db4ae10b6a41::t_490d6a240d37bf 5,21-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c42b9984ba65ce1f2b1aa9cb3ed6e937e129bd7b",
+  "prompts": {},
+  "sessions": {
+    "s_74db4ae10b6a41": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2168a-bc2b-7c00-ad22-8b469aca4df7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

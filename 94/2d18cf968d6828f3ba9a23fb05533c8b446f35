@@ -1,0 +1,23 @@
+src/main/cli/cli-dev-launcher.ts
+  s_d03c5519e43d89::t_86ab7f4f315086 118,121,132
+src/main/cli/cli-installer-command-conflicts.test.ts
+  s_d03c5519e43d89::t_a4736fc450ac6c 145,151-191
+  s_d03c5519e43d89::t_cd9a9f758d5f19 142-144
+  s_d03c5519e43d89::t_e5db75d911127a 146-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "942d18cf968d6828f3ba9a23fb05533c8b446f35",
+  "prompts": {},
+  "sessions": {
+    "s_d03c5519e43d89": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "cf015254-d0db-45a5-a2fb-63f1312ebe47",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

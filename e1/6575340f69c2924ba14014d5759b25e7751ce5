@@ -1,0 +1,41 @@
+src/main/runtime/multica/issue-remote-delivery-queue.test.ts
+  s_f92a9db6405325::t_a6e29912622736 150-151
+src/main/runtime/multica/issue-remote-delivery-recovery.test.ts
+  s_f92a9db6405325::t_677fcbe46a5ab5 118-119
+src/main/runtime/orchestration/terminal-authority/structured-sessions/structured-chat-coordinator-mail-rig.test-fixture.ts
+  s_ed608d68da9fa5::t_276577faf14945 304-305,307
+src/main/runtime/rpc/structured-worker-cli.integration.test.ts
+  s_b287b36cdcfda0::t_e3ac13049a515a 262-273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e16575340f69c2924ba14014d5759b25e7751ce5",
+  "prompts": {},
+  "sessions": {
+    "s_b287b36cdcfda0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf24-76c2-7533-bc3e-6759cc0a7d38",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_ed608d68da9fa5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf84-fc25-79d3-9709-a0c850eaf71e",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_f92a9db6405325": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf5f-4289-74d1-815b-5e52614a38ba",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

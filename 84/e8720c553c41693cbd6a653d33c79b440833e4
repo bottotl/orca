@@ -1,0 +1,87 @@
+src/main/dots-local/dots-local-conversation.test.ts
+  s_baebd4aaa78535::t_3461db3d0f2af9 43-65
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_baebd4aaa78535::t_93ef782d6855ea 143,147-150
+src/preload/api/dots-local-api.ts
+  s_baebd4aaa78535::t_3623bcfce8ec90 4
+src/preload/api/dots-local-bridge.ts
+  s_baebd4aaa78535::t_8f2f0007688467 5
+src/renderer/src/components/dots/sidebar/DotsSidebar.tsx
+  s_baebd4aaa78535::t_a5bc7ca8e0824b 28-30,59,78-94,97-102,129-150
+src/main/dots-local/dots-local-conversation.ts
+  s_baebd4aaa78535::t_386a5451c05010 12,14-15,18,22-24,51,62,123-137,139-149,213-216
+src/main/ipc/jd-sso-handlers.test.ts
+  s_7012eacfdada25::t_546c7a2d240b3f 15-16,29-30,39,50-53,85,151-172
+src/main/ipc/jd-sso-handlers.ts
+  s_baebd4aaa78535::t_cb596731df6ed4 1,176,214-220
+src/main/window/cloud-dots-window.ts
+  s_baebd4aaa78535::t_615e740079ca9c 3,13,23,26,32,78-82,87-93
+src/packages/dots-runtime/README.md
+  s_3fb360d7c32d12::t_ca05dcf06e9888 37-77
+src/renderer/src/components/dots/CloudDotsChat.tsx
+  s_3765819b803b8a::t_d02830f454688f 33,40,44-53,69,104-106,186,211-213,235-242,279
+src/renderer/src/components/dots/DotsWindowBackend.tsx
+  s_baebd4aaa78535::t_fa2fafe503c042 1-136
+src/renderer/src/components/dots/IndependentDotsConversation.tsx
+  s_baebd4aaa78535::t_4ea79fc0bef5c1 115-120,129,144-146,213,243-251
+src/renderer/src/components/dots/sidebar/DotsAccountMenu.tsx
+  s_baebd4aaa78535::t_8b56caf4ef9b61 1,75-76,80,168
+src/renderer/src/components/dots/use-dots-conversation-history.ts
+  s_85582c650d4df2::t_e59fa2c8992f8a 1,23,38,41-44,72,78-81,84,114
+src/renderer/src/i18n/locales/en.json
+  s_baebd4aaa78535::t_5a01bf69eec796 31691-31695,31697
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_baebd4aaa78535::t_46f1bc55adbab8 22701-22705,22707
+src/renderer/src/i18n/locales/zh.json
+  s_baebd4aaa78535::t_c0303630b7f3cc 24529-24533,24535
+src/shared/dots-local-conversation-client.ts
+  s_baebd4aaa78535::t_52b551c1f006a2 12-14,40-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "84e8720c553c41693cbd6a653d33c79b440833e4",
+  "prompts": {},
+  "sessions": {
+    "s_3765819b803b8a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a203df-5a0d-7381-ac0e-72418315d932",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_3fb360d7c32d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a203e5-d661-7072-9700-75c2fe372801",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_7012eacfdada25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a203b4-cb96-7ea0-8a4c-1fa561f968d2",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_85582c650d4df2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a203e5-355b-7740-8a19-a79b9da65cee",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_baebd4aaa78535": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20280-fd39-7c20-9e38-d670c719e4c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

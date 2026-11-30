@@ -1,0 +1,111 @@
+tools/joyme-bridge/SKILL.md
+  s_076a505caacacc::t_5081a57b8d1799 1-26,28-43,45-433,437,443,447,463,467
+  s_076a505caacacc::t_fd47a401fc56db 27
+  s_076a505caacacc::t_4eba73d803a6fb 44
+  s_076a505caacacc::t_f2dcb8292505d4 434-436
+  s_076a505caacacc::t_1e29b013a1a63b 438-442
+  s_076a505caacacc::t_598a52f874e007 444-446
+  s_076a505caacacc::t_4db18279c8e287 448-450,460-462
+  s_076a505caacacc::t_7d2aad06da2208 464-466
+  s_076a505caacacc::t_02b7f72283ccbd 468-470
+  s_076a505caacacc::t_6ab768e0c23a2e 451-459,471-489
+src/renderer/src/components/native-chat/session/structured/native-chat-structured-session-history-pane.tsx
+  s_076a505caacacc::t_b73bf63ba6d647 94-131
+tools/joyme-bridge/run-summary.mjs
+  s_076a505caacacc::t_a2258432ed2531 4-32,52,57-59,64,69
+  s_076a505caacacc::t_87dba7ba384ccf 34-51
+  s_076a505caacacc::t_3df2abb118c3c7 1-3,33,53-56,60-63,65-68,70-71
+tools/joyme-bridge/README.md
+  s_076a505caacacc::t_5081a57b8d1799 1-178
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_076a505caacacc::t_7b1a0f6c033973 14
+  s_c3aaa39629d8a0::t_b3cd3cfbb186c6 24
+skills/joyme-bridge/SKILL.md
+  s_076a505caacacc::t_5081a57b8d1799 385-405
+  s_076a505caacacc::t_1c83e4a17149a6 382-384
+  s_076a505caacacc::t_fe3ebcee36bd63 406-408
+  s_076a505caacacc::t_9d9da94b522e1d 1-381,409-489
+src/renderer/src/components/dots/DotsOnboarding.tsx
+  s_076a505caacacc::t_b73bf63ba6d647 15
+  s_076a505caacacc::t_2b6aa02df60c0d 23
+  s_076a505caacacc::t_6ecc7e11fb9f01 43,47
+  s_076a505caacacc::t_8590aae7d981e1 3,7-8,12,16-22,24-35,42,44-46,48-51
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_076a505caacacc::t_b73bf63ba6d647 259
+tools/joyme-bridge/API.md
+  s_076a505caacacc::t_5081a57b8d1799 1-1778
+  s_076a505caacacc::t_60befb7bc06da8 1779-1781
+  s_076a505caacacc::t_c225dd492b5b2f 1782-1880
+resources/skills/current-manifest.json
+  s_c3aaa39629d8a0::t_03a1fe83387cca 7,11,14-16,164-179
+resources/skills/released-digests.json
+  s_c3aaa39629d8a0::t_a3f2367971af79 10,90-94
+src/renderer/src/i18n/locales/en.json
+  s_076a505caacacc::t_32dfe98697719c 3-6
+src/renderer/src/i18n/locales/zh.json
+  s_076a505caacacc::t_f96910858e8147 3-6
+tools/joyme-bridge/.gitignore
+  s_076a505caacacc::t_d08c732d047d22 1
+tools/joyme-bridge/scripts/_gateway.py
+  s_076a505caacacc::t_8aeb95a29a2149 1-993
+tools/joyme-bridge/scripts/_preflight.py
+  s_076a505caacacc::t_ccf314de82ecd3 1-392
+tools/joyme-bridge/scripts/conference_room.py
+  s_076a505caacacc::t_7eed9238e41f88 1-401
+tools/joyme-bridge/scripts/joychat.py
+  s_076a505caacacc::t_1ddafa404cb15f 1-668
+tools/joyme-bridge/scripts/joyday.py
+  s_076a505caacacc::t_80675563b590a6 1-902
+tools/joyme-bridge/scripts/joyminutes.py
+  s_076a505caacacc::t_f5d54db3a2f915 1-462
+tools/joyme-bridge/scripts/joyspace.py
+  s_076a505caacacc::t_d37ea0fe9199f9 1-1517
+tools/joyme-bridge/scripts/joyspace_aitable.py
+  s_076a505caacacc::t_e12eeba9a53ef9 1-409
+tools/joyme-bridge/scripts/joyspace_realtime.py
+  s_076a505caacacc::t_b2db3a77471aa9 1-1966
+tools/joyme-bridge/scripts/joyspace_search.py
+  s_076a505caacacc::t_7b40c4afc77d61 1-384
+tools/joyme-bridge/scripts/joyspace_sheets.py
+  s_076a505caacacc::t_0634653be67179 1-470
+tools/joyme-bridge/scripts/joyspace_tags.py
+  s_076a505caacacc::t_b791c547732e1b 1-166
+tools/joyme-bridge/scripts/joywork.py
+  s_076a505caacacc::t_8a8289330870e7 1-685
+tools/joyme-bridge/scripts/robot.py
+  s_076a505caacacc::t_1d144c66d54f41 1-610
+tools/joyme-bridge/scripts/card_templates/action.json
+  s_076a505caacacc::t_2e0573338deee9 1-58
+tools/joyme-bridge/scripts/card_templates/column_layout.json
+  s_076a505caacacc::t_0c44d92b501f85 1-121
+tools/joyme-bridge/scripts/card_templates/default.json
+  s_076a505caacacc::t_38964ac8fae98e 1-39
+tools/joyme-bridge/scripts/card_templates/markdown.json
+  s_076a505caacacc::t_c64b051b1eede0 1-24
+tools/joyme-bridge/scripts/card_templates/notice.json
+  s_076a505caacacc::t_bf0a061d12aeba 1-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2070b0356d1c9397bf72345f6caac9ed6d2f1c10",
+  "prompts": {},
+  "sessions": {
+    "s_076a505caacacc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3a1-c6c9-7bc3-9e6d-683c96a69464",
+        "model": "DeepSeek-V4-Pro-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_c3aaa39629d8a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cfd8-0246-7f62-8a43-6339d71bdb77",
+        "model": "DeepSeek-V4-Pro-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

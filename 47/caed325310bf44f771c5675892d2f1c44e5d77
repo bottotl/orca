@@ -1,0 +1,31 @@
+src/main/jd-sso/jd-tool-sso-regression.test.ts
+  s_254d2596823fd3::t_4521758c4d257d 274,454
+src/main/managed-server/docker/docker-orcad-host-transport.ts
+  s_254d2596823fd3::t_4521758c4d257d 27-46,76,78,80
+src/main/managed-server/docker/docker-orcad-host-transport.test.ts
+  s_254d2596823fd3::t_4521758c4d257d 17,32,34-35
+src/main/managed-server/install/orcad-remote-runtime-control.ts
+  s_254d2596823fd3::t_4521758c4d257d 129
+src/main/node-runtime/jdme-tool-resolution.test.ts
+  s_254d2596823fd3::t_4521758c4d257d 96
+src/main/node-runtime/jdme-image-tool.ts
+  s_254d2596823fd3::t_9486f4e28248b1 1,11-13
+src/main/runtime/runtime-assistant-pending-poll.ts
+  s_254d2596823fd3::t_dcb97dc4a02925 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "47caed325310bf44f771c5675892d2f1c44e5d77",
+  "prompts": {},
+  "sessions": {
+    "s_254d2596823fd3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a17-7bb5-7ce1-ae5c-3d66e9d249ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

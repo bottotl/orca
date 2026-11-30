@@ -1,0 +1,47 @@
+src/renderer/src/i18n/locales/zh.json
+  s_8325895a65293b::t_b23d6bde1bdc2b 24295-24298
+src/renderer/src/i18n/locales/en.json
+  s_8325895a65293b::t_b23d6bde1bdc2b 31494-31497
+src/renderer/src/i18n/locales/de.json
+  s_e932e14f373733::t_6cbb888424f6e4 22873-22878
+src/renderer/src/i18n/locales/es.json
+  s_e932e14f373733::t_90e0867a35bb4c 23431-23436
+src/renderer/src/i18n/locales/fr.json
+  s_e932e14f373733::t_ea7b43e31b08c7 23431-23436
+src/renderer/src/i18n/locales/ja.json
+  s_e932e14f373733::t_cbd3044e643ee5 22749-22754
+src/renderer/src/i18n/locales/ko.json
+  s_e932e14f373733::t_4c02cf3b0055ae 22750-22755
+src/renderer/src/i18n/locales/pt.json
+  s_e932e14f373733::t_f11258d3b2708b 23250-23255
+src/renderer/src/i18n/locales/ru.json
+  s_e932e14f373733::t_75b6657f0c6e3a 23617-23622
+src/renderer/src/i18n/locales/tr.json
+  s_e932e14f373733::t_98e5826ac5e29d 22854-22859
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_e932e14f373733::t_7bb62ef2d1dd4d 22533-22536
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0a837dcb764be4d578ea36556dbb314d331ffd78",
+  "prompts": {},
+  "sessions": {
+    "s_8325895a65293b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee24-1c59-7a90-96b7-95b6ba1f9782",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_e932e14f373733": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee25-bec7-75c1-810a-f061053c84a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

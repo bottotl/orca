@@ -1,0 +1,54 @@
+src/renderer/src/components/missions/mission-board-created-issue.test.tsx
+  s_0f3aa9f0f34cef::t_24b7307069fac6 332
+  s_0f3aa9f0f34cef::t_f99316f3a612c0 6-10,300-331
+src/renderer/src/web/native-issue-cloud-integration.test.tsx
+  s_0f3aa9f0f34cef::t_038c1a7074eb56 229
+  s_0f3aa9f0f34cef::t_3d2ba5a88796aa 205,208-216,226
+  s_0f3aa9f0f34cef::t_e89e920e5c82c8 177-203,218-225,227-228,230-240
+  s_0f3aa9f0f34cef::t_3582ba1cbcb053 204,206-207,217
+src/renderer/src/runtime/native-issue-cloud-client.ts
+  s_0f3aa9f0f34cef::t_c1538777bab4d7 25-28
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_0f3aa9f0f34cef::t_c1538777bab4d7 45-47,202,282-284,286,288-291,294-311
+  s_0f3aa9f0f34cef::t_f5877fc5562f26 18,52,56-57
+  s_0f3aa9f0f34cef::t_3d2ba5a88796aa 196
+src/renderer/src/components/multica/create-cloud-issue-dialog.tsx
+  s_0f3aa9f0f34cef::t_83701a66c8aaed 1-5,147-152
+  s_0f3aa9f0f34cef::t_3582ba1cbcb053 39-41,58-60
+  s_0f3aa9f0f34cef::t_c1538777bab4d7 6-38,42-57,61-146
+src/renderer/src/web/CloudIssuesShell.tsx
+  s_0f3aa9f0f34cef::t_92a6e877d236fb 122
+src/main/runtime/multica/issue-cloud-browser-command.ts
+  s_0f3aa9f0f34cef::t_aa5d2596a5c485 71
+src/shared/multica/native-issue-cloud.ts
+  s_0f3aa9f0f34cef::t_c1538777bab4d7 159-170,172-178
+src/renderer/src/web/cloud-workbench-issue-api.ts
+  s_0f3aa9f0f34cef::t_c1538777bab4d7 86-93
+  s_0f3aa9f0f34cef::t_b8df9dfbdbde26 84-85,94
+src/renderer/src/components/multica/create-cloud-issue-dialog.test.tsx
+  s_0f3aa9f0f34cef::t_7e0a4fce7009fe 8-9,30-36
+  s_0f3aa9f0f34cef::t_9da69aaebd1544 1-7,10-29,37-62
+src/main/runtime/multica/native-issue-cloud-command.ts
+  s_0f3aa9f0f34cef::t_3a2c355c775dd3 1,17-18
+  s_0f3aa9f0f34cef::t_c1538777bab4d7 19-28
+src/renderer/src/runtime/native-issue-data-context.tsx
+  s_0f3aa9f0f34cef::t_424edf5f60d835 8,20
+src/renderer/src/i18n/locales/en.json
+  s_0f3aa9f0f34cef::t_9e92da76c4ef67 2-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9d103b6919e777a285c8b25308041b36c8a41121",
+  "prompts": {},
+  "sessions": {
+    "s_0f3aa9f0f34cef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e9a8-3ed9-7951-9bb5-a06038974b3e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

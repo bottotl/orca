@@ -1,0 +1,61 @@
+src/main/dots-memory/memory-dsh-forget.ts
+  s_33b07f620bbb4d::t_7ca620bc75b7a2 66-70
+  s_33b07f620bbb4d::t_9e409d38036930 1,7-53,57-63,76-196
+  s_33b07f620bbb4d::t_ad8a93844276a4 2-6,54-56,64-65,71-75
+src/main/dots-memory/memory-file-store.ts
+  s_33b07f620bbb4d::t_9e409d38036930 32,154-155
+  s_76ed623280475f::t_31e71f00cf3317 156-157
+src/packages/dots-runtime/UPSTREAM.json
+  s_14ce6e44274e30::t_f2251bb5841663 5,44,74,223
+src/main/dots-memory/memory-dsh-entry-source.ts
+  s_33b07f620bbb4d::t_9e409d38036930 38,138-144
+  s_33b07f620bbb4d::t_ad8a93844276a4 256
+src/main/dots-memory/memory-file-entry-source-records.ts
+  s_33b07f620bbb4d::t_3d9ee25f285876 58,74-78
+src/main/dots-memory/openclaw/memory-forget-kernel.ts
+  s_14ce6e44274e30::t_08a04dc05f30f2 97
+  s_33b07f620bbb4d::t_5de69128c76492 60-78
+src/main/dots-memory/memory-forget-backend.ts
+  s_33b07f620bbb4d::t_12e34693bdd87e 9,34,54-56,114-118
+  s_33b07f620bbb4d::t_2d9a55eafe7eef 119
+src/packages/dots-runtime/src/memory-engine.ts
+  s_33b07f620bbb4d::t_9e409d38036930 51-62
+src/main/dots-memory/openclaw/memory-forget-entry-sources.ts
+  s_33b07f620bbb4d::t_b4ff1d3996d818 1-41
+src/main/dots-memory/openclaw/memory-forget.ts
+  s_33b07f620bbb4d::t_b4ff1d3996d818 21-25,28,63-66,69-79
+src/packages/dots-runtime/upstream
+  s_14ce6e44274e30::t_19864cf0cffa2f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "086657d1b79de2da5671d3088985d95c65f39fb4",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_33b07f620bbb4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a5-6729-7872-b721-e71c21073ccc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_76ed623280475f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b34d-56b0-7151-8799-be2e2a711842",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

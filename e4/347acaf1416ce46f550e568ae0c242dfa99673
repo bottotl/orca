@@ -1,0 +1,21 @@
+src/main/acp/session/children/acp-structured-child-stop.test.ts
+  s_bc81ea575c0e64::t_a6c8328e0b1f93 8-12,76
+src/renderer/src/runtime/web-session-tabs-sync/hydration/host-session-mirror-hydration-frame-ordering.test.tsx
+  s_bc81ea575c0e64::t_8dfcefd209a1f6 38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e4347acaf1416ce46f550e568ae0c242dfa99673",
+  "prompts": {},
+  "sessions": {
+    "s_bc81ea575c0e64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca69-c2dc-7c51-8ff0-a8d56b5dbe30",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

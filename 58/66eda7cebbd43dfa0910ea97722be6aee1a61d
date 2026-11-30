@@ -1,0 +1,23 @@
+src/renderer/src/components/group-chat/use-group-execution.test.ts
+  s_662b6a5b7b867e::t_06561299f86f00 244
+src/shared/multica/my-host-roles-display.test.ts
+  s_662b6a5b7b867e::t_b0be59ccca8587 6,9-10,101-102,108-112,114-126
+src/shared/multica/my-host-roles-display.ts
+  s_662b6a5b7b867e::t_c3cc1b511c2a7e 10,67-79,126-134,179-185,188-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5866eda7cebbd43dfa0910ea97722be6aee1a61d",
+  "prompts": {},
+  "sessions": {
+    "s_662b6a5b7b867e": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "216a0dbc-9b0f-453b-b8ea-b5cf705a2d0c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

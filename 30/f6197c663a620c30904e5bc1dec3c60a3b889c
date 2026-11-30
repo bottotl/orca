@@ -1,0 +1,20 @@
+src/renderer/src/components/multica/roles/role-host-manager.tsx
+  h_3e97fd1e211a54 236-237
+src/renderer/src/components/multica/roles/role-list-cards.tsx
+  h_3e97fd1e211a54 1,7,43-52,70-75
+src/renderer/src/components/multica/roles/role-manager.test.tsx
+  h_3e97fd1e211a54 207,241,247-249
+src/renderer/src/components/multica/roles/roles-view-store.ts
+  h_3e97fd1e211a54 10-11,25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "30f6197c663a620c30904e5bc1dec3c60a3b889c",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

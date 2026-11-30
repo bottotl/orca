@@ -1,0 +1,35 @@
+src/renderer/src/components/dots/DotsBotSettings.tsx
+  s_671be3cb184baf::t_192836a88b34e8 1,24,30,41,51-56,61,121,128-140
+src/renderer/src/components/dots/DotsTemplateCatalog.tsx
+  s_671be3cb184baf::t_f15cbb2ffd4522 97,144-145,151
+src/renderer/src/components/dots/DotsTemplateDraft.test.tsx
+  s_671be3cb184baf::t_f554df56328f54 7,29-31,43,53,56-71,99-115
+src/renderer/src/components/dots/DotsTemplateDraft.tsx
+  s_671be3cb184baf::t_f83d9ba0a8e166 17,51,89
+src/renderer/src/components/dots/dots-template-privacy.ts
+  s_671be3cb184baf::t_0d822356002b0d 1-30
+src/renderer/src/components/dots/sidebar/DotsWorklineSidebarRows.tsx
+  s_671be3cb184baf::t_44a0524ce2a5ba 5,17,30,68
+src/renderer/src/dabai-dots.tsx
+  s_671be3cb184baf::t_618cb6e591b385 163-165,226,271
+src/renderer/src/i18n/locales/en.json
+  s_671be3cb184baf::t_c0e366e71946be 32236-32237
+src/renderer/src/i18n/locales/zh.json
+  s_671be3cb184baf::t_ea06bf5780d41e 24965-24966
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0d71100330130cc5f186b05476597041a18b3f7d",
+  "prompts": {},
+  "sessions": {
+    "s_671be3cb184baf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0f-b02c-7532-b1de-f4794fa9a10b",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

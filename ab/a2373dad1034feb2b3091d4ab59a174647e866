@@ -1,0 +1,87 @@
+src/main/shared-context/turn-input.ts
+  s_5cc4f9aee4bf45::t_5e8d412a2a5577 159,181
+  s_5cc4f9aee4bf45::t_d7451e79a63be8 101,106,112,168,173
+  s_5cc4f9aee4bf45::t_30779f2c41cdd8 126
+src/main/shared-context/proxy-connection.ts
+  s_5cc4f9aee4bf45::t_5e8d412a2a5577 66-67,75-81,83,238,241,262,273-274,288,292
+  s_5cc4f9aee4bf45::t_d7451e79a63be8 279
+src/main/shared-context/service.ts
+  s_5cc4f9aee4bf45::t_5e8d412a2a5577 35,52
+  s_5cc4f9aee4bf45::t_d7451e79a63be8 20-23,39,79,101,105
+  s_5cc4f9aee4bf45::t_506224afed77b7 54,63,72,103
+src/main/shared-context/account-session.ts
+  s_5cc4f9aee4bf45::t_30779f2c41cdd8 8,13-16,19-20,23,26-29,31-38,50-51,53,57,119,126-127
+  s_5cc4f9aee4bf45::t_5e8d412a2a5577 109-117
+  s_5cc4f9aee4bf45::t_088602086512e0 30
+src/main/shared-context/start-input.ts
+  s_5cc4f9aee4bf45::t_30779f2c41cdd8 56
+  s_5cc4f9aee4bf45::t_506224afed77b7 80,83
+  s_5cc4f9aee4bf45::t_d7451e79a63be8 31,36,42
+  s_5cc4f9aee4bf45::t_5e8d412a2a5577 77,88
+src/main/shared-context/proxy-binding-source.test.ts
+  s_5cc4f9aee4bf45::t_506224afed77b7 89
+  s_5cc4f9aee4bf45::t_d7451e79a63be8 111-113,131
+  s_5cc4f9aee4bf45::t_166d697f8eb24c 24,29,35-36,105
+src/main/shared-context/input-boundaries.test.ts
+  s_5cc4f9aee4bf45::t_506224afed77b7 50
+  s_5cc4f9aee4bf45::t_5e8d412a2a5577 60
+  s_5cc4f9aee4bf45::t_a5d6543eb83077 126-146,196-218
+src/main/shared-context/proxy-connection.test.ts
+  s_5cc4f9aee4bf45::t_d7451e79a63be8 159,162
+  s_5cc4f9aee4bf45::t_669b81eb70823d 132,150,169,180,191
+src/main/shared-context/first-message.test.ts
+  s_5cc4f9aee4bf45::t_5e8d412a2a5577 55
+  s_5cc4f9aee4bf45::t_506224afed77b7 45
+  s_5cc4f9aee4bf45::t_c6bf0266767660 133-139
+src/main/shared-context/resolve-input.test.ts
+  s_5cc4f9aee4bf45::t_d7451e79a63be8 40-44
+  s_5cc4f9aee4bf45::t_506224afed77b7 86,97,110,129,176,201
+  s_5cc4f9aee4bf45::t_02c35eff8a3d38 60-61,83,95,127,174,194-195
+  s_5cc4f9aee4bf45::t_08239b08dfa07b 45,85,90,199-200
+src/main/shared-context/local-store.ts
+  s_5cc4f9aee4bf45::t_02c35eff8a3d38 2-4,27-28,50-54,56-58,61-62,66-67,84,87-119,121-122,124-125,128-129,131-135,137-139,141,143
+  s_5cc4f9aee4bf45::t_5e8d412a2a5577 33-34,63
+  s_5cc4f9aee4bf45::t_8a8c0efcd21004 55,136
+src/main/shared-context/proxy-connection.test-fixture.ts
+  s_5cc4f9aee4bf45::t_506224afed77b7 152,167
+src/main/shared-context/rpc-service.test.ts
+  s_5cc4f9aee4bf45::t_d7451e79a63be8 137,144
+  s_5cc4f9aee4bf45::t_506224afed77b7 138
+  s_5cc4f9aee4bf45::t_5e8d412a2a5577 58
+src/main/shared-context/proxy-input-scope.ts
+  s_5cc4f9aee4bf45::t_5e8d412a2a5577 24-33,58
+  s_5cc4f9aee4bf45::t_506224afed77b7 39-41
+  s_5cc4f9aee4bf45::t_30779f2c41cdd8 9,16,19,51,57
+src/main/shared-context/unbound-account-boundary.test.ts
+  s_5cc4f9aee4bf45::t_506224afed77b7 98-99,112,123,125
+  s_5cc4f9aee4bf45::t_02c35eff8a3d38 180,191,201,216,234
+  s_5cc4f9aee4bf45::t_d7451e79a63be8 205,219
+  s_5cc4f9aee4bf45::t_adaf7312175c19 202,217,227
+src/main/shared-context/turn-input.test.ts
+  s_5cc4f9aee4bf45::t_506224afed77b7 50
+  s_5cc4f9aee4bf45::t_5e8d412a2a5577 60
+src/main/shared-context/resolve-input.ts
+  s_5cc4f9aee4bf45::t_506224afed77b7 42,47,64,67
+  s_5cc4f9aee4bf45::t_5e8d412a2a5577 63
+  s_5cc4f9aee4bf45::t_30779f2c41cdd8 112
+src/main/shared-context/proxy-input-production.test.ts
+  s_5cc4f9aee4bf45::t_557d3446d46a5f 35-36,43,64,99,170
+src/main/shared-context/proxy-rpc.test.ts
+  s_5cc4f9aee4bf45::t_8783f742131c11 44,49,85,122,134,145,166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "aba2373dad1034feb2b3091d4ab59a174647e866",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

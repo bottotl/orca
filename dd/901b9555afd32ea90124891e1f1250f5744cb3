@@ -1,0 +1,19 @@
+src/main/plugins/plugin-service.ts
+  s_d0e720dc0a0f74::t_1bb0dad3aa6386 83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dd901b9555afd32ea90124891e1f1250f5744cb3",
+  "prompts": {},
+  "sessions": {
+    "s_d0e720dc0a0f74": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a2e-ecd0-7cd3-9de6-6a7d104382a7",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+skill-guides/orchestration/references/recovery-and-cleanup.md
+  s_39dcc08cee6329::t_873e0060740be9 67
+  s_39dcc08cee6329::t_bf23ef87086242 10
+src/cli/index-agent-launch.test.ts
+  s_39dcc08cee6329::t_5afea6bf700166 261-278
+  s_39dcc08cee6329::t_80c6304bfbfd2f 48
+  s_39dcc08cee6329::t_588863b5e98bd2 50,155,172,180,244
+src/cli/index-worktree-create-agent.test.ts
+  s_39dcc08cee6329::t_d46fe3cd58e400 307-316,320-331,335-344
+src/cli/runtime/metadata.test.ts
+  s_39dcc08cee6329::t_e304d8a21abf80 1-12,16-36,46-53,55,57-69,71,73-77,80-86,89-92
+  s_39dcc08cee6329::t_e4ca7948bff22e 13-15,37-45,70,72,78-79,87-88
+  s_39dcc08cee6329::t_e01f47c69a8e22 54,56
+skill-guides/orchestration/references/coordinator-loop.md
+  s_39dcc08cee6329::t_fef50f76c0f91a 5-8,14,17-20,36-37
+src/cli/agent-launch-request.ts
+  s_39dcc08cee6329::t_ad4e71790d7655 74
+  s_39dcc08cee6329::t_5dfb2c2da84f79 27
+  s_39dcc08cee6329::t_7ba7a8393af266 69-73,75-90
+skill-guides/orchestration/references/placement-and-remote.md
+  s_39dcc08cee6329::t_0ad933073a1c5a 3-7,49-50,53,56,59
+src/cli/specs/worktree-create.ts
+  s_39dcc08cee6329::t_13d2eaaf5edd4b 54
+  s_39dcc08cee6329::t_912230e3d76e65 63-64,68
+skill-guides/orchestration.md
+  s_39dcc08cee6329::t_c4a9dbfc4b8b02 18-33,68,71,77-78,81-82,101-122,154-156
+  s_39dcc08cee6329::t_af01ea773fab37 157
+src/cli/runtime/metadata.ts
+  s_39dcc08cee6329::t_a60241950bda5b 9,12-16,48-69,77-85,93-111
+skill-guides/baymax-cli.md
+  s_39dcc08cee6329::t_a04144f36b5531 321-335
+  s_39dcc08cee6329::t_eeae72d2292e2b 482
+  s_39dcc08cee6329::t_05edf9c59423b2 449-464
+  s_39dcc08cee6329::t_2c879c6cf077e7 349
+  s_39dcc08cee6329::t_4dbaa5f0939ea2 415-417,423
+  s_39dcc08cee6329::t_44a19f4c8cc791 420,424,430,438
+  s_39dcc08cee6329::t_277e2126db3f49 560,565,567,570,572
+  s_39dcc08cee6329::t_36ff796e16d75b 559
+  s_39dcc08cee6329::t_d0c6d74b312a4f 686
+src/cli/root-help-text-secondary.ts
+  s_39dcc08cee6329::t_737cc701723c89 198
+  s_39dcc08cee6329::t_e997a3df89fb9f 241
+  s_39dcc08cee6329::t_4deb9fec43ec89 103
+src/shared/work-items/task-providers.ts
+  s_39dcc08cee6329::t_8ca02bf4e42e9e 1
+src/cli/handlers/agent-launch.ts
+  s_39dcc08cee6329::t_364f0b9b4c8d93 6-7,15
+src/cli/handlers/orchestration-worker-cli.test.ts
+  s_39dcc08cee6329::t_98ac2737d2b918 230-258
+  s_39dcc08cee6329::t_f13be0a2eea876 20-23
+src/cli/handlers/worktree.ts
+  s_39dcc08cee6329::t_3a82185cca5553 66-69,76
+  s_39dcc08cee6329::t_2d8007726da803 70-73
+  s_39dcc08cee6329::t_e7305ed6e0b941 32-33
+  s_39dcc08cee6329::t_6b369ebbf9763b 130
+src/cli/specs/agent-launch.ts
+  s_39dcc08cee6329::t_a7414ac5415215 9,23,25,31-32
+src/cli/handlers/orchestration/worker-launch-handler.ts
+  s_39dcc08cee6329::t_28190676843812 5,27,48-51,67,80
+src/cli/specs/orchestration-worker-specs.ts
+  s_39dcc08cee6329::t_f329f986fc5431 8
+  s_39dcc08cee6329::t_83f7e50db695ba 45
+src/cli/bundled-skill-guides.ts
+  s_39dcc08cee6329::t_2f691fa29d3800 338-352,366,432-434,437,440-441,447,455,466-481,499,534,551-552,556,568-569,576-577,582,584,587,589,703,4286,5180-5181,5285,5677,6073,6250-6265,6300,6303,6309-6310,6313-6314,6333-6354,6386-6389,6423-6426,6432,6435-6438,6454-6455,6557-6561,6603-6604,6607,6610,6613,6641,6644,6699,6702
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "255ebd88cd0bd565c93a3dea9793d6d253dc2375",
+  "prompts": {},
+  "sessions": {
+    "s_39dcc08cee6329": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1e46355a-2093-482e-9865-f26bd5eb3882",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

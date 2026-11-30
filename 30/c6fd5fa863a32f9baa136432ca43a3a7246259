@@ -1,0 +1,19 @@
+docs/jd-tool-entry-support.md
+  s_0ec86f6cb11c2a::t_95af85befef448 29,31-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "30c6fd5fa863a32f9baa136432ca43a3a7246259",
+  "prompts": {},
+  "sessions": {
+    "s_0ec86f6cb11c2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20112-1288-7bc1-993f-e4a3d8ad7e5a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

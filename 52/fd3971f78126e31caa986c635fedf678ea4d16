@@ -1,0 +1,28 @@
+src/main/dots-memory/openclaw/UPSTREAM.json
+  s_a08a49d5cd10d0::t_a2c6a406b27f92 295-296,309-310,316-317,463-464
+src/main/dots-memory/openclaw/memory-path-provenance.ts
+  s_a08a49d5cd10d0::t_371cb47e903f6a 24-35
+  s_a08a49d5cd10d0::t_b712f29fe36c0b 23
+src/main/dots-memory/openclaw/memory-index-preparation.ts
+  s_a08a49d5cd10d0::t_5ba4b6320fbe3b 80
+src/main/dots-memory/openclaw/memory-source-index-kernel.ts
+  s_a08a49d5cd10d0::t_46cf5ae272fa54 163,224
+src/main/dots-memory/openclaw/memory-sqlite-query.ts
+  s_a08a49d5cd10d0::t_9023fffc365d9c 31-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "52fd3971f78126e31caa986c635fedf678ea4d16",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

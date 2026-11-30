@@ -1,0 +1,21 @@
+mobile/app.json
+  s_116c2ae0fa11ba::t_4a60d73c6d9724 19
+package.json
+  s_116c2ae0fa11ba::t_4a60d73c6d9724 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a3db0301eb7caa042ef1efd6b2b982c122cd0e01",
+  "prompts": {},
+  "sessions": {
+    "s_116c2ae0fa11ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ea14-c6a2-7370-8ed5-1d00623b3536",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,281 @@
+src/main/runtime/agent-session/installation/structured-agent-runtime-registrations.ts
+  s_f9b768f5e333ea::t_e3e63056912b43 73,150
+src/main/runtime/rpc/methods/bots.ts
+  s_35da751f121f93::t_057e73af75aa99 48-50
+src/shared/bots/bot-business-connector-settings.ts
+  s_35da751f121f93::t_057e73af75aa99 6-14,16
+src/main/skills/dong/dong-skill-release-ledger.ts
+  s_f9b768f5e333ea::t_3c93ac0653a377 11-15
+  s_f9b768f5e333ea::t_427ea47d2e3d3d 1-3,5-10,16-23
+  s_f5db261ec2e241::t_2bb3ff4f3a0f9e 4
+src/packages/dots-runtime/src/from-issue-skill-seed.ts
+  s_f5db261ec2e241::t_3d69f9d262a819 5,7-8,10,16-17,41,52-55
+  s_f5db261ec2e241::t_1350ae63c066bb 56
+mobile/src/i18n/locales/zh.json
+  s_35da751f121f93::t_7a8be372e79c10 6318-6328,6893-6898
+src/main/runtime/from-issue/run-from-issue-on-host.test.ts
+  s_f5db261ec2e241::t_3d69f9d262a819 192,197-202
+src/shared/bots/bot-template-catalog/dots-personal-defaults.ts
+  s_f5db261ec2e241::t_3d69f9d262a819 1-3,32-114,120
+  s_9944325b95d61a::t_49a9959df6f139 115-119
+  s_b0150f9f6d19f9::t_7ce97f2a4a7cce 4-31
+src/main/runtime/plugin-assistant-capability-instructions.test.ts
+  s_f5db261ec2e241::t_3d69f9d262a819 1-31
+src/shared/bots/bot-template-guide-files.ts
+  s_f5db261ec2e241::t_3d69f9d262a819 1-15
+config/scripts/baymax-update-artifacts.mjs
+  s_daf0998791101d::t_334b85b30418bd 125
+src/renderer/src/components/bots/apps/bot-business-apps.ts
+  s_35da751f121f93::t_057e73af75aa99 3,55-59
+src/main/pi/rpc/rpc-messages.test.ts
+  s_f9b768f5e333ea::t_51e92e25e54f91 152-179
+src/main/runtime/plugin-assistant-capability-instructions.ts
+  s_9944325b95d61a::t_5ec6ffa9d4af11 1-11,34,37,39,42-44,46
+  s_9944325b95d61a::t_ffe4cdf773b2bd 12,25-26,28-31,40
+src/shared/from-issue/from-issue-confirmation-grant.test.ts
+  s_f5db261ec2e241::t_3d69f9d262a819 73-77
+src/renderer/src/i18n/locales/zh.json
+  s_35da751f121f93::t_7a8be372e79c10 27337-27347,29990-29995
+  s_f5db261ec2e241::t_04db8636f89d7b 25936-25937,26900
+config/scripts/baymax-jss-publisher.mjs
+  s_daf0998791101d::t_334b85b30418bd 118-121,125-128
+skill-guides/dots-from-issue/references/operations.md
+  s_9944325b95d61a::t_7c8b230b2d8b92 15
+config/scripts/skills/bundle-generation/dong-harness-release-identity.ts
+  s_f9b768f5e333ea::t_e86e54813adeb8 1-36
+src/cli/skills/bundled-skill-guides.ts
+  s_9944325b95d61a::t_7c8b230b2d8b92 3163-3167,3171-3172,3209
+  s_9944325b95d61a::t_cfb75a57a2215f 3157
+  s_f5db261ec2e241::t_b0e55b9d22eea9 3159
+src/main/startup/gpu-recovery/gpu-lifecycle.ts
+  s_daf0998791101d::t_334b85b30418bd 27-30,51,59-62
+  s_f5db261ec2e241::t_cd2bc7d5a0e550 63-64
+src/renderer/src/components/bots/apps/BotBusinessAppStep.tsx
+  s_f5db261ec2e241::t_3d69f9d262a819 116-119,132-166
+  s_35da751f121f93::t_057e73af75aa99 1-3,29,80-115
+  s_f5db261ec2e241::t_9eb846079a5838 15-19,21,24,46,167-168
+src/main/bots/bot-controller.test.ts
+  s_35da751f121f93::t_bec90b6281ed1f 305-321
+  s_f5db261ec2e241::t_b68d2626a1fbe2 33-34
+src/cli/workspaces/from-issue.ts
+  s_9944325b95d61a::t_ffe4cdf773b2bd 15,63-79,86-94,97,137,162-165,181-184
+config/scripts/skills/bundle-generation/record-dong-skill-release.ts
+  s_f9b768f5e333ea::t_427ea47d2e3d3d 1-2,5,9-11,13,17,43-51,69,71-78
+  s_f9b768f5e333ea::t_3c93ac0653a377 38-40
+  s_f9b768f5e333ea::t_dc6efe02403ada 3,41-42,52-68,70
+  s_f9b768f5e333ea::t_e86e54813adeb8 4,12,15,18-36
+  s_daf0998791101d::t_3dabf3a26476bd 14,16
+  s_f5db261ec2e241::t_554c21576c8517 6-8,37
+config/scripts/skills/bundle-generation/verify-dong-skill-release-ledger.mjs
+  s_f5db261ec2e241::t_3d69f9d262a819 1-43
+  s_f5db261ec2e241::t_51438058542e94 44-45
+src/main/menu/register-app-menu.ts
+  s_daf0998791101d::t_334b85b30418bd 11,130-134,138,297
+src/shared/bots/bot-template-view.ts
+  s_35da751f121f93::t_7a8be372e79c10 34-39
+src/main/skills/dong/dong-skill-release-schema.ts
+  s_f9b768f5e333ea::t_dc6efe02403ada 3-28
+  s_f5db261ec2e241::t_d2852d3565f167 1-2,29-42
+src/packages/dots-runtime/scripts/build.mjs
+  s_f5db261ec2e241::t_3d69f9d262a819 6,158
+src/packages/dots-runtime/scripts/package-personal-prompts.mjs
+  s_f5db261ec2e241::t_3d69f9d262a819 1-87
+src/main/codex/structured/acquisition/codex-structured-acquisition-notification.ts
+  s_f9b768f5e333ea::t_e3e63056912b43 1,26,35-45
+src/renderer/src/components/bots/templates/BotTemplatesDialogHeader.tsx
+  s_f5db261ec2e241::t_3d69f9d262a819 1,7,11,16,22,26-37
+src/main/menu/gpu-acceleration-about-panel.ts
+  s_f5db261ec2e241::t_3d69f9d262a819 60
+  s_daf0998791101d::t_334b85b30418bd 1,5,41,49-56
+src/main/runtime/from-issue/run-from-issue-on-host.ts
+  s_9944325b95d61a::t_ffe4cdf773b2bd 94
+src/shared/bots/bot-templates.ts
+  s_9944325b95d61a::t_5ec6ffa9d4af11 10,46,100-101,134
+src/shared/dots-router-tools.ts
+  s_9944325b95d61a::t_ffe4cdf773b2bd 2-5
+src/main/runtime/plugin-assistant-launch-instructions.ts
+  s_9944325b95d61a::t_ffe4cdf773b2bd 67-68
+src/main/bots/bot-preamble.ts
+  s_770eef56eee774::t_050220644478f9 22,25,33,44,48,54-55,64,74,91
+  s_f5db261ec2e241::t_7b1286a0c1f502 18-19
+config/scripts/skills/bundle-generation/dong-baymax-skill-package-digests.mjs
+  s_f5db261ec2e241::t_3d69f9d262a819 1-22
+src/shared/bots/bot-template-catalog/main-dot.ts
+  s_f5db261ec2e241::t_3d69f9d262a819 3,49,61-65
+  s_9944325b95d61a::t_ffe4cdf773b2bd 10,59
+  s_9944325b95d61a::t_5ec6ffa9d4af11 1-2,4-9,11-48,50-58,60,66-77
+src/main/skills/dong/dong-skill-usage.ts
+  s_f9b768f5e333ea::t_3e0f73d3b22b88 32,45,47
+  s_f9b768f5e333ea::t_6b5b06eeb57f79 14-20,23-31,33-44,46,48-56
+  s_f9b768f5e333ea::t_52952dc96cd824 1,5-13,21-22,57-90
+  s_f5db261ec2e241::t_ee23ddfe18111e 2-4,91-99
+src/main/skills/dong/dong-skill-runtime-reporter.ts
+  s_f9b768f5e333ea::t_6b5b06eeb57f79 8,62-68
+  s_f9b768f5e333ea::t_74089e7ba6899e 1-6,9-61,69-70
+  s_f5db261ec2e241::t_b15564daf9faa4 7
+src/main/pi/rpc-runtime-registration.ts
+  s_f9b768f5e333ea::t_52952dc96cd824 1,18,20-25
+src/main/skills/bundled-skill-install/dots-main-skill-placement.ts
+  s_f5db261ec2e241::t_3d69f9d262a819 2,28
+src/cli/specs/from-issue.ts
+  s_9944325b95d61a::t_7c8b230b2d8b92 6-8,18-19,49-50,86-87
+mobile/src/i18n/locales/en.json
+  s_35da751f121f93::t_7a8be372e79c10 6068-6078,6791-6796
+src/packages/dots-runtime/src/from-issue-skill-seed.test.ts
+  s_f5db261ec2e241::t_3d69f9d262a819 38-43
+config/scripts/baymax-update-artifacts.test.mjs
+  s_daf0998791101d::t_334b85b30418bd 26,114-120
+src/main/runtime/dots-router-mcp-launch.ts
+  s_9944325b95d61a::t_ffe4cdf773b2bd 20,27
+src/main/pi/rpc/rpc-session.ts
+  s_f9b768f5e333ea::t_501504349684e4 1,88-89,91-108
+src/main/skills/dong/dong-skill-audit-transport.ts
+  s_f9b768f5e333ea::t_dc6efe02403ada 40-46
+  s_f9b768f5e333ea::t_6b5b06eeb57f79 63-67
+  s_f5db261ec2e241::t_89d95cbadb94c9 1-39,47-62,68-71
+src/renderer/src/components/settings/bots/BotIssueRoutingConnectorRow.tsx
+  s_35da751f121f93::t_7a8be372e79c10 12,24,31-32,54,59,61-70,72-74,100-113,124,229,244-251
+src/shared/bots/bot-template-catalog/dots-personal-default-history.json
+  s_f5db261ec2e241::t_3d69f9d262a819 1-7
+src/main/runtime/agent-session/installation/structured-agent-session-runtime-contract.ts
+  s_f9b768f5e333ea::t_52952dc96cd824 1,30
+src/main/pi/rpc/rpc-turns.ts
+  s_f9b768f5e333ea::t_501504349684e4 35
+  s_f5db261ec2e241::t_d4120b74408642 15-16
+src/renderer/src/components/settings/bots/BotIssueRoutingConnectorRow.test.tsx
+  s_35da751f121f93::t_7a8be372e79c10 1-19,21-30,35
+  s_f5db261ec2e241::t_3d69f9d262a819 20,31-34
+src/main/runtime/agent-session/installation/structured-agent-session-runtime.ts
+  s_f9b768f5e333ea::t_74089e7ba6899e 1,189-199
+src/main/pi/rpc/rpc-messages.ts
+  s_f9b768f5e333ea::t_501504349684e4 91-92,222-234
+src/main/pi/rpc/rpc-session-contracts.ts
+  s_f9b768f5e333ea::t_501504349684e4 52-57
+  s_f5db261ec2e241::t_cda3f3cafe61d9 1-4,60-81
+src/main/bots/bot-template-create.ts
+  s_f5db261ec2e241::t_3d69f9d262a819 128-136,138-142,152
+  s_9944325b95d61a::t_5ec6ffa9d4af11 1-2,39,42,48-54
+  s_f5db261ec2e241::t_a8a6b00dff7058 55-82,108,111,125-127
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_f5db261ec2e241::t_3d69f9d262a819 22907-22908
+src/cli/workspaces/from-issue-native-preview.test.ts
+  s_f5db261ec2e241::t_3d69f9d262a819 61,83,98-123
+  s_f5db261ec2e241::t_3ff29ea4f06366 124
+src/shared/bots/bot-template-text.ts
+  s_f5db261ec2e241::t_3d69f9d262a819 155-160
+src/packages/dots-runtime/src/profile.ts
+  s_f5db261ec2e241::t_3d69f9d262a819 1,142
+src/shared/rpc-contract/bot-roster-params.ts
+  s_b0150f9f6d19f9::t_7330c9721b4dec 1-8
+skill-guides/dots-from-issue.md
+  s_9944325b95d61a::t_7c8b230b2d8b92 18-22,26-27
+  s_9944325b95d61a::t_cfb75a57a2215f 12
+  s_f5db261ec2e241::t_ed5584d8ad1ea7 14
+src/shared/bots/bot-template-catalog/dots-from-issue.ts
+  s_f5db261ec2e241::t_3d69f9d262a819 1-15,17
+  s_9944325b95d61a::t_ffe4cdf773b2bd 16
+src/main/codex/structured/session-lifecycle/codex-structured-session-state.ts
+  s_f9b768f5e333ea::t_e3e63056912b43 1,132
+src/renderer/src/i18n/locales/en.json
+  s_daf0998791101d::t_334b85b30418bd 30868-30869
+  s_35da751f121f93::t_7a8be372e79c10 33649-33659,35055-35060
+  s_f5db261ec2e241::t_ddde13f2b84633 31580,36260-36261,36314-36315
+src/main/menu/about-panel-release-date.ts
+  s_daf0998791101d::t_334b85b30418bd 1-57
+src/main/codex/structured/acquisition/codex-skill-read.ts
+  s_f9b768f5e333ea::t_e3e63056912b43 1-27
+baymax-release/jenkins/package-baymax-mac.sh
+  s_f5db261ec2e241::t_9f53c6bc7f96eb 73-75,93-95
+config/electron-builder.config.cjs
+  s_f5db261ec2e241::t_c72d9df510c613 512-521,528
+config/scripts/skills/bundle-generation/generate-skill-bundle-manifest.mjs
+  s_f5db261ec2e241::t_d7d9c09d61fbbd 349-352
+docs/dots-main-bot-template-migration.md
+  s_f5db261ec2e241::t_a7873989a85086 1-39
+src/main/bots/bot-controller-avatar-revision.test.ts
+  s_f5db261ec2e241::t_4ba65c4cf0ab22 7,73-90
+src/main/claude/claude-result-receipt.test.ts
+  s_f5db261ec2e241::t_8c5b645ffb6adc 110-158
+src/main/claude/structured/claude-structured-session-state.ts
+  s_f5db261ec2e241::t_b38fceebf82889 1,66
+src/main/claude/structured/journal/claude-journal-translator-contract.ts
+  s_f5db261ec2e241::t_4fdeccbf88b4fd 23
+src/main/claude/structured/journal/claude-message-journaling.ts
+  s_f5db261ec2e241::t_41707f1406e76a 1,48,213-222
+src/main/claude/structured/journal/claude-structured-journal-contexts.ts
+  s_f5db261ec2e241::t_26397f45eac756 58
+src/main/claude/structured/journal/claude-structured-session-journal-control.ts
+  s_f5db261ec2e241::t_cdf243d93a3d71 10-13,33-34,42
+src/main/claude/structured/lifecycle/claude-structured-session-acquisition.ts
+  s_f5db261ec2e241::t_dc3f4b9999b520 1,74-75
+src/main/codex/structured/acquisition/codex-structured-session-acquire.ts
+  s_f5db261ec2e241::t_8307ab73df68ba 1,141,158
+src/main/runtime/agent-session/installation/structured-claude-runtime-adapter.ts
+  s_f5db261ec2e241::t_747be3c869584b 26,95
+src/renderer/src/components/bots/apps/BotAppsCatalog.tsx
+  s_f5db261ec2e241::t_98d4ff8d375cc8 33,92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d7867526f78dcf03fd583d0f7ca258ed8717e15b",
+  "prompts": {},
+  "sessions": {
+    "s_35da751f121f93": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21298-d0d5-7112-9509-d1c58641e5d7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_770eef56eee774": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212e0-e6ef-7383-a683-e389dca0f2e8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_9944325b95d61a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212d0-c0ec-7460-a5af-7d1ee7ad78c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_b0150f9f6d19f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212e3-0e09-78c2-a80d-be8e1a39de66",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_daf0998791101d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2129e-89cf-7271-bb66-fc0d8f832b89",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_f5db261ec2e241": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c0-e583-7e50-8b54-1ce060ab1311",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_f9b768f5e333ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21308-0f48-7823-bff2-ec49edb2efcf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

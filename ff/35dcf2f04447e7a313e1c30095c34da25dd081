@@ -1,0 +1,41 @@
+src/renderer/src/components/multica/roles/role-collaboration-chrome.tsx
+  s_57036027f2cbbd::t_9f11fc11ae8a27 3,7,76-128
+src/renderer/src/components/multica/roles/role-collaboration-lists.tsx
+  s_57036027f2cbbd::t_d88be78be0cf61 242-243,249,253
+src/renderer/src/components/multica/roles/role-collaboration-panel-view.tsx
+  s_57036027f2cbbd::t_96a37721644d29 1-223
+src/renderer/src/components/multica/roles/role-collaboration-panel.fixture.tsx
+  s_57036027f2cbbd::t_f7cbe3018a298c 1-86
+src/renderer/src/components/multica/roles/role-collaboration-panel.test.tsx
+  s_57036027f2cbbd::t_0d978282bc2894 90-93,133-136,165-168,238-240,243-272
+src/renderer/src/components/multica/roles/role-collaboration-panel.tsx
+  s_57036027f2cbbd::t_db74761d4c5f46 6,14-23,36-37,44-45,52-59,61-62,64,66-76,78-92,101-119,124,127-130,135-148,150-151,154-179
+src/renderer/src/components/multica/roles/role-collaboration-sample-data.ts
+  s_57036027f2cbbd::t_4586a3385ea227 1-146
+src/renderer/src/components/multica/roles/role-collaboration-status.test.ts
+  s_57036027f2cbbd::t_a64db76c25bad8 3,48-57
+src/renderer/src/components/multica/roles/role-collaboration-status.ts
+  s_57036027f2cbbd::t_4594a18869a83d 3,10-13,119-130,138,141-143,145-153
+src/renderer/src/components/multica/roles/role-host-manager.tsx
+  s_57036027f2cbbd::t_b11420ccc680dc 103
+src/renderer/src/i18n/locales/en.json
+  s_57036027f2cbbd::t_79448a7454ba47 29278-29283
+src/renderer/src/i18n/locales/zh.json
+  s_57036027f2cbbd::t_6f17b5ad1622ac 23938-23943
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ff35dcf2f04447e7a313e1c30095c34da25dd081",
+  "prompts": {},
+  "sessions": {
+    "s_57036027f2cbbd": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "79a59ece-93da-498f-bb34-071eed42eea3",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

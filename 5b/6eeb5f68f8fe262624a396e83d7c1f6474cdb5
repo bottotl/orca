@@ -1,0 +1,49 @@
+src/main/foreign-sqlite-readers/readers/xingyun-cache.ts
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 1-38
+src/main/foreign-sqlite-readers/foreign-sqlite-reader-dispatch.ts
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 5,21-22
+src/main/xingyun/xingyun-cache-storage.ts
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 1-8
+src/main/foreign-sqlite-readers/foreign-sqlite-reader-protocol.ts
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 6-7,27
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 354
+src/renderer/src/components/xingyun/XingyunIssueDialog.tsx
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 5,12-15,18-21,60,66-74,81-84,151-156,239-265,274-280,303-309
+  s_cf6ad9c7d0fe09::t_88166bc6e0c3a5 61-65,97-105,109-113,115
+src/renderer/src/components/xingyun/XingyunIssueDialog.test.tsx
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 2,4,353-369,376,384-419,422,427-444
+src/main/xingyun/xingyun-read-cache.ts
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 3,6,12,44-49,79-85,102,104-106,108-109,111,113,117,120-122,125-133,135-143
+config/main-blocking-helper-baseline.txt
+  s_cf6ad9c7d0fe09::t_e16a29d7822b5d 330,1300,1324,1520,1530,1630,1871
+src/main/foreign-sqlite-readers/foreign-sqlite-reader-worker.test-fixture.ts
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 37-39
+src/main/xingyun/xingyun-read-cache.test.ts
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 6,19-20,149-172
+src/main/foreign-sqlite-readers/foreign-sqlite-reader-client.ts
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 1,41,52,151-154,174-179,218-225,246
+src/main/foreign-sqlite-readers/foreign-sqlite-reader-spawn.ts
+  s_cf6ad9c7d0fe09::t_88166bc6e0c3a5 8-11,14,22-25
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 1,82-87
+src/renderer/src/components/multica/create-issue-dialog.tsx
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 59-60,62
+src/renderer/src/components/xingyun/xingyun-issue-materials.ts
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 23-32,38,84-89,95-103,110,114,123-127,146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "5b6eeb5f68f8fe262624a396e83d7c1f6474cdb5",
+  "prompts": {},
+  "sessions": {
+    "s_cf6ad9c7d0fe09": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21662-5245-72b2-8023-3acff970d86c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

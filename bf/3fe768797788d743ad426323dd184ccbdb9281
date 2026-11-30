@@ -1,0 +1,22 @@
+docs/dots-native-plugin-delivery.md
+  h_3e97fd1e211a54 88-93
+src/packages/dots-runtime/src/builtin-plugin-profile.ts
+  h_3e97fd1e211a54 1-39
+src/packages/dots-runtime/src/builtin-plugins.ts
+  h_3e97fd1e211a54 1-117
+src/packages/dots-runtime/src/main.ts
+  h_3e97fd1e211a54 15,221-229
+src/packages/dots-runtime/src/profile.ts
+  h_3e97fd1e211a54 1,77,91,194,213-216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bf3fe768797788d743ad426323dd184ccbdb9281",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

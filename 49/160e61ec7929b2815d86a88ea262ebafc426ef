@@ -1,0 +1,21 @@
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBuildLogDialog.tsx
+  s_efd977ee097d73::t_e3d16d56173eb0 59,80
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBuildLogDialog.test.tsx
+  s_efd977ee097d73::t_4701913660773b 108-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "49160e61ec7929b2815d86a88ea262ebafc426ef",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

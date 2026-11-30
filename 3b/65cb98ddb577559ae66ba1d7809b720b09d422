@@ -1,0 +1,34 @@
+config/scripts/test-runtime/sqlite-admission/vitest-node-runtime-files.mjs
+  h_3e97fd1e211a54 5
+src/main/dots-memory/memory-core-receipt-worker.test.ts
+  h_3e97fd1e211a54 1-157
+src/main/dots-memory/memory-core-receipt.ts
+  h_3e97fd1e211a54 1-3,38,40-45,47,51-53,55-64,68
+src/main/dots-memory/memory-core-snapshot.test.ts
+  h_3e97fd1e211a54 225-263
+src/main/dots-memory/memory-core-worker-protocol.ts
+  h_3e97fd1e211a54 1-18
+src/main/dots-memory/memory-database-worker-entry.ts
+  h_3e97fd1e211a54 1-8,44-48,170-251
+src/main/dots-memory/memory-index-worker.test-fixture.ts
+  h_3e97fd1e211a54 1,93-104
+src/main/dots-memory/memory-state-worker-entry.ts
+  h_3e97fd1e211a54 45
+src/main/dots-memory/memory-state-worker-protocol.ts
+  h_3e97fd1e211a54 2,14
+src/main/dots-memory/memory-state-worker.test-fixture.ts
+  h_3e97fd1e211a54 2,29-41,73-75,77
+src/main/dots-memory/memory-state-worker.ts
+  h_3e97fd1e211a54 96-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3b65cb98ddb577559ae66ba1d7809b720b09d422",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

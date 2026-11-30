@@ -1,0 +1,42 @@
+src/renderer/src/store/repos/repo-state.ts
+  s_06c668f4841610::t_ab50d5fd111114 218-221
+  s_06c668f4841610::t_e13a881a896407 174-175
+src/renderer/src/components/sidebar/project-admission/dialog/NonGitFolderDialog.tsx
+  s_06c668f4841610::t_e13a881a896407 145-146
+src/renderer/src/store/repos/repo-add-actions.ts
+  s_06c668f4841610::t_e13a881a896407 32,104,107-114,182,220-222
+  s_06c668f4841610::t_ab50d5fd111114 195,199-201
+src/renderer/src/components/automations/authoring/AutomationEditorProjectAdmission.test.tsx
+  s_06c668f4841610::t_fce451f1f6a39f 8,39
+  s_06c668f4841610::t_464ec6fabeff34 38,40-42
+  s_06c668f4841610::t_75156190e41fed 111-121,151,158,183-184
+  s_06c668f4841610::t_90f6b83fd5531c 122-129,138-144,146-150,152-157,159-169,171-182
+  s_06c668f4841610::t_93ecdfe499a76b 130-137,145
+  s_06c668f4841610::t_2465691b1dd03e 1-7,9-37,43-110,170
+src/main/ipc/repos/repo-folder-picker-handlers.ts
+  s_06c668f4841610::t_ab50d5fd111114 35-40
+src/preload/api/projects/repository-api.ts
+  s_06c668f4841610::t_ab50d5fd111114 114
+src/renderer/src/components/sidebar/project-admission/dialog/non-git-folder-confirmation.ts
+  s_06c668f4841610::t_e13a881a896407 2,11,16-17,23
+src/preload/api/projects/repos-bridge.ts
+  s_06c668f4841610::t_ab50d5fd111114 43-44
+src/renderer/src/components/automations/authoring/AutomationProjectCombobox.tsx
+  s_06c668f4841610::t_02a1b3f63174ca 205
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a3276f016e564bfbb664999b9ec389c4b82a6675",
+  "prompts": {},
+  "sessions": {
+    "s_06c668f4841610": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a217cb-7565-73d1-b304-9b7ed8d78b7f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

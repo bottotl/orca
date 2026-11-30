@@ -1,0 +1,43 @@
+src/main/magpie/magpie-program.ts
+  s_a8bb883d3bfb4b::t_bc1815a74899c1 1-7
+src/main/magpie/web-interface.ts
+  s_a8bb883d3bfb4b::t_bc1815a74899c1 10,62
+src/shared/jd-tool-runtime-pins.ts
+  s_a8bb883d3bfb4b::t_bc1815a74899c1 31-32
+src/main/node-runtime/jdme-tool-resolution.test.ts
+  s_a8bb883d3bfb4b::t_dcc0aa2b3beabc 3,26,122-124
+  s_a8bb883d3bfb4b::t_a071c49046e833 1,6,15,17,21-25,27-33,70,121,125-127
+  s_a8bb883d3bfb4b::t_b1e70fe487f8a3 120
+  s_a8bb883d3bfb4b::t_f1c77847a11a94 4,34-39,159-186
+src/main/node-runtime/managed-tool-resolution.ts
+  s_a8bb883d3bfb4b::t_b1e70fe487f8a3 4,7,63-67
+src/main/magpie/gateway-service.ts
+  s_a8bb883d3bfb4b::t_bc1815a74899c1 5,82,221
+src/main/node-runtime/shared-toolchain-entry.ts
+  s_a8bb883d3bfb4b::t_bc1815a74899c1 56,59-67,78-79,91-94
+src/main/node-runtime/jd-tool-runtime-assets.ts
+  s_a8bb883d3bfb4b::t_bc1815a74899c1 1-2,180-185
+src/main/magpie/magpie-setup.ts
+  s_a8bb883d3bfb4b::t_bc1815a74899c1 3,68
+src/main/node-runtime/shared-toolchain-entry.test.ts
+  s_a8bb883d3bfb4b::t_bc1815a74899c1 9,29-34
+src/main/node-runtime/prepare-bundled-jd-tools.ts
+  s_a8bb883d3bfb4b::t_bc1815a74899c1 1
+  s_a8bb883d3bfb4b::t_a071c49046e833 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "c34ef5fab5b71cee62a83bff702e66301fffdf71",
+  "prompts": {},
+  "sessions": {
+    "s_a8bb883d3bfb4b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fed4-300a-79b3-9523-011e49c58038",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

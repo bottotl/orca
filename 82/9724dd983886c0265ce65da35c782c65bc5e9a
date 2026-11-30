@@ -1,0 +1,22 @@
+src/shared/xingyun/joytest-defect-source.test.ts
+  s_b7548d4de14b74::t_f4367605efc588 162-163
+  s_b7548d4de14b74::t_c6b54999642567 152-161,164-188
+src/shared/from-issue/work-item.ts
+  s_b7548d4de14b74::t_751967f381a61a 104-105,111,117,123-133,207,217-226,228,230,232-236,238,241,244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "829724dd983886c0265ce65da35c782c65bc5e9a",
+  "prompts": {},
+  "sessions": {
+    "s_b7548d4de14b74": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21888-c64d-7160-9056-6232c30b8f8f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

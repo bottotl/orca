@@ -1,0 +1,37 @@
+docs/dots-native-plugin-delivery.md
+  s_bc309e6ffdd8e2::t_d70faaaa46f54a 163-166
+tools/joyme-bridge/collect-summary.py
+  s_a736fe595bfdf4::t_48f746160caad3 33,60-61,64-65,71,102-112,117-118
+tools/joyme-bridge/scripts/_gateway.py
+  s_a736fe595bfdf4::t_fd5a4c49869ffe 766,800,802,817,866,871
+tools/joyme-bridge/summary_auth.py
+  s_a736fe595bfdf4::t_7d675289ac9f1a 7,10-56,86-105,108-111
+tools/joyme-bridge/test-collect-summary.py
+  s_a736fe595bfdf4::t_6c13aa1098671b 18-21
+tools/joyme-bridge/test-summary-auth.py
+  s_a736fe595bfdf4::t_608177649e1e08 6,56-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2e438a8d0f0f454056bce68c6e4055a2411b9d65",
+  "prompts": {},
+  "sessions": {
+    "s_a736fe595bfdf4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee24-9e46-7a21-a81c-b187f6e96280",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_bc309e6ffdd8e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee3c-7e42-7643-a04c-93236d858f68",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

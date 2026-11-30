@@ -1,0 +1,19 @@
+src/main/node-runtime/jdme-image-tool.ts
+  s_254d2596823fd3::t_2142c8e5d6e557 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "412c248d7cc38f12e8038e245846e7c4960655a2",
+  "prompts": {},
+  "sessions": {
+    "s_254d2596823fd3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a17-7bb5-7ce1-ae5c-3d66e9d249ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

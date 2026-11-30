@@ -1,0 +1,22 @@
+src/main/runtime/multica/session-host-proof.test.ts
+  s_5882c39453ffc3::t_12cf81356da964 64
+  s_5882c39453ffc3::t_2e29d8f534267d 47,63,65-66
+src/main/runtime/multica/session-host-proof.ts
+  s_5882c39453ffc3::t_2e29d8f534267d 58,61,68,76,83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b96d51bce275fa5746f5dd0e58e97262002abd94",
+  "prompts": {},
+  "sessions": {
+    "s_5882c39453ffc3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e83e-a77f-79e1-a569-c43a8b61f412",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

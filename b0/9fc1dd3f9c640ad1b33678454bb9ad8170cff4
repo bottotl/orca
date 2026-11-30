@@ -1,0 +1,20 @@
+src/main/native-chat/agent-session-wire/structured-agent-session-status-feed-issue-reference.test.ts
+  h_851b282587dcc2 7-8
+src/main/runtime/multica/issue-skill-candidate-adoption.test.ts
+  h_851b282587dcc2 13
+src/main/runtime/orchestration/cli-command.test.ts
+  h_851b282587dcc2 2
+src/main/xteam/xteam-role-skill-live.test.ts
+  h_851b282587dcc2 8-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b09fc1dd3f9c640ad1b33678454bb9ad8170cff4",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

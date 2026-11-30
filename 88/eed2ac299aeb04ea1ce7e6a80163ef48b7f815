@@ -1,0 +1,51 @@
+src/shared/from-issue/project-group.ts
+  s_bb4dce271b0f0d::t_26a1612eadb8ef 1-12
+src/renderer/src/components/multica/issue-bot-group-menu.tsx
+  s_bb4dce271b0f0d::t_6d0210bfb433cf 213-226
+src/renderer/src/components/multica/issue-template-bot.ts
+  s_bb4dce271b0f0d::t_26a1612eadb8ef 1-13
+src/renderer/src/components/settings/bots/BotIssueRoutingConnectorRow.tsx
+  s_bb4dce271b0f0d::t_e04db6a538bb8a 169
+src/renderer/src/components/multica/create-issue-jme-toggle.test.tsx
+  s_bb4dce271b0f0d::t_9f0022eff3e863 28-32,298-301
+src/renderer/src/components/xteam/XTeamSpacePicker.tsx
+  s_bb4dce271b0f0d::t_e04db6a538bb8a 21,28,124-129
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_bb4dce271b0f0d::t_26a1612eadb8ef 174-180,1694-1697,2344-2345
+src/main/runtime/rpc/methods/issue-routing-host.ts
+  s_bb4dce271b0f0d::t_26a1612eadb8ef 1-45
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  s_bb4dce271b0f0d::t_e04db6a538bb8a 247
+src/renderer/src/components/multica/create-issue-selection.test.tsx
+  s_bb4dce271b0f0d::t_9f0022eff3e863 2,15-21,42,46-47,159-165,167-169,171-173,177-178,185,191-194,198-200,205-207,210-211,218-221,223-235
+src/renderer/src/i18n/locales/zh.json
+  s_bb4dce271b0f0d::t_e04db6a538bb8a 27814-27827
+src/main/runtime/rpc/methods/bots-issue-routing-rules.ts
+  s_bb4dce271b0f0d::t_26a1612eadb8ef 1-103
+src/shared/multica/issue-routing-rules.ts
+  s_bb4dce271b0f0d::t_26a1612eadb8ef 1-50
+src/cli/runtime/connection/websocket-transport.ts
+  s_bb4dce271b0f0d::t_e04db6a538bb8a 33,73-75
+src/main/runtime/multica/issue-routing-rules.ts
+  s_bb4dce271b0f0d::t_26a1612eadb8ef 1-33
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_bb4dce271b0f0d::t_9f0022eff3e863 124
+src/main/runtime/multica/issue-executor-launch.ts
+  s_bb4dce271b0f0d::t_de8edd2d1d2838 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "88eed2ac299aeb04ea1ce7e6a80163ef48b7f815",
+  "prompts": {},
+  "sessions": {
+    "s_bb4dce271b0f0d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20b89-90ba-7542-ab2a-35b4ee3cb6d0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

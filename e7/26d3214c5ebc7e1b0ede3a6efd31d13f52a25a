@@ -1,0 +1,57 @@
+src/renderer/src/components/multica/issue-joyspace-binding.tsx
+  s_bcb016de317e04::t_742bde1415615a 196-198,211
+  s_bcb016de317e04::t_bc0d8406d758bf 4,14-18,21-22,25,43,51-52,60-61,84,90,96,99,101,107,134-139,164,175,181-190,199-210
+src/main/joyspace/joyspace-project-space.ts
+  s_bcb016de317e04::t_70c7058e133be0 10,157-161,163,165
+  s_bcb016de317e04::t_742bde1415615a 5-8
+  s_bcb016de317e04::t_56f9acc652eac2 162
+src/main/joyspace/joyspace-file-cli.test.ts
+  s_bcb016de317e04::t_718ff886917d5d 227
+  s_bcb016de317e04::t_d3dddaed61d8ac 10-13,26,211-214,219-226,228-229,234-238,243-247,263-265,276,278-279,284-286
+  s_bcb016de317e04::t_fbab3fafcafbc2 14-18,215-218,266,274,280-283
+  s_bcb016de317e04::t_742bde1415615a 105-120
+  s_bcb016de317e04::t_b701bb0012a8e2 230-233,239-242,248-262,267-272,275,287-290
+  s_bcb016de317e04::t_f33adffbf2fad6 273,277
+  s_bcb016de317e04::t_748d50c870c0e7 102-104,121-135
+src/main/runtime/multica/issue-review-attachment-backup.ts
+  s_bcb016de317e04::t_cb8da4f376e68f 4,30-39,117-119,127-129,158-165
+src/renderer/src/components/agent/AgentLaunchSetupPanel.tsx
+  s_bcb016de317e04::t_785677d46097a7 145,147,389-398
+src/renderer/src/components/multica/issue-joyspace-binding.test.tsx
+  s_bcb016de317e04::t_019a8890055a11 5,78-94
+src/shared/joyspace/joyspace-space.ts
+  s_bcb016de317e04::t_56f9acc652eac2 3-5
+src/main/joyspace/joyspace-file-cli.ts
+  s_bcb016de317e04::t_d3dddaed61d8ac 11-12,78-80
+  s_bcb016de317e04::t_10a96ea971d19d 101-105,107-108,112-114,117-119
+  s_bcb016de317e04::t_56f9acc652eac2 9-10,24,28,44,50-77,85,106,109-111,115
+src/renderer/src/components/multica/issue-review-attachment-share.tsx
+  s_bcb016de317e04::t_742bde1415615a 133-138
+  s_bcb016de317e04::t_cb8da4f376e68f 5,34-36,92-94,130-132
+docs/jd-tool-entry-support.md
+  s_bcb016de317e04::t_742bde1415615a 12-14,34
+src/renderer/src/components/agent/AgentLaunchSetupFooter.tsx
+  s_bcb016de317e04::t_785677d46097a7 2,124,155
+resources/joyspace/issue-file-command.mjs
+  s_bcb016de317e04::t_56f9acc652eac2 29,42-44
+src/renderer/src/components/agent/AgentLaunchSetupButton.bmkb.test.tsx
+  s_bcb016de317e04::t_ffacad11d5cfb3 17-19,58,72
+src/renderer/src/components/agent/AgentLaunchSetupButton.tsx
+  s_bcb016de317e04::t_785677d46097a7 33,118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "e726d3214c5ebc7e1b0ede3a6efd31d13f52a25a",
+  "prompts": {},
+  "sessions": {
+    "s_bcb016de317e04": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a200eb-3b5e-7ed3-bdff-355a15e994b1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

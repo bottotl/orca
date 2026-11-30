@@ -1,0 +1,33 @@
+src/renderer/src/components/team/team-created-conversation.test.tsx
+  s_bfee3bf85b8dc4::t_503aacfe5de120 244
+  s_bfee3bf85b8dc4::t_411dc74a2d4ad4 23-24,45,47,99-104,110-117,130,142,158-180,182-184,186,191-193
+  s_bfee3bf85b8dc4::t_fe3824c54a6c2a 118-121,181,185
+  s_bfee3bf85b8dc4::t_0622d4dc838559 187
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_bfee3bf85b8dc4::t_8e7e3200068fd0 38,49,236
+src/renderer/src/components/group-chat/GroupConversationCreateMenu.tsx
+  s_bfee3bf85b8dc4::t_8e7e3200068fd0 14,20,28,34,37-41
+  s_bfee3bf85b8dc4::t_ae8e3ecea67be0 42-43
+src/renderer/src/components/team/use-team-conversation-route.ts
+  s_bfee3bf85b8dc4::t_fe3824c54a6c2a 9,20,30-32,83
+src/renderer/src/components/team/TeamPage.tsx
+  s_bfee3bf85b8dc4::t_c5f025b8c78054 364,399
+  s_bfee3bf85b8dc4::t_fe3824c54a6c2a 144,358,393
+  s_bfee3bf85b8dc4::t_f7943e44df2436 30-31,84-85,88,94,103,262,266-267,271,274,279-280,289-300,318,323,371,392,394
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "be4b95ca69ffe813a96debb1eda511afadd5e63c",
+  "prompts": {},
+  "sessions": {
+    "s_bfee3bf85b8dc4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2067e-7d0a-7ef1-aac5-617523a173a8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

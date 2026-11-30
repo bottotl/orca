@@ -1,0 +1,29 @@
+src/main/magpie/gateway-service.test.ts
+  s_013ccf8d75c04d::t_7cbc61a9b25a9c 88
+  s_013ccf8d75c04d::t_e13c5a8b949af9 81-87,89-97,99-110,112-115,123-126,128-137,155-156
+  s_013ccf8d75c04d::t_dcb43373769fab 98,127
+  s_013ccf8d75c04d::t_edc3b89d9e823f 111,116-122,138-154
+src/main/magpie/routing-presets.ts
+  s_013ccf8d75c04d::t_9ea85b6741ee17 7-14,45-48
+  s_013ccf8d75c04d::t_d64f5b328e3bb7 6
+  s_013ccf8d75c04d::t_2532517f5b6834 3
+  s_013ccf8d75c04d::t_a69ce775b98ad4 1-2,4-5,15-44,49-51
+src/main/magpie/gateway-service.ts
+  s_013ccf8d75c04d::t_6a09abc53d1967 25,234,236-238,243,245,251-252,254-256,263-281
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "f8644a3044c7f8760b4127d53d5c99ce6523df85",
+  "prompts": {},
+  "sessions": {
+    "s_013ccf8d75c04d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f416-e39e-7f60-b2c8-31e73c6041a9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

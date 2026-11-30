@@ -1,0 +1,23 @@
+src/renderer/src/components/dots/avatar/DotsAvatarPreview.tsx
+  s_baebd4aaa78535::t_3bea2ed5eed974 1
+src/renderer/src/components/dots/avatar/dots-avatar-volume-geometry.ts
+  s_baebd4aaa78535::t_3bea2ed5eed974 4,39,43-48
+src/renderer/src/components/dots/avatar/dots-avatar-volume.ts
+  s_baebd4aaa78535::t_3bea2ed5eed974 41,109-111,115-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b16eb111b3e4c440818fd4b75a5d17692b572ce9",
+  "prompts": {},
+  "sessions": {
+    "s_baebd4aaa78535": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20280-fd39-7c20-9e38-d670c719e4c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

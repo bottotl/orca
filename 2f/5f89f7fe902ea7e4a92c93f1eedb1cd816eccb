@@ -1,0 +1,19 @@
+src/main/dots-memory/memory-entry-source-exclusion.ts
+  s_79eaa41f755940::t_172bb9abb00920 135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2f5f89f7fe902ea7e4a92c93f1eedb1cd816eccb",
+  "prompts": {},
+  "sessions": {
+    "s_79eaa41f755940": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a202e2-d685-7bb1-b9a4-d21084620bfc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

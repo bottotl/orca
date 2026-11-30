@@ -1,0 +1,19 @@
+docs/dots-native-plugin-delivery.md
+  s_8325895a65293b::t_8b1008d83ea61e 151-152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "085352fda9caceb3893ac58d2ea660b01c2669a2",
+  "prompts": {},
+  "sessions": {
+    "s_8325895a65293b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee24-1c59-7a90-96b7-95b6ba1f9782",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+src/packages/dots-runtime/scripts/build.mjs
+  s_0bcb0e458aa445::t_2fff3e5b2b8c8b 2,9-16,21-26
+src/packages/dots-runtime/src/xingyun-issue-publication.ts
+  s_0bcb0e458aa445::t_5fb4b802a7a960 2,30,34-42,44-47,64-66,97-99,103-105,108-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f30cad33c7aebf6f18c159def1d7413dcc44a4c1",
+  "prompts": {},
+  "sessions": {
+    "s_0bcb0e458aa445": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f14f-0d0b-7fe0-8c79-f72a5e9e2143",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@zbmac-kw4fxwh96j.0.40.255.10.in-addr.arpa>"
+    }
+  }
+}

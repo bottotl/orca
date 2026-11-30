@@ -1,0 +1,25 @@
+docs/readme/baymax-updates.md
+  s_67019f5776c9c5::t_e5e8cb689bcfff 181-183
+config/scripts/orcad-distribution/template/verify-packaged-orcad-template.cjs
+  s_67019f5776c9c5::t_e5e8cb689bcfff 166-175,179,226-231
+AGENTS.md
+  s_67019f5776c9c5::t_e5e8cb689bcfff 6
+config/scripts/orcad-distribution/template/build-orcad-template.mjs
+  s_67019f5776c9c5::t_e5e8cb689bcfff 41-44,141,143,146,149,152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a7cc305a0a213aa2b1a45fca5cb5ddf48b9f16b6",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

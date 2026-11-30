@@ -1,0 +1,29 @@
+tests/e2e/linear-write-lifetime.unit.test.ts
+  s_bc7ce21b83a41b::t_847989bed6ce6b 15-16,148-153
+src/cli/accounts/account-add-process.test.ts
+  s_bc7ce21b83a41b::t_847989bed6ce6b 39,63-65,76-80,189,193,230,270-271,274,304,396-397
+src/cli/workspaces/folder-workspace-removal-process.test.ts
+  s_bc7ce21b83a41b::t_847989bed6ce6b 51-52
+src/main/dots-memory/memory-cli-search-owner.test.ts
+  s_bc7ce21b83a41b::t_6f09c78e392640 10-11,66,88
+src/cli/agents/agent-launch-process.test.ts
+  s_bc7ce21b83a41b::t_847989bed6ce6b 50
+src/main/dots-memory/memory-forget-rpc.test.ts
+  s_bc7ce21b83a41b::t_6f09c78e392640 12-13,70,98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "88f54a0c7c9a06b1f544de777a4ee565cc06aadc",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+src/renderer/src/components/multica/issue-work-method-selector.test.tsx
+  s_b41999a6c6cae6::t_b201ef0bda9bf9 1-25
+src/renderer/src/components/multica/issue-work-method-selector.tsx
+  s_b41999a6c6cae6::t_9deda562fda143 82,87-97,104,107-110,277
+src/shared/multica/role-plugin-installation-match.ts
+  s_b41999a6c6cae6::t_a9d5612dfab642 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "237af99d833cebe470888bfba787b80a210e14f5",
+  "prompts": {},
+  "sessions": {
+    "s_b41999a6c6cae6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18146-e4cd-7012-a20f-adfe723b02e0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

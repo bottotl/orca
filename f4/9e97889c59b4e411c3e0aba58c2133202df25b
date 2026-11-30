@@ -1,0 +1,22 @@
+docs/dots-memory-worker-boundary.md
+  h_3e97fd1e211a54 60,114-118,133-135,164-191
+src/main/dots-memory/memory-effect-admission-unix.test.ts
+  h_3e97fd1e211a54 1-86
+src/main/dots-memory/memory-effect-admission.ts
+  h_3e97fd1e211a54 1-151
+src/main/plugins/plugin-assistant-effect-pause.test.ts
+  h_3e97fd1e211a54 1-159
+src/main/plugins/plugin-assistant-profile.ts
+  h_3e97fd1e211a54 1-2,67-100,103-105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f49e97889c59b4e411c3e0aba58c2133202df25b",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

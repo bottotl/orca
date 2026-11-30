@@ -1,0 +1,21 @@
+src/packages/dots-runtime/scripts/container-install.py
+  s_6f5a94aba751a3::t_59b494c726341b 90,98-100,251,306,380
+src/packages/dots-runtime/scripts/deploy-container.py
+  s_6f5a94aba751a3::t_4fd0d022306572 121-122,158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7ba231853b0e254c93fee58c67908b7129c4efd8",
+  "prompts": {},
+  "sessions": {
+    "s_6f5a94aba751a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21806-b249-7951-85ec-bf02adf54517",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

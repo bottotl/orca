@@ -1,0 +1,21 @@
+pnpm-lock.yaml
+  s_ca86c4e1a4e85d::t_6bc3b9e2ed2b3c 697-698,10985-10986,10991-10998,11004-11005,11011-11012,11018-11019,11025-11036,15348-15349,22961-22970,22973,22976,22979,22982,27859,27861-27868
+package.json
+  s_ca86c4e1a4e85d::t_7ad9762b494929 398
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d56dd85083e2f7e188968ef8407ef6a4147cb5ab",
+  "prompts": {},
+  "sessions": {
+    "s_ca86c4e1a4e85d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6da63aaf-eaa5-40cd-9754-55cdb35a8a91",
+        "model": "opendesign/deepseek-v4.1-flash"
+      },
+      "human_author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

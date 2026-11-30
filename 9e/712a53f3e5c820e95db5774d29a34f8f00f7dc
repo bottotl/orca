@@ -1,0 +1,19 @@
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_5bc98632fbe4d2::t_492c282eefe470 99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9e712a53f3e5c820e95db5774d29a34f8f00f7dc",
+  "prompts": {},
+  "sessions": {
+    "s_5bc98632fbe4d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c02-c40a-7b42-924e-94689965a8cc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

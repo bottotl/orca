@@ -1,0 +1,45 @@
+src/renderer/src/dabai-dots.tsx
+  s_671be3cb184baf::t_2bca7f5bf5d06c 268-277
+  s_671be3cb184baf::t_61ad2df0440a24 17-21,78,80-81,98-101,112-116,122,169-174,257,264-267,278-311
+src/main/jdme-sandbox-slots/dots-cloud-frame.test.ts
+  s_671be3cb184baf::t_ceb3101f8afcdb 1-36
+src/renderer/src/components/dots/sidebar/DotsWorklineSidebarRows.tsx
+  s_671be3cb184baf::t_2bca7f5bf5d06c 37-51
+  s_671be3cb184baf::t_61ad2df0440a24 1-36,52-78
+src/renderer/src/components/dots/CloudDotsChat.tsx
+  s_671be3cb184baf::t_61ad2df0440a24 3,31,36,42-45
+src/renderer/src/components/dots/DotsCloudMainChat.tsx
+  s_671be3cb184baf::t_61ad2df0440a24 15-16,21,43
+src/main/jdme-sandbox-slots/dots-cloud-frame.ts
+  s_671be3cb184baf::t_43cb37d2391a71 24
+  s_671be3cb184baf::t_2bca7f5bf5d06c 75-81,96-98
+  s_671be3cb184baf::t_ceb3101f8afcdb 12,20-23,25-26
+  s_671be3cb184baf::t_712b1161794b51 18-19,38-39,50-55,94-95,99,102
+  s_671be3cb184baf::t_e88d78a9f7d731 11,13-17,27-28,88-93,100,110-111,130
+src/renderer/src/components/dots/IndependentDotsConversation.tsx
+  s_671be3cb184baf::t_61ad2df0440a24 32,62,72,204
+src/shared/dots-conversation.ts
+  s_671be3cb184baf::t_81183bdda30e8e 25-27
+src/renderer/src/components/dots/DotsLegacyWorklines.tsx
+  s_671be3cb184baf::t_324feef7bf9ff1 65-66,69,71-78,81,94,102
+src/renderer/src/components/dots/sidebar/DotsWorklineOrganization.test.tsx
+  s_671be3cb184baf::t_f390263ebfaa73 1-58
+src/renderer/src/components/dots/sidebar/DotsWorklineOrganization.tsx
+  s_671be3cb184baf::t_0c6235135d111b 1-208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0963e2a5c2e7f7e692a889eeb7be16eb9366a319",
+  "prompts": {},
+  "sessions": {
+    "s_671be3cb184baf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0f-b02c-7532-b1de-f4794fa9a10b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+src/main/runtime/multica/builtin-jd-role-pack.ts
+  s_a4f0a45a5061ba::t_2b53d001388ff8 2
+  s_bc8fd7ca342bd3::t_cf512227695221 16
+  s_bc8fd7ca342bd3::t_1bb9add8060645 29-44,46-66,72
+  s_bc8fd7ca342bd3::t_0ad8b392515983 136-138
+  s_bc8fd7ca342bd3::t_926ae5a6687678 90-93
+  s_a4f0a45a5061ba::t_3ea9944030a289 45
+src/shared/plugins/languages/protected-copy-keys.json
+  s_a4f0a45a5061ba::t_3ea9944030a289 1851
+src/main/runtime/multica/builtin-xteam-waker-role-pack.ts
+  s_a4f0a45a5061ba::t_3ea9944030a289 86
+  s_bc8fd7ca342bd3::t_6d2f97337e01cf 63-66,70-85,87-106
+  s_bc8fd7ca342bd3::t_b33e769329b544 12,15,38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "71c1533747a11857a8129b09353de7420b8833a3",
+  "prompts": {},
+  "sessions": {
+    "s_a4f0a45a5061ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20790-fce9-7a62-a8cb-690d009843ab",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_bc8fd7ca342bd3": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8c244590-6283-4579-a386-f7889531f9d3",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+docs/dots-memory-worker-boundary.md
+  h_3e97fd1e211a54 256-283
+src/main/dots-memory/memory-database-worker-dispatch.ts
+  h_3e97fd1e211a54 67-82
+src/main/dots-memory/memory-effect-admission.ts
+  h_3e97fd1e211a54 14,71,87,100,112-125,220
+src/main/dots-memory/memory-entry-precise-edit-rpc.test.ts
+  h_3e97fd1e211a54 1-4,178-186,205-206,278-382
+src/main/dots-memory/memory-entry-source-exclusion.ts
+  h_3e97fd1e211a54 1-5,181,193,204-313
+src/main/dots-memory/memory-file-commit.ts
+  h_3e97fd1e211a54 9
+src/main/dots-memory/memory-file-entry-exclusion-capture.ts
+  h_3e97fd1e211a54 1-5,18-19,80,83-84,90-94,110-123,128-180
+src/main/dots-memory/memory-file-precise-edit-execution.ts
+  h_3e97fd1e211a54 1,83-84
+src/main/dots-memory/memory-file-write-invocation.ts
+  h_3e97fd1e211a54 120-127
+src/main/dots-memory/memory-forget-worker-entry.ts
+  h_3e97fd1e211a54 1,16,20,49,56-60,65,75-79
+src/main/dots-memory/memory-state-transaction.ts
+  h_3e97fd1e211a54 23,33-34,48
+src/main/dots-memory/memory-state-worker-entry.ts
+  h_3e97fd1e211a54 64-68
+src/main/dots-memory/memory-state-worker-protocol.ts
+  h_3e97fd1e211a54 1,42-47
+src/main/dots-memory/memory-state-worker.ts
+  h_3e97fd1e211a54 81
+src/main/runtime/agent-session/records/agent-session-store-effect-revocation.ts
+  h_3e97fd1e211a54 6-9,12-49,56,78-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "39e609de120a5f93c10da23b0774af325a356f70",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

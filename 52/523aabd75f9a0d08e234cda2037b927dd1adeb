@@ -1,0 +1,26 @@
+src/main/ipc/pty/pty-ipc-test-harness.ts
+  s_5cc4f9aee4bf45::t_af4f7b00bdaedb 12
+  s_5cc4f9aee4bf45::t_af52fa0008be8d 44
+src/main/xteam/xteam-client.ts
+  s_5cc4f9aee4bf45::t_af4f7b00bdaedb 31
+src/main/onex/onex-import-service.ts
+  s_5cc4f9aee4bf45::t_b54b1e20cca7a3 17
+src/shared/remote-runtime/requests/remote-runtime-dial-url.test.ts
+  s_5cc4f9aee4bf45::t_6143001d4db8e8 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "52523aabd75f9a0d08e234cda2037b927dd1adeb",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

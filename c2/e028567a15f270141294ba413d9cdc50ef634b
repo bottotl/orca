@@ -1,0 +1,19 @@
+src/cli/discovery/command-scoped-flag-help.ts
+  s_a6fc48a2270ec7::t_23cf05146ca27d 8-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "c2e028567a15f270141294ba413d9cdc50ef634b",
+  "prompts": {},
+  "sessions": {
+    "s_a6fc48a2270ec7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20141-49cc-7c11-b83b-1168442528b2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

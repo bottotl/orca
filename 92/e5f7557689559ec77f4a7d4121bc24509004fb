@@ -1,0 +1,35 @@
+src/renderer/src/dabai-dots.tsx
+  s_671be3cb184baf::t_1978e904693f08 27,84,94,182,278-280,375
+src/renderer/src/components/dots/sidebar/DotsWorklineSidebarRows.tsx
+  s_671be3cb184baf::t_1978e904693f08 2,8,16,29-32,41-42,64,87-99
+src/renderer/src/components/dots/DotsWorklineCreateDialog.tsx
+  s_671be3cb184baf::t_f154b912ace887 103-114
+  s_671be3cb184baf::t_e716a0dd31542a 26,31,37-38,96-101,151-153
+src/renderer/src/components/dots/dots-workline-appearance.ts
+  s_671be3cb184baf::t_b672ff61da4fe5 1-75
+src/renderer/src/components/dots/sidebar/DotsWorklineOrganization.tsx
+  s_671be3cb184baf::t_e716a0dd31542a 29,111-118
+src/renderer/src/components/dots/sidebar/DotsWorklineAppearance.test.tsx
+  s_671be3cb184baf::t_bd74a8a6461f51 18-21,53-67
+  s_671be3cb184baf::t_f5b07fb3e466da 52
+  s_671be3cb184baf::t_b29171d3bffbb2 15-17
+  s_671be3cb184baf::t_32fadd44313b3d 22-24,49-51
+  s_671be3cb184baf::t_ec8c9ced1589c3 68
+  s_671be3cb184baf::t_6b98db6dd78f6f 1-14,25-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "92e5f7557689559ec77f4a7d4121bc24509004fb",
+  "prompts": {},
+  "sessions": {
+    "s_671be3cb184baf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0f-b02c-7532-b1de-f4794fa9a10b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

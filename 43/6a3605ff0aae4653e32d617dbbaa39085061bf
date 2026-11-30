@@ -1,0 +1,26 @@
+src/main/runtime/rpc/methods/issue-source.ts
+  s_d258ca2875ce57::t_bd34c8c422fbaa 11-14,18-21
+  s_d258ca2875ce57::t_487f61b93e9925 7,10,22-43
+src/main/runtime/rpc/methods/issue.ts
+  s_d258ca2875ce57::t_bd34c8c422fbaa 44
+  s_d258ca2875ce57::t_487f61b93e9925 17,31
+src/main/runtime/multica/issue-host-store.ts
+  s_d258ca2875ce57::t_bd34c8c422fbaa 189,191,195,200
+  s_d258ca2875ce57::t_487f61b93e9925 192,196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "436a3605ff0aae4653e32d617dbbaa39085061bf",
+  "prompts": {},
+  "sessions": {
+    "s_d258ca2875ce57": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6d5-56d7-7b43-83c7-a1221866cd13",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+src/main/dots-memory/memory-state-worker-protocol.ts
+  s_80d1b8db57fb23::t_1bea84b0fdeffe 4
+src/main/dots-memory/memory-entry-source-exclusion-schema.ts
+  s_80d1b8db57fb23::t_1bea84b0fdeffe 1-45
+src/main/dots-memory/memory-entry-source-exclusion.ts
+  s_80d1b8db57fb23::t_1bea84b0fdeffe 8-13,20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e9f5387287ab1357f8ebe77a63a68b861bb6590f",
+  "prompts": {},
+  "sessions": {
+    "s_80d1b8db57fb23": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a202c0-ba84-7443-84f1-cf8d4121a524",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

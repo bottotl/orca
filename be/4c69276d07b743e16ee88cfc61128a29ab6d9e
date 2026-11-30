@@ -1,0 +1,38 @@
+src/renderer/src/i18n/locales/zh.json
+  s_6b9e674d862488::t_fe6784b5054f61 25934-25935
+src/renderer/src/i18n/locales/en.json
+  s_6b9e674d862488::t_24698a9fe07f70 30872-30873
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_6b9e674d862488::t_fe6784b5054f61 22892-22893
+config/scripts/baymax-update-artifacts.mjs
+  s_6b9e674d862488::t_24698a9fe07f70 125
+src/main/menu/gpu-acceleration-about-panel.ts
+  s_6b9e674d862488::t_fe6784b5054f61 52
+  s_6b9e674d862488::t_01aec6edef1661 60
+  s_6b9e674d862488::t_24698a9fe07f70 1,5,41,49-51,53-56
+src/main/menu/about-panel-release-date.ts
+  s_6b9e674d862488::t_24698a9fe07f70 1-57
+src/main/startup/gpu-recovery/gpu-lifecycle.ts
+  s_6b9e674d862488::t_24698a9fe07f70 27-30,51,59-62
+  s_6b9e674d862488::t_a72213929cd809 63-64
+src/main/menu/register-app-menu.ts
+  s_6b9e674d862488::t_24698a9fe07f70 11,130-134,138,297
+config/scripts/baymax-jss-publisher.mjs
+  s_6b9e674d862488::t_24698a9fe07f70 118-121,125-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "be4c69276d07b743e16ee88cfc61128a29ab6d9e",
+  "prompts": {},
+  "sessions": {
+    "s_6b9e674d862488": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21232-cc22-72b3-b183-f8fdbb815e36",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

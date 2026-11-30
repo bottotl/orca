@@ -1,0 +1,19 @@
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_c20d7740a92e03::t_a1cecf32be9e9e 20594-20595,22483,22557-22558,22565-22568,22725-22734
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ee2adbdd97cb5f74b908b082e1dfea7fb818c137",
+  "prompts": {},
+  "sessions": {
+    "s_c20d7740a92e03": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f9cc-9609-7e30-bbeb-622adf5f40eb",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

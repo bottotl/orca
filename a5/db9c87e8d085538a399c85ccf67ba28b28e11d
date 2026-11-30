@@ -1,0 +1,18 @@
+src/packages/dots-runtime/scripts/native-issue-extension.mjs
+  h_3e97fd1e211a54 63
+src/packages/dots-runtime/src/native-issue-executors.ts
+  h_3e97fd1e211a54 4-5,7-8,50,67-74
+src/packages/dots-runtime/test/native-issue-executors.test.mjs
+  h_3e97fd1e211a54 119-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a5db9c87e8d085538a399c85ccf67ba28b28e11d",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

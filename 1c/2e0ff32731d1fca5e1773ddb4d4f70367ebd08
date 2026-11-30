@@ -1,0 +1,46 @@
+src/renderer/src/store/slices/workspace-attention/workspace-attention-slice.ts
+  s_ca86c4e1a4e85d::t_6f3559149d1eda 11,15-16,18-29,32
+  s_ca86c4e1a4e85d::t_09fd70cc8cdfad 99-119,126
+  s_ca86c4e1a4e85d::t_edee959cee1f3e 156-185,188-189,192-195,197-198,203-211,213-224,226-259
+  s_ca86c4e1a4e85d::t_0b3fbd23679f67 196
+  s_ca86c4e1a4e85d::t_a69d8e60ce2128 75-79,82-87,92-94
+src/renderer/src/store/slices/workspace-attention/workspace-unread-removal.ts
+  s_ca86c4e1a4e85d::t_ad3a0098134dbb 1-39
+src/renderer/src/store/slices/workspace-attention/attention-removal-follow-up.ts
+  s_ca86c4e1a4e85d::t_8be9bef750eff4 142
+src/renderer/src/store/slices/worktrees/teardown/worktree-purge-state.ts
+  s_ca86c4e1a4e85d::t_4dd4b404043da9 162-165
+  s_ca86c4e1a4e85d::t_0a17889d20a708 27
+  s_ca86c4e1a4e85d::t_b97733a7a1dfeb 80
+src/renderer/src/store/folder-workspaces/folder-workspace-deletion.ts
+  s_ca86c4e1a4e85d::t_e1fb2814dd4c31 20
+  s_ca86c4e1a4e85d::t_0fe1ba3c85a510 124
+src/renderer/src/store/slices/workspace-attention/workspace-unread-flag.ts
+  s_ca86c4e1a4e85d::t_01dbb93477851a 1-7,20,23,32,77-110,112-121,124-135,137-146,230-239,272-273,276,282,286-287,304-306,310-317,322,327-335,337-338
+src/renderer/src/store/slices/workspace-attention/workspace-attention-contract.ts
+  s_ca86c4e1a4e85d::t_050d3c9bb8c4f9 34-35
+src/renderer/src/store/slices/worktrees/listing/worktree-owner-settings.ts
+  s_ca86c4e1a4e85d::t_b2beb0c593e070 40-41,43
+src/renderer/src/store/folder-workspaces/folder-workspace-removal.ts
+  s_ca86c4e1a4e85d::t_ab240086b4159a 89
+  s_ca86c4e1a4e85d::t_6f7d4bdc5edff3 25
+src/renderer/src/store/repos/repo-removal-host-twin-teardown.ts
+  s_ca86c4e1a4e85d::t_6241aa973c615f 123-133
+  s_ca86c4e1a4e85d::t_ab1ca98342c470 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1c2e0ff32731d1fca5e1773ddb4d4f70367ebd08",
+  "prompts": {},
+  "sessions": {
+    "s_ca86c4e1a4e85d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6da63aaf-eaa5-40cd-9754-55cdb35a8a91",
+        "model": "opendesign/deepseek-v4.1-flash"
+      },
+      "human_author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

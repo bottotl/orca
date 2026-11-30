@@ -1,0 +1,21 @@
+src/packages/dots-runtime/UPSTREAM.json
+  s_8c09ec36e73f57::t_a2e3f02312ab4f 5,157,210
+src/packages/dots-runtime/upstream
+  s_8c09ec36e73f57::t_f4f614025b47e7 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fcb8f5d6199566da47a1f55e0a372e463b65c6ad",
+  "prompts": {},
+  "sessions": {
+    "s_8c09ec36e73f57": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e9a6-3633-75c0-930e-4815915ebf9b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

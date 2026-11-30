@@ -1,0 +1,21 @@
+src/renderer/src/components/group-chat/GroupConversationComposer.fixture.tsx
+  s_2750a2e7996f49::t_d84a5dd36d66f8 69
+src/renderer/src/components/group-chat/GroupConversationCreateForm.tsx
+  s_2750a2e7996f49::t_b48fbed2d0c63f 131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d9314daae7577800bac93ac28ca9b4d75af84925",
+  "prompts": {},
+  "sessions": {
+    "s_2750a2e7996f49": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cab5-7aff-7112-9e13-d6d50f7c6acd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

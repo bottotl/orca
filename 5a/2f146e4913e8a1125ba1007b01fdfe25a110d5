@@ -1,0 +1,23 @@
+src/packages/dots-runtime/src/plugin-channel-client.ts
+  s_67019f5776c9c5::t_75988491586741 33-34,72-76,78-89
+src/packages/dots-runtime/src/plugin-channel-command.ts
+  s_67019f5776c9c5::t_8ce7f29791baf5 83-96
+src/packages/dots-runtime/test/plugin-channel-routing.test.mjs
+  s_67019f5776c9c5::t_226c1bf219b84c 1-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5a2f146e4913e8a1125ba1007b01fdfe25a110d5",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

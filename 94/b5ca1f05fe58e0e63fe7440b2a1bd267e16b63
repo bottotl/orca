@@ -1,0 +1,23 @@
+src/main/skills/bundled-skill-install/bundled-skill-folder-swap.ts
+  s_f9b768f5e333ea::t_eaf1df3f6b2682 52-53,70
+src/main/skills/bundled-skill-install/bundled-skill-op-application.ts
+  s_f9b768f5e333ea::t_2ccbf8b9215bf4 214-215
+src/shared/skills/bundled/bundled-skill-plan.ts
+  s_f9b768f5e333ea::t_a4dee652f642e4 91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "94b5ca1f05fe58e0e63fe7440b2a1bd267e16b63",
+  "prompts": {},
+  "sessions": {
+    "s_f9b768f5e333ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21308-0f48-7823-bff2-ec49edb2efcf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+src/renderer/src/components/group-chat/group-conversation-role-selection.test.ts
+  h_3e97fd1e211a54 4,69-96
+src/renderer/src/components/group-chat/group-conversation-role-selection.ts
+  h_3e97fd1e211a54 54-58,60-62,64-66
+src/renderer/src/components/group-chat/use-group-conversation.test.ts
+  h_3e97fd1e211a54 63-91
+src/renderer/src/components/group-chat/use-group-execution.ts
+  h_3e97fd1e211a54 1,257
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "eddbeb68f38b36255700c21679ff1ae3b64b1253",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

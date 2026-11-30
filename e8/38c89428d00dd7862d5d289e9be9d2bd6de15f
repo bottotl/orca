@@ -1,0 +1,35 @@
+src/renderer/src/components/errors/ExplainedFeedbackNotice.test.tsx
+  s_9944325b95d61a::t_9630316964ac5b 1-54
+src/renderer/src/components/multica/cloud-issue-jme-panel.tsx
+  s_daf0998791101d::t_c43b192a0038a6 3,97-98
+src/renderer/src/components/multica/cloud-issue-page.test.tsx
+  s_daf0998791101d::t_9b67aa38d67bdd 175-178
+src/renderer/src/components/multica/host-issue-detail.test.tsx
+  s_daf0998791101d::t_ad8dae6876e6a4 302-304
+src/renderer/src/runtime/errors/user-facing-error-catalog.ts
+  s_daf0998791101d::t_64ad953dfed7af 1-269
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e838c89428d00dd7862d5d289e9be9d2bd6de15f",
+  "prompts": {},
+  "sessions": {
+    "s_9944325b95d61a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212d0-c0ec-7460-a5af-7d1ee7ad78c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_daf0998791101d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2129e-89cf-7271-bb66-fc0d8f832b89",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

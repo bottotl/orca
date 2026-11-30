@@ -1,0 +1,22 @@
+package.json
+  s_8fc7fdea3b0859::t_167a916606ad91 121
+config/scripts/development/launch/run-electron-vite-dev.mjs
+  s_8fc7fdea3b0859::t_b32aba0ce73dc0 546-552
+  s_8fc7fdea3b0859::t_167a916606ad91 58,74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "885b9e046a52807aff349cafb1daebd1f0b03b72",
+  "prompts": {},
+  "sessions": {
+    "s_8fc7fdea3b0859": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c4f-459b-7482-8704-64278febec10",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

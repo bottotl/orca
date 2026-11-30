@@ -1,0 +1,19 @@
+docs/design/dots-apm-architecture.md
+  s_1c3de324693762::t_efd591208c732f 74-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "825ffbd10e6170b733fee1ebd81eb2a5578c2c5e",
+  "prompts": {},
+  "sessions": {
+    "s_1c3de324693762": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee73-9f8e-7d80-8e3f-9f0b717ef073",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

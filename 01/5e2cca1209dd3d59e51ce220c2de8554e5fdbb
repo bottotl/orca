@@ -1,0 +1,893 @@
+src/renderer/src/runtime/multica-source-context-client.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-20
+src/shared/bundled-skill-install-projections.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 7
+tests/e2e/issue-comment-source-ssh.spec.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-195
+src/main/runtime/rpc/methods/issue-create.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-2,25,35-41,62-68,70-72,124-127
+src/main/runtime/rpc/methods/issue-session-input.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-2,75-76,79,143-145
+src/main/runtime/multica/issue-review-directory-owner.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-49
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 68-87,94,101-137,149-156,160-187
+src/renderer/src/components/multica/roles/role-integrations.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 21-24,28
+skills/baymax-cli/SKILL.md
+  s_5a76b34ff46362::t_dbb9f91d321f24 9-10,49-51
+src/main/startup/onex-import-link-state.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 2,4-6
+src/renderer/src/components/sidebar/AddRepoDialogStepContent.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,31
+src/renderer/src/runtime/multica-issue-client.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-5,40,58,75,87,90,93,96,99,102,105,108,111,114,117,120,122,124,127,129,145,148,151,171,223-224,226,228,230,232,262,268-275
+src/main/runtime/multica/issue-session-input-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 2,35,72-77,90,110
+src/main/runtime/structured-agent-session-runtime-contract.ts
+  s_5a76b34ff46362::t_88dc4a8a5dd132 24-98
+  s_5a76b34ff46362::t_e61bbd91ddcd35 1
+src/main/runtime/workspaces/workspace-structured-session-host.ts
+  s_5a76b34ff46362::t_e61bbd91ddcd35 4,110
+src/renderer/src/components/browser-pane/assemble-chrome/browser-page-context-menu-items.tsx
+  s_5a76b34ff46362::t_e560d52871ebf5 158
+src/main/runtime/multica/issue-menu-properties.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-106
+src/main/runtime/rpc/methods/jme-connections-retired.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-28
+src/main/ipc/repos-local-clone-lifecycle.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 105-135
+src/main/joyspace/joyspace-project-space.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-5,7-85,87-102
+  s_5a76b34ff46362::t_67d99edfe7b8e2 6,86
+src/main/runtime/multica/issue-draft-session-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-68
+src/main/runtime/multica/role-builder-proposal.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 3,6-7
+mobile/pnpm-workspace.yaml
+  s_5a76b34ff46362::t_dbb9f91d321f24 2-3
+src/main/startup/main-process-state.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-5,140
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-slot-action.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-58
+src/renderer/src/components/multica/host-issue-detail.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 75-79
+src/renderer/src/components/multica/issue-review-attachments.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-206
+src/shared/multica/issue-draft-session.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-19
+src/shared/multica/issue-rpc.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 26,112-113
+src/shared/project-group-types.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,7,26-31
+  s_5a76b34ff46362::t_672c53b2febe33 32
+src/renderer/src/components/terminal-pane/remote-runtime-pty-transport-test-harness.ts
+  s_5a76b34ff46362::t_c9dddddd94a877 137-144,146-147
+src/renderer/src/components/multica/issue-execution-workspace.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 50-51,59-60,144,182
+src/renderer/src/components/sidebar/AddRepoDialogStepContent.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 9-13
+src/main/jd-sso/jd-sso-memory-session-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-31
+src/main/runtime/rpc/methods/jme-connections.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 9,15-17,19,25,31,37,43,49,55,61,67,73
+src/main/runtime/multica/issue-reply-instructions.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 7-8,14-20,28
+src/main/runtime/rpc/methods/issue-remote-owner.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-3,110-112,121-126,153-158
+src/shared/multica/issue-review-attachment-directory.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-16
+src/main/runtime/isolated-folder-workspace-creation.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,5,15,17
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-runtime-verification.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 26-106,134,168-189
+src/main/runtime/multica/issue-remote-delivery-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 102
+src/main/runtime/rpc/methods/folder-workspace.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 5,20-28
+src/main/runtime/rpc/methods/issue-remote-attachment-directory.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-291
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 8,14,16
+src/preload/api/ui-command-event-api.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,94-95
+src/main/runtime/multica/issue-draft-session-store.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-76
+src/main/runtime/multica/issue-remote-agent-status-result.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-23
+skill-stubs/baymax-cli.md
+  s_5a76b34ff46362::t_dbb9f91d321f24 15-17
+src/renderer/src/components/tab-bar/tab-bar-create-menu-contract.ts
+  s_5a76b34ff46362::t_5f84d4d88f9b58 20-21
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-slot-verification.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 11,13,17-20
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotsPage.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 7,14-16,18-27,32,34-36,41-44,46,51-61,63-64,66,68-78,80,82,85-87,90-101,103-104,109-117,119,121,124,126,129-131,137-147,161-168,180,187,190-191,248-262,266-267,269-271,279-282,293,297-299,302-303,312,315,319-321,329-338,343,357-359,366,380-382
+src/main/index.ts
+  s_5a76b34ff46362::t_123df1f0d8ea96 172
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,73-75,189
+src/renderer/src/components/settings/PluginInstallDialog.tsx
+  s_5a76b34ff46362::t_575d23daa147ad 161
+  s_5a76b34ff46362::t_e560d52871ebf5 46,98,144,154,170,179
+src/renderer/src/components/multica/comment-card-avatar.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 69-105
+src/renderer/src/components/new-workspace/AddFolderWorkspaceProjectsDialog.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-354
+src/renderer/src/lib/jdme-sandbox-project-root.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 71-89
+src/renderer/src/components/terminal-pane/TerminalPaneRecoveryPortals.tsx
+  s_5a76b34ff46362::t_bfcf48e054c287 60-62
+  s_5a76b34ff46362::t_a9c03d04395a69 1,28-29,31-34,58-59,63-77,154-155
+src/main/runtime/isolated-workspace-member-names.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 6-10
+src/main/joyspace/joyspace-project-space.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,3-9,11-62,64-85
+  s_5a76b34ff46362::t_90158eb65b8ba7 2,10,63
+src/shared/multica/issue-review-share-capabilities.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-15
+src/main/runtime/multica/issue-remote-comment-recovery.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-4,19-22,47-48,72-82,141-142,149,200-231,261
+src/shared/joyspace/joyspace-space.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-30
+src/main/window/macos-desktop-handoff.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-4,54,80,87-92,96
+src/main/runtime/runtime-rpc-issue-draft-session.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-133
+src/shared/multica/issue-remote-execution.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 2,55-56
+src/main/runtime/multica/issue-remote-execution.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-2,31-34,104-109,116-121
+src/main/runtime/multica/issue-comment-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,13,75-79,299,304
+src/main/runtime/multica/issue-source-context-attachments.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-129
+src/main/runtime/multica/issue-review-directory-port.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-18
+src/main/jdme-sandbox-slots/jdme-sandbox-relay-endpoint.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-72
+src/main/runtime/rpc/methods/issue-draft-session.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-81
+src/cli/handlers/tasks-attachments-share.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-98
+src/renderer/src/App.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,132
+src/main/runtime/rpc/methods/issue-write-trigger-start.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-2,68-70
+src/main/joyspace/issue-review-joyspace-provider.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-143
+src/main/runtime/multica/role-builder-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 3,66-68,70
+src/renderer/src/components/multica/issue-menu-dialog.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-261
+src/main/joyspace/joyspace-file-cli.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-93
+src/main/ipc/repos/repo-clone-progress.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-72
+src/renderer/src/components/multica/issue-review-attachment-share.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-174
+src/renderer/src/components/sidebar/use-hosted-clone-selection.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-34
+src/shared/multica/issue-remote-attachment-directory.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-21
+src/shared/plugins/plugin-issue-command.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 6
+src/renderer/src/components/settings/AgentSkillSetupPanel.tsx
+  s_5a76b34ff46362::t_e560d52871ebf5 132
+src/renderer/src/components/settings/PluginDevelopmentSection.tsx
+  s_5a76b34ff46362::t_e560d52871ebf5 109
+src/renderer/src/runtime/web-runtime-split-source-pty.ts
+  s_5a76b34ff46362::t_e560d52871ebf5 41
+src/main/runtime/multica/issue-cloud-browser-command.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-28
+src/shared/multica/issue-cloud-browser.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-80
+src/renderer/src/components/settings/PluginConsentDialog.tsx
+  s_5a76b34ff46362::t_e560d52871ebf5 163,214,223
+src/main/jd-sso/jd-sso-device-protocol.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-49
+src/renderer/src/runtime/multica-issue-draft-session-client.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-25
+mobile/src/tasks/MobileIssueJmeBinding.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 8,26,36-44
+config/scripts/issue-comment-menu-ui-acceptance.mjs
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-104
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 181-182
+src/main/runtime/rpc/methods/issue.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 10,45-47,145,148
+src/main/runtime/multica/issue-review-attachment-directory-files.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-301
+src/main/runtime/multica/issue-remote-execution.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 2-3,84-109
+  s_5a76b34ff46362::t_5c33fec77f6386 110
+src/renderer/src/components/multica/issue-comment-link-entry.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-50
+src/main/runtime/rpc/methods/xteam-spaces.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 29,31-33,43
+src/renderer/src/components/multica/issue-review-attachments.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-233
+config/electron-builder.config.cjs
+  s_5a76b34ff46362::t_dbb9f91d321f24 148
+src/main/runtime/multica/issue-remote-review-attachment-result.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-22
+src/main/runtime/multica/issue-source-context-capture.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-133
+src/main/runtime/rpc/methods/issue-comment-mutation.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 8,95-113
+  s_5a76b34ff46362::t_796f0147ae947f 114
+src/main/ipc/desktop-renderer-runtime-capabilities.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-10,54-57,162-165,174,179-182
+src/main/runtime/rpc/methods/issue-remote-comment.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,53-56,62,76-80,101-107
+src/main/runtime/rpc/methods/issue-create.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,19,463-480,482-519,521,523-524,526-527,531-532,537-538,543-588,594-605,607-614,616-622,624-636
+src/renderer/src/components/multica/issue-jme-settings-submit.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 2-3,7-8,12-13,26-29
+src/renderer/src/runtime/multica-issue-client.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 282-337
+src/main/runtime/multica/issue-delivery-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,9,59,72-75,156-159,161,165,280-283
+src/renderer/src/components/multica/use-cloud-issue-read.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-35
+src/renderer/src/components/sidebar/AddRepoDialogChrome.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,31,34-38
+src/renderer/src/components/sidebar/AddRepoCloneStep.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-2,16,104-114,204-209
+src/renderer/src/runtime/multica-issue-create-client.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-46
+src/shared/multica/issue-bridge.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,55-56
+src/renderer/src/components/multica/issue-detail-attachments.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-23
+src/main/runtime/multica/issue-review-attachment-store.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-409
+src/renderer/src/components/multica/issue-comment-link-entry.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-87
+src/shared/multica/issue-draft-session.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-37
+src/main/runtime/multica/draft-session-carrier.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-38
+src/main/ipc/issue-cloud-jme-handlers.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-27
+src/renderer/src/components/multica/comment-edit-form.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 10-12,14-15,20-21,23-26,28-30,51,57,86
+src/renderer/src/components/terminal-pane/TerminalPaneRecoveryPortals.test.tsx
+  s_5a76b34ff46362::t_e78ede57a039a8 10,15,24-27,43,228-271
+  s_5a76b34ff46362::t_1f6f00b770080f 272
+src/renderer/src/components/settings/runtime-install-server-dialog.tsx
+  s_5a76b34ff46362::t_e560d52871ebf5 222
+src/main/joyspace/issue-review-joyspace-provider.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-189
+src/renderer/src/components/sidebar/AddRepoWslHostOffer.tsx
+  s_5a76b34ff46362::t_e560d52871ebf5 82
+src/renderer/src/store/slices/workspace-cleanup-agent-evidence.ts
+  s_5a76b34ff46362::t_e560d52871ebf5 39
+src/renderer/src/i18n/locales/ko.json
+  s_5a76b34ff46362::t_230ed9df97f0ef 2911,3437,6997,7137,11412,14392
+src/main/runtime/rpc/methods/issue-context.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 39-40,46,49
+src/shared/electron-remote-runtime-client-capabilities.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-10,49-52,177-180,189,194-197
+src/renderer/src/components/multica/issue-attachments.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-3,26,28-45
+src/renderer/src/components/multica/issue-attachment-download.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-50
+src/main/runtime/rpc/methods/issue-jme-options.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 23,65-67,70
+src/main/runtime/multica/issue-cloud-request.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 6
+src/main/persistence/tracking-repos/project-group-operations.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 2,65,93-94
+  s_5a76b34ff46362::t_c92a7d232866cd 95
+src/main/runtime/multica/issue-review-attachment-directory-start.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-41
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-dockerfile-actions.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 5,24,28,50,54
+src/renderer/src/components/sidebar/AddRepoDialog.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 251-253
+src/cli/bundled-skill-guides.ts
+  s_5a76b34ff46362::t_123df1f0d8ea96 26-27,46-52,1067-1148
+  s_5a76b34ff46362::t_dbb9f91d321f24 4905
+src/main/runtime/multica/issue-review-attachment-backup.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-242
+src/renderer/src/components/new-workspace/AddFolderWorkspaceProjectsDialog.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-289
+src/main/runtime/multica/issue-run-result-recovery.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 26-30,38-39,67-80,127-128,140-151,161-168
+src/renderer/src/components/multica/create-issue-dialog.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 712-741
+src/shared/multica/issue-source-context.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-84
+src/renderer/src/components/multica/roles/role-builder-setup.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-2,6,8,13-14,16-21
+src/main/runtime/runtime-repository-command-surface.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 57,141
+src/renderer/src/components/settings/JdSetupChecklist.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 204
+src/shared/jdme-sandbox-slots.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 80,99,116-120,123-125,169-172,175-180,227-229
+src/main/ipc/issue-cloud-jme-handlers.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-179
+src/main/runtime/rpc/methods/registered-rpc-method.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 84
+  s_5a76b34ff46362::t_8e80a6681fa5fd 72,214,236
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-slot-entry.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 59-60
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCollection.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-81
+src/renderer/src/components/multica/roles/role-jme-channels-retired.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-29
+src/main/runtime/multica/issue-comment-actions-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-29
+src/shared/isolated-folder-workspace.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 5,72-78
+  s_5a76b34ff46362::t_d0fc5881273958 79
+src/shared/multica/issue-comment-link.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-37
+src/main/runtime/multica/issue-review-attachment-registry.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-51
+src/renderer/src/components/multica/comment-edit-form.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 28-29,40-41,66-67,70-71
+src/renderer/src/components/multica/issue-entry.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 7,14-15,18-20,23-27
+src/shared/project-identity-succession.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 11-13
+resources/joyspace/issue-file-command.mjs
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-215
+src/main/runtime/multica/issue-remote-review-attachments.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-261
+src/renderer/src/web/preload-api/web-ui-api.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 206-207
+src/renderer/src/components/multica/roles/role-integrations.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 2,6,30,32-35
+src/main/runtime/runtime-assistant-monitor-source.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 8,27-29
+src/main/jme/jme-connection-maintenance.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 192,199-200
+src/main/runtime/multica/issue-review-attachment-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-301
+AGENTS.md
+  s_5a76b34ff46362::t_dbb9f91d321f24 14-23
+src/renderer/src/i18n/locales/tr.json
+  s_5a76b34ff46362::t_230ed9df97f0ef 6799
+src/renderer/src/components/multica/issue-jme-binding-fields.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,45
+src/shared/repo-clone-progress.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-8
+src/main/runtime/multica/issue-cloud-jme-command.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-20
+src/main/runtime/rpc/methods/issue-comment-start-execution.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,3-4,134,158-161,194-196,203-208
+src/main/runtime/rpc/methods/issue-update.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-4,46-52,54-56
+src/main/jd-sso/jdme-orca-session-store.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-72
+src/shared/multica/issue-comment-mutation.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 31-37
+src/renderer/src/components/tab-bar/tab-bar-surface.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,83-84,302-308
+  s_5a76b34ff46362::t_5f84d4d88f9b58 287-290
+src/renderer/src/components/sidebar/CloneExecutionProgress.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-57
+src/renderer/src/components/jdme-sandbox-slots/use-jdme-sandbox-slot-collection.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-160
+src/cli/specs/index.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 49,52
+src/main/runtime/rpc/methods/issue-review-methods.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-11
+src/renderer/src/components/multica/cloud-issue-page.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-248
+src/main/runtime/multica/issue-review-attachment-directory-files.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-230
+src/main/runtime/rpc/methods/issue-jme.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 14,24-30,43-49,57,63,69,75
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-format.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 24-32
+src/cli/specs/tasks.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 29-51
+  s_5a76b34ff46362::t_fdd75a8f6fa502 28
+src/main/runtime/multica/issue-run-result-recovery.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-2,159-233
+src/main/runtime/rpc/methods/role-channels.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 16,38,57-58,66,91
+src/main/runtime/rpc/methods/issue-creation-methods.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-9
+src/renderer/src/components/multica/use-issue-comment-controls.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-26
+src/main/runtime/multica/issue-review-attachment-uploads.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-104
+src/renderer/src/components/new-workspace/use-workspace-role-session.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 5,28-30,37-38,47,50-56,61,125,127-132,148-154,176-177,189,238-239
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 16-17,19-28,40-47,53-54,58,60-63,66-68,72-73,80-85,87,94-95,105-113,115-116,122-130,132-135,140-143,145,152-153,159-166,168,174-175,181-188,190,193-200,205-209,211-212,224,226,237-238,249
+src/main/runtime/rpc/methods/issue-remote.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-2,152,198,213
+src/main/jme/jme-connection-reply-update.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 243-244,250-251
+mobile/src/roles/mobile-role-jme-operations.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 47,52
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-error-message.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 72-75
+src/renderer/src/components/multica/use-host-issue.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 43,48-49,89-94,107
+src/renderer/src/runtime/issue-cloud-browser-client.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-85
+src/main/jd-sso/jdme-orca-session-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-148
+src/main/runtime/runtime-project-group-controller.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 11,18-22,86-88,138
+src/renderer/src/components/jdme-sandbox-slots/JdmeDockerfileEditor.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 3,24-28,31-57,62-63,66,72
+src/renderer/src/components/multica/roles/draft-session-setup.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-146
+src/renderer/src/components/new-workspace/WorkspaceRolePicker.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 2,4-5,14-15,18,30-32,42-49,53-64,77-82
+src/shared/multica/issue-activity-label.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 49-56
+skill-guides/baymax-cli/references/integrations.md
+  s_5a76b34ff46362::t_dbb9f91d321f24 8-89
+src/renderer/src/components/multica/comment-card.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-2,5-6,24-29,38-43,48-50,52-62,70-79,86-98,101-106,119,138-157,173-181,186-187,191-198,207,220
+src/shared/multica/issue-comment-link.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-34
+src/renderer/src/components/multica/issue-source-context-panel.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-147
+src/shared/project-section-catalog-schema.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,68
+src/cli/baymax-handler-groups.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 5-9
+src/preload/api-types.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,58,155-156
+src/renderer/src/components/multica/create-issue-dialog.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 59-65
+src/main/joyspace/issue-review-joyspace-live.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-292
+src/main/runtime/multica/issue-review-directory-coordinator.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-149
+src/main/runtime/rpc/methods/issue-start-execution.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,3-4,33,141-149
+  s_5a76b34ff46362::t_100975fa82f340 150
+src/renderer/src/components/jdme-sandbox-slots/use-jdme-sandbox-os-version.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 8,15,20,26,28-29,31
+src/renderer/src/components/multica/issue-detail-menu.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,22,31,54,57
+src/renderer/src/components/multica/comment-actions-menu.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-102
+src/shared/zero-design-mcp.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 10-17
+src/main/runtime/multica/issue-review-attachment-folder-share.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-225
+src/shared/multica/issue-remote-comment.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,38-44,46
+src/renderer/src/components/jdme-sandbox-slots/use-jdme-sandbox-slot-commands.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-282
+src/main/runtime/multica/issue-review-directory-routing.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-445
+src/main/runtime/rpc/methods/issue-source-context.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-53
+src/preload/api/repos-bridge.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,45-46
+src/cli/handlers/zero.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-145
+src/main/runtime/runtime-isolated-workspace-controller.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,8-11,97-108
+  s_5a76b34ff46362::t_bd5faae11bbbc0 109-111
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-format.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 4,53-57
+  s_5a76b34ff46362::t_4f85f326dc2548 58-59
+src/renderer/src/components/multica/use-issue-detail-menu.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-272
+src/renderer/src/components/multica/use-issue-subtasks.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-134
+src/main/runtime/isolated-workspace-add-projects.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-75
+src/main/runtime/rpc/methods/issue-session-input.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,3-4,66-78,186,203-214
+src/renderer/src/components/tab-bar/use-tab-bar-create-menu-controller.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 47,268-269
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-runtime-verification.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 41-45,65-88
+  s_5a76b34ff46362::t_5f9bd93b8572ac 89
+src/main/runtime/multica/issue-source-context-attachments.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-107
+src/renderer/src/components/sidebar/worktree-list/rows/project-group-header-actions.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-5,114-122,124-130,132-178
+src/main/runtime/runtime-issue-jme.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 8,21,55,91
+src/main/runtime/multica/issue-comment-delivery-scope.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-24
+src/shared/multica/issue-review-attachment.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-153
+src/renderer/src/components/tab-bar/TabRoleSessionMenuItem.test.tsx
+  s_5a76b34ff46362::t_e1e31cd51336f0 44,46-47
+  s_5a76b34ff46362::t_5980ece46c2975 3,45
+  s_5a76b34ff46362::t_c9dddddd94a877 37
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-2,4-36,38-43,48-169
+src/shared/project-types.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,19,36
+src/renderer/src/components/terminal-pane/TerminalErrorToast.tsx
+  s_5a76b34ff46362::t_e560d52871ebf5 179
+src/renderer/src/components/tab-bar/TabRoleSessionMenuItem.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-152
+src/main/startup/pending-protocol-links.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-30
+src/main/runtime/multica/issue-review-directory-coordinator.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-392
+skill-guides/baymax-cli.md
+  s_5a76b34ff46362::t_dbb9f91d321f24 9-10,29-34
+  s_5a76b34ff46362::t_7cefdb432b5a09 35
+src/main/runtime/multica/issue-comment-focus-window.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-43
+src/main/runtime/isolated-workspace-add-projects.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-52
+src/main/runtime/multica/issue-remote-owner-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 57-59,88-90,92,101,130-132,146
+src/main/runtime/multica/issue-review-attachment-file.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-38
+src/main/runtime/multica/issue-review-runtime-wiring.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-33
+src/main/runtime/rpc/methods/issue-review-attachments.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-58
+src/main/runtime/runtime-rpc-mobile-role-configuration.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 8,287-323
+  s_5a76b34ff46362::t_2f12eb6f5b78cc 324
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 335-348,365
+src/renderer/src/components/multica/issue-review-attachment-share.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-172
+src/renderer/src/components/multica/use-issue-comment-links.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-41
+src/shared/multica/issue-create.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,50-51
+src/renderer/src/components/sidebar/use-add-repo-hosted-controller.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 9
+src/preload/api/issue-cloud-jme-bridge.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-11
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-2,10-11,13-19,21,44,48-49,51,55,57-58,60-68,74-75,77-83,93-94,100-101,103,108-109,111,118-122,135,142,146,161-162,165-166,170-171,199,201,205-210,212-213,218,221-222,228,232-240,243,257
+src/shared/project-identity-succession.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 178-191
+config/scripts/vitest-node-runtime-files.mjs
+  s_5a76b34ff46362::t_dbb9f91d321f24 173
+src/main/runtime/multica/role-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 28-32
+src/renderer/src/components/multica/issue-write-progression-operation.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 53,67-68
+src/cli/handlers/zero.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-85
+src/cli/handlers/tasks.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,32
+src/main/jdme-sandbox-slots/jdme-sandbox-api-error.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-12
+src/renderer/src/components/multica/issue-joyspace-binding.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-141
+src/shared/multica/issue-cloud-jme.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-94
+mobile/src/tasks/MobileIssueJmeBinding.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 31-35,37-38
+src/main/runtime/multica/issue-review-attachment-directory-binding.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-21
+src/main/runtime/rpc/methods/issue-review-attachments.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-220
+src/renderer/src/components/new-workspace/use-workspace-role-session.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 10,23-25,251-287
+resources/licenses/multica/task-detail-menu-source-manifest.json
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-14
+src/main/runtime/multica/issue-schema.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,128
+src/main/runtime/rpc/methods/roles.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,209-210
+  s_5a76b34ff46362::t_82288cb0ae6579 211
+resources/joyspace/issue-file-resource.mjs
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-41
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 5-11,14-18,24-30,58-62,69,73-77,86,92,102-105,110-120,130-131,136-139,148-149,156-161,172-173,177-182,184-187,189-190
+src/renderer/src/components/sidebar/SidebarTaskNavButton.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,154-165,167-170,172-176,178-243
+src/renderer/src/components/multica/issue-operation-error.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 3-5
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCard.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 57,60,92,95,124,127,151,154,173,176
+src/preload/api/ui-bridge-state-and-menu-commands.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 47-52
+src/main/runtime/multica/issue-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-3,20,30,58,114-116,232-239,243
+src/main/runtime/multica/issue-execution-runs.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-3,41-52
+  s_5a76b34ff46362::t_a452a0a5a39f74 53
+src/main/ipc/runtime-environments/runtime-environments.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 56,211
+src/main/runtime/multica/issue-create.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-2,24-43,69-94
+src/main/runtime/rpc/methods/issue-remote-attachment-directory.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-87
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-catalog.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 2-6,10-30
+src/renderer/src/components/sidebar/use-add-repo-host-change-reset.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-4,10-12,17-20,41-48
+src/shared/multica/issue-menu-properties.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-13
+src/shared/multica/activity.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 33-35
+src/renderer/src/components/multica/comment-input.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 130-131,171,201
+src/main/runtime/multica/issue-comment-resolution.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-165
+src/main/runtime/multica/issue-source-context-capture.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-233
+src/renderer/src/components/multica/issue-jme-settings-entry.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 2,5-10,12-13,15
+src/main/runtime/multica/issue-source-context-state.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-110
+src/main/runtime/multica/issue-comment-resolution.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-61
+src/renderer/src/components/multica/issue-joyspace-binding.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-63
+src/renderer/src/components/new-workspace/WorkspaceKindPicker.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 39
+src/shared/multica/issue-update.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,21
+src/main/joyspace/joyspace-project-test-fixture.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-97
+src/main/ipc/repos/repo-clone-lifecycle.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,108-116,153,198,210,250
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-slot-entry.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 13-14,33,38,41-43,57,60,69-70,77-82
+src/renderer/src/components/multica/issue-navigation.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-12
+src/shared/baymax-runtime-capabilities.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 11,30
+src/shared/multica/issue.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 100
+resources/joyspace/issue-file-upload.mjs
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-138
+src/renderer/src/i18n/locales/en.json
+  s_5a76b34ff46362::t_dbb9f91d321f24 24214-24233
+  s_5a76b34ff46362::t_bb696957c8daab 24202-24213
+  s_5a76b34ff46362::t_4709f612a8800c 12255-12272,12294-12295,12326-12327,12330-12333,15670-15675,15707-15713,22592-22593,22736-22750
+config/scripts/issue-review-attachment-ui-acceptance.mjs
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-136
+src/main/jdme-sandbox-slots/jdme-sandbox-runtime-contract.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-11
+tests/e2e/issue-detail-menu.spec.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-229
+src/main/jdme-sandbox-slots/jdme-sandbox-runtime-cleanup.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 9-13,17
+src/main/runtime/multica/issue-property-activities.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 26-34,40-43
+src/main/runtime/multica/issue-attachment-chunk.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-24
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 9,49-55,96-127,306-344
+  s_5a76b34ff46362::t_8274f989482861 345
+src/cli/specs/zero.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-27
+src/preload/index.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 80,187-188
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-container-creation.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 10-11,31-34,36-45,47,50-53,56,70-73,77
+src/renderer/src/components/sidebar/CloneExecutionProgress.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-73
+src/main/runtime/isolated-folder-workspace-plan.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-166
+src/renderer/src/components/sidebar/use-hosted-clone-selection.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-29
+src/renderer/src/components/jdme-sandbox-slots/JdmeDockerfileEditor.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 2,10-16,34,38-40,57-58,69,75-78,80-119,121-197,199-210,212-281,283-285,289-290,292-293,296,302,304,306-325,329-334,336,341-342,344,348-351
+src/renderer/src/i18n/locales/zh.json
+  s_5a76b34ff46362::t_a1bd0f95b83dc2 21971-21972,22245-22259
+  s_5a76b34ff46362::t_dbb9f91d321f24 23665-23684
+  s_5a76b34ff46362::t_bb696957c8daab 23653-23664
+src/renderer/src/components/settings/linear-agent-skill-install-cta.tsx
+  s_5a76b34ff46362::t_e560d52871ebf5 159
+src/main/runtime/multica/issue-reply-instructions.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 140-176
+src/renderer/src/components/multica/subtask-creation-dialog.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-117
+src/renderer/src/components/multica/issue-draft-session.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-121
+src/renderer/src/components/sidebar/useAddRepoCloneFlow.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-2,45,58,67-74,95,135-144,160,162-164,189
+src/main/runtime/multica/issue-run-terminal-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 10-24
+src/main/runtime/multica/issue-source-context-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-59
+src/cli/handlers/tasks-attachments.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-197
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-catalog.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-67
+src/renderer/src/components/multica/use-issue-comment-actions.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-79
+src/main/runtime/multica/issue-remote-comment-owner.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,32-36,60-62,104-106,140-159
+  s_5a76b34ff46362::t_eef938057ceac9 160-161
+src/main/runtime/multica/issue-work-method-start.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 13-14,46-62,67,100-102,106-126,128-132
+mobile/src/roles/MobileRoleJmeChannels.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 77,97,101,109-116
+src/main/runtime/rpc/methods/joyspace-project-space.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-27
+src/renderer/src/components/multica/source-context-preview.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-37
+config/scripts/issue-session-detail-ui-acceptance.mjs
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,40-42
+src/cli/handlers/tasks-attachments.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-265
+src/main/runtime/rpc/methods/index.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 2,42,216,232
+src/main/runtime/multica/issue-remote-native-input.test-fixture.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 27,34-35,81-83,102,114
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCollection.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-273
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-reconnect.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-47
+src/renderer/src/components/multica/comment-actions-menu.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-178
+src/main/startup/main-process-ipc-bootstrap.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 2,20,78
+src/main/runtime/runtime-assistant-automations.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 33-34,65-69,76,79-80,102,123,137,144,150,166
+src/main/runtime/runtime-rpc-mobile-role-configuration.test-fixture.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,72-73
+src/renderer/src/components/multica/issue-execution-receipts.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 113-118
+tests/e2e/issue-draft-native.spec.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-224
+src/renderer/src/components/multica/cloud-issue-page.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-131
+src/renderer/src/components/plugins/dialogs/PluginInstallDialog.tsx
+  s_5a76b34ff46362::t_e560d52871ebf5 242
+src/renderer/src/hooks/settings-navigation-capability-sections.ts
+  s_5a76b34ff46362::t_e560d52871ebf5 199
+src/main/runtime/multica/issue-review-attachment-directory-start.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-66
+src/main/runtime/multica/issue-review-attachment-schema.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-24
+src/main/runtime/multica/completed-draft-proposal.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-45
+src/main/ipc/repos/repo-clone-progress.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-86
+src/main/runtime/multica/issue-cloud-jme-client.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-49
+src/main/runtime/multica/issue-review-directory-inventory.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-147
+src/preload/api/repository-api.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,93,102
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-slot-action.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 16,36,61,65,80-81,93,95,114-120,122,124,130,134,139,151-154,163-171,173,180-181
+  s_5a76b34ff46362::t_84a1d66652a661 182-183
+src/renderer/src/components/multica/cloud-issue-jme-panel.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-242
+src/main/joyspace/issue-file-command.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-21
+src/main/runtime/multica/issue-execution-store.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-2,5,19,22-25,33,47,66-67,94-95,144-149,191,195
+src/renderer/src/components/multica/issue-document-attachments.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 4,26-29,37
+src/main/runtime/assistant-deletion-automations.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 15-16,22,27-41
+  s_5a76b34ff46362::t_3e88cf53935a1d 42-43
+src/renderer/src/components/multica/host-issue-detail.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-3,81-82,87-88,190,194,259-260,362,365
+src/cli/tasks-handler-group.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 18
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,3,67,127-129,131,145-148,157-162,185-187,189-194,198,223-225,345-348
+src/renderer/src/components/multica/issue-detail-menu.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 39
+src/main/runtime/runtime-rpc-mobile-role-builder.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 74-76,118-120,243-245,267-269
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxContainerCreationCard.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 39,41-42,70,72-73,77,90,92-93,101-118,125,127-128,131
+src/renderer/src/components/multica/issue-jme-embedded-combination.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 2,52,54,59,72
+src/renderer/src/components/multica/issue-detail.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,34,54-59,77,98-103,166-171,356
+src/main/runtime/rpc/methods/issue-remote-comment-forward.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 37
+src/main/runtime/structured-agent-session-background-services.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,17-21,39-66,68,71
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 7-8,12-13,17-19,21,27,29-32,38,44,52,54-59
+src/renderer/src/components/sidebar/useAddRepoCloneFlow.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 19-21,132-158,190
+src/renderer/src/components/settings/PluginKeybindingConsentPreview.tsx
+  s_5a76b34ff46362::t_e560d52871ebf5 73
+src/main/runtime/multica/issue-source-context-prompt.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-21
+src/shared/cli-argument-boundary.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 26-27
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client-contract.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-90
+src/main/runtime/multica/issue-timeline.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,12-13,18,23-41,86-89,91-94,96
+src/renderer/src/components/sidebar/WorktreeCardReviewActions.tsx
+  s_5a76b34ff46362::t_e560d52871ebf5 92
+src/shared/multica/issue-runtime-capabilities.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-10,79,136-139,149-152,157
+src/main/runtime/multica/issue-relations.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-65
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxContainerCreationCard.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-8,10,19,21-23,28-33,47-53,56-58,64-70,72-95,101,104,106-108,110,112-114,119-132
+src/main/runtime/multica/issue-remote-native-input-owner.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 111
+src/main/runtime/rpc/methods/issue-remote-review-attachments.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-72
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-environment.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-29
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-os-version-request.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 19-20,30-31,37-38
+src/main/joyspace/issue-review-directory-live.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-181
+src/main/persistence/tracking-repos/project-host-operations.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 90-92
+src/main/runtime/multica/issue-cloud-jme-client.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-55
+mobile/src/roles/mobile-role-jme-retirement.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-20
+src/main/runtime/multica/issue-remote-comment-execution.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,13-15,68-70,181-183
+src/renderer/src/components/jdme-sandbox-slots/use-jdme-sandbox-slots.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 14-21,24-25,28,31-33,44-52,56-57,61,66,68-76,78-79,81-87,89-105,107-116,118-131,133-168,171,176,179,187-188,195,198-205,207,212-217,221-222,226
+src/renderer/src/components/multica/roles/role-jme-channels.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 58-60,72
+src/renderer/src/components/multica/subtask-creation-dialog.test.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-86
+src/renderer/src/components/multica/issue-shortcuts.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-131
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-container-creation.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 65-66,93-94
+src/main/issue-jme/issue-jme-receive-targets.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 5
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCard.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 4,6,13-17,27,40,43,80,152-158
+  s_5a76b34ff46362::t_a90cffa868f1e0 159-160
+src/renderer/src/components/multica/issue-timeline.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,23-28,40-45,122-127
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 165
+src/shared/project-groups.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,67-69,76
+src/renderer/src/components/multica/issue-review-attachment-transfer.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-134
+src/main/runtime/multica/issue-review-directory-routing.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-178
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-reconnect.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-32
+src/main/runtime/runtime-rpc-mobile-role-jme.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 166,170,183-184,191-193,195-196,222,281,285-288
+mobile/src/tasks/MobileMulticaIssueDetailScreen.tsx
+  s_5a76b34ff46362::t_dbb9f91d321f24 1,248
+src/main/jdme-sandbox-slots/jdme-sandbox-runtime-cleanup.test.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 81-93
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-os-version-action.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 36,55,64-66
+src/main/runtime/multica/issue-review-directory-snapshot.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-124
+src/renderer/src/runtime/multica-comment-actions-client.ts
+  s_5a76b34ff46362::t_dbb9f91d321f24 1-24
+resources/skills/current-manifest.json
+  s_5a76b34ff46362::t_92dbbdaa64211f 7,11,14-16
+src/renderer/src/i18n/en-runtime-required.json
+  s_5a76b34ff46362::t_6c865de19d708c 762,826,2748-2750,2773-2775
+src/shared/plugins/languages/protected-copy-keys.json
+  s_5a76b34ff46362::t_fdf210db7650c9 15-17,217,220,227-235,237-245,271,273,299-301,362-363,403-407,789-806,891-896
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_5a76b34ff46362::t_cc6cd5203dd1bf 56,73,117,125,138,153,159,184-187,1293,1435,1437,1446-1447,1463,1465,1481,1504,1556
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "015e2cca1209dd3d59e51ce220c2de8554e5fdbb",
+  "prompts": {},
+  "sessions": {
+    "s_5a76b34ff46362": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19130-879b-7c51-90d1-c9807796c9da",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

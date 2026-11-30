@@ -1,0 +1,63 @@
+README.md
+  s_01baf7cddd81b3::t_99a7defff3d33e 429-431
+src/main/bots/sharing/bot-cloud-ids.ts
+  s_4f0fe0d81a9a92::t_9ba3d8226b4e97 1-11
+src/main/bots/sharing/bot-marketplace-client.ts
+  s_4f0fe0d81a9a92::t_e717a3d75ae973 1-63
+src/main/bots/sharing/bot-share-client.ts
+  s_4f0fe0d81a9a92::t_709090f038c222 3-4,99-103
+src/main/bots/sharing/bot-share-publish-version.ts
+  s_4f0fe0d81a9a92::t_8e357fb1b8d462 1-36
+src/renderer/src/components/bots/settings-view/BotSharingPage.tsx
+  s_01baf7cddd81b3::t_c28c006c8deea2 16,55,59-68
+src/renderer/src/components/bots/sharing/BotShareFlow.test.tsx
+  s_bae99b6b01291a::t_dface2c51a0275 139-141,306,515-533
+src/renderer/src/components/bots/sharing/BotShareFlow.tsx
+  s_01baf7cddd81b3::t_0815211b1862d8 5,38,56-57,72,94-95,102,106,111,157-167,262-291,306,320-327,379
+src/renderer/src/components/bots/sharing/bot-share-rpc.ts
+  s_01baf7cddd81b3::t_596a652dfc410b 1-6,161-205
+src/renderer/src/components/settings/bots/SharedLinksSettingsPane.tsx
+  s_01baf7cddd81b3::t_2260d10e75d92c 2,19-24
+src/renderer/src/web/PublicBotMarketplace.test.tsx
+  s_01baf7cddd81b3::t_ef970c9d16a600 1-51
+src/renderer/src/web/PublicBotMarketplace.tsx
+  s_bae99b6b01291a::t_a77dcbebb07eaf 1-193
+src/renderer/src/web/main.tsx
+  s_01baf7cddd81b3::t_85febbb3a422c1 2,5-10
+src/renderer/src/web/public-bot-marketplace-main.tsx
+  s_01baf7cddd81b3::t_1510660ae6e674 1-23
+src/shared/bots/bot-template-marketplace.ts
+  s_01baf7cddd81b3::t_de25cadb31ca98 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fe2b1f25d9430bc09e326a76c901df312048ed71",
+  "prompts": {},
+  "sessions": {
+    "s_01baf7cddd81b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d92-b980-7313-8606-3415135eeb16",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_4f0fe0d81a9a92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20db9-5511-7811-a399-9a907d138e8f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_bae99b6b01291a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20dab-b08e-7e72-afa7-aa49654d6558",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+src/shared/bots/bot-business-connector-settings.ts
+  s_f5db261ec2e241::t_4f48a6b6678658 1,30-38,44
+src/shared/rpc-contract/bots-params.ts
+  s_f5db261ec2e241::t_0f3fa18f59b0ff 3,338
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "879418203dbbd01ea6f734d3a83b2ec2f9f7c481",
+  "prompts": {},
+  "sessions": {
+    "s_f5db261ec2e241": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c0-e583-7e50-8b54-1ce060ab1311",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

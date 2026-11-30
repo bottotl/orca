@@ -1,0 +1,29 @@
+src/packages/dots-runtime/STOCK_ISSUE.json
+  s_e5eb943af0b2d0::t_9a1fe49c0a9866 1-5
+src/packages/dots-runtime/package.json
+  s_e5eb943af0b2d0::t_dc3182a51a584c 17-18
+src/packages/dots-runtime/scripts/build-stock-issue.mjs
+  s_e5eb943af0b2d0::t_529a426ba2d6ff 1-171
+src/packages/dots-runtime/src/plugin-channel-client.ts
+  s_e5eb943af0b2d0::t_2fce487aa68aee 4-5,14,20-46,51-52,66-69,75,79-81,85-93,108-110,114-122,194-196
+src/packages/dots-runtime/src/plugin-channel-command-schema.ts
+  s_e5eb943af0b2d0::t_052cb216ed4f58 1-170
+vendor/jft0m-plugin-jd
+  s_e5eb943af0b2d0::t_77b04df3535359 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "36d19a326c1a6adbe19e8687fc58282c2da6e746",
+  "prompts": {},
+  "sessions": {
+    "s_e5eb943af0b2d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f13f-6465-7f52-865d-5a997cc30d09",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@zbmac-kw4fxwh96j.0.40.255.10.in-addr.arpa>"
+    }
+  }
+}

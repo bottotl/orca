@@ -1,0 +1,21 @@
+src/cli/handlers/skillhub.ts
+  s_ee04f76e4548e6::t_82e7f0db8c3c89 5-8
+src/cli/specs/skillhub.ts
+  s_ee04f76e4548e6::t_82e7f0db8c3c89 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "918d8f04e27d00fe7babfecb634e73e57b938e86",
+  "prompts": {},
+  "sessions": {
+    "s_ee04f76e4548e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3ba-c7bc-73b0-9e73-014152cc410d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

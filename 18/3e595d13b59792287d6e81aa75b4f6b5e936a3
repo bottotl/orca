@@ -1,0 +1,21 @@
+config/scripts/desktop-distribution/macos/sign-mac-app.mjs
+  s_116c2ae0fa11ba::t_ec3043e14b9b1e 4,21-26,28,35,39-56
+  s_116c2ae0fa11ba::t_057b624dbbcf66 36-38
+  s_116c2ae0fa11ba::t_5e84dfc9090544 57-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "183e595d13b59792287d6e81aa75b4f6b5e936a3",
+  "prompts": {},
+  "sessions": {
+    "s_116c2ae0fa11ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ea14-c6a2-7370-8ed5-1d00623b3536",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

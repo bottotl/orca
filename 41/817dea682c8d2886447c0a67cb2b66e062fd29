@@ -1,0 +1,152 @@
+src/renderer/src/components/multica/create-issue-attachments.test.tsx
+  s_231f68f5c42ee1::t_c7f4ba4924104d 64-68,71,155-158,189-193
+src/shared/joyspace/joyspace-export-store.ts
+  s_231f68f5c42ee1::t_c7f4ba4924104d 6,13-19,63,79
+src/renderer/src/components/multica/host-issue-detail.test.tsx
+  s_231f68f5c42ee1::t_38be42a239c87d 611
+src/renderer/src/components/multica/create-issue-dialog.tsx
+  s_231f68f5c42ee1::t_c7f4ba4924104d 25-26,36-37,57-60,69-73,76-90,96-97
+src/main/runtime/multica/issue-executor-launch.ts
+  s_231f68f5c42ee1::t_70802e95218305 4-5,46-51
+src/renderer/src/components/xingyun/XingyunWorkspaceDialog.tsx
+  s_231f68f5c42ee1::t_c7f4ba4924104d 2,35-39,73
+src/main/ipc/register-core-handlers/register-core-handlers.ts
+  s_231f68f5c42ee1::t_8c0d0d3f53ded1 60,221
+src/main/runtime/multica/issue-delivery-store.ts
+  s_231f68f5c42ee1::t_02f175a810ce59 258-259,261
+src/main/runtime/rpc/methods/issue-bot-start.test.ts
+  s_231f68f5c42ee1::t_cd7d8ee8fed92d 82-86,137-139
+src/renderer/src/components/multica/native-cloud-issue-menu.tsx
+  s_231f68f5c42ee1::t_dcb31eaae09a3b 28,171
+  s_231f68f5c42ee1::t_1eeab115109c97 178
+  s_231f68f5c42ee1::t_683ccd9ce34fe0 7-8,15-17,19-21,25-27,29-31,44-49,61-65,116,121,172-175,177,179-180
+  s_231f68f5c42ee1::t_18211d65959328 9,18,176
+src/renderer/src/components/xingyun/XingyunArtifactDetails.tsx
+  s_231f68f5c42ee1::t_c7f4ba4924104d 27,32,34,46
+src/main/runtime/multica/issue-run-usage-proof.ts
+  s_231f68f5c42ee1::t_cde3629ab571ed 144-146
+src/renderer/src/components/multica/issue-execution-progress.tsx
+  s_2592ca75b24e65::t_15f533016b2829 2-3,38-45,47,50-51,66,113,137-138
+src/main/runtime/multica/issue-run-result-recovery.ts
+  s_231f68f5c42ee1::t_251fb78da42654 14-16,39,67,71,78-82,84-98,101-103,109-110
+  s_231f68f5c42ee1::t_a7212b452f6ced 99-100,104-108,188
+src/main/ipc/shell/shell-joyspace-export-open.ts
+  s_231f68f5c42ee1::t_badf93cc38acab 1-19
+src/renderer/src/components/multica/create-issue-selection.test.tsx
+  s_2592ca75b24e65::t_bc4a8fcc186d2e 35-38
+src/renderer/src/components/multica/create-issue-bot-field.tsx
+  s_231f68f5c42ee1::t_70a9dfa07b7ec4 93-119
+src/main/xingyun/xingyun-read-cache.ts
+  s_231f68f5c42ee1::t_cbc266bea46c68 18,48
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_231f68f5c42ee1::t_20eafe61170eab 52,79,99-100,148,191,338-340,360,375
+src/renderer/src/components/xingyun/XingyunIssueDialog.test.tsx
+  s_231f68f5c42ee1::t_3407a54d0abd26 173
+  s_231f68f5c42ee1::t_db74c8bcc934a9 5,223,225,242,246-249,271
+  s_231f68f5c42ee1::t_725feb78804cdf 232-241,244-245,251-258,260-264,282-285
+src/renderer/src/runtime/xingyun-response-cache.ts
+  s_231f68f5c42ee1::t_c7f4ba4924104d 41-45
+src/renderer/src/components/multica/issue-run-usage-summary.tsx
+  s_231f68f5c42ee1::t_ba92b31a1f6ef3 1-2,20-23,29-49,73,81-121
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  s_231f68f5c42ee1::t_20eafe61170eab 38-39,161,221-226,266
+src/shared/joyspace/joyspace-artifact.ts
+  s_231f68f5c42ee1::t_f25ab02e6caac8 13,62
+src/preload/api/terminal/shell-api.ts
+  s_231f68f5c42ee1::t_f88239ce2f59c9 23
+src/renderer/src/components/multica/create-issue-host-form-contract.ts
+  s_231f68f5c42ee1::t_c7f4ba4924104d 12-13
+src/main/runtime/multica/issue-comment-store.ts
+  s_231f68f5c42ee1::t_1eeab115109c97 54,125,128
+src/renderer/src/components/multica/issue-detail-contract.ts
+  s_231f68f5c42ee1::t_dcb31eaae09a3b 51,69
+src/main/runtime/multica/issue-run-terminal-followup.test.ts
+  s_231f68f5c42ee1::t_494a6b24224b40 246-277
+src/main/runtime/multica/issue-run-terminal-store.ts
+  s_231f68f5c42ee1::t_a7212b452f6ced 112-115,120-133
+  s_231f68f5c42ee1::t_251fb78da42654 10,19-20,106-111,116-119
+src/renderer/src/components/multica/connected-host-issue-detail.tsx
+  s_231f68f5c42ee1::t_1eeab115109c97 260
+  s_231f68f5c42ee1::t_70a9dfa07b7ec4 261
+  s_231f68f5c42ee1::t_dcb31eaae09a3b 319
+src/renderer/src/components/multica/use-issue-run-usage.ts
+  s_231f68f5c42ee1::t_ba92b31a1f6ef3 24-25,111
+src/renderer/src/components/xingyun/use-xingyun-artifact-preview.ts
+  s_231f68f5c42ee1::t_c7f4ba4924104d 3-6,17-19,28-37
+src/renderer/src/web/preload-api/browser/web-shell-api.ts
+  s_231f68f5c42ee1::t_c7f4ba4924104d 34-36
+src/main/runtime/multica/issue-comment-run-owner.ts
+  s_231f68f5c42ee1::t_c7f4ba4924104d 122-131
+src/shared/joyspace/joyspace-url.ts
+  s_231f68f5c42ee1::t_f25ab02e6caac8 15-16
+src/renderer/src/components/multica/issue-create-execution.tsx
+  s_231f68f5c42ee1::t_27ed6c36c7c174 1,69-81
+  s_231f68f5c42ee1::t_235e9dc3630e98 120
+src/renderer/src/components/multica/create-issue-team-space-field.tsx
+  s_231f68f5c42ee1::t_c7f4ba4924104d 1,23-47
+src/renderer/src/components/xteam/XTeamSpacePicker.tsx
+  s_231f68f5c42ee1::t_c7f4ba4924104d 2,33,101-105,117-121,138-146,158-163,166
+src/preload/api/terminal/shell-bridge.ts
+  s_231f68f5c42ee1::t_f88239ce2f59c9 31-33
+src/main/runtime/multica/issue-run-result-recovery.test-fixture.ts
+  s_231f68f5c42ee1::t_1d809865d84dd8 38-52,66-72
+  s_231f68f5c42ee1::t_3a5de6fe27ac4f 30-31,93-94,105-110
+src/renderer/src/components/multica/native-cloud-issue-detail.tsx
+  s_231f68f5c42ee1::t_dcb31eaae09a3b 91
+  s_231f68f5c42ee1::t_683ccd9ce34fe0 113-116,118-124,138-147,153-157,176
+  s_231f68f5c42ee1::t_18211d65959328 117,213-226
+src/main/runtime/rpc/methods/issue-start-preparation.ts
+  s_231f68f5c42ee1::t_235e9dc3630e98 65-72
+src/renderer/src/components/xingyun/xingyun-issue-materials.ts
+  s_231f68f5c42ee1::t_b5ff6f5ed3a957 30-51
+  s_231f68f5c42ee1::t_f25ab02e6caac8 6,11-14,84-107
+src/main/xingyun/xingyun-read-cache.test.ts
+  s_231f68f5c42ee1::t_fc6b1f0776de65 3,5,7-10,13-14
+src/renderer/src/components/multica/issue-bot-group-menu.tsx
+  s_231f68f5c42ee1::t_494a6b24224b40 40,83-86,89,92,203-211
+  s_2592ca75b24e65::t_15f533016b2829 3-4,197-202,212-213,218-220,226-229
+  s_231f68f5c42ee1::t_1eeab115109c97 41,160-172
+  s_231f68f5c42ee1::t_7f72f8bab58a3e 87-88,90,93-99,108-111,173,214-217
+src/renderer/src/components/multica/use-create-issue-attachments.tsx
+  s_231f68f5c42ee1::t_f88239ce2f59c9 76
+src/main/runtime/multica/issue-execution-store.ts
+  s_231f68f5c42ee1::t_c7f4ba4924104d 30,49,89,119,193
+src/main/runtime/multica/issue-run-terminal-proof.ts
+  s_231f68f5c42ee1::t_251fb78da42654 110-111
+src/main/runtime/rpc/methods/issue-comment-delivery.ts
+  s_231f68f5c42ee1::t_02f175a810ce59 109,112,141,148-155,165,220
+src/main/runtime/multica/issue-run-usage.test.ts
+  s_231f68f5c42ee1::t_c7f4ba4924104d 105-139
+src/shared/joyspace/joyspace-artifact.test.ts
+  s_231f68f5c42ee1::t_c7f4ba4924104d 40,96-104,116
+src/main/runtime/multica/issue-run-terminal-recovery.test.ts
+  s_231f68f5c42ee1::t_3a5de6fe27ac4f 214-228
+src/main/runtime/multica/issue-run-terminal-followup.test-fixture.ts
+  s_231f68f5c42ee1::t_494a6b24224b40 9-10,18-19,26-37
+src/renderer/src/components/xingyun/XingyunIssueDialog.tsx
+  s_231f68f5c42ee1::t_725feb78804cdf 81-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "41817dea682c8d2886447c0a67cb2b66e062fd29",
+  "prompts": {},
+  "sessions": {
+    "s_231f68f5c42ee1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21160-f34c-7240-9ae9-686dc51ab748",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_2592ca75b24e65": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2121e-adaf-7cc2-ad6d-6775048e5328",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

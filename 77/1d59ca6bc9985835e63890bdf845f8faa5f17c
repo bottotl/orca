@@ -1,0 +1,21 @@
+src/renderer/src/components/multica/issue-activity-block.tsx
+  s_1aa16bb7e3c276::t_280c773dbbc8f3 78-81
+src/renderer/src/components/multica/issue-bot-executor.test.ts
+  s_1aa16bb7e3c276::t_43e3b54299e6e2 12-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "771d59ca6bc9985835e63890bdf845f8faa5f17c",
+  "prompts": {},
+  "sessions": {
+    "s_1aa16bb7e3c276": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bed-27fa-79f3-b8cd-2338dc68c7e6",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

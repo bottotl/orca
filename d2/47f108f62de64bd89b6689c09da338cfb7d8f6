@@ -1,0 +1,42 @@
+mobile/src/i18n/locales/ru.json
+  s_116c2ae0fa11ba::t_db7048f216cd02 427
+mobile/src/i18n/locales/ja.json
+  s_116c2ae0fa11ba::t_db7048f216cd02 419
+mobile/src/i18n/locales/de.json
+  s_116c2ae0fa11ba::t_db7048f216cd02 419
+mobile/src/i18n/locales/ko.json
+  s_116c2ae0fa11ba::t_db7048f216cd02 419
+mobile/src/i18n/locales/fr.json
+  s_116c2ae0fa11ba::t_db7048f216cd02 423
+mobile/src/i18n/locales/pt.json
+  s_116c2ae0fa11ba::t_db7048f216cd02 423
+mobile/src/i18n/locales/es.json
+  s_116c2ae0fa11ba::t_db7048f216cd02 423
+mobile/src/i18n/locales/tr.json
+  s_116c2ae0fa11ba::t_db7048f216cd02 419
+mobile/src/i18n/locales/en.json
+  s_116c2ae0fa11ba::t_db7048f216cd02 3073,3566,3643
+  s_116c2ae0fa11ba::t_0b3514e5975c19 4955-4956
+mobile/src/i18n/locales/zh-Hant.json
+  s_116c2ae0fa11ba::t_db7048f216cd02 419
+mobile/src/i18n/locales/zh.json
+  s_116c2ae0fa11ba::t_db7048f216cd02 421
+mobile/src/automations/automation-run-presentation.ts
+  s_116c2ae0fa11ba::t_7f992234c91b37 89-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d247f108f62de64bd89b6689c09da338cfb7d8f6",
+  "prompts": {},
+  "sessions": {
+    "s_116c2ae0fa11ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ea14-c6a2-7370-8ed5-1d00623b3536",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

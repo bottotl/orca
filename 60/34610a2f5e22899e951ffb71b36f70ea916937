@@ -1,0 +1,20 @@
+src/packages/dots-runtime/src/channel-source.ts
+  h_3e97fd1e211a54 79-85
+src/packages/dots-runtime/src/jdme-summary-watch.ts
+  h_3e97fd1e211a54 154-155,172-173,176,260-271
+src/packages/dots-runtime/test/channel-outbox.test.mjs
+  h_3e97fd1e211a54 40-46
+src/packages/dots-runtime/test/jdme-summary-watch.test.mjs
+  h_3e97fd1e211a54 106,179-184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6034610a2f5e22899e951ffb71b36f70ea916937",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

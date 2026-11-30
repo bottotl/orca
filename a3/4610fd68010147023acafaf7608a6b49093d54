@@ -1,0 +1,172 @@
+src/renderer/src/components/bots/templates/BotTemplatesDialog.test.tsx
+  s_daf0998791101d::t_ca9363e58a45fd 188,206,240,246-248,254-259,297-300,304-310,335-337,340-343,349
+src/renderer/src/components/bots/templates/BotTemplateDetail.tsx
+  s_b0150f9f6d19f9::t_bbb41307b2a8ae 24-26
+src/main/oxygense/oxygense-bot-template-cache.ts
+  s_b0150f9f6d19f9::t_7ca4cbbd520e96 40
+  s_9548f61c0729a2::t_895b5fc907f2c4 41
+  s_b0150f9f6d19f9::t_87cd2cdcfc1cd1 14-15,39,45-50
+src/main/bots/templates/external-bot-template-skills.ts
+  s_341bb2ada252c1::t_8f6baa5b09826d 1-31
+src/main/runtime/rpc/methods/bots-create.ts
+  s_b0150f9f6d19f9::t_75724a65e05d8f 120-122,130
+  s_b0150f9f6d19f9::t_4f378f4975e2a7 16-20,115-119,128-129,131-137
+  s_341bb2ada252c1::t_9604e382291e39 11-15,24-38,40-89,91-95,97-109,112-114
+  s_b0150f9f6d19f9::t_47b27190b0e72c 123-127
+  s_daf0998791101d::t_40caa11480064a 138
+src/shared/rpc-contract/bots-params.ts
+  s_341bb2ada252c1::t_4e9d8367847b83 74
+  s_daf0998791101d::t_c67f9bf14e49e7 37
+src/renderer/src/components/bots/new-bot-dialog-props.ts
+  s_b0150f9f6d19f9::t_bbb41307b2a8ae 19
+  s_daf0998791101d::t_723d2f8dc60e1c 1,20
+  s_daf0998791101d::t_b99985bc9bd56d 25
+src/main/bots/bot-package-apply.ts
+  s_b0150f9f6d19f9::t_7ca4cbbd520e96 5-6,23
+  s_b0150f9f6d19f9::t_2a3cc6ff3d51c2 24-26
+src/main/oxygense/oxygense-expert-export.ts
+  s_b0150f9f6d19f9::t_0bc2195b35063d 7,108-117,145
+  s_b0150f9f6d19f9::t_75724a65e05d8f 50-54,102-105
+  s_9548f61c0729a2::t_afc6eb7d94a686 1-6,8-49,55-56,62-63,70-84,86-101,106-107,122-128,131-133,135-144,146-164
+  s_9548f61c0729a2::t_ef790d53ca4186 66-67
+  s_b0150f9f6d19f9::t_47b27190b0e72c 118-121,134
+  s_9548f61c0729a2::t_bbc168666f4161 58,64-65,69,129-130
+  s_daf0998791101d::t_9f780aa86ceb4f 57,59-61,68,85
+src/shared/oxygense-projection.ts
+  s_9548f61c0729a2::t_77dba2c04e63bf 3,7-22
+src/main/bots/templates/external-bot-template-create.ts
+  s_b0150f9f6d19f9::t_4f378f4975e2a7 1-3,25-28,35-38,51-56,101,113-123
+  s_b0150f9f6d19f9::t_7ca4cbbd520e96 100
+  s_341bb2ada252c1::t_13600acca55ddf 11,61
+  s_341bb2ada252c1::t_6a01d21651ec41 4-6,12-24,30-34,39-50,57-60,62-99,102-112,124-130
+  s_b0150f9f6d19f9::t_555492ab0e28f3 7-10,29
+src/renderer/src/components/bots/templates/BotTemplatesDialog.tsx
+  s_b0150f9f6d19f9::t_99520e8f677452 393
+  s_b0150f9f6d19f9::t_bbb41307b2a8ae 127,391
+  s_770eef56eee774::t_26f7fafe508c38 29,78,112
+  s_daf0998791101d::t_723d2f8dc60e1c 31,121-124,392
+  s_daf0998791101d::t_52d81d4be2b59a 395
+src/main/xteam/xteam-bot-template-catalog.test.ts
+  s_6d65ea6d7e054e::t_ece05f913eb38c 1-46,48-55,57-73
+  s_6d65ea6d7e054e::t_1636e6d82b2266 47
+  s_b0150f9f6d19f9::t_75724a65e05d8f 56
+src/main/oxygense/oxygense-sso.ts
+  s_9548f61c0729a2::t_f3d751ecebb05e 2,119
+  s_9548f61c0729a2::t_c3883bcea9f7ef 37-39
+  s_9548f61c0729a2::t_eba004cf47b357 123-128
+  s_9548f61c0729a2::t_02c671fcebec01 35-36,40-61
+  s_daf0998791101d::t_add85bb79a9c5c 34,108,112,129
+src/main/xteam/xteam-bot-template-catalog.ts
+  s_b0150f9f6d19f9::t_75724a65e05d8f 59,191
+  s_6d65ea6d7e054e::t_c3a784a3c4e531 8,11-13,19,21-28,55,58,62-63,70-72,97,122,131-138,142,145-170,172-174,181,183-190,194-195,210-215,217,231-232
+  s_6d65ea6d7e054e::t_d0063a3a361905 2,130,139-141,143-144,175-180,192
+  s_daf0998791101d::t_ccff569fe15b3d 129,182,193
+src/main/oxygense/oxygense-expert-export.test.ts
+  s_b0150f9f6d19f9::t_0bc2195b35063d 113-116
+  s_9548f61c0729a2::t_cabd2bdd58afbc 1-42,46-68,74-112,117-121,124-128,131-133,136
+  s_9548f61c0729a2::t_ef790d53ca4186 43-45,69-73
+  s_daf0998791101d::t_15458d2b48c6f3 122-123,129-130,134-135
+src/renderer/src/components/bots/templates/BotTemplateComesWith.tsx
+  s_b0150f9f6d19f9::t_bbb41307b2a8ae 76
+  s_daf0998791101d::t_723d2f8dc60e1c 88-94
+src/shared/bots/xteam-bot-template.ts
+  s_6d65ea6d7e054e::t_e62444b47b5830 4,19-24,37-47,49,52-53
+  s_6d65ea6d7e054e::t_f94c63f7a2d504 2,51
+src/renderer/src/components/bots/templates/OxygenSeBotTemplates.tsx
+  s_daf0998791101d::t_723d2f8dc60e1c 86-87,160-165,172-173
+  s_b0150f9f6d19f9::t_4f378f4975e2a7 56-57,174
+  s_daf0998791101d::t_e18a6c724317d6 5,17,66-82,342-344
+src/main/bots/sharing/bot-share-create.test.ts
+  s_b0150f9f6d19f9::t_7ca4cbbd520e96 126
+  s_b0150f9f6d19f9::t_99520e8f677452 110-113
+  s_341bb2ada252c1::t_78a5d21a6e5ac6 20,82-109,114-123,131-137,151,183,212
+  s_341bb2ada252c1::t_d106c7c5420f19 15,124-125,127-130,138-146
+  s_daf0998791101d::t_6971c993ba4981 147-150,152-182,184-211,213-217
+src/renderer/src/components/bots/templates/XTeamBotTemplates.tsx
+  s_b0150f9f6d19f9::t_bbb41307b2a8ae 275,278-279
+  s_daf0998791101d::t_723d2f8dc60e1c 148
+  s_770eef56eee774::t_65742316912c3f 12,256-269,277
+  s_daf0998791101d::t_1a0e1c08d02ced 147,149,276
+src/cli/workspaces/xteam-sso.ts
+  s_b0150f9f6d19f9::t_47b27190b0e72c 1-5,11
+  s_daf0998791101d::t_1d10d6990af829 21-27
+src/renderer/src/components/bots/NewBotTemplateParts.tsx
+  s_daf0998791101d::t_ca9363e58a45fd 15,172-208
+  s_daf0998791101d::t_723d2f8dc60e1c 106-171,209-210,252-262
+src/renderer/src/components/bots/templates/bot-template-creation-draft.ts
+  s_daf0998791101d::t_723d2f8dc60e1c 1-10
+src/main/xteam/xteam-skill-client.ts
+  s_6d65ea6d7e054e::t_4a9fe7c3903675 23-25,28-33,35-36,113-114,123-141
+  s_6d65ea6d7e054e::t_d67990170f7122 26-27,34
+src/shared/oxygense-workline-template.ts
+  s_9548f61c0729a2::t_2ad121744f9ca3 27-32,39,41,45-52
+  s_b0150f9f6d19f9::t_86128765077f56 54-60
+src/renderer/src/components/bots/NewBotDialog.tsx
+  s_daf0998791101d::t_723d2f8dc60e1c 131
+  s_daf0998791101d::t_ca9363e58a45fd 44,70-89,106,130,195,357
+  s_daf0998791101d::t_bc4fe25f7ecad6 36
+src/main/bots/templates/bot-template-avatar-image.ts
+  s_b0150f9f6d19f9::t_6212a56b0352bd 1-20
+src/renderer/src/components/bots/use-bot-agent-setup.ts
+  s_b0150f9f6d19f9::t_690ee903d1b925 75-76,78-81,87
+src/renderer/src/components/bots/use-new-bot-agent-setup.ts
+  s_b0150f9f6d19f9::t_f168cac9f7723d 1-42
+src/shared/rpc-contract/external-bot-template-selection.ts
+  s_b0150f9f6d19f9::t_165ac002c84f77 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a34610fd68010147023acafaf7608a6b49093d54",
+  "prompts": {},
+  "sessions": {
+    "s_341bb2ada252c1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212e4-7bbb-74e3-9f94-936942d7b18a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_6d65ea6d7e054e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212e4-7d72-7823-bd9e-a99441d4c945",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_770eef56eee774": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212e0-e6ef-7383-a683-e389dca0f2e8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_9548f61c0729a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212e4-7bf0-75f0-a930-3ea848b33b05",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_b0150f9f6d19f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212e3-0e09-78c2-a80d-be8e1a39de66",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_daf0998791101d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2129e-89cf-7271-bb66-fc0d8f832b89",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

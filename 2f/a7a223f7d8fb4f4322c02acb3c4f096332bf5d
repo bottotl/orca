@@ -1,0 +1,21 @@
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-error-message.ts
+  s_efd977ee097d73::t_c32b5c43eaf182 98-99
+src/shared/jdme-sandbox-slots.ts
+  s_efd977ee097d73::t_c32b5c43eaf182 322-323
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2fa7a223f7d8fb4f4322c02acb3c4f096332bf5d",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

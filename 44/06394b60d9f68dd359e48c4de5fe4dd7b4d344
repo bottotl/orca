@@ -1,0 +1,36 @@
+src/renderer/src/web/CloudWorkbenchDotsPanel.test.tsx
+  s_67019f5776c9c5::t_c7ba8c0b7af37d 16
+src/renderer/src/components/dots/JmeSummaryCard.tsx
+  s_67019f5776c9c5::t_c7ba8c0b7af37d 1-139
+src/renderer/src/i18n/locales/en.json
+  s_67019f5776c9c5::t_c7ba8c0b7af37d 23142
+src/renderer/src/i18n/locales/zh.json
+  s_67019f5776c9c5::t_c7ba8c0b7af37d 24353
+src/renderer/src/components/dots/JmeSummaryCard.test.tsx
+  s_67019f5776c9c5::t_c7ba8c0b7af37d 1-58
+  s_67019f5776c9c5::t_9556fce30e3de2 59-82
+src/renderer/src/components/group-chat/GroupConversationJme.tsx
+  s_67019f5776c9c5::t_c7ba8c0b7af37d 2,44
+src/renderer/src/web/CloudWorkbench.tsx
+  s_67019f5776c9c5::t_c7ba8c0b7af37d 173
+src/renderer/src/web/CloudWorkbenchDotsPanel.tsx
+  s_67019f5776c9c5::t_c7ba8c0b7af37d 4,9,79-83
+src/renderer/src/i18n/en-runtime-required.json
+  s_67019f5776c9c5::t_623e0bf9d6dc66 1510-1514
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4406394b60d9f68dd359e48c4de5fe4dd7b4d344",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

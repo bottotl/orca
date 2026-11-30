@@ -1,0 +1,309 @@
+src/renderer/src/components/ui/button.tsx
+  s_fafe134645ac82::t_9a887f9b678631 22
+src/main/node-runtime/shared-toolchain-entry.ts
+  s_4f26cf88309d19::t_2f30a73508285e 2,25,35-41,44,83-84,87,91-94,96
+src/renderer/src/i18n/en-runtime-required.json
+  s_4f26cf88309d19::t_2f30a73508285e 2376-2405
+mobile/src/pairing/pairing-relay-host.ts
+  s_fafe134645ac82::t_9a887f9b678631 1,31-35
+src/preload/api/jd-sso-bridge.ts
+  s_4f26cf88309d19::t_2f30a73508285e 14
+src/renderer/src/components/sidebar/SidebarNav.test.tsx
+  s_fafe134645ac82::t_9a887f9b678631 1-64
+src/renderer/src/web/web-runtime-client.test.ts
+  s_fafe134645ac82::t_9a887f9b678631 157-204
+src/main/runtime/rpc/server/runtime-relay-pairing-offer.ts
+  s_fafe134645ac82::t_9a887f9b678631 1,45,55
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_fafe134645ac82::t_9a887f9b678631 21-22,43,106-117
+src/main/orca-profiles/cloud-auth/profile-cloud-auth-config.ts
+  s_fafe134645ac82::t_9a887f9b678631 24,66,110
+src/main/coding/external-cli-discovery.ts
+  s_fafe134645ac82::t_9a887f9b678631 15
+src/main/joyspace/joyspace-file-cli.ts
+  s_4f26cf88309d19::t_2f30a73508285e 58,70,77,79,84
+src/main/runtime/mobile-cloud-relay/session-lifecycle/relay-session-broker.ts
+  s_fafe134645ac82::t_9a887f9b678631 1,8,129
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_fafe134645ac82::t_9a887f9b678631 7,89-94,97,99-124,134-168
+src/renderer/src/components/dots/sidebar/DotsWorklineOrganization.tsx
+  s_fafe134645ac82::t_9a887f9b678631 1-216
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_fafe134645ac82::t_9a887f9b678631 20615-20616,22577-22587,22590,22595,22602-22603,22606
+mobile/src/pairing/mobile-relay-invite-director.ts
+  s_fafe134645ac82::t_9a887f9b678631 1,35,72,76,89
+src/packages/dots-runtime/src/desktop-app-catalog.ts
+  s_fafe134645ac82::t_9a887f9b678631 1-105
+src/renderer/src/components/dots/DotsCloudMainChat.tsx
+  s_fafe134645ac82::t_9a887f9b678631 3,6-7,12-22,36-46
+src/renderer/src/components/dots/sidebar/dots-sidebar.css
+  s_fafe134645ac82::t_9a887f9b678631 49-54,326-329
+src/packages/dots-runtime/test/runtime.test.mjs
+  s_fafe134645ac82::t_9a887f9b678631 20,227-228,490-492
+src/main/magpie/magpie-program.ts
+  s_4f26cf88309d19::t_62bbe25aa0a3f7 9,12
+src/renderer/src/components/dots/connections/icons/alert-inbox.svg
+  s_fafe134645ac82::t_9a887f9b678631 1-2
+src/shared/dots-desktop-conversation-client.ts
+  s_fafe134645ac82::t_9a887f9b678631 4,8,18,29-41,48-50,121-145
+src/main/bmkb-bridge/bmkb-bridge-runtime.ts
+  s_4f26cf88309d19::t_62bbe25aa0a3f7 20,37,46
+  s_4f26cf88309d19::t_a8fc9da767f2d6 51-53
+src/renderer/src/components/dots/DotsLegacyWorklines.tsx
+  s_fafe134645ac82::t_9a887f9b678631 1-103
+src/renderer/src/components/dots/DotsPrivateRoleConversation.tsx
+  s_fafe134645ac82::t_9a887f9b678631 3,7,12,15,18-19,22,27,30,34-48
+src/renderer/src/i18n/locales/zh.json
+  s_fafe134645ac82::t_9a887f9b678631 20875-20876,24399-24467,24471,24476,24483-24484,24487
+src/shared/remote-runtime/control/remote-runtime-shared-control-hold.ts
+  s_fafe134645ac82::t_9a887f9b678631 1,31,57-62
+src/main/ipc/jd-sso-handlers.test.ts
+  s_4f26cf88309d19::t_4f388b32875d23 220-223,225-229,231
+src/renderer/src/components/dots/DotsWorklineCreateDialog.tsx
+  s_fafe134645ac82::t_9a887f9b678631 1-282
+src/renderer/src/web/web-runtime-connection-transport.ts
+  s_fafe134645ac82::t_9a887f9b678631 1,51,289,293-307
+config/jenkins/studio/diagnose_prepush.py
+  s_fafe134645ac82::t_9a887f9b678631 1-40
+config/jenkins/studio/daily_checkpoint.py
+  s_fafe134645ac82::t_9a887f9b678631 1-59
+src/main/jd-sso/jdme-o2-login.ts
+  s_4f26cf88309d19::t_2f30a73508285e 31
+src/main/node-runtime/jd-tool-setup.ts
+  s_fafe134645ac82::t_9a887f9b678631 81,132
+src/packages/dots-runtime/scripts/verify-linux-dependencies.mjs
+  s_fafe134645ac82::t_9a887f9b678631 1-239
+src/packages/dots-runtime/test/verify-linux-dependencies.test.mjs
+  s_fafe134645ac82::t_9a887f9b678631 1-117
+config/scripts/runtime-web-relay.integration.test.mjs
+  s_fafe134645ac82::t_9a887f9b678631 26-27,33-46,48-68,70-94,97-104,106-154,156-292,294-296
+src/renderer/src/components/dots/DotsWorklineMarketplace.tsx
+  s_fafe134645ac82::t_9a887f9b678631 1-32
+config/jenkins/studio/README.md
+  s_fafe134645ac82::t_9a887f9b678631 27,29,31,33-37
+src/main/o2/o2-install-status.ts
+  s_fafe134645ac82::t_9a887f9b678631 43
+src/shared/remote-runtime/requests/remote-runtime-dial-url.test.ts
+  s_fafe134645ac82::t_9a887f9b678631 1-3,64-105
+mobile/src/transport/mobile-relay-deployment.test.ts
+  s_fafe134645ac82::t_9a887f9b678631 2-6
+src/renderer/src/web/CloudRoleTemplateMarketplace.tsx
+  s_fafe134645ac82::t_9a887f9b678631 21-22,30-34,124,134,140,143,157,162-165,167-183,185-218,358-362,372-386
+src/packages/dots-runtime/test/desktop-workline-probe.mjs
+  s_fafe134645ac82::t_9a887f9b678631 1-112
+src/packages/dots-runtime/scripts/container-install.py
+  s_fafe134645ac82::t_9a887f9b678631 3,5,25-28,95-97,121-122,141-150,156,161,180-188,191-193,212-230,235,237,245-246,270-271,297,305-306,313-315,351,384
+src/main/daemon/pty-subprocess/spawn-environment.ts
+  s_fafe134645ac82::t_9a887f9b678631 181-184,223
+src/renderer/src/components/dots/connections/DotsConnectedApps.test.tsx
+  s_fafe134645ac82::t_9a887f9b678631 1-131
+tools/joyme-bridge/collect-summary.py
+  s_fafe134645ac82::t_9a887f9b678631 38-55,170-171
+src/shared/remote-runtime/requests/remote-runtime-request-socket.ts
+  s_fafe134645ac82::t_9a887f9b678631 50-51,298,311-312,314-315
+mobile/src/transport/relay/mobile-relay-resume-director.ts
+  s_fafe134645ac82::t_9a887f9b678631 1-4,7-11,32-34
+src/renderer/src/components/dots/sidebar/DotsWorklineAppearance.test.tsx
+  s_fafe134645ac82::t_9a887f9b678631 1-65
+src/main/magpie/gateway-service.ts
+  s_4f26cf88309d19::t_62bbe25aa0a3f7 82,221
+src/renderer/src/web/CloudWorkbenchDotsPanel.test.tsx
+  s_fafe134645ac82::t_9a887f9b678631 20,25,40
+src/packages/dots-runtime/scripts/DEPLOYMENT.md
+  s_fafe134645ac82::t_9a887f9b678631 34-36,54-55
+src/main/runtime/mobile-cloud-relay/relay-session-broker.test.ts
+  s_fafe134645ac82::t_9a887f9b678631 164-202
+src/main/jdme-sandbox-slots/jdme-dots-conversation.test.ts
+  s_fafe134645ac82::t_9a887f9b678631 355-418
+src/packages/dots-runtime/src/desktop-worklines.ts
+  s_fafe134645ac82::t_9a887f9b678631 1-270
+src/main/o2/integration-diagnostics.ts
+  s_fafe134645ac82::t_9a887f9b678631 40
+src/shared/remote-runtime/pairing/mobile-relay-pairing-offer.ts
+  s_fafe134645ac82::t_9a887f9b678631 68-69
+src/main/node-runtime/managed-tool-status.ts
+  s_fafe134645ac82::t_9a887f9b678631 10
+mobile/src/transport/encryption/mobile-relay-e2ee-link.ts
+  s_fafe134645ac82::t_9a887f9b678631 35,63
+src/main/jd-sso/docker-o2-sign-in.ts
+  s_4f26cf88309d19::t_62bbe25aa0a3f7 39
+src/renderer/src/web/cloud-workbench-route.test.ts
+  s_fafe134645ac82::t_9a887f9b678631 104,110
+mobile/src/transport/relay/mobile-relay-connect-url.ts
+  s_fafe134645ac82::t_9a887f9b678631 1,3,5-8
+src/main/o2/oxygen-cli-install.ts
+  s_4f26cf88309d19::t_2f30a73508285e 23,25,31,39,41,86
+docs/personal-cloud.md
+  s_fafe134645ac82::t_9a887f9b678631 32-45
+src/renderer/src/components/sidebar/SidebarNav.tsx
+  s_fafe134645ac82::t_9a887f9b678631 26,30,92-94,161-185
+src/main/bmkb-bridge/bmkb-bridge-mcp.ts
+  s_4f26cf88309d19::t_2f30a73508285e 44
+src/shared/remote-runtime/requests/remote-runtime-subscription-transport.ts
+  s_fafe134645ac82::t_9a887f9b678631 5-8,25,38-39,60,267,272-283
+src/main/magpie/web-interface.ts
+  s_4f26cf88309d19::t_62bbe25aa0a3f7 62
+src/main/node-runtime/prepare-bundled-jd-tools.ts
+  s_4f26cf88309d19::t_2f30a73508285e 15-19
+src/renderer/src/components/dots/CloudDotsChat.tsx
+  s_fafe134645ac82::t_9a887f9b678631 3,31,36,42-45
+src/renderer/src/components/dots/IndependentDotsConversation.tsx
+  s_fafe134645ac82::t_9a887f9b678631 1,30-32,60-62,70-72,108-109,124-125,127,204
+config/jenkins/studio/daily_input_candidate.py
+  s_fafe134645ac82::t_9a887f9b678631 99,116-124,127-136,170-180,185-186,197-198,200,202-203,207-208
+src/renderer/src/components/dots/connections/dots-app-source.ts
+  s_fafe134645ac82::t_9a887f9b678631 1-83
+src/main/node-runtime/jd-tool-runtime-assets.ts
+  s_fafe134645ac82::t_9a887f9b678631 153
+  s_4f26cf88309d19::t_62bbe25aa0a3f7 181
+src/main/node-runtime/shared-toolchain-entry.test.ts
+  s_4f26cf88309d19::t_2f30a73508285e 6,8-11,45,47,50,52,56,58,63,65-66,71,73
+src/renderer/src/web/CloudWorkbenchDotsPanel.tsx
+  s_fafe134645ac82::t_9a887f9b678631 39,63,75
+src/shared/dots-conversation-client-contract.ts
+  s_fafe134645ac82::t_9a887f9b678631 10,34-35
+src/shared/plugins/frames/plugin-tab-key.ts
+  s_fafe134645ac82::t_9a887f9b678631 19-23
+src/shared/remote-runtime/requests/remote-runtime-subscription-dial.ts
+  s_fafe134645ac82::t_9a887f9b678631 1-2,54-82
+src/renderer/src/store/plugins/catalog/plugin-contribution-catalog.ts
+  s_fafe134645ac82::t_9a887f9b678631 4,42-48,90,107-108
+src/main/node-runtime/managed-tool-install.ts
+  s_4f26cf88309d19::t_2f30a73508285e 108,157,178,188
+src/shared/remote-runtime/relay/relay-client-ingress.ts
+  s_fafe134645ac82::t_9a887f9b678631 1-44
+src/renderer/src/components/dots/sidebar/DotsSidebar.tsx
+  s_fafe134645ac82::t_9a887f9b678631 2-3,5-7,12,20-26,32-38,42,46-49,53,58,66-77,96-98,103-115,135-140
+src/preload/api/jd-sso-api.ts
+  s_4f26cf88309d19::t_2f30a73508285e 7
+src/shared/remote-runtime/relay/mobile-relay-credential-contract.ts
+  s_fafe134645ac82::t_9a887f9b678631 74-75
+src/renderer/src/components/dots/sidebar/DotsSessionRow.tsx
+  s_fafe134645ac82::t_9a887f9b678631 3-5,11,13,18-33
+src/main/xingyun/xingyun-host-tool.ts
+  s_4f26cf88309d19::t_a8fc9da767f2d6 19-20
+src/shared/remote-runtime/relay/relay-resume-director.ts
+  s_fafe134645ac82::t_9a887f9b678631 1-99
+src/main/node-runtime/jdme-tool-resolution.test.ts
+  s_4f26cf88309d19::t_a8fc9da767f2d6 64-65
+  s_4f26cf88309d19::t_4f388b32875d23 3,41-46,51-52,54-63,66-68,107,149,158,173,177
+src/packages/dots-runtime/test/test_container_install.py
+  s_fafe134645ac82::t_9a887f9b678631 1-211
+src/renderer/src/components/multica/role-icon.tsx
+  s_fafe134645ac82::t_9a887f9b678631 7,26-28,31-37
+src/shared/dots-timeline.ts
+  s_fafe134645ac82::t_9a887f9b678631 1-18
+src/renderer/src/i18n/locales/en.json
+  s_fafe134645ac82::t_9a887f9b678631 24055,27702,31571-31639,31644,31651-31652,31655,31659
+src/shared/remote-runtime/requests/remote-runtime-initial-relay-fallback.ts
+  s_fafe134645ac82::t_9a887f9b678631 3-7,17-34,49,52-54,64-80,83
+mobile/src/transport/relay/mobile-relay-resume-director.test.ts
+  s_fafe134645ac82::t_9a887f9b678631 73-108
+src/renderer/src/components/dots/DotsWorklineCreateDialog.test.tsx
+  s_fafe134645ac82::t_9a887f9b678631 1-82
+src/renderer/src/components/dots/sidebar/DotsWorklineOrganization.test.tsx
+  s_fafe134645ac82::t_9a887f9b678631 1-58
+src/renderer/src/components/dots/sidebar/DotsWorklineSidebarRows.tsx
+  s_fafe134645ac82::t_9a887f9b678631 1-65
+src/main/magpie/magpie-setup.ts
+  s_4f26cf88309d19::t_a8fc9da767f2d6 71-74
+  s_4f26cf88309d19::t_62bbe25aa0a3f7 70,95
+src/main/o2/oxygen-cli-shared-binding.test.ts
+  s_4f26cf88309d19::t_2f30a73508285e 43,57,59,61,63,66-67
+src/shared/dots-conversation.ts
+  s_fafe134645ac82::t_9a887f9b678631 9-29,60-61,239-265,283-284,286-290
+src/renderer/src/runtime/native-chat/naming/structured-conversation-name.ts
+  s_fafe134645ac82::t_9a887f9b678631 42-49
+src/renderer/src/components/dots/connections/DotsConnectedApps.tsx
+  s_fafe134645ac82::t_9a887f9b678631 1-399
+src/main/o2/o2-auth-status.ts
+  s_fafe134645ac82::t_9a887f9b678631 39
+src/packages/dots-runtime/scripts/deploy-container.py
+  s_fafe134645ac82::t_9a887f9b678631 13,24-30,37-39,42-43,58,69,72,107,109-114,121-123,135-137,146
+src/shared/remote-runtime/relay/relay-connect-url.ts
+  s_fafe134645ac82::t_9a887f9b678631 1-7
+src/main/o2/prepare-tool-o2-sign-in.ts
+  s_4f26cf88309d19::t_62bbe25aa0a3f7 9
+src/main/o2/joycode-health.ts
+  s_fafe134645ac82::t_9a887f9b678631 14
+src/main/node-runtime/managed-tool-node-runtime.ts
+  s_4f26cf88309d19::t_2f30a73508285e 21-22
+src/main/runtime/rpc/methods/role-status.ts
+  s_fafe134645ac82::t_9a887f9b678631 47,60-74
+src/main/daemon/pty-subprocess/pty-subprocess.ts
+  s_fafe134645ac82::t_9a887f9b678631 6-7,73-76
+src/renderer/src/components/dots/connections/icons/superagent.svg
+  s_fafe134645ac82::t_9a887f9b678631 1-2
+src/renderer/src/components/sidebar/PluginNavigationEntries.test.tsx
+  s_fafe134645ac82::t_9a887f9b678631 2-3,6-10,15,23,36-67,72-78,83-84,87,91,93-108
+src/shared/paired-runtime-relay.ts
+  s_fafe134645ac82::t_9a887f9b678631 1-2,75,78-82,93
+mobile/src/pairing/mobile-relay-pairing-journal.ts
+  s_fafe134645ac82::t_9a887f9b678631 34-35
+src/renderer/src/components/dots/avatar/workline-avatar-color.ts
+  s_fafe134645ac82::t_9a887f9b678631 1-109
+src/main/ipc/jd-sso-handlers.ts
+  s_4f26cf88309d19::t_2f30a73508285e 86,174-184,186,212,247-251
+src/renderer/src/components/plugins/state/plugin-try-action.ts
+  s_fafe134645ac82::t_9a887f9b678631 4-7,117-121
+src/renderer/src/components/dots/connections/icons/dsh-bundle.svg
+  s_fafe134645ac82::t_9a887f9b678631 1-2
+src/main/node-runtime/managed-tool-resolution.ts
+  s_4f26cf88309d19::t_62bbe25aa0a3f7 32,41,43-44,51,64,72
+src/main/o2/oxygen-cli-runtime.ts
+  s_4f26cf88309d19::t_2f30a73508285e 2,12-13,29,32,35,48-49,53-54,59,73,79,83,91
+src/renderer/src/components/dots/sidebar/DotsAccountMenu.tsx
+  s_fafe134645ac82::t_9a887f9b678631 1-169
+src/renderer/src/dabai-dots.tsx
+  s_fafe134645ac82::t_9a887f9b678631 2-3,12,14-15,17-22,24-30,33-34,39,44-53,55-67,69-70,73,76-124,128-130,142,145,156,166-169,172-178,180-184,188-226,251-296,299,308,314,317-319,324,341-366
+src/shared/multica/role-status.ts
+  s_fafe134645ac82::t_9a887f9b678631 11
+mobile/src/pairing/mobile-relay-pairing-recovery.test.ts
+  s_fafe134645ac82::t_9a887f9b678631 74-77,79,195-228
+src/renderer/src/components/dots/dots-workline-appearance.ts
+  s_fafe134645ac82::t_9a887f9b678631 1-75
+mobile/src/pairing/mobile-relay-physical-client.ts
+  s_fafe134645ac82::t_9a887f9b678631 47
+src/renderer/src/components/dots/connections/dots-connected-apps.css
+  s_fafe134645ac82::t_9a887f9b678631 1-175
+src/renderer/src/components/dots/sidebar/DotsAccountMenu.test.tsx
+  s_fafe134645ac82::t_9a887f9b678631 1-88
+src/renderer/src/components/dots/connections/DotsAppIcon.tsx
+  s_fafe134645ac82::t_9a887f9b678631 1-30
+src/renderer/src/components/plugins/page/PluginContributionActionPanel.tsx
+  s_fafe134645ac82::t_9a887f9b678631 2,12-14,33,38-40
+src/renderer/src/components/ui/dialog.tsx
+  s_fafe134645ac82::t_9a887f9b678631 58-59
+src/renderer/src/components/dots/avatar/DotsAvatar.tsx
+  s_fafe134645ac82::t_9a887f9b678631 16,22,57
+src/shared/remote-runtime/control/remote-runtime-shared-control-connection.ts
+  s_fafe134645ac82::t_9a887f9b678631 20,29,141,156,161-162,285
+src/main/node-runtime/jingme-unread-summary.ts
+  s_fafe134645ac82::t_9a887f9b678631 30,57-74
+src/main/o2/oxygen-cli-install.test.ts
+  s_fafe134645ac82::t_9a887f9b678631 60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "b73c0d1661d5036ee7cb4c346dc2f47ba9416187",
+  "prompts": {},
+  "sessions": {
+    "s_4f26cf88309d19": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2026f-6cd3-7fa3-8c78-0eb87e7f0968",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_fafe134645ac82": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2026a-af95-7881-9c20-9e3a79289bed",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/main/startup/main-window/main-window-core-services.ts
+  s_744e0d3e45e672::t_c1774fb4b482b3 85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e06987197776378362a03cd646d67ccfdb25b6af",
+  "prompts": {},
+  "sessions": {
+    "s_744e0d3e45e672": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "54eda524-f342-4b6a-876d-81d7bf415d36",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

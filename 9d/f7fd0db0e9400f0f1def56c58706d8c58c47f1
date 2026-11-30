@@ -1,0 +1,21 @@
+src/main/o2/o2-chrome-credential-sync.test.ts
+  s_d06bd3e3f4ba79::t_c1bbbbb4334b41 45-46
+src/main/o2/o2-chrome-credential-worker-entry.ts
+  s_d06bd3e3f4ba79::t_c1bbbbb4334b41 1,49-51,68-69,84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "9df7fd0db0e9400f0f1def56c58706d8c58c47f1",
+  "prompts": {},
+  "sessions": {
+    "s_d06bd3e3f4ba79": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2024f-735f-7fc3-ae6d-f5aab7b204d8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

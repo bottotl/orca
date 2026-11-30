@@ -1,0 +1,19 @@
+src/main/node-runtime/jingme-bot-bridge.ts
+  s_bb4dce271b0f0d::t_8228adf3bf4af9 53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "3fa9f18f771b2afb074cae916def68cd312f3f48",
+  "prompts": {},
+  "sessions": {
+    "s_bb4dce271b0f0d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20b89-90ba-7542-ab2a-35b4ee3cb6d0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

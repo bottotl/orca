@@ -1,0 +1,29 @@
+src/cli/workspaces/tasks-issue-foundation.test.ts
+  s_bc7ce21b83a41b::t_1d9eb1c483e1d0 263
+  s_bc7ce21b83a41b::t_1a777c3ee013a0 1-2,31-32,53
+src/main/plugins/plugin-assistant-deletion.test.ts
+  s_bc7ce21b83a41b::t_1a777c3ee013a0 1,160-161,169
+src/main/plugins/assistant-wake-invocation.test.ts
+  s_bc7ce21b83a41b::t_1a777c3ee013a0 1-2,19-21,23
+src/main/runtime/plugin-assistant-native.test.ts
+  s_bc7ce21b83a41b::t_1a777c3ee013a0 337,339,346,360,363,365,368,378,391,410,417-419,423-427,433-435,530
+  s_bc7ce21b83a41b::t_d88812972dfa3b 1-2,34
+src/main/runtime/assistant-deletion-automations.test.ts
+  s_bc7ce21b83a41b::t_1a777c3ee013a0 1-2,20-22,24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3993e0147739ff5b2d3a08d97693c8649ac7e0c4",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+src/main/ipc/desktop-renderer-runtime-capabilities.ts
+  s_521b0978c5a430::t_4664976e948d04 85-88,205
+src/main/runtime/rpc/methods/roles.ts
+  s_521b0978c5a430::t_c0e893bcf15f77 28,90-96,100-101,126
+src/renderer/src/components/group-chat/DirectRoleStarters.tsx
+  s_521b0978c5a430::t_b75c6d25ad772d 1-124
+src/renderer/src/components/group-chat/GroupConversationLiveFeed.tsx
+  s_521b0978c5a430::t_fe8991d8c056b1 15-16,74-82,85-97
+src/renderer/src/components/group-chat/GroupConversationMessages.test.tsx
+  s_521b0978c5a430::t_b179f1688f3274 268-286
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_521b0978c5a430::t_a968574a5dca49 39,50,144-157,243
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  s_521b0978c5a430::t_6d6e4379333069 31,51,73-80
+src/renderer/src/components/group-chat/group-conversation-messages-props.ts
+  s_521b0978c5a430::t_72f4d876d66a9c 37
+src/renderer/src/components/multica/roles/role-advanced-settings.tsx
+  s_521b0978c5a430::t_b78067f577da93 22,219-221
+src/renderer/src/components/multica/roles/role-configuration-panel.tsx
+  s_521b0978c5a430::t_70a484e7ccfab1 22,27,42,106-112
+src/renderer/src/components/multica/roles/role-detail-page.tsx
+  s_521b0978c5a430::t_8678c524182b04 32,327
+src/renderer/src/components/multica/roles/role-editor.tsx
+  s_521b0978c5a430::t_d8eec0165b4adc 23,50-52
+src/renderer/src/components/multica/roles/role-starter-fields.tsx
+  s_521b0978c5a430::t_8e98b2d9b9c9e1 1-71
+src/renderer/src/i18n/locales/en.json
+  s_521b0978c5a430::t_a84a5dc5141d58 30739-30749
+src/renderer/src/i18n/locales/zh.json
+  s_521b0978c5a430::t_2104bd53b9b9ba 23539-23549
+src/shared/multica/issue-runtime-capabilities.ts
+  s_521b0978c5a430::t_59ac84ac7eec22 77,143
+src/shared/multica/role.ts
+  s_521b0978c5a430::t_7960c6ae62d623 14-22,29
+src/shared/remote-runtime/protocol/electron-remote-runtime-client-capabilities.ts
+  s_521b0978c5a430::t_1f7e4df2de683b 63,175
+src/shared/remote-runtime/protocol/web-runtime-client-capabilities.ts
+  s_521b0978c5a430::t_1a3479b3e9fde4 42,100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "96bd7f07974c695002df929f6202e4c4903712f3",
+  "prompts": {},
+  "sessions": {
+    "s_521b0978c5a430": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1f7-5479-7943-9c3d-5951b493dbfc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

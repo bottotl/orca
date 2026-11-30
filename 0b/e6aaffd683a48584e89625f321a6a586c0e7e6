@@ -1,0 +1,26 @@
+src/renderer/src/web/CloudWorkbench.test.tsx
+  h_3e97fd1e211a54 251-255
+  s_04688a619cc3dc::t_6382ce413f67b5 260
+  h_3e97fd1e211a54 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0be6aaffd683a48584e89625f321a6a586c0e7e6",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  },
+  "sessions": {
+    "s_04688a619cc3dc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "56f5a4c7-013d-47f1-86b2-64c80f5125e1",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

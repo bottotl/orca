@@ -1,0 +1,19 @@
+src/packages/dots-runtime/src/apm-repair-cloud-main.ts
+  s_a035b20469b6cb::t_e5db3fe12acbba 5,70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c42b9e7f70aace3d6a0204e78857ef40df75b5c3",
+  "prompts": {},
+  "sessions": {
+    "s_a035b20469b6cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1c5-30d6-7492-863b-e94168906c87",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@zbmac-kw4fxwh96j.0.40.255.10.in-addr.arpa>"
+    }
+  }
+}

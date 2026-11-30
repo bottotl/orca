@@ -1,0 +1,24 @@
+tools/joyme-bridge/run-summary.mjs
+  s_67019f5776c9c5::t_3e7b8bd823d3c7 8,58,67,78
+tools/joyme-bridge/scripts/joychat.py
+  s_67019f5776c9c5::t_3e7b8bd823d3c7 597
+tools/joyme-bridge/README.md
+  s_67019f5776c9c5::t_da1d82cc5764e6 57
+  s_67019f5776c9c5::t_69b8a6c33b7e54 58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "576b5ca5da9392edf0a41c54e42b6fdd2968a7f6",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

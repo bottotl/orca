@@ -1,0 +1,29 @@
+src/packages/dots-runtime/scripts/DEPLOYMENT.md
+  s_671be3cb184baf::t_0717e0c6c7a716 34-36,54-55
+src/packages/dots-runtime/scripts/container-install.py
+  s_671be3cb184baf::t_f46be0189742ad 4,24-27,94-96,120-121,173-175,194-212,217,219,227-228,285-286
+src/packages/dots-runtime/scripts/deploy-container.py
+  s_671be3cb184baf::t_e705e90d7c6e85 13,30-32,35-36,51,62,100,102-107,114-116,128-130,139
+src/packages/dots-runtime/scripts/verify-linux-dependencies.mjs
+  s_671be3cb184baf::t_b373726fc4c22c 1-239
+src/packages/dots-runtime/test/test_container_install.py
+  s_671be3cb184baf::t_20c52f1ba1a9bb 1-106
+src/packages/dots-runtime/test/verify-linux-dependencies.test.mjs
+  s_671be3cb184baf::t_ea2faaf3916307 1-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "35c17423a20ab8f1f24789589734078d4bcfd7fd",
+  "prompts": {},
+  "sessions": {
+    "s_671be3cb184baf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0f-b02c-7532-b1de-f4794fa9a10b",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

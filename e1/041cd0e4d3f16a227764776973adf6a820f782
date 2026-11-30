@@ -1,0 +1,39 @@
+skill-guides/jd-business-tools.md
+  s_bcb81cd0705d57::t_0c3d9fe2b28b37 48-50
+src/cli/runtime/commands/cli-lifecycle-handlers.ts
+  s_bcb81cd0705d57::t_0c3d9fe2b28b37 18,28-29,32,112,116-119
+src/cli/workspaces/core-xingyun.test.ts
+  s_bcb81cd0705d57::t_0c3d9fe2b28b37 20,23,29,33-68,70-71,74,77-82
+src/shared/xingyun/xingyun-card-remove.test.ts
+  s_bcb81cd0705d57::t_0c3d9fe2b28b37 1-63
+src/shared/xingyun/xingyun-cli-process.ts
+  s_bcb81cd0705d57::t_0c3d9fe2b28b37 162-166,179
+src/shared/xingyun/xingyun-cli-process.test.ts
+  s_bcb81cd0705d57::t_0c3d9fe2b28b37 228-245
+skill-guides/baymax-cli/references/integrations.md
+  s_bcb81cd0705d57::t_0c3d9fe2b28b37 277-278,328-346
+src/cli/specs/core.ts
+  s_bcb81cd0705d57::t_0c3d9fe2b28b37 46,52-53,58
+src/shared/xingyun/xingyun-card-remove.ts
+  s_bcb81cd0705d57::t_0c3d9fe2b28b37 1-113
+resources/skills/current-manifest.json
+  s_bcb81cd0705d57::t_0c3d9fe2b28b37 103,107,110-112,119,123,126-128,231,235,238-240,311,315,318-320,327,331,334-336
+resources/skills/released-digests.json
+  s_bcb81cd0705d57::t_0c3d9fe2b28b37 73-74,88,176,186-187,241,253
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "e1041cd0e4d3f16a227764776973adf6a820f782",
+  "prompts": {},
+  "sessions": {
+    "s_bcb81cd0705d57": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf34-079f-7951-8f22-11219435c7dd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

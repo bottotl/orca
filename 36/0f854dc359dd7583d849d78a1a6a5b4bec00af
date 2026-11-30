@@ -1,0 +1,25 @@
+config/scripts/build/mobile-web-app/build-mobile-web-app-bundle.mjs
+  s_5cf12c9a07cfa4::t_c3dddc72c6b82c 30,564-566
+config/scripts/build/mobile-web-app/compact-mobile-web-app-scripts.mjs
+  s_5cf12c9a07cfa4::t_97df6c8fb6ab6c 1-26
+package.json
+  s_5cf12c9a07cfa4::t_bb5a643126554b 297
+pnpm-lock.yaml
+  s_5cf12c9a07cfa4::t_4661cfb6689df8 381-383
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "360f854dc359dd7583d849d78a1a6a5b4bec00af",
+  "prompts": {},
+  "sessions": {
+    "s_5cf12c9a07cfa4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20cea-3d92-7112-825c-a52a09924589",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

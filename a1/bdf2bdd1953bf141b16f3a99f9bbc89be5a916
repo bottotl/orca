@@ -1,0 +1,31 @@
+src/renderer/src/components/dots/avatar/avatar-motion.test.tsx
+  s_c4f79bf207df0f::t_bd113f472dc382 2,5-6,67-148
+  s_7dd0ae8147e844::t_419156a0f9804d 2,5-6,67-148
+src/renderer/src/components/dots/avatar/use-dots-avatar-motion.ts
+  s_c4f79bf207df0f::t_dd93a972a9cd80 4-6,9,31,42,50-58,63-65
+  s_c4f79bf207df0f::t_35a1aa7d495612 4-6,9,31,42,50-58,63-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a1bdf2bdd1953bf141b16f3a99f9bbc89be5a916",
+  "prompts": {},
+  "sessions": {
+    "s_7dd0ae8147e844": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fe79-396d-7700-bafe-9b9825cc1b4e",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_c4f79bf207df0f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fe72-d9b6-77d3-bd47-fd1030026919",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

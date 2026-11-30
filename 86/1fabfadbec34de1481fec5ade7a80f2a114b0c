@@ -1,0 +1,121 @@
+src/renderer/src/components/browser-pane/remote-host-control/remote-host-browser-control-notice.ts
+  s_8d72c15822336d::t_504c6ad07f175b 24,53
+src/renderer/src/components/dots/DotsPage.tsx
+  s_8d72c15822336d::t_cb2ba942b942ba 300
+src/renderer/src/components/editor/git-graph/git-graph-commit-action-copy.ts
+  s_8d72c15822336d::t_3efbc27774a3c8 20
+src/renderer/src/components/editor/git-graph/git-graph-filter.tsx
+  s_8d72c15822336d::t_b6a6cf682f17f5 218
+src/renderer/src/components/group-chat/GroupCloudBorrowedRolePanel.tsx
+  s_8d72c15822336d::t_d73d8969df4ece 59,64,75
+src/renderer/src/components/group-chat/GroupConversationCreateForm.tsx
+  s_8d72c15822336d::t_dbd46910be334b 119
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_8d72c15822336d::t_0d4b8aa3e9b478 186,215,258
+src/renderer/src/components/group-chat/GroupConversationDetailsHeader.tsx
+  s_8d72c15822336d::t_7f346482399b81 40,85
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_8d72c15822336d::t_6bf0bf08bf5ea1 210
+src/renderer/src/components/group-chat/GroupConversationJme.tsx
+  s_8d72c15822336d::t_6573545dd425a0 84-87
+src/renderer/src/components/group-chat/GroupConversationLiveFeed.tsx
+  s_8d72c15822336d::t_a3c758ddfc0ebe 78
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  s_8d72c15822336d::t_407f2f9d35f674 111-113
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_8d72c15822336d::t_920ee010359bdd 81-85,90,100,106-110,136,138
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_8d72c15822336d::t_d871d44aa1cdaa 219,224,229,239,247,253,257,265,310,332-333,381
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  s_8d72c15822336d::t_055e6c69dee9bb 102,106-109
+src/renderer/src/components/group-chat/GroupExecutionErrorNotice.tsx
+  s_8d72c15822336d::t_23aa74fd6f9b14 12-15,33,42
+src/renderer/src/components/group-chat/GroupMessageSender.tsx
+  s_8d72c15822336d::t_03fd6ea425db35 15,21
+src/renderer/src/components/group-chat/GroupMyHostsRolePanel.tsx
+  s_8d72c15822336d::t_598d4075c347f3 87,132
+src/renderer/src/components/group-chat/GroupThreadNavigation.tsx
+  s_8d72c15822336d::t_fdfd452c4015c8 42,121
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  s_8d72c15822336d::t_fb232e167fc876 82-84,98-100,112,118,154,185,206,230,249,252,257,262,267
+src/renderer/src/components/group-chat/group-role-borrowed-select.ts
+  s_8d72c15822336d::t_49be034dd2f372 11,14,17,19
+src/renderer/src/components/macos-update-requirement/MacosUpdateRequirementDialog.tsx
+  s_8d72c15822336d::t_0cfcda7eb625d7 65,72,85,113
+src/renderer/src/components/maintenance/update-card/UpdateCardStateContent.tsx
+  s_8d72c15822336d::t_5be1ff9e457baf 72
+src/renderer/src/components/multica/roles/cloud-digital-employee-browse.tsx
+  s_8d72c15822336d::t_43a0d072c2657f 182,187,223,239
+src/renderer/src/components/multica/roles/cloud-my-host-roles-browse.tsx
+  s_8d72c15822336d::t_e99cde9310624c 50,56,73,77,81,91,106,116-117,122,157-158
+src/renderer/src/components/multica/roles/role-collaboration-chrome.tsx
+  s_8d72c15822336d::t_003885db1319b1 84-87,92,97,121,126,160
+src/renderer/src/components/multica/roles/role-collaboration-lists.tsx
+  s_8d72c15822336d::t_214117383472cc 65,77-78,84,88,115,127,131,166,169,171,194,202,204,208-211,217,221,232,264,267,271,279,282,299-300,308,321,324,326,343
+src/renderer/src/components/multica/roles/role-collaboration-panel-view.tsx
+  s_8d72c15822336d::t_f4a715e56f055c 85,88,96,103-104,108,116,118-121,130,135,148,150,153,156
+src/renderer/src/components/multica/roles/role-collaboration-status.ts
+  s_8d72c15822336d::t_4ef217c2a15421 30,33,35,60,63,66,68,86,91-92,94,112,118
+src/renderer/src/components/multica/roles/role-digital-employee-card.tsx
+  s_8d72c15822336d::t_25eb57f27dc486 85,94,178-179
+src/renderer/src/components/multica/roles/role-digital-employee-toolbar.tsx
+  s_8d72c15822336d::t_4e7ddfed1ef6fa 140,143
+src/renderer/src/components/multica/roles/role-list-cards.tsx
+  s_8d72c15822336d::t_01a970183540e6 46
+src/renderer/src/components/multica/roles/role-list-cells.tsx
+  s_8d72c15822336d::t_180c5a44126144 18,21,23,37,44,50,53
+src/renderer/src/components/multica/roles/role-list-row-actions.tsx
+  s_8d72c15822336d::t_af73a5af2d48fb 38,47,51
+src/renderer/src/components/multica/roles/role-list-table.tsx
+  s_8d72c15822336d::t_63922f7aeed96d 59,68,71,74,77,84,91,98,101,107,161,171-174
+src/renderer/src/components/multica/roles/role-list-toolbar.tsx
+  s_8d72c15822336d::t_4328b4d734a283 74,97-98,108,112,119-120,126,131,144,148,153,159,165,171,175-176,179,181
+src/renderer/src/components/multica/roles/role-list.tsx
+  s_8d72c15822336d::t_da46472feeb9ae 132-133,178,196,201,206
+src/renderer/src/components/multica/roles/role-manager.tsx
+  s_8d72c15822336d::t_0ea3991912f5f9 31,57
+src/renderer/src/components/multica/roles/role-nav.tsx
+  s_8d72c15822336d::t_28f114854b053b 86
+src/renderer/src/components/multica/roles/role-project-access.tsx
+  s_8d72c15822336d::t_5f223d4ce102ce 271
+src/renderer/src/components/multica/roles/role-properties-panel.tsx
+  s_8d72c15822336d::t_fcd166cc89b2e9 50
+src/renderer/src/components/multica/roles/role-request-review.tsx
+  s_8d72c15822336d::t_f352ab9df56e0d 55,59,82
+src/renderer/src/components/multica/roles/role-work-sections.tsx
+  s_8d72c15822336d::t_5a23ffe8e5c2dc 37,39
+src/renderer/src/components/native-chat/messages/actions/native-chat-rewind-copy.ts
+  s_8d72c15822336d::t_aa4436e8eebd01 66
+src/renderer/src/components/right-sidebar/ai-vault/search/AiVaultPanelSearch.tsx
+  s_8d72c15822336d::t_9b8d3db6119dbf 104
+src/renderer/src/components/settings/updates/GeneralUpdateSettingsSection.tsx
+  s_8d72c15822336d::t_464e351751ce84 210
+src/renderer/src/components/team/TeamPage.tsx
+  s_8d72c15822336d::t_e8f562a4736c6d 22,160-163,184,200-201
+src/renderer/src/i18n/en-runtime-required.json
+  s_8d72c15822336d::t_34b11c0ba90201 72-82,2149-2151,2168
+src/renderer/src/lib/git-graph-tab.ts
+  s_8d72c15822336d::t_5324f5f916ee19 117
+src/renderer/src/runtime/source-control/git/git-commit-actions-capability.ts
+  s_8d72c15822336d::t_e948f8402b29b8 33
+src/renderer/src/web/CloudGroupChatShell.tsx
+  s_8d72c15822336d::t_244d5bdeb42cfe 80
+src/renderer/src/web/web-runtime-client-error.ts
+  s_8d72c15822336d::t_ceaea9935f3727 72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "861fabfadbec34de1481fec5ade7a80f2a114b0c",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

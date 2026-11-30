@@ -1,0 +1,56 @@
+src/renderer/src/components/magpie/use-magpie-setup.ts
+  s_2d0cd873627fae::t_9aeafcfe4f17d9 1-8,10-11,13,15-19,23-25,58,62-71,73-82,94-95
+  s_2d0cd873627fae::t_f015e795f735e3 14,20-22,61,72,83-93
+  s_2d0cd873627fae::t_d895ddd53855be 26-46,51-57,59-60
+src/renderer/src/components/settings/MagpieSettings.test.tsx
+  s_2d0cd873627fae::t_d895ddd53855be 54-58,103-118
+src/main/runtime/rpc/methods/o2.test.ts
+  s_2d0cd873627fae::t_d8b3e17e450f7c 41-46
+src/renderer/src/components/settings/MagpieSettings.tsx
+  s_2d0cd873627fae::t_9aeafcfe4f17d9 5,17-18,32,69,77,86,89,99,105
+src/shared/magpie-gateways.ts
+  s_2d0cd873627fae::t_ec1642e21eb1ca 8
+src/main/node-runtime/jd-tool-runtime-assets.test.ts
+  s_2d0cd873627fae::t_d895ddd53855be 3-4,6,8,10-11,13-17,162-216
+src/main/magpie/magpie-setup.ts
+  s_2d0cd873627fae::t_ec1642e21eb1ca 4,12-13,16-21,39-52,54-87,89-90,92-93,95,97-105
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_2d0cd873627fae::t_951460bcf1e771 232,1900
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.tsx
+  s_2d0cd873627fae::t_d8b3e17e450f7c 110
+  s_2d0cd873627fae::t_d64b2fdada4615 51-54,111,118,125-142
+  s_2d0cd873627fae::t_9aeafcfe4f17d9 113,115
+src/main/node-runtime/jd-tool-runtime-assets.ts
+  s_2d0cd873627fae::t_f015e795f735e3 2,215-226
+src/renderer/src/components/onboarding/AgentSurfaceStep.tsx
+  s_2d0cd873627fae::t_9aeafcfe4f17d9 17-19,36
+  s_2d0cd873627fae::t_d895ddd53855be 99-101
+src/main/runtime/rpc/methods/magpie-gateways.ts
+  s_2d0cd873627fae::t_ec1642e21eb1ca 35
+src/renderer/src/components/status-bar/MagpieSetupSegment.tsx
+  s_2d0cd873627fae::t_d895ddd53855be 8-12,30-31
+  s_2d0cd873627fae::t_f015e795f735e3 1-7,13-29,32-35
+src/renderer/src/components/status-bar/StatusBarSurface.tsx
+  s_2d0cd873627fae::t_f015e795f735e3 47
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.test.tsx
+  s_2d0cd873627fae::t_d8b3e17e450f7c 8,87,264-285
+src/main/magpie/magpie-setup.test.ts
+  s_2d0cd873627fae::t_d8b3e17e450f7c 77
+  s_2d0cd873627fae::t_f015e795f735e3 10,22-25,52-59,62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "e3dc443f3843513589afbefe50e8d4032ac8da7c",
+  "prompts": {},
+  "sessions": {
+    "s_2d0cd873627fae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1febb-8ab0-7051-a91f-3b3c2629ba5b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

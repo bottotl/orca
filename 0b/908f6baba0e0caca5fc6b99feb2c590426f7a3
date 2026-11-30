@@ -1,0 +1,20 @@
+src/main/bots/bot-group-remote-two-computers.test.ts
+  h_3e97fd1e211a54 241-242
+src/main/bots/sharing/bot-share-create.test.ts
+  h_3e97fd1e211a54 212
+src/main/runtime/rpc/methods/orchestration/worker/start/placement/worker-new-worktree-start.test.ts
+  h_3e97fd1e211a54 327
+src/renderer/src/components/bots/NewBotDialog.test.tsx
+  h_3e97fd1e211a54 378,388-391
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0b908f6baba0e0caca5fc6b99feb2c590426f7a3",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+docs/jdme-remote-development.md
+  h_cf22a3ce03466f 3,7,13,15-25,27,29-38,49-71
+src/main/ipc/jdme-remote-development.ts
+  h_cf22a3ce03466f 25,29-36,60-64,89-104
+src/main/jdme-remote-development/fixtures/remote-sandbox-v1.json
+  h_cf22a3ce03466f 1-82
+src/main/jdme-remote-development/jdme-control-client.test.ts
+  h_cf22a3ce03466f 5,13-17,19-21,108,143-144,149,158-284
+src/main/jdme-remote-development/jdme-control-client.ts
+  h_cf22a3ce03466f 20,23-24,27-36,40,104,153-154,156-167,171-225
+src/preload/api/jdme-remote-development-api.ts
+  h_cf22a3ce03466f 15,18-24
+src/preload/api/jdme-remote-development-bridge.ts
+  h_cf22a3ce03466f 10-15
+src/renderer/src/components/remote-development/JdmeRemoteDevelopmentPage.tsx
+  h_cf22a3ce03466f 1-398
+src/renderer/src/components/remote-development/JdmeRemoteTaskWorkspacePanel.test.tsx
+  h_cf22a3ce03466f 1-154
+src/renderer/src/components/remote-development/JdmeRemoteTaskWorkspacePanel.tsx
+  h_cf22a3ce03466f 1-349
+src/renderer/src/components/remote-development/RemoteDevelopmentPage.test.tsx
+  h_cf22a3ce03466f 1-43
+src/renderer/src/components/remote-development/RemoteDevelopmentPage.tsx
+  h_cf22a3ce03466f 1,4,7-8,10-11,17-20,22-44,46-48,50-59,62-70
+src/renderer/src/components/remote-development/RemoteWorkspaceFiles.test.tsx
+  h_cf22a3ce03466f 1-44
+src/renderer/src/components/remote-development/RemoteWorkspaceFiles.tsx
+  h_cf22a3ce03466f 105
+src/renderer/src/components/settings/ShareSkillsSettingsPane.tsx
+  h_cf22a3ce03466f 202
+src/renderer/src/components/sidebar/SidebarNav.tsx
+  h_cf22a3ce03466f 187,277
+src/renderer/src/components/skills/SkillsPage.tsx
+  h_cf22a3ce03466f 78-79
+src/renderer/src/hooks/use-active-skill-discovery-runtime-target.test.tsx
+  h_cf22a3ce03466f 1-71
+src/renderer/src/hooks/use-active-skill-discovery-runtime-target.ts
+  h_cf22a3ce03466f 10,22-24,36-46,54-56
+src/renderer/src/store/slices/ui-page-navigation.test.ts
+  h_cf22a3ce03466f 711-725
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  h_cf22a3ce03466f 206,208-210
+src/renderer/src/store/slices/ui/ui-slice-task-actions.ts
+  h_cf22a3ce03466f 25,27-28
+src/renderer/src/store/slices/ui/ui-slice-view-actions.ts
+  h_cf22a3ce03466f 55,59,67
+src/shared/jdme-relay-auth.test.ts
+  h_cf22a3ce03466f 15,22,24,32
+src/shared/jdme-remote-connection-validation.ts
+  h_cf22a3ce03466f 15
+src/shared/jdme-remote-development.test.ts
+  h_cf22a3ce03466f 10,15-18,25,54,62
+src/shared/jdme-remote-development.ts
+  h_cf22a3ce03466f 3,14-16,25-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7085db5fc4b9bff164060705debc5afd74d9f238",
+  "prompts": {},
+  "humans": {
+    "h_cf22a3ce03466f": {
+      "author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

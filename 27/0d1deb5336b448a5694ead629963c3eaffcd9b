@@ -1,0 +1,82 @@
+.gitattributes
+  h_851b282587dcc2 87-89
+baymax-release/AGENTS.md
+  h_851b282587dcc2 49,66-72
+baymax-release/jenkins/notarize-baymax-mac.py
+  h_851b282587dcc2 56-62
+baymax-release/jenkins/wait-release-and-resume.mjs
+  h_851b282587dcc2 26-31
+chrome-extension/onex-task-import/options.html
+  h_851b282587dcc2 1-153
+chrome-extension/onex-task-import/popup.html
+  h_851b282587dcc2 1-105
+config/scripts/build-chrome-extension.mjs
+  h_851b282587dcc2 3,80-84,86-93
+config/scripts/mobile-web-app-role-jme-render.spec.mjs
+  h_851b282587dcc2 141-148,150-154
+config/scripts/mobile-web-app-role-management-render.spec.mjs
+  h_851b282587dcc2 449,451,454-455
+config/scripts/orcad-distribution/server-bundle/build-orcad.mjs
+  h_851b282587dcc2 386-387
+config/scripts/test-runtime/execution-policy/jenkins-unit-reporter.mjs
+  h_851b282587dcc2 1-2,4-13,15-21,23-33,35-38,40-71,73,75-80,82-86,88-125,127
+config/scripts/test-runtime/execution-policy/jenkins-unit-reporter.test.mjs
+  h_851b282587dcc2 2,4-13,15-21,23-26,28-42,44-49,51-59,61-65,67
+config/vitest.config.ts
+  h_851b282587dcc2 190,192-200
+mobile/src/roles/MobileRoleBuilderChat.tsx
+  h_851b282587dcc2 19-20,117-119
+mobile/src/roles/MobileRoleBuilderPanel.tsx
+  h_851b282587dcc2 7-8
+mobile/src/session/structured-agent-send-result.test-fixture.ts
+  h_851b282587dcc2 1-23
+package.json
+  h_851b282587dcc2 3
+src/main/acp/cursor-acp-launch-spec.ts
+  h_851b282587dcc2 43
+src/main/bots/bot-tools-file.test.ts
+  h_851b282587dcc2 187,209
+src/main/codex-accounts/runtime-home/legacy-host/runtime-home-legacy-migration.test.ts
+  h_851b282587dcc2 259-283
+src/main/daemon/server/testing/daemon-spawn-host-terminal-usage.test.ts
+  h_851b282587dcc2 49
+src/main/ipc/runtime-environments/runtime-environments-subscription-lifecycle.test.ts
+  h_851b282587dcc2 153
+src/main/native-chat/agent-session-wire/observations/structured-agent-session-settled-completion.ts
+  h_851b282587dcc2 4-5,17,37,43,66-81,92,94-114,118-120,131
+src/main/native-chat/agent-session-wire/observations/structured-agent-session-turn-completion-feed.ts
+  h_851b282587dcc2 187,199,206,217-218,238-240
+src/main/native-chat/agent-session-wire/observations/structured-agent-session-turn-completion-held.test.ts
+  h_851b282587dcc2 31,57,59-60,62-63,66-67,71-72,75,82-83,87,89,92
+src/main/plugins/catalog/plugin-marketplace-service.ts
+  h_851b282587dcc2 104
+src/main/runtime/agent-session/installation/structured-agent-runtime-registrations.ts
+  h_851b282587dcc2 55,58,118
+src/main/runtime/mission/mission-store.test.ts
+  h_851b282587dcc2 26-27,89,94,169
+src/packages/dots-runtime/test/paired-execution.test.ts
+  h_851b282587dcc2 284,376
+src/renderer/src/components/feedback/FeedbackInline.tsx
+  h_851b282587dcc2 31
+src/renderer/src/components/multica/created-issue-execution.test.tsx
+  h_851b282587dcc2 135,139
+src/renderer/src/components/right-sidebar/ai-vault-session-delete-action.test.tsx
+  h_851b282587dcc2 8,11,18-20,60,65,77,80-81,86,89-93,102,104
+src/renderer/src/components/right-sidebar/ai-vault/session-list/AiVaultSessionRow.test.tsx
+  h_851b282587dcc2 178-196
+src/shared/automations/scheduling/automation-cron-input-validation.test.ts
+  h_851b282587dcc2 122,126,132
+src/shared/git/admission/git-admission-scheduler.test.ts
+  h_851b282587dcc2 1-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "270d1deb5336b448a5694ead629963c3eaffcd9b",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

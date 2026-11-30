@@ -1,0 +1,169 @@
+src/renderer/src/web/CloudWorkbench.test.tsx
+  s_42273600f96ae3::t_8ce1025d7ff2fa 672-674
+src/renderer/src/components/settings/bots/BotJdmeConnectorRow.tsx
+  s_e32ca8a99dbe9d::t_13f8e7dd5a7cbb 16-18,21-22,26,35,53-54,153-157,169-170,179,244-276
+  s_e32ca8a99dbe9d::t_de73d0566ff207 102-104,171-177
+  s_93f69917c439c9::t_b86e1e9e9c6aa3 15,108,117-127,131-133,287,290-291,295-297
+src/renderer/src/web/CloudWorkbench.tsx
+  s_42273600f96ae3::t_b005f4d5235b1b 261-273
+src/renderer/src/components/dots/DotsPage.tsx
+  s_42273600f96ae3::t_b005f4d5235b1b 56
+  s_42273600f96ae3::t_b8bada82ff573c 2
+  s_93f69917c439c9::t_357db8759765af 42,57,71
+docs/reference/jdme-native-bot.md
+  s_93f69917c439c9::t_6f827ebb044233 5
+src/cli/from-issue-handler-group.ts
+  s_93f69917c439c9::t_8f730028a73dd2 7
+src/cli/specs/from-issue.ts
+  s_93f69917c439c9::t_f02f5f7a4f2f4c 7-12
+src/cli/workspaces/from-issue.ts
+  s_93f69917c439c9::t_65fd48e5ecefd8 106-113
+src/main/bots/bot-google-access.ts
+  s_93f69917c439c9::t_39eff97640841a 15,18
+src/main/bots/bot-preamble.ts
+  s_93f69917c439c9::t_8e00cda24d387e 22,39-41,49,55,88
+src/main/bots/bot-structured-session-wiring.ts
+  s_93f69917c439c9::t_365b4260977207 17,177-182
+src/main/bots/jdme/jdme-bot-connection-inventory.ts
+  s_93f69917c439c9::t_b251a8d1e04a62 4-6,23,34,44,115,117,136-137
+src/main/bots/jdme/jdme-bot-connector.ts
+  s_93f69917c439c9::t_5accf9be135288 3,53,116-118,164-165,181-183,198-204
+src/main/bots/jdme/jdme-bot-gateway.ts
+  s_93f69917c439c9::t_b57176060dc964 1-4,22,44-48,57,59-61,65,68-69,71,82-83,99-105
+src/main/bots/jdme/jdme-bot-host.ts
+  s_93f69917c439c9::t_e2634cd040f13f 3,23-24,49,79,117-121,154-163,178,205-207,233,239-242,250-251,253-255,257-279,281-283,285,291
+src/main/connector-cloud/connector-cloud-install.ts
+  s_93f69917c439c9::t_36e18352e26428 120-132,135
+src/main/connector-cloud/connector-deliveries.ts
+  s_93f69917c439c9::t_26cf9db7428c93 2,137-139
+src/main/connector-cloud/connector-reply-outbox.ts
+  s_93f69917c439c9::t_1d4e79dfbc8df8 4,214-217
+src/main/connector-cloud/connector-triggers.ts
+  s_93f69917c439c9::t_e089ac247193d6 2,49,102
+src/main/connector-cloud/connector-turn-events.ts
+  s_93f69917c439c9::t_31d154fc6fe061 3,143-145,296-301,313-315
+src/main/external-conversations/external-conversations-install.ts
+  s_93f69917c439c9::t_15cf87844c1678 11,79,152
+src/main/google/google-trigger-runtime.ts
+  s_93f69917c439c9::t_f9ef9bb7455a8e 18
+src/main/ipc/jd-sso-handlers.ts
+  s_93f69917c439c9::t_58c7653abfea96 1
+src/main/jme/jme-connection-store.test.ts
+  s_93f69917c439c9::t_fd35c509dbb5eb 105-127
+src/main/jme/jme-connection-store.ts
+  s_93f69917c439c9::t_2b763da44febc1 10,86-104
+src/main/runtime/rpc/methods/bots-connectors.ts
+  s_93f69917c439c9::t_99d2c6d29d6e5f 1,10,16
+src/main/runtime/rpc/methods/bots.ts
+  s_93f69917c439c9::t_bb15b72f390006 48-51
+src/main/runtime/rpc/methods/connectors/connector.ts
+  s_93f69917c439c9::t_4056c692987abe 3,50-52,94
+src/main/runtime/rpc/methods/google.test.ts
+  s_93f69917c439c9::t_37ffa3b3a2c337 91,101-103,105-107,109-110
+src/main/runtime/rpc/methods/google.ts
+  s_93f69917c439c9::t_802c8fc3cf0686 163-164,166-167
+src/main/runtime/rpc/methods/jme-connections.ts
+  s_93f69917c439c9::t_ba172d7a430e18 8,83-91
+src/packages/dots-runtime/README.md
+  s_93f69917c439c9::t_ac5136817e4fe0 37,51-52,55
+src/packages/dots-runtime/src/container-runtime-root.ts
+  s_93f69917c439c9::t_59c8a01fd4c40c 1
+src/packages/dots-runtime/src/owner-task-device-binding.ts
+  s_93f69917c439c9::t_6349861f1870c3 8-10
+src/packages/dots-runtime/src/xingyun-collection/daily-advance.ts
+  s_93f69917c439c9::t_6e606322865e0f 15-17
+src/packages/dots-runtime/src/xingyun-collection/item-helpers.ts
+  s_93f69917c439c9::t_3d2795c302a44a 1-4
+src/packages/dots-runtime/src/xingyun-collection/machine-involvement.ts
+  s_93f69917c439c9::t_04359ccf3017e3 14,22-24,26
+src/packages/dots-runtime/src/xingyun-collection/owner-desktop-sessions.ts
+  s_93f69917c439c9::t_eaaeea2365d732 2,7-9
+src/packages/dots-runtime/src/xingyun-collection/state-store.ts
+  s_93f69917c439c9::t_983928b0faa1e6 16
+src/packages/dots-runtime/src/xingyun-demand-get.ts
+  s_93f69917c439c9::t_8ccb0eedb49e62 6-7,115-143
+src/packages/dots-runtime/src/xingyun-watch.ts
+  s_93f69917c439c9::t_40e6e730aec983 36,109
+src/renderer/src/components/bots/ConnectorSetupDialogs.tsx
+  s_93f69917c439c9::t_0f3fbe1f3ff6e1 20,31
+src/renderer/src/components/bots/apps/BotAppsCatalog.test.tsx
+  s_93f69917c439c9::t_16b42dffe2389e 109-117
+src/renderer/src/components/bots/apps/bot-app-catalog.ts
+  s_93f69917c439c9::t_7ca2701d872a71 67-79
+src/renderer/src/components/bots/bot-connector-entries.ts
+  s_93f69917c439c9::t_27fa4fcbef0043 4,100,102-103,105,123-127
+src/renderer/src/components/bots/bot-connectors.ts
+  s_93f69917c439c9::t_0e2eb765b6cda9 1,52
+src/renderer/src/components/dots/DesktopIndependentDots.tsx
+  s_93f69917c439c9::t_c112d294f814a0 84
+src/renderer/src/components/dots/DotsWindowBackend.tsx
+  s_93f69917c439c9::t_71bb385198b259 1,21
+src/renderer/src/components/dots/use-dots-independent-source.ts
+  s_93f69917c439c9::t_267f51669a91fa 5,15,27,34,36
+src/renderer/src/components/multica/roles/cloud-digital-employee-browse.tsx
+  s_93f69917c439c9::t_87091ea76eaaee 262-263
+src/renderer/src/components/multica/roles/role-detail-page.tsx
+  s_93f69917c439c9::t_38343b6accea63 2,39,59,81-88
+src/renderer/src/components/multica/roles/role-digital-employee-card.tsx
+  s_93f69917c439c9::t_37442f714541fb 42,59,106
+src/renderer/src/components/multica/roles/role-editor.tsx
+  s_93f69917c439c9::t_71642a75066fca 77,92,389
+src/renderer/src/components/multica/roles/role-host-manager.tsx
+  s_93f69917c439c9::t_70088088dc7067 74,316,322
+src/renderer/src/components/multica/roles/role-host-role-list-view.tsx
+  s_93f69917c439c9::t_2debe78a70748b 30,198-205
+src/renderer/src/components/multica/roles/role-list-cards.tsx
+  s_93f69917c439c9::t_2acea752b2f720 19,36,88
+src/renderer/src/components/multica/roles/role-list.tsx
+  s_93f69917c439c9::t_2959f73cdae349 34,57,233
+src/renderer/src/components/multica/roles/role-manager.test.tsx
+  s_93f69917c439c9::t_b1a0b91e1f0684 333
+src/renderer/src/components/settings/bots/BotConnectorsSection.tsx
+  s_93f69917c439c9::t_889ef9b65f54e0 97-99
+src/renderer/src/components/settings/bots/BotJdmeConnectorRow.test.tsx
+  s_93f69917c439c9::t_85c1ee62019c46 11,13-16,50,108-134,141-161
+src/renderer/src/components/settings/bots/BotJdmeSavedConnections.tsx
+  s_93f69917c439c9::t_b1e9f3f2a43999 1-3,11-13,16-17,20-21,35-36,66-82,86-125
+src/renderer/src/runtime/runtime-jme-connection-client.ts
+  s_93f69917c439c9::t_cc357ffba834f5 11,47-50
+src/shared/bots/bot-jdme-connections.ts
+  s_93f69917c439c9::t_63475996209a23 23-35,40
+src/shared/jme-connection.ts
+  s_93f69917c439c9::t_0108b4f206c311 105-108
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_93f69917c439c9::t_9eee4d8aa4171e 99,2248
+tests/tools/jdme-native-bot-routing.test.mjs
+  s_93f69917c439c9::t_f6fc02d4f7dcbe 78,81-92,134-143,157-164,385-392
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "52576ace2e5294779375465f3a6fae664ab3ea4d",
+  "prompts": {},
+  "sessions": {
+    "s_42273600f96ae3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20b7e-6fd0-7403-a291-8ec2578e2449",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_93f69917c439c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20ba0-08fc-7181-bf81-47c02ff820f2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_e32ca8a99dbe9d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20737-07fd-7b13-81b6-40034d134865",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

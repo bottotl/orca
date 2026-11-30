@@ -1,0 +1,27 @@
+src/main/bots/bot-own-skills.ts
+  s_770eef56eee774::t_012803c5f83a31 6,118-119,122-130
+skills/baymax-work-intent/SKILL.md
+  s_770eef56eee774::t_012803c5f83a31 16-30
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_770eef56eee774::t_012803c5f83a31 17
+resources/skills/current-manifest.json
+  s_770eef56eee774::t_96c60dbda05ecc 55,59,62-64
+resources/skills/released-digests.json
+  s_770eef56eee774::t_9db06e227ab1ed 35-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0d25c7c7b70885cf57c75ba80720b4a6b9ef1a39",
+  "prompts": {},
+  "sessions": {
+    "s_770eef56eee774": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212e0-e6ef-7383-a683-e389dca0f2e8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

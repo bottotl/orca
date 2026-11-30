@@ -1,0 +1,38 @@
+src/renderer/src/components/dots/DotsPrivateRoleConversation.tsx
+  s_c63f6233285050::t_aa096a52c24bf1 79
+src/main/runtime/rpc/methods/role-status.ts
+  s_c63f6233285050::t_aa096a52c24bf1 52
+  s_b9cfc254862292::t_4fd0a2c8661172 49
+src/main/runtime/rpc/methods/role-private-sessions.test.ts
+  s_c63f6233285050::t_aa096a52c24bf1 23-25
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_b9cfc254862292::t_0da5a74b24e888 2096
+src/renderer/src/runtime/role-template-client.ts
+  s_c63f6233285050::t_aa096a52c24bf1 13
+src/shared/multica/role-template-marketplace.ts
+  s_c63f6233285050::t_aa096a52c24bf1 78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "5ba93517120ba7e5b653cd0d70a1908915d6cb4a",
+  "prompts": {},
+  "sessions": {
+    "s_b9cfc254862292": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f76c-f10c-78f3-a9d8-874a7118748a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_c63f6233285050": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f77a-e088-7083-9609-54f3b4c46b0a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

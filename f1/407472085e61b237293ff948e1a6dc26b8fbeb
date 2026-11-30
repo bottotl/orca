@@ -1,0 +1,33 @@
+src/renderer/src/i18n/locales/zh.json
+  s_2e00b36eb5bf07::t_d019d693ea6563 32687-32691
+src/renderer/src/components/multica/host-issue-followers.tsx
+  s_2e00b36eb5bf07::t_7d9f7a585c968a 14,16-24,54-57,65-68
+  s_2e00b36eb5bf07::t_0f7e2559a1c5f6 13,63-64,69-72
+src/renderer/src/components/multica/host-issue-followers.test.tsx
+  s_2e00b36eb5bf07::t_8624b1095a0e98 14-17,19-20,55-56,63-74,91-93
+  s_2e00b36eb5bf07::t_7d9f7a585c968a 57-62
+src/renderer/src/components/multica/connected-host-issue-detail.tsx
+  s_2e00b36eb5bf07::t_7d9f7a585c968a 255
+src/renderer/src/components/multica/issue-bot-group-menu.tsx
+  s_2e00b36eb5bf07::t_46e406b5b9dcc2 29-30,64,83-86
+src/renderer/src/components/multica/host-issue-detail.test.tsx
+  s_2e00b36eb5bf07::t_46e406b5b9dcc2 66,623,633-641,648,650-651
+src/renderer/src/i18n/locales/en.json
+  s_2e00b36eb5bf07::t_8624b1095a0e98 36451-36453
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "f1407472085e61b237293ff948e1a6dc26b8fbeb",
+  "prompts": {},
+  "sessions": {
+    "s_2e00b36eb5bf07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216c3-0eeb-7831-89af-cae4162ee381",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

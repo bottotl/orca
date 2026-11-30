@@ -1,0 +1,23 @@
+src/main/lark/lark-ws-connection.test.ts
+  s_5cc4f9aee4bf45::t_a35f0bc1458bb5 96-129
+src/main/lark/lark-ws-connection.ts
+  s_5cc4f9aee4bf45::t_a4b9629dbb6e28 29-32,38,60-73,77-84,109
+src/main/lark/lark-ws-consumer.ts
+  s_5cc4f9aee4bf45::t_dc0bf6f9829ef3 22,35-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "49d61c66c008c2fc048d43033b005a272c012b1d",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

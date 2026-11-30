@@ -1,0 +1,21 @@
+src/packages/dots-runtime/STOCK_ISSUE.json
+  s_ff799905bdd467::t_81a52210ef50c3 3-4
+vendor/jft0m-plugin-jd
+  s_ff799905bdd467::t_386ebdd072dc11 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "49914a9a1bbef471e6dc5f5f02bf9348f37d1c66",
+  "prompts": {},
+  "sessions": {
+    "s_ff799905bdd467": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ef72-fefd-7fc1-84b9-cfe92eae76ea",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@zbmac-kw4fxwh96j.0.40.255.10.in-addr.arpa>"
+    }
+  }
+}

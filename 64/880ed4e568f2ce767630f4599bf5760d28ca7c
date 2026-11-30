@@ -1,0 +1,23 @@
+src/main/magpie/gateway-service.ts
+  s_013ccf8d75c04d::t_e260ee6655582e 25,234,236-238,243,245,251-252,254-256,263-281
+src/main/magpie/gateway-service.test.ts
+  s_013ccf8d75c04d::t_e260ee6655582e 81-156
+src/main/magpie/routing-presets.ts
+  s_013ccf8d75c04d::t_e260ee6655582e 1-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "64880ed4e568f2ce767630f4599bf5760d28ca7c",
+  "prompts": {},
+  "sessions": {
+    "s_013ccf8d75c04d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f416-e39e-7f60-b2c8-31e73c6041a9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+src/main/runtime/multica/role-store.ts
+  s_1d53566081a5b3::t_5975de761ad343 69-71
+src/main/runtime/multica/builtin-jd-roles/manifest.json
+  s_5cf2821945a59b::t_aa2dc885099873 5,8
+  s_885e737ae87d9c::t_55dc3ba1fb0b52 1-4,6-7,9-10
+src/main/runtime/rpc/methods/role-plugin.ts
+  s_885e737ae87d9c::t_a403cb1de9cece 41-49
+  s_885e737ae87d9c::t_20464a741a763e 73-77
+  s_885e737ae87d9c::t_e2945d25a9fda6 5-7
+  s_5cf2821945a59b::t_3cb3437ef07b48 4,78-79
+src/main/runtime/multica/role-work-method-catalog.ts
+  s_885e737ae87d9c::t_b57c4ceb2a313f 7-10,18,25-33,41-44,66-67,162-165
+src/renderer/src/components/multica/roles/role-detail-page.tsx
+  s_885e737ae87d9c::t_02e804c8be2ca7 23
+  s_1d53566081a5b3::t_dc8542bbab6797 152-156
+  s_885e737ae87d9c::t_2a7fabf4677a63 192-198
+src/main/runtime/rpc/methods/role-work-method-resources.ts
+  s_885e737ae87d9c::t_6392273a29124c 16
+  s_885e737ae87d9c::t_03a67bbb5db617 37-39,44,46
+src/shared/multica/role-plugin-installation-match.ts
+  s_5cf2821945a59b::t_15c301c6bf4e13 2,7-12,16
+src/main/runtime/multica/builtin-jd-role-pack.ts
+  s_885e737ae87d9c::t_73b8e9b8ca5fab 1-59,63-66,72-96
+  s_885e737ae87d9c::t_c99521ed15647c 60-62,67-71
+src/shared/multica/builtin-jd-roles.ts
+  s_885e737ae87d9c::t_36d999e4c18119 1-14,20-51
+  s_885e737ae87d9c::t_15c5b012b5f7ec 15-19
+src/renderer/src/components/multica/roles/role-list.tsx
+  s_885e737ae87d9c::t_077a9a7dadfe42 281-285
+  s_885e737ae87d9c::t_5a2ffd551a9db5 17
+  s_885e737ae87d9c::t_866d2a9f5f3fa0 183
+src/main/runtime/multica/builtin-jd-roles/roles/server-dev.json
+  s_885e737ae87d9c::t_55dc3ba1fb0b52 1-17
+src/main/runtime/multica/builtin-jd-role-installation.ts
+  s_885e737ae87d9c::t_545ccbc5871f1c 1,3-12,15-87,95-110,112-123
+  s_885e737ae87d9c::t_638228d05b97cc 2,13-14,88-94,111,124
+src/main/runtime/multica/role-default-installation.ts
+  s_885e737ae87d9c::t_f20e85fb9c6146 2,4,26,29-34
+src/main/runtime/multica/role-default-installation.test.ts
+  s_885e737ae87d9c::t_a624e9440ec75a 2,5,7,11,15,20,25-26,30-38,42-43,46-48,54-63,66-71,74-79,81-86,88-89,114
+  s_885e737ae87d9c::t_b54621c629c558 87,90-92,94-107,110-111,115
+src/main/runtime/rpc/methods/role-plugin.test.ts
+  s_885e737ae87d9c::t_8625eedbf96209 230-231
+  s_885e737ae87d9c::t_46e62f66385d3b 198,200,202-204,206,208-209
+  s_885e737ae87d9c::t_16d39c2fc5c161 20,52,56-57,70-71,79-80,117,141,152,178-190,195-197,210-229,232-248
+src/main/runtime/multica/builtin-jd-roles/roles/jd-onex.json
+  s_885e737ae87d9c::t_55dc3ba1fb0b52 1-21
+src/renderer/src/components/multica/roles/role-plugin-install.tsx
+  s_885e737ae87d9c::t_ae159b741534fe 124
+src/shared/multica/role-avatar.ts
+  s_885e737ae87d9c::t_29aa961136628b 2,18,21-22
+src/main/runtime/multica/builtin-jd-roles/mission-profile-pack.json
+  s_5cf2821945a59b::t_aa2dc885099873 3,361,735,750,753,759-760,762,768-769,771,777-778,780,786-787,795,806,817,840,851,882,929,956,999,1054,1077,1154
+  s_885e737ae87d9c::t_55dc3ba1fb0b52 1-2,4-360,362-734,736-749,751-752,754-758,761,763-767,770,772-776,779,781-785,788-794,796-805,807-816,818-839,841-850,852-881,883-928,930-955,957-998,1000-1053,1055-1076,1078-1153,1155-1157
+src/main/runtime/multica/role-builtin-installation.test.ts
+  s_885e737ae87d9c::t_0dd6e7b73d4ecd 34,42-45
+  s_5cf2821945a59b::t_ed2882ee6bb61d 69-72,80,85,107-113
+  s_885e737ae87d9c::t_9db8d13cdedb60 114-116
+src/main/runtime/multica/role-builtin-skills.ts
+  s_885e737ae87d9c::t_4950ef0de0a8df 3,11-17,21-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0b1469f5462cb934559e9832bd44768922552b1e",
+  "prompts": {},
+  "sessions": {
+    "s_1d53566081a5b3": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "b20f1fca-3672-451e-9f73-c6fb427d3578",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_5cf2821945a59b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6f193726-6362-42a0-acc4-8a749eec8555",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_885e737ae87d9c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7213d4c7-0412-4a40-9476-7f356c73348c",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

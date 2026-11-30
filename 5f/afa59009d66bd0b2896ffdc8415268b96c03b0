@@ -1,0 +1,73 @@
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_e6b036e08c673e::t_34d47b24887ba0 32,50
+src/renderer/src/runtime/hosts/updates/managed-host-update.test.ts
+  s_e6b036e08c673e::t_ec3195b6f930a9 34-36
+  s_e6b036e08c673e::t_f9664334456874 1-33,37-47
+src/renderer/src/runtime/hosts/updates/remote-server-update-coordinator.ts
+  s_e6b036e08c673e::t_5ff77af68901e2 65,82-87,163,190,198,217-219,221-223
+  s_e6b036e08c673e::t_5ec87b3f63f0a9 144-153,156,160-161
+  s_e6b036e08c673e::t_68ebc62375b3df 12,88
+  s_e6b036e08c673e::t_60161d4e39eb37 1-2,5-7,10
+  s_e6b036e08c673e::t_0652c50319925e 3-4,8-9,11,28,64,106-107,164-177,181-182,185-189,191-197,220,245
+src/renderer/src/i18n/locales/zh.json
+  s_e6b036e08c673e::t_f059d02bf27fe2 4
+  s_e6b036e08c673e::t_45be22ec69759d 2-3
+  s_e6b036e08c673e::t_f6240ab215e83e 5-7
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-catalog.ts
+  s_e6b036e08c673e::t_c9fefe19f1eb93 1-5,7-19
+  s_e6b036e08c673e::t_34d47b24887ba0 6
+src/renderer/src/components/settings/runtime-environments/updates/RemoteServerUpdateDialog.tsx
+  s_e6b036e08c673e::t_f059d02bf27fe2 40-45
+  s_e6b036e08c673e::t_b614e0a5f8c5f2 82-89
+src/renderer/src/runtime/hosts/updates/managed-host-update.ts
+  s_e6b036e08c673e::t_68ebc62375b3df 17-29,64-70,80-96,107-110,112-131,133-134,136-138,140-150,156,163,166,169
+  s_e6b036e08c673e::t_5ff77af68901e2 2-8,11-16,30-34,36-58,60-62,71-77,79,97-98,151,171
+  s_e6b036e08c673e::t_5ec87b3f63f0a9 132
+  s_e6b036e08c673e::t_659b2f1d79cf14 1,9-10,35,59,63,78,99-106,111,135,139,152-155,157-162,164-165,167-168,170
+src/shared/jdme-sandbox-slots.ts
+  s_9a53bb13870056::t_819acad06810a2 131
+src/renderer/src/runtime/hosts/updates/remote-server-update-timing.ts
+  s_e6b036e08c673e::t_60161d4e39eb37 2-17
+  s_e6b036e08c673e::t_c9a3487df019b1 1
+src/renderer/src/runtime/hosts/updates/remote-server-update-coordinator.test.ts
+  s_e6b036e08c673e::t_c16d75a190cf58 51,53,59,63,66-67,69,72,109-121,123,135,139
+  s_9a53bb13870056::t_1f4bc8feca1eed 54-55,57-58,73-75,77-91,93-108,124-125,130-131,133-134
+  s_e6b036e08c673e::t_9fd037064177a3 1-50,52,56,60-62,64-65,68,70-71,76,92,122,126-129,132,136-138
+src/renderer/src/i18n/locales/en.json
+  s_e6b036e08c673e::t_f059d02bf27fe2 4
+  s_e6b036e08c673e::t_5036654689b041 2-3
+  s_e6b036e08c673e::t_0aced030509f14 5-7
+src/renderer/src/store/slices/runtime-host-updates/remote-server-updates.ts
+  s_e6b036e08c673e::t_e59bc42ecadffd 167-187,189
+  s_e6b036e08c673e::t_5ff77af68901e2 1-4,36-37
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-bindings.ts
+  s_e6b036e08c673e::t_fde56cae03c51d 1,8,27-36
+src/renderer/src/components/settings/runtime-environments/updates/RemoteServerUpdateDialog.fixture.tsx
+  s_e6b036e08c673e::t_744181d31dc9cc 1-51
+src/renderer/src/components/settings/runtime-environments/updates/RemoteServerUpdateStatus.tsx
+  s_e6b036e08c673e::t_1ab2bf5a423866 85-87,97-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5fafa59009d66bd0b2896ffdc8415268b96c03b0",
+  "prompts": {},
+  "sessions": {
+    "s_9a53bb13870056": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e89c-052e-7f60-a455-655536572d22",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e6b036e08c673e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8a1-6620-79e3-a13e-a5152e5741b4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

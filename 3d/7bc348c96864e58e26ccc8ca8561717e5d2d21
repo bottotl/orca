@@ -1,0 +1,19 @@
+feedback-salvage-evidence/REPORT.md
+  s_6e80e8c894f77f::t_82f0fee70cf796 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3d7bc348c96864e58e26ccc8ca8561717e5d2d21",
+  "prompts": {},
+  "sessions": {
+    "s_6e80e8c894f77f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca61-f15b-7963-8e56-74534103f8f4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

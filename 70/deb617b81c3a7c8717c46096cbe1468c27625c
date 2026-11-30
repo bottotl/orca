@@ -1,0 +1,24 @@
+src/renderer/src/components/sidebar/SidebarNav.tsx
+  s_671be3cb184baf::t_29da6ee80c143a 27,93-95,162-182
+  s_671be3cb184baf::t_1db54f4eaf729f 183-185
+  s_671be3cb184baf::t_6442f3bb983121 186
+src/renderer/src/components/sidebar/SidebarNav.test.tsx
+  s_671be3cb184baf::t_29da6ee80c143a 31,35,43-51
+  s_671be3cb184baf::t_d831cd2ec52118 52-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "70deb617b81c3a7c8717c46096cbe1468c27625c",
+  "prompts": {},
+  "sessions": {
+    "s_671be3cb184baf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0f-b02c-7532-b1de-f4794fa9a10b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

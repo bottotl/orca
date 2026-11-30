@@ -1,0 +1,23 @@
+src/renderer/src/components/group-chat/group-conversation-nav-helpers.ts
+  s_1a66bf23b3ca70::t_5a65c643bf56d4 47-64
+src/renderer/src/components/group-chat/group-conversation-nav-helpers.test.ts
+  s_1a66bf23b3ca70::t_5a65c643bf56d4 59-80
+src/shared/group-chat/group-conversation.ts
+  s_1a66bf23b3ca70::t_5a65c643bf56d4 91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "e4b3cdcf2fe09eb1560500323d6a083284f8f51f",
+  "prompts": {},
+  "sessions": {
+    "s_1a66bf23b3ca70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c4-490a-7e40-bc73-ca63a8f443b6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/packages/dots-runtime/upstream
+  s_8c09ec36e73f57::t_78eaefaa68a003 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6286f9aa4574422a3201b67d914c6cd56929f853",
+  "prompts": {},
+  "sessions": {
+    "s_8c09ec36e73f57": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e9a6-3633-75c0-930e-4815915ebf9b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

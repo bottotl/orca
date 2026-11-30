@@ -1,0 +1,19 @@
+src/shared/plugins/languages/protected-copy-keys.json
+  s_67019f5776c9c5::t_337f835c240a4c 1295
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5c11c8af9afa4323cd0ce54a94a0ccda93ef3433",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

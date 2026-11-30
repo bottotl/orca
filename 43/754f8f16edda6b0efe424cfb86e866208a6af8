@@ -1,0 +1,22 @@
+baymax-release/AGENTS.md
+  s_8fb0ad615086a4::t_62a9da630c147c 49,67
+  s_8fb0ad615086a4::t_8511132217d63b 66,68-72
+baymax-release/jenkins/wait-release-and-resume.mjs
+  s_8fb0ad615086a4::t_a4431ebc0e9549 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "43754f8f16edda6b0efe424cfb86e866208a6af8",
+  "prompts": {},
+  "sessions": {
+    "s_8fb0ad615086a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216e4-1cc4-7a22-a7a9-de5890509868",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+src/main/runtime/agent-session/model-catalog/structured-agent-model-catalog-discovery.ts
+  s_b7c3f21a962389::t_fe2a6756ae23e2 4,90
+src/main/runtime/agent-session/protection/joycode-runtime-protection.ts
+  s_b7c3f21a962389::t_fe2a6756ae23e2 155
+src/main/acp/joycode-app-server-adapter.ts
+  s_b7c3f21a962389::t_0013f3d5dbb559 81
+  s_b7c3f21a962389::t_fe2a6756ae23e2 24-25,78-80,82-94
+src/main/runtime/agent-session/protection/joycode-runtime-models.ts
+  s_b7c3f21a962389::t_fe2a6756ae23e2 3-4,15-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "48af403d72fcad893574fc123d0cede829ddc12f",
+  "prompts": {},
+  "sessions": {
+    "s_b7c3f21a962389": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21ad2-69a5-7412-a15c-011148386cde",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

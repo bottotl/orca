@@ -1,0 +1,21 @@
+src/renderer/src/components/emulator-pane/tab-intro/MobileEmulatorTabIntroCallout.tsx
+  s_3bf50b1a2f7143::t_f7c831c4a50364 13
+src/renderer/src/components/emulator-pane/tab-intro/use-intro-arrow.ts
+  s_3bf50b1a2f7143::t_f310f907c6e151 17,20-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "834bb5044950a712dc0bb887f81a64f1ab064cda",
+  "prompts": {},
+  "sessions": {
+    "s_3bf50b1a2f7143": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20681-286f-75a0-9a4d-21994b05645e",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

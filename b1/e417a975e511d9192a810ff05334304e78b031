@@ -1,0 +1,29 @@
+docs/manuals/README.md
+  s_ca86c4e1a4e85d::t_61b563382c8e69 1-27
+.gitignore
+  s_ca86c4e1a4e85d::t_e7f31565f2f88c 106-107
+docs/manuals/automations.html
+  s_ca86c4e1a4e85d::t_ee5693b91a8913 1-318
+docs/manuals/docker-sandbox.html
+  s_ca86c4e1a4e85d::t_211557ff957505 1-310
+docs/manuals/dots.html
+  s_ca86c4e1a4e85d::t_f37b01e0c6950e 1-314
+docs/manuals/team.html
+  s_ca86c4e1a4e85d::t_1e498add288887 1-325
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b1e417a975e511d9192a810ff05334304e78b031",
+  "prompts": {},
+  "sessions": {
+    "s_ca86c4e1a4e85d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6da63aaf-eaa5-40cd-9754-55cdb35a8a91",
+        "model": "opendesign/deepseek-v4.1-flash"
+      },
+      "human_author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

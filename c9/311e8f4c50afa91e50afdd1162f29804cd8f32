@@ -1,0 +1,22 @@
+src/main/acp/joycode-app-server-launch.ts
+  s_bb4dce271b0f0d::t_63a623643874d1 97,132-133
+src/main/acp/joycode-app-server-launch.test.ts
+  s_bb4dce271b0f0d::t_b0296c29bc9d4d 5-8,83,96
+  s_bb4dce271b0f0d::t_63a623643874d1 14,69-82,84-95,97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "c9311e8f4c50afa91e50afdd1162f29804cd8f32",
+  "prompts": {},
+  "sessions": {
+    "s_bb4dce271b0f0d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20b89-90ba-7542-ab2a-35b4ee3cb6d0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

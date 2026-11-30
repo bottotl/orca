@@ -1,0 +1,91 @@
+src/renderer/src/components/expert-teams/expert-team-validation.test.ts
+  s_efd977ee097d73::t_a59ab96b5a07c6 25,36,40,44,48-54,56
+  s_efd977ee097d73::t_36ce6dff7296a2 59-80
+src/renderer/src/components/expert-teams/ExpertTeamTaskDialog.tsx
+  s_efd977ee097d73::t_388fb4f01fa5a6 140
+  s_efd977ee097d73::t_f114e8b5457122 62-72,92-105,222,229-230,232-249
+src/renderer/src/components/expert-teams/ExpertTeamEditor.tsx
+  s_efd977ee097d73::t_388fb4f01fa5a6 252,315
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  s_efd977ee097d73::t_f1c9c6643498da 9,151
+src/renderer/src/components/expert-teams/ExpertTeamExecutionEditor.tsx
+  s_efd977ee097d73::t_b12fd92a33dae4 58,78,106,111
+  s_efd977ee097d73::t_db75c9c5ca48b8 15-16,19-20
+src/renderer/src/components/expert-teams/expert-team-manager-check.test.ts
+  s_efd977ee097d73::t_6b42ed1de1c430 1-127
+src/renderer/src/components/expert-teams/ExpertTeamGraph.tsx
+  s_efd977ee097d73::t_670c202a0f2c5d 152
+src/renderer/src/components/expert-teams/expert-team-manager-briefing.ts
+  s_efd977ee097d73::t_e3f212d7eb0d38 135,139-140
+  s_efd977ee097d73::t_e9e5b5b23b3365 1-105,107-111,121,124-134,136-138,141-144
+  s_efd977ee097d73::t_82a98f96e970aa 106,112-120,122-123
+src/renderer/src/components/expert-teams/expert-team-member-message-send.ts
+  s_efd977ee097d73::t_670c202a0f2c5d 51-53
+  s_efd977ee097d73::t_4651e8aec0bb3e 28,62-67
+src/renderer/src/components/expert-teams/ExpertTeamManagerSection.tsx
+  s_efd977ee097d73::t_9856227ea9f3e1 1-60
+src/renderer/src/components/expert-teams/expert-team-task-plan.ts
+  s_efd977ee097d73::t_560e5a9e5cd99e 108-109
+  s_efd977ee097d73::t_2e231e7c6960a4 95
+  s_efd977ee097d73::t_e3f212d7eb0d38 104-106,117
+src/renderer/src/components/expert-teams/expert-team-manager-check.ts
+  s_efd977ee097d73::t_4651e8aec0bb3e 1-17,19-22,24-38,40-45,47-78,80-96
+  s_efd977ee097d73::t_82a98f96e970aa 23,39,79
+  s_efd977ee097d73::t_3761d537ca1c2b 18,46
+src/renderer/src/components/expert-teams/ExpertTeamEditorSidebar.tsx
+  s_efd977ee097d73::t_388fb4f01fa5a6 24
+src/main/runtime/multica/issue-remote-delivery-store.ts
+  s_efd977ee097d73::t_1a4fc81cb1bcad 121
+src/renderer/src/components/expert-teams/expert-team-missing-assignments.ts
+  s_efd977ee097d73::t_99e8abd75dbfd7 1-35
+src/renderer/src/components/expert-teams/expert-team-manager-transition.ts
+  s_efd977ee097d73::t_b6827d32195b1b 1-13
+src/renderer/src/components/expert-teams/expert-team-task-plan.test.ts
+  s_efd977ee097d73::t_e3f212d7eb0d38 68-69
+  s_efd977ee097d73::t_15c1b9485ef82a 70
+src/renderer/src/components/expert-teams/expert-team-manager-transition.test.ts
+  s_efd977ee097d73::t_b6827d32195b1b 1-27
+src/renderer/src/components/expert-teams/ExpertTeamWorkerEditor.tsx
+  s_efd977ee097d73::t_d19c511a458de3 13
+src/renderer/src/components/expert-teams/ExpertTeamsPage.tsx
+  s_efd977ee097d73::t_5db684486d3b58 319-322,326
+  s_efd977ee097d73::t_99e8abd75dbfd7 22,108-113
+  s_efd977ee097d73::t_9856227ea9f3e1 13,318,323-325
+  s_efd977ee097d73::t_5a25b70259ec0e 327
+src/renderer/src/components/expert-teams/ExpertTeamManagerSupervisor.tsx
+  s_efd977ee097d73::t_f1c9c6643498da 1-4,6,8-9,13-15,18-19,27,44-82,87-123
+  s_efd977ee097d73::t_b6827d32195b1b 5,83-86
+  s_efd977ee097d73::t_ac299dcbb60915 12
+  s_efd977ee097d73::t_1d222c3af98cd1 7,10-11,16-17,20-26,28-43
+src/renderer/src/components/expert-teams/ExpertTeamManagerOverview.tsx
+  s_efd977ee097d73::t_95066a34bda496 1-31,39-48,50-52,54-67,69-101
+  s_efd977ee097d73::t_bce91d146437e0 32-38,68
+  s_efd977ee097d73::t_e3f212d7eb0d38 49,53
+src/renderer/src/components/expert-teams/expert-team-validation.ts
+  s_efd977ee097d73::t_db75c9c5ca48b8 1
+src/renderer/src/components/expert-teams/ExpertTeamManagerOverview.test.tsx
+  s_efd977ee097d73::t_00621d403fdd78 62,64
+  s_efd977ee097d73::t_245aa73b4a6024 1
+  s_efd977ee097d73::t_0cbc62f944f808 2-61,65-68
+  s_efd977ee097d73::t_e3f212d7eb0d38 63
+src/renderer/src/components/expert-teams/expert-team-manager-briefing.test.ts
+  s_efd977ee097d73::t_82a98f96e970aa 42-55
+  s_efd977ee097d73::t_0c61297647bdc8 86-88
+  s_efd977ee097d73::t_140700f7d68148 1-41,56-85,89-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4134f4349fc7f614bab4bce8c3132d64717005e0",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

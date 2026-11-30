@@ -1,0 +1,41 @@
+src/renderer/src/components/group-chat/group-squad-shared-container-access.ts
+  s_cefe1c086c059d::t_9397123b4887de 1-109
+src/shared/group-chat/squad-shared-containers.ts
+  s_cefe1c086c059d::t_9397123b4887de 1-112
+src/renderer/src/components/group-chat/squad-shared-container-store.ts
+  s_cefe1c086c059d::t_9397123b4887de 1-97
+src/renderer/src/components/group-chat/GroupConversationMembersList.tsx
+  s_cefe1c086c059d::t_9397123b4887de 1-72
+src/main/runtime/multica/issue-cloud-browser-team-command.ts
+  s_cefe1c086c059d::t_9397123b4887de 1-186
+src/main/runtime/multica/issue-cloud-browser-command.ts
+  s_cefe1c086c059d::t_9397123b4887de 22-24,27-34,64
+src/renderer/src/components/expert-teams/SharedTeamContainerAccessEditor.tsx
+  s_cefe1c086c059d::t_9397123b4887de 20,27-33,51-52
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_cefe1c086c059d::t_9397123b4887de 18,335-356
+src/renderer/src/components/group-chat/GroupSquadSharedContainers.tsx
+  s_cefe1c086c059d::t_9397123b4887de 1-396
+  s_cefe1c086c059d::t_cc7949c405485e 397-398
+src/renderer/src/web/cloud-workbench-issue-api.ts
+  s_cefe1c086c059d::t_9397123b4887de 3-6,59-64
+  s_cefe1c086c059d::t_4c4081c67cbb53 65
+src/main/runtime/multica/issue-cloud-browser-squad-containers.ts
+  s_cefe1c086c059d::t_9397123b4887de 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f60bf3e84cb936b4e2df626db7581868b4410599",
+  "prompts": {},
+  "sessions": {
+    "s_cefe1c086c059d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "682cebfb-dbe9-4ba1-8b3f-67ff6677224b",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

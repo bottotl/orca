@@ -1,0 +1,21 @@
+src/renderer/src/i18n/locales/en.json
+  s_01baf7cddd81b3::t_b699ff79aed683 2002-2004,36395-36402
+src/renderer/src/i18n/locales/zh.json
+  s_01baf7cddd81b3::t_8592da418fafb9 1293-1295,29581-29588
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3f29268d6ea10eba13ff47ac5aeba92bccc0877c",
+  "prompts": {},
+  "sessions": {
+    "s_01baf7cddd81b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d92-b980-7313-8606-3415135eeb16",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

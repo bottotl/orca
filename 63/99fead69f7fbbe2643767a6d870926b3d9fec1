@@ -1,0 +1,25 @@
+config/patches/@deepseek-ai__dsh-api-session-controller@0.2.1-alpha.2.patch
+  s_3765819b803b8a::t_7c5f455a898ae2 2,213-221,527,530-538
+pnpm-lock.yaml
+  s_3765819b803b8a::t_e2a70538a677cf 203,812,818,16493,17319,17323,17401,17404,17415,17418,17426,17431,17445,17448,17695,17699,18302,18306,19130,19134,19343,19431,19454,19693,19714,19717,19724,19741,19765
+src/packages/dots-runtime/DSH-WORKLINE-PATCHES.json
+  s_3765819b803b8a::t_42a1688d205cce 3,10,14,18
+src/packages/dots-runtime/test/desktop-workline-probe.mjs
+  s_3765819b803b8a::t_c7e352e37404af 1-2,111-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6399fead69f7fbbe2643767a6d870926b3d9fec1",
+  "prompts": {},
+  "sessions": {
+    "s_3765819b803b8a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a203df-5a0d-7381-ac0e-72418315d932",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

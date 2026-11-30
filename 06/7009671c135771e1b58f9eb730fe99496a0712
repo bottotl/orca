@@ -1,0 +1,38 @@
+docs/dots-memory-worker-boundary.md
+  h_3e97fd1e211a54 192-218
+src/main/dots-memory/memory-effect-admission.ts
+  h_3e97fd1e211a54 13,19,21-23,30,60-62,66,78,94-99,103-108,140,153-205
+src/main/dots-memory/memory-file-commit.ts
+  h_3e97fd1e211a54 1-11,16,22-40
+src/main/dots-memory/memory-file-mutation.ts
+  h_3e97fd1e211a54 1-4,14-15,55-56,149-205,218-227
+src/main/dots-memory/memory-file-session-scope.ts
+  h_3e97fd1e211a54 35-36
+src/main/dots-memory/memory-file-store.ts
+  h_3e97fd1e211a54 1,263-277
+src/main/dots-memory/memory-file-write-invocation.ts
+  h_3e97fd1e211a54 6,90-97,100-105,157-171,199-200
+src/main/dots-memory/memory-file-write-receipt.ts
+  h_3e97fd1e211a54 1-5,115-169
+src/main/dots-memory/memory-file-write-rpc.test.ts
+  h_3e97fd1e211a54 1-3,435-588
+src/main/dots-memory/memory-file-write-tool.ts
+  h_3e97fd1e211a54 1,13-14,25-27
+src/main/dots-memory/memory-workspace-files.ts
+  h_3e97fd1e211a54 253
+src/main/runtime/agent-session/records/agent-session-store-effect-revocation.ts
+  h_3e97fd1e211a54 1-63
+src/main/runtime/agent-session/records/agent-session-store-transactions.ts
+  h_3e97fd1e211a54 1-4,146-153,155,207,233
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "067009671c135771e1b58f9eb730fe99496a0712",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackList.tsx
+  s_8d72c15822336d::t_3284ff9cc8fc14 28,31,115
+config/react-compiler-bailout-baseline.txt
+  s_8d72c15822336d::t_7fe48adb68e5cf 387,428-429,431,552
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6006a3c3960f03b2a2c251dde9f7b8ccf9dc1877",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

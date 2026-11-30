@@ -1,0 +1,25 @@
+src/renderer/src/components/agent/AgentLaunchSetupPanel.tsx
+  s_92968256ac1fe5::t_58ffda5b388752 96-97,261-266
+src/renderer/src/i18n/locales/zh.json
+  s_92968256ac1fe5::t_58ffda5b388752 22229
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_92968256ac1fe5::t_58ffda5b388752 22450
+src/renderer/src/i18n/locales/en.json
+  s_92968256ac1fe5::t_58ffda5b388752 29428
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "ae4a17d400de0fcaf8baf094f298686a7d46fa2c",
+  "prompts": {},
+  "sessions": {
+    "s_92968256ac1fe5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f8a9-e330-7cb0-8d8e-e6a26567d78e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

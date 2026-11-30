@@ -1,0 +1,25 @@
+src/renderer/src/components/status-bar/ManagedToolInstallSegment.tsx
+  s_8e08a1b13c2e92::t_215fc42d53a2b1 144
+src/main/jd-sso/jd-tool-sso-regression.test.ts
+  s_8e08a1b13c2e92::t_e74f9942cbe29f 610
+src/renderer/src/components/settings/MagpieWebButton.tsx
+  s_8e08a1b13c2e92::t_e74f9942cbe29f 5,61
+src/renderer/src/lib/browser/navigation/http-link-localhost-route.ts
+  s_8e08a1b13c2e92::t_9080f81cab20a5 51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "657446dd50ec4d5dbeb39a0fc2955ff641254748",
+  "prompts": {},
+  "sessions": {
+    "s_8e08a1b13c2e92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215b7-e251-70b0-968a-d3f8702be2ed",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+src/cli/workspaces/tasks-issue-foundation.test.ts
+  s_bfee3bf85b8dc4::t_7d2e54343c73bc 96-98
+src/main/runtime/rpc/methods/issue-dots-foundation.ts
+  s_bfee3bf85b8dc4::t_c8b73950cdcffe 69-73,125,130
+src/main/runtime/rpc/methods/issue-dots-context.ts
+  s_bfee3bf85b8dc4::t_c8b73950cdcffe 77-81
+src/main/runtime/multica/issue-list-store.ts
+  s_bfee3bf85b8dc4::t_c8b73950cdcffe 2,35-39,42-43,60-61,117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "64ff2339495cd355723db346bca82cebf3e4a684",
+  "prompts": {},
+  "sessions": {
+    "s_bfee3bf85b8dc4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2067e-7d0a-7ef1-aac5-617523a173a8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

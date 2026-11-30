@@ -1,0 +1,28 @@
+src/main/runtime/bot-lending-worker-integration.test.ts
+  s_bfee3bf85b8dc4::t_724d9d1f2b818e 20,132-133,221
+src/main/runtime/role-loan-authorization.test.ts
+  s_bfee3bf85b8dc4::t_724d9d1f2b818e 11,106-114
+src/main/runtime/role-loan-authorization.ts
+  s_bfee3bf85b8dc4::t_5f56afe7c0203f 5-6,31-32,86
+src/main/runtime/multica/role-loan-create.ts
+  s_bfee3bf85b8dc4::t_28bea730092eed 66-68,112-115,131,147-150
+  s_bfee3bf85b8dc4::t_ddca1306395e95 65
+src/main/runtime/role-borrowed-transport.ts
+  s_bfee3bf85b8dc4::t_5f56afe7c0203f 11-12,23,27,115,135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "56031ffc466fedd9ca39db64ea138b6e00d8b11f",
+  "prompts": {},
+  "sessions": {
+    "s_bfee3bf85b8dc4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2067e-7d0a-7ef1-aac5-617523a173a8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

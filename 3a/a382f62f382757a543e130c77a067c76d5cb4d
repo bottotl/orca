@@ -1,0 +1,54 @@
+src/shared/execution-host-registry.test.ts
+  s_efd977ee097d73::t_c2b554fd666cff 207,223-227
+src/main/jdme-sandbox-slots/jdme-sandbox-runtime-naming.ts
+  s_efd977ee097d73::t_b055ad446b2d1a 1-26
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-identity.test.ts
+  s_efd977ee097d73::t_81defe85b95791 1-31
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-workspace.ts
+  s_efd977ee097d73::t_8e853d4fbb4776 81
+  s_efd977ee097d73::t_c64f06b13f5bc7 45,48,66-70
+  s_efd977ee097d73::t_3795cf48ffdf8a 6,25-29,43-44,46-47,49-57,82,127-128
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-workspace.test.ts
+  s_efd977ee097d73::t_8e853d4fbb4776 63
+  s_efd977ee097d73::t_c64f06b13f5bc7 104
+  s_efd977ee097d73::t_6a078b112120dc 64-69,103,105-114
+  s_efd977ee097d73::t_83d2818c698fbf 115-116
+src/shared/runtime-environment-store.test.ts
+  s_efd977ee097d73::t_22eae0508c8d97 20,79-101
+  s_efd977ee097d73::t_8e40dcb261e6ce 102-103
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_efd977ee097d73::t_b055ad446b2d1a 34,153,208,273
+src/shared/runtime-environment-store.ts
+  s_efd977ee097d73::t_d0c17123f55473 28-31,162
+  s_efd977ee097d73::t_d657220f717d7f 154-161,163-185
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-identity.ts
+  s_beb0954a77f416::t_00292690322a51 26
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-format.ts
+  s_beb0954a77f416::t_9115c741092754 106-109
+src/shared/jdme-sandbox-runtime-name.ts
+  s_beb0954a77f416::t_dfd53796dc501a 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3aa382f62f382757a543e130c77a067c76d5cb4d",
+  "prompts": {},
+  "sessions": {
+    "s_beb0954a77f416": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b9f-9be6-7422-8d1a-15f62a5167b6",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

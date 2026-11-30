@@ -1,0 +1,32 @@
+src/main/ipc/repos-nested-scan.test.ts
+  h_16a3173cc7373a 4,122-160
+src/main/ipc/repos/local-repo-registration.test.ts
+  h_16a3173cc7373a 66-90
+src/main/ipc/repos/local-repo-registration.ts
+  h_16a3173cc7373a 2,8,23,27-28
+src/main/ipc/repos/nested-repo-scan-ipc.ts
+  h_16a3173cc7373a 2,7,21-25,69,73,87-88,91,95
+src/main/project-groups/nested-repo-discovery.ts
+  h_16a3173cc7373a 119-125,181-205,253
+src/main/project-groups/nested-repo-subfolder-discovery.test.ts
+  h_16a3173cc7373a 199-215
+src/main/runtime/existing-folder-workspace.test.ts
+  h_16a3173cc7373a 49-57,98
+src/main/runtime/existing-folder-workspace.ts
+  h_16a3173cc7373a 83-99
+src/renderer/src/components/sidebar/worktree-list/grouping/isolated-workspace-grouping.test.ts
+  h_16a3173cc7373a 111,114-122,125-126,129,149-150,184,199,202-203,218-238,241,245-246,249-253,278,281
+src/shared/sidebar-list/workspace-lineage-projection.ts
+  h_16a3173cc7373a 3,62-66,73-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d8b3d5f18232b137c77ab69c3a3b7829d163bb9b",
+  "prompts": {},
+  "humans": {
+    "h_16a3173cc7373a": {
+      "author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

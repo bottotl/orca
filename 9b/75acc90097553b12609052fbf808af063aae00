@@ -1,0 +1,21 @@
+src/main/node-runtime/oxygense-jd-login.ts
+  s_c5b965e3624e5e::t_4434e07adf5009 127-128
+src/main/oxygense/oxygense-jd-prepare.test.ts
+  s_c5b965e3624e5e::t_4434e07adf5009 151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9b75acc90097553b12609052fbf808af063aae00",
+  "prompts": {},
+  "sessions": {
+    "s_c5b965e3624e5e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20322-6c23-7360-bf5c-cecb90213f3d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "unknown"
+    }
+  }
+}

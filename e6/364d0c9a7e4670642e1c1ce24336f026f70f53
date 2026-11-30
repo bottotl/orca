@@ -1,0 +1,24 @@
+config/scripts/orcad-fs-safe-package.mjs
+  s_efd977ee097d73::t_ba451f94034486 100,105-108,113,123-124
+config/scripts/build-orcad.mjs
+  s_efd977ee097d73::t_ba451f94034486 61-66,114-116,148,151,163,186-193
+  s_efd977ee097d73::t_974c61f86f0a24 149-150
+config/scripts/orcad-fs-safe-package.test.mjs
+  s_efd977ee097d73::t_ba451f94034486 232-248
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e6364d0c9a7e4670642e1c1ce24336f026f70f53",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

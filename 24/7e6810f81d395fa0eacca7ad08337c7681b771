@@ -1,0 +1,33 @@
+src/cli/handlers/from-issue-read.ts
+  s_5cc4f9aee4bf45::t_72654ed582849f 108-122,125,127,134-151,187-192,194,211-223,228-229,233-235,239-240,248-249,254-255,258-265,270-284
+src/shared/from-issue/types.ts
+  s_5cc4f9aee4bf45::t_37b01c87d4316a 20-21
+src/shared/from-issue/work-item.ts
+  s_5cc4f9aee4bf45::t_ba6ff8b7a08104 61-73,199-200,202
+src/cli/handlers/from-issue-read.test.ts
+  s_b90cb50da8a331::t_69ab578f858d4b 1-239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "247e6810f81d395fa0eacca7ad08337c7681b771",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b90cb50da8a331": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cb15-c4b9-7001-8b37-02788b84e4b9",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+src/shared/secure-storage/secure-file.test.ts
+  s_5cc4f9aee4bf45::t_829655d4b2c4f2 1-9,69-93
+src/shared/secure-storage/secure-file.ts
+  s_5cc4f9aee4bf45::t_aab366d6783c45 121,125-136,143-146,165-179,181-184,186
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "20122f0b28fd1251f21897f017f5beb80ae473ad",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+src/renderer/src/components/expert-teams/expert-team-task-launcher.test.ts
+  s_bfee3bf85b8dc4::t_b31286e7b9d4ae 60,122-132
+  s_bfee3bf85b8dc4::t_51a23fa7f19034 142,146
+src/main/runtime/bot-lending-worker-integration.test.ts
+  s_bfee3bf85b8dc4::t_b562a8baab32a1 8
+src/cli/workspaces/role-lending.test.ts
+  s_bfee3bf85b8dc4::t_b562a8baab32a1 14,16-19,201-202,216,242-244
+src/renderer/src/components/expert-teams/expert-team-task-launcher.ts
+  s_bfee3bf85b8dc4::t_e957adb55e6b9f 98-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fe663622b43b568ad0ab8d081168e7dd1393cb87",
+  "prompts": {},
+  "sessions": {
+    "s_bfee3bf85b8dc4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2067e-7d0a-7ef1-aac5-617523a173a8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,153 @@
+src/main/plugins/plugin-marketplace-defaults.ts
+  s_4048263cebef76::t_80e0fa90378678 6,20-22,26-28,51-53,66-68
+  s_4048263cebef76::t_14b87e133f70d7 47
+  s_4048263cebef76::t_cdfe80247ce213 36-46,48-50,54-65,69-73
+  s_4048263cebef76::t_a07634e9f45540 1-5,7-19,23-25,29-35
+src/main/preflight/jd-tool-status.test.ts
+  s_4048263cebef76::t_27d1b01882fa57 3-49
+  s_4048263cebef76::t_a2fd69f5818e67 1-2,50-64
+src/shared/opencli/opencli-install-service.test.ts
+  s_4048263cebef76::t_27d1b01882fa57 99-110
+src/shared/jd-tool-status.ts
+  s_4048263cebef76::t_ef6f356c4b51eb 1-5
+src/shared/feature-wall-setup-steps.ts
+  s_4048263cebef76::t_e6445509b7fd46 61-62
+src/main/ipc/preflight.ts
+  s_4048263cebef76::t_ef6f356c4b51eb 1,21
+src/renderer/src/components/feature-wall/ConnectIntegrationsList.test.tsx
+  s_4048263cebef76::t_e6445509b7fd46 11,124-128,130-133
+  s_4048263cebef76::t_9ceb69da470890 15-17,33-40,123,129
+  s_4048263cebef76::t_1a4f827dd9c24e 134
+src/renderer/src/i18n/locales/en.json
+  s_4048263cebef76::t_e6445509b7fd46 15274,20124-20126,20132
+  s_4048263cebef76::t_fa862b2d333709 20121-20123
+  s_4048263cebef76::t_f048d1bd2deb71 20117-20120
+  s_4048263cebef76::t_9ae9834cebea6f 1395,8772
+  s_4048263cebef76::t_b38d59001cc83e 20127-20131
+src/renderer/src/components/settings/JdOpenCliAdapterCard.tsx
+  s_4048263cebef76::t_fa862b2d333709 1-10,17-27,32-36,42-43,49-52
+  s_4048263cebef76::t_e49540211f9d39 11-16,28-31,37-41,44-48
+src/renderer/src/components/settings/settings-setup-workflow-section-renderers.tsx
+  s_4048263cebef76::t_9ae9834cebea6f 87-90
+src/preload/api/preflight-api.ts
+  s_4048263cebef76::t_ef6f356c4b51eb 1,49
+src/main/plugins/plugin-marketplace-installer.test.ts
+  s_4048263cebef76::t_4f57e233bba7fb 16-17,42-43,103,106,204-209,213-222
+  s_4048263cebef76::t_80e0fa90378678 107-109,210-212
+  s_4048263cebef76::t_dbc01e4f77f32c 223
+src/shared/plugins/plugin-marketplace.ts
+  s_4048263cebef76::t_de3354e7a50685 2,57-68,73
+src/renderer/src/components/settings/JdOpenCliAdapterCard.test.tsx
+  s_4048263cebef76::t_e49540211f9d39 1-24
+src/renderer/src/components/settings/OpenCliAdapterInstall.tsx
+  s_4048263cebef76::t_9ceb69da470890 84-85,89-90,92
+  s_4048263cebef76::t_12c5f00d2dc48d 86-87,140-144
+  s_4048263cebef76::t_fa862b2d333709 12,17-18,22,41-43,70,146
+  s_4048263cebef76::t_6e475005b3f4f2 88
+  s_4048263cebef76::t_e49540211f9d39 49-52,91,93-95
+  s_4048263cebef76::t_c80e971c2a8f16 44-48,53,55-60,64-66
+src/main/startup/main-process-plugins.ts
+  s_4048263cebef76::t_a07634e9f45540 41,46,100,151
+  s_4048263cebef76::t_4f57e233bba7fb 47
+src/renderer/src/components/settings/JdIosCliCard.test.tsx
+  s_4048263cebef76::t_4d573c14e29401 44-61
+  s_4048263cebef76::t_27d1b01882fa57 9-35
+  s_4048263cebef76::t_509edfd0316755 1-8,36-43
+src/renderer/src/components/settings/opencli-plugin-source-status.ts
+  s_4048263cebef76::t_e49540211f9d39 8-12
+  s_4048263cebef76::t_fa862b2d333709 1-7,13-14
+src/shared/opencli/opencli-install-service.ts
+  s_4048263cebef76::t_27d1b01882fa57 1,32-35
+src/main/plugins/plugin-marketplace-service.ts
+  s_4048263cebef76::t_14b87e133f70d7 120
+  s_4048263cebef76::t_cdfe80247ce213 1,59-64
+  s_4048263cebef76::t_411979b42fc6e0 47,58
+  s_4048263cebef76::t_fbe78b092251c9 119,133,189
+src/renderer/src/runtime/runtime-jd-tool-status.ts
+  s_4048263cebef76::t_bf3e216a90b2d1 7-9
+  s_4048263cebef76::t_ef6f356c4b51eb 1-6,10-25
+src/shared/plugins/plugin-install-lockfile.ts
+  s_4048263cebef76::t_de3354e7a50685 3,54-55
+src/renderer/src/components/feature-wall/feature-wall-setup-checklist-localized-copy.ts
+  s_4048263cebef76::t_e6445509b7fd46 65
+src/renderer/src/i18n/locales/zh.json
+  s_4048263cebef76::t_9ae9834cebea6f 1210,8442
+  s_4048263cebef76::t_f048d1bd2deb71 19881-19884
+  s_4048263cebef76::t_e6445509b7fd46 14992,19888-19890,19896
+  s_4048263cebef76::t_fa862b2d333709 19885-19887
+  s_4048263cebef76::t_9f6d0f9c416f73 19891-19895
+src/main/plugins/plugin-git-directory.ts
+  s_4048263cebef76::t_de3354e7a50685 1-5,12-21
+  s_4048263cebef76::t_80e0fa90378678 6-11
+src/renderer/src/components/feature-wall/ConnectIntegrationsList.tsx
+  s_4048263cebef76::t_e6445509b7fd46 2,176
+src/renderer/src/components/settings/SettingsSidebar.test.tsx
+  s_4048263cebef76::t_9ae9834cebea6f 164-192
+src/renderer/src/components/settings/OpenCliAdapterInstall.test.tsx
+  s_4048263cebef76::t_e49540211f9d39 57-106,108-115,117-118
+  s_4048263cebef76::t_b2ce0ae0baf661 107,116
+src/main/preflight/jd-tool-status.ts
+  s_4048263cebef76::t_ef6f356c4b51eb 1-21,25-26,30-46
+  s_4048263cebef76::t_bf3e216a90b2d1 22-24,27-29
+src/renderer/src/components/settings/JdToolInstallGuides.tsx
+  s_4048263cebef76::t_fa862b2d333709 6,38
+  s_4048263cebef76::t_e6445509b7fd46 1,43
+  s_4048263cebef76::t_f048d1bd2deb71 5,44
+src/renderer/src/runtime/runtime-jd-tool-status.test.ts
+  s_4048263cebef76::t_27d1b01882fa57 9-39
+  s_4048263cebef76::t_43822811250d2d 1-8,40-49
+src/renderer/src/components/settings/JdIosWorkbenchExtensionCard.tsx
+  s_4048263cebef76::t_e6445509b7fd46 2-13,19,42-61,84,88-93
+  s_97c523e2502010::t_02960866c003c7 1,14-18,20-41,62-83,85-87
+src/main/plugins/plugin-install.ts
+  s_4048263cebef76::t_de3354e7a50685 2,133,161
+src/renderer/src/components/settings/SettingsSidebar.tsx
+  s_4048263cebef76::t_9ae9834cebea6f 235
+src/renderer/src/hooks/settings-navigation-capability-sections.ts
+  s_4048263cebef76::t_9ae9834cebea6f 192-195
+src/main/plugins/plugin-marketplace-service.test.ts
+  s_4048263cebef76::t_4f57e233bba7fb 9-12,339-390
+src/renderer/src/components/settings/JdIosCliCard.tsx
+  s_4048263cebef76::t_f048d1bd2deb71 1-20,24-74
+  s_4048263cebef76::t_bf3e216a90b2d1 21-23
+src/main/runtime/rpc/methods/preflight.ts
+  s_4048263cebef76::t_ef6f356c4b51eb 1-2,20-25
+src/main/plugins/plugin-git-directory.test.ts
+  s_4048263cebef76::t_4f57e233bba7fb 1-41
+src/preload/api/preflight-bridge.ts
+  s_4048263cebef76::t_ef6f356c4b51eb 1,7-8
+src/main/plugins/plugin-marketplace-installer.ts
+  s_4048263cebef76::t_de3354e7a50685 7,74,127-131
+src/renderer/src/components/settings/JdIosWorkbenchExtensionCard.test.tsx
+  s_97c523e2502010::t_cfd4ff7da46f18 1-80
+src/renderer/src/components/settings/MissionProfilePackageSettings.test.tsx
+  s_4048263cebef76::t_2b7d11d0fbf17e 1-54
+src/renderer/src/components/settings/MissionProfilePackageSettings.tsx
+  s_4048263cebef76::t_9f640f49595ac6 35,52,73,121,155-159
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_4048263cebef76::t_d1a74935d3b7fa 34,1230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c2554195f2cd6c33b178d4a56330d580fe1883db",
+  "prompts": {},
+  "sessions": {
+    "s_4048263cebef76": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13314-0049-7770-88f3-ff1f6fd30d35",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_97c523e2502010": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1330a-f216-7f93-bdb3-6e9b61eb355e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

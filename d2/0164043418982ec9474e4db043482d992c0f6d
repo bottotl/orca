@@ -1,0 +1,27 @@
+src/renderer/src/components/dots/sidebar/dots-workline-placement.ts
+  s_30c7fecbfc7d49::t_fd87fd36300ad7 72-79,82,109,112-114,116,118
+  s_30c7fecbfc7d49::t_4072be2a47cdac 1-71,80-81,83-108,110-111,115,117,119
+src/renderer/src/components/dots/sidebar/DotsWorklineOrganization.tsx
+  s_30c7fecbfc7d49::t_b5b75df19c8fe3 19-25,33,35-42,45,54,56,60-61,63-64,67-78,92-94,113-114,127-152,162,191,205
+src/renderer/src/components/dots/sidebar/dots-workline-placement.test.ts
+  s_30c7fecbfc7d49::t_599a03f1b49da3 1-37
+src/renderer/src/components/dots/sidebar/DotsWorklineOrganization.test.tsx
+  s_30c7fecbfc7d49::t_599a03f1b49da3 15,47,49,56-111
+  s_30c7fecbfc7d49::t_b6cb8fb1b37ba1 112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d20164043418982ec9474e4db043482d992c0f6d",
+  "prompts": {},
+  "sessions": {
+    "s_30c7fecbfc7d49": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20410-2211-7f63-9ac4-5a4619ab14bb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

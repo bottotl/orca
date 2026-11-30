@@ -1,0 +1,23 @@
+src/main/runtime/dots-router-pending-poll-host.ts
+  s_ee04f76e4548e6::t_85690781005263 1,202-206,208
+src/main/runtime/dots-router-issue-maintenance.test.ts
+  s_ee04f76e4548e6::t_7fca1da9997eb3 1-107
+src/main/runtime/dots-router-issue-maintenance.ts
+  s_ee04f76e4548e6::t_e899197829ec11 1-106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "454145f11e255beb42141f1f93753e3960e02716",
+  "prompts": {},
+  "sessions": {
+    "s_ee04f76e4548e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3ba-c7bc-73b0-9e73-014152cc410d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

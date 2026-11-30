@@ -1,0 +1,28 @@
+src/main/dots-memory/memory-database-snapshot.ts
+  h_3e97fd1e211a54 14-16,122-149
+src/main/dots-memory/memory-database-worker-dispatch.ts
+  h_3e97fd1e211a54 13,39-40
+src/main/dots-memory/memory-database-worker-entry.ts
+  h_3e97fd1e211a54 3-4,55
+src/main/dots-memory/memory-forget-index-service.ts
+  h_3e97fd1e211a54 3-6,12,24-36,38,40-50
+src/main/dots-memory/memory-forget-index.test.ts
+  h_3e97fd1e211a54 2,4-9,46,49,59-60,62,92,109,147-170
+src/main/dots-memory/memory-state-worker-entry.ts
+  h_3e97fd1e211a54 48
+src/main/dots-memory/memory-state-worker-protocol.ts
+  h_3e97fd1e211a54 19-30,32-35
+src/main/dots-memory/memory-state-worker.ts
+  h_3e97fd1e211a54 101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c55d4d94f8faec375fdd831e1f92cce7108f59b5",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

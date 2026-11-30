@@ -1,0 +1,21 @@
+src/shared/multica/orcad-multica-daemon-credential.ts
+  s_e2b656f233f511::t_706b4fae811b03 59-61,66-68,71-72
+  s_e2b656f233f511::t_827e2ac12168c2 69-70
+  s_e2b656f233f511::t_7e228fad9cb170 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cbdc0c0b7ea6a4929a44e338f711265d5fb222ba",
+  "prompts": {},
+  "sessions": {
+    "s_e2b656f233f511": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "37229ed1-411d-4467-97fc-8d9ff33a94e3",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

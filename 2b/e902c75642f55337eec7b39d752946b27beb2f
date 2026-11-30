@@ -1,0 +1,32 @@
+src/cli/runtime/serve-supervised-service.test.ts
+  h_851b282587dcc2 8-9,11-18
+src/main/providers/local-pty/local-pty-shell-ready-wrapper-generation.test.ts
+  h_851b282587dcc2 21
+src/main/runtime/orchestration/mailbox/structured-pointer/structured-mailbox-pointer-delivery.test.ts
+  h_851b282587dcc2 32
+src/main/runtime/rpc/methods/orchestration/runs/tasks-dispatch.test.ts
+  h_851b282587dcc2 10-11
+src/main/runtime/rpc/server/runtime-rpc-relay-pairing.test.ts
+  h_851b282587dcc2 12
+src/renderer/src/components/editor/save/queue/editor-save-disk-precondition.races.test.ts
+  h_851b282587dcc2 18-19
+src/renderer/src/components/editor/save/queue/editor-save-queue-closed-view.test.ts
+  h_851b282587dcc2 15-16
+src/renderer/src/components/plugins/list/plugin-list-entries.test.ts
+  h_851b282587dcc2 9-10
+src/renderer/src/components/skills/SkillInstallDialog.test.tsx
+  h_851b282587dcc2 10,104-145
+src/renderer/src/components/task-page/jira/use-task-page-jira-project-scope.test.tsx
+  h_851b282587dcc2 9,58-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2be902c75642f55337eec7b39d752946b27beb2f",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

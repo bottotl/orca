@@ -1,0 +1,22 @@
+src/renderer/src/components/dots/DesktopIndependentDots.tsx
+  h_3e97fd1e211a54 2-5,77-83,101-115
+src/renderer/src/web/CloudWorkbench.tsx
+  h_3e97fd1e211a54 4,22-23,25,50-52,168-177,183,198,282
+src/renderer/src/web/CloudWorkbenchDotsPanel.tsx
+  h_3e97fd1e211a54 1-72
+src/renderer/src/web/cloud-workbench-route.test.ts
+  h_3e97fd1e211a54 3,92-102
+src/renderer/src/web/cloud-workbench-route.ts
+  h_3e97fd1e211a54 5,20-23,25-30,42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b2811a03a9d41fec7e4a2568e2f814f8f8b3807f",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

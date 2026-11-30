@@ -1,0 +1,19 @@
+src/main/dots-memory/openclaw/UPSTREAM.json
+  s_bc7ce21b83a41b::t_fecae37ecfa516 384-385,731-732,738-739,843-844,850-851,892-893,899-900,906-907,1101-1102,1336-1337,1811-1812
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fda51fdfa30b691f3f4e89dad5c4e02bee05ad39",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

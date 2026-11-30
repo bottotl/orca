@@ -1,0 +1,212 @@
+src/shared/keybindings/definitions-core-4.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 92-99,156-164
+src/shared/workspace-cards/workspace-card-facts.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 98
+src/renderer/src/store/testing/app-store-test-fixture.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 57,123
+src/renderer/src/components/tab-bar/tab-bar-surface.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 38,49-55,289-293
+src/renderer/src/store/slices/agent-status/agent-status-batch.test.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 8,10,55-57,131-133,235,292
+src/renderer/src/lib/workspace-session-unified-tabs.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 90
+src/renderer/src/store/repos/repo-state.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 57,70-71,270
+src/renderer/src/components/status-bar/provider-segment-monthly-window.test.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 54
+src/renderer/src/store/repos/repo-update.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 187,191-196
+src/renderer/src/components/new-workspace/use-isolated-workspace-composer.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 289
+src/renderer/src/components/tab-group/TabGroupPanel.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 1,77,313-319,321-327,397-402
+src/renderer/src/components/workspace-cleanup/query/workspace-cleanup-facet.test.fixture.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 40-42
+src/renderer/src/web/preload-api/web-runtime-api.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 14-15
+src/renderer/src/lib/agent-session/launch/structured-agent-session-launch.test.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 21
+config/tsconfig.tc.web.json
+  s_ca86c4e1a4e85d::t_7ad9762b494929 16
+src/renderer/src/components/terminal-pane/context-menu/use-terminal-pane-context-menu.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 138
+src/renderer/src/components/worktree-jump/rows/worktree-jump-palette-entry.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 20,164-166
+  s_ca86c4e1a4e85d::t_3ec37e842ac76b 167-168
+src/renderer/src/components/NewWorkspaceComposerModal.retention.test.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 199-200
+src/renderer/src/store/slices/agent-status/agent-status-manual-sleep-capture.test.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 60-61
+src/renderer/src/components/sidebar/worktree-list/listing/lineage-row-projection.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 86
+src/shared/persisted-ui-state-types.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 207-208
+src/renderer/src/store/slices/worktrees/worktree-slice-contract.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 183-184
+src/renderer/src/components/tab-bar/TabBar.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 14,19-25,130
+src/renderer/src/components/settings/page/settings-setup-workflow-section-renderers.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 106-107
+src/renderer/src/store/repos/recipe-vm-project-removal.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 12-15,18-19,31-44,47
+src/renderer/src/components/sidebar/workspace-card/activity/worktree-agent-freshness-selector.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 10
+src/renderer/src/hooks/composer-state/composer-target-store.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 159-160
+src/renderer/src/components/workspace-cleanup/candidate-list/workspace-cleanup-candidate-labels.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 83-84
+src/renderer/src/components/new-workspace/source-search/smart-workspace-empty-hint.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 38-39
+src/renderer/src/store/slices/worktrees/teardown/worktrees-always-force-delete.test.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 10,58,83,115,147
+src/renderer/src/components/workspace-cleanup/query/workspace-cleanup-candidate-state.test-fixture.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 56-58
+src/renderer/src/lib/workspace-session-editor-drafts.test.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 25
+src/renderer/src/components/terminal-pane/pty-connection/reattach/pty-connection-cold-restore-agent-resume.spec.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 6,95-96,98-110,112-113,209-210,212-223,296,366,431,509,609
+src/renderer/src/components/worktree-jump/selection/use-worktree-jump-palette-selection-actions.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 13,118,260-262,268
+src/shared/workspace-layout/old-client/old-client-session-tabs-projection.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 164-165
+src/renderer/src/components/settings/page/settings-remote-security-section-renderers.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 99
+src/renderer/src/components/status-bar/workspace-storage/decisions/workspace-space-decision-details.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 181
+src/renderer/src/components/plugins/catalog/PluginCatalogHighlights.fixture.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 77,84,91,98,105,112,119,126,133,140,185,192,196
+src/renderer/src/components/settings/repository/hooks/RepositoryHooksYamlStatus.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 6-9,144,150,167-170
+src/renderer/src/store/slices/tabs/pinned-tab-close-confirm.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 8-9
+src/renderer/src/components/tab-bar/tab-bar-props.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 38-39
+src/renderer/src/components/agent-workspace-trust/agent-workspace-trust-decision-copy.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 5-20
+src/renderer/src/store/slices/workspace-attention/workspace-attention-slice.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 22,83,125-137
+src/renderer/src/components/plugins/list/plugin-listed-at.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 5
+src/renderer/src/store/github/cache/cache-model.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 44
+src/renderer/src/lib/pane-manager/pane-terminal-output-scheduler-throughput.bench.test.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 113,115-116
+src/renderer/src/store/repos/project-removal-host-twin-state.test.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 18,620-623
+config/tsconfig.web.json
+  s_ca86c4e1a4e85d::t_7ad9762b494929 5
+src/renderer/src/store/slices/agent-status/agent-status-nested-resume.spec.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 36-39,42
+src/renderer/src/components/sidebar/worktree-list/controls/sidebar-host-options.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 13-17,53-54,96-97,140-141,242-243,247
+src/renderer/src/components/terminal-pane/errors/TerminalErrorToast.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 36-37
+src/renderer/src/store/slices/agent-status/agent-status-row-order-origin.test.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 133-137
+src/shared/native-chat/native-chat-notice.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 18,28-36,47,49,76-78,111,114,116
+src/renderer/src/store/slices/ui/ui-slice-trust-actions.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 170-178
+src/renderer/src/store/slices/ui/ui-slice-hydration-actions.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 271
+src/renderer/src/components/workspace-cleanup/candidate-list/workspace-cleanup-candidate-row.fixture.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 74-76
+src/shared/keybindings/types.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 102,125
+src/renderer/src/components/status-bar/accounts/use-codex-switcher-controller.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 52,67-72,187
+src/renderer/src/store/slices/tabs/closing/pinned-tab-close-guard.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 35-36,40,54
+src/renderer/src/components/terminal-pane/pty-connection/reattach/pty-connection-agent-session-resume.spec.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 20,109,251-252,254-265,344-345,347-358,441-442,444-455,570
+src/renderer/src/store/slices/agent-status/agent-status.test.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 77-79,88
+src/renderer/src/components/native-chat/NativeChatMessageList.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 81,353
+src/renderer/src/components/sidebar/workspace-card/activity/group-chat-session-filter.test.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 2,40,46,60
+src/renderer/src/components/sidebar/worktree-list/rows/virtual-row-dispatch.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 271-272,278-279
+src/renderer/src/web/preload-api/web-repositories-api.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 5,78
+src/renderer/src/components/new-workspace/source-search/smart-workspace-source-row-content.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 157
+src/shared/skills/sharing/skill-sharing-contract.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 10,148
+src/renderer/src/lib/agent-session/launch/structured-agent-session-launch-different-request.test.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 85,102
+src/renderer/src/store/slices/ui/ui-slice-contract-contextual.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 140-141
+src/renderer/src/components/terminal-pane/pty-connection/spawn/pty-connection-sleeping-resume-banner.spec.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 5,98,232,340,423
+src/renderer/src/web/preload-api/web-worktrees-api.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 55-56
+src/renderer/src/components/terminal-pane/pty-transport/ipc/pty-transport-connect-spawn.test.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 397,586
+src/renderer/src/store/slices/agent-status/agent-status-tool-assistant-fields.spec.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 46-48,91-95,100
+src/renderer/src/store/slices/agent-status/hook-session-binding-renderer.test-fixture.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 31-34,36,52-54
+src/shared/native-chat/native-chat-types.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 60-66,253-254
+src/renderer/src/store/slices/workspace-attention/workspace-attention-contract.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 32-33
+src/renderer/src/lib/workspace/search/worktrees/worktree-palette-document.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 115
+src/renderer/src/store/github/issues/github-linked-issue-repository.test.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 27,31,64,72,74-77,79-80,83,87,99
+src/shared/wsl-move/wsl-move-ui-dispositions.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 151
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 294
+src/renderer/src/components/worktree-jump/use-worktree-jump-palette-controller.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 11,75-80,86,117
+src/renderer/src/components/settings/page/settings-page-renderer.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 101
+src/renderer/src/components/terminal-pane/controller/TerminalPaneSurface.tsx
+  s_ca86c4e1a4e85d::t_7ad9762b494929 82,226,278
+src/shared/native-chat/native-chat-agent-profiles.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 25-26,59-60
+src/renderer/src/components/native-chat/native-chat-message-list-props.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 12,37-38
+src/renderer/src/components/right-sidebar/source-control/panel/source-control-dropdown-items.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 113
+src/renderer/src/components/right-sidebar/source-control/panel/source-control-dropdown-remote-localized-copy.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 206
+src/shared/agent-session/agent-message-presentation.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 14-15,43,47-49
+src/renderer/src/components/sidebar/workspace-actions/context-menu/worktree-context-menu-policy.ts
+  s_ca86c4e1a4e85d::t_7ad9762b494929 3,47
+src/renderer/src/components/automations/automations-page-store-test-fixture.ts
+  s_ca86c4e1a4e85d::t_1cc14cd0b11ab3 1-139
+src/renderer/src/components/automations/automations-page-test-harness.tsx
+  s_ca86c4e1a4e85d::t_775bf811bf2e47 1-348
+src/renderer/src/components/dashboard-popout/dashboard-preview-dom-test-fixture.ts
+  s_ca86c4e1a4e85d::t_a11f95e661c49a 1-203
+src/renderer/src/components/dashboard-popout/dashboard-preview-link-population-test-fixture.ts
+  s_ca86c4e1a4e85d::t_1fc89c012e7ddc 1-10,12-76,79-93,95-131,133-140,142-254,256-262,264-265
+src/renderer/src/components/native-chat/viewport/virtualization/native-chat-message-list-test-viewport.ts
+  s_ca86c4e1a4e85d::t_87961c2b87dc19 1-26
+src/renderer/src/components/worktree-jump/selection/use-simulator-palette-selection.ts
+  s_ca86c4e1a4e85d::t_6181e309078a2b 1-33
+src/renderer/src/lib/open-agent-message-sender.test.ts
+  s_ca86c4e1a4e85d::t_3e567c2fb716cc 56,85
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-bindings.ts
+  s_ca86c4e1a4e85d::t_f082dcee005ff1 27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9bb493765a3fc78d46359edc632a5cbbfd9b2de8",
+  "prompts": {},
+  "sessions": {
+    "s_ca86c4e1a4e85d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6da63aaf-eaa5-40cd-9754-55cdb35a8a91",
+        "model": "opendesign/deepseek-v4.1-flash"
+      },
+      "human_author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

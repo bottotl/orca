@@ -1,0 +1,21 @@
+resources/skills/released-digests.json
+  s_2a03141bc849a7::t_fa3d083ca26389 49
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_2a03141bc849a7::t_1c7d2477114b44 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2d4b9517dbeb313a657bf35de2dc76f59bf28d36",
+  "prompts": {},
+  "sessions": {
+    "s_2a03141bc849a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d3b1-1eb5-7731-8f23-8fe9eb1ff448",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

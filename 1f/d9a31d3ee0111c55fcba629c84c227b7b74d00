@@ -1,0 +1,19 @@
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_6dc5f6b9dd3f55::t_4bbc11978e9efb 28808
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1fd9a31d3ee0111c55fcba629c84c227b7b74d00",
+  "prompts": {},
+  "sessions": {
+    "s_6dc5f6b9dd3f55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a230ef-890b-7363-8e8b-af2316718447",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/main/automations/observation/self-sent-run-restart-recovery.test.ts
+  s_dbe0d2645f43c4::t_3c568df9634258 90-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f9aa1ba887c5469b8eaf089e25e6a56ca7549ac8",
+  "prompts": {},
+  "sessions": {
+    "s_dbe0d2645f43c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305f-d547-7263-94f8-883d8f5f93e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

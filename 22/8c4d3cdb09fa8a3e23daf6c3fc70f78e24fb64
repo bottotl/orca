@@ -1,0 +1,21 @@
+src/main/bots/apm/bot-apm-events.test.ts
+  s_dbe0d2645f43c4::t_9167feb4ee56e8 36,75-76,81,95-101
+src/main/bots/xingyun/bot-xingyun-events.test.ts
+  s_dbe0d2645f43c4::t_0f36b0d373a54e 25-26,50,55,93-98,116-117,119-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "228c4d3cdb09fa8a3e23daf6c3fc70f78e24fb64",
+  "prompts": {},
+  "sessions": {
+    "s_dbe0d2645f43c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305f-d547-7263-94f8-883d8f5f93e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

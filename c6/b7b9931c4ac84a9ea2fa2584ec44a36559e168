@@ -1,0 +1,22 @@
+baymax-release/AGENTS.md
+  h_851b282587dcc2 29
+baymax-release/README.md
+  h_851b282587dcc2 14,18
+baymax-release/jenkins/host-config.example.json
+  h_851b282587dcc2 2-3,5-6
+baymax-release/jenkins/package-baymax-linux.sh
+  h_851b282587dcc2 14-16,47
+baymax-release/jenkins/qualify-baymax-linux.sh
+  h_851b282587dcc2 33-35,54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c6b7b9931c4ac84a9ea2fa2584ec44a36559e168",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

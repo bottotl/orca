@@ -1,0 +1,106 @@
+resources/licenses/multica/mobile-comment-remote-start-source-manifest.json
+  s_5237c2d22a8468::t_89d2d288f421d3 19
+tests/e2e/issue-attribution-recovery.spec.ts
+  s_5237c2d22a8468::t_f9f9c191825245 176-178,180-181
+src/main/magpie/managed-routing-presets.ts
+  s_5237c2d22a8468::t_b97c6a2ff42ce8 20-21,36,39,41,44,79
+src/main/magpie/gateway-service.ts
+  s_5237c2d22a8468::t_367776c6603b6a 286,293
+  s_5237c2d22a8468::t_b97c6a2ff42ce8 235-238,248,255,283
+resources/licenses/multica/mobile-role-management-source-manifest.json
+  s_5237c2d22a8468::t_c58e22d993364a 74
+resources/licenses/multica/my-issues-ui-source-manifest.json
+  s_5237c2d22a8468::t_5479c701834147 321
+tests/e2e/issue-real-attribution.spec.ts
+  s_5237c2d22a8468::t_f9f9c191825245 151-153,156-157
+src/shared/magpie-routing-config.ts
+  s_5237c2d22a8468::t_b32bc50184ed8c 7-20,25-33,37-55
+  s_5237c2d22a8468::t_367776c6603b6a 1-6,21-24,34-36,56
+src/main/magpie/routing-config.ts
+  s_5237c2d22a8468::t_367776c6603b6a 1-69
+src/cli/specs/account.test.ts
+  s_5237c2d22a8468::t_c794b4548059b8 4
+src/main/magpie/magpie-setup.ts
+  s_5237c2d22a8468::t_367776c6603b6a 145
+src/main/ipc/worktrees/paths/worktree-logic.test.ts
+  s_5237c2d22a8468::t_b97c6a2ff42ce8 7
+src/main/magpie/routing-presets.ts
+  s_5237c2d22a8468::t_b97c6a2ff42ce8 25-26,63-65,80
+chrome-extension/onex-task-import/options.html
+  s_5237c2d22a8468::t_b97c6a2ff42ce8 80,94
+config/tsconfig.cli.json
+  s_5237c2d22a8468::t_89d2d288f421d3 29
+src/main/runtime/multica/issue-cloud-request.test.ts
+  s_5237c2d22a8468::t_d253a1eacc95bd 1-32
+src/main/bots/bot-controller-avatar-revision.test.ts
+  s_5237c2d22a8468::t_b97c6a2ff42ce8 7
+src/renderer/src/components/magpie/MagpieRoutingEditor.tsx
+  s_5237c2d22a8468::t_367776c6603b6a 1-393
+src/main/magpie/gateway-state.ts
+  s_5237c2d22a8468::t_b97c6a2ff42ce8 25
+  s_5237c2d22a8468::t_367776c6603b6a 6,42-46,55
+config/main-blocking-helper-baseline.txt
+  s_5237c2d22a8468::t_20776a2420057c 825,827
+src/main/runtime/rpc/methods/magpie-gateways.ts
+  s_5237c2d22a8468::t_575c4d89444e25 10-11,65-77
+src/renderer/src/components/magpie/MagpieRoutingField.tsx
+  s_f4619f102fe34d::t_331e35412484eb 1-8,10-39,41-65
+src/renderer/src/components/multica/roles/role-nav.test.tsx
+  s_5237c2d22a8468::t_27dc251abc3888 23-41,43-50
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.test.tsx
+  s_5237c2d22a8468::t_233abb2cf0c11c 34-36,356,358-366,370-371,376,379-386,390-395,401-404,407-412,414-420
+src/renderer/src/components/native-chat/magpie-model-presentation.ts
+  s_5237c2d22a8468::t_6da6e36f053222 1-4,27-33
+src/renderer/src/components/settings/MagpieSettings.tsx
+  s_5237c2d22a8468::t_c3f8d4ff88c9c2 7,21,37-38,50,72-74,77-83,94-98,121-122,129,131
+src/renderer/src/components/settings/MagpieWebButton.test.tsx
+  s_5237c2d22a8468::t_063696db224741 28,30
+src/renderer/src/components/settings/MagpieWebButton.tsx
+  s_5237c2d22a8468::t_6b3cfdfcfac3fc 24
+src/renderer/src/components/status-bar/MagpieSetupSegment.tsx
+  s_5237c2d22a8468::t_36d08e21fd0f0d 19,28,30-35
+src/renderer/src/i18n/locales/en.json
+  s_5237c2d22a8468::t_fdbe1f0466fc84 36924-36961
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_5237c2d22a8468::t_1bf1fbdb63483c 28693-28730
+src/renderer/src/i18n/locales/zh.json
+  s_5237c2d22a8468::t_d2474255596f75 31663-31700
+src/renderer/src/runtime/multica-issue-client.test.ts
+  s_5237c2d22a8468::t_2d7d128b3a4f3f 1
+src/shared/agent-launch/startup/startup-line-prompt-carry.ts
+  s_5237c2d22a8468::t_93f4facd20f260 3-4
+src/shared/baymax-runtime-capabilities.ts
+  s_5237c2d22a8468::t_af1bcd5f368a9c 25,38
+src/shared/file-write/file-write-disk-precondition.test.ts
+  s_5237c2d22a8468::t_6472d0f076158b 5
+src/shared/magpie-gateway.ts
+  s_5237c2d22a8468::t_d2398dcd3a1077 14,16-20
+src/shared/ripgrep/ripgrep-filename-decoder.test.ts
+  s_5237c2d22a8468::t_4b663a41dd7657 2
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_5237c2d22a8468::t_33a5651fd37509 121,2461-2462
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3f445a89fc1c265659bf2c877424f8fd8599bccb",
+  "prompts": {},
+  "sessions": {
+    "s_5237c2d22a8468": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231fa-ff86-73a1-9b69-936bc262e136",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_f4619f102fe34d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2319c-54d2-73b3-9594-757af50a4c9f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

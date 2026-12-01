@@ -1,0 +1,48 @@
+config/scripts/mac-shared-node/baymax-shared-node-launchd.sh
+  h_851b282587dcc2 1-59
+config/scripts/mac-shared-node/install-system-launchd-helper.sh
+  h_851b282587dcc2 1-33
+docs/mac-shared-nodes.md
+  h_851b282587dcc2 1-47
+src/main/mac-shared-node/mac-member-auth-onboarding.ts
+  h_851b282587dcc2 1-51
+src/main/mac-shared-node/mac-member-codex-onboarding.ts
+  h_851b282587dcc2 1-194
+src/main/mac-shared-node/mac-member-instance-layout.ts
+  h_851b282587dcc2 1-203
+src/main/mac-shared-node/mac-member-launchd.ts
+  h_851b282587dcc2 1-191
+src/main/mac-shared-node/mac-member-o2-onboarding.ts
+  h_851b282587dcc2 1-224
+src/main/mac-shared-node/mac-shared-node-agent.ts
+  h_851b282587dcc2 1-323
+src/main/mac-shared-node/mac-shared-node.test.ts
+  h_851b282587dcc2 1-316
+src/main/orcad/orcad-managed-account.test.ts
+  h_851b282587dcc2 1,117-131
+src/main/orcad/orcad-managed-account.ts
+  h_851b282587dcc2 1,26-33,49-55
+src/main/runtime/mobile-cloud-relay/account-relay-peers.ts
+  h_851b282587dcc2 105,110
+src/main/runtime/rpc/methods/mac-shared-node.ts
+  h_851b282587dcc2 1-80
+src/main/runtime/rpc/methods/registered-rpc-method.ts
+  h_851b282587dcc2 52,179
+src/main/runtime/rpc/methods/rpc-method-registry-dots-spreads.ts
+  h_851b282587dcc2 60,86
+src/shared/mac-shared-node/mac-shared-node-contract.ts
+  h_851b282587dcc2 1-90
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  h_851b282587dcc2 111-115,2410-2414
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "87230ffc71b579f378a8b5c989752f0975514b9e",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

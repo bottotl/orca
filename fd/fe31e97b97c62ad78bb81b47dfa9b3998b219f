@@ -1,0 +1,19 @@
+config/jenkins/baymax/run_full_release.py
+  s_581f98e18d7b57::t_29ce10a80ad2fb 11,61,65-82,86-88,259,363,378-379,389-391,488
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fdfe31e97b97c62ad78bb81b47dfa9b3998b219f",
+  "prompts": {},
+  "sessions": {
+    "s_581f98e18d7b57": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22fa7-2ac9-71b2-a039-7fa04c53315b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

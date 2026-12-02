@@ -1,0 +1,23 @@
+src/main/bmkb-bridge/bmkb-bridge-inject.test.ts
+  s_a70dc31f551c70::t_e82654fd5b471b 1-211
+docs-notes/BMKB-QUICKREF-OVERWRITE-REPORT.md
+  s_a70dc31f551c70::t_e82654fd5b471b 1-102
+src/main/bmkb-bridge/bmkb-bridge-inject.ts
+  s_a70dc31f551c70::t_e82654fd5b471b 60-73,82,105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "557fe0eccfba711919d341c55a6280fb3725b420",
+  "prompts": {},
+  "sessions": {
+    "s_a70dc31f551c70": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e8f1f442-c6ad-4e0f-8c3a-c227f156919c",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

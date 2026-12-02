@@ -1,0 +1,25 @@
+docs-notes/BATCH-STUCK-MECHANISM-DESIGN.md
+  h_584706edc6ca75 1-21,23-195,202-420
+  s_8c53dbcb42c89f::t_9d49739289a003 22,196-201
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1975829489f7033167ba2fa8d8a2fa6b215d6b90",
+  "prompts": {},
+  "humans": {
+    "h_584706edc6ca75": {
+      "author": "chenji36 <chenji36@jd.com>"
+    }
+  },
+  "sessions": {
+    "s_8c53dbcb42c89f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "40daabac-ca43-4bb5-a038-400c06decb43",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

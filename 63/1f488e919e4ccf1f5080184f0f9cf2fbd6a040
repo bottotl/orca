@@ -1,0 +1,35 @@
+src/cli/runtime/commands/cli-lifecycle-handlers.ts
+  s_b27b24de5e84dc::t_0d6d477a137a7e 19,116-125
+src/cli/specs/core.ts
+  s_b27b24de5e84dc::t_b5451a632e02e3 58
+src/shared/xingyun/joytest-link-card.test.ts
+  s_b27b24de5e84dc::t_c12148c9e71b4a 1-43
+src/shared/xingyun/joytest-link-card.ts
+  s_b27b24de5e84dc::t_376c629e42c90d 1-90
+vendor/jft0m-plugin-jd
+  s_c3afbf79ec8267::t_4eaac405d25e97 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "631f488e919e4ccf1f5080184f0f9cf2fbd6a040",
+  "prompts": {},
+  "sessions": {
+    "s_b27b24de5e84dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234ec-57d4-76b3-98b4-511f320e6b0e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_c3afbf79ec8267": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23579-5b8f-78f0-a93e-04dc142cbd14",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

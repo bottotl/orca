@@ -1,0 +1,33 @@
+docs-notes/BMKB-BRIDGE-TAKEOVER-REPORT.md
+  s_a2c60aaf2a665a::t_5a0c6ee4834e71 195-206
+src/main/bmkb-bridge/bmkb-bridge-provision.test.ts
+  s_a2c60aaf2a665a::t_d35de84abd3386 1-59
+src/main/bmkb-bridge/bmkb-version-resolver.test.ts
+  s_a2c60aaf2a665a::t_5a0c6ee4834e71 83-97
+src/main/bmkb-bridge/bmkb-version-resolver.ts
+  s_a2c60aaf2a665a::t_5a0c6ee4834e71 12-16,76-79,90-94
+src/shared/bmkb-bridge-summary.test.ts
+  s_a2c60aaf2a665a::t_5a0c6ee4834e71 66-69
+src/shared/bmkb-bridge-summary.ts
+  s_a2c60aaf2a665a::t_5a0c6ee4834e71 57-72,97
+src/shared/jd-npm-packages.ts
+  s_a2c60aaf2a665a::t_5a0c6ee4834e71 53-62,66-69,86-90
+src/main/bmkb-bridge/bmkb-bridge-provision.ts
+  s_a2c60aaf2a665a::t_5a0c6ee4834e71 159-160,170-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f422e82ab35ab92cde54d11581cb1d32fce01b2c",
+  "prompts": {},
+  "sessions": {
+    "s_a2c60aaf2a665a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "df18e011-3bda-495e-8613-35d5729e97a0",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

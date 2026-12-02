@@ -1,0 +1,19 @@
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-usage-limit-continue-cancel-race.test.ts
+  s_8bf1c3ddf1fe2b::t_d2d2451dfd4e0d 27,122-124,128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5324b4a277eaf17f7ed9638a63e0b2fddcd5f6bc",
+  "prompts": {},
+  "sessions": {
+    "s_8bf1c3ddf1fe2b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2353f-3cef-7281-ad57-eb7f374b1ce0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

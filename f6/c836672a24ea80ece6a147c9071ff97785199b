@@ -1,0 +1,42 @@
+src/main/node-runtime/shared-toolchain-entry.test.ts
+  s_647ed5f0e164fc::t_342f7f862cd8f3 1-106
+src/main/node-runtime/managed-tool-resolution.ts
+  s_647ed5f0e164fc::t_6a3491bce8d16c 43-44
+  s_647ed5f0e164fc::t_3ea977cfd16e6e 75-76
+src/main/node-runtime/shared-toolchain-entry.ts
+  s_647ed5f0e164fc::t_4f6d2ec4b160bd 81-90
+  s_647ed5f0e164fc::t_e72b012443620d 109-110,113
+  s_647ed5f0e164fc::t_48f7bbb47a4d71 4,9-10
+  s_647ed5f0e164fc::t_17ab1fea81e381 29-33
+  s_647ed5f0e164fc::t_e32a0eaa2fcc13 11
+src/shared/jd-npm-packages.ts
+  s_647ed5f0e164fc::t_7d5b6226ec40f4 88-91
+  s_647ed5f0e164fc::t_b330c995e0a9a8 53,55-63,68-69
+src/main/node-runtime/jdme-image-tool.ts
+  s_647ed5f0e164fc::t_deea3ff9788772 52-59
+  s_647ed5f0e164fc::t_0f10cc7fdfdd9f 33-37
+  s_647ed5f0e164fc::t_9ea52b48f2eddf 3,8-9
+  s_647ed5f0e164fc::t_6570fc212de421 10
+src/main/node-runtime/jdme-image-tool.test.ts
+  s_647ed5f0e164fc::t_5fa177ac17f5e8 1-57
+src/main/node-runtime/managed-tool-install.ts
+  s_647ed5f0e164fc::t_cee4eb1d7f30db 179-180
+src/main/node-runtime/managed-tool-resolution.test.ts
+  s_647ed5f0e164fc::t_4ec2ec9a9cdd7c 1-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f6c836672a24ea80ece6a147c9071ff97785199b",
+  "prompts": {},
+  "sessions": {
+    "s_647ed5f0e164fc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a9ece769-c9e8-4ece-b12b-3206f7eb46e3",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

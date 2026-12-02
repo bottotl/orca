@@ -1,0 +1,132 @@
+src/main/bmkb-bridge/bmkb-bridge-enroll.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 10,41-42,58-63,128,181,202-206,263-264,267-271,295
+src/preload/api/bmkb-bridge.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-27
+src/main/node-runtime/managed-tool-install.test.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-81
+src/main/bmkb-bridge/bmkb-bridge-inject.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 60-73,82,105
+src/main/bmkb-bridge/bmkb-bridge-runtime.test.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-114
+src/main/bmkb-bridge/bmkb-bridge-provision.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1,12-38,45-49,59-64,138,146-175,191-193,197
+src/renderer/src/components/bmkb-bridge/bmkb-bridge-prompt.test.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-54
+src/shared/jd-npm-packages.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 37-39,48-70,75-77,84-90,92-95,100-103
+src/main/bmkb-bridge/bmkb-grant-probe.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 23-30
+src/main/bmkb-bridge/bmkb-bridge-failure.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-28
+src/main/bmkb-bridge/bmkb-version-resolver.live.test.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-31
+src/renderer/src/components/sidebar/BmkbBridgeSidebarCard.tsx
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-217
+docs-notes/BATCH-STUCK-MECHANISM-DESIGN.md
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-420
+src/main/bmkb-bridge/bmkb-version-resolver.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-159
+src/renderer/src/store/slices/ui/ui-slice-trust-actions.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 40-49
+src/shared/bmkb-bridge-summary.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-99
+src/renderer/src/components/bmkb-bridge/bmkb-bridge-prompt.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-27
+src/renderer/src/store/slices/ui/ui-slice-hydration-sanitizers.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 200-204
+src/shared/orca-profiles/constants.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 203
+src/main/bmkb-bridge/bmkb-version-resolver.test.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-153
+src/shared/wsl-move/wsl-move-ui-dispositions.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 163-164
+src/renderer/src/i18n/locales/en.json
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 9253-9272,15737-15762
+docs-notes/BMKB-BRIDGE-TAKEOVER-REPORT.md
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-206
+src/main/bmkb-bridge/bmkb-bridge-runtime.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 2,4-9,21-54,56,59,61,69-70,76-78
+src/renderer/src/i18n/locales/zh.json
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 7962-7981,14231-14256
+src/renderer/src/store/slices/ui/ui-slice-contract-contextual.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 121-122
+src/main/ipc/jd-sso-handlers.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 13-15,94-97,222-237
+src/renderer/src/components/settings/KnowledgeBridgeBanner.tsx
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-208
+src/renderer/src/store/slices/ui/ui-slice-hydration-actions.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 44,206
+src/preload/index.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 91,211
+src/main/bmkb-bridge/bmkb-host-preparation.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 50-53
+src/shared/rpc-contract/client-ui/client-ui-params.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 237
+src/main/bmkb-bridge/bmkb-bridge-summary-map.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-123
+src/renderer/src/components/sidebar/index.tsx
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 22,342
+src/renderer/src/components/settings/KnowledgeBridgeBanner.test.tsx
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-141
+src/shared/bmkb-bridge-summary.test.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-70
+src/main/node-runtime/managed-tool-install.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 103,106-107,117,145-154,160-162,165-172,179,181,191-192,207-208,217,230-231,253,257,268
+src/shared/bmkb-bridge-config.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 218-234,238,240-255,259
+src/shared/orca-profiles/persisted-ui-state-types.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 284-285
+src/main/bmkb-bridge/bmkb-bridge-provision.test.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-59
+src/main/bmkb-bridge/bmkb-bridge-summary-map.test.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-270
+src/renderer/src/hooks/useBmkbBridgeSummary.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-119
+src/main/bmkb-bridge/bmkb-bridge-config.test.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 4,6-7,29-75
+  s_8bf1c3ddf1fe2b::t_bd3610dce0368a 76
+src/preload/api-types.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 66,191
+src/main/ipc/jd-sso-handlers.test.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 127-137
+src/renderer/src/store/slices/ui/ui-slice-bmkb-bridge-dismissal.test.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-51
+src/shared/jd-npm-packages.test.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-28
+src/renderer/src/components/sidebar/BmkbBridgeSidebarCard.test.tsx
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-221
+src/main/bmkb-bridge/bmkb-bridge-status.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 9-12,86-91,119-120,124-127
+src/main/bmkb-bridge/bmkb-bridge-home-inspection.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-240
+docs-notes/BMKB-TAKEOVER-REVIEW.md
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-52
+docs-notes/BMKB-REVOKE-REPORT.md
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-124
+src/renderer/src/components/settings/integrations/IntegrationsPane.tsx
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 8,26
+docs-notes/BMKB-QUICKREF-OVERWRITE-REPORT.md
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-102
+src/main/bmkb-bridge/bmkb-bridge-inject.test.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 1-211
+src/main/bmkb-bridge/bmkb-bridge.ts
+  s_8bf1c3ddf1fe2b::t_42792645594c8c 32-33,64,67,84,95,99-111,271,284-285
+src/renderer/src/i18n/en-runtime-required.json
+  s_8bf1c3ddf1fe2b::t_934268f2be05fc 1065-1090,1499-1518
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "58fb7474d8d6fc2d24359885ceb6fccc4dfa52da",
+  "prompts": {},
+  "sessions": {
+    "s_8bf1c3ddf1fe2b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2353f-3cef-7281-ad57-eb7f374b1ce0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+src/renderer/src/components/multica/issue-detail-contract.ts
+  s_786def7d0aa63d::t_5ffaab6e121cf2 44
+src/renderer/src/i18n/locales/en.json
+  s_786def7d0aa63d::t_5ffaab6e121cf2 38268-38269,38271
+src/renderer/src/runtime/oxygense-projection-client.ts
+  s_786def7d0aa63d::t_5ffaab6e121cf2 7,22-28
+  s_786def7d0aa63d::t_90de5e3301dc59 29-30
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_786def7d0aa63d::t_5ffaab6e121cf2 192
+src/main/runtime/rpc/methods/oxygense.ts
+  s_786def7d0aa63d::t_5ffaab6e121cf2 3-4,18,34-52
+src/renderer/src/components/multica/issue-detail.tsx
+  s_786def7d0aa63d::t_5ffaab6e121cf2 46,370
+src/main/oxygense/oxygense-cli-reader.ts
+  s_786def7d0aa63d::t_5ffaab6e121cf2 18
+src/renderer/src/components/missions/mission-board-detail.tsx
+  s_786def7d0aa63d::t_5ffaab6e121cf2 28-29,46,93
+src/renderer/src/i18n/locales/zh.json
+  s_786def7d0aa63d::t_5ffaab6e121cf2 32483-32484,32486
+src/shared/oxygense-projection.ts
+  s_786def7d0aa63d::t_5ffaab6e121cf2 7-8
+src/renderer/src/components/oxygense/OxygenSeIssueDetail.tsx
+  s_786def7d0aa63d::t_5ffaab6e121cf2 8,21-22,29,85,88-98,102,120,124
+src/renderer/src/components/multica/issue-detail-menu.tsx
+  s_786def7d0aa63d::t_5ffaab6e121cf2 34,46,119-127
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_786def7d0aa63d::t_f7bae5851c8daa 299,2645
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5b3f1b4275b5748805c362d5f4492d7082afc575",
+  "prompts": {},
+  "sessions": {
+    "s_786def7d0aa63d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a236e1-582c-7013-902d-01c1baecee1f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

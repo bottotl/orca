@@ -1,0 +1,129 @@
+docs/bot-multi-host-access-design.md
+  s_f3d220d9b5d42f::t_03a9a30aa8235c 75-78
+resources/skills/current-manifest.json
+  s_f3d220d9b5d42f::t_d237b0403acd48 39,43,46-48,71,75,78-80
+resources/skills/released-digests.json
+  s_f3d220d9b5d42f::t_51a5a2ef73c806 40-41,52
+skill-guides/baymax-project-organization.md
+  s_f3d220d9b5d42f::t_0fc45193ef3313 10,12,14,16-36,53,55,57,59,63
+skill-guides/dots-from-issue.md
+  s_f3d220d9b5d42f::t_4acc0c8f163d48 10-11
+skills/baymax-project-organization/SKILL.md
+  s_c3afbf79ec8267::t_4275a34724d60d 10,12,14,16-36,53,55,57,59,63
+skills/baymax-work-intent/SKILL.md
+  s_f3d220d9b5d42f::t_eb8076449c67df 14-21,24-33,49
+src/cli/runtime/commands/cli-lifecycle-handlers.ts
+  s_f3d220d9b5d42f::t_7478a42d153ad5 19,116-125
+src/cli/skills/bundled-skill-guides.ts
+  s_c3afbf79ec8267::t_bfc4e7ae911440 3064,3066,3068,3070-3090,3107,3109,3111,3113,3117,3178-3179
+src/cli/specs/core.ts
+  s_f3d220d9b5d42f::t_d0d9edc131b0fc 58
+src/cli/specs/domain-org.ts
+  s_f3d220d9b5d42f::t_0f789feef21abf 6,11-13
+src/main/runtime/hosts/direct-access/host-direct-access.test.ts
+  s_f3d220d9b5d42f::t_d6c3181220fc6a 7-13,229-249
+src/main/runtime/hosts/direct-access/host-exec-policy.ts
+  s_f3d220d9b5d42f::t_a19e31bb10b99b 1-88
+src/main/runtime/repositories/runtime-domain-org-space-resolution.ts
+  s_f3d220d9b5d42f::t_981687c37188ac 69-70,73,75,77
+src/main/runtime/rpc/methods/host-management/host-exec.ts
+  s_f3d220d9b5d42f::t_60c02a3a03d68c 1-2,7-8,10-15,19-42,47-51
+src/main/runtime/rpc/methods/host-management/host-fs.ts
+  s_f3d220d9b5d42f::t_cea5bd32efe4d0 8,21-24,30-33,39-42,48-51
+src/main/runtime/rpc/server/runtime-rpc-mobile-execution-host-repo-terminal-methods.ts
+  s_f3d220d9b5d42f::t_5b2318fa2d76c3 96-97
+src/main/runtime/rpc/server/runtime-rpc.ts
+  s_f3d220d9b5d42f::t_b301c354b5a75e 4-7,24,70
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_f3d220d9b5d42f::t_d964d8ce31ed48 16,18
+src/renderer/src/components/dots/DotsProductSections.tsx
+  s_f3d220d9b5d42f::t_1fcbcf8af6623f 1,6-23
+src/renderer/src/components/dots/DotsWindowBackend.tsx
+  s_f3d220d9b5d42f::t_78776932a547dc 16-17,23,28-32
+src/renderer/src/components/dots/computers/DotsComputerAddDialog.tsx
+  s_f3d220d9b5d42f::t_405eda8e28a9e8 1-123
+src/renderer/src/components/dots/computers/DotsComputerCopyDialog.tsx
+  s_f3d220d9b5d42f::t_c60171dd7045f7 1-193
+src/renderer/src/components/dots/computers/DotsComputerExecPanel.tsx
+  s_f3d220d9b5d42f::t_baf96b93a3954a 1-225
+src/renderer/src/components/dots/computers/DotsComputerFilesPanel.tsx
+  s_f3d220d9b5d42f::t_84fe7738a4fb3e 1-303
+src/renderer/src/components/dots/computers/dots-computer-exec-rpc.ts
+  s_f3d220d9b5d42f::t_63fd31ea39f02b 1-93
+src/renderer/src/components/dots/computers/dots-computer-fs-rpc.ts
+  s_f3d220d9b5d42f::t_6ba2ae8067eda4 1-83
+src/renderer/src/components/dots/computers/dots-computer-types.ts
+  s_f3d220d9b5d42f::t_14ebc70c880ee9 1-310
+src/renderer/src/components/dots/computers/use-dots-computers.ts
+  s_f3d220d9b5d42f::t_5827df29665d5d 1-227
+src/renderer/src/components/dots/settings/DotsComputerRenameDialog.tsx
+  s_f3d220d9b5d42f::t_d6ab2412cf95be 1-87
+src/renderer/src/components/dots/settings/DotsComputerToolsDialog.tsx
+  s_f3d220d9b5d42f::t_506fc361969aa0 1-71
+src/renderer/src/components/dots/settings/DotsSettingsComputersPane.tsx
+  s_f3d220d9b5d42f::t_81cb806d5c6c32 1-393
+src/renderer/src/components/dots/settings/DotsSettingsDialog.tsx
+  s_f3d220d9b5d42f::t_7a380691e34880 1-88
+src/renderer/src/components/dots/settings/DotsSettingsGeneralPane.tsx
+  s_f3d220d9b5d42f::t_1b4341de94c20f 1-113
+src/renderer/src/components/dots/settings/use-dots-settings-modal.ts
+  s_f3d220d9b5d42f::t_9abbc020d985e6 1-28
+src/renderer/src/components/dots/sidebar/DotsAccountMenu.tsx
+  s_f3d220d9b5d42f::t_c930faee21150d 2,11,77,82,157-166
+src/renderer/src/dabai-dots.tsx
+  s_f3d220d9b5d42f::t_ca2900ec3958dc 8-11,16-17,58,61,63-71,190
+src/renderer/src/i18n/locales/en.json
+  s_f3d220d9b5d42f::t_7ba3ae12d62811 38283
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_f3d220d9b5d42f::t_c9124bc7ca11e1 29028
+src/renderer/src/i18n/locales/zh.json
+  s_f3d220d9b5d42f::t_e35bf155b8bc77 32964
+src/shared/bots/bot-template-catalog/baymax.ts
+  s_f3d220d9b5d42f::t_e46c725e5fab5c 8,10,12,15-17,20-21,28-31,43,132-133
+src/shared/bots/bot-template-catalog/dots-from-issue.ts
+  s_f3d220d9b5d42f::t_2055a21bbd3233 16
+src/shared/bots/bot-template-catalog/main-dot.ts
+  s_f3d220d9b5d42f::t_6eae3617b4aad8 24,80
+src/shared/bundled-skill-install-projections.ts
+  s_c3afbf79ec8267::t_ef53ab3301121a 15
+src/shared/remote-runtime/protocol/host-exec-capabilities.ts
+  s_f3d220d9b5d42f::t_16d5a1fc446f60 2
+src/shared/remote-runtime/protocol/host-runtime-capabilities.ts
+  s_f3d220d9b5d42f::t_61d5258b89e948 15-19,64
+src/shared/rpc-contract/host-management/host-exec-params.ts
+  s_f3d220d9b5d42f::t_acd98b02081127 83-99
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_f3d220d9b5d42f::t_ca69ab416bec76 834-835,2246,2249
+src/shared/xingyun/joytest-link-card.test.ts
+  s_f3d220d9b5d42f::t_cba7c09b735889 1-43
+skill-guides/baymax-cli/references/automations.md
+  s_f3d220d9b5d42f::t_0149fe6a31f4cc 14
+src/main/bots/bot-preamble.ts
+  s_f3d220d9b5d42f::t_0d84bac8a66681 35,87-88
+src/shared/xingyun/joytest-link-card.ts
+  s_f3d220d9b5d42f::t_918618d2aa371c 1-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "aa0bed4c91e41f5508e26d3eeb902530697510fa",
+  "prompts": {},
+  "sessions": {
+    "s_c3afbf79ec8267": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23579-5b8f-78f0-a93e-04dc142cbd14",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_f3d220d9b5d42f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23578-5dd6-7dc1-9384-735a1e8ca0b3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

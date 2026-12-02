@@ -1,0 +1,18 @@
+baymax-release/jenkins/verify-baymax-server-source.sh
+  h_851b282587dcc2 6-8
+config/scripts/release/workflow-contracts/daily-build-source-plan.mjs
+  h_851b282587dcc2 18,21,23,47,69
+config/scripts/release/workflow-contracts/daily-build-source-plan.test.mjs
+  h_851b282587dcc2 37,42,52-53,56,69,75-125,128-142,144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "76f7242388dce8c91b26c64d3a2f42e80ea42f09",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

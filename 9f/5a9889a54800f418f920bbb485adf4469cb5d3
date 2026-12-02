@@ -1,0 +1,48 @@
+src/renderer/src/hooks/useBmkbBridgeSummary.ts
+  s_b5f29fc14d9433::t_f2c329a663bc9d 75-76,79-80
+  s_b5f29fc14d9433::t_2ea5a2d455d571 7-46
+  s_b5f29fc14d9433::t_b25ab1760ff73b 98
+src/renderer/src/components/sidebar/BmkbBridgeSidebarCard.tsx
+  s_b5f29fc14d9433::t_0a2a6d24300ab5 60
+  s_b5f29fc14d9433::t_f80c28c853a9d9 51
+src/renderer/src/components/settings/KnowledgeBridgeBanner.test.tsx
+  s_b5f29fc14d9433::t_a991d322c14795 7-10
+  s_b5f29fc14d9433::t_5b8c471b8216f6 13-19
+  s_b5f29fc14d9433::t_50fbb22d6f32bb 20
+src/renderer/src/components/sidebar/BmkbBridgeSidebarCard.test.tsx
+  s_b5f29fc14d9433::t_a16a76c4c9b82f 131
+  s_b5f29fc14d9433::t_23fff238dd6855 141
+  s_b5f29fc14d9433::t_c1e1e104c688bd 7-10
+  s_b5f29fc14d9433::t_49ce677e016822 24-27
+  s_b5f29fc14d9433::t_67e777299e3f5c 13-23,28-29
+  s_b5f29fc14d9433::t_cb2f40896f21e4 30
+src/renderer/src/store/slices/ui/ui-slice-bmkb-bridge-dismissal.test.ts
+  s_b5f29fc14d9433::t_975f3709dc21b1 47
+src/main/bmkb-bridge/bmkb-bridge-home-inspection.ts
+  s_b5f29fc14d9433::t_7461245fa15cf7 175,179
+src/main/bmkb-bridge/bmkb-bridge-summary-map.ts
+  s_b5f29fc14d9433::t_15524d37be55cb 112-116
+  s_b5f29fc14d9433::t_82b685ec5b0531 110-111,117
+src/main/bmkb-bridge/bmkb-version-resolver.test.ts
+  s_b5f29fc14d9433::t_8d6c621725fcd8 43-51
+src/main/node-runtime/managed-tool-install.ts
+  s_b5f29fc14d9433::t_b4b6c1834cc367 168,171
+src/shared/bmkb-bridge-summary.ts
+  s_b5f29fc14d9433::t_48a2a2a6f91057 67,70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9f5a9889a54800f418f920bbb485adf4469cb5d3",
+  "prompts": {},
+  "sessions": {
+    "s_b5f29fc14d9433": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "766c0fa4-d783-44cc-9be8-12c265d4702c",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

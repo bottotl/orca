@@ -1,0 +1,32 @@
+src/renderer/src/components/group-chat/StandaloneGroupBotPicker.tsx
+  s_d967b06aef14c4::t_11d487d41e25b8 1-33,35-80
+  s_d967b06aef14c4::t_16491bdd59b2ab 34
+src/renderer/src/components/bots/BotGroupMembersDialog.tsx
+  s_d967b06aef14c4::t_f89065cbb3f0a0 25,244-245,251,264-275,277
+src/renderer/src/components/bots/BotPickList.tsx
+  s_d967b06aef14c4::t_16491bdd59b2ab 27-28,34,52-57
+src/renderer/src/components/bots/NewBotGroupNameField.tsx
+  s_d967b06aef14c4::t_0baee27eee15d7 1-12,14-20,22-47,53-58
+  s_d967b06aef14c4::t_f89065cbb3f0a0 13,21,48-52
+src/renderer/src/components/group-chat/GroupBotMemberDialog.tsx
+  s_d967b06aef14c4::t_78e9771d968c2d 91-98,224-226,232-267
+  s_d967b06aef14c4::t_16491bdd59b2ab 12-13,23,160-169,217-223,228-231,268-269
+src/renderer/src/components/group-chat/GroupBotMemberDialog.test.tsx
+  s_d967b06aef14c4::t_16491bdd59b2ab 82-85,87,105-107,127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f68a9f7db556e336951256b8cc318c76b682b834",
+  "prompts": {},
+  "sessions": {
+    "s_d967b06aef14c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235e4-c6a9-7020-8703-bac433080abe",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+src/cli/specs/core.ts
+  s_b27b24de5e84dc::t_b5451a632e02e3 58
+src/cli/runtime/commands/cli-lifecycle-handlers.ts
+  s_b27b24de5e84dc::t_0d6d477a137a7e 19,116-125
+src/shared/xingyun/joytest-link-card.test.ts
+  s_b27b24de5e84dc::t_c12148c9e71b4a 1-43
+src/shared/xingyun/joytest-link-card.ts
+  s_b27b24de5e84dc::t_c8f915d8284de8 2,12-19
+  s_b27b24de5e84dc::t_376c629e42c90d 1,3-11,20-93
+vendor/jft0m-plugin-jd
+  s_b27b24de5e84dc::t_375676ca66341a 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "59a00794d7c9121d94c6e60787499172bec84911",
+  "prompts": {},
+  "sessions": {
+    "s_b27b24de5e84dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234ec-57d4-76b3-98b4-511f320e6b0e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

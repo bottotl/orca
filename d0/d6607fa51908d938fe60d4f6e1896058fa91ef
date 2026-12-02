@@ -1,0 +1,148 @@
+src/shared/dots-conversation-client-contract.ts
+  s_d6724bb850060a::t_8904c7df6e050b 1,36
+src/renderer/src/components/dots/use-dots-native-composer.ts
+  s_d6724bb850060a::t_8a6f1e908f65ab 1-3,6-34,36-89,93-132,136-167,169-177
+  s_d6724bb850060a::t_36d85db11cce53 133-135
+  s_d6724bb850060a::t_cda54e55c1ef6c 4-5,35,90-92,168
+  s_d6724bb850060a::t_8d41a91e1bbf51 178-241
+src/renderer/src/web/cloud-dots-conversation-client.ts
+  s_d6724bb850060a::t_8904c7df6e050b 1,45
+  s_d6724bb850060a::t_d3998694e9ff2c 46
+src/renderer/src/i18n/locales/zh.json
+  s_d6724bb850060a::t_0f17bc31cbf0ef 32473-32476
+src/renderer/src/components/native-chat/native-chat-composer-room.ts
+  s_d6724bb850060a::t_1c8f410db797d5 85
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_d6724bb850060a::t_8904c7df6e050b 16,40
+src/renderer/src/components/dots/use-dots-projected-session.ts
+  s_d6724bb850060a::t_c28bd7357abdb1 122
+src/shared/dots-native-session.ts
+  s_d6724bb850060a::t_b5d0ddc94ce49c 1-55,60
+  s_d6724bb850060a::t_cda54e55c1ef6c 56-59
+  s_d6724bb850060a::t_0f2ba358cf15f0 61-71
+src/renderer/src/components/native-chat/attachments/chips/native-chat-composer-attachment-contract.ts
+  s_d6724bb850060a::t_1c8f410db797d5 13
+src/shared/dots-desktop-conversation-client.ts
+  s_d6724bb850060a::t_8904c7df6e050b 1,66
+  s_d6724bb850060a::t_9203e8be7cadfd 67
+src/renderer/src/components/native-chat/attachments/intake/use-native-chat-file-drops.ts
+  s_d6724bb850060a::t_1c8f410db797d5 16
+  s_d6724bb850060a::t_6632ce323e5c42 17-19
+src/renderer/src/components/native-chat/native-chat-composer-field-props.ts
+  s_d6724bb850060a::t_c28bd7357abdb1 44
+src/renderer/src/components/dots/DotsNativeChat.tsx
+  s_d6724bb850060a::t_c28bd7357abdb1 1,75,81,119
+  s_d6724bb850060a::t_8a6f1e908f65ab 2-74,76-80,82-118,120-150
+  s_d6724bb850060a::t_b21cdbf14e9fac 151-215
+src/shared/dots-conversation.ts
+  s_d6724bb850060a::t_8904c7df6e050b 1,270
+  s_d6724bb850060a::t_305f99df2905a9 271-273
+src/packages/dots-runtime/src/desktop-native-session.ts
+  s_d6724bb850060a::t_b5d0ddc94ce49c 3-51,53-70,83-88,92-124,126-128,132-143
+  s_d6724bb850060a::t_fc7e512a25854d 1-2,52,71-82
+  s_d6724bb850060a::t_8904c7df6e050b 125
+  s_d6724bb850060a::t_cda54e55c1ef6c 89-91,129-131
+  s_d6724bb850060a::t_5f83779a608ea2 144-171
+src/main/dots-local/dots-local-conversation.ts
+  s_d6724bb850060a::t_8904c7df6e050b 1
+  s_d6724bb850060a::t_28a8786d7d952f 2-5,25-28,111-112
+src/renderer/src/components/native-chat/attachments/chips/use-native-chat-composer-attachments.ts
+  s_d6724bb850060a::t_1c8f410db797d5 43,252,260
+  s_d6724bb850060a::t_8a1333f52c00c5 261-267
+src/renderer/src/components/native-chat/composer/NativeChatComposerPane.tsx
+  s_d6724bb850060a::t_1c8f410db797d5 125
+  s_d6724bb850060a::t_c28bd7357abdb1 386-387
+  s_d6724bb850060a::t_7a362a7ea71e61 126-127,138,153-154,211-214,388,395-396
+src/renderer/src/components/dots/use-dots-native-model-options.ts
+  s_d6724bb850060a::t_69bccb26c37335 2-30,32-67,69
+  s_d6724bb850060a::t_8a8e11e7facda7 1,31,68,70-98
+src/shared/dots-native-session-messages.ts
+  s_d6724bb850060a::t_69bccb26c37335 1-4,6-41,43-51,62-68,74-76,78-80,82-83,88-94
+  s_d6724bb850060a::t_16e47fbbfd8f38 5,42,52-61,69-73
+  s_d6724bb850060a::t_8a6f1e908f65ab 77,81,84-87
+  s_d6724bb850060a::t_7bb1064604985c 95-131
+src/shared/dots-history-native-chat-projection.ts
+  s_d6724bb850060a::t_69bccb26c37335 20
+  s_d6724bb850060a::t_16e47fbbfd8f38 1,64-65
+src/renderer/src/components/dots/IndependentDotsConversation.tsx
+  s_d6724bb850060a::t_8a6f1e908f65ab 19,214
+src/renderer/src/components/dots/IndependentDotsConversation.product.test.tsx
+  s_d6724bb850060a::t_9a63b0b5316f3b 6-8,25,37-41,81-92,97,107
+  s_d6724bb850060a::t_2ca5dab3ef7065 109,119-126,136-138,229-325
+src/packages/dots-runtime/package.json
+  s_d6724bb850060a::t_fc7e512a25854d 23,27
+src/renderer/src/i18n/locales/en.json
+  s_d6724bb850060a::t_0f17bc31cbf0ef 37681-37684
+src/shared/dots-local-conversation-client.ts
+  s_d6724bb850060a::t_8904c7df6e050b 1,29
+  s_d6724bb850060a::t_3699eb2881fe97 30
+src/shared/dots-history-notices.ts
+  s_d6724bb850060a::t_16e47fbbfd8f38 75-92
+  s_d6724bb850060a::t_fc7e512a25854d 1-74
+src/renderer/src/components/native-chat/attachments/chips/NativeChatImageAttachmentPreview.tsx
+  s_d6724bb850060a::t_c28bd7357abdb1 25,35,49-56
+  s_d6724bb850060a::t_89f666ff084b3b 57-61
+src/renderer/src/components/native-chat/native-chat-view-types.ts
+  s_d6724bb850060a::t_8904c7df6e050b 63,82-89,94
+src/renderer/src/web/CloudWorkbenchDots.test.tsx
+  s_d6724bb850060a::t_9a63b0b5316f3b 58,172,189-199
+  s_d6724bb850060a::t_f96151368100f1 200-204
+src/renderer/src/components/dots/dots-native-prompt.ts
+  s_d6724bb850060a::t_69bccb26c37335 1-57
+  s_d6724bb850060a::t_715717ea5bf717 58-68
+src/renderer/src/components/native-chat/session/structured/NativeChatSessionSurface.tsx
+  s_d6724bb850060a::t_8904c7df6e050b 1-88
+src/renderer/src/components/native-chat/attachments/intake/use-native-chat-external-attachments.ts
+  s_d6724bb850060a::t_1c8f410db797d5 52,70,202,228
+src/main/dots-local/dots-local-conversation.test.ts
+  s_d6724bb850060a::t_71c0438b58d207 115-127,129,131
+  s_d6724bb850060a::t_fc7e512a25854d 128,130
+  s_d6724bb850060a::t_ead1a1abe82078 132-134
+src/renderer/src/components/native-chat/NativeChatView.tsx
+  s_d6724bb850060a::t_8904c7df6e050b 15,29-30,38
+  s_d6724bb850060a::t_8deed045119e7d 39-41
+src/packages/dots-runtime/README.md
+  s_d6724bb850060a::t_c28bd7357abdb1 565-574
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_d6724bb850060a::t_b5d0ddc94ce49c 24,186-194,198
+  s_d6724bb850060a::t_b65deebfc104cb 195-197,199-200,291
+src/renderer/src/components/dots/DotsCloudMainChat.test.tsx
+  s_d6724bb850060a::t_71c0438b58d207 40-41,80-82
+  s_d6724bb850060a::t_49bb35fcc145d2 83-86,101
+src/renderer/src/components/native-chat/attachments/intake/native-chat-local-attachment-drop.ts
+  s_d6724bb850060a::t_1c8f410db797d5 25,41,104
+  s_d6724bb850060a::t_0d71afba153f59 105-107
+src/renderer/src/components/native-chat/composer/submit/native-chat-structured-composer-transport.ts
+  s_d6724bb850060a::t_36d85db11cce53 59
+  s_d6724bb850060a::t_1c8f410db797d5 57-58,60
+src/renderer/src/components/native-chat/composer/pickers/use-native-chat-mention-files.ts
+  s_d6724bb850060a::t_1c8f410db797d5 1,25,27-50,67,80-85
+src/packages/dots-runtime/src/desktop-native-session.test.ts
+  s_d6724bb850060a::t_fc7e512a25854d 16
+  s_d6724bb850060a::t_9a63b0b5316f3b 1-15,17-38
+  s_d6724bb850060a::t_ff8b559f301976 39-64
+src/renderer/src/components/native-chat/composer/editor/NativeChatComposerField.tsx
+  s_d6724bb850060a::t_c28bd7357abdb1 44,259
+src/renderer/src/components/dots/use-dots-conversation-history.ts
+  s_d6724bb850060a::t_c28bd7357abdb1 189,195-198,201,204
+pnpm-lock.yaml
+  s_d6724bb850060a::t_3f0d14f8bac496 863-865,874-876
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_d6724bb850060a::t_d20e95e455ea7b 1,100-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d0d6607fa51908d938fe60d4f6e1896058fa91ef",
+  "prompts": {},
+  "sessions": {
+    "s_d6724bb850060a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21aaa-236a-7bd1-8522-46bf04d7cba5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

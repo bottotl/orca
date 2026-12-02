@@ -1,0 +1,94 @@
+src/cli/workspaces/knowledge.ts
+  s_f2a3d6b5c0692c::t_7b8c2a9ce1e532 27-33,36
+  s_f2a3d6b5c0692c::t_d9edb13af8bc8b 34-35
+src/main/bmkb-bridge/bmkb-bridge-display-name.ts
+  s_f2a3d6b5c0692c::t_f455bb847a271c 1-19
+src/main/bmkb-bridge/bmkb-bridge-status.ts
+  s_f2a3d6b5c0692c::t_ddb5d6365e7d18 110-113
+  s_f2a3d6b5c0692c::t_d9dc445436ae15 8
+  s_f2a3d6b5c0692c::t_f585ff13d09dcb 65-66
+  s_f2a3d6b5c0692c::t_be7fcdcc572ab5 120-124
+src/main/bmkb-bridge/bmkb-bridge-enroll.test.ts
+  s_f2a3d6b5c0692c::t_64a036d259634d 381-382
+  s_f2a3d6b5c0692c::t_1ebba4a44105bc 122,135-137,146,151,154-158
+src/main/bmkb-bridge/bmkb-bridge-state-codec.ts
+  s_d3218d2437b829::t_9dbb39b642ead0 17-20
+  s_f2a3d6b5c0692c::t_96fb1accb8fc43 101-102
+  s_f2a3d6b5c0692c::t_176a89794deda3 21
+  s_f2a3d6b5c0692c::t_f455bb847a271c 1-16,22-100,103-104
+src/main/bmkb-bridge/bmkb-bridge-hub-client.ts
+  s_f2a3d6b5c0692c::t_9b42bca118e4c7 5
+  s_f2a3d6b5c0692c::t_f455bb847a271c 1-4,6-197
+src/shared/bmkb-query.ts
+  s_f2a3d6b5c0692c::t_9703cf176d2063 33-39
+src/main/bmkb-bridge/bmkb-bridge-state.ts
+  s_f2a3d6b5c0692c::t_f455bb847a271c 3,7-12,15-17,20-23,46-63,66-342
+  s_f2a3d6b5c0692c::t_e5bd30fc5d2380 4
+  s_d3218d2437b829::t_67b43adceffbfc 2,5-6,13-14,18-19,24-45
+  s_f2a3d6b5c0692c::t_84319aedb2bfb2 64-65
+  s_f2a3d6b5c0692c::t_cc166096b4e2ba 1
+src/main/bmkb-bridge/bmkb-bridge.ts
+  s_f2a3d6b5c0692c::t_d95197963f7bf9 284,286
+  s_f2a3d6b5c0692c::t_e789daa7c85b04 82-83
+  s_f2a3d6b5c0692c::t_bf6e6e91dce759 336-339
+  s_f2a3d6b5c0692c::t_2fa9242d0c1468 62-63
+  s_f2a3d6b5c0692c::t_0c19c30081ab6e 3,7-8,15-26,33-39,42-47
+  s_f2a3d6b5c0692c::t_4bf92642fdd40a 226-230
+  s_f2a3d6b5c0692c::t_c52b58d808356f 240
+  s_f2a3d6b5c0692c::t_6dfe7acc48b4d1 152-156,158,165,171-177,193-199
+  s_f2a3d6b5c0692c::t_51cbe297675757 1
+  s_f2a3d6b5c0692c::t_de6c6f6118987e 258-283,285,287-335,340-341,343-351,353-357
+  s_f2a3d6b5c0692c::t_472480c304eba4 342
+  s_f2a3d6b5c0692c::t_ac9bfb1f01b2fb 352
+src/main/bmkb-bridge/bmkb-bridge-provision.ts
+  s_f2a3d6b5c0692c::t_6bf1ccfe454c4e 22-24
+  s_f2a3d6b5c0692c::t_c8dcb47f0bf969 87
+  s_f2a3d6b5c0692c::t_8dab25015fdcba 142-143,150-151
+  s_f2a3d6b5c0692c::t_bc2aec35f77c77 182-185,190-191,194-202
+  s_f2a3d6b5c0692c::t_472480c304eba4 16
+  s_f2a3d6b5c0692c::t_712ec3c024d3c6 47-48,56-57
+src/main/bmkb-bridge/bmkb-bridge-enroll.ts
+  s_f2a3d6b5c0692c::t_671a46f288bed5 3,12-18,113-117,133-187,190,222-245,248,250,262-274,276-291,295-311
+  s_f2a3d6b5c0692c::t_7d39daeb458a0e 188-189
+src/main/bmkb-bridge/bmkb-query-process.ts
+  s_f2a3d6b5c0692c::t_c4a39a1bab0b77 7-12
+  s_f2a3d6b5c0692c::t_2821ae077356b0 31-33
+src/main/bmkb-bridge/bmkb-bridge-preparation.test.ts
+  s_f2a3d6b5c0692c::t_e090781bf5e2e1 86-87
+src/main/runtime/rpc/methods/knowledge.ts
+  s_f2a3d6b5c0692c::t_56b94d9614500b 14-22
+src/shared/bmkb-preparation.ts
+  s_f2a3d6b5c0692c::t_71c5bcd0f1ad99 3-9
+docs-notes/BMKB-REVOKE-PORT-REPORT.md
+  s_f2a3d6b5c0692c::t_7bdc4408833f91 1-115
+src/shared/bmkb-bridge-registration-file.ts
+  s_f2a3d6b5c0692c::t_f455bb847a271c 1-31
+src/main/bmkb-bridge/bmkb-bridge-revoke.test.ts
+  s_f2a3d6b5c0692c::t_1da4139bfa3d85 5-6
+  s_f2a3d6b5c0692c::t_472480c304eba4 91,101-104,153,160-164
+  s_f2a3d6b5c0692c::t_dab8e7285220c4 1-4,7-90,92-100,105-152,154-159,165-280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "661b95c74d43850ee6fb270e95c9ec53a9b583c2",
+  "prompts": {},
+  "sessions": {
+    "s_d3218d2437b829": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "65d6e9f1-9797-48c2-8e1c-347e5f9da754",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    },
+    "s_f2a3d6b5c0692c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4c53aa1c-7ab7-4866-92c9-8c31c0e0f28b",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

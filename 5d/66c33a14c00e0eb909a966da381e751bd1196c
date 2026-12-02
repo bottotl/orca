@@ -1,0 +1,19 @@
+package.json
+  s_36b59952aa5c56::t_769c4ee01b4a05 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5d66c33a14c00e0eb909a966da381e751bd1196c",
+  "prompts": {},
+  "sessions": {
+    "s_36b59952aa5c56": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f85-8f15-7432-ab10-073d9d97ee66",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

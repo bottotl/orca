@@ -1,0 +1,25 @@
+baymax-release/jenkins/prepare-baymax-docker-handoff.sh
+  s_254d2596823fd3::t_2a85461aad39b0 9,15,18-39,61
+baymax-release/AGENTS.md
+  s_254d2596823fd3::t_5e44891e3d43f0 78-79
+config/jenkins/baymax/run_full_release.py
+  s_254d2596823fd3::t_a42a2f4c2e40f1 444-445,465-491
+  s_254d2596823fd3::t_479dc64eb5bd13 402-403,417-443
+  s_254d2596823fd3::t_6ad8c7adf34e63 492-493
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "21514f00d50f4e4ea2c55e8a25a2c47bb9e0207f",
+  "prompts": {},
+  "sessions": {
+    "s_254d2596823fd3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a17-7bb5-7ce1-ae5c-3d66e9d249ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

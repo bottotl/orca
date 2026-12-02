@@ -1,0 +1,31 @@
+src/renderer/src/components/multica/roles/role-builder-empty-state.tsx
+  s_53ef872a833196::t_6c2e834ad8df33 1-12,16-21,23-24,26-44
+  s_53ef872a833196::t_2b8736767d3090 13-15,22,25
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_53ef872a833196::t_6c2e834ad8df33 15-16,242-245,249-251,298
+  s_53ef872a833196::t_4ad4cedcbf01ee 246-248
+src/renderer/src/i18n/locales/zh.json
+  s_53ef872a833196::t_2b8736767d3090 23541-23549
+src/renderer/src/i18n/locales/en.json
+  s_53ef872a833196::t_4ad4cedcbf01ee 30729-30737
+src/renderer/src/components/native-chat/native-chat-presentation.ts
+  s_53ef872a833196::t_6c2e834ad8df33 1,6
+src/renderer/src/components/multica/roles/role-builder-workspace.tsx
+  s_53ef872a833196::t_6c2e834ad8df33 22,66-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6b50a83f5ba33ef6aac111881e94f420de824174",
+  "prompts": {},
+  "sessions": {
+    "s_53ef872a833196": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f361-ed93-7162-ba04-3ee51839bef1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

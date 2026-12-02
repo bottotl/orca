@@ -1,0 +1,40 @@
+src/renderer/src/components/group-chat/GroupConversationMessages.test.tsx
+  h_3e97fd1e211a54 31-32,65-66,117-118,219-220,482-514
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  h_3e97fd1e211a54 206-208
+src/renderer/src/components/multica/comment-input.test.tsx
+  h_3e97fd1e211a54 5,354-391
+src/renderer/src/components/multica/comment-input.tsx
+  h_3e97fd1e211a54 16,18-19,42,58,115-116,122,171-176,185-204,254-255
+src/renderer/src/components/multica/comment-trigger-chips.test.tsx
+  h_3e97fd1e211a54 4,44-67
+src/renderer/src/components/multica/comment-trigger-chips.tsx
+  h_3e97fd1e211a54 6,8-9,49,58,84-89,102-110
+src/renderer/src/components/multica/issue-actor-display.test.ts
+  h_3e97fd1e211a54 1-53
+src/renderer/src/components/multica/issue-actor-display.ts
+  h_3e97fd1e211a54 1-50
+src/renderer/src/components/multica/issue-comment-receipts.tsx
+  h_3e97fd1e211a54 11,30,57
+src/renderer/src/components/multica/issue-intent-receipt.test.tsx
+  h_3e97fd1e211a54 4,56-57,77,92,247,252,260,285,336,408-427
+src/renderer/src/components/multica/issue-intent-receipt.tsx
+  h_3e97fd1e211a54 14,17,39,55,82-89,156
+src/renderer/src/components/multica/issue-timeline.tsx
+  h_3e97fd1e211a54 140
+src/renderer/src/components/multica/native-cloud-issue-comment-receipts.tsx
+  h_3e97fd1e211a54 9,24,54
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 21850
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d84f0b35fac5d6d6ab41c131bafe332859e907a9",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

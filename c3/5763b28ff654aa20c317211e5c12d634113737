@@ -1,0 +1,21 @@
+src/renderer/src/web/CloudWorkbench.test.tsx
+  s_0ab2c6622c90bf::t_c86c7ed4d232f7 265-266
+  s_0ab2c6622c90bf::t_45b6e0175bbbf6 146
+  s_0ab2c6622c90bf::t_80544b117e590c 264
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c35763b28ff654aa20c317211e5c12d634113737",
+  "prompts": {},
+  "sessions": {
+    "s_0ab2c6622c90bf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21b3d-f972-7611-9655-a93e8141f2f6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

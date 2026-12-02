@@ -1,0 +1,42 @@
+src/renderer/src/components/multica/issue-bot-group-menu.tsx
+  s_5bc98632fbe4d2::t_775346aa28fed5 29,72
+  s_5bc98632fbe4d2::t_df3506365e35cf 2,28
+src/shared/dots-native-session.ts
+  s_5bc98632fbe4d2::t_7c08eebad777be 2,8-58,60-61,67,69-86,89
+config/zod-prefer-lazy-baseline.txt
+  s_5bc98632fbe4d2::t_7c08eebad777be 534
+src/shared/dots-native-session-messages.ts
+  s_5bc98632fbe4d2::t_7c08eebad777be 2,8-24,26-30,32-34,36
+src/renderer/src/components/group-chat/GroupConversationMessages.test.tsx
+  s_5bc98632fbe4d2::t_7c08eebad777be 483
+src/renderer/src/components/dots/use-dots-native-composer.ts
+  s_5bc98632fbe4d2::t_7c08eebad777be 115,145,150,163-175,228-237,239-243
+  s_5bc98632fbe4d2::t_775346aa28fed5 159,162
+src/renderer/src/components/multica/issue-bot-executor.test.ts
+  s_5bc98632fbe4d2::t_775346aa28fed5 68-69
+  s_5bc98632fbe4d2::t_7c08eebad777be 70-73
+src/renderer/src/components/multica/comment-trigger-chips.test.tsx
+  s_5bc98632fbe4d2::t_7c08eebad777be 56-62
+src/shared/rpc-contract/external-bot-template-selection.ts
+  s_5bc98632fbe4d2::t_7c08eebad777be 2,11
+src/shared/dots-history-notices.ts
+  s_5bc98632fbe4d2::t_7c08eebad777be 2,5-14,16-22
+src/renderer/src/components/multica/saved-template-execution.tsx
+  s_5bc98632fbe4d2::t_d6a495bc8b4d45 1-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1f2bbf6998e0ad7927f737f5a81b91f52d61c27b",
+  "prompts": {},
+  "sessions": {
+    "s_5bc98632fbe4d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c02-c40a-7b42-924e-94689965a8cc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

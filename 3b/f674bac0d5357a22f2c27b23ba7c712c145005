@@ -1,0 +1,55 @@
+docs/dots-general-implementation.md
+  s_3407d559289cac::t_75967533ee6e6c 327
+src/main/dots-local/dots-local-reply-stream.ts
+  s_3407d559289cac::t_bf29c800fe7ce6 3-4,6-7,12,15,18,20
+src/main/dots-reply-stream-relay.ts
+  s_37a3a09092e221::t_03a3a502551325 1-85
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_3407d559289cac::t_6686e238f93bf7 1,146-149
+src/main/jdme-sandbox-slots/jdme-dots-conversation.test.ts
+  s_37a3a09092e221::t_a0c7b9bcf1e8d6 1-2,458-507
+src/main/jdme-sandbox-slots/jdme-dots-reply-stream.ts
+  s_37a3a09092e221::t_81f0aee507fffb 1-66
+src/preload/api/dots-local-bridge.ts
+  s_3407d559289cac::t_4bed12eea86262 1,8
+src/preload/api/dots-reply-stream-bridge.ts
+  s_3407d559289cac::t_eeb7e302945355 1-14
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_3407d559289cac::t_e23c0e9cf0fcb5 1,33
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_37a3a09092e221::t_1da21eede8c1d4 1,9-10
+src/renderer/src/components/dots/DesktopIndependentDots.tsx
+  s_3407d559289cac::t_2ed7c92ddc9cc2 68,79-80
+src/renderer/src/components/dots/DotsCloudMainChat.test.tsx
+  s_37a3a09092e221::t_444f24c52b47f1 54-56,65-76
+src/renderer/src/components/dots/DotsCloudMainChat.tsx
+  s_3407d559289cac::t_66e88490655818 28,30-31
+src/shared/dots-conversation.ts
+  s_3407d559289cac::t_61c1d09e7f32ff 222-224
+src/shared/dots-desktop-conversation-client.ts
+  s_37a3a09092e221::t_4ab64a714aa2ba 6,25,29-33,38-39,143-144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3bf674bac0d5357a22f2c27b23ba7c712c145005",
+  "prompts": {},
+  "sessions": {
+    "s_3407d559289cac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21783-d5dd-72d1-b8dc-9c9c5570a0c0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_37a3a09092e221": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21777-bdcd-77f3-a328-9debaab3f542",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

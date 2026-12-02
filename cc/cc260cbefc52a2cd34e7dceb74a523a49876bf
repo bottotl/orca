@@ -1,0 +1,27 @@
+src/main/magpie/gateway-service.ts
+  s_60c45546e1106c::t_841e07a524cef6 230-239
+src/main/magpie/joycode-model-connection.ts
+  s_60c45546e1106c::t_03c2f3ef218542 15,80
+src/main/magpie/oxygen-model-connection.ts
+  s_60c45546e1106c::t_4b6f075b5823b1 7,42
+src/renderer/src/components/native-chat/NativeChatMagpieLocalization.test.tsx
+  s_60c45546e1106c::t_0691ff9874b5d5 76-79,96
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.tsx
+  s_60c45546e1106c::t_1842bf57144d6f 95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cccc260cbefc52a2cd34e7dceb74a523a49876bf",
+  "prompts": {},
+  "sessions": {
+    "s_60c45546e1106c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c86-f736-79c1-a211-8c5556f06cba",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

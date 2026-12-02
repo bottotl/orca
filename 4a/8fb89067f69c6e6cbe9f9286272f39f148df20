@@ -1,0 +1,29 @@
+src/main/bmkb-bridge/bmkb-bridge-state-io.ts
+  s_4ff293f964ef25::t_82fc9e837910bd 1-37
+src/main/bmkb-bridge/bmkb-bridge-state.ts
+  s_4ff293f964ef25::t_82fc9e837910bd 1,5
+src/main/bmkb-bridge/bmkb-bridge-options.ts
+  s_4ff293f964ef25::t_09e5b2124f3126 1-28
+src/main/bmkb-bridge/bmkb-grant-probe.ts
+  s_4ff293f964ef25::t_09e5b2124f3126 2,27
+  s_4ff293f964ef25::t_82fc9e837910bd 1,3-26,28-99
+src/main/bmkb-bridge/bmkb-bridge.ts
+  s_4ff293f964ef25::t_09e5b2124f3126 3-4,7-8,17
+  s_4ff293f964ef25::t_82fc9e837910bd 6,9-10,18,38,43-47,189,232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4a8fb89067f69c6e6cbe9f9286272f39f148df20",
+  "prompts": {},
+  "sessions": {
+    "s_4ff293f964ef25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22bc2-dece-7ee0-8eb4-ce8d5f893448",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

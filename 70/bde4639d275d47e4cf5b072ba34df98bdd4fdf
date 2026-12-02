@@ -1,0 +1,38 @@
+config/jenkins/baymax/install_full_release.py
+  s_254d2596823fd3::t_d6aec79e100c27 22
+docs/readme/linux-runtime-release.md
+  s_254d2596823fd3::t_a8efa7f613b14e 3,13,15,17,21,25,29,35,47,54-55,59,72
+baymax-release/jenkins/package-baymax-linux.sh
+  s_254d2596823fd3::t_a512666b5f2aea 42,66-69
+AGENTS.md
+  s_254d2596823fd3::t_a8efa7f613b14e 50
+config/jenkins/baymax/run_full_release.py
+  s_254d2596823fd3::t_e423409477635f 447-448,451-453
+  s_254d2596823fd3::t_d6aec79e100c27 98-152,166-168,200-207,222-223,413,432,435
+baymax-release/README.md
+  s_254d2596823fd3::t_443c42173435dd 16
+  s_254d2596823fd3::t_a512666b5f2aea 14
+baymax-release/AGENTS.md
+  s_254d2596823fd3::t_443c42173435dd 29
+  s_254d2596823fd3::t_b35352fd392f8f 70,76-77
+config/jenkins/baymax/Release.Jenkinsfile
+  s_254d2596823fd3::t_d6aec79e100c27 14,18
+config/jenkins/baymax/wait_release.py
+  s_254d2596823fd3::t_d6aec79e100c27 53,68,73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "70bde4639d275d47e4cf5b072ba34df98bdd4fdf",
+  "prompts": {},
+  "sessions": {
+    "s_254d2596823fd3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a17-7bb5-7ce1-ae5c-3d66e9d249ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

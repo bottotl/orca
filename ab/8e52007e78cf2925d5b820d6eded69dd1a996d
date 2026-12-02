@@ -1,0 +1,21 @@
+config/scripts/orcad-distribution/server-bundle/build-orcad.mjs
+  s_55b971db7eebb2::t_f642ed01cb98aa 386-387
+baymax-release/jenkins/notarize-baymax-mac.py
+  s_55b971db7eebb2::t_1fae7a8b419ee5 56-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ab8e52007e78cf2925d5b820d6eded69dd1a996d",
+  "prompts": {},
+  "sessions": {
+    "s_55b971db7eebb2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2168e-7b71-7531-86b5-8d2484e412c0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

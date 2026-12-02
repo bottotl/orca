@@ -1,0 +1,35 @@
+src/shared/remote-runtime/relay/mobile-relay-credential-contract.ts
+  s_45a91cf7c4f90c::t_f0436e7f586326 1
+src/shared/rpc-contract/agent-launch/agent-launch-params.ts
+  s_45a91cf7c4f90c::t_f0436e7f586326 5
+src/shared/rpc-contract/terminal/agent-session-params.ts
+  s_45a91cf7c4f90c::t_f0436e7f586326 2
+src/shared/skills/installation/skill-bundle-install-contract.ts
+  s_45a91cf7c4f90c::t_f0436e7f586326 1
+src/shared/rpc-contract/agent-launch/launch-source-param.ts
+  s_45a91cf7c4f90c::t_f0436e7f586326 1
+src/shared/workspace-session/workspace-session-sleeping-agents.ts
+  s_45a91cf7c4f90c::t_f0436e7f586326 1
+src/shared/skills/installation/skill-install-contract.ts
+  s_45a91cf7c4f90c::t_f0436e7f586326 2
+src/shared/remote-runtime/host-catalog/runtime-environment-reconciliation-record.ts
+  s_45a91cf7c4f90c::t_f0436e7f586326 1
+src/shared/rpc-contract/workspaces/folder-workspace-params.ts
+  s_45a91cf7c4f90c::t_f0436e7f586326 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "496c0ce84390cb798b29c1bfa76ce55d1a5b8c2a",
+  "prompts": {},
+  "sessions": {
+    "s_45a91cf7c4f90c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c58-6e28-79d0-b9aa-04cfeb36e337",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

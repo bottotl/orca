@@ -1,0 +1,63 @@
+src/renderer/src/hooks/ipc-events/runtime-events/runtime-client-ipc-bridge.ts
+  s_3407d559289cac::t_08b505fddb6e39 10,27,186-188,190,194-196,198
+  s_3407d559289cac::t_e1a6d10eb658f1 189,191
+src/main/ipc/register-core-handlers/register-core-handlers.ts
+  s_3407d559289cac::t_e1a6d10eb658f1 110,199
+src/main/window/cloud-dots-window.test.ts
+  s_3407d559289cac::t_e1a6d10eb658f1 54,68,70,77,80
+src/main/window/cloud-dots-window.ts
+  s_3407d559289cac::t_e1a6d10eb658f1 28,36-41
+  s_3407d559289cac::t_f90699fa580847 21-23
+src/renderer/src/components/bots/use-bot-sidebar-arrangement.ts
+  s_3407d559289cac::t_f01fed51027c07 15,56,59,61,74
+src/renderer/src/components/dots/use-dots-bot-worklines.test.ts
+  s_3407d559289cac::t_8aa59064ad9d55 58
+  s_3407d559289cac::t_f90699fa580847 16-17,32-36,103,108,110-111,115,117-118,130,135-142
+  s_3407d559289cac::t_426f80d344961a 2-3,5-15,22,27-31,37-57,59-95,99,101,106-107,119-126,133-134
+  s_3407d559289cac::t_8752daab044149 25-26
+  s_3407d559289cac::t_d313c3dc802699 109
+  s_3407d559289cac::t_9cc65ab4c1f6c0 112-114
+  s_3407d559289cac::t_e404dd4dc88987 116
+src/renderer/src/hooks/ipc-events/runtime-events/runtime-client-ipc-subscriptions.ts
+  s_3407d559289cac::t_08b505fddb6e39 1-3,5-8,10-24,26-42,44-50,52-71,73-142,144-157,197
+  s_3407d559289cac::t_e1a6d10eb658f1 9,43,51,72,143,158-184
+  s_3407d559289cac::t_8752daab044149 4,185-191,193-196
+  s_3407d559289cac::t_6e3d18c0700b2a 25,192
+src/renderer/src/hooks/ipc-events/app-lifetime-ipc-bridge.ts
+  s_3407d559289cac::t_e1a6d10eb658f1 8,40,85,111-116,118-119,121-124
+src/renderer/src/components/bots/bot-sidebar-entry-keys.ts
+  s_3407d559289cac::t_f01fed51027c07 20-26
+src/renderer/src/dabai-dots.tsx
+  s_3407d559289cac::t_8752daab044149 29,109
+src/renderer/src/lib/bot-host-listing.test.ts
+  s_3407d559289cac::t_426f80d344961a 1-7,9-37,39-92
+  s_3407d559289cac::t_8752daab044149 8,38
+src/renderer/src/lib/bot-sidebar-catalog.ts
+  s_3407d559289cac::t_8752daab044149 1-22
+src/renderer/src/components/bots/SidebarBotsSection.tsx
+  s_3407d559289cac::t_f01fed51027c07 25,68,80-82
+  s_3407d559289cac::t_8752daab044149 14-15
+src/renderer/src/components/dots/use-dots-bot-worklines.ts
+  s_3407d559289cac::t_8752daab044149 5-6
+  s_3407d559289cac::t_f01fed51027c07 66,68-69,78
+src/shared/bots/bot-sidebar-view.ts
+  s_3407d559289cac::t_f01fed51027c07 69-78,85-88,90-98,101,103,111,118
+src/renderer/src/lib/bot-host-listing.ts
+  s_3407d559289cac::t_e1a6d10eb658f1 11,18-19,37-38,147,188-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "430b87e2112a956d996c9f99eec2c81aa2f311d9",
+  "prompts": {},
+  "sessions": {
+    "s_3407d559289cac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21783-d5dd-72d1-b8dc-9c9c5570a0c0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

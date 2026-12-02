@@ -1,0 +1,105 @@
+src/main/runtime/hosts/direct-access/host-exec-process-lifecycle.ts
+  s_dbe0d2645f43c4::t_66095b2e9abbae 1-49
+docs/bot-multi-host-access-design.md
+  s_dbe0d2645f43c4::t_bc010cec65ae18 1-149
+skill-guides/baymax-cli/references/cross-host-execution.md
+  s_dbe0d2645f43c4::t_d3715ddbc7565e 10-51
+src/cli/dispatch/remote-selection-scope.ts
+  s_dbe0d2645f43c4::t_57e1e11d832398 16-17
+src/cli/hosts/environment.ts
+  s_dbe0d2645f43c4::t_44927afcb33ee0 3-8,20,37-42,88-107,120,128
+src/cli/hosts/host-copy-endpoint.ts
+  s_dbe0d2645f43c4::t_20b7b9b15bbd3b 1-132
+src/cli/hosts/host-copy-handler.ts
+  s_dbe0d2645f43c4::t_0dec5d3dd52d3e 1-82
+src/cli/hosts/host-copy-transfer.ts
+  s_dbe0d2645f43c4::t_979810f9348eb9 1-181
+src/cli/hosts/host-direct-access-guard.ts
+  s_dbe0d2645f43c4::t_1f477ab035fb4c 1-67
+src/cli/hosts/host-direct-access.test.ts
+  s_dbe0d2645f43c4::t_7c58eca041f3ad 1-289
+src/cli/hosts/host-exec-argv.ts
+  s_dbe0d2645f43c4::t_b1fd8f89e269f4 1-46
+src/cli/hosts/host-exec.ts
+  s_dbe0d2645f43c4::t_cb9e33d3e5bb48 1-219
+src/cli/hosts/host-format.ts
+  s_dbe0d2645f43c4::t_46ed0448d4e04d 1-2,30-47
+src/cli/hosts/host-fs.ts
+  s_dbe0d2645f43c4::t_280df39aba9f07 1-153
+src/cli/hosts/host-handler-groups.ts
+  s_dbe0d2645f43c4::t_18f48d40513ee4 19-33
+src/cli/hosts/host-live-probe.ts
+  s_dbe0d2645f43c4::t_d7d757fb1bf722 1-153
+src/cli/index.ts
+  s_dbe0d2645f43c4::t_cd2c1315614d85 35,118-119
+src/cli/skills/bundled-skill-guides.ts
+  s_dbe0d2645f43c4::t_57a20d704f413f 1532-1573
+src/cli/specs/environment.ts
+  s_dbe0d2645f43c4::t_86bdda2783913a 21,23-24,26
+src/cli/specs/host-direct-access.ts
+  s_dbe0d2645f43c4::t_2e83393f12d0cc 1-125
+src/cli/specs/index.ts
+  s_dbe0d2645f43c4::t_18377b64521ff1 39,127
+src/main/bots/bot-preamble.ts
+  s_dbe0d2645f43c4::t_5ea46d4505636e 37
+src/main/runtime/hosts/direct-access/host-direct-access.test.ts
+  s_ad971106358441::t_44e540db579afe 1-222
+src/main/runtime/hosts/direct-access/host-exec-manager.ts
+  s_dbe0d2645f43c4::t_64cba75fecb9a0 1-297
+src/main/runtime/hosts/direct-access/host-exec-output-buffer.ts
+  s_dbe0d2645f43c4::t_92c7cc42781b13 1-156
+src/main/runtime/hosts/direct-access/host-exec-registry.ts
+  s_dbe0d2645f43c4::t_58a7514f04a1de 1-23
+src/main/runtime/hosts/direct-access/host-exec-shell.ts
+  s_dbe0d2645f43c4::t_cb110fe032f6e0 1-108
+src/main/runtime/hosts/direct-access/host-fs-service.ts
+  s_dbe0d2645f43c4::t_7c9d0a711962d6 1-276
+src/main/runtime/hosts/direct-access/host-path-resolution.ts
+  s_dbe0d2645f43c4::t_89228df15dc77e 1-20
+src/main/runtime/rpc/methods/host-management/host-exec.ts
+  s_dbe0d2645f43c4::t_89cc2288ee409f 1-39
+src/main/runtime/rpc/methods/host-management/host-fs.ts
+  s_dbe0d2645f43c4::t_47c51d786a8cbf 1-40
+src/main/runtime/rpc/methods/lazy-host-rpc-method-groups.ts
+  s_dbe0d2645f43c4::t_f809f8f651306e 26-33
+src/main/runtime/rpc/methods/rpc-method-registry.ts
+  s_dbe0d2645f43c4::t_49737dce9a2dac 8-9,132-133
+src/main/runtime/rpc/server/runtime-rpc-mobile-execution-host-repo-terminal-methods.ts
+  s_dbe0d2645f43c4::t_3578ef639ee5b2 95-103
+src/main/runtime/rpc/server/runtime-rpc.ts
+  s_dbe0d2645f43c4::t_7d5bbea0580a47 4,64
+src/shared/remote-runtime/protocol/host-exec-capabilities.ts
+  s_dbe0d2645f43c4::t_0c8288d1e8aba2 1-2
+src/shared/remote-runtime/protocol/host-runtime-capabilities.ts
+  s_dbe0d2645f43c4::t_71e42f3cd66b28 15,58-60
+src/shared/rpc-contract/host-management/host-exec-params.ts
+  s_dbe0d2645f43c4::t_8939be923bf499 1-133
+src/shared/rpc-contract/host-management/host-fs-params.ts
+  s_dbe0d2645f43c4::t_d6bca1403201f2 1-113
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_dbe0d2645f43c4::t_7ddcd52be9b3f6 821-832,2232-2239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "440df6aa4e51ac3122b197bd917e4e0362c8e6fd",
+  "prompts": {},
+  "sessions": {
+    "s_ad971106358441": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23046-7a1f-7b00-b23c-9c9ed74de747",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_dbe0d2645f43c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305f-d547-7263-94f8-883d8f5f93e5",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

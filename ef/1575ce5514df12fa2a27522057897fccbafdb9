@@ -1,0 +1,73 @@
+src/renderer/src/components/bmkb-bridge/bmkb-bridge-prompt.ts
+  s_a70dc31f551c70::t_b9ab4261905a8a 1-27
+src/renderer/src/store/slices/ui/ui-slice-bmkb-bridge-dismissal.test.ts
+  s_a70dc31f551c70::t_d8ee6689d631ee 1-51
+src/renderer/src/store/slices/ui/ui-slice-contract-contextual.ts
+  s_a70dc31f551c70::t_8cbaa7f21e76f3 121-122
+src/renderer/src/components/sidebar/index.tsx
+  s_a70dc31f551c70::t_f6867112622de3 342
+  s_a70dc31f551c70::t_2fd02052347988 22
+src/renderer/src/components/settings/KnowledgeBridgeBanner.test.tsx
+  s_a70dc31f551c70::t_d8ee6689d631ee 1-133
+src/renderer/src/components/settings/KnowledgeBridgeBanner.tsx
+  s_a70dc31f551c70::t_b9ab4261905a8a 1-208
+src/renderer/src/components/bmkb-bridge/bmkb-bridge-prompt.test.ts
+  s_a70dc31f551c70::t_d8ee6689d631ee 1-54
+src/renderer/src/store/slices/ui/ui-slice-hydration-sanitizers.ts
+  s_b5f29fc14d9433::t_19170f4457a89a 200-204
+src/renderer/src/i18n/locales/en.json
+  s_b5f29fc14d9433::t_f457208a302bc6 9109-9128
+  s_b5f29fc14d9433::t_e91155e7295db9 15564-15589
+src/renderer/src/store/slices/ui/ui-slice-trust-actions.ts
+  s_a70dc31f551c70::t_0406d93f048351 40-49
+src/shared/wsl-move/wsl-move-ui-dispositions.ts
+  s_a70dc31f551c70::t_4d0c79fb634846 163-164
+src/renderer/src/components/sidebar/BmkbBridgeSidebarCard.test.tsx
+  s_a70dc31f551c70::t_d8ee6689d631ee 1-206
+src/shared/rpc-contract/client-ui/client-ui-params.ts
+  s_a70dc31f551c70::t_4f61a4d1d7686a 268
+src/shared/orca-profiles/persisted-ui-state-types.ts
+  s_a70dc31f551c70::t_8a562a79d818cc 282-283
+src/renderer/src/hooks/useBmkbBridgeSummary.ts
+  s_a70dc31f551c70::t_b9ab4261905a8a 1-100
+src/renderer/src/store/slices/ui/ui-slice-hydration-actions.ts
+  s_b5f29fc14d9433::t_ceff9ecc54201b 44
+  s_b5f29fc14d9433::t_20b8567d96fab5 206
+src/renderer/src/components/sidebar/BmkbBridgeSidebarCard.tsx
+  s_a70dc31f551c70::t_b9ab4261905a8a 1-5,7-217
+  s_b5f29fc14d9433::t_e3fd09743026bb 6
+src/shared/orca-profiles/constants.ts
+  s_a70dc31f551c70::t_2df0af270da552 203
+src/renderer/src/i18n/locales/zh.json
+  s_b5f29fc14d9433::t_2511a22b67a8c5 7968-7987
+  s_b5f29fc14d9433::t_a1091f4004c199 14247-14272
+src/renderer/src/components/settings/integrations/IntegrationsPane.tsx
+  s_a70dc31f551c70::t_cb532c54dc417e 26
+  s_a70dc31f551c70::t_954976618efcf7 8
+src/renderer/src/i18n/en-runtime-required.json
+  s_b5f29fc14d9433::t_255fa6a3f895f4 725-727,1044-1080,1495-1514,5333,5382-5384,5405-5407,5528-5530,5783-5785,6238,6303-6305
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ef1575ce5514df12fa2a27522057897fccbafdb9",
+  "prompts": {},
+  "sessions": {
+    "s_a70dc31f551c70": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e8f1f442-c6ad-4e0f-8c3a-c227f156919c",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    },
+    "s_b5f29fc14d9433": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "766c0fa4-d783-44cc-9be8-12c265d4702c",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+src/main/runtime/hosts/direct-access/host-direct-access.test.ts
+  s_5237c2d22a8468::t_91ddbedcf89b9a 36-37,45,56,63-68
+src/main/runtime/hosts/direct-access/host-exec-manager.ts
+  s_5237c2d22a8468::t_505b8fffd6defc 58
+src/main/runtime/hosts/direct-access/host-exec-shell.ts
+  s_5237c2d22a8468::t_0e80dc2ca8b79a 1,11-20,29-30,70,75-76,84,88,92,98,101-102,104,112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "83179b057ad34d7643ffa676e064451df26b13d7",
+  "prompts": {},
+  "sessions": {
+    "s_5237c2d22a8468": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231fa-ff86-73a1-9b69-936bc262e136",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

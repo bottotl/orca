@@ -1,0 +1,27 @@
+baymax-release/jenkins/linux-work-area.sh
+  s_dbe0d2645f43c4::t_6b130c6e68bee4 51-83,85-116,119-155,159-163
+baymax-release/jenkins/package-baymax-mac.sh
+  s_dbe0d2645f43c4::t_6330a37ff643c9 10-59,61-62,64,70,75,78,88-89,91-92,95-99,101,103-104,108-111,113,119,131-134,136-167,187,191,194,197-198,200-203,205-210,212-213,215-220,222-226,228-229,231,233-234,237-238,245-248,250,254-255
+config/scripts/build/mobile-web-app/mobile-web-bundle-manifest.mjs
+  s_dbe0d2645f43c4::t_2202bbb040d7c6 112-119
+src/shared/mobile-web-bundle/manifest-contract.ts
+  s_dbe0d2645f43c4::t_11bce669aa65df 15-31
+src/shared/mobile-web-bundle/manifest-limits.ts
+  s_dbe0d2645f43c4::t_3793431f0551ad 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3ce0e7a55d2aafb609cc934682beeea471cb6bde",
+  "prompts": {},
+  "sessions": {
+    "s_dbe0d2645f43c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305f-d547-7263-94f8-883d8f5f93e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

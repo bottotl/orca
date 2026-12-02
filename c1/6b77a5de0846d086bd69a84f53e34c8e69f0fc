@@ -1,0 +1,36 @@
+src/shared/native-chat/input/native-chat-interactive-prompt.ts
+  s_dbe0d2645f43c4::t_f4bf89d4a28a44 95
+src/main/runtime/hosts/runtime-status.ts
+  s_dbe0d2645f43c4::t_f4bf89d4a28a44 99-105,121
+src/shared/agent-cli-install-dir-fallback.test.ts
+  s_dbe0d2645f43c4::t_f4bf89d4a28a44 164-176
+src/main/runtime/rpc/terminal-agent-prompt-socket.test.ts
+  s_dbe0d2645f43c4::t_0b89d1c228278f 27-30,39-40
+src/main/runtime/terminal/launch/omp-user-bubble-launch-authority.test.ts
+  s_dbe0d2645f43c4::t_0b89d1c228278f 16-19,28-29
+src/renderer/src/components/settings/provider-account-scope.test.ts
+  s_dbe0d2645f43c4::t_266d933e9a584b 13,18-19
+src/renderer/src/components/browser-pane/host-guest/browser-profile-guest-lifetime.test.tsx
+  s_dbe0d2645f43c4::t_2572c707cdfbbb 155
+  s_dbe0d2645f43c4::t_85ff3152306f94 97,135,156-163,184-186,189
+src/renderer/src/components/app-rail/app-rail-destinations.test.ts
+  s_dbe0d2645f43c4::t_27d93e1a9b7f82 26
+src/renderer/src/components/sidebar/worktree-list/listing/WorktreeList.lineage-agent-expansion-coupling.test.tsx
+  s_dbe0d2645f43c4::t_11d17e1c4eddd0 6,302,361
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c16b77a5de0846d086bd69a84f53e34c8e69f0fc",
+  "prompts": {},
+  "sessions": {
+    "s_dbe0d2645f43c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305f-d547-7263-94f8-883d8f5f93e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

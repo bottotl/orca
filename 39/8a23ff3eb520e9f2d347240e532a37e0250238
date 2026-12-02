@@ -1,0 +1,27 @@
+mobile/modules/orca-gzip-utf8-codec/ios/OrcaGzipUtf8Codec.podspec
+  s_6b4668f4ba21ba::t_815b9bf52adee4 10
+mobile/modules/orca-mobile-web-shell/ios/OrcaMobileWebShell.podspec
+  s_6b4668f4ba21ba::t_189a97d9f3c103 10
+mobile/modules/orca-notification-dismissal/ios/OrcaNotificationDismissal.podspec
+  s_6b4668f4ba21ba::t_21f39aa3087a95 10
+mobile/modules/orca-reserved-regions/ios/OrcaReservedRegions.podspec
+  s_6b4668f4ba21ba::t_8681c7180fcf61 10
+mobile/modules/orca-window-controls-inset/ios/OrcaWindowControlsInset.podspec
+  s_6b4668f4ba21ba::t_6645bccef20624 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "398a23ff3eb520e9f2d347240e532a37e0250238",
+  "prompts": {},
+  "sessions": {
+    "s_6b4668f4ba21ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f8e-f87d-7971-9878-6ca4e7a6e042",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

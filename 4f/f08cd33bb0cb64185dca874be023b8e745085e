@@ -1,0 +1,24 @@
+src/main/runtime/rpc/methods/orchestration/messaging/orchestration-send-method-handler.ts
+  s_dbe0d2645f43c4::t_e94e31544befb0 33,140,151,154,184,188-194
+  s_dbe0d2645f43c4::t_55d2b1a69603a2 1-3,200,202-207,210,224,227,235-236,286,289
+src/main/runtime/rpc/dispatcher-unary-call.ts
+  s_dbe0d2645f43c4::t_18dbc4ba607afa 132-133
+src/main/runtime/rpc/orchestration/mutations/orchestration-mutation-executor.ts
+  s_dbe0d2645f43c4::t_137c2054f89365 219
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4ff08cd33bb0cb64185dca874be023b8e745085e",
+  "prompts": {},
+  "sessions": {
+    "s_dbe0d2645f43c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305f-d547-7263-94f8-883d8f5f93e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

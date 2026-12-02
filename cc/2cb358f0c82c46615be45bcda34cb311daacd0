@@ -1,0 +1,25 @@
+src/main/runtime/group-chat/group-bot-chat-task-complete.ts
+  s_581f98e18d7b57::t_b9fc732b7d8da8 41-44,49-51,53,71,74,76-83
+src/main/runtime/group-chat/group-conversation-files-auto-reply.test.ts
+  s_581f98e18d7b57::t_f07a944dac0d71 199-289
+src/main/runtime/group-chat/group-conversation-files.ts
+  s_581f98e18d7b57::t_ec705cdee9f161 17,27,85,171-172,176-210,225
+src/main/runtime/group-chat/group-delivery-reply.ts
+  s_581f98e18d7b57::t_a4e02bd5fe7eaa 81-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cc2cb358f0c82c46615be45bcda34cb311daacd0",
+  "prompts": {},
+  "sessions": {
+    "s_581f98e18d7b57": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22fa7-2ac9-71b2-a039-7fa04c53315b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+baymax-release/jenkins/package-baymax-linux.sh
+  h_851b282587dcc2 40-49,51-53
+baymax-release/jenkins/qualify-baymax-linux.sh
+  h_851b282587dcc2 43-51
+config/jenkins/baymax/Release.Jenkinsfile
+  h_851b282587dcc2 15-17
+config/jenkins/baymax/adapters.json
+  h_851b282587dcc2 15
+config/jenkins/baymax/install_full_release.py
+  h_851b282587dcc2 31-32
+config/jenkins/baymax/run_full_release.py
+  h_851b282587dcc2 32-34,98,100,103,107,190,197-198,907,910,914,918-972,974-979,983,990,1047,1050,1052-1056,1058,1116-1117,1119,1164-1196,1198-1202,1204-1206,1208-1209,1212,1215,1218-1222,1239,1242-1243,1259,1265
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3d5cb1af125bb4ae2cd45024bc3dbbcbdbf31f5a",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

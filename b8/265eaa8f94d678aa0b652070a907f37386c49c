@@ -1,0 +1,139 @@
+src/main/runtime/repositories/runtime-domain-org-space-resolution.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 1-323
+skill-guides/baymax-project-organization.md
+  s_dbe0d2645f43c4::t_a017abbdb566b1 16,35,37-41,47-52
+src/main/runtime/repositories/runtime-domain-org-prepare.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 26-29,43-47,56,58-59,61-70,72,80-82,107,164,179-184,186
+src/main/runtime/rpc/methods/bots-issue-routing-handoff.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 47,63-65
+src/renderer/src/lib/list-interaction/row-text-selection.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 1-8
+src/shared/bots/bot-template-catalog/baymax.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 17,22,129
+src/main/ai-vault/discovery/session-scanner-roots.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 40-55
+src/main/ai-vault/discovery/session-scanner-agent-sources.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 23,139-144
+  s_dbe0d2645f43c4::t_4afe51867e42be 145
+src/main/window/cloud-dots-window.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 79-80,88,112
+src/main/runtime/repositories/runtime-domain-org-prepare.test.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 1,26-28,35-38,46,57-91,149,160-162,165,186-188,203-205,220-238,241,249,265,271,285-286,329-484
+  s_dbe0d2645f43c4::t_08383011fe8dbc 485
+src/main/ai-vault/scanner-fixtures/session-scanner-test-fixtures.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 58
+src/main/ai-vault/parsing/session-scanner-agent-parser.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 118,123-124
+src/shared/bundled-skill-install-projections.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 15
+src/shared/domain-org/match-hints.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 46-50
+  s_dbe0d2645f43c4::t_2435693df13291 45
+src/shared/multica/activity.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 24
+src/main/ai-vault-search/indexing/session-search-index-consumer.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 28
+src/shared/rpc-contract/projects/domain-org-params.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 4-16,18,27,62-78,80-105
+src/main/ai-vault/scanners/codex/session-scanner-codex-parser.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 49-50,55-56,68-69,89-90,94,235,237-241,260-261,263,268,285,290,299,302,310
+src/shared/ai-vault/resume/ai-vault-resume-startup.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 198,200
+src/cli/specs/domain-org.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 10-11
+src/main/runtime/rpc/methods/bots-issue-routing-execution.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 1-292
+src/main/window/cloud-dots-window.test.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 1,3,38,92-97,100
+src/renderer/src/components/bots/sharing/BotShareRows.tsx
+  s_dbe0d2645f43c4::t_a017abbdb566b1 8,131-135,137
+src/main/ai-vault/parse-cache/session-scanner-parse-cache.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 63-64,66-67
+src/main/runtime/rpc/methods/bots-issue-routing-rules.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 24,26,102,106,111-121,125-135
+src/main/runtime/multica/issue-timeline.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 104-108,111-120
+skill-guides/baymax-cli/references/issue-handoff.md
+  s_dbe0d2645f43c4::t_a017abbdb566b1 15,17
+src/cli/skills/bundled-skill-guides.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 2230,2232,3041,3060,3062-3066,3072-3077
+src/shared/ai-vault/session-display/ai-vault-session-log-resource.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 43
+src/main/runtime/multica/issue-list-store.test.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 230-245
+src/renderer/src/components/workspace-cleanup/candidate-list/workspace-cleanup-candidate-row.tsx
+  s_dbe0d2645f43c4::t_a017abbdb566b1 166
+src/shared/domain-org/match.test.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 107-150
+src/renderer/src/components/status-bar/usage/AntigravityUsageNoticeRow.tsx
+  s_dbe0d2645f43c4::t_a017abbdb566b1 66
+src/renderer/src/components/multica/issue-activity-block.tsx
+  s_dbe0d2645f43c4::t_a017abbdb566b1 5,7,61,73-94
+src/main/runtime/multica/issue-start-session-recovery.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 44
+src/main/ai-vault/scope/session-scope-cwd.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 99-104,126-127
+skills/baymax-project-organization/SKILL.md
+  s_dbe0d2645f43c4::t_a017abbdb566b1 16,35,37-41,47-52
+src/main/acp/joycode-acp-launch-spec.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 5,34,36
+src/main/runtime/rpc/methods/bots-issue-routing-rules.test.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 6,10-19,23,25-27,29-31,33,36,74-82,84,87-98,102-184,186,188,198-207,209-231,233-269,271-287,289-303,306-392,394-421,423-457,460-569
+src/renderer/src/lib/agent-session/resume/history/launch-ai-vault-session.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 96-97
+src/shared/ai-vault/contracts/ai-vault-types.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 11,74
+src/shared/bots/bot-template-catalog/main-dot.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 24
+src/shared/multica/native-issue-cloud.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 84
+src/renderer/src/components/activity/thread-list/activity-thread-row.tsx
+  s_dbe0d2645f43c4::t_a017abbdb566b1 8,117-121,125
+src/main/runtime/repositories/runtime-domain-org-joined-spaces.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 1-221
+src/main/ai-vault/session-scanner-types.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 23-24
+src/main/bots/bot-preamble.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 35,86
+src/main/ai-vault/discovery/ai-vault-scan-roots.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 17,35,68,82-89
+  s_dbe0d2645f43c4::t_b02649ebd60fa2 90-92
+src/main/runtime/rpc/methods/issue-start-session-association.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 6,10,51-60
+src/shared/agent-launch/environment/managed-data-account-resume.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 9-12,17-23,26
+src/shared/ai-vault/resume/ai-vault-resume-command.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 210
+src/main/ai-vault/scanners/joycode/session-scanner-joycode.test.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 1-74
+src/renderer/src/components/multica/issue-activity-block.test.tsx
+  s_dbe0d2645f43c4::t_a017abbdb566b1 3-4,7-10,12-54
+src/main/ai-vault/scan-service/session-scanner-service-env.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 36,93,99
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_dbe0d2645f43c4::t_a017abbdb566b1 16
+src/renderer/src/components/ui/label.tsx
+  s_dbe0d2645f43c4::t_a017abbdb566b1 34
+docs/mac-shared-node-design.md
+  s_dbe0d2645f43c4::t_5d7def3db0766e 1-74
+resources/skills/current-manifest.json
+  s_dbe0d2645f43c4::t_466198d6f345bd 39,43,46-48
+resources/skills/released-digests.json
+  s_dbe0d2645f43c4::t_08241f957faa16 39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b8265eaa8f94d678aa0b652070a907f37386c49c",
+  "prompts": {},
+  "sessions": {
+    "s_dbe0d2645f43c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305f-d547-7263-94f8-883d8f5f93e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

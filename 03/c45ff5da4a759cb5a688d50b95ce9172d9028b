@@ -1,0 +1,59 @@
+src/main/ai-vault/scanners/codex/session-scanner-codex-parser.ts
+  s_5c7a3432ecf510::t_4982ea7b83df72 49-50,55-56,68-69,89-90,94,235,237-241,260-261,263,268,290,299,302,310
+  s_5c7a3432ecf510::t_5d2d5141faa755 285
+src/main/ai-vault-search/indexing/session-search-index-consumer.ts
+  s_5c7a3432ecf510::t_4982ea7b83df72 27
+src/main/ai-vault/scanner-fixtures/session-scanner-test-fixtures.ts
+  s_5c7a3432ecf510::t_212d614e457a9c 58
+src/main/ai-vault/discovery/session-scanner-agent-sources.ts
+  s_5c7a3432ecf510::t_4982ea7b83df72 140,143-145
+  s_5c7a3432ecf510::t_cbb45fd5c34465 27,141-142
+  s_5c7a3432ecf510::t_3e2bfeb79903c4 146
+src/main/ai-vault/parsing/session-scanner-agent-parser.ts
+  s_5c7a3432ecf510::t_4982ea7b83df72 102,107-108
+src/shared/ai-vault/contracts/ai-vault-types.ts
+  s_5c7a3432ecf510::t_4982ea7b83df72 11,74
+src/shared/ai-vault/session-display/ai-vault-session-log-resource.ts
+  s_5c7a3432ecf510::t_4982ea7b83df72 36
+src/main/acp/joycode-acp-launch-spec.ts
+  s_5c7a3432ecf510::t_4982ea7b83df72 5,34,36
+src/main/ai-vault/discovery/ai-vault-scan-roots.ts
+  s_5c7a3432ecf510::t_4982ea7b83df72 16,34,65,75-82
+  s_5c7a3432ecf510::t_8b370144f016f4 83-85
+src/shared/agent-launch/environment/managed-data-account-resume.ts
+  s_5c7a3432ecf510::t_afda60e3ae503a 9-12,17-23,26
+src/main/ai-vault/discovery/session-scanner-roots.ts
+  s_5c7a3432ecf510::t_cbb45fd5c34465 40-55
+src/main/ai-vault/parse-cache/session-scanner-parse-cache.ts
+  s_5c7a3432ecf510::t_4982ea7b83df72 59-60,62-63
+src/shared/ai-vault/resume/ai-vault-resume-startup.ts
+  s_5c7a3432ecf510::t_afda60e3ae503a 195,197
+src/main/ai-vault/scanners/joycode/session-scanner-joycode.test.ts
+  s_5c7a3432ecf510::t_212d614e457a9c 1-74
+src/main/ai-vault/scope/session-scope-cwd.ts
+  s_5c7a3432ecf510::t_4982ea7b83df72 98-103,125-126
+src/main/ai-vault/scan-service/session-scanner-service-env.ts
+  s_5c7a3432ecf510::t_212d614e457a9c 36,93,99
+src/shared/ai-vault/resume/ai-vault-resume-command.ts
+  s_5c7a3432ecf510::t_4982ea7b83df72 193
+src/main/ai-vault/session-scanner-types.ts
+  s_5c7a3432ecf510::t_4982ea7b83df72 23-24
+src/renderer/src/lib/agent-session/resume/history/launch-ai-vault-session.ts
+  s_5c7a3432ecf510::t_f170cce2137065 96-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "03c45ff5da4a759cb5a688d50b95ce9172d9028b",
+  "prompts": {},
+  "sessions": {
+    "s_5c7a3432ecf510": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c72-95ab-7561-a09f-6b0f0b3c890c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

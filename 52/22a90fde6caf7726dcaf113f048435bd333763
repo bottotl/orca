@@ -1,0 +1,21 @@
+mobile/README.md
+  s_4ff293f964ef25::t_03b5bee9784a4c 189-211
+mobile/package.json
+  s_4ff293f964ef25::t_28ed1c3fd208c1 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5222a90fde6caf7726dcaf113f048435bd333763",
+  "prompts": {},
+  "sessions": {
+    "s_4ff293f964ef25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22bc2-dece-7ee0-8eb4-ce8d5f893448",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

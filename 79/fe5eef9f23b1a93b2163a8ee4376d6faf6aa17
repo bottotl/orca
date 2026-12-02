@@ -1,0 +1,49 @@
+src/renderer/src/components/multica/issue-bot-group-menu.tsx
+  s_11a05a21707057::t_b8e672060cc13c 82,185,200
+src/renderer/src/components/multica/native-cloud-issue-detail.tsx
+  s_11a05a21707057::t_817bae4370fa5b 162
+src/renderer/src/components/multica/issue-executor-property.tsx
+  s_11a05a21707057::t_b8e672060cc13c 12,37-38
+src/renderer/src/components/multica/issue-create-request.ts
+  s_11a05a21707057::t_f527f8b1576689 56
+src/renderer/src/components/multica/issue-detail.tsx
+  s_11a05a21707057::t_1f744a3c33892c 235-237
+  s_11a05a21707057::t_b8e672060cc13c 234
+src/renderer/src/components/multica/use-issue-detail-menu.tsx
+  s_11a05a21707057::t_b8e672060cc13c 51,286,291
+  s_11a05a21707057::t_1f744a3c33892c 289
+src/renderer/src/components/multica/issue-detail-contract.ts
+  s_11a05a21707057::t_b8e672060cc13c 6
+src/renderer/src/components/multica/create-issue-property-toolbar.tsx
+  s_11a05a21707057::t_1f744a3c33892c 21
+src/renderer/src/components/multica/my-issues/use-issue-surface-actions.ts
+  s_11a05a21707057::t_708e4054f8caa8 175-176,178
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_11a05a21707057::t_f527f8b1576689 95,97-102,144,157-159
+  s_11a05a21707057::t_817bae4370fa5b 161-169,172-187,189-218,220-243,245-261,263-266,268,270-289
+src/renderer/src/components/multica/my-issues/use-issue-surface-assignment.ts
+  s_11a05a21707057::t_1f744a3c33892c 28
+src/renderer/src/components/multica/issue-detail.test.tsx
+  s_11a05a21707057::t_b8e672060cc13c 75,77-85,88-90
+src/renderer/src/components/multica/connected-host-issue-detail.tsx
+  s_11a05a21707057::t_817bae4370fa5b 55,280
+  s_11a05a21707057::t_b8e672060cc13c 97
+src/renderer/src/components/multica/create-issue-bot-field.tsx
+  s_11a05a21707057::t_f527f8b1576689 102,105-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "79fe5eef9f23b1a93b2163a8ee4376d6faf6aa17",
+  "prompts": {},
+  "sessions": {
+    "s_11a05a21707057": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23698-a7dc-7a82-9d10-fba4e8b19057",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

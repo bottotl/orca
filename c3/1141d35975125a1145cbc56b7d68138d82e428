@@ -1,0 +1,21 @@
+src/renderer/src/i18n/locales/en.json
+  s_66609c56fc3551::t_7cf2f23cde1a60 39823-39865
+src/renderer/src/i18n/locales/zh.json
+  s_66609c56fc3551::t_7cf2f23cde1a60 33727-33767
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c31141d35975125a1145cbc56b7d68138d82e428",
+  "prompts": {},
+  "sessions": {
+    "s_66609c56fc3551": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23c7b-3279-7963-8eee-690160530dbf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

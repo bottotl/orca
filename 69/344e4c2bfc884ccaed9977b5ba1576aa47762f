@@ -1,0 +1,24 @@
+src/main/jdme-sandbox-slots/dots-application.ts
+  s_07ff090dc49fb1::t_90c651a495af4d 5,11
+src/shared/dots-cloud-application.ts
+  s_07ff090dc49fb1::t_90c651a495af4d 2,4,6-8,10-20
+src/renderer/src/components/dots/container/DotsApplication.tsx
+  s_07ff090dc49fb1::t_90c651a495af4d 7,20,28,37,40-46,111-117
+  s_07ff090dc49fb1::t_c0bac335b44505 118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "69344e4c2bfc884ccaed9977b5ba1576aa47762f",
+  "prompts": {},
+  "sessions": {
+    "s_07ff090dc49fb1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23cdb-1bc2-7921-820a-f2a5fc54eee5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

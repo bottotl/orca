@@ -1,0 +1,19 @@
+baymax-release/jenkins/register-baymax-docker-release.sh
+  s_e2ab0ca2451666::t_ad8ad92e64197b 34-38,44,47-49,59,63,83-90,107-133,138-184,186-192,194-200
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2dea280b7c42cce6652ebe6f5f0d2a0ac4d5eec9",
+  "prompts": {},
+  "sessions": {
+    "s_e2ab0ca2451666": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23595-6915-7d13-bc16-5d2ca29320be",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

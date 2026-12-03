@@ -1,0 +1,20 @@
+src/shared/agent-launch/catalog/tui-agent-config.ts
+  h_851b282587dcc2 351-353,355
+src/shared/agent-launch/startup/agent-resume-argv.ts
+  h_851b282587dcc2 109-111,113
+src/shared/agent-session/failures/agent-session-refusal-details.ts
+  h_851b282587dcc2 262-264,267
+src/shared/collections/structural-value-equality.ts
+  h_851b282587dcc2 3-4,50,55,63,67,73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3174c0bb71d8acb867caabc2da4463bcf3ed5298",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

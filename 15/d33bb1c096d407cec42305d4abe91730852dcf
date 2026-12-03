@@ -1,0 +1,25 @@
+src/renderer/src/i18n/locales/zh.json
+  s_d3f039d4c59c30::t_31987298517562 33612-33613
+src/shared/session-usage/session-usage-summary.ts
+  s_d3f039d4c59c30::t_517ae8e928bc5b 3
+src/renderer/src/i18n/locales/en.json
+  s_d3f039d4c59c30::t_31987298517562 39957-39958
+src/renderer/src/components/skills/catalog/SkillEvaluation.tsx
+  s_d3f039d4c59c30::t_9cf096fb8c886a 25-26,29-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "15d33bb1c096d407cec42305d4abe91730852dcf",
+  "prompts": {},
+  "sessions": {
+    "s_d3f039d4c59c30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ceb-ea49-7a51-96d6-a22990da703d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

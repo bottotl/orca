@@ -1,0 +1,155 @@
+baymax-release/README.md
+  s_4084707188be87::t_26e09bf8939926 64-67
+baymax-release/jenkins/package-baymax-mac.sh
+  s_4084707188be87::t_3d8211cc3fbd26 62
+baymax-release/jenkins/rollout-baymax-docker.py
+  s_4084707188be87::t_cf98c26008b4e3 152-289,503-509
+cloud/packages/connector-contract/src/item-links.ts
+  s_4084707188be87::t_da3d7e30a7765d 1-67
+config/jenkins/baymax/deploy-personal-cloud.sh
+  s_4084707188be87::t_59051ddcaa3909 184-185,187-193,198-200
+config/main-blocking-helper-baseline.txt
+  s_4084707188be87::t_43e9f3be2b825e 7,11,22,25,31,33,93,95,106,177,197,204,257,277-278,283,342,354,384,426-427,578,580,582-585,704,807,866,930,1050,1053,1271-1272,1278,1402,1423,1469,1484,1501-1503,1545,1578-1579,1581-1583,1590-1596,1762,1764
+config/scripts/build/mobile-web-app/verify-mobile-web-app-bundle.mjs
+  s_4084707188be87::t_8efb785da9e80c 7,46,49-54,79-99,156-158,162-170,300-303
+config/scripts/ci/unit-selection/check-test-file-runners.mjs
+  s_4084707188be87::t_8b640034dbfa20 26-32
+config/scripts/desktop-distribution/asar-unpack-follow-deps.cjs
+  s_4084707188be87::t_e40272c1e3ada6 1,35-37,44-46,103-107
+config/scripts/desktop-distribution/runtime-verification/code-start-mask.cjs
+  s_4084707188be87::t_c9369933a2d039 16-18,25-27,84-88
+config/scripts/desktop-distribution/runtime-verification/verify-packaged-main-chunks.cjs
+  s_4084707188be87::t_c54838402ce520 92-94,101-103,160-164
+config/scripts/orcad-distribution/template/verify-packaged-orcad-template.cjs
+  s_4084707188be87::t_29551a8a651366 18-21,108,119-126,172-178,231,233,236,238-241,272-275,277-280,287-289,320-327,330
+docs/reference/baymax-tool-center-acceptance.md
+  s_4084707188be87::t_6668e9836d1b66 1-187
+src/cli/handlers/tool-center-skills.ts
+  s_4084707188be87::t_bc0185615a0f41 1-180
+src/main/bots/bot-managed-skill-launch.ts
+  s_4084707188be87::t_3f2bd55812cb6e 1-282
+src/main/connector-cloud/connector-hello.ts
+  s_4084707188be87::t_f946be7d54a946 22,33-34,50-51
+src/main/connector-cloud/connector-item-links.ts
+  s_4084707188be87::t_32fdcb2747d338 1-102
+src/main/ipc/o2-skill-ipc.ts
+  s_4084707188be87::t_8a78594d5aced7 4-9,17,40-44
+src/main/ipc/xteam-skill-ipc.ts
+  s_4084707188be87::t_390ac91b1fe7e1 1,3-8,10-11,19-31,34
+src/main/node-runtime/jdme-image-tool.test.ts
+  s_4084707188be87::t_50eaf3b362ef9a 1-59
+src/main/node-runtime/shared-toolchain-entry.test.ts
+  s_4084707188be87::t_092c607dc928fe 1-109
+src/main/runtime/rpc/methods/skills/tool-center-xteam-cli.live.test.ts
+  s_4084707188be87::t_bd50de89a372e9 1-66
+src/main/runtime/rpc/methods/skills/tool-center-xteam-skill-operations.ts
+  s_4084707188be87::t_c2125449af6fe8 1-117
+src/main/skills/cloud/skill-cloud-auth.ts
+  s_4084707188be87::t_3a18c03ad1240e 13-14,22,32-49
+src/main/skills/install/skill-install-request.test.ts
+  s_4084707188be87::t_ff056af36bc919 1-316
+src/main/skills/install/skill-install-transaction.ts
+  s_4084707188be87::t_01de7833d520b1 54-58,80,157-166
+src/main/skills/install/skill-installation.ts
+  s_4084707188be87::t_c1817ec8103be0 48
+src/main/skills/skill-prepared-package-install.test.ts
+  s_4084707188be87::t_f65a6cf953cce9 1-185
+src/main/skills/skill-prepared-package-install.ts
+  s_4084707188be87::t_8faaf3a3935ca2 1,3,17-18,23-35,47-50,52-55,59-68,73-81,90,95-100,112-158,176-191,203-210,215-223,225,232
+src/main/skills/tool-center/host-catalog-binding-store.test.ts
+  s_4084707188be87::t_02a5a7646e5aae 1-151
+src/main/skills/tool-center/host-catalog-binding-store.ts
+  s_4084707188be87::t_a9bc52adfb2657 1-300
+src/main/skills/tool-center/host-skill-inventory.ts
+  s_4084707188be87::t_accf4d14158b8e 1-97
+src/main/skills/tool-center/plugin-tool-center-skill.test.ts
+  s_4084707188be87::t_2d558576a1c995 1-326
+src/main/skills/tool-center/register-tool-catalog-on-host.test.ts
+  s_4084707188be87::t_e77dd23b6e2190 1-128
+src/main/skills/tool-center/register-tool-catalog-on-host.ts
+  s_4084707188be87::t_b49cf678aa5a91 1-95
+src/main/skills/tool-center/resolve-host-skill-binding.ts
+  s_4084707188be87::t_20d8600e185023 1-111
+src/main/xteam/xteam-skill-client.test.ts
+  s_4084707188be87::t_041c9aae5951b9 1-158
+src/main/xteam/xteam-skill-client.ts
+  s_4084707188be87::t_f903b6d90bf4e9 113-115,117-119,140,142-151
+src/main/xteam/xteam-skill-service.test.ts
+  s_4084707188be87::t_25aaf36cd38b19 1-335
+src/main/xteam/xteam-skill-service.ts
+  s_4084707188be87::t_0d6f505a96b186 3,18-20,50-51,86,98-100,134-138,144-152,155-157,161,169-173,184-188,201-255
+src/main/xteam/xteam-skill-updates.ts
+  s_4084707188be87::t_2fc442f9356ac4 1-201
+src/renderer/src/components/group-chat/GroupConversationMembersPanel.tsx
+  s_4084707188be87::t_e26cdf9456e497 1,11-12,22,35,55-60,62
+src/renderer/src/components/group-chat/GroupConversationThreadChrome.tsx
+  s_4084707188be87::t_1577cfff5ac58b 28,100,238,305-311
+src/renderer/src/components/settings/skills/sharing/ShareSkillsSettingsPane.tsx
+  s_4084707188be87::t_c2e47f642e9574 92,94-95,190
+src/renderer/src/components/skills/SkillInstallO2.test.tsx
+  s_4084707188be87::t_aeb89f219f4d11 1-199
+src/renderer/src/components/skills/SkillsPage.tsx
+  s_4084707188be87::t_ecddf5c494b0bb 17,27,53-56,78-82,84-89,169,204,268,276-278,297,311-312,315-337,344,350-360,366-373,417
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_4084707188be87::t_8810d65191024d 1-374
+src/renderer/src/components/skills/catalog/ToolCenterViews.tsx
+  s_4084707188be87::t_5aaf300509ee47 1,4-12,15-27
+src/renderer/src/components/skills/catalog/ToolCenterXTeamBrowse.test.tsx
+  s_4084707188be87::t_df101f0f21cdd8 1-97
+src/renderer/src/components/skills/freshness/SkillFreshnessUpdateDialog.tsx
+  s_4084707188be87::t_1129b8fb0884ae 24-28,44,229-232,234-241,250-254,258,268,287-290,304-305,314-321,350-364,373,380-411,415
+src/renderer/src/components/skills/freshness/SkillFreshnessUpdateDialogHost.tsx
+  s_4084707188be87::t_7a851c42f307f8 2-3,16-21,28-29,34-37
+src/renderer/src/components/skills/freshness/XTeamSkillUpdateRows.tsx
+  s_4084707188be87::t_ac199551b2f26e 1-300
+src/renderer/src/i18n/locales/en.json
+  s_4084707188be87::t_68ce626cc7d928 308-309,605-608,656-658,681-730,954,1244,1246,1250,1572-1577,1619,1672-1673,1717,1788-1790,1864-1867,1942,1944,1946,1948,1950,1988-1990,2477,2506-2522,2753-2755,2850-2887,3272-3278,3418,3441-3442,3646,3695-3698,4965-4967,6202-6208,6680-6686,7731-7733,7739-7748,7939-7944,7946,8279-8280,8445-8446,9255-9274,9287-9306,9643-9644,10660-10662,10895-10896,10992-10993,11903,14060-14061,14368-14369,14449-14450,14965,15029,15172-15175,15372-15373,15453-15454,15545-15546,15605,15737-15762,15774-15775,16333-16376,16899-16903,16946-16947,17508-17529,18516-18518,21788-21813,21870-21871,25880,26059-26060,26214-26217,26594-26601,27156,27239-27241,27322-27323,27563-27564,27608-27617,27742-27743,27766-27772,28038-28042,28139-28141,28156-28171,28541-28542,28595-28597,28664-28665,28688-28692,28721-28722,28753-28754,29133-29136,29856,29976-29979,30433-30445,30593-30598,30661-30669,30680,30685-30709,30892-30902,31496-31497,32205-32206,32688-32689,32792-32823,32847-32848,33065-33067,33090-33091,33346-33356,33495-33498,33574-33575,33992-33993,34538-34539,34541,34909,34913-34934,35011-35013,35192-35193,35207-35209,35278-35279,35283-35286,35374-35389,35587-35588,35650-35651,36174-36175,36274-36275,36342-36353,36525-36526,36703-36708,36758-36774,36810-36812,36820,36840-36899,38336-38337,38339,38380,38739,38788-38792,38906,38909-38910,38912,38919,38922-38943,38946,38952,38993,38995-38996,39007,39206,39272,39335-39350,39644-39665,39667-39670,39672-39707,39709-39718,39720-39738
+src/renderer/src/i18n/locales/zh.json
+  s_4084707188be87::t_63802a5c510cb6 194,476-479,938-939,981,1071-1076,1083-1084,1119-1120,1190-1191,2368-2369,2553,2602-2605,3351-3352,5072-5078,6662-6664,6666-6669,7964-7983,8559,8765,10501,12612-12615,13250,13652-13653,13665,14109,14231-14256,16180-16181,16915-16917,18625,18711,20177,21544,21618-21619,21957,22391-22393,22408-22423,23151,24799,24878-24880,25199,25546-25553,25564,25566-25589,26078-26079,26082-26083,26940-26941,27988-27989,27994,28021,28027,28808-28809,29379-29380,29816,29819-29820,30024-30025,30699-30700,31083,31898-31920,32486-32487,32489,32523,32875,33024,33027-33028,33030,33037,33040-33060,33063,33069,33120,33122-33123,33134,33323,33337-33352,33608-33756
+src/shared/agent-launch/catalog/tui-agent-config.ts
+  s_4084707188be87::t_37948d5659b712 323-324,352
+src/shared/agent-session/failures/agent-session-refusal-details.ts
+  s_4084707188be87::t_66ff04ce909d8e 70-71,264
+src/shared/rpc-contract/skills/tool-center-skill-operation.ts
+  s_4084707188be87::t_688677b44ba753 1-194
+src/shared/skills/installation/skill-install-failure.ts
+  s_4084707188be87::t_57357760b162af 73-82
+src/shared/skills/sharing/skill-sharing-contract.ts
+  s_4084707188be87::t_cf2231d4d74410 11-12,83-91,94-95,105-108,121-122,138,154
+src/shared/xteam-skill-contract.ts
+  s_4084707188be87::t_989384629a8865 1,3,10-13,16-27,30-41,44-51,54-59,62-113,120-122
+tests/e2e/helpers/tool-center-o2-release.ts
+  s_4084707188be87::t_d7c60d66d8dd72 1-104
+tests/e2e/tool-center-desktop.spec.ts
+  s_4084707188be87::t_187803a566fb6a 1-763
+tests/e2e/tool-center-opencli-desktop.spec.ts
+  s_4084707188be87::t_225d1a8f0f96a4 1-119
+vendor/jdme-robot
+  s_6b4668f4ba21ba::t_1e859092e0a33a 1
+vendor/jft0m-plugin-jd
+  s_4084707188be87::t_41df3b1bb0943f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4823cc0a2b20c82b565cc7517afc27cc229c5c88",
+  "prompts": {},
+  "sessions": {
+    "s_4084707188be87": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a239a0-9ce9-71f3-baf7-f526ed241f5e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_6b4668f4ba21ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f8e-f87d-7971-9878-6ca4e7a6e042",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+src/main/usage/session-context-cost.ts
+  s_06dafab900deb3::t_8b67065cf9b7fe 36-38,61-62
+  s_06dafab900deb3::t_f8711b617a8f9d 3-7,29-35,39-41,53-60,63,65-83,147-150,168,215-217,223-233,239
+  s_06dafab900deb3::t_729577538dc61c 8,182,187
+  s_06dafab900deb3::t_b3d29e52ec1f07 64,169,240-242
+  s_06dafab900deb3::t_7bf314ca9b3b50 1,98-117,188-194
+  s_06dafab900deb3::t_b7d0511947c813 2,9-28,42-52,84-97,118-146,151-167,170-181,183-186,195-214,218-222,234-238,243-248
+src/main/bots/bot-session-instructions.ts
+  s_06dafab900deb3::t_729577538dc61c 1,75-78
+src/main/claude/structured/journal/claude-structured-session-journal-control.ts
+  s_06dafab900deb3::t_f8711b617a8f9d 1,43-48
+src/main/claude/structured/journal/claude-journal-translator-contract.ts
+  s_06dafab900deb3::t_47b2a8f5ef10f8 1
+  s_06dafab900deb3::t_8b67065cf9b7fe 27
+src/main/runtime/orca-runtime-bot-session-host.ts
+  s_06dafab900deb3::t_8b67065cf9b7fe 1
+src/main/runtime/agent-session/installation/structured-agent-session-host-assembly.ts
+  s_06dafab900deb3::t_729577538dc61c 1,173-187
+src/shared/session-usage/session-turn-usage.ts
+  s_06dafab900deb3::t_b7d0511947c813 1-2,9-13,40,249-251
+src/main/runtime/rpc/methods/bots-tool-skill-update.ts
+  s_06dafab900deb3::t_8b67065cf9b7fe 4
+src/shared/session-usage/session-context-cost.ts
+  s_06dafab900deb3::t_47b2a8f5ef10f8 1,85-120
+  s_06dafab900deb3::t_b7d0511947c813 2-32,35-37,43-84,121
+  s_06dafab900deb3::t_f8711b617a8f9d 33-34,38-42
+src/main/pi/rpc-runtime-registration.ts
+  s_06dafab900deb3::t_f8711b617a8f9d 1,22-28
+src/main/runtime/agent-session/launch/compose-structured-agent-launch.ts
+  s_06dafab900deb3::t_729577538dc61c 1-5,95,148-150,181-185,192-193,202
+src/main/bots/bot-managed-skill-launch.ts
+  s_06dafab900deb3::t_729577538dc61c 35,49,112-120,170-180,191-193
+  s_06dafab900deb3::t_47b2a8f5ef10f8 1
+src/main/bots/runtime-bot-managed-skill-launch.ts
+  s_06dafab900deb3::t_8b67065cf9b7fe 10-13
+  s_06dafab900deb3::t_47b2a8f5ef10f8 1-9,14-90
+src/main/claude/context-usage/claude-context-usage.ts
+  s_06dafab900deb3::t_8b67065cf9b7fe 14-17
+  s_06dafab900deb3::t_47b2a8f5ef10f8 4,55-56,66,73
+  s_06dafab900deb3::t_7bf314ca9b3b50 1,240,277-285
+  s_06dafab900deb3::t_84409bfe1b28bf 2,53-54,57-65,67-72
+  s_06dafab900deb3::t_87dc3f50a8296e 74-75
+src/main/codex/structured/journal/codex-turn-token-spend.ts
+  s_06dafab900deb3::t_f8711b617a8f9d 1,58-69,71-72
+src/shared/session-usage/session-usage-summary.ts
+  s_06dafab900deb3::t_84409bfe1b28bf 39-41,49
+  s_06dafab900deb3::t_47b2a8f5ef10f8 1,152-154,156
+  s_06dafab900deb3::t_b7d0511947c813 32,99
+src/main/usage/session-context-cost.test.ts
+  s_06dafab900deb3::t_7bf314ca9b3b50 28-153,171
+  s_06dafab900deb3::t_7c16aeaefed46d 1-27,154-170,172-182
+src/main/claude/structured/journal/claude-structured-journal-translation.ts
+  s_06dafab900deb3::t_84409bfe1b28bf 1,219-223
+src/main/codex/structured/acquisition/codex-structured-session-acquire.ts
+  s_06dafab900deb3::t_f8711b617a8f9d 1,157-160
+src/main/claude/structured/lifecycle/claude-structured-session-acquisition.ts
+  s_06dafab900deb3::t_42dbf46f49a80b 229
+src/main/usage/session-turn-usage-store.ts
+  s_06dafab900deb3::t_c665e3c6387b88 127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4e3ac3ad103e628188ad6b4fba3f2a7e2746514f",
+  "prompts": {},
+  "sessions": {
+    "s_06dafab900deb3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23a6d-a467-72a1-8060-8b05b6a5d3b6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

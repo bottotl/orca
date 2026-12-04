@@ -1,0 +1,21 @@
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.test.ts
+  s_65c8c16ac3cbb4::t_a245732a72f442 508-511,556
+  s_65c8c16ac3cbb4::t_b8caa8ff2c5b7c 542
+  s_65c8c16ac3cbb4::t_6406a8ce3332df 462-507,512-541,543-555,557-563
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b46acc5e353c3711507a6e9ee5ef13456bcecedc",
+  "prompts": {},
+  "sessions": {
+    "s_65c8c16ac3cbb4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7e513d10-1f89-42d4-91f2-278294881bd6",
+        "model": "JoyAI-Code-1.6"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+src/renderer/src/components/group-chat/use-group-composer-drop.ts
+  s_04adf043a2bdd6::t_3fc9ff984044d8 28-29,69-72,78-80,98-102
+  s_04adf043a2bdd6::t_ebd8bab5a693fe 1-27,30-68,73-77,81-97,103-109
+src/renderer/src/components/pull-request-page/mentions/textarea.tsx
+  s_04adf043a2bdd6::t_ebd8bab5a693fe 33,36,166
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  s_04adf043a2bdd6::t_3fc9ff984044d8 162-165
+  s_04adf043a2bdd6::t_ebd8bab5a693fe 1-2,136-137,149-155,187-190,242
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "060eedf074f6ae4e2d3c3e0635d5792e0a633c91",
+  "prompts": {},
+  "sessions": {
+    "s_04adf043a2bdd6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fad-1930-7b83-8d43-05cb5cd7838a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

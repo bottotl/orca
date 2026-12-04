@@ -1,0 +1,85 @@
+src/main/runtime/rpc/server/runtime-rpc-mobile-paired-desktop-methods.ts
+  s_171c4541479320::t_91501c60fb3b1e 18
+src/main/runtime/push/desktop-push-service.ts
+  s_171c4541479320::t_8c9d3db93942ac 23,111,127
+  s_171c4541479320::t_1d2b4c3c8326af 15,142
+src/shared/rpc-contract/notifications/notifications-params.ts
+  s_171c4541479320::t_19a7e96e783c0f 3,10-12
+  s_171c4541479320::t_69c846c16c1036 13
+mobile/src/bots/items/live-activity/bot-live-activity-state.ts
+  s_171c4541479320::t_88c773ebaf65d6 1-4
+src/main/runtime/rpc/methods/notifications/notifications.ts
+  s_171c4541479320::t_91501c60fb3b1e 5,55-57,59-60,62-63
+  s_171c4541479320::t_19a7e96e783c0f 10,58,61
+mobile/src/bots/items/live-activity/bot-live-activity-store.ts
+  s_171c4541479320::t_512fe679ff666f 5-7,9-10,15-18,21-22
+src/main/runtime/push/bot-live-activity-push-service.ts
+  s_171c4541479320::t_91501c60fb3b1e 1-9,12-13,27-37,40-41,44-70,74-75,86-109,111-118,120,128-130,132-133,140,147-148,150-151,153-158,161-166,168-187,189-192,194-209,213-220,222-233
+  s_171c4541479320::t_19a7e96e783c0f 10,14-26
+  s_171c4541479320::t_9ff2701bdf85b7 11,43,76-85
+  s_171c4541479320::t_85d4700ea3aa7f 38-39,42,71-73,110,119,121-127,131,134-139,141-146,149,152,159-160,167,188,193,210-212,221
+mobile/modules/orca-bot-live-activity/ios/OrcaBotLiveActivityModule.swift
+  s_171c4541479320::t_dd037df86beefc 37,40,44-48,78-80,82-87,111-116
+src/main/runtime/push/push-gateway-client.ts
+  s_171c4541479320::t_91501c60fb3b1e 20,25-27,129-135
+  s_171c4541479320::t_49a328d5d8f594 136-137
+cloud/apps/push/src/http/live-activity-send.ts
+  s_171c4541479320::t_cdebbb79db5df5 1-36
+src/main/runtime/rpc/server/pairing/device-entry.ts
+  s_171c4541479320::t_09b6250934bdcd 4,39
+mobile/modules/orca-bot-live-activity/ios/BotLiveActivityAttributes.swift
+  s_171c4541479320::t_dd037df86beefc 17
+src/shared/notifications/bot-live-activity-push.ts
+  s_171c4541479320::t_09b6250934bdcd 1-26
+mobile/src/bots/items/live-activity/bot-live-activity-native.ts
+  s_171c4541479320::t_dd037df86beefc 13-17
+src/shared/bots/bot-live-activity-state.ts
+  s_171c4541479320::t_88c773ebaf65d6 1-45
+cloud/apps/push/src/providers/apns/apns-client.ts
+  s_171c4541479320::t_cdebbb79db5df5 65,80-108,110-116
+mobile/src/bots/items/live-activity/sync-live-activity-tokens.ts
+  s_171c4541479320::t_19a7e96e783c0f 33
+  s_171c4541479320::t_512fe679ff666f 1-32,34-43
+src/main/runtime/rpc/server/pairing/device-registry-row-validation.ts
+  s_171c4541479320::t_09b6250934bdcd 5,101
+mobile/src/bots/items/live-activity/MobileBotLiveActivitySync.tsx
+  s_171c4541479320::t_512fe679ff666f 12,25-28,30,33-36,38-66
+  s_171c4541479320::t_149ffdf3c06033 37,67
+cloud/apps/push/src/http/live-activity-send.test.ts
+  s_171c4541479320::t_b95d2440a9f62f 1,3-25,27-42,46-66,70-78
+  s_171c4541479320::t_d3ca66a9d60d5d 2,26,43-45,67-69
+cloud/apps/push/src/push-server.ts
+  s_171c4541479320::t_cdebbb79db5df5 42,83-85,89,190-198
+src/main/runtime/rpc/server/pairing/device-registry-store.ts
+  s_171c4541479320::t_8c9d3db93942ac 149-158
+cloud/README.md
+  s_171c4541479320::t_19a7e96e783c0f 55-60
+mobile/src/bots/items/live-activity/MobileBotLiveActivityRow.tsx
+  s_171c4541479320::t_449d987b8882af 46
+mobile/src/i18n/locales/en.json
+  s_171c4541479320::t_195724e4ee58b3 7141
+mobile/src/i18n/locales/zh-Hant.json
+  s_171c4541479320::t_b20b415855526c 5847
+mobile/src/i18n/locales/zh.json
+  s_171c4541479320::t_d188160f3a1119 7315
+src/main/runtime/push/push-test-result.ts
+  s_171c4541479320::t_41a656d7f25f47 1-5,7,40-61
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_171c4541479320::t_7df897dac42033 975,2604
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a88f11e21fad2fac3a414cf311bd2576b873185e",
+  "prompts": {},
+  "sessions": {
+    "s_171c4541479320": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2404b-9ea8-73c0-937b-0e7af33adb5c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

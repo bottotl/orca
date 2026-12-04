@@ -1,0 +1,127 @@
+src/main/runtime/rpc/methods/xingyun.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 3,5,16
+src/cli/automations/automation-trigger-options.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 1,52-56
+src/renderer/src/components/bots/apps/bot-business-apps.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 3-6,73
+src/main/runtime/group-chat/group-conversation-files.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 27,86,178-186,199,214,248-262
+  s_b2fb3090591c63::t_cf3deb49109703 263
+src/main/xingyun/joytest-create.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 1-159
+src/shared/group-chat/group-attachment.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 31
+src/cli/skills/bundled-skill-guides.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 133,2093-2094,2292,3133
+mobile/src/i18n/locales/en.json
+  s_b2fb3090591c63::t_4b21571e9a51c5 6927
+src/shared/bots/bot-template-catalog/main-dot.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 79
+src/shared/bots/bot-xingyun-kickoff.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 2
+src/main/runtime/group-chat/group-delivery-reply.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 87,101
+mobile/src/i18n/en-runtime-required.json
+  s_b2fb3090591c63::t_4b21571e9a51c5 1255
+skill-guides/baymax-project-organization.md
+  s_b2fb3090591c63::t_4b21571e9a51c5 34
+src/shared/bot-event-sources.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 2,34,73
+src/main/bots/issue-routing/bot-issue-events.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 1,49-51
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  s_b2fb3090591c63::t_4b21571e9a51c5 1-2,136-137,149-155,162-165,187-190,242
+src/main/runtime/group-chat/group-session-context.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 89-91,94-95,102
+src/main/xingyun/joytest-create.test.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 1-235
+src/renderer/src/i18n/locales/en.json
+  s_b2fb3090591c63::t_4b21571e9a51c5 35225
+src/cli/workspaces/tasks-defect-create.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 36,41-48,51-52,55
+src/main/runtime/group-chat/group-delivery-turn-body.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 142
+src/main/runtime/rpc/methods/bots-connectors.test.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 3,22-28,30-37,43,53-57,61,66-75
+skill-guides/baymax-cli/references/issue-handoff.md
+  s_b2fb3090591c63::t_4b21571e9a51c5 3
+src/shared/bundled-skill-install-projections.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 15
+src/cli/specs/session.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 110,118,123,125
+src/main/xingyun/joytest-create-receipt.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 1-112
+mobile/src/i18n/locales/zh.json
+  s_b2fb3090591c63::t_4b21571e9a51c5 7250
+src/main/runtime/rpc/methods/bots-connectors.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 1,130-143
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 16,18
+src/main/runtime/group-chat/group-bot-chat-task-complete.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 49,65
+src/renderer/src/components/group-chat/use-group-composer-drop.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 1-109
+src/renderer/src/components/settings/bots/BotConnectorsSection.tsx
+  s_b2fb3090591c63::t_4b21571e9a51c5 95
+src/cli/specs/bot-issue-routing.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 6
+src/renderer/src/i18n/locales/zh.json
+  s_b2fb3090591c63::t_4b21571e9a51c5 28161
+skills/baymax-project-organization/SKILL.md
+  s_b2fb3090591c63::t_4b21571e9a51c5 34
+src/cli/workspaces/tasks.test.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 13,20,604-636
+  s_b2fb3090591c63::t_725d206320aab3 637
+skill-guides/baymax-cli.md
+  s_b2fb3090591c63::t_4b21571e9a51c5 116
+src/main/runtime/rpc/methods/bots-issue-routing.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 1,67,82-85,104-109
+src/main/superagent/verify-builtin-connectors.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 26,33,89,100,123,127,142,158
+src/cli/specs/tasks.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 10,14,16
+skill-guides/baymax-cli/references/integrations.md
+  s_b2fb3090591c63::t_4b21571e9a51c5 379-380
+skills/baymax-work-intent/SKILL.md
+  s_b2fb3090591c63::t_4b21571e9a51c5 26,31-32
+src/main/runtime/group-chat/group-delivery-bot.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 153-156,266
+src/main/superagent/builtin-connectors.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 16
+src/renderer/src/components/pull-request-page/mentions/textarea.tsx
+  s_b2fb3090591c63::t_4b21571e9a51c5 33,36,166
+src/main/runtime/rpc/methods/bots-issue-routing-rules.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 1,33-38,161,177
+src/shared/bots/bot-business-connector-settings.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 30-33,48-55
+src/shared/xingyun/xingyun-create-defect.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 15-17
+src/cli/workspaces/session.test.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 485-495,501
+src/main/bots/bot-preamble.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 22,55
+src/cli/workspaces/session-files.ts
+  s_b2fb3090591c63::t_4b21571e9a51c5 39,107,124
+resources/skills/current-manifest.json
+  s_b2fb3090591c63::t_b04ad7c232123a 39,43,46-48,71,75,78-80
+resources/skills/released-digests.json
+  s_b2fb3090591c63::t_e01695595187a2 38,42-43,50-52
+src/renderer/src/i18n/en-runtime-required.json
+  s_b2fb3090591c63::t_247b476d74e4bc 3535
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fee2dbb5b1c24c5edf18d5e1dd26433fea316e66",
+  "prompts": {},
+  "sessions": {
+    "s_b2fb3090591c63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa8-f662-7841-913a-d7214421c2ce",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+src/main/usage/skill-catalog-usage.ts
+  s_7a35d212129405::t_ed36e571168c1b 12,54-58,88-89,92-93,110,125-143,148,150-167
+  s_7a35d212129405::t_49e3fe49507688 149
+  s_7a35d212129405::t_67e471e2265bc6 168
+src/renderer/src/components/skills/catalog/SkillCatalogDetail.tsx
+  s_7a35d212129405::t_10bb037a8062ed 1-109,113,117-164,168-209
+  s_7a35d212129405::t_49e3fe49507688 110-112,114-116,165-167
+src/shared/rpc-contract/skill-catalog-usage-params.ts
+  s_7a35d212129405::t_ed36e571168c1b 36-44
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  s_7a35d212129405::t_480439b6f2d070 2,90,117
+  s_7a35d212129405::t_f8dbdb389536d7 31,66,83
+  s_7a35d212129405::t_49e3fe49507688 12-26,28-30,32-33,36-65,67-82,84-89,91-116,118
+src/main/usage/skill-catalog-usage.test.ts
+  s_7a35d212129405::t_c343a3ca5acd22 11,88,101,122-168,176-212,214
+  s_7a35d212129405::t_49e3fe49507688 1-4,169-175
+  s_7a35d212129405::t_588efa1c44bd6b 213,215
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_7a35d212129405::t_10bb037a8062ed 16,114-115,119-123,199,208
+  s_7a35d212129405::t_49e3fe49507688 139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "16a72583fe5fe02382c32c18ee927d591b2a46f4",
+  "prompts": {},
+  "sessions": {
+    "s_7a35d212129405": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23c5a-a882-74c1-a931-8e42228d94d5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

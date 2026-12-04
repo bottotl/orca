@@ -1,0 +1,64 @@
+src/renderer/src/components/skills/catalog/SkillRow.tsx
+  s_ea79e8c1ab2f43::t_ff9ecdb5cc7034 211-214,226,240-243,264-269,280-283
+  s_ea79e8c1ab2f43::t_cbac0cfd744863 3,28,186,207,209-210,270-279,284-285
+  s_ea79e8c1ab2f43::t_a2a1a6c704e636 286
+src/renderer/src/web/cloud-workbench-route.test.ts
+  s_ea79e8c1ab2f43::t_ff9ecdb5cc7034 53-57,61
+src/renderer/src/components/skills/catalog/ToolCenterSkillOverview.test.tsx
+  s_ea79e8c1ab2f43::t_ff9ecdb5cc7034 109,112-117,131,133
+  s_ea79e8c1ab2f43::t_5e9ae67601e8ef 167-182
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_ea79e8c1ab2f43::t_ff9ecdb5cc7034 125-134
+  s_ea79e8c1ab2f43::t_cbac0cfd744863 122
+  s_ea79e8c1ab2f43::t_0b40af7dc61af1 123-124,179
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_ea79e8c1ab2f43::t_ff9ecdb5cc7034 130-134,157,159-165
+  s_ea79e8c1ab2f43::t_cbac0cfd744863 2-3,16,109,123,125-129,136-139,141-149,152-156,174,207
+  s_ea79e8c1ab2f43::t_f7c3b35108de28 140
+src/renderer/src/i18n/locales/zh.json
+  s_ea79e8c1ab2f43::t_aaa2e1d54979e0 33765-33766,33794
+  s_ea79e8c1ab2f43::t_5c89c95d7fdf19 33793
+src/renderer/src/components/skills/catalog/ToolCenterSkillOverview.tsx
+  s_ea79e8c1ab2f43::t_6ad02dc661ecee 2,15,20,64-65,138-141,143-147,149-156,158-164,166,168-169,172,174-176,182-190,193-198,200-201,205-229,231,235-237,243-255,257-259,266-269,275,290-298,304,307-308,311-312,316,319,321,323-327,329-331,335-336,340-342,344,350-351,354-355
+  s_ea79e8c1ab2f43::t_5c89c95d7fdf19 142,148,165,191-192,199,230,256,270-274,276-289
+  s_ea79e8c1ab2f43::t_ff9ecdb5cc7034 202-204,232-234,238-242,260-265,332-334,337-339,345-349
+src/renderer/src/components/skills/catalog/SkillsList.tsx
+  s_ea79e8c1ab2f43::t_cbac0cfd744863 3,153-156
+src/renderer/src/components/skills/catalog/SkillUsageMeters.tsx
+  s_ea79e8c1ab2f43::t_6ad02dc661ecee 1-32,34-42
+  s_ea79e8c1ab2f43::t_ff9ecdb5cc7034 33
+src/renderer/src/i18n/locales/en.json
+  s_ea79e8c1ab2f43::t_aaa2e1d54979e0 39864-39865,39893
+  s_ea79e8c1ab2f43::t_5c89c95d7fdf19 39892
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  s_ea79e8c1ab2f43::t_ff9ecdb5cc7034 32-39,88,115
+src/renderer/src/components/skills/catalog/ToolCenterXTeamBrowse.test.tsx
+  s_ea79e8c1ab2f43::t_ff9ecdb5cc7034 108-109
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_ea79e8c1ab2f43::t_ff9ecdb5cc7034 97-98,100,103-106,115
+  s_ea79e8c1ab2f43::t_aaa2e1d54979e0 2,75-88,90,92-96,107,109-114,116,118-126,129-130
+  s_ea79e8c1ab2f43::t_a565b6518f39df 99,101-102
+src/renderer/src/components/skills/catalog/SkillTileIcon.tsx
+  s_ea79e8c1ab2f43::t_aaa2e1d54979e0 1-10,15-17,19,21-24
+  s_ea79e8c1ab2f43::t_cbac0cfd744863 11-14,18
+  s_ea79e8c1ab2f43::t_c5f312dd8edd30 20
+src/renderer/src/components/skills/catalog/SkillCatalogDetail.tsx
+  s_ea79e8c1ab2f43::t_ff9ecdb5cc7034 81-84,117-120
+  s_ea79e8c1ab2f43::t_6ad02dc661ecee 15,22,29,35,40,54,65,77-80,85-87,89,103,105,107-116,121-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f738144f14a9db87e33d23c6c82bd791475c4ddf",
+  "prompts": {},
+  "sessions": {
+    "s_ea79e8c1ab2f43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ccb-e75d-7c80-a247-f1700cb04738",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

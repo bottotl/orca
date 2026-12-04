@@ -1,0 +1,191 @@
+src/main/usage/skill-catalog-usage.ts
+  s_cfbf1ae53ef878::t_11664ded0d93dc 126-127
+  s_cfbf1ae53ef878::t_f608680cdd5505 19,111-119
+  s_cfbf1ae53ef878::t_4e02f77f93025e 88-89
+  s_cfbf1ae53ef878::t_e0d7ee9a86ed6a 6,20-24
+src/main/codex/structured/journal/codex-structured-journal-contracts.ts
+  s_cfbf1ae53ef878::t_b8c9063b1c0c6b 50
+src/shared/tool-center/platform-skill-policy.ts
+  s_cfbf1ae53ef878::t_f608680cdd5505 23-26
+  s_cfbf1ae53ef878::t_48e58a6ceaefee 10
+  s_cfbf1ae53ef878::t_55f16943061bed 9
+src/main/runtime/rpc/methods/skills/skill-papercut-methods.ts
+  s_cfbf1ae53ef878::t_bb7e2bef669336 25,36-37,40,48
+src/main/codex/structured/acquisition/codex-structured-session-acquire.ts
+  s_cfbf1ae53ef878::t_b8c9063b1c0c6b 279-280
+  s_cfbf1ae53ef878::t_2dc9f54281a6c8 17-20,64-67,84,281
+src/main/codex/structured/catalog/codex-structured-applied-settings.ts
+  s_cfbf1ae53ef878::t_b8c9063b1c0c6b 74-77
+src/cli/specs/skills.ts
+  s_cfbf1ae53ef878::t_8b128dc6b1e89b 109-113
+  s_cfbf1ae53ef878::t_f608680cdd5505 120-122
+  s_cfbf1ae53ef878::t_cb4f387d27ec77 90-91,95
+  s_cfbf1ae53ef878::t_11664ded0d93dc 98-108
+src/main/usage/skill-replay.ts
+  s_cfbf1ae53ef878::t_c0e41403e7abb5 31-32,89-94
+  s_cfbf1ae53ef878::t_f608680cdd5505 2-5,11-14,45-50,79-81,95-97,101-104,116-119
+  s_cfbf1ae53ef878::t_dca3d1890648d1 30,33-35
+  s_cfbf1ae53ef878::t_bb441b8451d392 1,6-10,15-29,36-44,51-78,82-88,98-100,105-115,120-129
+src/main/bots/bot-managed-skill-launch.ts
+  s_cfbf1ae53ef878::t_55f16943061bed 73-74,211-216
+  s_cfbf1ae53ef878::t_f608680cdd5505 83-92
+  s_cfbf1ae53ef878::t_cb4f387d27ec77 5,76,80,200
+  s_cfbf1ae53ef878::t_c649bcfa24c122 210
+src/shared/agent-session-caller-method.ts
+  s_cfbf1ae53ef878::t_55f16943061bed 51
+src/cli/skills/skill-guide-get.ts
+  s_cfbf1ae53ef878::t_55f16943061bed 137-144
+src/renderer/src/components/skills/catalog/ToolCenterSkillOverview.tsx
+  s_cfbf1ae53ef878::t_69700534961141 1,150-151,201-202
+  s_cfbf1ae53ef878::t_c3b1cde46e09ac 18,200,367
+  s_cfbf1ae53ef878::t_f608680cdd5505 130-134,190-197
+  s_cfbf1ae53ef878::t_c0e41403e7abb5 170-175
+  s_cfbf1ae53ef878::t_263c5158605e62 169,188-189,198-199
+src/main/usage/managed-skill-resource-usage.ts
+  s_cfbf1ae53ef878::t_cb4f387d27ec77 1-7,10-16,18,21-24,26-29,31-34,47,52
+  s_cfbf1ae53ef878::t_c649bcfa24c122 9,17,19-20,25,48-51
+  s_cfbf1ae53ef878::t_f608680cdd5505 35-46
+  s_cfbf1ae53ef878::t_48e58a6ceaefee 8,30
+src/shared/session-usage/session-turn-usage.ts
+  s_cfbf1ae53ef878::t_bb441b8451d392 1-2,45
+src/renderer/src/i18n/locales/zh.json
+  s_cfbf1ae53ef878::t_11664ded0d93dc 33627-33635
+  s_cfbf1ae53ef878::t_c3b1cde46e09ac 33660-33661,33873-33878
+  s_cfbf1ae53ef878::t_4e02f77f93025e 33867-33868
+  s_cfbf1ae53ef878::t_8f0029e1760bdc 33869-33872
+src/renderer/src/i18n/locales/en.json
+  s_cfbf1ae53ef878::t_c3b1cde46e09ac 40005-40006,40082-40087
+  s_cfbf1ae53ef878::t_4e02f77f93025e 40076-40077
+  s_cfbf1ae53ef878::t_11664ded0d93dc 39972-39980
+  s_cfbf1ae53ef878::t_14e713c90290f0 40078-40081
+src/cli/skills/skills.ts
+  s_cfbf1ae53ef878::t_8b128dc6b1e89b 32-37
+  s_cfbf1ae53ef878::t_11664ded0d93dc 1-2,9,26-31
+  s_cfbf1ae53ef878::t_bb7e2bef669336 39,43-44
+src/main/runtime/rpc/methods/session-usage.ts
+  s_cfbf1ae53ef878::t_11664ded0d93dc 10-12,77-86
+  s_cfbf1ae53ef878::t_d4068d105726dc 87-88
+src/shared/rpc-contract/skills/skill-papercut-params.ts
+  s_cfbf1ae53ef878::t_f608680cdd5505 32-35,57-60
+  s_cfbf1ae53ef878::t_bb7e2bef669336 47-55,65-66
+src/main/usage/session-context-journal-cost.ts
+  s_cfbf1ae53ef878::t_c0e41403e7abb5 123-129
+  s_cfbf1ae53ef878::t_dca3d1890648d1 37,54-55,61-62,122
+  s_cfbf1ae53ef878::t_bb441b8451d392 1,38-39,42,57-60,63-66,69-71,134-141,145-146
+  s_cfbf1ae53ef878::t_f608680cdd5505 130-133,157-161
+  s_cfbf1ae53ef878::t_755e44d43015ad 56,147-148
+src/main/skills/tool-center/load-managed-skill.ts
+  s_cfbf1ae53ef878::t_f608680cdd5505 44,50-56
+  s_cfbf1ae53ef878::t_55f16943061bed 1,3,16,29-32
+  s_cfbf1ae53ef878::t_cb4f387d27ec77 14,34-35,39,46,58
+src/renderer/src/components/skills/catalog/SkillPapercuts.tsx
+  s_cfbf1ae53ef878::t_c3b1cde46e09ac 8-9,20,25,30-31,34,46,53,65
+  s_cfbf1ae53ef878::t_f608680cdd5505 11-14,39-45,66-68
+src/renderer/src/components/skills/catalog/SkillCatalogDetail.tsx
+  s_cfbf1ae53ef878::t_11664ded0d93dc 23,204
+  s_cfbf1ae53ef878::t_c3b1cde46e09ac 195
+src/renderer/src/components/skills/catalog/SkillEvaluation.tsx
+  s_cfbf1ae53ef878::t_c3b1cde46e09ac 4,65-66
+src/renderer/src/components/skills/catalog/platform-skill-overview.ts
+  s_cfbf1ae53ef878::t_4e02f77f93025e 65
+  s_cfbf1ae53ef878::t_c3b1cde46e09ac 42,44,52,76,78-83,96-97
+src/main/codex/structured/session-lifecycle/codex-structured-session-journal.ts
+  s_cfbf1ae53ef878::t_b8c9063b1c0c6b 59,74
+  s_cfbf1ae53ef878::t_859dfb1b94f07f 1-2,96-124
+src/cli/dispatch/handler-group-manifest.ts
+  s_cfbf1ae53ef878::t_11664ded0d93dc 264
+  s_cfbf1ae53ef878::t_8b128dc6b1e89b 265
+src/main/codex/structured/session-lifecycle/codex-structured-session-open-context.ts
+  s_cfbf1ae53ef878::t_c649bcfa24c122 4,29-31
+src/renderer/src/components/skills/catalog/SkillReplayResults.tsx
+  s_cfbf1ae53ef878::t_f608680cdd5505 11-18,28-31,33-35,38-45,52-55,67-69,74-84
+  s_cfbf1ae53ef878::t_11664ded0d93dc 1-10,19-27,32,36-37,46-51,56-66,70-73,85-88
+src/cli/skills/load-managed-skill-command.ts
+  s_cfbf1ae53ef878::t_f608680cdd5505 31-38,49-55,59
+  s_cfbf1ae53ef878::t_55f16943061bed 8,11-12,17,20,23-30,39-40
+  s_cfbf1ae53ef878::t_cb4f387d27ec77 16,19,21,41-48,56-57
+src/main/usage/session-context-cost.ts
+  s_cfbf1ae53ef878::t_f608680cdd5505 43-46,153-154
+  s_cfbf1ae53ef878::t_cb4f387d27ec77 18
+  s_cfbf1ae53ef878::t_1ff42feab5934f 160,183
+src/shared/rpc-contract/skills/skills-load-params.ts
+  s_cfbf1ae53ef878::t_f608680cdd5505 5-19
+  s_cfbf1ae53ef878::t_cb4f387d27ec77 20,25-26
+  s_cfbf1ae53ef878::t_55f16943061bed 21,24,32
+src/main/usage/skill-papercuts.test.ts
+  s_cfbf1ae53ef878::t_f608680cdd5505 117-122
+  s_cfbf1ae53ef878::t_8b128dc6b1e89b 128-131
+  s_cfbf1ae53ef878::t_48e58a6ceaefee 98
+src/main/usage/session-context-cost.test.ts
+  s_cfbf1ae53ef878::t_8b128dc6b1e89b 299,343,419,423-424,486,495-500,502
+src/renderer/src/components/skills/catalog/SkillUsageSignals.tsx
+  s_cfbf1ae53ef878::t_f608680cdd5505 43-50,56-72,86-90,105-108,111-116
+  s_cfbf1ae53ef878::t_c3b1cde46e09ac 1-21,36-42,75-85,91-104,109-110,117-122
+  s_cfbf1ae53ef878::t_4e02f77f93025e 22-35
+  s_cfbf1ae53ef878::t_96521a307144cb 51-55,73-74
+src/shared/rpc-contract/skill-catalog-usage-params.ts
+  s_cfbf1ae53ef878::t_f608680cdd5505 39-43,57-62
+  s_cfbf1ae53ef878::t_4e02f77f93025e 54-55
+  s_cfbf1ae53ef878::t_322a8e34d5869a 56,63,74-75
+  s_cfbf1ae53ef878::t_bb441b8451d392 2
+  s_cfbf1ae53ef878::t_963bfa5c12d9e2 46-48
+src/main/codex/structured/journal/codex-turn-token-spend.ts
+  s_cfbf1ae53ef878::t_f608680cdd5505 115-134,138-147
+  s_cfbf1ae53ef878::t_fcdb8102511cd2 15-51
+  s_cfbf1ae53ef878::t_da9301c4cee431 2-3,70-71,110-114,135-136
+  s_cfbf1ae53ef878::t_9b0b8ffea99469 1,52
+src/renderer/src/components/skills/catalog/ToolCenterSkillOverview.test.tsx
+  s_cfbf1ae53ef878::t_69700534961141 147-149,260-262
+  s_cfbf1ae53ef878::t_c0e41403e7abb5 28-29,37,52-53,118-121,124-141,166-175,202-207
+src/main/codex/structured/session-lifecycle/codex-structured-session-start.ts
+  s_cfbf1ae53ef878::t_b8c9063b1c0c6b 108
+src/main/codex/structured/journal/codex-structured-journal-translation.ts
+  s_cfbf1ae53ef878::t_da9301c4cee431 189,191
+  s_cfbf1ae53ef878::t_fcdb8102511cd2 4,88-91,190,195
+src/main/usage/skill-catalog-usage.test.ts
+  s_cfbf1ae53ef878::t_48e58a6ceaefee 84,239
+  s_cfbf1ae53ef878::t_f608680cdd5505 395-403,405-408,410-416,424-427
+  s_cfbf1ae53ef878::t_8b128dc6b1e89b 389-394,404,409,417-423,428-432
+src/main/usage/skill-papercuts.ts
+  s_cfbf1ae53ef878::t_bb7e2bef669336 7-8,31,66,68-72,74
+  s_cfbf1ae53ef878::t_8b128dc6b1e89b 30,41,49-50,56,65,67,73
+  s_cfbf1ae53ef878::t_f608680cdd5505 77-78
+  s_cfbf1ae53ef878::t_bdfbba85d9b9cb 75
+src/shared/rpc-contract/skills/skill-replay-params.ts
+  s_cfbf1ae53ef878::t_bb441b8451d392 1-8,18-41
+  s_cfbf1ae53ef878::t_f608680cdd5505 9-17
+src/shared/session-usage/session-context-cost.ts
+  s_cfbf1ae53ef878::t_cb4f387d27ec77 26-29,35
+  s_cfbf1ae53ef878::t_bb441b8451d392 56-62
+  s_cfbf1ae53ef878::t_eae269829c2ec5 44
+src/main/usage/skill-ops-replay.test.ts
+  s_cfbf1ae53ef878::t_4245f51774dfbc 1-2,4-6,12-13,16-18,22-26,31-68,84,89-98,105,116-135,140,147-153,165,169-171,181-184,191,194-195,197,200-202,213-216,219-228,235,249,257-264
+  s_cfbf1ae53ef878::t_f608680cdd5505 14-15,27-30,69-83,85-88,99-104,106-115,141-146,166,168,174-180,185-190,192-193,198-199,203-208,229-234,236-248,250-252,254-256
+  s_cfbf1ae53ef878::t_f77285b085862e 3,19-21,154-164,167,172-173
+  s_cfbf1ae53ef878::t_c0e41403e7abb5 7-11,136-139,196
+  s_cfbf1ae53ef878::t_dca3d1890648d1 209-212,217-218,253
+src/main/runtime/rpc/methods/skills/managed-skill-methods.ts
+  s_cfbf1ae53ef878::t_ad9bcc09164df4 1-59
+src/main/runtime/rpc/methods/skills/skills.ts
+  s_cfbf1ae53ef878::t_2551138acd335a 2,69
+src/main/usage/skill-usage-observations.ts
+  s_cfbf1ae53ef878::t_e522ab4cb1bd99 1-212
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_cfbf1ae53ef878::t_cca965a2cb6bc2 1153-1154,2885,2930
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "82fc9179a95fc1fde009b47a22c59315c028b556",
+  "prompts": {},
+  "sessions": {
+    "s_cfbf1ae53ef878": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23f0d-8e73-70c3-bb0f-f3df25c1aecb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

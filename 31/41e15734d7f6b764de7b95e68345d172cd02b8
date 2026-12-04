@@ -1,0 +1,40 @@
+src/cli/skills/bundled-skill-guides.ts
+  s_be3013f0ee285e::t_909a059997f77e 2090-2091
+src/cli/workspaces/tasks-defect-create.ts
+  s_be3013f0ee285e::t_909a059997f77e 42-48,51-52,55
+  s_be3013f0ee285e::t_592cf07be8af74 36,41
+src/main/xingyun/joytest-create-receipt.ts
+  s_be3013f0ee285e::t_909a059997f77e 5,14-20,22-23,25
+  s_be3013f0ee285e::t_d2b6eea4260f7a 1-4,6-13,21,24,26-112
+src/main/xingyun/joytest-create.test.ts
+  s_be3013f0ee285e::t_efe4a072a0da1d 1-235
+src/cli/workspaces/tasks.test.ts
+  s_be3013f0ee285e::t_3b8a8211925274 20
+  s_be3013f0ee285e::t_de2699d53c8f7e 13,604-637
+skill-guides/baymax-cli/references/integrations.md
+  s_be3013f0ee285e::t_909a059997f77e 379-380
+src/cli/specs/tasks.ts
+  s_be3013f0ee285e::t_1bab30af6f5c50 10,14,16
+src/main/runtime/rpc/methods/xingyun.ts
+  s_be3013f0ee285e::t_fecedb64b3fa7d 3,5,16
+src/main/xingyun/joytest-create.ts
+  s_be3013f0ee285e::t_64a15e4fc2db74 1-159
+src/shared/xingyun/xingyun-create-defect.ts
+  s_be3013f0ee285e::t_28c2881931e348 15-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3141e15734d7f6b764de7b95e68345d172cd02b8",
+  "prompts": {},
+  "sessions": {
+    "s_be3013f0ee285e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24025-be95-70d0-bb13-3b45b4ef0437",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

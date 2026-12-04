@@ -1,0 +1,49 @@
+src/main/node-runtime/oxygense-readiness.ts
+  s_2e634bbf6da90a::t_9a788bbc507e64 2,64
+src/renderer/src/components/status-bar/jd-tools-health-build-sources.ts
+  s_2e634bbf6da90a::t_fe28f98f4944e1 140-142
+src/renderer/src/components/status-bar/jd-tools-health-build.test.ts
+  s_d5cfeb384e26b5::t_fa7ac1aaf435a4 1-53
+src/renderer/src/components/status-bar/jd-tools-health-copy.ts
+  s_2e634bbf6da90a::t_148e095df7f9ea 24,32,49-51,55,97-99,104-109,112,114,117-127,172-174
+src/renderer/src/components/status-bar/jd-tools-health-model.ts
+  s_2e634bbf6da90a::t_4a9617b49239bb 5,55,246-251,256-258
+src/renderer/src/components/status-bar/jd-tools-health-panel.tsx
+  s_2e634bbf6da90a::t_0a83c5f8a026f2 82-96,299,301-304,338
+src/renderer/src/components/status-bar/use-jd-tool-install-phases.ts
+  s_2e634bbf6da90a::t_0400c066181063 94-98,110
+src/renderer/src/components/status-bar/use-jd-tools-health.ts
+  s_2e634bbf6da90a::t_9fd92be6c1299d 2,14,16,42,46,53-68,109,132
+src/renderer/src/i18n/locales/en.json
+  s_2e634bbf6da90a::t_914a6ccd456bda 39911-39912,39938-39940
+src/renderer/src/i18n/locales/zh.json
+  s_2e634bbf6da90a::t_55b7d439b19403 33664-33665,33691-33693
+src/shared/jd-tool-setup.ts
+  s_2e634bbf6da90a::t_e0d5946543174f 18
+src/shared/jd-tools-health-window.ts
+  s_2e634bbf6da90a::t_c8987372564155 15,17-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d047764cafce93bdf8bb71af46be98021aada0ad",
+  "prompts": {},
+  "sessions": {
+    "s_2e634bbf6da90a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24027-24e7-7a22-a018-95068e9eb9c7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_d5cfeb384e26b5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ff1-a337-72c3-8c6d-bea350e875f0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

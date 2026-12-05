@@ -1,0 +1,19 @@
+src/renderer/src/components/dots/container/dots-starter-bot.test.ts
+  s_2572aa16862c55::t_ee9dbf7b82f228 5,8,54-55,60,63-105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "85d5552eea226c5125cd347785bf48297149677c",
+  "prompts": {},
+  "sessions": {
+    "s_2572aa16862c55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24591-4f0a-7132-b181-732918cf34d1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

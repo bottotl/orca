@@ -1,0 +1,20 @@
+src/renderer/src/components/native-chat/viewport/scroll/use-native-chat-transcript-scroll.ts
+  s_b5a87142137b7a::t_27da84e17a5a27 6,98-113
+  s_b5a87142137b7a::t_9edf0f56b1309f 114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9cc02d2bbc756c7e1a403e73e4e436a8e48a1ac5",
+  "prompts": {},
+  "sessions": {
+    "s_b5a87142137b7a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2463c-17d6-7b31-abf5-ef9161d2be1d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

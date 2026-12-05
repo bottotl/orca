@@ -1,0 +1,59 @@
+src/cli/plugins/plugin-install.ts
+  s_4925dae020cba5::t_153b36a7b1fdab 81-85,107-112,226-240,242-243
+skills/find-skills/SKILL.md
+  s_4925dae020cba5::t_09d494ae95c39b 18,24,28,31,35,40,44
+src/main/runtime/rpc/methods/skills/tool-center-bundled-cli.integration.test.ts
+  s_4925dae020cba5::t_09d494ae95c39b 20-21,28
+src/cli/core-handler-groups.ts
+  s_4925dae020cba5::t_153b36a7b1fdab 69
+src/cli/specs/plugin-install.ts
+  s_4925dae020cba5::t_092d5d60297a67 18-30,33-34
+  s_4925dae020cba5::t_1dbb5a0059c463 31
+  s_4925dae020cba5::t_04574ae94bcdc5 32
+  s_4925dae020cba5::t_0f346ce638d060 17
+src/cli/specs/diagnostics.ts
+  s_4925dae020cba5::t_092d5d60297a67 4-25,27-30,96-98,100-103,105-107
+  s_4925dae020cba5::t_04574ae94bcdc5 26,110-111,113-114
+  s_4925dae020cba5::t_edf1ba41512b87 108-109
+src/cli/plugins/plugin-handler-groups.ts
+  s_4925dae020cba5::t_153b36a7b1fdab 58
+src/cli/discovery/install-command-flag-help.ts
+  s_4925dae020cba5::t_fa0af51f9b1511 1-31
+src/main/runtime/rpc/methods/skills/tool-center-cli-test-fixture.ts
+  s_4925dae020cba5::t_4e30750b4c8269 47,50-56,73-75
+src/cli/plugins/plugin-install-selectors.test.ts
+  s_4925dae020cba5::t_4e30750b4c8269 8,38,69-93
+  s_4925dae020cba5::t_d77910152f4689 94
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_4925dae020cba5::t_21a731c072047c 21
+src/cli/handlers/tool-center-skills.ts
+  s_4925dae020cba5::t_153b36a7b1fdab 16-17,28,180
+src/main/runtime/rpc/methods/skills/tool-center-official-git-cli.integration.test.ts
+  s_4925dae020cba5::t_4e30750b4c8269 61,71,104,108-110
+src/cli/discovery/root-help-text-primary.ts
+  s_4925dae020cba5::t_153b36a7b1fdab 52,94
+src/cli/discovery/command-scoped-flag-help.ts
+  s_4925dae020cba5::t_fa0af51f9b1511 2,14
+docs/design/baymax-skill-landing-plan.md
+  s_4925dae020cba5::t_ee69403a934887 19,25-34,76-82,95,106,110,156
+resources/skills/current-manifest.json
+  s_4925dae020cba5::t_cc44041a5bdb69 119,123,126-128
+resources/skills/released-digests.json
+  s_4925dae020cba5::t_7a99663bf629bd 99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "af41817e24fdc9523f0b62123f2b7632afb4ea3d",
+  "prompts": {},
+  "sessions": {
+    "s_4925dae020cba5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2450a-247a-7ba2-804a-74244b29e2c3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

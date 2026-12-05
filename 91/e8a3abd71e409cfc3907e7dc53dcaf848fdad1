@@ -1,0 +1,49 @@
+src/cli/discovery/command-scoped-flag-help.ts
+  s_1d6d95e001fb40::t_7b78e9281ad219 3,16
+skills/baymax-knowledge/SKILL.md
+  s_b44ce1db052c2a::t_47ef79c260ab79 3,6,8-117,135-136,139-140
+skill-guides/baymax-knowledge.md
+  s_1b7a6bfabe132f::t_6b2448315dfa46 3,6,8-117,135-136,139-140
+src/cli/skills/bundled-skill-guides.ts
+  s_b44ce1db052c2a::t_4c16dbf9cd47bb 3228,3231,3233-3342,3360-3361,3364-3365,8600
+src/cli/specs/index.ts
+  s_1d6d95e001fb40::t_eb35df9a426ffd 24,93
+src/shared/bundled-skill-install-projections.ts
+  s_b44ce1db052c2a::t_b8cf60635f38fd 11
+src/cli/knowledge-handler-group.ts
+  s_1d6d95e001fb40::t_9ca0480b44efb8 5-28
+src/cli/workspaces/knowledge-doc.test.ts
+  s_1b7a6bfabe132f::t_194fa93e299257 1-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "91e8a3abd71e409cfc3907e7dc53dcaf848fdad1",
+  "prompts": {},
+  "sessions": {
+    "s_1b7a6bfabe132f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2469a-0b48-7710-9fc8-dcb66fe276b5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1d6d95e001fb40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2466c-9eb4-7dd2-922d-671a98c55b18",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b44ce1db052c2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2463c-e1b5-7ed1-b910-69d15b819219",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

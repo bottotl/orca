@@ -1,0 +1,30 @@
+src/renderer/src/components/oxygense/OxygenSeConnection.tsx
+  s_2572aa16862c55::t_480046874b2f69 31,42,69,77,95-99,198,205-206,258-265,273-283
+src/renderer/src/i18n/locales/en.json
+  s_2572aa16862c55::t_480046874b2f69 36188,38872-38874
+src/renderer/src/components/bots/settings-view/BotSettingsSubpage.tsx
+  s_2572aa16862c55::t_480046874b2f69 2-4,64-73
+src/renderer/src/components/bots/settings-view/bot-settings-place.ts
+  s_2572aa16862c55::t_480046874b2f69 10,62-63
+src/renderer/src/components/bots/settings-view/BotSettingsRoot.tsx
+  s_2572aa16862c55::t_480046874b2f69 10,365-370
+  s_2572aa16862c55::t_3867f93d506640 371-372
+src/renderer/src/i18n/locales/zh.json
+  s_2572aa16862c55::t_480046874b2f69 29763,32682-32684
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "41e4f7b21f6e7e74c625e5cf389d29be414c5a00",
+  "prompts": {},
+  "sessions": {
+    "s_2572aa16862c55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24591-4f0a-7132-b181-732918cf34d1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

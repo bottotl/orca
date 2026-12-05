@@ -1,0 +1,23 @@
+src/main/runtime/multica/issue-agent-instructions.ts
+  s_b6ebb4aee7dd49::t_812e2e8296837a 7-10,22-23
+src/main/runtime/multica/issue-reply-instructions.ts
+  s_b6ebb4aee7dd49::t_42af7d24a5531d 1-4,33-34
+src/main/runtime/rpc/methods/bots-issue-routing-handoff.ts
+  s_b6ebb4aee7dd49::t_f885ace301f763 4,17-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "87fe9311ce21514fddf53220392487285d6bd38a",
+  "prompts": {},
+  "sessions": {
+    "s_b6ebb4aee7dd49": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fc3-3118-7eb1-86ce-e18604517f1b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

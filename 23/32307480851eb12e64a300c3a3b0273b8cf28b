@@ -1,0 +1,56 @@
+src/renderer/src/components/group-chat/group-conversation-create-preset.test.ts
+  s_a5d33fcaf7a754::t_aac82c823c71cd 1-53
+src/renderer/src/components/team/TeamPage.tsx
+  s_a5d33fcaf7a754::t_bb77cf2af23f36 13-15,40,43-57,65,118-126,129,167-172,181-184,209,212-213
+  s_a5d33fcaf7a754::t_7a2bd3b27a87b5 214-216,221
+src/renderer/src/components/group-chat/SquadDraftsPanel.tsx
+  s_a5d33fcaf7a754::t_f85ac98ab116d2 1-94
+src/renderer/src/components/group-chat/group-conversation-create-preset.ts
+  s_a5d33fcaf7a754::t_6cba503436149e 1-34
+src/renderer/src/lib/worktree-nav-view-history-replay.ts
+  s_a5d33fcaf7a754::t_06a1558c6fb8c8 6-10
+src/renderer/src/components/multica/roles/role-nav.test.tsx
+  s_a5d33fcaf7a754::t_6111ce0b1cc9b7 16,27-28,31-35,37-38,40,49
+src/shared/squad-draft.ts
+  s_a5d33fcaf7a754::t_f3a15bbe14b973 1-61
+src/renderer/src/components/expert-teams/expert-team-to-squad-draft.test.ts
+  s_a5d33fcaf7a754::t_14fb2c138440f3 1-89
+src/renderer/src/components/expert-teams/expert-team-to-squad-draft.ts
+  s_a5d33fcaf7a754::t_64091d8108c03a 103
+  s_a5d33fcaf7a754::t_e26301173c988c 1-10,12-102,104-187
+  s_a5d33fcaf7a754::t_10e9232685a5e5 11
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_a5d33fcaf7a754::t_0ca665a246a4cc 66
+  s_a5d33fcaf7a754::t_05bfa8f26f7c49 311-313
+  s_a5d33fcaf7a754::t_179afe7dacfe8e 29,37-41,45,51-52,57-58,62-65,68-73,99-106
+src/renderer/src/components/multica/roles/role-nav.tsx
+  s_a5d33fcaf7a754::t_39b36b7fc40d3b 2,16-17
+src/renderer/src/components/expert-teams/ExpertTeamManagerSupervisor.tsx
+  s_a5d33fcaf7a754::t_a4694c2cb00524 1-5
+src/renderer/src/components/team/TeamsPage.tsx
+  s_a5d33fcaf7a754::t_b77e1aca08f134 35-37,40-41
+src/renderer/src/components/group-chat/GroupConversationCreateForm.tsx
+  s_a5d33fcaf7a754::t_4e4ae669d33cf3 28-31,45-47,58-104
+src/renderer/src/i18n/locales/en.json
+  s_a5d33fcaf7a754::t_2f3d5857ef9f2d 28553-28556,28977-28990
+src/renderer/src/i18n/locales/zh.json
+  s_a5d33fcaf7a754::t_4f967f9e8c54f3 23665-23668,24048-24061
+src/shared/plugins/languages/protected-copy-keys.json
+  s_a5d33fcaf7a754::t_6a2b1b4f383b6a 1194,1211-1213,1240-1241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2332307480851eb12e64a300c3a3b0273b8cf28b",
+  "prompts": {},
+  "sessions": {
+    "s_a5d33fcaf7a754": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "dfa9e24e-9b25-4cfa-9d37-f0b67c607658",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

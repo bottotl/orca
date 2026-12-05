@@ -1,0 +1,21 @@
+src/main/skills/dong/dong-skill-audit-transport.ts
+  s_f9b768f5e333ea::t_bb6fc9cbf8e391 3-4,17,32,51,53-55,59
+src/main/skills/dong/dong-skill-usage.ts
+  s_f9b768f5e333ea::t_0f77470932d53d 12,19,65,73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b6fde3e15641eee3987c1b71a5a42533f7f40986",
+  "prompts": {},
+  "sessions": {
+    "s_f9b768f5e333ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21308-0f48-7823-bff2-ec49edb2efcf",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,121 @@
+skill-guides/baymax-cli/references/cross-host-execution.md
+  s_dbe0d2645f43c4::t_e8385837914f14 10-51
+src/cli/index.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 35,118-119
+src/main/runtime/hosts/direct-access/host-fs-service.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-276
+src/main/runtime/rpc/server/runtime-rpc-mobile-execution-host-repo-terminal-methods.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 95-103
+src/main/runtime/hosts/direct-access/host-exec-registry.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-23
+src/cli/hosts/host-copy-handler.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-82
+src/cli/hosts/host-format.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-2,30-46
+  s_dbe0d2645f43c4::t_623640dcb09e42 47
+src/main/bots/bot-preamble.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 37
+src/main/runtime/hosts/direct-access/host-exec-output-buffer.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-156
+src/cli/hosts/host-direct-access.test.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-289
+src/main/runtime/rpc/methods/rpc-method-registry.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 8-9,132-133
+src/cli/specs/host-direct-access.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-125
+src/cli/hosts/host-exec-argv.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-46
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  s_dbe0d2645f43c4::t_e8385837914f14 13-14,19-22,46,73-74,115,140-141,144,152-161,191,195-204,221,294,305,307,309
+src/main/runtime/hosts/direct-access/host-exec-shell.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-117
+src/main/runtime/rpc/server/runtime-rpc.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 4,64
+src/renderer/src/components/multica/create-issue-dialog.tsx
+  s_dbe0d2645f43c4::t_e8385837914f14 101
+src/renderer/src/components/multica/create-issue-host-form-contract.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 15
+src/cli/specs/environment.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 21,23-24,26
+src/cli/hosts/host-handler-groups.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 19-33
+src/shared/rpc-contract/host-management/host-exec-params.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-133
+src/main/runtime/rpc/methods/host-management/host-fs.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-40
+src/main/runtime/hosts/direct-access/host-path-resolution.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-20
+src/renderer/src/components/xingyun/XingyunIssueDialog.test.tsx
+  s_dbe0d2645f43c4::t_e8385837914f14 7-8,80-84,106,161,167-172,176-195,226,239-244,246-247
+src/shared/multica/issue-rpc.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 23
+src/cli/hosts/host-copy-transfer.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-181
+src/cli/skills/bundled-skill-guides.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1532-1573
+src/main/runtime/hosts/direct-access/host-direct-access.test.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-222
+src/cli/hosts/host-live-probe.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-153
+src/main/runtime/hosts/direct-access/host-exec-process-lifecycle.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-49
+src/main/runtime/rpc/methods/issue-source.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 7,18-40
+src/main/runtime/rpc/methods/issue.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 31,52,64,71
+src/main/runtime/rpc/responses/dispatcher-error-response.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 2,42-47
+  s_dbe0d2645f43c4::t_e75fee90fdbbc6 48
+src/cli/specs/index.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 39,127
+src/main/runtime/rpc/methods/host-management/host-exec.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-39
+src/main/xingyun/xingyun-source-operation.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 13-36,43,85-93,96-104
+src/shared/remote-runtime/protocol/host-exec-capabilities.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-2
+src/shared/rpc-contract/host-management/host-fs-params.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-113
+src/main/runtime/runtime-rpc-mobile-xingyun-issue-source.test.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 81-84
+src/shared/remote-runtime/protocol/host-runtime-capabilities.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 15,58-60
+src/cli/hosts/host-copy-endpoint.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-132
+src/cli/hosts/host-exec.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-219
+src/main/runtime/hosts/direct-access/host-exec-manager.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-297
+src/cli/hosts/host-direct-access-guard.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-67
+src/cli/hosts/environment.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 3-8,20,37-42,88-107,120,128
+src/cli/hosts/host-fs.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 1-153
+src/cli/dispatch/remote-selection-scope.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 16-17
+src/main/runtime/rpc/methods/lazy-host-rpc-method-groups.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 26-33
+src/main/xingyun/xingyun-source-operation.test.ts
+  s_dbe0d2645f43c4::t_e8385837914f14 80-116
+docs/bot-multi-host-access-design.md
+  s_dbe0d2645f43c4::t_b1a7fb4e762bea 1-149
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_dbe0d2645f43c4::t_fdc796edd2492e 827-838,2239-2246
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "34835476c301936a300552fcc645db275ab9af70",
+  "prompts": {},
+  "sessions": {
+    "s_dbe0d2645f43c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305f-d547-7263-94f8-883d8f5f93e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

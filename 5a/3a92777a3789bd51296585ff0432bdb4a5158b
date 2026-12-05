@@ -1,0 +1,27 @@
+src/main/dots-memory/memory-dsh-consolidation-source.ts
+  s_14ce6e44274e30::t_972a7a0ff38042 147-148
+src/packages/dots-runtime/UPSTREAM.json
+  s_14ce6e44274e30::t_da7c6af6b914c6 5,223
+src/main/dots-memory/memory-dsh-consolidation-capture.ts
+  s_14ce6e44274e30::t_51d3845473353b 148-150
+docs/dots-independent-runtime-progress.md
+  s_14ce6e44274e30::t_cb5aee7bd98b3f 583-590
+src/packages/dots-runtime/upstream
+  s_14ce6e44274e30::t_348eca960d50e3 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5a3a92777a3789bd51296585ff0432bdb4a5158b",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

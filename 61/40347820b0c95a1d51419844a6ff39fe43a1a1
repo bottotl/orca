@@ -1,0 +1,19 @@
+src/main/bots/alert-inbox/bot-alert-feed.ts
+  s_bb4dce271b0f0d::t_3cc3adb71f634b 18,33,82-87,89-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "6140347820b0c95a1d51419844a6ff39fe43a1a1",
+  "prompts": {},
+  "sessions": {
+    "s_bb4dce271b0f0d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20b89-90ba-7542-ab2a-35b4ee3cb6d0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

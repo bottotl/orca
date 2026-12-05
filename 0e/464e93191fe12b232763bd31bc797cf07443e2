@@ -1,0 +1,27 @@
+src/main/runtime/rpc/structured-worker-cli.integration.test.ts
+  s_bc7ce21b83a41b::t_847989bed6ce6b 1,192
+src/main/runtime/rpc/methods/orchestration/worker/testing/helper-follow-up-cli.test-support.ts
+  s_bc7ce21b83a41b::t_847989bed6ce6b 7,120
+src/main/runtime/rpc/worktree-rm-cli.integration.test.ts
+  s_bc7ce21b83a41b::t_847989bed6ce6b 9,210,506-508,522-524,528-532
+src/main/runtime/rpc/methods/orchestration/structured-workers/orchestration-structured-worker-redrive.test.ts
+  s_bc7ce21b83a41b::t_847989bed6ce6b 28,332
+src/main/runtime/rpc/repo-add-cli.integration.test.ts
+  s_bc7ce21b83a41b::t_847989bed6ce6b 14-18,50-54,89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0e464e93191fe12b232763bd31bc797cf07443e2",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

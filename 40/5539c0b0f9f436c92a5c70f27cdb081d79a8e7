@@ -1,0 +1,68 @@
+src/renderer/src/components/group-chat/GroupConversationLiveFeed.tsx
+  s_d03c5519e43d89::t_6744a4ff8d4e69 75
+  s_d03c5519e43d89::t_7e86db0f9494b8 13
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_d03c5519e43d89::t_49226805bdc633 36
+  s_d03c5519e43d89::t_d344f75385985b 225
+src/renderer/src/components/group-chat/group-conversation-messages-props.ts
+  s_d03c5519e43d89::t_c6344c745ff81a 34-35
+src/main/runtime/terminal/launch/runtime-agent-terminal-joycode-effort.ts
+  s_d03c5519e43d89::t_8a1573b78f3e26 8
+  s_d03c5519e43d89::t_41e990b632dd22 1-7,9-36
+src/renderer/src/components/group-chat/group-conversation-composer-draft-store.test.tsx
+  s_d03c5519e43d89::t_b90cd540cf6bec 2
+  s_d03c5519e43d89::t_384afd09e52676 3
+  s_d03c5519e43d89::t_99a7e3ac214c5e 49-50,62-88
+  s_d03c5519e43d89::t_4748483b0a2ca9 1
+  s_d03c5519e43d89::t_263a7c850fa177 4-6,46-48
+  s_d03c5519e43d89::t_246fb1a4949eab 51-53,59-61
+  s_d03c5519e43d89::t_0c7b0faf99e5f0 89-90
+  s_d03c5519e43d89::t_843eedc7ac0730 7-45,54-58
+src/main/runtime/terminal/launch/runtime-agent-terminal-startup.ts
+  s_d03c5519e43d89::t_9c1e5d4632de3b 40
+  s_d03c5519e43d89::t_ae33f2d4b4cfaf 298-299
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  s_d03c5519e43d89::t_2ea8281a5d4441 12-16,30-31,51-52,55-58,71-76,97-99
+src/shared/joycode-reasoning-effort.test.ts
+  s_d03c5519e43d89::t_77645c64fcfbe6 1-68
+src/shared/joycode-reasoning-effort.ts
+  s_d03c5519e43d89::t_ac9bde9c20b779 1-80
+src/main/acp/joycode-custom-channel-home.test.ts
+  s_d03c5519e43d89::t_60735c8b9de251 8,65-81
+src/main/acp/joycode-custom-channel-home.ts
+  s_d03c5519e43d89::t_5ac3646b050a12 3-6,43-86
+src/main/acp/joycode-reasoning-effort-real-cli.test.ts
+  s_d03c5519e43d89::t_e2b5e37c412a57 1-77
+src/main/acp/launch/acp-structured-launch-resolution.ts
+  s_d03c5519e43d89::t_df784a191e678d 39-42,225-233,245
+src/main/magpie/inference-launch.ts
+  s_d03c5519e43d89::t_6a837b3f694a48 6,96,98-99
+src/main/magpie/joycode-magpie-reasoning-effort.test.ts
+  s_d03c5519e43d89::t_4b2dde5de81601 1-54
+src/main/runtime/agent-session/protection/joycode-runtime-protection.ts
+  s_d03c5519e43d89::t_51e6ed1a883709 23-24,135-138,149-150
+src/main/runtime/terminal/launch/runtime-agent-terminal-joycode-effort.test.ts
+  s_d03c5519e43d89::t_931b1693e52d73 1-50
+src/renderer/src/components/group-chat/group-conversation-composer-draft-store.ts
+  s_d03c5519e43d89::t_22a053f254f6ae 1-45
+src/shared/agent-launch/startup/tui-agent-launch-command.ts
+  s_d03c5519e43d89::t_723f6ab39c42f3 24,184,188-194,197,204-205
+src/shared/joycode-startup.test.ts
+  s_d03c5519e43d89::t_4adca99d3e59f2 73-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "405539c0b0f9f436c92a5c70f27cdb081d79a8e7",
+  "prompts": {},
+  "sessions": {
+    "s_d03c5519e43d89": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "cf015254-d0db-45a5-a2fb-63f1312ebe47",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

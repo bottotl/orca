@@ -1,0 +1,23 @@
+src/main/acp/turns/acp-structured-turns.ts
+  s_8d72c15822336d::t_77c9310398c0e5 38
+src/main/daemon/providers/adapter/daemon-pty-wsl-bridge-exit-finish.ts
+  s_8d72c15822336d::t_7a87399dcb5001 4-8,13
+src/main/runtime/multica/role-session-window-stats.test.ts
+  s_8d72c15822336d::t_ddc058e9391f77 24,28-29,51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "06417e2366ad1998ca6440831c35e9a8e7ba4a92",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

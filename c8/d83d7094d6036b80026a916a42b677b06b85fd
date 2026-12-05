@@ -1,0 +1,46 @@
+src/cli/core-handler-groups.ts
+  h_3e97fd1e211a54 12-13
+src/cli/handlers/session-squad-task.ts
+  h_3e97fd1e211a54 1-34
+src/cli/handlers/session.test.ts
+  h_3e97fd1e211a54 501-564
+src/cli/handlers/session.ts
+  h_3e97fd1e211a54 1,59-60
+src/cli/specs/session.ts
+  h_3e97fd1e211a54 143-172
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  h_3e97fd1e211a54 25,176
+src/main/runtime/group-chat/group-conversation-squad-task.test.ts
+  h_3e97fd1e211a54 1-123
+src/main/runtime/group-chat/group-conversation-squad-task.ts
+  h_3e97fd1e211a54 1-62
+src/main/runtime/rpc/methods/group-chat.ts
+  h_3e97fd1e211a54 10-12,25-29,31-42
+src/main/runtime/rpc/session-host-identity-method.ts
+  h_3e97fd1e211a54 13-14
+src/shared/agent-session-caller-method.ts
+  h_3e97fd1e211a54 12-13
+src/shared/group-chat/group-squad-task-command.ts
+  h_3e97fd1e211a54 1-32
+src/shared/group-chat/squad-captain-dispatch-prompt.test.ts
+  h_3e97fd1e211a54 1-25
+src/shared/group-chat/squad-captain-dispatch-prompt.ts
+  h_3e97fd1e211a54 1-29
+src/shared/group-chat/squad-leader-decision.ts
+  h_3e97fd1e211a54 118-119,122
+src/shared/rpc-contract/group-chat-params.ts
+  h_3e97fd1e211a54 17-18
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  h_3e97fd1e211a54 647-649,1600-1601
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c8d83d7094d6036b80026a916a42b677b06b85fd",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

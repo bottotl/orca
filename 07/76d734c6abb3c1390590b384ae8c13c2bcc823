@@ -1,0 +1,25 @@
+config/vitest.config.ts
+  s_8d72c15822336d::t_7590b2927888b1 6,168-172,177
+src/main/acp/joycode-custom-channel-home.ts
+  s_8d72c15822336d::t_9439047a07b492 39,43,46-50,60
+src/main/ipc/pty-agent-pane-launch.test.ts
+  s_8d72c15822336d::t_c0a81ecd1757d4 6,78
+src/main/plugins/catalog/plugin-marketplace-installer.test.ts
+  s_8d72c15822336d::t_c6245396c3c1c2 311-325,335
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0776d734c6abb3c1390590b384ae8c13c2bcc823",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

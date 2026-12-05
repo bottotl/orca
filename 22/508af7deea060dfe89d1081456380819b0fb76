@@ -1,0 +1,40 @@
+src/main/bots/bot-managed-skill-launch.ts
+  h_851b282587dcc2 88
+src/main/o2/cli-doctor-status.ts
+  h_851b282587dcc2 7,10-29
+src/main/opencli/opencli-bridge-readiness.ts
+  h_851b282587dcc2 8,11-16
+src/main/runtime/group-chat/group-bot-command-approval.test.ts
+  h_851b282587dcc2 108,152
+src/main/runtime/group-chat/group-bot-command-approval.ts
+  h_851b282587dcc2 87
+src/renderer/src/components/missions/mission-board-detail.tsx
+  h_851b282587dcc2 79
+src/renderer/src/components/missions/use-native-cloud-board.ts
+  h_851b282587dcc2 144,146-151
+src/renderer/src/components/multica/issue-source-details.tsx
+  h_851b282587dcc2 21
+src/renderer/src/components/multica/issue-source-presentation.ts
+  h_851b282587dcc2 18
+src/renderer/src/components/settings/bots/BotGeneralSettings.tsx
+  h_851b282587dcc2 183
+src/renderer/src/components/status-bar/jd-tools-health-model.ts
+  h_851b282587dcc2 7-11,22-23,111,241-255,269-277
+src/renderer/src/components/status-bar/jd-tools-health-panel.tsx
+  h_851b282587dcc2 11,13,29-33,142,215
+src/shared/o2-auth-status.ts
+  h_851b282587dcc2 3,5-12
+src/shared/opencli/opencli-profile-contract.ts
+  h_851b282587dcc2 2,4-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "22508af7deea060dfe89d1081456380819b0fb76",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

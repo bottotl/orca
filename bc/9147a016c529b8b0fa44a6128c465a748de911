@@ -1,0 +1,46 @@
+src/renderer/src/components/group-chat/GroupThreadNavigation.tsx
+  s_79850bb44cf52a::t_b935668bc49539 21,37-44,49,71,81-93
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_79850bb44cf52a::t_b935668bc49539 92,94
+  s_76ed623280475f::t_b339bb62dbc4f7 44-46,91,93,153-154,252,256,327,338,340,349
+src/renderer/src/components/group-chat/GroupConversationMessages.test.tsx
+  s_76ed623280475f::t_50d3ef119c4e7b 25
+  s_79850bb44cf52a::t_99d727e58976f1 1-24,26-37
+src/renderer/src/components/group-chat/use-group-thread.ts
+  s_79850bb44cf52a::t_b935668bc49539 22
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_79850bb44cf52a::t_b935668bc49539 65,68-69
+  s_79850bb44cf52a::t_f909f4aa42f9cd 33,43,66-67,70
+src/renderer/src/runtime/group-conversation-client.ts
+  s_79850bb44cf52a::t_b935668bc49539 36-37,40-41,53-60
+src/renderer/src/components/group-chat/GroupThreadNavigation.test.tsx
+  s_76ed623280475f::t_14d6b382e765fa 1-20
+src/renderer/src/i18n/locales/en.json
+  s_79850bb44cf52a::t_32b9cfee30e574 28650-28652
+src/renderer/src/i18n/locales/zh.json
+  s_79850bb44cf52a::t_9513dc38ac2b86 23739-23741
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bc9147a016c529b8b0fa44a6128c465a748de911",
+  "prompts": {},
+  "sessions": {
+    "s_76ed623280475f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b34d-56b0-7151-8799-be2e2a711842",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_79850bb44cf52a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b3b2-4b05-7681-89c7-fc8baa181764",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

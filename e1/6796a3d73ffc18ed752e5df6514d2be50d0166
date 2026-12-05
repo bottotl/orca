@@ -1,0 +1,34 @@
+src/renderer/src/components/group-chat/squad-task-panel-helpers.ts
+  s_6bb919397ba3bd::t_d70e28301a321a 1-79
+src/renderer/src/components/group-chat/GroupConversationSquadTaskCreateDialog.tsx
+  s_6bb919397ba3bd::t_4be67a15022faf 1-190
+src/renderer/src/components/group-chat/GroupConversationSquadTasks.tsx
+  s_6bb919397ba3bd::t_01bc2c7f5b05ea 3,8-14,16-25,34,39-47,60-65,67-99,102,108-111,114-117,119-120,123-128,131-145,147,156-164,167-174,176,179-212,214-216,218-220,223-311,314-339
+  s_6bb919397ba3bd::t_a2e2b7a9aaf617 1-2
+src/renderer/src/components/group-chat/group-conversation-tasks-panel.tsx
+  s_6bb919397ba3bd::t_b9e23421eac3ae 4,12
+src/renderer/src/runtime/group-conversation-client.ts
+  s_6bb919397ba3bd::t_cdfe5b4a1b7815 35-36,189-198
+src/shared/group-chat/group-conversation-request.ts
+  s_6bb919397ba3bd::t_f253ce7a713aed 270-279
+src/shared/group-chat/squad-task.test.ts
+  s_6bb919397ba3bd::t_ba2a82f34ea3cf 1-42
+src/shared/group-chat/squad-task.ts
+  s_6bb919397ba3bd::t_187e3aa40a72d4 6-8,13-24,29-30,35,43-61,71-79,88-89,94,102,109,111-113,188-204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e16796a3d73ffc18ed752e5df6514d2be50d0166",
+  "prompts": {},
+  "sessions": {
+    "s_6bb919397ba3bd": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6be76eb1-55d0-4fe7-8e91-0972cb8f79f9",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

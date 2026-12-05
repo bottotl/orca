@@ -1,0 +1,142 @@
+src/shared/session-share-contract.ts
+  s_8f7966db905c98::t_2ea7e8472f535c 1,95-107
+  s_8f7966db905c98::t_9ee6c52aca2cb3 2,5,27
+  s_8f7966db905c98::t_dfd18e7fb841fd 3-4,6-26,28-94
+src/main/runtime/session-share-transport.ts
+  s_8f7966db905c98::t_2ea7e8472f535c 1,12-15,25,27,29
+  s_8f7966db905c98::t_594c240af2a24d 31,41,45,58-60,63-65,68-69
+  s_8f7966db905c98::t_289682f3302781 2-5,53
+  s_8f7966db905c98::t_e1f8b3db966c19 7,36-37,52
+  s_8f7966db905c98::t_5cd31c25dd8ade 10-11,16-24,26,28,30,40,42-44,62,71-74
+  s_8f7966db905c98::t_7fc2c2519c7707 6,8-9,32-35,38-39,46-51,54-57,61,66-67,70
+src/renderer/src/components/session-sharing/SessionShareHub.tsx
+  s_a8334d9bd3ac52::t_eb4fa8941ed91a 104-106,113-118,197-211
+  s_8f7966db905c98::t_594c240af2a24d 58-60,77,79,81-82,84,93-95,131-133
+  s_8f7966db905c98::t_49bfa445d8e2ca 120
+  s_8f7966db905c98::t_289682f3302781 6-34,37-41,43-48,56-57,62,64,68-76,80,85-86,88-89,91-92,96-102,107-109,119,122,125,127-130,134-143,145-160,162-196,212-216,221-270
+  s_8f7966db905c98::t_9bdeb342b2e183 49-55
+  s_8f7966db905c98::t_06f86e96cffddb 1-5,35-36,42,61,63,65-67,78,83,87,90,103,110-112,121,123-124,126,144,161,217-220
+src/main/runtime/external-embed-registry.ts
+  s_8f7966db905c98::t_594c240af2a24d 129-131
+  s_8f7966db905c98::t_9ee6c52aca2cb3 5,17,40,61-70
+  s_8f7966db905c98::t_e9f6e3ce8b362b 16
+  s_8f7966db905c98::t_a69e966c3b501d 71-72
+src/main/runtime/rpc/session-host-identity-method.ts
+  s_8f7966db905c98::t_e9f6e3ce8b362b 5
+src/main/runtime/session-share-authorization.test.ts
+  s_8f7966db905c98::t_127d7a88f34e65 5
+  s_8f7966db905c98::t_da678944a57985 27-29,56-75,77-79
+  s_8f7966db905c98::t_f5915f9aa2e8be 18,39,42,48,55,82,87-90
+  s_8f7966db905c98::t_0fe82d3d367c43 1-4,6-17,19-26,30-38,40-41,49-51,76,80-81,91-92
+  s_8f7966db905c98::t_289682f3302781 43-47,52-54,83-86
+src/renderer/src/i18n/locales/en.json
+  s_cf5e36c8943794::t_4bf86a18854748 24-26
+  s_8f7966db905c98::t_b6d5a3a7beda32 2-23,27
+src/main/runtime/rpc/methods/session-share.ts
+  s_8f7966db905c98::t_594c240af2a24d 25-27,49-59,64
+  s_8f7966db905c98::t_289682f3302781 28-34,46
+  s_8f7966db905c98::t_22ae50b2b8e829 1-24,35-45,47-48,60-63,65-70
+src/main/runtime/external-embed-authorization.ts
+  s_8f7966db905c98::t_e9f6e3ce8b362b 66-67,71-73
+  s_8f7966db905c98::t_594c240af2a24d 68-70
+  s_8f7966db905c98::t_9ee6c52aca2cb3 7,65
+  s_8f7966db905c98::t_3d317efdfd05c0 74
+src/renderer/src/components/session-sharing/session-share-error.ts
+  s_cf5e36c8943794::t_444ca3ae1dea62 1-25
+src/main/runtime/session-share-create.ts
+  s_8f7966db905c98::t_5cd31c25dd8ade 1-7,9-10,12-21,25,29-44,48-49,53-59,66-68,71,73-74,76-87,89-108
+  s_8f7966db905c98::t_2ea7e8472f535c 8,11,60-65,69-70,72,75,88
+  s_8f7966db905c98::t_594c240af2a24d 22-24,26-28,45-47,50-52
+src/renderer/src/components/multica/issue-people-picker.tsx
+  s_a8334d9bd3ac52::t_eb4fa8941ed91a 131-135,193-198
+  s_8f7966db905c98::t_17eebd648827ff 16-19,21-24,120,231
+src/main/runtime/multica/session-host-proof.ts
+  s_8f7966db905c98::t_dfd18e7fb841fd 1,31,58-64
+src/main/runtime/rpc/methods/session-share-host.ts
+  s_8f7966db905c98::t_5cd31c25dd8ade 1-13,15,17-31,36-63
+  s_8f7966db905c98::t_594c240af2a24d 14,16
+  s_8f7966db905c98::t_7c7e27ea86b5e7 32-35
+src/main/runtime/session-share-cloud.ts
+  s_8f7966db905c98::t_594c240af2a24d 16-18
+  s_8f7966db905c98::t_e9f6e3ce8b362b 1-15,19-40
+src/main/runtime/runtime-rpc/runtime-rpc-lifecycle.ts
+  s_8f7966db905c98::t_e9f6e3ce8b362b 1,52
+src/renderer/src/components/session-sharing/session-share-client.ts
+  s_8f7966db905c98::t_289682f3302781 4-10
+  s_8f7966db905c98::t_cfbf48c331e7ca 1-3,11
+src/renderer/src/components/sidebar/JdSsoIdentityRow.tsx
+  s_a8334d9bd3ac52::t_eb4fa8941ed91a 185-189
+  s_8f7966db905c98::t_16865c6ed7bec3 1,4,11,190-191
+src/main/runtime/session-share-delivery.test.ts
+  s_8f7966db905c98::t_010756f1419b9a 22-39,56,63,91,102
+  s_8f7966db905c98::t_369f0a699c087d 1-21,40-55,57-62,64-90,92-101,103-130
+src/main/runtime/session-share-grants.ts
+  s_8f7966db905c98::t_e9f6e3ce8b362b 1-51,55
+  s_8f7966db905c98::t_594c240af2a24d 52-54
+src/main/runtime/session-share-store.ts
+  s_8f7966db905c98::t_e9f6e3ce8b362b 1-30
+src/renderer/src/components/session-sharing/session-share-dialog-request.ts
+  s_8f7966db905c98::t_cfbf48c331e7ca 1-2,5-6,10,14,18
+  s_8f7966db905c98::t_594c240af2a24d 7-9
+  s_8f7966db905c98::t_289682f3302781 3-4,11-13,15-17
+src/renderer/src/components/session-sharing/SharedSessionConversation.tsx
+  s_8f7966db905c98::t_0d87dd6c437070 131-134
+  s_8f7966db905c98::t_594c240af2a24d 67-69,93,95,97-99,130,135,161-163
+  s_8f7966db905c98::t_2680b46845aa67 2,42,45,51,57-61,64,70-90,121,127,137,151
+  s_8f7966db905c98::t_cfbf48c331e7ca 3-6,8-12,21-24,34-41,46-50,66,100-101,106,111-115,136,138,150,152-153,159-160,164-165,186,287
+  s_8f7966db905c98::t_289682f3302781 13-20,25-33,52-56,62-63,65,92,96,102-105,107-110,122-126,128-129,144-147,149,154,156-158,166-181,183-185,187-204,207-209,213-227,246-248,253-254,256-264,266-267,270-271,274,277,280-286
+  s_8f7966db905c98::t_d410e445b102f2 1,7,43-44,91,94,116-120,139-143,148,155,182,205-206,210-212,228-245,249-252,255,265,268-269,272-273,275-276,278-279
+src/main/runtime/session-share-authorization.ts
+  s_8f7966db905c98::t_9ee6c52aca2cb3 1-13,16-18
+  s_8f7966db905c98::t_f2d9526bbf5d1e 14-15
+src/renderer/src/components/sidebar/index.tsx
+  s_8f7966db905c98::t_289682f3302781 47-48,274
+src/renderer/src/components/session-sharing/SessionShareHub.fixture.tsx
+  s_8f7966db905c98::t_5aec8a956d9cf2 1,22,39,159-161,165,168-170,172,180-204,206-207
+  s_8f7966db905c98::t_46102971f3e330 23-38
+  s_8f7966db905c98::t_d1f60f7b7af446 2-20,40-43,45-156,162-163,166-167,173,205,212-213
+  s_8f7966db905c98::t_b73dbf2c9baeb9 21,44,157-158,164,171,174-179,208-211
+src/shared/plugins/languages/protected-copy-keys.json
+  s_8f7966db905c98::t_0d5400403b2db4 1199-1222
+src/renderer/src/components/native-chat/NativeChatStructuredPaneMenuItems.tsx
+  s_8f7966db905c98::t_289682f3302781 1-2,4,29-30,44-55
+src/renderer/src/i18n/locales/zh.json
+  s_cf5e36c8943794::t_4bf86a18854748 24-26
+  s_8f7966db905c98::t_81466c23ccc366 2-23,27
+src/main/runtime/rpc/methods/chat-session.ts
+  s_8f7966db905c98::t_268c629929918b 1,16
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_8f7966db905c98::t_1009a7c6631955 966-970,1983-1985
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3206820955368eed3d98db5015df884b65bffc69",
+  "prompts": {},
+  "sessions": {
+    "s_8f7966db905c98": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ab1d-f753-7f71-bc7e-5fc2e2141939",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a8334d9bd3ac52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa88-eb1a-78e3-87be-e65cf3c43e95",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_cf5e36c8943794": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ab65-fcf0-74a0-9c12-a20dba9ceb77",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

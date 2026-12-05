@@ -1,0 +1,101 @@
+src/main/bmkb-bridge/bmkb-bridge-summary-map.test.ts
+  s_bb2a059d4a0a70::t_7161187e9d952c 39-68
+src/main/bmkb-bridge/bmkb-bridge-summary-map.ts
+  s_bb2a059d4a0a70::t_81b1aa3815b821 24-38,42
+src/shared/bmkb-bridge-summary.ts
+  s_bb2a059d4a0a70::t_f702b73605a33c 48-54
+  s_bb2a059d4a0a70::t_6f3e4a2efc1938 79-82
+  s_bb2a059d4a0a70::t_59db39583030de 24-25
+src/main/bmkb-bridge/bmkb-bridge-enroll.test.ts
+  s_bb2a059d4a0a70::t_66bd1323212375 124,137-139,148,153,156-160
+  s_bb2a059d4a0a70::t_58de0d0ec421db 383-384
+src/main/bmkb-bridge/bmkb-bridge-state.ts
+  s_bb2a059d4a0a70::t_ce93309d6d8ec2 11-13,17
+  s_bb2a059d4a0a70::t_5283771a663369 1-10,14-16,18-338
+src/main/bmkb-bridge/bmkb-bridge-display-name.ts
+  s_bb2a059d4a0a70::t_f3fb70da2aee54 1-19
+src/renderer/src/components/sidebar/BmkbBridgeSidebarCard.test.tsx
+  s_bb2a059d4a0a70::t_9907bca381837c 116-164
+src/main/bmkb-bridge/bmkb-bridge-hub-client.ts
+  s_bb2a059d4a0a70::t_0147a256990870 196-208
+  s_bb2a059d4a0a70::t_04616761594e27 6
+  s_bb2a059d4a0a70::t_8a503d01d35a9f 1-5,7-195
+src/main/bmkb-bridge/bmkb-bridge-status.ts
+  s_bb2a059d4a0a70::t_b2b5de41a55db6 53-54
+  s_bb2a059d4a0a70::t_9e4b2cfd7c4f37 19
+  s_bb2a059d4a0a70::t_5e27d18e44e2b6 104-106
+  s_bb2a059d4a0a70::t_cc190f6c11c80b 103,113
+src/renderer/src/components/sidebar/BmkbBridgeSidebarCard.tsx
+  s_bb2a059d4a0a70::t_7e02be67315d17 31-33,35,41,46-52,58-62,75-79,82-90,92-94
+  s_bb2a059d4a0a70::t_d17555f1b85ca3 114-125
+  s_bb2a059d4a0a70::t_c2b83344a48a3e 204-212
+  s_bb2a059d4a0a70::t_868c6fd88a86be 91
+  s_bb2a059d4a0a70::t_9cebd8b23ceae0 113,203
+docs-notes/BMKB-REVOKE-REPORT.md
+  s_bb2a059d4a0a70::t_28890bac854a45 1-99,101-120
+  s_bb2a059d4a0a70::t_0379a96768c5f0 100
+src/shared/bmkb-bridge-registration-file.ts
+  s_bb2a059d4a0a70::t_9bdc788ff89494 1-28
+  s_bb2a059d4a0a70::t_bff8e4639d2e6d 29-31
+src/renderer/src/components/bmkb-bridge/bmkb-bridge-prompt.ts
+  s_bb2a059d4a0a70::t_ba528a6272c2ef 6-8
+src/main/bmkb-bridge/bmkb-bridge-home-inspection.ts
+  s_bb2a059d4a0a70::t_b050742505091e 59
+  s_bb2a059d4a0a70::t_f38f425fd6a96e 11-13
+  s_bb2a059d4a0a70::t_4e0e30e48b533d 211-237
+  s_bb2a059d4a0a70::t_1ff713cf5ee749 20-21,57-58,171,188,197,209-210
+src/main/bmkb-bridge/bmkb-bridge-revoke.test.ts
+  s_bb2a059d4a0a70::t_de166da8144514 320-323,327
+  s_bb2a059d4a0a70::t_01a1969c62ac84 202-230
+  s_bb2a059d4a0a70::t_2afc18543f367c 1-5,8-201,231-290,316-319,324-326,328-579
+  s_bb2a059d4a0a70::t_eb652bfd2ad5ac 291-315
+  s_bb2a059d4a0a70::t_08c5fa7d2b03dc 6-7
+  s_bb2a059d4a0a70::t_5cc59dc9845f44 580-582
+src/main/bmkb-bridge/bmkb-bridge-enroll.ts
+  s_bb2a059d4a0a70::t_f4d290beaaceb8 232-254
+  s_bb2a059d4a0a70::t_897adbd5ed83aa 180-181
+  s_bb2a059d4a0a70::t_5c9eab7ffe85fa 135-137,141
+  s_bb2a059d4a0a70::t_0085bf28cd0b1f 255,276-285
+  s_bb2a059d4a0a70::t_78a20ea681bbb9 121-123
+  s_bb2a059d4a0a70::t_b7a5746d45756a 174,185,194
+  s_bb2a059d4a0a70::t_086d9a2a586da4 15
+  s_bb2a059d4a0a70::t_b7a4880d0e94f4 3,13-14,16-19
+  s_bb2a059d4a0a70::t_79ab9c6948d8c2 319-323
+  s_bb2a059d4a0a70::t_2c6ff8ea944a89 119-120,142-159,161-172,175-179,182-183,186-193,195
+  s_bb2a059d4a0a70::t_489aa92b3d11c2 160,173,184,196,258,260,286,324
+src/main/bmkb-bridge/bmkb-bridge-state-codec.ts
+  s_bb2a059d4a0a70::t_a2add67a3d8380 1-103
+src/renderer/src/components/bmkb-bridge/bmkb-bridge-prompt.test.ts
+  s_bb2a059d4a0a70::t_7028ef63a4f208 31-38
+src/shared/bmkb-bridge-config.ts
+  s_bb2a059d4a0a70::t_e5067c996c739f 237-238,259-265
+  s_bb2a059d4a0a70::t_9965edef1eb58d 236
+  s_bb2a059d4a0a70::t_90114f63e30627 12
+src/main/bmkb-bridge/bmkb-bridge-isolation.test.ts
+  s_bb2a059d4a0a70::t_12c7e0bdd209ff 17-19
+  s_bb2a059d4a0a70::t_2dc97762ef1f89 16
+src/renderer/src/i18n/locales/zh.json
+  s_bb2a059d4a0a70::t_638e71320e3c6a 6100
+  s_bb2a059d4a0a70::t_4d2e4fc0300027 6098-6099,6101-6103
+src/renderer/src/i18n/locales/en.json
+  s_bb2a059d4a0a70::t_440a00e639a8f5 8140-8144
+src/shared/bmkb-bridge-summary.test.ts
+  s_bb2a059d4a0a70::t_248729a6948994 38-51
+  s_bb2a059d4a0a70::t_9f43e4f7fa8e63 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "34156ae8c32244f0b1f37ac8a6839f665a3f15bb",
+  "prompts": {},
+  "sessions": {
+    "s_bb2a059d4a0a70": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3d2501b8-6fd6-4326-a126-f524bb69f63e",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

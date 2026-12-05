@@ -1,0 +1,85 @@
+src/main/bmkb-bridge/bmkb-bridge.ts
+  s_b5f29fc14d9433::t_c83ec4ad25a41a 32-33
+  s_b5f29fc14d9433::t_946a80871b5ce3 84
+  s_b5f29fc14d9433::t_d6b7455b2c246c 95
+  s_b5f29fc14d9433::t_920b5cb5f78523 271
+  s_a70dc31f551c70::t_29ea1590e745a7 284-285
+  s_a70dc31f551c70::t_10d26e554dfc51 64,67
+  s_a70dc31f551c70::t_1d2d9c7ce8c15e 99-109
+  s_a70dc31f551c70::t_bc533e44668073 110-111
+src/shared/bmkb-bridge-summary.ts
+  s_a70dc31f551c70::t_9b5ac9bde8aaeb 44-47
+  s_a70dc31f551c70::t_e3d98c45e31c9d 75-78
+  s_a70dc31f551c70::t_331ae2fb7b16af 23-24
+  s_a70dc31f551c70::t_f8e5e153bd3e94 7
+  s_b5f29fc14d9433::t_79b3d169adab61 43
+src/main/ipc/jd-sso-handlers.ts
+  s_a70dc31f551c70::t_d70171d8fdf24b 233,236
+src/main/bmkb-bridge/bmkb-bridge-summary-map.test.ts
+  s_a70dc31f551c70::t_4b20482ca19795 156-175,178-183,186-193
+src/main/bmkb-bridge/bmkb-grant-probe.ts
+  s_b5f29fc14d9433::t_033872bebbf8b9 23-30
+src/main/bmkb-bridge/bmkb-bridge-enroll.ts
+  s_a70dc31f551c70::t_5daffc7904a60d 263-264,267-271
+  s_a70dc31f551c70::t_d88b9b0380bf24 295
+  s_a70dc31f551c70::t_521574ba6632df 202-206
+  s_a70dc31f551c70::t_e6d714904eec27 58-63
+  s_a70dc31f551c70::t_741f305c14e470 41-42
+  s_a70dc31f551c70::t_e35c3e3ee28404 10
+  s_a70dc31f551c70::t_d7a0627ab9a4b8 128,181
+src/main/bmkb-bridge/bmkb-bridge-status.ts
+  s_a70dc31f551c70::t_23e5472d392a23 119-120,124-127
+  s_a70dc31f551c70::t_360c6c28100694 9-12
+  s_a70dc31f551c70::t_725ac54c77af77 86-91
+src/shared/bmkb-bridge-config.ts
+  s_a70dc31f551c70::t_5deb960d99fbbc 218-234,238,240-255,259
+src/main/bmkb-bridge/bmkb-version-resolver.live.test.ts
+  s_b5f29fc14d9433::t_3d1ea9778a8d03 20
+src/main/bmkb-bridge/bmkb-bridge-home-inspection.ts
+  s_b5f29fc14d9433::t_a32c22cf47944f 1-241
+src/main/bmkb-bridge/bmkb-bridge-config.test.ts
+  s_b5f29fc14d9433::t_1aac08304ad826 29-76
+  s_b5f29fc14d9433::t_25c5f9aad62835 4,6-7
+src/main/bmkb-bridge/bmkb-bridge-runtime.test.ts
+  s_b5f29fc14d9433::t_9416adb7a283ff 35
+  s_b5f29fc14d9433::t_f776bfc85fdb00 78
+  s_b5f29fc14d9433::t_7501f8a5f9a7ad 41
+src/main/bmkb-bridge/bmkb-bridge-provision.ts
+  s_a70dc31f551c70::t_014a66c39992ba 45-49,59-64
+  s_b5f29fc14d9433::t_2f2f427abedd74 1,12-38
+  s_a70dc31f551c70::t_82343d4138afe8 138,146-170,186-188,192
+src/main/bmkb-bridge/bmkb-bridge-failure.ts
+  s_a70dc31f551c70::t_ca36a27b70728b 1-28
+src/shared/bmkb-bridge-summary.test.ts
+  s_a70dc31f551c70::t_7311b0ade4c4fd 32-49
+src/main/bmkb-bridge/bmkb-host-preparation.ts
+  s_a70dc31f551c70::t_c3ab2e4e7b0e67 51-53
+src/main/bmkb-bridge/bmkb-bridge-summary-map.ts
+  s_a70dc31f551c70::t_be4e02b60f11d8 44-51
+src/main/node-runtime/managed-tool-install.ts
+  s_b5f29fc14d9433::t_c2a9b0415cca29 166-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7137a1bd859fde8ddcc768099710ec0a1f919464",
+  "prompts": {},
+  "sessions": {
+    "s_a70dc31f551c70": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e8f1f442-c6ad-4e0f-8c3a-c227f156919c",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    },
+    "s_b5f29fc14d9433": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "766c0fa4-d783-44cc-9be8-12c265d4702c",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

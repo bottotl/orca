@@ -1,0 +1,58 @@
+src/main/dots-memory/memory-consolidation-runner.test.ts
+  s_a08a49d5cd10d0::t_b1d055d2da8148 8,12,15,20-21
+  s_a08a49d5cd10d0::t_ae2cdd703db9ac 6,24-26
+  s_a08a49d5cd10d0::t_75b88cbf664233 125-130,132
+  s_a08a49d5cd10d0::t_83036c15f8a92a 28-39,49-55
+  s_a08a49d5cd10d0::t_5f4e95f662c889 5,27
+  s_a08a49d5cd10d0::t_0026b0ec9307f4 9-10,16,22,60,118,121-124,131,133-160
+  s_a08a49d5cd10d0::t_06569cb3d71cbf 2-3,7,11,13,17-18,23,40-48,62-114,161
+  s_a08a49d5cd10d0::t_2708d3ddc28df9 1,4,14,19,56-59,61,115-117,119-120
+src/main/dots-memory/memory-consolidation-runner.test-support.ts
+  s_a08a49d5cd10d0::t_b1d055d2da8148 1-5,10-13,23-74,79-83
+  s_a08a49d5cd10d0::t_12cf21f44adda3 6-9,14-22,75-78
+src/main/dots-memory/memory-consolidation-host-scope.ts
+  s_a08a49d5cd10d0::t_aaba1cd26c2ded 30
+  s_a08a49d5cd10d0::t_0f9096b888fcb0 1-19,21-22,24-29,31-36,46-75
+  s_a08a49d5cd10d0::t_41940a1b82150c 20,23,37-45
+src/main/dots-memory/memory-store.ts
+  s_a08a49d5cd10d0::t_ac48253dec2957 10-15,222-227
+  s_a08a49d5cd10d0::t_a577c574749a4a 228-234
+  s_a08a49d5cd10d0::t_99fbe99ad0cedd 235-236
+src/main/dots-memory/memory-consolidation-completion.test-support.ts
+  s_a08a49d5cd10d0::t_6e17ce4f1ea62e 19-22
+  s_a08a49d5cd10d0::t_692ca4041ff360 30,32
+  s_a08a49d5cd10d0::t_a53a830106c0b3 99-100,103
+docs/audits/dots-memory-host-consolidation-runner-review-2026-10-21.md
+  s_a08a49d5cd10d0::t_345accb49a49f4 1-10,12-13
+  s_a08a49d5cd10d0::t_2bf2e8100c088f 11
+src/main/dots-memory/memory-consolidation-runner.ts
+  s_a08a49d5cd10d0::t_aa436548db68e2 1-11,13-14,19-29,38,43-92
+  s_a08a49d5cd10d0::t_1d869e99bb45e0 12,30-37,39-42
+  s_a08a49d5cd10d0::t_bbbbb1336a45aa 15-18
+src/main/runtime/assistant-memory-consolidation.ts
+  s_a08a49d5cd10d0::t_4a6c37975d86b7 1-26,33-67
+  s_a08a49d5cd10d0::t_4780ebfa1ed6d0 27-32
+src/main/dots-memory/memory-consolidation-host-scope.test.ts
+  s_a08a49d5cd10d0::t_cd9e6cb11e094b 27-29,56-58
+  s_a08a49d5cd10d0::t_2921d1a926551f 30,64
+  s_a08a49d5cd10d0::t_f31681d71e3b7c 13-17,67-72,75-78
+  s_a08a49d5cd10d0::t_734bd78ec5bcc3 1-12,18-26,31-37,39-55,59-63,65-66,73-74,79-80
+  s_a08a49d5cd10d0::t_5d949549d23eed 38
+  s_a08a49d5cd10d0::t_1deabab98ebbbf 81-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "92dd2f4589094e55af36bc31d50c279a378d7947",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

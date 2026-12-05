@@ -1,0 +1,30 @@
+src/packages/dots-runtime/src/jdme-summary-watch.ts
+  s_67019f5776c9c5::t_2e5ca2fb996717 6,58,61,132-149
+  s_67019f5776c9c5::t_abd1eddac5c52a 4-5
+src/packages/dots-runtime/test/jdme-summary-card-route.test.mjs
+  s_67019f5776c9c5::t_eab38f1eb073da 1-91
+src/packages/dots-runtime/test/jdme-summary-watch.test.mjs
+  s_67019f5776c9c5::t_2e5ca2fb996717 59,151,232
+src/packages/dots-runtime/src/jdme-summary-card-route.ts
+  s_67019f5776c9c5::t_2e5ca2fb996717 1-9,11-34,37-74,76-86,89-103
+  s_67019f5776c9c5::t_4abde5dfd671fc 10
+  s_67019f5776c9c5::t_455aeb465366b4 35-36
+  s_67019f5776c9c5::t_70b844ddd3e874 75
+  s_67019f5776c9c5::t_6fe681a0302b60 87-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "11d542b36d031c301d3548981f0475dad99b0add",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

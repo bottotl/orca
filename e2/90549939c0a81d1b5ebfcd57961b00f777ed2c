@@ -1,0 +1,25 @@
+src/packages/agent-cli-sdk/package.json
+  s_8d72c15822336d::t_881b3c5510db65 28
+src/packages/agent-cli-sdk/scripts/build.mjs
+  s_8d72c15822336d::t_881b3c5510db65 20
+src/packages/agent-cli-sdk/src/daemon.ts
+  s_8d72c15822336d::t_881b3c5510db65 2,50-55
+pnpm-lock.yaml
+  s_8d72c15822336d::t_69fc9178116ec1 766-768
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e290549939c0a81d1b5ebfcd57961b00f777ed2c",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

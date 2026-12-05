@@ -1,0 +1,21 @@
+src/shared/agent-session-caller-method.ts
+  s_d3f039d4c59c30::t_af95c91bfbeb0f 51
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  s_d3f039d4c59c30::t_af95c91bfbeb0f 115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "57f3680caadab1209bedd61f0cab1733189e5175",
+  "prompts": {},
+  "sessions": {
+    "s_d3f039d4c59c30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ceb-ea49-7a51-96d6-a22990da703d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

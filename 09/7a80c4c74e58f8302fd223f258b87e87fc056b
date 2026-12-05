@@ -1,0 +1,256 @@
+mobile/src/mobile-web-shell/host-bridge/bridge-host.ts
+  s_116c2ae0fa11ba::t_ebdbf0cc1114b4 11-12
+  s_116c2ae0fa11ba::t_62c72550a5ef2e 317
+  s_116c2ae0fa11ba::t_c3401d82a00617 13
+mobile/src/terminal/preferences/terminal-settings-scroll-lock.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/session/native-chat/input/queued-messages/use-mobile-native-chat-queued-edit-focus.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/session/native-chat/composer/dictation/MobileNativeChatDictationLeading.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/platform/text-input/text-input-handle.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 1
+mobile/src/platform/text-input/text-input-content-height.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/mobile-web-shell/page-document/use-mobile-web-shell-bridge.ts
+  s_116c2ae0fa11ba::t_068a6928304f5d 1
+  s_116c2ae0fa11ba::t_e91556537b75d6 14-15
+  s_116c2ae0fa11ba::t_ebdbf0cc1114b4 19
+mobile/src/mobile-web-shell/bridge/bridge-cloud-session-storage.ts
+  s_116c2ae0fa11ba::t_068a6928304f5d 3
+mobile/src/terminal/session/input-controls/MobileTerminalLiveInputStatus.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/session/native-chat/lower-region/MobileNativeChatLowerRegion.web.tsx
+  s_116c2ae0fa11ba::t_ebdbf0cc1114b4 2-7
+mobile/src/session/native-chat/composer/field/MobileNativeChatComposerAllocation.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/session/native-chat/composer/field/use-mobile-native-chat-steer-chord-preview.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/mobile-web-shell/page-geometry/page-fold-division.ts
+  s_116c2ae0fa11ba::t_ebdbf0cc1114b4 2-6
+mobile/src/components/rename/MobileWorkspaceNameInput.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/mobile-web-shell/bridge/bridge-request-recovery-storage.ts
+  s_116c2ae0fa11ba::t_068a6928304f5d 1
+mobile/src/session/native-chat/transcript/tool-results/MobileNativeChatToolRun.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 11
+mobile/src/source-control/review/pull-request/comments/PrThreadRow.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 8
+mobile/src/session/native-chat/composer/commands/MobileNativeChatContextUsageRing.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 6
+mobile/src/terminal/live-input/terminal-live-input-text-write.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/components/detail-cards/use-detail-card-motion.ts
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/host-catalog/host-profile.ts
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/terminal/live-input/terminal-live-input-text-write.web.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/components/host-connection/ConnectionLog.tsx
+  s_116c2ae0fa11ba::t_ebdbf0cc1114b4 2-8
+mobile/src/components/bottom-drawer/mounted-bottom-drawer.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 10
+mobile/src/files/preview/MobileFilePreviewSourceText.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/components/rich-markdown/MobileRichMarkdownEditor.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 13
+mobile/metro.config.js
+  s_116c2ae0fa11ba::t_d94a1cb31ab1ed 18-19
+  s_116c2ae0fa11ba::t_068a6928304f5d 16
+mobile/src/session/native-chat/input/prompts/use-mobile-native-chat-reply-scroll.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/new-workspace/source-selection/presentation/SmartWorkspaceSourceDrawer.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 8
+mobile/plugins/ios-pod-deployment-target-floor.js
+  s_116c2ae0fa11ba::t_b698aa697d07f4 6
+mobile/src/source-control/panel/MobileSourceControlHeader.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/browser/MobileBrowserPane.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 3
+mobile/src/source-control/review/pull-request/comments/PrCommentsScreen.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/terminal/live-input/terminal-text-field-submit-binding.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 1
+mobile/src/files/attachments/AttachmentTextScrollView.tsx
+  s_116c2ae0fa11ba::t_ebdbf0cc1114b4 2-8
+mobile/src/terminal/live-input/use-terminal-live-input-commit.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/session/native-chat/transcript/viewport/MobileNativeChatOwnedScrollView.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 11
+mobile/src/source-control/review/pull-request/checks/PrCheckFailureRow.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/mobile-web-shell/MobileWebShellScreen.tsx
+  s_116c2ae0fa11ba::t_068a6928304f5d 16
+mobile/src/diagnostics/use-troubleshoot-diagnostics.ts
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/components/nav-bar/NavBarButton.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/session/tabs/use-session-title-card.ts
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 3
+mobile/src/terminal/live-input/use-terminal-live-accessory-input-commit.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/app/pair-confirm.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/session/native-chat/composer/dictation/MobileNativeChatComposerMic.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 1
+mobile/src/browser/screencast/browser-frame-layer-paint.ts
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 1
+mobile/src/components/markdown/math/MobileMarkdownMath.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 6
+mobile/src/platform/view-measurement/page-box.ts
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 1
+mobile/src/session/native-chat/composer/menus/MobileNativeChatComposerMenu.tsx
+  s_116c2ae0fa11ba::t_ebdbf0cc1114b4 4-11
+mobile/src/terminal/preferences/terminal-settings-scroll-lock.web.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/browser/pane-view/MobileBrowserPaneView.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 11
+mobile/src/stats/home-stats-summary-read.ts
+  s_116c2ae0fa11ba::t_e91556537b75d6 3-5,30,32-61
+mobile/src/components/nav-bar/PullDownMenu.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 13
+mobile/src/diagnostics/troubleshoot-view.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 8
+mobile/src/mobile-web-shell/bridge/bridge-knowledge-recovery-storage.ts
+  s_116c2ae0fa11ba::t_068a6928304f5d 6
+mobile/src/session/MobileSessionCommandDock.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+src/renderer/src/lib/window-activity/window-visibility-interval.ts
+  s_116c2ae0fa11ba::t_d94a1cb31ab1ed 1
+mobile/src/session/native-chat/transcript/MobileNativeChatRowList.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 3
+mobile/src/source-control/review/pull-request/MobilePRSidebar.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 8
+mobile/src/components/composer-input/TextField.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 7
+mobile/src/terminal/session/input-controls/MobileTerminalInputActions.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 5
+mobile/src/mobile-web-shell/host-gates/use-page-host-snapshot.ts
+  s_116c2ae0fa11ba::t_e91556537b75d6 2
+mobile/src/session/native-chat/composer/menus/use-mobile-native-chat-composer-tray.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/platform/image-actions/native-image-actions.ts
+  s_116c2ae0fa11ba::t_068a6928304f5d 34
+mobile/src/components/controls/MobileSearchField.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 8
+mobile/src/session/native-chat/composer/commands/MobileNativeChatComposerPlanChip.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/browser/screencast/browser-frame-pacer.ts
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 1
+mobile/src/components/composer-input/MessageBox.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 8
+mobile/src/dictation/MobileDictationLiveControls.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/platform/host-handle.ts
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 1,3
+mobile/src/platform/text-input/text-input-content-height.web.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/session/native-chat/transcript/viewport/mobile-native-chat-pinch-zoom.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 4
+mobile/src/mobile-web-shell/page-geometry/page-safe-area-insets.ts
+  s_116c2ae0fa11ba::t_e91556537b75d6 3
+src/renderer/src/components/dots/use-dots-tickets.ts
+  s_116c2ae0fa11ba::t_068a6928304f5d 1
+mobile/src/terminal/live-input/use-terminal-live-pending-input-flush.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/app/_layout.tsx
+  s_116c2ae0fa11ba::t_b698aa697d07f4 31
+mobile/src/terminal/webview/TerminalWebView.web.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/session/native-chat/transcript/viewport/MobileNativeChatPageScroll.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 7
+mobile/src/terminal/live-input/use-terminal-text-field-submit-binding.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/mobile-web-shell/bridge/bridge-sedimentation-recovery-storage.ts
+  s_116c2ae0fa11ba::t_068a6928304f5d 9
+mobile/src/session/native-chat/transcript/viewport/MobileNativeChatPageList.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 18
+mobile/src/source-control/history/MobileCommitDetailPage.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 8
+mobile/src/terminal/live-input/terminal-text-field-submit-binding.web.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 1
+mobile/src/browser/screencast/browser-frame-layer-paint.web.ts
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 1
+mobile/src/session/native-chat/mobile-native-chat-view-props.ts
+  s_116c2ae0fa11ba::t_068a6928304f5d 13
+mobile/src/session/MobileSessionHeaderMoreMenu.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/session/MobileSessionTitleBlock.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 3
+mobile/src/components/detail-cards/AnchoredDetailCard.tsx
+  s_116c2ae0fa11ba::t_ebdbf0cc1114b4 2-9
+mobile/src/source-control/changes/use-mobile-source-control-loaders.ts
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 7
+mobile/src/platform/media-picking/native-media-device.ts
+  s_116c2ae0fa11ba::t_068a6928304f5d 44,77
+mobile/src/source-control/review/diff-screen/MobileDiffReviewLines.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 8
+mobile/src/dictation/use-mobile-dictation-cancel-drop.ts
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/package.json
+  s_116c2ae0fa11ba::t_bfef69d5e3242b 36
+mobile/app/mobile-onboarding.tsx
+  s_116c2ae0fa11ba::t_e91556537b75d6 6
+mobile/src/transport/relay/mobile-relay-resume-director.ts
+  s_116c2ae0fa11ba::t_e91556537b75d6 21-47,70-71,107-108
+mobile/src/agent-history/mobile-agent-session-history-panel-helpers.ts
+  s_116c2ae0fa11ba::t_b698aa697d07f4 3
+mobile/src/home/tabs/MobileHomeAgentsTab.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 11
+mobile/src/session/native-chat/composer/field/MobileNativeChatComposerAllocation.web.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 10
+mobile/src/session/native-chat/input/prompts/use-mobile-native-chat-prompt-input-owner.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/home/tabs/MobileHomeTabHeader.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 3
+mobile/src/session/native-chat/composer/menus/MobileNativeChatComposerMenuLayer.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/mobile-web-shell/generations/generation-store-file-system.ts
+  s_116c2ae0fa11ba::t_068a6928304f5d 73,78,117,136,147,150
+mobile/src/components/controls/MobileSegmentedControl.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 7
+mobile/src/terminal/session/accessory-keys/use-mobile-session-accessory-selection.ts
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 4
+mobile/src/components/composer-input/FieldTextInput.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 7
+mobile/src/terminal/session/accessory-keys/use-terminal-key-row-touch.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 6
+mobile/src/terminal/session/accessory-keys/MobileSessionAccessoryKeys.tsx
+  s_116c2ae0fa11ba::t_ebdbf0cc1114b4 2-8
+mobile/src/session/native-chat/input/queued-messages/MobileQueuedMessageComposer.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 3
+mobile/src/session/native-chat/composer/field/MobileNativeChatComposerField.web.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 8
+mobile/src/source-control/review/diff-screen/MobileDiffReviewHeader.tsx
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/platform/text-input/text-input-selection-reveal.web.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/layout/use-top-chrome-space.ts
+  s_116c2ae0fa11ba::t_a8fb4bb6d59e88 2
+mobile/src/terminal/session/accessory-keys/use-terminal-dock-keys.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/components/mermaid/MermaidDiagram.tsx
+  s_116c2ae0fa11ba::t_ebdbf0cc1114b4 2-9
+mobile/src/session/native-chat/composer/field/mobile-native-chat-composer-field-skill.ts
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/src/session/native-chat/composer/delivery/MobileNativeChatComposerSendSlot.tsx
+  s_116c2ae0fa11ba::t_bbdff2b02ad2b5 2
+mobile/pnpm-lock.yaml
+  s_116c2ae0fa11ba::t_de2a8e0252b881 224-226,3910-3913,11244-11245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "097a80c4c74e58f8302fd223f258b87e87fc056b",
+  "prompts": {},
+  "sessions": {
+    "s_116c2ae0fa11ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ea14-c6a2-7370-8ed5-1d00623b3536",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

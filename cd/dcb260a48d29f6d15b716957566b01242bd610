@@ -1,0 +1,152 @@
+src/renderer/src/components/multica/issue-bot-executor.ts
+  s_ace7a3fc734f92::t_e02f328d3d0a39 1-33
+src/renderer/src/components/multica/issue-executor-property.tsx
+  s_ace7a3fc734f92::t_cf92d4339fad86 1,4,12-13,18-19,27-29,31-33,36-37,41
+  s_ace7a3fc734f92::t_30a1741acc12d0 38-40
+src/renderer/src/i18n/locales/en.json
+  s_16fdc7e842242a::t_e5245380cd8d6c 37168
+  s_16fdc7e842242a::t_8331e3c2606eb7 37155-37156,37208-37209
+  s_16fdc7e842242a::t_261aa5307456d0 37159,37281,37337-37338
+  s_1aa16bb7e3c276::t_dd88ffce3d62e0 22307
+src/renderer/src/components/floating-terminal/trigger/FloatingTerminalToggleButton.tsx
+  s_a89f5204d8162c::t_a30d54f1cf9041 7,73
+src/renderer/src/components/floating-terminal/trigger/use-bots-window-launcher.ts
+  s_a89f5204d8162c::t_a30d54f1cf9041 5,24,32-33,41
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  s_16fdc7e842242a::t_261aa5307456d0 143,216-237,240-241,264,324
+  s_16fdc7e842242a::t_3d3e1e46cf9e86 326
+src/renderer/src/components/floating-terminal/trigger/FloatingTerminalToggleButton.test.tsx
+  s_a89f5204d8162c::t_c4963d97b09ac9 2,6-7,10-12,14-15,26,29-31,33,35-42,44,47,49-50,57-65,68-73,75-77,79,81,83-87,92
+src/renderer/src/components/multica/use-issue-run-usage.ts
+  s_ace7a3fc734f92::t_af7a826a0c700c 20-22,42
+  s_ace7a3fc734f92::t_f0a6542272db46 30-31
+  s_ace7a3fc734f92::t_0b893781a45c26 25-26,80-81,111-112,115-116
+  s_ace7a3fc734f92::t_30a1741acc12d0 23-24,114
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_16fdc7e842242a::t_261aa5307456d0 336
+  s_16fdc7e842242a::t_ef84ce5d9d4efd 158,214,283-284,289,298-303
+  s_16fdc7e842242a::t_e5245380cd8d6c 328,330-333
+src/renderer/src/components/multica/native-cloud-issue-menu.tsx
+  s_ace7a3fc734f92::t_2e4c95eef0460c 13,128,130,133-134
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  s_16fdc7e842242a::t_8331e3c2606eb7 150,216,221
+src/renderer/src/components/multica/issue-run-usage-panel.test.tsx
+  s_ace7a3fc734f92::t_210c88f493ff61 97,99
+src/renderer/src/components/group-chat/GroupConversationMembersList.tsx
+  s_16fdc7e842242a::t_ef84ce5d9d4efd 52-53,63,87
+  s_16fdc7e842242a::t_3d3e1e46cf9e86 54-60,83-86,88-89
+src/renderer/src/components/multica/issue-run-usage-panel.tsx
+  s_ace7a3fc734f92::t_0b893781a45c26 48,143-148
+src/renderer/src/components/multica/issue-detail.tsx
+  s_ace7a3fc734f92::t_2e4c95eef0460c 101,246-247,307
+  s_ace7a3fc734f92::t_30a1741acc12d0 99-100
+  s_ace7a3fc734f92::t_cf92d4339fad86 23-27,54-55,97-98,166,251-252,308-314
+src/renderer/src/components/multica/issue-timeline.tsx
+  s_ace7a3fc734f92::t_ceb93ccab9e4af 14,26,49,172,193
+src/renderer/src/components/group-chat/GroupConversationMember.test.tsx
+  s_16fdc7e842242a::t_8000b13e42807b 2,40-74
+  s_1aa16bb7e3c276::t_01497af9859cf7 75,156-158
+src/renderer/src/components/multica/issue-run-usage-summary.test.tsx
+  s_ace7a3fc734f92::t_210c88f493ff61 102-103,105-107
+src/renderer/src/components/group-chat/GroupConversationMessages.test.tsx
+  s_16fdc7e842242a::t_e5245380cd8d6c 277,303,327,341,351,465,470,477,479
+  s_16fdc7e842242a::t_8000b13e42807b 86-109
+src/renderer/src/components/multica/issue-activity-block.tsx
+  s_ace7a3fc734f92::t_ceb93ccab9e4af 9-11,17-18,23,32-35,58-73,75-77,84-91
+  s_ace7a3fc734f92::t_30a1741acc12d0 78-79
+  s_1aa16bb7e3c276::t_4ef334bb553f07 74,80-83
+src/renderer/src/components/multica/connected-host-issue-detail.tsx
+  s_ace7a3fc734f92::t_2e4c95eef0460c 122-124
+  s_ace7a3fc734f92::t_cf92d4339fad86 2,118,266-267
+src/renderer/src/components/multica/native-cloud-issue-detail.tsx
+  s_ace7a3fc734f92::t_cf92d4339fad86 3,58,95-96
+src/renderer/src/components/multica/use-issue-run-usage.test.tsx
+  s_ace7a3fc734f92::t_210c88f493ff61 156-161,173
+  s_ace7a3fc734f92::t_30a1741acc12d0 162-172
+src/renderer/src/i18n/locales/zh.json
+  s_16fdc7e842242a::t_8331e3c2606eb7 31958-31959,32013-32014,32087
+  s_16fdc7e842242a::t_e5245380cd8d6c 31973
+  s_16fdc7e842242a::t_261aa5307456d0 32086,32145-32146
+src/renderer/src/components/multica/issue-run-usage-summary.tsx
+  s_ace7a3fc734f92::t_30a1741acc12d0 29-32
+  s_ace7a3fc734f92::t_0b893781a45c26 23,34-36,100
+src/renderer/src/components/group-chat/GroupMemberMention.tsx
+  s_16fdc7e842242a::t_ef84ce5d9d4efd 6-14,27,29
+src/renderer/src/components/multica/issue-detail-contract.ts
+  s_ace7a3fc734f92::t_cf92d4339fad86 9,52-53
+src/renderer/src/components/multica/issue-execution-progress.tsx
+  s_ace7a3fc734f92::t_8cf7915ef61ac7 19,38-43,46,119,142-144
+  s_ace7a3fc734f92::t_30a1741acc12d0 44-45,145-148
+src/renderer/src/components/multica/host-issue-detail.test.tsx
+  s_ace7a3fc734f92::t_30a1741acc12d0 302-307,317-319,322-372,374-375,380-389,391
+  s_ace7a3fc734f92::t_f0a6542272db46 15-16,193-195,199-200,315,373,376-379
+  s_ace7a3fc734f92::t_22cea7e440a8a3 2,14,34,70-74,297-301,308-314,316,320-321,390
+src/renderer/src/components/multica/comment-card.tsx
+  s_ace7a3fc734f92::t_30a1741acc12d0 82-83
+  s_ace7a3fc734f92::t_ceb93ccab9e4af 19-20,27,45,109-110,124
+  s_1aa16bb7e3c276::t_8f1c8d580bec70 126
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_16fdc7e842242a::t_8331e3c2606eb7 152,157,183
+  s_16fdc7e842242a::t_3d3e1e46cf9e86 153-156
+src/renderer/src/components/multica/issue-bot-group-menu.tsx
+  s_ace7a3fc734f92::t_f0a6542272db46 79,83,136-139,163-164
+  s_ace7a3fc734f92::t_30a1741acc12d0 204-205
+  s_ace7a3fc734f92::t_8cf7915ef61ac7 34
+  s_ace7a3fc734f92::t_82af87866042a6 43,103,108,110-115
+  s_ace7a3fc734f92::t_106a6decab8e67 44,69,109,216
+  s_ace7a3fc734f92::t_2e4c95eef0460c 28-30,58-59,66-68,88-97,117-119,150-151,264,274-275,307,312,337
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_16fdc7e842242a::t_261aa5307456d0 26099-26101,26103-26104
+  s_16fdc7e842242a::t_e5245380cd8d6c 26102
+  s_16fdc7e842242a::t_8331e3c2606eb7 26105-26108
+src/renderer/src/components/multica/issue-bot-executor.test.ts
+  s_1aa16bb7e3c276::t_538d8c1687a5a4 1-76
+src/renderer/src/components/multica/issue-start-action.test.tsx
+  s_1aa16bb7e3c276::t_bb2e75081bbdbb 22-28
+src/renderer/src/components/multica/issue-start-action.tsx
+  s_1aa16bb7e3c276::t_ec8c7c1685c29b 78
+src/renderer/src/components/multica/use-host-issue-remote-actions.ts
+  s_1aa16bb7e3c276::t_ba4bfd43036c04 41
+src/renderer/src/components/multica/issue-start-operation.ts
+  s_1aa16bb7e3c276::t_54672a0d28d54f 8,111-114,116-118,120,122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cddcb260a48d29f6d15b716957566b01242bd610",
+  "prompts": {},
+  "sessions": {
+    "s_16fdc7e842242a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bcc-8a10-7fe3-827d-33817a1311b4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_1aa16bb7e3c276": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bed-27fa-79f3-b8cd-2338dc68c7e6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_a89f5204d8162c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bcc-89ab-7e02-b7d8-778d7d690f49",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_ace7a3fc734f92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bcc-893f-73d3-84ca-2eebc0682c1e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

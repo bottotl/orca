@@ -1,0 +1,170 @@
+config/scripts/build/mobile-web-app/build-mobile-web-app-bundle.test.mjs
+  h_851b282587dcc2 12
+config/scripts/build/mobile-web-app/measure-mobile-web-app-chunk-sweep.mjs
+  h_851b282587dcc2 4-7
+config/scripts/build/mobile-web-app/mobile-web-page-routes.test.mjs
+  h_851b282587dcc2 6
+config/scripts/build/mobile-web-app/verify-mobile-web-app-bundle.mjs
+  h_851b282587dcc2 6
+config/scripts/check-openclaw-memory-vendor.mjs
+  h_851b282587dcc2 6
+config/scripts/issue-knowledge-mobile-relay.test-fixture.mjs
+  h_851b282587dcc2 16
+config/scripts/mobile-knowledge-live-renderer.mjs
+  h_851b282587dcc2 7
+config/scripts/mobile-web-app-associated-knowledge-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-comment-remote-start-render.test.mjs
+  h_851b282587dcc2 7
+config/scripts/mobile-web-app-dots-render.test.mjs
+  h_851b282587dcc2 18
+config/scripts/mobile-web-app-issue-associated-history-render.test.mjs
+  h_851b282587dcc2 7
+config/scripts/mobile-web-app-issue-batch-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-issue-comments-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-issue-delivery-render.test.mjs
+  h_851b282587dcc2 7
+config/scripts/mobile-web-app-issue-knowledge-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-issue-list-relay-live.test.mjs
+  h_851b282587dcc2 7
+config/scripts/mobile-web-app-issue-list-subscription-render.test.mjs
+  h_851b282587dcc2 7
+config/scripts/mobile-web-app-issue-properties-render.test.mjs
+  h_851b282587dcc2 8
+config/scripts/mobile-web-app-issue-remote-chat-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-issue-run-review-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-issue-sedimentation-navigation-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-issue-sedimentation-remote-retry-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-issue-sedimentation-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-issue-sedimentation-retry-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-issue-source-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-issue-subscription-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-issues-render.test.mjs
+  h_851b282587dcc2 11
+config/scripts/mobile-web-app-role-builder-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-role-jme-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-role-lark-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-role-management-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-session-issue-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-ssh-comment-knowledge-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-ssh-knowledge-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-workspace-role-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/mobile-web-app-xteam-relay-live.test.mjs
+  h_851b282587dcc2 7
+config/scripts/mobile-web-app-xteam-render.test.mjs
+  h_851b282587dcc2 6
+config/scripts/orcad-fs-safe-package.mjs
+  h_851b282587dcc2 20
+config/scripts/orcad-fs-safe-package.test.mjs
+  h_851b282587dcc2 35
+config/scripts/replay-openclaw-consolidation.mjs
+  h_851b282587dcc2 5-8
+config/scripts/replay-openclaw-manager-search.mjs
+  h_851b282587dcc2 5
+config/scripts/runtime-web-relay.integration.test.mjs
+  h_851b282587dcc2 11
+config/scripts/terminal-dependencies/xterm-patches/regenerate-xterm-patches.mjs
+  h_851b282587dcc2 28
+src/cli/handlers/file.test.ts
+  h_851b282587dcc2 48-50,65,77
+src/cli/handlers/terminal.test.ts
+  h_851b282587dcc2 7-9
+src/cli/runtime-client.test.ts
+  h_851b282587dcc2 10-13,70-83
+src/main/codex/codex-structured-additional-context.test.ts
+  h_851b282587dcc2 64-67,70-73,129-132,135-138
+src/main/dots-memory/memory-consolidation-completion.test-support.ts
+  h_851b282587dcc2 12
+src/main/dots-memory/memory-consolidation-real-cli.test-support.ts
+  h_851b282587dcc2 14
+src/main/dots-memory/memory-public-workflow.test-support.ts
+  h_851b282587dcc2 17
+src/main/jcode/hook-gate-script.test.ts
+  h_851b282587dcc2 18
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-create.ts
+  h_851b282587dcc2 185
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-queued-message-rig.test-fixture.ts
+  h_851b282587dcc2 30-31
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-rest-test-rig.ts
+  h_851b282587dcc2 41
+src/main/native-chat/agent-session-wire/structured-agent-session-context-refresh.test.ts
+  h_851b282587dcc2 16
+src/main/native-chat/agent-session-wire/structured-agent-session-execution-close.test.ts
+  h_851b282587dcc2 6
+src/main/runtime/assistant-agent-switch-execution.test-fixture.ts
+  h_851b282587dcc2 11
+src/main/runtime/assistant-memory-switch.test-fixture.ts
+  h_851b282587dcc2 16
+src/main/runtime/isolated-workspace-delete-entrypoints.test.ts
+  h_851b282587dcc2 28
+src/main/runtime/multica/issue-comment-delivery-recovery.test.ts
+  h_851b282587dcc2 9
+src/main/runtime/multica/issue-managed-ssh-codex-acceptance.ts
+  h_851b282587dcc2 24
+src/main/runtime/multica/issue-remote-native-input.test.ts
+  h_851b282587dcc2 30
+src/main/runtime/multica/issue-sedimentation-report.test.ts
+  h_851b282587dcc2 13
+src/main/runtime/rpc/e2ee-channel.test.ts
+  h_851b282587dcc2 13
+src/main/runtime/rpc/methods/issue-comment-pagination-forward.test.ts
+  h_851b282587dcc2 6
+src/main/runtime/rpc/methods/issue-sedimentation-execution-prepare.test.ts
+  h_851b282587dcc2 7
+src/main/runtime/rpc/methods/issue-sedimentation-execution.test.ts
+  h_851b282587dcc2 10
+src/main/runtime/rpc/methods/issue-sedimentation-remote-worker.test-fixture.ts
+  h_851b282587dcc2 12
+src/main/runtime/rpc/methods/issue-sedimentation-worker.test.ts
+  h_851b282587dcc2 8
+src/main/runtime/rpc/methods/issue-session-input.test.ts
+  h_851b282587dcc2 7,57,95
+src/main/runtime/rpc/methods/orchestration/structured-workers/structured-worker-tab-retirement.test.ts
+  h_851b282587dcc2 21
+src/main/runtime/rpc/methods/structured-sessions/creation/structured-agent-session-create.ts
+  h_851b282587dcc2 38
+src/main/runtime/runtime-rpc-mobile-role-configuration.test-fixture.ts
+  h_851b282587dcc2 18
+src/main/shared-context/proxy-input-production.test.ts
+  h_851b282587dcc2 101
+src/renderer/src/components/native-chat/structured-agent-session-knowledge-recovery-lifecycle.test.ts
+  h_851b282587dcc2 21,35,158-159,294-295
+src/renderer/src/components/settings/ssh/SshPane.test.tsx
+  h_851b282587dcc2 12
+src/renderer/src/store/slices/worktrees-slice-test-fixtures.ts
+  h_851b282587dcc2 3
+src/renderer/src/store/slices/worktrees/teardown/purge-stale-runtime-host-state.ts
+  h_851b282587dcc2 9-12
+tests/e2e/structured-agent-session-launch-admission.unit.test.ts
+  h_851b282587dcc2 4,6-7,71,79-84,280,288,298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4e1ae8698acd7e5d6e2f74569d6316dd99a1188f",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

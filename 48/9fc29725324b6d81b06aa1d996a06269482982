@@ -1,0 +1,171 @@
+src/main/runtime/multica/role-store.ts
+  s_82190654fae5fe::t_048a75b7d6e31d 2
+  s_82190654fae5fe::t_9e3780d8101a2a 3-5,264-265
+src/shared/from-issue/apply.ts
+  s_82190654fae5fe::t_d9324dff9d7acf 22,170-172
+src/main/runtime/from-issue/from-issue-role-audit.test.ts
+  s_82190654fae5fe::t_d97e62d70db994 8-24,27-33
+  s_82190654fae5fe::t_05bf811577bba7 1-3,5-7,25-26,34-38,47
+  s_82190654fae5fe::t_a5b5f2adc117a9 4,39-46
+  s_82190654fae5fe::t_4819e50659d5d4 48-52
+src/main/native-chat/agent-session-wire/host/structured-agent-session-logger.ts
+  s_82190654fae5fe::t_f4a34a91decb9c 39-42,105-107
+  s_82190654fae5fe::t_e90170631276dd 6,102-104,108-109
+src/main/runtime/multica/role-remote-session.ts
+  s_82190654fae5fe::t_7e1d2a927f8c23 56-59
+  s_82190654fae5fe::t_3a121e8a8cc5a5 60-61
+src/main/runtime/from-issue/from-issue-role-audit.ts
+  s_82190654fae5fe::t_e6c6307d616d6d 2-3,5,17,19-24,27-34,38-42,52,57-58,69,74-75,82-84,86-87,92-93,98-102,104-109,113-114
+  s_82190654fae5fe::t_aa849dd0ee0c14 18,25-26,48-50,59-68,85,89,103
+  s_82190654fae5fe::t_d0d28143ed6d96 1,14,80-81
+  s_82190654fae5fe::t_1b9901a88512f6 4,6,11-12,43-45,53
+  s_82190654fae5fe::t_dbb59f532421a4 7-10
+  s_82190654fae5fe::t_4093aa72510091 13,15-16,35-37,70-73,88,90-91,94-97,110-112
+  s_82190654fae5fe::t_7e1d2a927f8c23 76-79
+  s_82190654fae5fe::t_7cc5176b270787 46-47,51,54-56
+  s_82190654fae5fe::t_278d406df05c75 115-119
+src/main/runtime/from-issue/from-issue-role-completion-reporter.ts
+  s_82190654fae5fe::t_e6c6307d616d6d 24,82,85,130,135-144
+src/shared/dots-role-tool-policy.test.ts
+  s_82190654fae5fe::t_19de05c265d6b3 33
+  s_82190654fae5fe::t_79457bc30f3be7 1-32,34-35
+  s_82190654fae5fe::t_caaa79f3fffda2 36-45
+src/shared/multica/role.ts
+  s_82190654fae5fe::t_57b864efd2d368 42,83
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_82190654fae5fe::t_d0d28143ed6d96 180
+src/main/runtime/rpc/dispatcher-unary-call.ts
+  s_82190654fae5fe::t_048a75b7d6e31d 127
+  s_82190654fae5fe::t_55692f981d5193 2,51
+  s_82190654fae5fe::t_df23fdd5c28686 112-126,128-130
+src/main/runtime/rpc/methods/structured-sessions/conversation/structured-agent-session-send-compatibility.ts
+  s_82190654fae5fe::t_5ce4889c43caa8 21,32
+src/main/observability/redactor-role-claim.test.ts
+  s_82190654fae5fe::t_d97e62d70db994 5-12
+  s_82190654fae5fe::t_05bf811577bba7 1-4,13-15
+src/shared/from-issue/preview.ts
+  s_82190654fae5fe::t_72e943eb170a2f 195
+src/shared/joycode-runtime-gateway.ts
+  s_82190654fae5fe::t_b166610e8933ad 8-10,28
+  s_82190654fae5fe::t_5e6d98ff915629 63-65
+src/main/runtime/agent-session/protection/dots-role-execution-policy.ts
+  s_82190654fae5fe::t_aac3c0c85d70f1 65-67,94-97
+  s_82190654fae5fe::t_5ce4889c43caa8 12-14,20,28-29,36
+  s_82190654fae5fe::t_55692f981d5193 1-4,7-9,57-64,68-78,84-93,98-100
+  s_82190654fae5fe::t_7e1d2a927f8c23 15-19,21-27,30-35,81-83
+  s_82190654fae5fe::t_3a121e8a8cc5a5 39-41,79-80
+  s_82190654fae5fe::t_143c365133f0b9 5-6
+  s_82190654fae5fe::t_048a75b7d6e31d 10-11,37-38,42-56
+src/main/runtime/agent-session/protection/joycode-runtime-protection.ts
+  s_82190654fae5fe::t_db2a44a20d763d 144-149
+  s_82190654fae5fe::t_b166610e8933ad 22,95,98
+  s_82190654fae5fe::t_aac3c0c85d70f1 162-163
+  s_82190654fae5fe::t_72e943eb170a2f 135-138,161
+  s_82190654fae5fe::t_306de00e3b23ba 21,35-41,49,65-68
+  s_82190654fae5fe::t_edf953806f39e5 19-20,48,50-56,69,159-160,164
+  s_82190654fae5fe::t_7e1d2a927f8c23 57-64,96-97,99-104
+src/shared/dots-history-native-chat-projection.ts
+  s_82190654fae5fe::t_54e884bed292db 55,59-60,62-66,89,98-107
+  s_82190654fae5fe::t_85520383eacae8 61,108
+src/main/runtime/rpc/methods/dots-role-tool-check.ts
+  s_82190654fae5fe::t_4093aa72510091 3-6
+  s_82190654fae5fe::t_55692f981d5193 1-2,7-11,13-22
+  s_82190654fae5fe::t_e684784f88b8b9 12
+src/main/runtime/multica/role-skill-launch.ts
+  s_82190654fae5fe::t_71c68a983a7e9a 147-148
+  s_82190654fae5fe::t_7e1d2a927f8c23 143-146
+src/main/runtime/rpc/methods/roles.ts
+  s_82190654fae5fe::t_aac3c0c85d70f1 209-211,217-229,269-271
+  s_82190654fae5fe::t_55692f981d5193 2-7,208,212-216,231,268,272-273
+  s_82190654fae5fe::t_b699d4eed93498 230
+src/main/acp/joycode-app-server-requests.ts
+  s_82190654fae5fe::t_bce65ee3380c45 1-17
+  s_82190654fae5fe::t_5d825a1172006d 18-19
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  s_82190654fae5fe::t_edf953806f39e5 2,197-199
+src/main/acp/joycode-app-server-adapter.ts
+  s_82190654fae5fe::t_d0d28143ed6d96 26-27,90-92,95
+  s_82190654fae5fe::t_7e1d2a927f8c23 50-53,93-94
+  s_82190654fae5fe::t_bce65ee3380c45 24-25
+src/main/runtime/rpc/methods/external-cli-integrations.ts
+  s_82190654fae5fe::t_55692f981d5193 9,22-23
+src/main/codex/app-server/codex-app-server-handshake.ts
+  s_82190654fae5fe::t_0c7024d3fc5880 6-7,9,12,37-38
+  s_82190654fae5fe::t_d97e62d70db994 13-20,32-36
+  s_82190654fae5fe::t_441e8c4d5ea375 21-26
+  s_82190654fae5fe::t_8a06644f65620c 27-28,39-40
+src/shared/dots-role-tool-policy.ts
+  s_82190654fae5fe::t_19de05c265d6b3 20,46-48,65
+  s_82190654fae5fe::t_aac3c0c85d70f1 19,21-24,40-41,70-72,76-79
+  s_82190654fae5fe::t_79457bc30f3be7 11,66-67
+  s_82190654fae5fe::t_4093aa72510091 6-8
+  s_82190654fae5fe::t_495d3667cf539e 1,3-5,9-10,12-18,25-32,38-39,42-45,49-64,68-69,73-75,80-85
+  s_82190654fae5fe::t_e684784f88b8b9 2,33-37
+src/main/runtime/agent-session/installation/structured-agent-runtime-registrations.ts
+  s_82190654fae5fe::t_edf953806f39e5 2,180-182
+src/main/runtime/agent-session/protection/dots-role-report-sink.ts
+  s_82190654fae5fe::t_d0d28143ed6d96 1-5,9-12,17-22,29-36
+  s_82190654fae5fe::t_7e1d2a927f8c23 6-8,13-16,23-28
+src/shared/xingyun/xingyun-o2-cli-invoke.ts
+  s_82190654fae5fe::t_df9961db4df3b0 35-42,50
+src/main/runtime/rpc/rpc-active-caller.ts
+  s_82190654fae5fe::t_048a75b7d6e31d 5-8,10-15
+  s_82190654fae5fe::t_387ee954a71721 20-24
+src/cli/index.ts
+  s_82190654fae5fe::t_edf953806f39e5 52-55
+src/main/runtime/agent-session/protection/dots-role-joycode-hook.ts
+  s_82190654fae5fe::t_aac3c0c85d70f1 25-34,37-50
+  s_82190654fae5fe::t_edf953806f39e5 1-24,35-36,51
+src/main/runtime/from-issue/run-from-issue-on-host.ts
+  s_82190654fae5fe::t_d9324dff9d7acf 3-4,216-223
+  s_82190654fae5fe::t_4093aa72510091 255-256
+  s_82190654fae5fe::t_e6c6307d616d6d 257-261
+src/main/observability/redactor.ts
+  s_82190654fae5fe::t_f4a34a91decb9c 8-9
+  s_82190654fae5fe::t_e90170631276dd 77-79,102
+src/shared/from-issue/role-completion-watch.ts
+  s_82190654fae5fe::t_e6c6307d616d6d 27-32,88,102,136,151,155
+src/main/codex/structured/session-lifecycle/codex-structured-session-start.ts
+  s_82190654fae5fe::t_0c7024d3fc5880 99
+src/shared/agent-session-caller-method.ts
+  s_82190654fae5fe::t_df9961db4df3b0 15-18
+src/main/acp/joycode-app-server-launch.ts
+  s_82190654fae5fe::t_048a75b7d6e31d 92
+  s_82190654fae5fe::t_7bf68063fcbf51 93-94
+src/cli/dots-role-tool-hook.ts
+  s_82190654fae5fe::t_edf953806f39e5 1-26,34-43
+  s_82190654fae5fe::t_aac3c0c85d70f1 27-33
+src/main/runtime/agent-session/protection/joycode-role-tool-audit.ts
+  s_82190654fae5fe::t_7e1d2a927f8c23 11-18,29-31,44-57,68-89
+  s_82190654fae5fe::t_9969c09d65c245 2,32-43,58-59
+  s_82190654fae5fe::t_b166610e8933ad 1,3-10,19-28,60-67,90-98
+src/cli/handlers/from-issue-apply-runtime.ts
+  s_82190654fae5fe::t_7e1d2a927f8c23 127-130,133-136
+  s_82190654fae5fe::t_57b864efd2d368 21,81-85,91
+  s_82190654fae5fe::t_d9324dff9d7acf 122,126,131
+src/packages/dots-runtime/test/from-issue-bridge.test.ts
+  s_82190654fae5fe::t_7f19c15af2e682 199
+src/main/runtime/agent-session/protection/joycode-role-tool-audit.test.ts
+  s_82190654fae5fe::t_7e1d2a927f8c23 8-19,21-38,42-50
+  s_82190654fae5fe::t_563a6fd57519a2 1-7,20,39-41,51
+src/main/runtime/multica/issue-role-launch.ts
+  s_82190654fae5fe::t_048a75b7d6e31d 2,25
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_82190654fae5fe::t_9d534212be0e65 57,1391
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "489fc29725324b6d81b06aa1d996a06269482982",
+  "prompts": {},
+  "sessions": {
+    "s_82190654fae5fe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d084-fe2b-7411-93f2-f78a42d77cdf",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+src/main/orcad/orcad-multica-host-role-sync.ts
+  s_a8d0656d338cee::t_b2c78eec987590 1-7,14-37,57-58
+  s_a8d0656d338cee::t_6e51f302dd247b 8
+  s_a8d0656d338cee::t_35c83ae59d654c 9-13,38-56
+src/main/orcad/orcad-multica-daemon-host.ts
+  s_a8d0656d338cee::t_d8cfba334c3807 5-6,15,25-26,38-45,47-48
+src/main/orcad/orcad-entry.ts
+  s_a8d0656d338cee::t_5069b1ee75ecc1 303,305-307
+  s_a8d0656d338cee::t_ffca4cd023cffd 304,308
+  s_a8d0656d338cee::t_32fe5dc1dd742a 302
+src/main/runtime/multica/host-role-cloud-sync.ts
+  s_a8d0656d338cee::t_842bd7104450f9 24-39
+  s_a8d0656d338cee::t_5ae8601d10f413 156-159,162-171
+  s_a8d0656d338cee::t_67f212f15a91fc 93-94,96,98,102,111,118,130
+src/main/runtime/multica/host-role-cloud-sync.test.ts
+  s_a8d0656d338cee::t_45538b807f8292 1-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e390724e9560c6c0b84e6a74a7d082391839dc95",
+  "prompts": {},
+  "sessions": {
+    "s_a8d0656d338cee": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "01f7d219-49f6-4645-a9f3-d128312041ab",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

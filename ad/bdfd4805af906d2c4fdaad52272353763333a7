@@ -1,0 +1,20 @@
+src/main/runtime/rpc/methods/issue-remote-attachment-directory.test.ts
+  s_67019f5776c9c5::t_ff1a679e0a5da0 269,271,273,276
+  s_67019f5776c9c5::t_282c9152cdc5e4 270
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "adbdfd4805af906d2c4fdaad52272353763333a7",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

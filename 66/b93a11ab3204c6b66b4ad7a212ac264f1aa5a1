@@ -1,0 +1,29 @@
+src/shared/execution-host-registry.ts
+  s_0dbbb747af1761::t_a8c8e5fa3ccaad 20
+  s_0dbbb747af1761::t_bf3528a4890f7a 220
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-runtime-workspace.ts
+  s_0dbbb747af1761::t_a8c8e5fa3ccaad 118-120,128
+  s_0dbbb747af1761::t_fa9075d4e50e39 5,13
+src/shared/jdme-sandbox-runtime-name.ts
+  s_0dbbb747af1761::t_a8c8e5fa3ccaad 1-20
+src/shared/execution-host-registry.test.ts
+  s_0dbbb747af1761::t_9c5b2f8061e6e6 208-228
+src/shared/jdme-sandbox-slots.ts
+  s_0dbbb747af1761::t_e929229b8932c7 3-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "66b93a11ab3204c6b66b4ad7a212ac264f1aa5a1",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

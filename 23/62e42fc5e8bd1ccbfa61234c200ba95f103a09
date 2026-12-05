@@ -1,0 +1,38 @@
+src/main/bots/sharing/bot-share-create.test.ts
+  s_2fc9e01efc70be::t_52cbc8bd3dfc2d 18,377-400
+src/shared/bots/bot-template-catalog/client-engineering-expert-skills.ts
+  s_2fc9e01efc70be::t_52cbc8bd3dfc2d 1-53
+src/shared/bots/bot-template-text.ts
+  s_2fc9e01efc70be::t_52cbc8bd3dfc2d 115-116,156
+src/shared/bots/bot-template-view.ts
+  s_2fc9e01efc70be::t_52cbc8bd3dfc2d 13
+src/shared/bots/bot-templates.ts
+  s_2fc9e01efc70be::t_52cbc8bd3dfc2d 13,65-66
+src/shared/bots/bot-template-catalog/baymax.ts
+  s_2fc9e01efc70be::t_52cbc8bd3dfc2d 2,118
+src/shared/rpc-contract/bots-params.ts
+  s_2fc9e01efc70be::t_52cbc8bd3dfc2d 41
+  s_2fc9e01efc70be::t_6c09f6699cf75a 72-73
+src/shared/rpc-contract/external-bot-template-selection.ts
+  s_2fc9e01efc70be::t_52cbc8bd3dfc2d 5-9
+src/main/bots/bot-template-create.ts
+  s_2fc9e01efc70be::t_52cbc8bd3dfc2d 45-48,69,72
+src/main/bots/bot-template-skills/client-engineering-expert.json
+  s_2fc9e01efc70be::t_3f1a2c46a2caf0 1-2189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2362e42fc5e8bd1ccbfa61234c200ba95f103a09",
+  "prompts": {},
+  "sessions": {
+    "s_2fc9e01efc70be": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21ba0-a240-7fe0-8ac3-fe06465b4914",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

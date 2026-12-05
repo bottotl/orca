@@ -1,0 +1,32 @@
+src/main/dots-memory/memory-file-write-rpc.test.ts
+  s_a08a49d5cd10d0::t_0fa26295cf755c 1,17,511
+src/main/dots-memory/memory-forget-stdio.test.ts
+  s_a08a49d5cd10d0::t_39f8753fcc6e89 140-141
+  s_a08a49d5cd10d0::t_026de7ed8db095 97,209,226-233
+  s_a08a49d5cd10d0::t_988efea5951764 208,211,218,224
+  s_a08a49d5cd10d0::t_106930ea3d72b8 25-32,52-55,67-70,73-83,86-89,93-95,104-107,114-115,118-125,127,132-139,144-150,160-161,167-168,199-203
+  s_a08a49d5cd10d0::t_f78da6f1b6751c 212-217,219-223
+  s_a08a49d5cd10d0::t_b49cfc242a379b 1-20,23-24,33-51,56-57,59-66,71-72,84-85,90-92,96,98-103,108-113,116-117,126,128,151-159,162-166,169-170,198,204-207,210,225,234-237
+  s_a08a49d5cd10d0::t_adbb93bd7457d5 129-131,142-143
+  s_a08a49d5cd10d0::t_4e8482482eeca9 21-22,58,171-197
+docs/audits/dots-memory-forget-stdio-validation-2026-10-21.md
+  s_a08a49d5cd10d0::t_110d1e8aff1abe 1-22
+src/main/dots-memory/memory-scanner-entry.test-support.ts
+  s_a08a49d5cd10d0::t_0fa26295cf755c 1-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7844c095e0f1f1feee48c9a20f004a394528fb55",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

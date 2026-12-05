@@ -1,0 +1,19 @@
+src/main/bots/alert-inbox/bot-alert-events.test.ts
+  s_dbe0d2645f43c4::t_52479bffa74494 92,98-99,115,117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e5413fc2225d8e9005641b27f994edfd54071343",
+  "prompts": {},
+  "sessions": {
+    "s_dbe0d2645f43c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305f-d547-7263-94f8-883d8f5f93e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

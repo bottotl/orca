@@ -1,0 +1,23 @@
+src/main/runtime/rpc/methods/orchestration/federation/federated-worker-start.ts
+  s_5cc4f9aee4bf45::t_92e8ab127025d5 216-217
+src/main/runtime/rpc/methods/orchestration/messaging/check.test.ts
+  s_5cc4f9aee4bf45::t_863da2d62d62be 9
+src/main/runtime/rpc/methods/orchestration/worker/local-worker-start-dispatch-run.ts
+  s_5cc4f9aee4bf45::t_fd1ceb9a3c4aa3 1-2,38,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0953cc673ae73942a430456aa4932e7989b962a7",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

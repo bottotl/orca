@@ -1,0 +1,27 @@
+src/renderer/src/components/dots/DotsWorklineCreateDialog.tsx
+  s_c5b965e3624e5e::t_cc0d0c6bf902f5 20,168
+src/renderer/src/components/dots/avatar/DotsAvatarPreview.tsx
+  s_c5b965e3624e5e::t_3fb714a36201c9 1-175
+src/renderer/src/components/dots/avatar/dots-avatar-preview-pose.ts
+  s_c5b965e3624e5e::t_c1d0b2da254bb0 2-3,39-43
+src/renderer/src/components/dots/avatar/dots-avatar-volume-geometry.ts
+  s_c5b965e3624e5e::t_4c38e9a983752f 1-73
+src/renderer/src/components/dots/avatar/dots-avatar-volume.ts
+  s_c5b965e3624e5e::t_d4ebbdb0b27e92 1-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "dca913256e9e01cce90845db706aeffeff06d8b9",
+  "prompts": {},
+  "sessions": {
+    "s_c5b965e3624e5e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20322-6c23-7360-bf5c-cecb90213f3d",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

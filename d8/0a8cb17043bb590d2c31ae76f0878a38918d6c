@@ -1,0 +1,23 @@
+src/packages/dots-runtime/STOCK_ISSUE.json
+  s_0bcb0e458aa445::t_8d3bb6a56c2043 4
+src/packages/dots-runtime/scripts/build-stock-issue.mjs
+  s_0bcb0e458aa445::t_82bed17c8a82e0 138-142,188
+src/packages/dots-runtime/src/apm-repair-cloud-main.ts
+  s_0bcb0e458aa445::t_1bd2600f91b147 1-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d80a8cb17043bb590d2c31ae76f0878a38918d6c",
+  "prompts": {},
+  "sessions": {
+    "s_0bcb0e458aa445": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f14f-0d0b-7fe0-8c79-f72a5e9e2143",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@zbmac-kw4fxwh96j.0.40.255.10.in-addr.arpa>"
+    }
+  }
+}

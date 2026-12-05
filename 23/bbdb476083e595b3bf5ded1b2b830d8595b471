@@ -1,0 +1,21 @@
+src/main/runtime/multica/issue-schema.ts
+  s_4937023feae624::t_db63cc36bf929b 152-161
+  s_4937023feae624::t_2dc7f15f692020 149-151
+  s_4937023feae624::t_f40e93116629c2 162-164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "23bbdb476083e595b3bf5ded1b2b830d8595b471",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

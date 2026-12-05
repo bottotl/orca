@@ -1,0 +1,49 @@
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_2d7dfedba5f703::t_6620d5ad9b7fc4 1,111,133-138,266,269-273
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-entry-lifecycle.ts
+  s_2d7dfedba5f703::t_102f48d5bcb16e 21-22,42-44
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_2d7dfedba5f703::t_b4aa4cb7878c24 171,185-186
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_2d7dfedba5f703::t_4e4fec187fc385 1-4,32
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_2d7dfedba5f703::t_2ad0e05241bcab 6-7
+src/renderer/src/components/dots/container/dots-container-slot.test.ts
+  s_2d7dfedba5f703::t_d404ca028dcda5 68-79
+src/renderer/src/components/dots/container/dots-container-slot.ts
+  s_2d7dfedba5f703::t_ce6a7623619d9b 6,16,19-22,40
+src/renderer/src/components/dots/container/use-dots-container-host.ts
+  s_2d7dfedba5f703::t_d1b5a70911753f 18,36,39,42-47,71-77,116
+src/renderer/src/dabai-dots.tsx
+  s_2d7dfedba5f703::t_03d2a0395b1b9a 18,337-338
+src/shared/jdme-sandbox-actions.ts
+  s_2d7dfedba5f703::t_e4eb031f652bee 5
+src/shared/jdme-sandbox-slots.ts
+  s_2d7dfedba5f703::t_d1b363ce330d9b 131-132
+vendor/jdme-robot
+  s_171c4541479320::t_1d11500446b6b2 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0536b0f334b4d22daeada026ea30adb7a2a3c085",
+  "prompts": {},
+  "sessions": {
+    "s_171c4541479320": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2404b-9ea8-73c0-937b-0e7af33adb5c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_2d7dfedba5f703": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24093-a803-79d0-a315-4f9bae035998",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

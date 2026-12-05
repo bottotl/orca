@@ -1,0 +1,29 @@
+src/shared/from-issue/space-candidates.ts
+  s_40c3926b48ac06::t_9b763025abf05b 117-125
+src/shared/from-issue/work-item.ts
+  s_5c288f8a39c3f5::t_11304927e0fc40 119,192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3d05561fb103a194a4a8fdfc518db38602caa572",
+  "prompts": {},
+  "sessions": {
+    "s_40c3926b48ac06": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c6a7-e456-7263-84ff-0809dd2f3e21",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_5c288f8a39c3f5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7267e4a8-c42f-4e8d-9733-4c018181ac1a",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

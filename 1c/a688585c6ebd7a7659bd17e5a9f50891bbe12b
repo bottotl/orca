@@ -1,0 +1,16 @@
+src/main/runtime/multica/issue-knowledge-remote-send.test.ts
+  h_851b282587dcc2 16,35,96
+src/main/runtime/rpc/methods/issue-comment-start.test.ts
+  h_851b282587dcc2 42,95,157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1ca688585c6ebd7a7659bd17e5a9f50891bbe12b",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

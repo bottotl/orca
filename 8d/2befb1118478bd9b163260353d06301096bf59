@@ -1,0 +1,26 @@
+src/main/xteam/xteam-bot-template-catalog.ts
+  s_daf0998791101d::t_7b2a87f57613c1 119,127
+src/renderer/src/components/bots/templates/BotTemplatesDialog.test.tsx
+  s_daf0998791101d::t_7b2a87f57613c1 257,274,277,282,296-298,301,303,318
+src/renderer/src/components/bots/templates/BotTemplateDetail.tsx
+  s_daf0998791101d::t_7b2a87f57613c1 21
+  s_daf0998791101d::t_ad42a0e24d2268 100-103
+src/renderer/src/components/bots/templates/XTeamBotTemplates.tsx
+  s_daf0998791101d::t_7b2a87f57613c1 256,262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8d2befb1118478bd9b163260353d06301096bf59",
+  "prompts": {},
+  "sessions": {
+    "s_daf0998791101d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2129e-89cf-7271-bb66-fc0d8f832b89",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

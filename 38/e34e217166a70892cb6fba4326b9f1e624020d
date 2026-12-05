@@ -1,0 +1,37 @@
+src/main/jdme-sandbox-slots/jdme-dots-conversation.test.ts
+  s_14ce6e44274e30::t_8eccea17830b28 47
+  s_14ce6e44274e30::t_aae4748f0dfe77 55-56
+  s_14ce6e44274e30::t_37710c51116332 57
+src/renderer/src/web/CloudWorkbenchDots.test.tsx
+  s_14ce6e44274e30::t_8eccea17830b28 24-27
+  s_14ce6e44274e30::t_01ce9ff3b70819 29-30
+  s_14ce6e44274e30::t_cc912be0926dd0 28
+src/shared/dots-conversation.ts
+  s_14ce6e44274e30::t_8eccea17830b28 13-15
+  s_14ce6e44274e30::t_e4762ad5d227bd 12
+src/renderer/src/web/cloud-dots-conversation-client.ts
+  s_14ce6e44274e30::t_8eccea17830b28 3,23-28
+  s_14ce6e44274e30::t_d5e3d53593e2d7 22,37-38
+  s_14ce6e44274e30::t_0517bed94cf1d3 29-36
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_14ce6e44274e30::t_d5e3d53593e2d7 56-66,68,76-77
+  s_14ce6e44274e30::t_8eccea17830b28 2,50,54-55
+  s_14ce6e44274e30::t_0517bed94cf1d3 69-75
+  s_14ce6e44274e30::t_aae4748f0dfe77 67,78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "38e34e217166a70892cb6fba4326b9f1e624020d",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

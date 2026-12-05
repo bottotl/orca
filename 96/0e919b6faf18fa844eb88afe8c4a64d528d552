@@ -1,0 +1,24 @@
+src/renderer/src/components/group-chat/GroupConversationsPage.test.tsx
+  s_9bcf13c97c7729::t_9f06c6905fc0de 2-11,27-31,43-44,54,81-89
+  s_9bcf13c97c7729::t_db7f52665039a9 90
+src/renderer/src/components/group-chat/use-group-conversation-list.ts
+  s_9bcf13c97c7729::t_9f06c6905fc0de 1,5-8,99-102,105-111
+src/renderer/src/components/group-chat/group-conversation-dissolved-ids.ts
+  s_9bcf13c97c7729::t_9f06c6905fc0de 11-12,41,48-52,56,61-62,65-66,68-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "960e919b6faf18fa844eb88afe8c4a64d528d552",
+  "prompts": {},
+  "sessions": {
+    "s_9bcf13c97c7729": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23793-3b50-7b12-a378-34429db2dfc3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

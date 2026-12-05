@@ -1,0 +1,32 @@
+tests/e2e/assistant-owner-archive.unit.test.ts
+  s_5cc4f9aee4bf45::t_c0a1c12a78948f 73
+tests/e2e/web-runtime-session-terminal-host-authority.unit.test.ts
+  s_5cc4f9aee4bf45::t_aa78cb6af875dc 4-7
+  s_5cc4f9aee4bf45::t_514a91d3fd32c5 3
+  s_5cc4f9aee4bf45::t_bd09c6dcb4d21a 132,149
+src/main/native-chat/agent-session-wire/termination/structured-agent-session-conversation-lifetime.ts
+  s_5cc4f9aee4bf45::t_514a91d3fd32c5 323
+  s_5cc4f9aee4bf45::t_aa78cb6af875dc 324-326
+tests/e2e/mobile-native-web.test-fixture.mjs
+  s_5cc4f9aee4bf45::t_c0a1c12a78948f 1-2
+tests/e2e/relay-acceptance-production.test-fixture.ts
+  s_5cc4f9aee4bf45::t_514a91d3fd32c5 4,6-7,10
+tests/e2e/paired-remote-terminal-parked-scrollback-survives.spec.ts
+  s_5cc4f9aee4bf45::t_9968c51b20a520 2-3,61,67-68,80,87-91,148-167,173,177-178,191-193,224-225,250-253,278,280,299,301,313,336-342,357,373,375
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b2585bab29920766ff8d7a5c8e5b91739e017ebd",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

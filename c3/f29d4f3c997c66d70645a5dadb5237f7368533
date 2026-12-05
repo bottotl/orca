@@ -1,0 +1,19 @@
+src/main/runtime/terminal/launch/runtime-agent-terminal-joycode-channel.ts
+  s_ac988c99293ed5::t_a2d4442a19cf20 53-58,65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c3f29d4f3c997c66d70645a5dadb5237f7368533",
+  "prompts": {},
+  "sessions": {
+    "s_ac988c99293ed5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211b3-39c3-7c30-a224-23825ee9cd1c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

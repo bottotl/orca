@@ -1,0 +1,129 @@
+baymax-release/README.md
+  s_d3f039d4c59c30::t_f9bba1745dacc4 64-67
+baymax-release/jenkins/linux-git-sync-preflight.sh
+  s_d3f039d4c59c30::t_4f5f45518def41 1-62
+baymax-release/jenkins/linux-work-area.sh
+  s_d3f039d4c59c30::t_8d6a16993a0780 2-4,19-283
+baymax-release/jenkins/package-baymax-linux.sh
+  s_d3f039d4c59c30::t_9cc2e7c66c5724 18,21-26,41-44,67-68,84
+baymax-release/jenkins/package-baymax-mac.sh
+  s_d3f039d4c59c30::t_d667e203495b04 71-75,77-80,86,91,109-110,113-117,119,121-122,129-132,134,140,152-155,157-188,239-240,249-254,256-260,262-263,265,267-268,271-272,288,292-293
+baymax-release/jenkins/preflight-official-worktree.py
+  s_d3f039d4c59c30::t_9a1e1895d3aa58 1-167
+baymax-release/jenkins/prepare-baymax-docker-handoff.sh
+  s_d3f039d4c59c30::t_4fb2dbe0a9c875 11,14,21,23-42,64,70-129,132-176,185
+baymax-release/jenkins/publish-baymax-release-lane.sh
+  s_d3f039d4c59c30::t_1fb8c895d6f76d 13,19-63,83-90
+baymax-release/jenkins/qualify-baymax-linux.sh
+  s_d3f039d4c59c30::t_9fd44ee500a381 9-10,12-27,30-39,60-62,64-75,78-81,99-102,105-112,121-123,129
+baymax-release/jenkins/register-baymax-docker-release.sh
+  s_d3f039d4c59c30::t_05d279e1a32b6c 34-38,44,47-49,59,63,83-90,107-133,138-184,186-192,194-200
+baymax-release/jenkins/reuse-baymax-linux-template.mjs
+  s_d3f039d4c59c30::t_0eeed87f183e92 2-19,24-32,56-336,377-421
+baymax-release/jenkins/reuse-baymax-linux-template.test.mjs
+  s_d3f039d4c59c30::t_9369147bc1c640 1-202
+baymax-release/jenkins/reuse-published-baymax-mac.py
+  s_d3f039d4c59c30::t_74c783bcc1f962 1-166
+baymax-release/jenkins/rollout-baymax-docker.py
+  s_d3f039d4c59c30::t_450ae07667d814 10-149,327-391,456-469,473
+baymax-release/jenkins/verify-baymax-release.py
+  s_d3f039d4c59c30::t_a7d3d09db43bc4 5,20-38,43-76,81,86,88,91-92,95-134,146-147,149,152-159,170-208,231,234,239,253,257-260
+baymax-release/jenkins/verify-baymax-server-source.sh
+  s_d3f039d4c59c30::t_90870b16c668aa 6-8
+config/electron-builder.config.cjs
+  s_d3f039d4c59c30::t_21a74b8e5d9f49 14,244-247,725,957-960,1433,1438-1459,1467-1473,1494,1496
+config/jenkins/baymax/Release.Jenkinsfile
+  s_d3f039d4c59c30::t_f347c8e784ecea 12,16-19
+config/jenkins/baymax/install_full_release.py
+  s_d3f039d4c59c30::t_140085f5fbf361 31-36,44-47,58-59,133,141-154
+config/jenkins/baymax/run_full_release.py
+  s_d3f039d4c59c30::t_11f7d1747e1950 21,28,32-57,78-83,88-90,114-116,126,128,131,135,217-276,278,285-286,326-327,350-356,358,362-364,367-374,391-400,412-413,417-427,432-448,618-641,872,874,942,988,991,995,999-1053,1055-1060,1064,1071,1128,1131,1133-1137,1139,1195-1196,1198,1208-1240,1242-1246,1248-1250,1252-1253,1256,1259,1262-1266,1271-1297,1299,1311,1314-1315,1331,1337,1357-1365
+config/jenkins/baymax/test_linux_template_reuse.py
+  s_d3f039d4c59c30::t_366755de817656 1-34
+config/scripts/baymax-jss-publisher.mjs
+  s_d3f039d4c59c30::t_e60a93674e9ed5 104-116
+config/scripts/baymax-linux-runtime-qualification.mjs
+  s_d3f039d4c59c30::t_a43894111bac00 50-55,60-71,74-77,80-84,87-88,92-94,97,149-151,153,158-184,230-232,247,309-314
+config/scripts/baymax-linux-runtime-release.mjs
+  s_d3f039d4c59c30::t_d3f08b1785b4e6 1,29-33,45-69,222-234,242,255-256,269-272,287-309
+config/scripts/baymax-linux-runtime-release.test.mjs
+  s_d3f039d4c59c30::t_2dc73e20cf999d 284,291-294,299
+config/scripts/build/mobile-web-app/mobile-web-bundle-manifest.mjs
+  s_d3f039d4c59c30::t_04efc585f2c3ca 113-120
+config/scripts/build/mobile-web-app/verify-mobile-web-app-bundle.mjs
+  s_d3f039d4c59c30::t_182b3853eeb575 23,27-28,229-237
+config/scripts/ci/unit-selection/check-test-file-runners.mjs
+  s_d3f039d4c59c30::t_e7c68cfcac1ffd 26-32
+config/scripts/orcad-distribution/template/prepare-linux-target-index.mjs
+  s_d3f039d4c59c30::t_9f18d23a97c404 3,7-97,101-104
+config/scripts/publish-baymax-linux-runtime.mjs
+  s_d3f039d4c59c30::t_8b415b857e6774 55,63,69-74,83-85,97
+config/scripts/qualify-baymax-linux-runtime.mjs
+  s_d3f039d4c59c30::t_6527867907b742 6-14,36-38
+config/scripts/release/workflow-contracts/daily-build-source-plan.mjs
+  s_d3f039d4c59c30::t_2330b0ee03f25c 18,21,23,47,69
+config/scripts/release/workflow-contracts/daily-build-source-plan.test.mjs
+  s_d3f039d4c59c30::t_c4f9ddaca6ae76 37,42,52-53,56,69,75-125,128-142,144
+package.json
+  s_d3f039d4c59c30::t_7d1d123386ce46 3
+src/main/node-runtime/jdme-image-tool.test.ts
+  s_d3f039d4c59c30::t_035f2aa348911a 3-5
+src/main/node-runtime/shared-toolchain-entry.test.ts
+  s_d3f039d4c59c30::t_c53d769daf6b01 4-13,15
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_d3f039d4c59c30::t_5a5544f327bb89 22,53-64,68-76,87,92,180-184,192-196,199-226
+src/renderer/src/components/group-chat/GroupConversationMember.test.tsx
+  s_d3f039d4c59c30::t_031a27f7c3ed1f 1-314
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  s_d3f039d4c59c30::t_c904b61c6c354d 1,36,39,56,59,121,154-159,162-164
+src/renderer/src/components/group-chat/GroupConversationMembersList.tsx
+  s_d3f039d4c59c30::t_f33d65fa0d4507 30,49,129-138,141
+src/renderer/src/components/group-chat/GroupConversationMembersPanel.tsx
+  s_d3f039d4c59c30::t_0a95e535d54e91 1-86
+src/renderer/src/components/group-chat/GroupConversationThreadChrome.tsx
+  s_d3f039d4c59c30::t_904ee0630e09d4 21,26,38,75-76,82-90,123-173,196,199,234-247,286-298
+src/renderer/src/components/group-chat/GroupConversationThreadContent.tsx
+  s_d3f039d4c59c30::t_62f063e17258c7 139,257-258
+src/renderer/src/components/group-chat/GroupOwnerTransfer.test.tsx
+  s_d3f039d4c59c30::t_815b2c804178c9 1-253
+src/renderer/src/components/group-chat/GroupOwnerTransferDialog.tsx
+  s_d3f039d4c59c30::t_9bd315eff87e59 1-101
+src/renderer/src/components/group-chat/group-owner-transfer-error.ts
+  s_d3f039d4c59c30::t_5b313df8cae96b 1-64
+src/renderer/src/i18n/locales/en.json
+  s_d3f039d4c59c30::t_4dd4fcf134f959 39003-39014
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_d3f039d4c59c30::t_9bd64db948d36a 28939-28951
+src/renderer/src/i18n/locales/zh.json
+  s_d3f039d4c59c30::t_bc37d0dbd9e6fb 32914-32926
+src/shared/agent-launch/startup/agent-resume-argv.ts
+  s_d3f039d4c59c30::t_d21db857cbd657 109-111
+src/shared/collections/structural-value-equality.ts
+  s_d3f039d4c59c30::t_749db42426037e 3-4
+src/shared/mobile-web-bundle/manifest-contract.ts
+  s_d3f039d4c59c30::t_9789a38f902463 15-31
+src/shared/mobile-web-bundle/manifest-limits.ts
+  s_d3f039d4c59c30::t_dd0b9a3c8408c9 1-10
+src/shared/multica/issue-cloud-jme.ts
+  s_d3f039d4c59c30::t_635e0066ac285f 2,4
+src/shared/plugins/languages/protected-copy-keys.json
+  s_d3f039d4c59c30::t_7557da0b14e6a0 1905-1912,1930-1932
+tests/e2e/desktop/electron-fixtures/electron-home-isolation.ts
+  s_d3f039d4c59c30::t_41189a953caf9c 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4e2ae2c33bf8e0d883f6ea05cd75c94b7d41ddcd",
+  "prompts": {},
+  "sessions": {
+    "s_d3f039d4c59c30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ceb-ea49-7a51-96d6-a22990da703d",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

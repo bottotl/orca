@@ -1,0 +1,67 @@
+src/main/magpie/routing-presets.ts
+  s_daf0998791101d::t_a6d59948a29594 57-64,74-80
+  s_1c7e67b1a26d3b::t_67db4ef0e708bb 11,50-55
+src/shared/agent-launch/choices/environment-default-inference-route.ts
+  s_daf0998791101d::t_a6d59948a29594 7,32-51,70-72,83
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_1c7e67b1a26d3b::t_44a78fb14448f0 12
+  s_1c7e67b1a26d3b::t_3736b6fac3470e 9-11
+  s_1c7e67b1a26d3b::t_2a9934d7fb2431 13-14
+src/renderer/src/components/settings/MagpieWebButton.tsx
+  s_8d72c15822336d::t_409b142d0ed205 61,63,93,95-99
+  s_8d72c15822336d::t_1a0e292758c0f1 60
+  s_8d72c15822336d::t_09ab486880230d 64
+  s_8d72c15822336d::t_95d3e41dd50f44 91-92
+  s_8d72c15822336d::t_6b6a66d5fecda3 100-102
+src/main/magpie/gateway-service.test.ts
+  s_1c7e67b1a26d3b::t_67db4ef0e708bb 181-194
+  s_daf0998791101d::t_a6d59948a29594 158,163-164,170-173,178
+  s_1c7e67b1a26d3b::t_788007463bb53e 195
+src/shared/agent-launch/choices/environment-default-inference-route.test.ts
+  s_daf0998791101d::t_a6d59948a29594 79,89,143,165
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.test.tsx
+  s_1c7e67b1a26d3b::t_d7a5232df8b53d 359-361
+  s_1c7e67b1a26d3b::t_656a2d02705005 344-358,364-388
+  s_1c7e67b1a26d3b::t_44a78fb14448f0 363
+  s_1c7e67b1a26d3b::t_a7e8c74c08eccb 341-343
+  s_1c7e67b1a26d3b::t_017b9585500773 362
+src/main/orcad/orcad-cloud-inference-defaults.test.ts
+  s_daf0998791101d::t_a6d59948a29594 22,28,47,72-76,106-107,142,166,168,170,188,196,204
+src/renderer/src/components/magpie/JoyCodeModelConnectButton.tsx
+  s_1c7e67b1a26d3b::t_44a78fb14448f0 8-12,21-22,27,33-38,74-101,123,129-133,143-145
+  s_1c7e67b1a26d3b::t_f397e28df4c492 146-147
+src/renderer/src/components/settings/MagpieSettings.tsx
+  s_1c7e67b1a26d3b::t_d7a5232df8b53d 5,7,113-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b08ae26c1706eadda7004b846bf0c084d4948fcf",
+  "prompts": {},
+  "sessions": {
+    "s_1c7e67b1a26d3b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212a9-366f-7192-8485-522650cd817f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_daf0998791101d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2129e-89cf-7271-bb66-fc0d8f832b89",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

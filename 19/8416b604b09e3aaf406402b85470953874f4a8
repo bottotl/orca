@@ -1,0 +1,42 @@
+src/shared/agent-launch/choices/environment-default-inference-route.ts
+  s_960f58bb2b7998::t_79e0b8a24d5b1d 107-108,118,135-137,144-164
+  s_e6b036e08c673e::t_9e40b079b646e1 165-166
+src/main/magpie/codex-magpie-model-catalog.ts
+  s_960f58bb2b7998::t_312f65a183bed4 1-10,13,30-32
+  s_960f58bb2b7998::t_4bc10104bba0a2 11-12,14-29
+src/main/orcad/orcad-cloud-codex-catalog.test.ts
+  s_960f58bb2b7998::t_8bdc77a52c9b23 1-13,30-34,38-44,47,49-51,56,71-81
+  s_960f58bb2b7998::t_57b3198af15273 14-29,35-37,45-46,48,52-55,57-70
+src/main/orcad/orcad-cloud-inference-defaults.ts
+  s_960f58bb2b7998::t_dfdcd5913fa2ae 3-6,146-150,156-170,196
+  s_960f58bb2b7998::t_900227da56357d 192-193
+src/main/codex/codex-router-model-catalog.ts
+  s_960f58bb2b7998::t_4bc10104bba0a2 27-74
+  s_960f58bb2b7998::t_99c712608ca688 21-25
+src/shared/agent-launch/choices/environment-default-inference-route.test.ts
+  s_960f58bb2b7998::t_bc1f7110a558a3 2,98-131,170-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "198416b604b09e3aaf406402b85470953874f4a8",
+  "prompts": {},
+  "sessions": {
+    "s_960f58bb2b7998": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8a6-f2cc-7f41-b8d8-d74cefb68c3b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e6b036e08c673e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8a1-6620-79e3-a13e-a5152e5741b4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/main/ipc/pty/host-env/opencode-hook-installation.test.ts
+  s_1506f69eb88553::t_514602c627a5e3 40,43-46,51,125,130,148-153,161,174-177,191-193,341,373,426,520,527-530
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "334e5452fb8f3e1d938b96a1958282caac8c46e6",
+  "prompts": {},
+  "sessions": {
+    "s_1506f69eb88553": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cacb-c10c-7f30-9109-7d5a2ff75d98",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

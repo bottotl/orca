@@ -1,0 +1,21 @@
+src/main/tray/system-tray.test.ts
+  s_ab5b0004a03047::t_6754f85c2707fd 16-17,38-46,48-55,72-73,97,189-193,247-250,449,478-494,502,504,613,618,624-625,716
+src/main/tray/system-tray.ts
+  s_ab5b0004a03047::t_080752b53b018b 1,11-12,45,55-64,76-77,180,183-196,201,204-209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1b698b76ab20c3d77d213256c966dc3483bb7f5e",
+  "prompts": {},
+  "sessions": {
+    "s_ab5b0004a03047": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7519d5b6-3e5c-4382-9334-086ab4490bfb",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

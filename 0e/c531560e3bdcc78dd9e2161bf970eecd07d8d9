@@ -1,0 +1,28 @@
+src/main/ipc/crash-reporting/crash-feedback-submit.test.ts
+  h_3e97fd1e211a54 1-60
+src/main/ipc/crash-reporting/crash-feedback-submit.ts
+  h_3e97fd1e211a54 1-62
+src/main/ipc/crash-reporting/crash-reporting-submission.ts
+  h_3e97fd1e211a54 10-11,53,55-56,59,100,102-103,106
+src/renderer/src/components/crash-report/CrashReportDialogSurface.tsx
+  h_3e97fd1e211a54 1,16,68-69,74-75,78-79,122,132-133,135,181-182
+src/renderer/src/i18n/en-runtime-required.json
+  h_3e97fd1e211a54 228-236
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 17482-17484
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 16333-16335
+src/shared/crash-reporting.ts
+  h_3e97fd1e211a54 104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0ec531560e3bdcc78dd9e2161bf970eecd07d8d9",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

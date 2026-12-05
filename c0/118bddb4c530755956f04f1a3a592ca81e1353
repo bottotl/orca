@@ -1,0 +1,27 @@
+src/main/acp/joycode-custom-channel-home.ts
+  s_bb136521f9bac0::t_a061cb3074533e 8,46,48-50,52-57,59
+src/renderer/src/components/multica/roles/role-collaboration-panel.test.tsx
+  s_bb136521f9bac0::t_55f5b570f1e2a4 24-25,262-263
+src/renderer/src/components/multica/roles/role-list.test.tsx
+  s_bb136521f9bac0::t_d831350970e08d 48
+src/renderer/src/components/multica/roles/role-manager.test.tsx
+  s_bb136521f9bac0::t_9cc12fee630dea 526-527
+src/renderer/src/components/multica/roles/role-properties-panel.tsx
+  s_bb136521f9bac0::t_4f84cc4ff59a89 3,38-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c0118bddb4c530755956f04f1a3a592ca81e1353",
+  "prompts": {},
+  "sessions": {
+    "s_bb136521f9bac0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce83-c0bb-7b81-a9c8-8110d8bbd0f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

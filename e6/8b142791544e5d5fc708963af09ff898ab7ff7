@@ -1,0 +1,59 @@
+src/main/ipc/public-feedback.ts
+  s_7815334ee3b486::t_9a53bd24c82046 10-11,25-26,46-57
+src/renderer/src/i18n/locales/zh.json
+  s_7815334ee3b486::t_9a53bd24c82046 31201,31211-31219
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackAttachmentList.tsx
+  s_7815334ee3b486::t_9a53bd24c82046 1-49,51-79
+  s_7815334ee3b486::t_f5e315cb678ad2 50
+src/renderer/src/i18n/locales/en.json
+  s_7815334ee3b486::t_9a53bd24c82046 37238,37250-37258
+src/main/ipc/register-core-handlers/lazy-rare-ipc-handlers.ts
+  s_7815334ee3b486::t_9a53bd24c82046 38-40
+src/preload/api/diagnostics/feedback-bridge.ts
+  s_7815334ee3b486::t_9a53bd24c82046 13-15
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackAttachmentField.tsx
+  s_7815334ee3b486::t_9a53bd24c82046 1-5,8-21,23-25,27-52,55-56,60-64,66-103,106-118,120-135
+  s_7815334ee3b486::t_f5e315cb678ad2 6-7,22,26,53-54,57-59,65,104-105,119
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackDialog.fixture.tsx
+  s_7815334ee3b486::t_9a53bd24c82046 11
+src/shared/public-feedback-contract.ts
+  s_7815334ee3b486::t_c38ac184d5293d 49-74
+  s_7815334ee3b486::t_f5e315cb678ad2 2
+  s_7815334ee3b486::t_a92b2a010669a2 47-48,75,81-94,101-102
+src/renderer/src/store/slices/feedback/feedback-draft.ts
+  s_7815334ee3b486::t_f5e315cb678ad2 3-6,8-10,13-14
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackDialog.tsx
+  s_7815334ee3b486::t_9a53bd24c82046 2,39-40,65,82,105,117,142,170,188-192,213-223,241-242,269,291,308-314
+  s_7815334ee3b486::t_c38ac184d5293d 118-125
+  s_7815334ee3b486::t_f5e315cb678ad2 66-69
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackList.tsx
+  s_7815334ee3b486::t_9a53bd24c82046 12,16-17,21,115-120
+src/preload/api/diagnostics/crash-report-api.ts
+  s_7815334ee3b486::t_9a53bd24c82046 2-3,43-44
+vendor/jdme-robot
+  s_a2cb6f0fe375ec::t_ddc489ad5874d7 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e68b142791544e5d5fc708963af09ff898ab7ff7",
+  "prompts": {},
+  "sessions": {
+    "s_7815334ee3b486": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bdc-7c1c-7c71-b1fb-89df893badde",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a2cb6f0fe375ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23624-cefa-7080-abc4-971394641620",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

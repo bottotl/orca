@@ -1,0 +1,34 @@
+src/main/oxygense/oxygense-registration-status.test.ts
+  h_3e97fd1e211a54 1-51
+src/main/oxygense/oxygense-registration-status.ts
+  h_3e97fd1e211a54 1-64
+src/main/runtime/rpc/methods/host-management/diagnostics.ts
+  h_3e97fd1e211a54 1,12-17
+src/main/runtime/rpc/methods/oxygense-auto-registration.ts
+  h_3e97fd1e211a54 1,20-22,33-50
+src/renderer/src/components/settings/DongOxygenToolStatus.tsx
+  h_3e97fd1e211a54 1,74-81
+src/renderer/src/components/status-bar/OxygenSeRegistrationRow.test.tsx
+  h_3e97fd1e211a54 1-36
+src/renderer/src/components/status-bar/OxygenSeRegistrationRow.tsx
+  h_3e97fd1e211a54 1-99
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 2-10
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 2-10
+src/shared/oxygense-registration-status.ts
+  h_3e97fd1e211a54 1-14
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  h_3e97fd1e211a54 2251
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3fea9c1df6a9d1f6856f63861758a2b90fd0a675",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

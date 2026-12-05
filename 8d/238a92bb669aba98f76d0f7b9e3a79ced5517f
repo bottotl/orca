@@ -1,0 +1,19 @@
+src/main/runtime/agent-session/records/structured-agent-session-startup-tab-restore.test.ts
+  s_f5db261ec2e241::t_b15c10ce464efa 203-204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8d238a92bb669aba98f76d0f7b9e3a79ced5517f",
+  "prompts": {},
+  "sessions": {
+    "s_f5db261ec2e241": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c0-e583-7e50-8b54-1ce060ab1311",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

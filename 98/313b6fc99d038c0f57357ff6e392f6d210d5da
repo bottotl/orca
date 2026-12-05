@@ -1,0 +1,19 @@
+docs/design/baymax-skill-landing-plan.md
+  s_171c4541479320::t_a94f59007d4c2d 3,7-8,15-73,75,79,83-84,94,100,103,111,113,118-119,121,128-129,137,140-143,147,151-154,157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "98313b6fc99d038c0f57357ff6e392f6d210d5da",
+  "prompts": {},
+  "sessions": {
+    "s_171c4541479320": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2404b-9ea8-73c0-937b-0e7af33adb5c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

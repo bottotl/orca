@@ -1,0 +1,21 @@
+docs/dots-main-bot-template-migration.md
+  s_9944325b95d61a::t_149638c3504f7f 39-41
+src/main/bots/sharing/bot-share-create.test.ts
+  s_9944325b95d61a::t_09012195f5a8d4 401-410
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0236b8174417a248e42de21c78322bd15baac53e",
+  "prompts": {},
+  "sessions": {
+    "s_9944325b95d61a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212d0-c0ec-7460-a5af-7d1ee7ad78c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

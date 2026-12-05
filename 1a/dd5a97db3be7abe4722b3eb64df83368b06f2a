@@ -1,0 +1,33 @@
+src/main/codex/codex-structured-additional-context.test.ts
+  s_a08a49d5cd10d0::t_7cdeea2a329b5b 109-116,128-131,153-154
+  s_a08a49d5cd10d0::t_3f5aa4f48c0e72 1-2,4-108
+  s_a08a49d5cd10d0::t_43882d15c2d25b 3,117-127,132-152
+src/main/codex/codex-structured-session-acquire.ts
+  s_a08a49d5cd10d0::t_ab8930139a1510 231-233
+src/main/codex/codex-structured-session-state.ts
+  s_a08a49d5cd10d0::t_fdc29d99e2a619 36-39,43-44,138
+src/main/codex/codex-structured-turn-start.ts
+  s_a08a49d5cd10d0::t_fdc29d99e2a619 16,48,61,69-70,107-108,163-164
+  s_a08a49d5cd10d0::t_65c25d20745ee6 62-68
+docs/audits/dots-memory-codex-context-channel-2026-10-20.md
+  s_a08a49d5cd10d0::t_310e6ec1853c86 3,120,133,136-143
+  s_a08a49d5cd10d0::t_df833f206a3b54 9,99,176-182
+  s_a08a49d5cd10d0::t_70a43ef26c7c9b 122-129
+  s_a08a49d5cd10d0::t_5753cd50d90984 1-2,4-8,10-98,100-119,121,130-132,134-135,144-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1add5a97db3be7abe4722b3eb64df83368b06f2a",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

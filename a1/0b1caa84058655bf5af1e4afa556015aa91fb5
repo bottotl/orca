@@ -1,0 +1,95 @@
+src/renderer/src/components/settings/JoytestCliSetup.test.tsx
+  s_140f979a0780e1::t_3ae1036552fe5f 1-50
+src/shared/xingyun/xingyun-cli-process.ts
+  s_140f979a0780e1::t_11f79edd3666e0 26,29-32
+  s_140f979a0780e1::t_bf9b441590cb09 78-82
+  s_140f979a0780e1::t_b34b56f6a9bb1b 70
+src/renderer/src/components/settings/jd-setup-probes.tsx
+  s_140f979a0780e1::t_b9381b1e0f4f95 7,104
+src/main/xingyun/xingyun-read-cache.ts
+  s_140f979a0780e1::t_bf9b441590cb09 30-34
+  s_140f979a0780e1::t_3bc5157be1c454 28
+src/renderer/src/i18n/locales/zh.json
+  s_140f979a0780e1::t_aafeb037ba72d1 20439
+src/renderer/src/components/settings/JoytestCliSetup.tsx
+  s_140f979a0780e1::t_b9381b1e0f4f95 1-3,8-10,16-27,33,36,47,84-87
+  s_140f979a0780e1::t_3ae1036552fe5f 4-7,11-15,28-32,34-35,37-46,48-83
+src/renderer/src/components/settings/jd-tools-agent-install-prompt.test.ts
+  s_140f979a0780e1::t_aafeb037ba72d1 20
+src/main/xingyun/xingyun-read-cache.test.ts
+  s_140f979a0780e1::t_bf9b441590cb09 164-183
+docs/readme/jd-coding.md
+  s_140f979a0780e1::t_3bc5157be1c454 9,15,29,31,57-59
+src/shared/xingyun/joytest-defect-source.test.ts
+  s_140f979a0780e1::t_3bc5157be1c454 162-163,167-169
+  s_140f979a0780e1::t_3ae1036552fe5f 1-161
+  s_140f979a0780e1::t_bf9b441590cb09 164-166
+src/renderer/src/components/settings/integrations-search.ts
+  s_140f979a0780e1::t_b9381b1e0f4f95 66-68
+src/shared/xingyun/joytest-cli-contract.ts
+  s_140f979a0780e1::t_b9381b1e0f4f95 1-3
+src/renderer/src/components/settings/XingyunCliSetup.tsx
+  s_140f979a0780e1::t_b9381b1e0f4f95 4,48,54,64,80
+src/shared/xingyun/joytest-o2-sso.test.ts
+  s_140f979a0780e1::t_3ae1036552fe5f 1-25
+src/shared/coding/cli-readiness.ts
+  s_140f979a0780e1::t_d0bfbd141f5219 24
+  s_140f979a0780e1::t_11f79edd3666e0 26
+src/shared/xingyun/joytest-cli-readiness.ts
+  s_140f979a0780e1::t_3ae1036552fe5f 31-36
+  s_140f979a0780e1::t_11f79edd3666e0 1-5,7-30,37-53
+  s_140f979a0780e1::t_b9381b1e0f4f95 6
+src/shared/xingyun/joytest-o2-sso.ts
+  s_140f979a0780e1::t_11f79edd3666e0 1-16,20-21,26,34-42
+  s_140f979a0780e1::t_3ae1036552fe5f 17-19,22-25,27-33
+src/renderer/src/components/settings/JdSetupChecklist.test.tsx
+  s_140f979a0780e1::t_aafeb037ba72d1 113
+src/shared/xingyun/external-xingyun-host.test.ts
+  s_140f979a0780e1::t_d0bfbd141f5219 66,78-79,106,121,124,303
+  s_140f979a0780e1::t_aafeb037ba72d1 8,15-16,18-19,36,39-40,54,58,62-63,65,67,72,86-87,104-105,117-118,130-131,140,163,166,175,180,189,197,207,212,235,290-291,293,297
+src/renderer/src/components/xingyun/XingyunTaskContent.test.tsx
+  s_140f979a0780e1::t_aafeb037ba72d1 150-151,160-161,164,173-174,183-184
+  s_140f979a0780e1::t_3ae1036552fe5f 175
+  s_140f979a0780e1::t_5cccc3ef022322 31-33,145,152
+src/renderer/src/components/settings/jd-tools-agent-install-prompt.ts
+  s_140f979a0780e1::t_aafeb037ba72d1 17
+src/shared/xingyun/joytest-defect-source.ts
+  s_140f979a0780e1::t_3bc5157be1c454 112
+  s_140f979a0780e1::t_bc6cfa98b9c287 49-51,63-65,132-134,152-154,158,162,212-214,216,218,241,243
+  s_140f979a0780e1::t_230de39720eae7 1-2,14-36,39-48,56-62,66-70,78-83,87-90,96-98,126-131,135-136,143-151,155,166-172,178-181,202-211,215,219-221,240,244-247
+  s_140f979a0780e1::t_bf9b441590cb09 52-55,71-77
+  s_140f979a0780e1::t_3ae1036552fe5f 3-13,37-38,84-86,91-95,99-111,113-125,137-142,156-157,159-161,163-165,173-177,182-201,217,222-239,242
+src/renderer/src/components/settings/XingyunCliSetup.test.tsx
+  s_140f979a0780e1::t_3ae1036552fe5f 109
+  s_140f979a0780e1::t_aafeb037ba72d1 15-18,59,73,86,89-92,100-101,114
+src/renderer/src/i18n/locales/en.json
+  s_140f979a0780e1::t_aafeb037ba72d1 20634
+src/renderer/src/components/xingyun/XingyunConnectionSetup.tsx
+  s_140f979a0780e1::t_b9381b1e0f4f95 4,7
+  s_140f979a0780e1::t_3ae1036552fe5f 26
+src/renderer/src/components/settings/jd-setup-probes.test.ts
+  s_140f979a0780e1::t_aafeb037ba72d1 68,72
+  s_140f979a0780e1::t_4689a619118252 73
+src/shared/xingyun/external-xingyun-host.ts
+  s_140f979a0780e1::t_230de39720eae7 12-13,15,42,55
+src/shared/xingyun/joytest-cli-readiness.test.ts
+  s_140f979a0780e1::t_43586304c24078 2-10,12-26,28,32,34-35
+src/shared/xingyun/joytest-host-routing.test.ts
+  s_140f979a0780e1::t_6731e420d428b7 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a10b1caa84058655bf5af1e4afa556015aa91fb5",
+  "prompts": {},
+  "sessions": {
+    "s_140f979a0780e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1625e-604c-7f02-87fe-6bfa1fe9fc42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

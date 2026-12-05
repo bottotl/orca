@@ -1,0 +1,21 @@
+src/main/runtime/rpc/server/runtime-rpc-mobile-socket-wiring-construct.ts
+  s_8d72c15822336d::t_a23fe9bbb46a8d 12,28,38
+src/main/runtime/rpc/server/runtime-rpc-pairing-offer-build.ts
+  s_8d72c15822336d::t_a23fe9bbb46a8d 3,23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5ac2a36d7b585c81acb95537ed325c06718a0ead",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

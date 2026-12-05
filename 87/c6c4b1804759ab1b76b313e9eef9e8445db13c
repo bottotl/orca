@@ -1,0 +1,41 @@
+src/renderer/src/components/multica/cloud-issue-page.test.tsx
+  s_0d52854a8b3103::t_09089bc60326e0 149
+src/renderer/src/components/multica/issue-jme-binding-control.test.tsx
+  s_0d52854a8b3103::t_1ea9fc6a0b27c5 72,108,147
+vendor/jdme-robot
+  s_6b4668f4ba21ba::t_10f9f2c8dea476 1
+vendor/jft0m-plugin-jd
+  s_3a00e1586fb7e5::t_c68b1500bbf750 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "87c6c4b1804759ab1b76b313e9eef9e8445db13c",
+  "prompts": {},
+  "sessions": {
+    "s_0d52854a8b3103": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23143-1e8e-7d31-b3b2-95f6080f35c7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_3a00e1586fb7e5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c5d-49b5-7590-8bd2-3495bc71a347",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_6b4668f4ba21ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f8e-f87d-7971-9878-6ca4e7a6e042",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

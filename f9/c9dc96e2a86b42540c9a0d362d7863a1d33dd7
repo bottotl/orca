@@ -1,0 +1,25 @@
+src/renderer/src/components/oxygense/OxygenSeConnection.tsx
+  h_3e97fd1e211a54 1,73-74
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 23653-23659,23694-23696
+src/main/runtime/remote-runtime-relay-capabilities.integration.test.ts
+  h_3e97fd1e211a54 2,28,100-113
+src/renderer/src/components/oxygense/OxygenSeConnectionStatus.tsx
+  h_3e97fd1e211a54 1-5,12,18,24-33,71,76,80,83-104,107-133
+  h_3e97fd1e211a54 134
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 28561-28567,28602-28604
+mobile/src/dots/MobileDotsApiConfiguration.tsx
+  h_3e97fd1e211a54 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f9c9dc96e2a86b42540c9a0d362d7863a1d33dd7",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

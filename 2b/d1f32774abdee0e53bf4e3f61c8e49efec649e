@@ -1,0 +1,48 @@
+cross-host-accept-evidence/logs/route-r2.txt
+  s_e3e384ba201d6c::t_e525d90db53caa 1-6
+cross-host-accept-evidence/logs/network-status-r2.json
+  s_e3e384ba201d6c::t_9a4ec729ec69e2 1-57
+cross-host-accept-evidence/logs/a-r2-final.json
+  s_e3e384ba201d6c::t_808245609dce85 1-44
+cross-host-accept-evidence/logs/b-r2-final.json
+  s_e3e384ba201d6c::t_808245609dce85 1-14
+cross-host-accept-evidence/logs/group-r2-result.txt
+  s_e3e384ba201d6c::t_4d1995aa65d55d 1-140
+cross-host-accept-evidence/REPORT.md
+  s_e3e384ba201d6c::t_62cca9fe42fb9e 1-62
+cross-host-accept-evidence/logs/regions-r2.txt
+  s_e3e384ba201d6c::t_e525d90db53caa 1-2
+cross-host-accept-evidence/logs/health-r2.txt
+  s_e3e384ba201d6c::t_e525d90db53caa 1-2
+cross-host-accept-evidence/server-relay-proxy.patch
+  s_e3e384ba201d6c::t_1fb22294debc47 1-85
+cross-host-accept-evidence/logs/b-relay-frames-r2.json
+  s_e3e384ba201d6c::t_804062c730ad15 1-22
+cross-host-accept-evidence/REPORT-r1-blocked.md
+  s_e3e384ba201d6c::t_88fe32621cbdea 1-18,20-72,74-107,109-179
+  s_e3e384ba201d6c::t_0061db3675a32b 19,73,108
+cross-host-accept-evidence/logs/relay-upgrade-r2.json
+  s_e3e384ba201d6c::t_b208df81cb6d14 1-14
+cross-host-accept-evidence/logs/server-tests-r2.txt
+  s_e3e384ba201d6c::t_e525d90db53caa 1-13
+cross-host-accept-evidence/logs/dm-r2-result.txt
+  s_e3e384ba201d6c::t_3640b41ebd5cee 1-103
+cross-host-accept-evidence/logs/node-lan-r2.txt
+  s_e3e384ba201d6c::t_e525d90db53caa 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2bd1f32774abdee0e53bf4e3f61c8e49efec649e",
+  "prompts": {},
+  "sessions": {
+    "s_e3e384ba201d6c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca9a-870a-7c93-aed9-8b4949fe738e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

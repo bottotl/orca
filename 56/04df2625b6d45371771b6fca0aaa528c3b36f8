@@ -1,0 +1,53 @@
+src/main/orcad/orcad-cli-launcher.integration.test.ts
+  s_8d72c15822336d::t_7681f4aa908c2b 102
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  s_8d72c15822336d::t_812f8c9b621fc4 305,312
+src/main/runtime/agent-session/environment/structured-session-child-env.ts
+  s_8d72c15822336d::t_812f8c9b621fc4 45,51,56,74,77-79,86,96,114
+src/main/pi/rpc-launch.test.ts
+  s_8d72c15822336d::t_7681f4aa908c2b 85,103,108
+src/main/runtime/orchestration/terminal-authority/structured-sessions/structured-worker-cleared-session.test.ts
+  s_8d72c15822336d::t_7681f4aa908c2b 439,441
+src/main/managed-data-accounts/joycode-credential-capture.ts
+  s_8d72c15822336d::t_812f8c9b621fc4 1,16-20
+src/main/runtime/multica/issue-agent-reply-authorization.test.ts
+  s_8d72c15822336d::t_7681f4aa908c2b 348,350
+src/main/cli/xingyun-cli-sso-shim.ts
+  s_8d72c15822336d::t_812f8c9b621fc4 1,3,28,31-33
+src/main/cli/xingyun-cli-sso-shim.test.ts
+  s_8d72c15822336d::t_d841073de0d917 10
+src/main/codex/structured/launch/codex-structured-child-environment.test.ts
+  s_8d72c15822336d::t_ee2327ae6d9ec3 49-57,83,92,94,104,122,207
+src/main/dots-memory/memory-store-directory.ts
+  s_8d72c15822336d::t_8b8371dbeaa9a6 6
+src/main/host/local-secret-file.ts
+  s_8d72c15822336d::t_8aa2dbfad4f05d 15
+src/main/jme/jme-connection-file.ts
+  s_8d72c15822336d::t_e83b4fe642a4be 15
+src/main/runtime/agent-session/environment/structured-session-child-env.test-support.ts
+  s_8d72c15822336d::t_6bde30008bcf07 6,9-17
+src/main/runtime/agent-session/environment/structured-session-cli-login-shell.live-shell.test.ts
+  s_8d72c15822336d::t_e6d84db8582af4 15-16
+src/main/runtime/agent-session/environment/structured-session-cli-login-shell.test.ts
+  s_8d72c15822336d::t_8ef5fe36fbfe87 12-13
+src/main/runtime/agent-session/environment/structured-session-login-shell-test-harness.ts
+  s_8d72c15822336d::t_79daf078181ea0 23,39
+src/main/runtime/orchestration/terminal-authority/structured-sessions/structured-worker-identity.test.ts
+  s_8d72c15822336d::t_639f9902729637 125-126,138,140-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5604df2625b6d45371771b6fca0aaa528c3b36f8",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

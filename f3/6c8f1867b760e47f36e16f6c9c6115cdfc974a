@@ -1,0 +1,25 @@
+src/main/runtime/multica/builtin-jd-onex-delivery.test.ts
+  s_bc7ce21b83a41b::t_ec07d66934c220 73
+src/main/runtime/multica/builtin-xteam-waker-role-pack.test.ts
+  s_bc7ce21b83a41b::t_a0a246c37fbb9b 4,7-13
+src/main/crash-reporting/gpu-fallback-restart-prompt.test.ts
+  s_bc7ce21b83a41b::t_a0a246c37fbb9b 23-26
+src/main/runtime/multica/builtin-jd-delivery-runtime-source.test.ts
+  s_bc7ce21b83a41b::t_ec07d66934c220 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f36c8f1867b760e47f36e16f6c9c6115cdfc974a",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

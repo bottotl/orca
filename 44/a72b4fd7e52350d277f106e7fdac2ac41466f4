@@ -1,0 +1,59 @@
+src/main/dots-memory/openclaw/file-edit-planning-task.ts
+  s_a08a49d5cd10d0::t_90e5eafa240d18 1-19
+  s_a08a49d5cd10d0::t_e16db4ed8a31e8 20-21
+src/main/dots-memory/openclaw/file-edit-validation.ts
+  s_a08a49d5cd10d0::t_90e5eafa240d18 1-37
+src/main/dots-memory/memory-file-edit-planning.test.ts
+  s_a08a49d5cd10d0::t_59ad57107283f6 1-124
+src/main/ai-vault/session-scanner-service-spawn.ts
+  s_a08a49d5cd10d0::t_e4c33c328841b1 2-6,143-154
+  s_a08a49d5cd10d0::t_42cb0e391ed754 155-156
+src/main/ai-vault/session-scanner-service-protocol.ts
+  s_a08a49d5cd10d0::t_e4c33c328841b1 24-26,43,112,148
+  s_a08a49d5cd10d0::t_1e0cc35b230051 23,56
+  s_a08a49d5cd10d0::t_d00e3a5ae448c4 57
+src/main/dots-memory/memory-file-write-tool.ts
+  s_a08a49d5cd10d0::t_12e9b91eeb5c35 5,7,14-22
+src/main/dots-memory/memory-file-edit-tool.ts
+  s_a08a49d5cd10d0::t_90e5eafa240d18 1-33
+  s_a08a49d5cd10d0::t_35a4eab7180867 34-40
+src/main/ai-vault/session-scanner-service-entry.ts
+  s_a08a49d5cd10d0::t_e4c33c328841b1 15,90-94
+  s_a08a49d5cd10d0::t_d790aadef556de 95
+src/main/dots-memory/memory-workspace-files.ts
+  s_a08a49d5cd10d0::t_67573d42c6cbdf 51
+  s_a08a49d5cd10d0::t_5317174d6f8657 48,64-66,73,201,211
+src/main/dots-memory/memory-file-mutation.ts
+  s_a08a49d5cd10d0::t_12e9b91eeb5c35 1-279
+src/main/dots-memory/memory-file-commit.ts
+  s_a08a49d5cd10d0::t_5317174d6f8657 6
+src/main/dots-memory/memory-file-edit-tool.test.ts
+  s_a08a49d5cd10d0::t_9cdb4ffbc64312 177-247
+  s_a08a49d5cd10d0::t_bd3d8fc2e1aab1 2-3,19-22,39
+  s_a08a49d5cd10d0::t_eec1a97252f7e0 8
+  s_a08a49d5cd10d0::t_237b77ede7190a 23-38,40-50
+  s_a08a49d5cd10d0::t_1dafc6c6d24bbc 1,4-7,9-18,51-176
+docs/dots-openclaw-memory-implementation.md
+  s_a08a49d5cd10d0::t_0ee9a653e3f3a6 573-579
+src/main/dots-memory/memory-store.ts
+  s_a08a49d5cd10d0::t_19bd94383a82e7 9,212-213
+  s_a08a49d5cd10d0::t_5859dbf9705a11 214-215
+src/main/dots-memory/openclaw/UPSTREAM.json
+  s_a08a49d5cd10d0::t_0ee9a653e3f3a6 1501-1514
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "44a72b4fd7e52350d277f106e7fdac2ac41466f4",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

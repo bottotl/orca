@@ -1,0 +1,45 @@
+skill-guides/dots-from-issue.md
+  s_cc5e941f7063b8::t_1b46ecbeff6386 29-30
+skills/dots-from-issue/SKILL.md
+  s_cc5e941f7063b8::t_8378a31582b155 29-30
+src/cli/handlers/from-issue.ts
+  s_cc5e941f7063b8::t_74b7cfd7ee8582 4,134-137
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-attach-preparation.ts
+  s_cc5e941f7063b8::t_adf341279374fa 59-64
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-create.ts
+  s_cc5e941f7063b8::t_6842e89d8d1a36 74-79
+src/main/plugins/plugin-assistant-journal-session-remap.ts
+  s_cc5e941f7063b8::t_087b8b0523224d 1-180
+src/main/plugins/plugin-assistant-profile-binding.test.ts
+  s_cc5e941f7063b8::t_063937642b10f8 48-53,60-65,68-72,176-201
+src/main/plugins/plugin-assistant-profile-binding.ts
+  s_cc5e941f7063b8::t_4b9d5c3d3f8ba8 6,238,250,258
+src/main/runtime/from-issue/run-from-issue-on-host.ts
+  s_cc5e941f7063b8::t_211968114b13ed 5,126-129
+src/shared/from-issue/from-issue-turn-directive.test.ts
+  s_cc5e941f7063b8::t_a445a3b59774a1 21-22
+src/shared/from-issue/from-issue-turn-directive.ts
+  s_cc5e941f7063b8::t_1967fde0cef108 47,51
+src/shared/from-issue/index.ts
+  s_cc5e941f7063b8::t_8acd457cb80030 32-37
+src/shared/from-issue/list-role-completions.test.ts
+  s_cc5e941f7063b8::t_4ad1f1decced80 1-87
+src/shared/from-issue/list-role-completions.ts
+  s_cc5e941f7063b8::t_4daa1c3e99e00e 1-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "decd98e88054b58630df8df01abdcf0dc70d28e5",
+  "prompts": {},
+  "sessions": {
+    "s_cc5e941f7063b8": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "bcb5f8cb-7fec-41d9-ad25-4c265a48c290",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+config/scripts/memory-runtime-licenses.test.mjs
+  s_a08a49d5cd10d0::t_c3bccfeba605ef 1-41
+config/scripts/fs-safe-runtime-package.test.mjs
+  s_a08a49d5cd10d0::t_5d494848b63c84 13-16,24-25,36-37,43-51,62-66
+  s_a08a49d5cd10d0::t_8b55693f58e8b0 17-23,26-35,38-42,52-61,101-103,138-143,148-154
+  s_a08a49d5cd10d0::t_cc8c29b57d471f 67-92
+  s_a08a49d5cd10d0::t_18ed188fe16ba3 94,96-100,116-119,130,158-161
+  s_a08a49d5cd10d0::t_98b95879d49181 1-12,93,95,104-115,120-129,131-137,144-147,155-157,162-165
+config/electron-builder.config.cjs
+  s_a08a49d5cd10d0::t_405d11c978e6af 163-166,175
+  s_a08a49d5cd10d0::t_90908284ae772a 167-174
+config/packaged-runtime-node-modules.cjs
+  s_a08a49d5cd10d0::t_3578040534593e 676
+  s_a08a49d5cd10d0::t_8b55693f58e8b0 13-16,211,227-233,593-599
+  s_a08a49d5cd10d0::t_634b2301eb6346 34,37,44,187-188
+  s_a08a49d5cd10d0::t_9fbb6e6d1c6002 27,169,196,205-210,212,226
+  s_a08a49d5cd10d0::t_7c4b59c2135d88 214,217,219
+config/scripts/fs-safe-native-package.cjs
+  s_a08a49d5cd10d0::t_8b55693f58e8b0 22-25
+  s_a08a49d5cd10d0::t_3578040534593e 1-21,26-46
+src/main/dots-memory/openclaw/FS-SAFE-LICENSE
+  s_a08a49d5cd10d0::t_c1430a9fbe33da 1-22
+config/scripts/electron-builder-native-variants.test.mjs
+  s_a08a49d5cd10d0::t_7c4b59c2135d88 70-77,81-82
+  s_a08a49d5cd10d0::t_8b55693f58e8b0 68-69
+  s_a08a49d5cd10d0::t_453fb404da37fb 83
+docs/dots-openclaw-memory-implementation.md
+  s_a08a49d5cd10d0::t_0b00c6077f7cc5 527-534
+src/main/dots-memory/openclaw/UPSTREAM.json
+  s_a08a49d5cd10d0::t_e8170b53cfaa34 1177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7cace743842ab7fdf458b94dda14e8ca23788570",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

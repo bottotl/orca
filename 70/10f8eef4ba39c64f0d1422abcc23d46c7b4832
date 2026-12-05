@@ -1,0 +1,29 @@
+src/main/runtime/group-chat/group-ose-expert-delivery.ts
+  s_2572aa16862c55::t_79e38d039a6815 19-20,22,26,33,39-51,68
+src/renderer/src/components/group-chat/GroupOxygenSeInviteDialog.tsx
+  s_2572aa16862c55::t_bbe09613e3d449 26,61,93,99-116,123-127
+src/renderer/src/components/team/TeamOxygenSeDirectory.tsx
+  s_2572aa16862c55::t_5126c31009743f 18-19,23,55-60,80-84,128-190
+src/renderer/src/i18n/locales/en.json
+  s_2572aa16862c55::t_1c246b2735240d 38617-38620,39088
+src/renderer/src/i18n/locales/zh.json
+  s_2572aa16862c55::t_0702ee8d8d584a 32632-32635,32835
+src/shared/oxygense-projection.ts
+  s_2572aa16862c55::t_a85db64b8aca0b 96-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7010f8eef4ba39c64f0d1422abcc23d46c7b4832",
+  "prompts": {},
+  "sessions": {
+    "s_2572aa16862c55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24591-4f0a-7132-b181-732918cf34d1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

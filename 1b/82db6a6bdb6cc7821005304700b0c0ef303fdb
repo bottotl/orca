@@ -1,0 +1,19 @@
+docs/reference/magpie-existing-agent-acceptance.md
+  s_b44ce1db052c2a::t_c74094b77443ab 93-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1b82db6a6bdb6cc7821005304700b0c0ef303fdb",
+  "prompts": {},
+  "sessions": {
+    "s_b44ce1db052c2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2463c-e1b5-7ed1-b910-69d15b819219",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

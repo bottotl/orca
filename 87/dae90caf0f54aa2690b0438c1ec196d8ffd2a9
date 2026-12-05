@@ -1,0 +1,51 @@
+native/macos-bot-widget/BotProgressWidget.swift
+  s_1d6d95e001fb40::t_e23076d923bdbd 4-8,11-13,51-116,118-152,157,159-161,165-168
+  s_1d6d95e001fb40::t_3454339c8d48f4 117,172
+native/macos-bot-widget/publish.c
+  s_1d6d95e001fb40::t_7fce08e7a79179 18-25,29-32
+src/main/bots/bot-deep-link-open.ts
+  s_1d6d95e001fb40::t_a718ae7ccef89c 21-26
+src/renderer/src/hooks/ipc-events/bot-deep-link-ipc-bridge.ts
+  s_1d6d95e001fb40::t_a718ae7ccef89c 37-41
+config/scripts/desktop-distribution/macos/package-bot-widget.py
+  s_1d6d95e001fb40::t_19d60899a898f6 26-30
+src/renderer/src/lib/bot-link-open.ts
+  s_1d6d95e001fb40::t_a718ae7ccef89c 233-237,239-240,244-255
+  s_1b7a6bfabe132f::t_9436438f64539d 22-24
+src/main/bots/macos-bot-progress-widget.ts
+  s_1d6d95e001fb40::t_7fce08e7a79179 1,6,9,14-18,21-22,24-34
+  s_1d6d95e001fb40::t_19d60899a898f6 4-5,49,72-80,82,91-95
+  s_1d6d95e001fb40::t_a718ae7ccef89c 23,97
+src/shared/bot-deep-link.ts
+  s_1d6d95e001fb40::t_a718ae7ccef89c 17,63,108-114,147-148,162
+  s_1d6d95e001fb40::t_b81ab72fb39cba 163-164
+native/macos-bot-widget/Publish.swift
+  s_1d6d95e001fb40::t_7fce08e7a79179 1,18-30
+  s_1d6d95e001fb40::t_ee8e0ec8550fdc 31
+src/renderer/src/lib/bot-host-views.ts
+  s_1b7a6bfabe132f::t_ebc1668f09c5cb 4-13,37-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "87dae90caf0f54aa2690b0438c1ec196d8ffd2a9",
+  "prompts": {},
+  "sessions": {
+    "s_1b7a6bfabe132f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2469a-0b48-7710-9fc8-dcb66fe276b5",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1d6d95e001fb40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2466c-9eb4-7dd2-922d-671a98c55b18",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

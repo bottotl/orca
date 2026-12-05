@@ -1,0 +1,99 @@
+skill-guides/baymax-cli/references/web-search.md
+  s_22e9c79dae835e::t_822f32c4838eee 1-57
+src/cli/discovery/root-help-text-secondary.ts
+  s_2572aa16862c55::t_24ea446fa6ecf3 63-66
+src/cli/specs/web.ts
+  s_22e9c79dae835e::t_110560bafb42fd 1-40
+src/main/power/host-power-state.ts
+  s_41d8aabad15d37::t_3394598974b681 5-7,10,36-38
+src/cli/discovery/root-help-text-primary.ts
+  s_2572aa16862c55::t_4b5957ef9a6e84 67-70
+src/cli/web/web.ts
+  s_22e9c79dae835e::t_6d72ed72d18a81 1-225
+src/shared/web-search/parse-search-results.ts
+  s_2572aa16862c55::t_fd4a31e068d4d3 1-129
+src/shared/web/page-text.ts
+  s_b2fb3090591c63::t_3c6dd19e56e5f0 1-69
+src/cli/web/web-route.ts
+  s_2572aa16862c55::t_e3c61caf9b82c5 1-87
+src/shared/web-search/search-providers.ts
+  s_22e9c79dae835e::t_771b1a3149a3eb 1-41
+src/cli/skills/bundled-skill-guides.ts
+  s_22e9c79dae835e::t_be86e4d41a5b93 930,1702-1717,3065-3126,8488
+src/shared/web-search/web-search.test.ts
+  s_171c4541479320::t_3f7f9864a1d197 1-107
+skill-guides/baymax-cli.md
+  s_1b7a6bfabe132f::t_4529b6179cc0f8 913
+skill-guides/baymax-cli/references/cross-host-execution.md
+  s_1b7a6bfabe132f::t_6b2368b11b805c 159-174
+src/cli/dispatch/handler-group-manifest.ts
+  s_1b7a6bfabe132f::t_641afb1a95495f 257-261
+src/cli/specs/index.ts
+  s_1b7a6bfabe132f::t_da6bca2763e3a5 41,132
+src/cli/web/web-fetch.ts
+  s_1b7a6bfabe132f::t_8c04e22ca9934b 1-69
+src/main/power/host-power-state.test.ts
+  s_1b7a6bfabe132f::t_059140bb2e4ba2 1-67
+src/shared/web-search/__fixtures__/bing-results.html
+  s_1b7a6bfabe132f::t_c9e09da53ffa6a 1-170
+src/shared/web-search/__fixtures__/duckduckgo-results.html
+  s_1b7a6bfabe132f::t_7f9ba791dd9e17 1-153
+src/shared/web-search/html-to-readable-text.ts
+  s_1b7a6bfabe132f::t_36da721c8504d8 1-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "88e7bc0b2246e478b45ca3a2adebdd2038ceae24",
+  "prompts": {},
+  "sessions": {
+    "s_171c4541479320": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2404b-9ea8-73c0-937b-0e7af33adb5c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1b7a6bfabe132f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2469a-0b48-7710-9fc8-dcb66fe276b5",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_22e9c79dae835e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2461e-3c40-7f43-9b5a-2d1ede3cc9ed",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_2572aa16862c55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24591-4f0a-7132-b181-732918cf34d1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_41d8aabad15d37": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a245ec-27b9-71d1-a991-e75125f74d76",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b2fb3090591c63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa8-f662-7841-913a-d7214421c2ce",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

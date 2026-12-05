@@ -1,0 +1,48 @@
+src/shared/multica/team-knowledge.ts
+  s_476494c01c3abc::t_d55e9e394ffd1a 1-250
+  s_476494c01c3abc::t_aa4e3283ed2f99 251-253
+src/shared/remote-runtime/protocol/electron-remote-runtime-client-capabilities.ts
+  s_1b7a6bfabe132f::t_7d793732300b4b 73,185
+src/main/runtime/multica/team-knowledge-cloud.ts
+  s_1d6d95e001fb40::t_85a42bc6a85151 1-4
+src/shared/multica/team-doc-failure.test.ts
+  s_1b7a6bfabe132f::t_96c5ebb710fd11 1-17
+src/shared/multica/team-doc-rules.test.ts
+  s_1d6d95e001fb40::t_259cb30c8e2a03 1-112
+src/shared/multica/team-doc-failure.ts
+  s_1b7a6bfabe132f::t_06d27af429b2dd 1-51
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_476494c01c3abc::t_aec37fe36ba4d4 275-290,3031-3050
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cec9ec9a092a4e4fe489adc97ca74749c55534e3",
+  "prompts": {},
+  "sessions": {
+    "s_1b7a6bfabe132f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2469a-0b48-7710-9fc8-dcb66fe276b5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1d6d95e001fb40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2466c-9eb4-7dd2-922d-671a98c55b18",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_476494c01c3abc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e3287d7f-ebcb-40fd-9880-0ebc228197a5",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

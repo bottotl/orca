@@ -1,0 +1,25 @@
+src/renderer/src/i18n/locales/en.json
+  s_1e9821114790d4::t_4ba3a4e5c84dcb 40138-40139
+src/renderer/src/web/CloudSkillWorkshopAuthoring.tsx
+  s_1e9821114790d4::t_4ba3a4e5c84dcb 1,94-123
+src/renderer/src/web/skill-workshop-spec.ts
+  s_1e9821114790d4::t_4ba3a4e5c84dcb 37,117
+src/renderer/src/i18n/locales/zh.json
+  s_1e9821114790d4::t_4ba3a4e5c84dcb 33805-33806
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6a86dc7234ba47cbbed12fcd9f0a2fa82e5e2a3c",
+  "prompts": {},
+  "sessions": {
+    "s_1e9821114790d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2441b-bf90-7d20-b405-d1ec99bc7178",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

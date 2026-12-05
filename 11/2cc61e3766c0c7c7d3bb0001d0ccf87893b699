@@ -1,0 +1,40 @@
+src/shared/rpc-contract/skills/skill-replay-params.ts
+  s_1e9821114790d4::t_73080c39c073bf 13
+src/cli/skills/skills.ts
+  s_1e9821114790d4::t_cd15d766940e23 3,31-40
+  s_1e9821114790d4::t_3aa2499f116938 30
+src/renderer/src/web/CloudSkillPapercutTriage.tsx
+  s_1e9821114790d4::t_655d7b081eda65 5,155
+src/main/usage/skill-replay.ts
+  s_1e9821114790d4::t_73080c39c073bf 39-43
+src/cli/specs/skills.ts
+  s_1e9821114790d4::t_3aa2499f116938 102-103,106-107
+src/renderer/src/web/WorkshopRegressionCase.tsx
+  s_1e9821114790d4::t_1fe2d045e692d2 26-28,31-36,40-45,50-53,57-65
+  s_1e9821114790d4::t_655d7b081eda65 1-25,29-30,37-39,46-49,54-56,66-70
+src/renderer/src/i18n/locales/en.json
+  s_1e9821114790d4::t_1fe2d045e692d2 40204-40208
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_1e9821114790d4::t_91385bfaf4985c 237-248
+src/renderer/src/i18n/locales/zh.json
+  s_1e9821114790d4::t_1fe2d045e692d2 33870-33874
+src/main/usage/skill-ops-replay.test.ts
+  s_1e9821114790d4::t_73080c39c073bf 75-76
+  s_1e9821114790d4::t_f5cda847232f16 74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "112cc61e3766c0c7c7d3bb0001d0ccf87893b699",
+  "prompts": {},
+  "sessions": {
+    "s_1e9821114790d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2441b-bf90-7d20-b405-d1ec99bc7178",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

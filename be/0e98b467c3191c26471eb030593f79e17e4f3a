@@ -1,0 +1,65 @@
+resources/skills/current-manifest.json
+  s_1e9821114790d4::t_b0ef96011a4db0 116-131,260-275
+resources/skills/released-digests.json
+  s_1e9821114790d4::t_4ed3b6b7ff7726 98-100,175-177
+skills/find-skills/SKILL.md
+  s_1e9821114790d4::t_a251d0e18ec2c5 1-34
+skills/log-papercut/SKILL.md
+  s_1e9821114790d4::t_15c64a4e8242b6 1-15
+src/cli/handlers/tool-catalog.ts
+  s_1e9821114790d4::t_ed6037fdd9a792 5,35-42
+src/main/bots/bot-own-skills.ts
+  s_1e9821114790d4::t_ba4f2f9817f8d9 16,205-207,211-222,230,235,237-238
+src/main/bots/bot-preamble.ts
+  s_1e9821114790d4::t_5bd970325e9a83 23-24
+src/main/bots/bot-structured-session-wiring.test.ts
+  s_1e9821114790d4::t_db0f31adfee7cd 31,39-43
+src/main/runtime/rpc/methods/skills/skills.ts
+  s_1e9821114790d4::t_ae4c26100e0eab 47,88-90
+src/main/runtime/rpc/methods/skills/tool-center-agent-caller.ts
+  s_1e9821114790d4::t_f457c7a3429f37 1-20
+src/main/runtime/rpc/methods/skills/tool-center-bundled-cli.integration.test.ts
+  s_1e9821114790d4::t_6d33a126531cc1 3-14,86-138
+src/main/runtime/rpc/methods/skills/tool-center-bundled-skill-operations.ts
+  s_1e9821114790d4::t_5be79ef07a77c5 21-22,60-73
+src/main/runtime/rpc/methods/skills/tool-center-catalog-cli.integration.test.ts
+  s_1e9821114790d4::t_112af414d8d863 21,62,73,77
+src/main/runtime/rpc/methods/skills/tool-center-skill-operations.ts
+  s_1e9821114790d4::t_665ab2f0436e73 19,33-45,63
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_1e9821114790d4::t_96c29d08e1dc95 21,30
+src/main/skills/tool-center/verified-bundled-tool-skill.test.ts
+  s_1e9821114790d4::t_0ec6cb09ee46f0 41-64,67
+src/main/usage/session-context-cost.test.ts
+  s_1e9821114790d4::t_e98f5e72adf6fb 394-399,472
+src/main/usage/session-context-journal-cost.ts
+  s_1e9821114790d4::t_424f487b920b3e 218
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_1e9821114790d4::t_8350808bf1339d 157
+src/renderer/src/i18n/locales/en.json
+  s_1e9821114790d4::t_c89b197933b2be 40213
+src/renderer/src/i18n/locales/zh.json
+  s_1e9821114790d4::t_e7e888d9b9650e 33879
+src/shared/agent-session-caller-method.ts
+  s_1e9821114790d4::t_d9295f5d450e73 53-54
+src/shared/tool-center/platform-skill-policy.test.ts
+  s_1e9821114790d4::t_2969c3ee31a239 1-17
+src/shared/tool-center/platform-skill-policy.ts
+  s_1e9821114790d4::t_f873ad313785fd 32-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "be0e98b467c3191c26471eb030593f79e17e4f3a",
+  "prompts": {},
+  "sessions": {
+    "s_1e9821114790d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2441b-bf90-7d20-b405-d1ec99bc7178",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

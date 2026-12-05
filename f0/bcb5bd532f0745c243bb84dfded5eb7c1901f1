@@ -1,0 +1,19 @@
+src/main/bots/bot-managed-skill-launch.ts
+  s_1e9821114790d4::t_969f9f2d9e2e6f 227
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f0bcb5bd532f0745c243bb84dfded5eb7c1901f1",
+  "prompts": {},
+  "sessions": {
+    "s_1e9821114790d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2441b-bf90-7d20-b405-d1ec99bc7178",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

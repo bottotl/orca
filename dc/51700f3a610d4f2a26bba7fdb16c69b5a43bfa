@@ -1,0 +1,55 @@
+docs/design/uber-agent-skills-baymax-inventory.md
+  s_577ed99bb3a040::t_f6b29c56ca3777 246-249
+src/cli/dispatch/handler-group-manifest.ts
+  s_0db9811feb8fd1::t_d083d1abe4606c 276
+src/cli/skills/skills.ts
+  s_22c09651e32ab2::t_cd4189c2e7e139 3-7,31-48,62-66,85-91
+src/cli/specs/skills.ts
+  s_22c09651e32ab2::t_0e00851ffdc54c 99-108,112-114,118-119
+src/renderer/src/i18n/locales/en.json
+  s_22c09651e32ab2::t_76753fc90823f7 40546-40562
+src/renderer/src/i18n/locales/zh.json
+  s_22c09651e32ab2::t_ad14638b51a851 34007-34023
+src/renderer/src/web/CloudSkillWorkshopAuthoring.tsx
+  s_0db9811feb8fd1::t_d6d3a9c8fd4835 7,133
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_577ed99bb3a040::t_33c381d2996974 187-220
+src/renderer/src/web/WorkshopSkillLint.tsx
+  s_22c09651e32ab2::t_687a4fcd81ef38 1-117
+src/shared/skills/skill-structure-lint.test.ts
+  s_577ed99bb3a040::t_282d93010ea204 1-105
+src/shared/skills/skill-structure-lint.ts
+  s_577ed99bb3a040::t_7aebeaf10e13e2 1-187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "dc51700f3a610d4f2a26bba7fdb16c69b5a43bfa",
+  "prompts": {},
+  "sessions": {
+    "s_0db9811feb8fd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24855-f7bc-7762-883b-f61450631a05",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_22c09651e32ab2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24855-f7e0-79d2-b943-ba22298bd28f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_577ed99bb3a040": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24862-be2d-7900-a286-2c9bc2553d5a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

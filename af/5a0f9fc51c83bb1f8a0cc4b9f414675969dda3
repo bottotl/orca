@@ -1,0 +1,74 @@
+src/renderer/src/i18n/locales/en.json
+  s_c1a404b61aed1b::t_744852035df509 33640-33647
+src/renderer/src/components/native-chat/composer/AGENTS.md
+  s_c1a404b61aed1b::t_bf825da6ce1485 10
+src/renderer/src/components/native-chat/composer/ComposerSurroundings.fixture.tsx
+  s_c1a404b61aed1b::t_35307b266cc80e 1
+  s_c1a404b61aed1b::t_bf825da6ce1485 2-4,29,148-157,159-170,186-191,210-214,260-263
+src/renderer/src/components/native-chat/tools/tasks/dock/worker-dock-pane-fixture.tsx
+  s_c1a404b61aed1b::t_bf825da6ce1485 220,264
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_c1a404b61aed1b::t_bf825da6ce1485 214-220
+  s_c1a404b61aed1b::t_744852035df509 1
+src/shared/automations/automation-chat-row.ts
+  s_c1a404b61aed1b::t_bf825da6ce1485 112,132
+src/renderer/src/components/native-chat/automation-run/NativeChatWakeDivider.test.tsx
+  s_c1a404b61aed1b::t_bf825da6ce1485 1-59
+src/main/persistence/scheduling-automations/bot-wait-reschedule.test.ts
+  s_c1a404b61aed1b::t_d7cfa9072c28f9 30,47
+  s_c1a404b61aed1b::t_bf825da6ce1485 1-29,31-46,48-58
+src/renderer/src/components/native-chat/automation-run/NativeChatWaitRow.tsx
+  s_c1a404b61aed1b::t_35307b266cc80e 32,36-55,137
+  s_c1a404b61aed1b::t_744852035df509 1,176,180-181
+  s_c1a404b61aed1b::t_bf825da6ce1485 168-171,175,185,191,215-218
+src/renderer/src/components/native-chat/messages/rows/NativeChatMessageRow.tsx
+  s_c1a404b61aed1b::t_744852035df509 1
+  s_c1a404b61aed1b::t_bf825da6ce1485 203-208,225-232
+src/renderer/src/components/native-chat/automation-run/NativeChatWaitStrip.tsx
+  s_c1a404b61aed1b::t_744852035df509 1-13,18-24,26,34-35,37,39,46,50,63-64,74,76-77,84,129,131-132,134,139,200
+  s_c1a404b61aed1b::t_35307b266cc80e 153-154
+  s_c1a404b61aed1b::t_bf825da6ce1485 14-17,25,27-33,36,38,40-45,47-49,51-62,65-73,75,78-83,85-128,130,133,135-138,140-152,155-199
+src/renderer/src/components/native-chat/automation-run/NativeChatWakeDivider.tsx
+  s_c1a404b61aed1b::t_bf825da6ce1485 4,6-20
+  s_c1a404b61aed1b::t_744852035df509 1-3,5,21
+src/renderer/src/i18n/locales/zh.json
+  s_c1a404b61aed1b::t_744852035df509 29093-29100
+src/renderer/src/components/native-chat/bot-items/BotItemChip.tsx
+  s_c1a404b61aed1b::t_150685ba707466 5,64,96
+src/renderer/src/components/native-chat/viewport/scroll/use-native-chat-transcript-scroll.ts
+  s_b5a87142137b7a::t_27da84e17a5a27 6,98-105,109-115
+  s_b5a87142137b7a::t_9edf0f56b1309f 116
+  s_1d6d95e001fb40::t_c002ef0e5daa80 106-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "af5a0f9fc51c83bb1f8a0cc4b9f414675969dda3",
+  "prompts": {},
+  "sessions": {
+    "s_1d6d95e001fb40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2466c-9eb4-7dd2-922d-671a98c55b18",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b5a87142137b7a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2463c-17d6-7b31-abf5-ef9161d2be1d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_c1a404b61aed1b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2463f-1645-7793-8492-88e37db6558c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+src/main/bots/bot-items-cross-bot-list.test.ts
+  s_1d6d95e001fb40::t_3dcf8dd775935a 107
+  s_1d6d95e001fb40::t_40b3ed3a05b7ac 81-106,108-120
+src/main/bots/macos-bot-progress-widget.ts
+  s_1d6d95e001fb40::t_40b3ed3a05b7ac 1,10,38-85,99,107-108,111-139
+src/renderer/src/components/task-page/TaskPage.tsx
+  s_1d6d95e001fb40::t_40b3ed3a05b7ac 88-94,112-117
+src/main/bots/bot-deep-link-open.test.ts
+  s_1d6d95e001fb40::t_ae37a76ec21bfc 27-43
+src/main/bots/bot-item-dispatch-link-refs.ts
+  s_1d6d95e001fb40::t_40b3ed3a05b7ac 26
+src/main/bots/bot-item-write-revisions.ts
+  s_1d6d95e001fb40::t_40b3ed3a05b7ac 30
+src/renderer/src/components/task-page/TaskPageBotItemsSurface.test.tsx
+  s_1d6d95e001fb40::t_caa9e9bc5b2e65 163-174
+native/macos-bot-widget/BotProgressWidget.swift
+  s_1d6d95e001fb40::t_c888413897133a 13-15,22-23,127-128,130-132,135-142,144-150,154-194,196-218,229,243
+native/macos-bot-widget/Publish.swift
+  s_1d6d95e001fb40::t_338776fd10ee0f 11-25
+src/main/bots/bot-deep-link-open.ts
+  s_1d6d95e001fb40::t_fe289a395bf6e6 20-22
+src/main/bots/bot-items-ops.ts
+  s_41d17441c6d1b8::t_0eb2ccae3f9ab8 24
+src/main/bots/bot-items-reads.ts
+  s_1d6d95e001fb40::t_e5e71218e749bf 143-169
+src/main/startup/runtime-startup/main-process-runtime-launch.ts
+  s_1d6d95e001fb40::t_e97e77a0a073a4 194-199
+src/renderer/src/components/bots/items/use-bot-item-walk.ts
+  s_1d6d95e001fb40::t_415ef85c0cb995 52-56,58
+src/renderer/src/components/task-page/Surface.tsx
+  s_1d6d95e001fb40::t_ce528151c77698 16,21,31-33
+src/renderer/src/components/task-page/TaskPageBotItemsSurface.tsx
+  s_1d6d95e001fb40::t_6700239fdf2c78 48-49,52-53,60-62,84
+src/renderer/src/hooks/ipc-events/bot-deep-link-ipc-bridge.ts
+  s_1d6d95e001fb40::t_f4f626e312d957 36-39
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_1d6d95e001fb40::t_092f551e5c8137 81
+src/shared/bot-deep-link.ts
+  s_1d6d95e001fb40::t_0208689d3a6715 20,43,89-96,137-138,152-157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a13961db141d65c5ecfe0e3dcf636fc35f382597",
+  "prompts": {},
+  "sessions": {
+    "s_1d6d95e001fb40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2466c-9eb4-7dd2-922d-671a98c55b18",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_41d17441c6d1b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b51-d231-7cb2-9911-d5fbfbeab15d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

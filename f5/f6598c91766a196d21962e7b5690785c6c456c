@@ -1,0 +1,59 @@
+src/cli/oxygense-handler-group.ts
+  s_2572aa16862c55::t_88c20adf2db6e3 5-12
+src/cli/workspaces/oxygense.ts
+  s_2572aa16862c55::t_85ac8c006ba540 18-19,32,34-37,40-46,49-50
+  s_2572aa16862c55::t_bd2bd058f76d60 62
+  s_2572aa16862c55::t_88c20adf2db6e3 2,14-17,21-27,38-39,47-48,51-54
+  s_2572aa16862c55::t_eaff1eaef1ecae 56
+  s_2572aa16862c55::t_8cee3755eddaa0 1,28-31,33
+src/renderer/src/components/oxygense/OxygenSeIssueDetail.tsx
+  s_2572aa16862c55::t_975ae1c6bc7bb7 8,66,126-136
+src/main/oxygense/oxygense-issue-create.ts
+  s_2572aa16862c55::t_975ae1c6bc7bb7 4,19,43
+  s_2572aa16862c55::t_88c20adf2db6e3 1-3,5-18,39-42,44-47,53-57,63-65
+  s_2572aa16862c55::t_043e53796c6595 20-38,48-52,58-62
+src/cli/oxygense/chat-issue-receipt.ts
+  s_2572aa16862c55::t_85ac8c006ba540 1-50
+src/cli/specs/oxygense.ts
+  s_2572aa16862c55::t_88c20adf2db6e3 5-14,16-17
+  s_2572aa16862c55::t_85ac8c006ba540 15
+  s_2572aa16862c55::t_bd2bd058f76d60 33-35
+src/main/oxygense/oxygense-projection-reader.ts
+  s_2572aa16862c55::t_975ae1c6bc7bb7 3,116,123-126,128-136
+  s_2572aa16862c55::t_d6fdabbd46fbf8 59,63,122
+src/renderer/src/i18n/locales/en.json
+  s_2572aa16862c55::t_975ae1c6bc7bb7 38698
+src/main/oxygense/oxygense-issue-url.ts
+  s_2572aa16862c55::t_975ae1c6bc7bb7 1-17
+src/main/bots/bot-preamble.ts
+  s_2572aa16862c55::t_85ac8c006ba540 23
+src/renderer/src/i18n/locales/zh.json
+  s_2572aa16862c55::t_975ae1c6bc7bb7 32651
+src/shared/oxygense-projection.ts
+  s_2572aa16862c55::t_975ae1c6bc7bb7 101
+src/renderer/src/components/missions/use-oxygense-board.ts
+  s_2572aa16862c55::t_c41cdbd38e4e01 145-157,161-164
+  s_2572aa16862c55::t_3b6bc8ffcac3ce 103,166-169
+src/main/oxygense/oxygense-board-workspaces.ts
+  s_2572aa16862c55::t_62a6ccdbc57b57 1-24
+src/main/oxygense/oxygense-connection.ts
+  s_2572aa16862c55::t_6907636da59d01 1,60-61
+src/shared/oxygense-connection.ts
+  s_2572aa16862c55::t_3594c26e459827 47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f5f6598c91766a196d21962e7b5690785c6c456c",
+  "prompts": {},
+  "sessions": {
+    "s_2572aa16862c55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24591-4f0a-7132-b181-732918cf34d1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

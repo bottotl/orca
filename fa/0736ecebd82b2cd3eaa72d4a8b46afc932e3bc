@@ -1,0 +1,45 @@
+src/shared/oxygense-task-dispatch.ts
+  s_5e3752df668884::t_9e742030caf3a6 1-120
+  s_5e3752df668884::t_3f5c3bfef731ec 121-123
+src/main/oxygense/oxygense-group-message.ts
+  s_5e3752df668884::t_5b2c96b828b820 1-2,15,17-24
+src/renderer/src/components/multica/issue-oxygense-dispatch.tsx
+  s_5e3752df668884::t_1045e4f7ce86c8 1-246
+  s_5e3752df668884::t_c1fa008f338d27 247-249
+src/main/runtime/multica/issue-ose-dispatch-schema.ts
+  s_5e3752df668884::t_0239ee900e3995 1-9
+src/main/oxygense/oxygense-issue-deliver.ts
+  s_5e3752df668884::t_41ca5649414d3c 1-71
+  s_5e3752df668884::t_6237061641adfd 72-74
+src/main/oxygense/oxygense-expert-access.ts
+  s_5e3752df668884::t_93a14807ac94d7 1-32
+  s_5e3752df668884::t_f1a186f28d8e3b 33-35
+src/main/oxygense/oxygense-run.ts
+  s_5e3752df668884::t_680893a6e6a35f 1-19
+src/main/runtime/multica/issue-ose-dispatch-store.ts
+  s_5e3752df668884::t_519e095cbaa175 1-40
+src/main/oxygense/oxygense-task-dispatch.ts
+  s_5e3752df668884::t_7e9b49261c5234 1-183
+src/main/runtime/rpc/methods/oxygense-issue-dispatch.ts
+  s_5e3752df668884::t_ca4d8cf71acb4a 1-98
+  s_5e3752df668884::t_4d9a7498d5acff 99-101
+src/main/oxygense/oxygense-task-dispatch.test.ts
+  s_5e3752df668884::t_3cb5c66856eee6 1-210
+  s_5e3752df668884::t_19a141a2046787 211-213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fa0736ecebd82b2cd3eaa72d4a8b46afc932e3bc",
+  "prompts": {},
+  "sessions": {
+    "s_5e3752df668884": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1347bbc4-df10-457c-a69c-898c23ac78c7",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/main/runtime/rpc/methods/skills/tool-center-official-git-cli.integration.test.ts
+  s_b221d212d13f44::t_40f3ccc702bec9 9,94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "24836a62d9ddf791383026b5ae2d33522ae607f5",
+  "prompts": {},
+  "sessions": {
+    "s_b221d212d13f44": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a244a0-5692-7ba2-8060-055140821966",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

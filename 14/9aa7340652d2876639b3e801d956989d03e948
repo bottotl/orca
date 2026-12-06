@@ -1,0 +1,36 @@
+src/renderer/src/components/group-chat/GroupOxygenSeInviteDialog.tsx
+  s_2572aa16862c55::t_bbe09613e3d449 26,61,93,99-116,123-127
+src/renderer/src/i18n/locales/zh.json
+  s_2572aa16862c55::t_0702ee8d8d584a 32632-32635,32835
+src/main/runtime/group-chat/group-ose-expert-delivery.ts
+  s_2572aa16862c55::t_79e38d039a6815 19-20,22,26,33,39-51,68,82
+  s_2572aa16862c55::t_334db9408072ee 5,90-91
+  s_2572aa16862c55::t_4a4e720cc2f61e 75-81,83-87
+src/main/oxygense/oxygense-projection-reader.ts
+  s_2572aa16862c55::t_277e2c8d1cb2b5 124,132
+  s_2572aa16862c55::t_0eec25b313fa5d 152-167
+src/shared/oxygense-projection.ts
+  s_2572aa16862c55::t_a85db64b8aca0b 99,101
+  s_2572aa16862c55::t_0eec25b313fa5d 36-39,100
+src/renderer/src/components/team/TeamOxygenSeDirectory.tsx
+  s_2572aa16862c55::t_5126c31009743f 18-19,23,55-60,80-84,128-140,142-144,147-185
+  s_2572aa16862c55::t_0eec25b313fa5d 141,145-146
+src/renderer/src/i18n/locales/en.json
+  s_2572aa16862c55::t_1c246b2735240d 38617-38620,39088
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "149aa7340652d2876639b3e801d956989d03e948",
+  "prompts": {},
+  "sessions": {
+    "s_2572aa16862c55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24591-4f0a-7132-b181-732918cf34d1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

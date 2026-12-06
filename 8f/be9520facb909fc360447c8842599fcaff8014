@@ -1,0 +1,21 @@
+src/main/skills/tool-center/plugin-tool-center-skill.test.ts
+  s_3697b9c8e4ab33::t_5744b6fc183d02 310-315
+src/main/bots/bot-managed-skill-launch.ts
+  s_3697b9c8e4ab33::t_5744b6fc183d02 85,221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8fbe9520facb909fc360447c8842599fcaff8014",
+  "prompts": {},
+  "sessions": {
+    "s_3697b9c8e4ab33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2424e-3392-7083-85b1-766c7c43a2ee",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

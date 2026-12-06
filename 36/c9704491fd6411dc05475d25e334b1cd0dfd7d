@@ -1,0 +1,197 @@
+src/renderer/src/components/team-knowledge/team-doc-tree-nodes.ts
+  s_577ed99bb3a040::t_fbac0af446486b 1-73
+src/renderer/src/lib/text-search/text-search-highlight-styles.ts
+  s_b44ce1db052c2a::t_90fc9e65ffc145 22-25
+src/renderer/src/components/app-rail/app-rail-destinations.ts
+  s_11d19c8d8f9994::t_b6359850bc8455 80
+src/renderer/src/components/team-knowledge/team-doc-dialogs.tsx
+  s_4918bf5c234865::t_43312812ceb0b9 1-330
+src/renderer/src/components/team-knowledge/team-doc-rebase.test.ts
+  s_1d6d95e001fb40::t_1e02155ffba794 1-36
+src/renderer/src/components/team-knowledge/TeamKnowledgeContent.tsx
+  s_1b7a6bfabe132f::t_8749c7afc28f26 1-78
+src/renderer/src/components/team-knowledge/team-doc-author.ts
+  s_fdffec0a22dd0e::t_f6c0edb91f63fc 1-21
+src/renderer/src/components/team-knowledge/TeamKnowledgeDoc.tsx
+  s_b44ce1db052c2a::t_293a49ad8c50e9 1-334
+src/renderer/src/components/right-sidebar/visibility/right-sidebar-visibility.ts
+  s_476494c01c3abc::t_16de69c2b2e4f9 27
+src/renderer/src/components/team-knowledge/TeamDocEditor.tsx
+  s_1d6d95e001fb40::t_a9accc9dce672b 1-281
+src/renderer/src/components/team-knowledge/team-doc-dialog-parts.tsx
+  s_1d6d95e001fb40::t_da8975d2ae0a49 1-121
+src/renderer/src/i18n/locales/en.json
+  s_b44ce1db052c2a::t_0acccea0e524ea 40713-40855
+src/renderer/src/app-shell/use-ticket-mode-view-redirect.ts
+  s_476494c01c3abc::t_573e60679eb989 13
+src/renderer/src/components/team-knowledge/TeamDocHistoryPanel.tsx
+  s_1b7a6bfabe132f::t_21d6c047f42357 1-199
+src/shared/settings/default-global-settings.ts
+  s_29413be8b5429a::t_3f1af504c5b0dc 186
+config/localization-coverage-allowlist.json
+  s_2572aa16862c55::t_dcdd1bbce40551 1519-1548
+src/renderer/src/components/team-knowledge/team-doc-tree-nodes.test.ts
+  s_577ed99bb3a040::t_b01aa75884a118 1-56
+src/renderer/src/components/team-knowledge/team-knowledge.fixture.tsx
+  s_577ed99bb3a040::t_e6a046252b2b97 1-272
+src/renderer/src/components/team-knowledge/team-doc-mention-markdown.tsx
+  s_b44ce1db052c2a::t_47bf06ef9afa10 1-152
+src/renderer/src/i18n/en-runtime-required.json
+  s_1b7a6bfabe132f::t_4ad0d02220a47c 6415-6557
+  s_67036a87065da6::t_f26c00ace41416 5302
+  s_67036a87065da6::t_80bca88ed1ebfb 5303
+src/renderer/src/runtime/multica-team-knowledge-client.ts
+  s_577ed99bb3a040::t_6009d6385665bf 1-100
+src/renderer/src/components/team-knowledge/team-doc-quote.ts
+  s_1b7a6bfabe132f::t_b95695af63510d 1-97
+src/renderer/src/components/team-knowledge/use-team-knowledge-polling.ts
+  s_4918bf5c234865::t_cbbdb12f696b39 1-24
+src/shared/ui-chrome/ui-chrome-types.ts
+  s_476494c01c3abc::t_0cb5e30dc4c713 148
+src/renderer/src/components/team-knowledge/team-doc-rebase.ts
+  s_2572aa16862c55::t_7c2f6cc1682220 1-31
+src/renderer/src/components/multica/issue-content-editor.tsx
+  s_1d6d95e001fb40::t_78a30740a4f45f 9,47
+src/renderer/src/store/slices/ui/workspace-navigation-history-entry-resolution.ts
+  s_671be3cb184baf::t_303198a78acc79 41
+  s_671be3cb184baf::t_120dd0f57d1e75 42
+src/shared/rpc-contract/client-ui/client-ui-params.ts
+  s_476494c01c3abc::t_71745d6edb5dd0 96
+src/renderer/src/components/multica/comment-card.tsx
+  s_1d6d95e001fb40::t_679abf9dbc8888 9,214
+src/renderer/src/components/team-knowledge/TeamDocCommentsPanel.tsx
+  s_1b7a6bfabe132f::t_09049c811bc2fd 1-372
+src/shared/plugins/languages/protected-copy-keys.json
+  s_577ed99bb3a040::t_90db62cc20fd6b 2482-2503
+src/renderer/src/i18n/locales/zh.json
+  s_b44ce1db052c2a::t_6287ea09053880 34336-34478
+src/renderer/src/components/team-knowledge/BmkbKnowledgePanel.tsx
+  s_1b7a6bfabe132f::t_cb2dd2c5273464 1-115
+src/renderer/src/components/team-knowledge/use-team-doc.ts
+  s_1b7a6bfabe132f::t_b80abf5f272e55 1-113
+src/renderer/src/components/team-knowledge/team-knowledge-store.ts
+  s_4918bf5c234865::t_63e63f19923acf 1-99
+src/renderer/src/components/team-knowledge/TeamKnowledgeSidebar.tsx
+  s_1b7a6bfabe132f::t_9c8a8311e99651 1-270
+src/renderer/src/components/team-knowledge/team-knowledge-errors.ts
+  s_577ed99bb3a040::t_b4d7c299e21825 1-38
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_476494c01c3abc::t_bb16b365c7530a 148
+src/renderer/src/components/team-knowledge/team-knowledge-change.ts
+  s_fdffec0a22dd0e::t_1483feb1032cc0 1-24
+src/shared/ui-chrome/top-level-view.ts
+  s_476494c01c3abc::t_260d671079282f 16
+src/renderer/src/components/team-knowledge/TeamDocTree.tsx
+  s_2572aa16862c55::t_be14176e66dc71 1-231
+docs/readme/team-knowledge.md
+  h_851b282587dcc2 5-8,18,31,91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "36c9704491fd6411dc05475d25e334b1cd0dfd7d",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  },
+  "sessions": {
+    "s_11d19c8d8f9994": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21840-4644-73e1-94de-9cb21be17fd2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1b7a6bfabe132f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2469a-0b48-7710-9fc8-dcb66fe276b5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1d6d95e001fb40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2466c-9eb4-7dd2-922d-671a98c55b18",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_2572aa16862c55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24591-4f0a-7132-b181-732918cf34d1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_29413be8b5429a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21206-14e8-7102-80b3-979a8e21a552",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_476494c01c3abc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e3287d7f-ebcb-40fd-9880-0ebc228197a5",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_4918bf5c234865": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a246c8-cd27-78f2-b2d0-68b17d4c40f1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_577ed99bb3a040": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24862-be2d-7900-a286-2c9bc2553d5a",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_67036a87065da6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c31-7056-7550-a477-d1f45f695f34",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_671be3cb184baf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0f-b02c-7532-b1de-f4794fa9a10b",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_b44ce1db052c2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2463c-e1b5-7ed1-b910-69d15b819219",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_fdffec0a22dd0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2468e-a9e4-7fb1-93a2-e2e452c3ec35",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

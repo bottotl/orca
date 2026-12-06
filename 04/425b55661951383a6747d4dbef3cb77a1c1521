@@ -1,0 +1,86 @@
+src/main/bots/bot-template-poteto-files.test.ts
+  h_851b282587dcc2 33-35
+src/main/bots/bot-template-skills/poteto/arena/SKILL.md
+  h_851b282587dcc2 18
+src/main/bots/bot-template-skills/poteto/benchmark-checklist/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/how/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/interrogate/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/no-comments/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/poteto-help/SKILL.md
+  h_851b282587dcc2 68-105,143-152
+src/main/bots/bot-template-skills/poteto/poteto-mode/NOTICE.md
+  h_851b282587dcc2 7-11
+src/main/bots/bot-template-skills/poteto/poteto-mode/playbooks/autopilot-full.md
+  h_851b282587dcc2 13,18,22,26
+src/main/bots/bot-template-skills/poteto/poteto-mode/playbooks/bug-fix.md
+  h_851b282587dcc2 8
+src/main/bots/bot-template-skills/poteto/poteto-mode/playbooks/hillclimb.md
+  h_851b282587dcc2 16
+src/main/bots/bot-template-skills/poteto/poteto-mode/playbooks/perf-issue.md
+  h_851b282587dcc2 17
+src/main/bots/bot-template-skills/poteto/poteto-mode/references/baymax-tools.md
+  h_851b282587dcc2 11-15,17-19,25-39,45-50,64-69,76-81
+src/main/bots/bot-template-skills/poteto/principle-attack-the-premise/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/principle-boundary-discipline/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/principle-build-the-lever/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/principle-encode-lessons-in-structure/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/principle-exhaust-the-design-space/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/principle-experience-first/SKILL.md
+  h_851b282587dcc2 3,19
+src/main/bots/bot-template-skills/poteto/principle-explain-the-number/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/principle-fix-root-causes/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/principle-foundational-thinking/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/principle-guard-the-context-window/SKILL.md
+  h_851b282587dcc2 3,12
+src/main/bots/bot-template-skills/poteto/principle-laziness-protocol/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/principle-make-operations-idempotent/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/principle-migrate-callers-then-delete-legacy-apis/SKILL.md
+  h_851b282587dcc2 3,12
+src/main/bots/bot-template-skills/poteto/principle-model-the-domain/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/principle-outcome-oriented-execution/SKILL.md
+  h_851b282587dcc2 14,19
+src/main/bots/bot-template-skills/poteto/principle-redesign-from-first-principles/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/principle-separate-before-serializing-shared-state/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/principle-sequence-verifiable-units/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/principle-subtract-before-you-add/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/principle-type-system-discipline/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/show-me-your-work/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/tdd/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/technical-writing/SKILL.md
+  h_851b282587dcc2 3
+src/main/bots/bot-template-skills/poteto/unslop/SKILL.md
+  h_851b282587dcc2 14-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "04425b55661951383a6747d4dbef3cb77a1c1521",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

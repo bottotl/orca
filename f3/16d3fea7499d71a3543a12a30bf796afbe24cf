@@ -1,0 +1,19 @@
+docs/design/uber-agent-skills-baymax-inventory.md
+  s_b2fb3090591c63::t_34af667884cc1e 1-458
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f316d3fea7499d71a3543a12a30bf796afbe24cf",
+  "prompts": {},
+  "sessions": {
+    "s_b2fb3090591c63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa8-f662-7841-913a-d7214421c2ce",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

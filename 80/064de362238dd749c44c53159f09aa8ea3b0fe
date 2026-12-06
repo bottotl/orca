@@ -1,0 +1,36 @@
+src/main/plugins/catalog/plugin-marketplace-team-policy.test.ts
+  s_334df69b25cb5c::t_1e48af2a5fa800 109
+  s_334df69b25cb5c::t_9050fb721fe839 14-33,35-39,41-49,51
+  s_334df69b25cb5c::t_d4ff52a3b1720d 34,40,50,52
+src/main/plugins/plugin-marketplace-defaults.ts
+  s_334df69b25cb5c::t_9cbeaf4281d953 14
+  s_334df69b25cb5c::t_1e48af2a5fa800 1-11,15-18,20-101
+src/main/plugins/catalog/plugin-marketplace-service.ts
+  s_334df69b25cb5c::t_1e48af2a5fa800 7,60-62,80-87,311
+src/main/plugins/catalog/plugin-marketplace-team-policy.ts
+  s_334df69b25cb5c::t_1e48af2a5fa800 90-92
+src/main/skills/tool-center/official-git-skill-store.ts
+  s_334df69b25cb5c::t_1e48af2a5fa800 4,18
+src/main/plugins/installation/plugin-install-trust.test.ts
+  s_334df69b25cb5c::t_1e48af2a5fa800 42
+src/shared/plugins/catalog/plugin-marketplace.ts
+  s_334df69b25cb5c::t_1e48af2a5fa800 12,24-25,229,275-280,283-287,289
+docs/design/baymax-skill-landing-plan.md
+  s_334df69b25cb5c::t_f6acb24aa88a0d 3,7,19,25-34,36,38-40,53,55,76-82,92-100,106,108-112,146,155,168,175,179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "80064de362238dd749c44c53159f09aa8ea3b0fe",
+  "prompts": {},
+  "sessions": {
+    "s_334df69b25cb5c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a244e9-613b-7083-8773-6b03eb4bbcf6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

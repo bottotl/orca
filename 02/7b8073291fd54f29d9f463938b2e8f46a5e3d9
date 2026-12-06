@@ -1,0 +1,33 @@
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_dcf9d1c5bef40d::t_2db555bf73b4cc 21
+skills/find-skills/SKILL.md
+  s_1e9821114790d4::t_d52ea25fa21750 18-19
+resources/skills/current-manifest.json
+  s_1e9821114790d4::t_0b55ba9cd5c438 119,123,126-128
+resources/skills/released-digests.json
+  s_1e9821114790d4::t_47ff71898490f1 99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "027b8073291fd54f29d9f463938b2e8f46a5e3d9",
+  "prompts": {},
+  "sessions": {
+    "s_1e9821114790d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2441b-bf90-7d20-b405-d1ec99bc7178",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_dcf9d1c5bef40d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a243f5-f1e3-7b22-81ab-8619fda6862f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

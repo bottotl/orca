@@ -1,0 +1,27 @@
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  s_f7dc6381f7715f::t_63ea68203e2a0f 167,290,292-294
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_f7dc6381f7715f::t_0074607cf1d429 49,195
+src/renderer/src/components/skills/catalog/ToolCenterRankedCatalogRows.tsx
+  s_f7dc6381f7715f::t_ff45b26a3aeb11 12-15,18,24,47,56-62
+src/renderer/src/i18n/locales/en.json
+  s_f7dc6381f7715f::t_068fb340df610c 40897,40903,40923,40927
+src/renderer/src/i18n/locales/zh.json
+  s_f7dc6381f7715f::t_8b765bdc070291 34372,34378,34500,34504
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1fd65920489c2d5d1e8755211d1e899754f01b82",
+  "prompts": {},
+  "sessions": {
+    "s_f7dc6381f7715f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24bb4-f5b9-78e0-bd4a-eac8aedefa80",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

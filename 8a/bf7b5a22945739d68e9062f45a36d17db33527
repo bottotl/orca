@@ -1,0 +1,19 @@
+src/renderer/src/web/skill-workshop-usage.ts
+  s_ed903c2654e48a::t_b412c41c3d844b 13,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8abf7b5a22945739d68e9062f45a36d17db33527",
+  "prompts": {},
+  "sessions": {
+    "s_ed903c2654e48a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24ba5-a7d7-7ed3-903d-6f852bd8ab18",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+src/main/bots/bot-template-poteto-files.test.ts
+  s_1a5462e36e9aee::t_8f81ba452d8499 60-65,69-70,74
+src/main/bots/sharing/bot-share-create.test.ts
+  s_1a5462e36e9aee::t_438aee1e8f7914 586-588
+src/shared/bots/bot-template-catalog/poteto.ts
+  s_edb06d97856b11::t_7b96bf1825f572 92-101,140-142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ab23219bc4808e48e5256c046ef2bd0151598f65",
+  "prompts": {},
+  "sessions": {
+    "s_1a5462e36e9aee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b3c-f81c-7f22-9314-1f15d728d1f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_edb06d97856b11": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9a8f645f-1d26-4e03-8826-eff085b34644",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

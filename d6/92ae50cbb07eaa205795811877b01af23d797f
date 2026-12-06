@@ -1,0 +1,38 @@
+src/main/usage/skill-usage-event.ts
+  s_edb06d97856b11::t_7a4f6e4c9ac90c 52,55,70
+  s_e1552e4b3a3287::t_a5e1f234132dbf 57
+  s_edb06d97856b11::t_0f51ea771760b9 67-69
+  s_9690d9b091d1ca::t_048e5e67f83b75 49-50,65-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d692ae50cbb07eaa205795811877b01af23d797f",
+  "prompts": {},
+  "sessions": {
+    "s_9690d9b091d1ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b64-4ec9-75d1-bc39-579f204fb4d6",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e1552e4b3a3287": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b5e-59d5-76a1-8f87-1778e8c8948b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_edb06d97856b11": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9a8f645f-1d26-4e03-8826-eff085b34644",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

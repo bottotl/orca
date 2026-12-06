@@ -1,0 +1,93 @@
+src/renderer/src/components/multica/create-issue-bot-field.tsx
+  s_f7dc6381f7715f::t_2e77763d0e04f8 10,21-22,29-30,45,47-48,54-56,80-81
+  s_f7dc6381f7715f::t_142b55c033c17b 46
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_f7dc6381f7715f::t_142b55c033c17b 313
+  s_f7dc6381f7715f::t_fdb4af599f4a11 316
+src/renderer/src/components/multica/child-issue-create-defaults.ts
+  s_f7dc6381f7715f::t_fdb4af599f4a11 1-8,11-14
+  s_f7dc6381f7715f::t_40ada08b068280 9-10
+src/renderer/src/components/multica/create-issue-dialog.tsx
+  s_f7dc6381f7715f::t_40ada08b068280 99
+  s_f7dc6381f7715f::t_142b55c033c17b 16,30,47
+  s_a0c549ea524d76::t_649bd945b4230f 67
+  s_f7dc6381f7715f::t_099dab23cf288c 6,18,25-26,32,40,44,48,50,52,54-56,58,60-66,68-70,72-89,91-98,100,103-117
+  s_f7dc6381f7715f::t_3f4b754f54048f 49
+  s_f7dc6381f7715f::t_5be63efe608e8a 71
+  s_f7dc6381f7715f::t_0108bd84e6ea40 101-102
+src/renderer/src/components/multica/issue-create-heading.tsx
+  s_f7dc6381f7715f::t_142b55c033c17b 1-38
+src/renderer/src/components/multica/use-create-issue-attachments.tsx
+  s_f7dc6381f7715f::t_2e77763d0e04f8 5,23,52-64,70-71,73,83-90,92
+  s_f7dc6381f7715f::t_142b55c033c17b 91
+src/renderer/src/components/multica/created-issue-execution.tsx
+  s_f7dc6381f7715f::t_099dab23cf288c 18,25,116
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_f7dc6381f7715f::t_142b55c033c17b 178-181,210-212,224,235,238,269,277-278,283,296,307-362
+  s_f7dc6381f7715f::t_2e77763d0e04f8 5,7-8,37-40,42-43,49,64-67,72,75-76,96-97,117-118,162,174,177,182,190-196,202-207,209,213-223,225-234,236-237,239-243,245-255,257-261,285
+  s_a0c549ea524d76::t_89b32e032bd0e5 262
+  s_f7dc6381f7715f::t_40ada08b068280 6,160,264-268,270-276,279,304,363-364
+  s_f7dc6381f7715f::t_69596ed44ee76b 208
+  s_f7dc6381f7715f::t_d37154782f2a90 280-282
+  s_f7dc6381f7715f::t_08a8be851133ae 284
+  s_f7dc6381f7715f::t_333e822065e7c6 286-288,293-295
+  s_f7dc6381f7715f::t_8ece38eefbaa3e 297-299,301-303
+  s_f7dc6381f7715f::t_f70149d52da817 305-306
+  s_a0c549ea524d76::t_3eb8179d90404b 289-292,300
+src/renderer/src/components/multica/create-issue-dialog.test.tsx
+  s_a0c549ea524d76::t_649bd945b4230f 3,39,59-82,89-90,97-100,144
+  s_f7dc6381f7715f::t_142b55c033c17b 5-17,93
+  s_a0c549ea524d76::t_24eb812fc93221 1-2
+  s_a0c549ea524d76::t_ae6127b7c4231b 40-42,56-58
+  s_a0c549ea524d76::t_ee83d92e2ac4ee 83-88
+  s_a0c549ea524d76::t_2519937d1f2a07 101-103,141-143
+  s_a0c549ea524d76::t_1c8492009edd82 4,18-38,43-55,91-92,94-96,104-140
+src/renderer/src/components/multica/create-issue-host-form-contract.ts
+  s_f7dc6381f7715f::t_099dab23cf288c 10-20
+src/renderer/src/components/multica/issue-project-picker.tsx
+  s_f7dc6381f7715f::t_142b55c033c17b 80,87
+  s_f7dc6381f7715f::t_fdb4af599f4a11 4,60,67,73-79,81-86,88-90
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  s_f7dc6381f7715f::t_fdb4af599f4a11 129-130,213,299
+  s_f7dc6381f7715f::t_099dab23cf288c 42-47,50-52,131-137,143,189,197-206,208-211,214,216-217,222,253-254,256-257,260-261,291,295-298,300
+  s_a0c549ea524d76::t_649bd945b4230f 212
+  s_f7dc6381f7715f::t_142b55c033c17b 13,190-195,215,223-249
+  s_f7dc6381f7715f::t_dcb1a83c79c463 48-49
+  s_f7dc6381f7715f::t_113c08d3367263 218-221
+  s_f7dc6381f7715f::t_0701dfb412c5c0 250-252
+  s_f7dc6381f7715f::t_30467f8e0d8555 258-259
+  s_a0c549ea524d76::t_4417da74572c0f 85,316-317,332
+src/renderer/src/components/multica/use-issue-detail-menu.tsx
+  s_f7dc6381f7715f::t_142b55c033c17b 316
+  s_f7dc6381f7715f::t_fdb4af599f4a11 40,317-319,323
+src/renderer/src/components/multica/subtask-creation-dialog.tsx
+  s_f7dc6381f7715f::t_fdb4af599f4a11 72
+src/renderer/src/i18n/locales/en.json
+  s_f7dc6381f7715f::t_1f6f295d0fe8ee 40422-40435
+src/renderer/src/i18n/locales/zh.json
+  s_f7dc6381f7715f::t_7bb543c6fe1b9e 34706-34723
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fc4be2ff49cb098fdcf4169c760a2c7309a3c831",
+  "prompts": {},
+  "sessions": {
+    "s_a0c549ea524d76": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24bc0-eb49-7c01-82cd-99de724d6f53",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_f7dc6381f7715f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24bb4-f5b9-78e0-bd4a-eac8aedefa80",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

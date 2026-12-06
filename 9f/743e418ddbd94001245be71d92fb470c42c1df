@@ -1,0 +1,21 @@
+src/cli/skills/bundled-skill-guides.ts
+  s_1616acc807a00e::t_358197268dd9cb 417-423
+src/renderer/src/components/skills/catalog/ToolCenterPersonas.tsx
+  s_1616acc807a00e::t_d6fe9546da6a24 81-91,109-111,115-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9f743e418ddbd94001245be71d92fb470c42c1df",
+  "prompts": {},
+  "sessions": {
+    "s_1616acc807a00e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4d-5b21-7790-8dc1-37624dd9aafd",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

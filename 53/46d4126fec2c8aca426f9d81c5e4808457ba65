@@ -1,0 +1,81 @@
+src/cli/automations/automation-wait-label.test.ts
+  s_0a18a2cf22c6b3::t_92ae296fa180d6 13-16
+src/cli/automations/automation-watch-pr.test.ts
+  s_0a18a2cf22c6b3::t_9e2420eb9e2de0 73-87
+src/cli/automations/automation-watch-pr.ts
+  s_0a18a2cf22c6b3::t_869a87ec99df5f 8,75-79,90-98,103
+src/cli/automations/automations.ts
+  s_0a18a2cf22c6b3::t_a55b490f58dccc 188-189
+src/cli/handlers/orchestration-worker-cli.test.ts
+  s_1616acc807a00e::t_e49cdb5f8aa2e2 15-18,309-338
+src/cli/orchestration/workers/worker-launch-handler.ts
+  s_1616acc807a00e::t_61f4227f2ff50b 12,34-37,64-67,69-75,100,120-121,129
+src/cli/specs/automations.ts
+  s_0a18a2cf22c6b3::t_251ce7845a3429 119-120
+src/main/automations/bot-automation-launch.test.ts
+  s_0a18a2cf22c6b3::t_6e9d4719d53dcb 257,263,266,285-287
+src/main/bots/bot-managed-skill-launch.ts
+  s_0a18a2cf22c6b3::t_0afdc6fa7143bf 213-214
+src/main/bots/bot-preamble.ts
+  s_0a18a2cf22c6b3::t_78c85ea5367a27 185
+src/main/runtime/background-jobs/background-job-polling.test.ts
+  s_1616acc807a00e::t_1301aa3ffa6b1c 1-81
+src/main/runtime/background-jobs/background-job-service.ts
+  s_1616acc807a00e::t_246e3088a29fa0 51,58,116-136
+src/main/runtime/rpc/methods/background-jobs.ts
+  s_0a18a2cf22c6b3::t_bf218102af14f6 50-55
+src/main/runtime/rpc/methods/orchestration/messaging/finished-worker-mail.ts
+  s_1616acc807a00e::t_63a7242b3dee9b 63-68,79
+src/main/runtime/rpc/methods/orchestration/messaging/orchestration-send-method-handler.ts
+  s_88a32524fd3a59::t_7ad9dde22595c5 68,201-203,262,271-272
+src/main/runtime/rpc/methods/orchestration/messaging/send-point-to-point.ts
+  s_88a32524fd3a59::t_9967293fa2fac4 30,35,42,56,68-71,84,95,116-117
+src/main/runtime/rpc/methods/orchestration/messaging/tracing-worker-report.test.ts
+  s_1616acc807a00e::t_9ebf877ebd223f 1-130
+src/main/runtime/rpc/methods/orchestration/messaging/tracing-worker-report.ts
+  s_88a32524fd3a59::t_a456d6b484b2aa 1-63
+src/main/runtime/rpc/methods/orchestration/worker/start/launch/worker-start-validation.ts
+  s_0a18a2cf22c6b3::t_1c04f494927a90 20,89
+src/main/runtime/rpc/methods/orchestration/worker/start/local-worker-start-dispatch.ts
+  s_0a18a2cf22c6b3::t_2a5fb45bdfd38c 28,125,157
+src/main/runtime/rpc/methods/orchestration/worker/start/worker-model-option-seed.test.ts
+  s_0a18a2cf22c6b3::t_188050e2114e19 36,88-104,355
+src/shared/orchestration/orchestration-runtime-capabilities.ts
+  s_0a18a2cf22c6b3::t_9f623ce3fb30f2 13-14,109
+src/shared/orchestration/workers/tracing-worker.ts
+  s_1616acc807a00e::t_519d1e65abab45 1-16
+src/shared/rpc-contract/orchestration/orchestration-worker-start-params.ts
+  s_0a18a2cf22c6b3::t_fae4cf2c386c39 22,67-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5346d4126fec2c8aca426f9d81c5e4808457ba65",
+  "prompts": {},
+  "sessions": {
+    "s_0a18a2cf22c6b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4e-ba88-73b0-9321-5060c0109c73",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1616acc807a00e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4d-5b21-7790-8dc1-37624dd9aafd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_88a32524fd3a59": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4d-69e0-73d1-9340-e14635a213c2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

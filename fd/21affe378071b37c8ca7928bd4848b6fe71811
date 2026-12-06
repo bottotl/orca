@@ -1,0 +1,36 @@
+src/main/runtime/rpc/methods/skills/tool-center-official-git-install.ts
+  s_557b9672519791::t_e6c1078b23adcb 57-59,61-64,70,74
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_557b9672519791::t_b3e065ce0798b5 21
+src/main/runtime/rpc/methods/skills/tool-center-same-turn.integration.test.ts
+  s_557b9672519791::t_66fb2fecbff743 156-158,161-168,181,191-194,199,203-204,206,209-214,216-221
+  s_557b9672519791::t_10b67c92f66148 1-40,42-47,49-155,159-160,169-180,182-190,195-197,202,207-208,215,222-238,240-242,248-261
+  s_557b9672519791::t_5a914c7e71df10 41,48,198,200-201,205,243-247
+  s_557b9672519791::t_f207cc57e7b04f 239
+src/shared/rpc-contract/skills/tool-center-skill-operation.ts
+  s_557b9672519791::t_e6c1078b23adcb 185
+src/cli/skills-mcp-server.ts
+  s_557b9672519791::t_e6c1078b23adcb 24-32,35
+skills/find-skills/SKILL.md
+  s_557b9672519791::t_57d38655095f6b 13,20,39,50
+resources/skills/current-manifest.json
+  s_557b9672519791::t_bc7a46cf36725b 119,123,126-128
+resources/skills/released-digests.json
+  s_557b9672519791::t_f6c8483487a933 106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fd21affe378071b37c8ca7928bd4848b6fe71811",
+  "prompts": {},
+  "sessions": {
+    "s_557b9672519791": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24948-033c-7093-809c-677815d9b139",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

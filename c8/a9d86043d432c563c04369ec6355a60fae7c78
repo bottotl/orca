@@ -1,0 +1,54 @@
+src/main/bots/bot-cloud-container-rules.test.ts
+  h_851b282587dcc2 14-15
+src/renderer/src/components/dots/CloudDotsOverview.tsx
+  h_851b282587dcc2 111
+src/renderer/src/components/dots/DotsFirstConfiguration.tsx
+  h_851b282587dcc2 364
+src/renderer/src/components/dots/DotsFirstConfigurationGate.tsx
+  h_851b282587dcc2 29
+src/renderer/src/components/dots/computers/DotsSettingsLocalComputerSection.tsx
+  h_851b282587dcc2 30
+src/renderer/src/components/dots/console/DotsConsoleRecordActions.tsx
+  h_851b282587dcc2 36
+src/renderer/src/components/dots/container/DotsApplication.tsx
+  h_851b282587dcc2 52,58,62,64
+src/renderer/src/components/dots/container/DotsContainerStatus.tsx
+  h_851b282587dcc2 71-100
+src/renderer/src/components/dots/container/dots-container-slot.test.ts
+  h_851b282587dcc2 1,4,28-36,46-47,54-59,62-78,98-105
+src/renderer/src/components/dots/container/dots-container-slot.ts
+  h_851b282587dcc2 10-20,36-68,71-74,77-79,82-89
+src/renderer/src/components/dots/container/dots-phase1-acceptance.test.ts
+  h_851b282587dcc2 1-82
+src/renderer/src/components/dots/container/use-dots-container-host.ts
+  h_851b282587dcc2 14,31-34,43-48,50-52,54,97-102,110-111,122-123,142-143,161-162,171-172
+src/renderer/src/components/dots/dots-cloud-directory.ts
+  h_851b282587dcc2 1-26
+src/renderer/src/components/dots/settings/DotsSettingsComputersPane.tsx
+  h_851b282587dcc2 160,188,218,221,223,225-226
+src/renderer/src/components/dots/use-dots-bot-groups.tsx
+  h_851b282587dcc2 13-14
+src/renderer/src/components/dots/use-dots-bot-worklines.ts
+  h_851b282587dcc2 21-22
+src/renderer/src/dabai-dots.tsx
+  h_851b282587dcc2 19-22,83-91,245-253,256-262
+src/renderer/src/i18n/en-runtime-required.json
+  h_851b282587dcc2 6076,6096-6098,6130,6134,6136,6141,6143
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 39652,39654,39658-39660,39669,39712,39720,39731,39739,39835,39848,39852,39896,39949,40014,40083-40092,40094-40098
+src/renderer/src/i18n/locales/zh-Hant.json
+  h_851b282587dcc2 29048-29049,29112,29114,29118-29120,29124-29125,29219-29221,29257,29261,29297-29298,29324-29333,29335-29345
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 33367,33369,33373-33375,33383-33384,33445,33453,33457,33464,33560,33573,33577,33621,33664,33683-33692,33694-33701
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c8a9d86043d432c563c04369ec6355a60fae7c78",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

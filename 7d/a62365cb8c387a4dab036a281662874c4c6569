@@ -1,0 +1,65 @@
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  s_2a4c6c63513dad::t_9d49e73760cd07 23-24,29-30,118,155
+src/renderer/src/web/skill-workshop-spec.ts
+  s_2a4c6c63513dad::t_96bd9a492a6d75 27
+  s_2a4c6c63513dad::t_16b7dd05274557 3-7,21-26,28
+  s_2a4c6c63513dad::t_641f3117fd2108 29
+tests/web/skill-workshop.spec.ts
+  s_2a4c6c63513dad::t_987da71598c8b9 13-15,49-53,57
+  s_2a4c6c63513dad::t_268b8163819d11 1-12,16-42,58-116
+  s_2a4c6c63513dad::t_94f03a98a7efa9 43-48,54-56
+vite.web.config.mts
+  s_2a4c6c63513dad::t_16b7dd05274557 21,30-34,39-44
+  s_2a4c6c63513dad::t_23b6dab9921761 35-38
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_2a4c6c63513dad::t_9d49e73760cd07 30,84-85,90-97
+src/main/plugins/plugin-marketplace-installer.test.ts
+  s_2a4c6c63513dad::t_23b6dab9921761 151-153,156-157
+  s_2a4c6c63513dad::t_9cfe06c6773886 7,134,143-150,158-161,163-167,433,435-436,439,480-485,494,530,532-533
+  s_2a4c6c63513dad::t_96bd9a492a6d75 154-155
+  s_2a4c6c63513dad::t_1fa5fe417905f0 437,534-540
+src/renderer/src/web/WorkshopEvalSuite.tsx
+  s_2a4c6c63513dad::t_a9d4bffb6d3a37 13,15,22-23,28,30,32,116,137-146,186,188-191
+  s_2a4c6c63513dad::t_16b7dd05274557 104-105
+src/renderer/src/web/WorkshopShip.tsx
+  s_2a4c6c63513dad::t_23b6dab9921761 12-14,17-20,23-27
+  s_2a4c6c63513dad::t_96bd9a492a6d75 133-139
+  s_2a4c6c63513dad::t_16b7dd05274557 5,11,108
+  s_2a4c6c63513dad::t_92a37c3e7e6337 4,9,15-16,28,31-82,84-94,109-113,115,119-132,140-147
+  s_2a4c6c63513dad::t_0719b054b28d77 148
+src/renderer/src/i18n/locales/en.json
+  s_2a4c6c63513dad::t_268b8163819d11 40582,40722-40729,40741
+src/renderer/src/web/CloudSkillUsageDetail.tsx
+  s_2a4c6c63513dad::t_9d49e73760cd07 184-186
+src/renderer/src/web/CloudSkillWorkshopAuthoring.tsx
+  s_2a4c6c63513dad::t_9d49e73760cd07 11-12,15-16,25-29,40,61-63,115
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_2a4c6c63513dad::t_23b6dab9921761 64-68,113-115
+  s_2a4c6c63513dad::t_96bd9a492a6d75 72,110
+  s_2a4c6c63513dad::t_40ac9bc822ed54 8,22-25,49-63,69-71,73-109,111-112,116-118
+  s_2a4c6c63513dad::t_e48e1edf673b31 119
+src/renderer/src/web/WorkshopReview.tsx
+  s_2a4c6c63513dad::t_a9d4bffb6d3a37 2-3,7-15,17,19-26,75-77
+  s_2a4c6c63513dad::t_268b8163819d11 69
+  s_2a4c6c63513dad::t_16b7dd05274557 5
+src/renderer/src/i18n/locales/zh.json
+  s_2a4c6c63513dad::t_268b8163819d11 34043,34177-34184,34221
+tests/web/playwright.config.ts
+  s_2a4c6c63513dad::t_268b8163819d11 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7da62365cb8c387a4dab036a281662874c4c6569",
+  "prompts": {},
+  "sessions": {
+    "s_2a4c6c63513dad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24975-9903-7251-a734-860a180a9376",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

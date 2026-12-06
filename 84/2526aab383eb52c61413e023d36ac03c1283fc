@@ -1,0 +1,18 @@
+src/main/usage/skill-ops-replay.test.ts
+  h_851b282587dcc2 23
+src/renderer/src/components/skills/catalog/SkillReplayResults.tsx
+  h_851b282587dcc2 27,29
+src/shared/bots/bot-template-catalog/poteto.ts
+  h_851b282587dcc2 71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "842526aab383eb52c61413e023d36ac03c1283fc",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+docs/skill-workshop-evals.md
+  s_1616acc807a00e::t_c133a08dc7659b 5-10
+src/renderer/src/i18n/locales/en.json
+  s_1616acc807a00e::t_de54625e5023e1 40749-40756
+src/renderer/src/i18n/locales/zh.json
+  s_1616acc807a00e::t_297c53493163d5 34204-34211
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  s_1616acc807a00e::t_c08c696f8550c4 7,10,13,28,37,43-45,47,56,71-76,78,89-113,115,157-160,195-199,362
+src/renderer/src/web/CloudSkillPapercutTriage.tsx
+  s_1616acc807a00e::t_d4941b0bad896b 5-7,11,21-24,28-30,38,53,55,57-58,70,98-105,107,114,199-204
+src/renderer/src/web/CloudSkillUsageDetail.tsx
+  s_1616acc807a00e::t_e6fd26ca4d9869 11,20-21,27-28,83-86,200-206
+src/renderer/src/web/CloudSkillWorkshopAuthoring.tsx
+  s_1616acc807a00e::t_aacb27d8dd9cde 7,17,25,131
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_1616acc807a00e::t_8f6632579a4748 42-43,104-116,127-134,193-300
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_1616acc807a00e::t_0676d7fe144a65 6,38,43-45,128,140
+src/renderer/src/web/WorkshopEvalSettingsEcho.tsx
+  s_1616acc807a00e::t_3527350f5831be 7,127
+src/renderer/src/web/WorkshopHostedEvaluations.tsx
+  s_1616acc807a00e::t_a00a584213513b 1,12,17-25,52-55,75-77
+src/renderer/src/web/WorkshopOwnerFix.tsx
+  s_1616acc807a00e::t_3bb8db8954f22b 1-54
+src/renderer/src/web/WorkshopShip.tsx
+  s_1616acc807a00e::t_a9a2941ea03bda 5,17-18,94-95
+src/renderer/src/web/skill-workshop-usage.ts
+  s_1616acc807a00e::t_f97ba3eca6accc 6,41,70-71,75-86,118-119
+src/renderer/src/web/workshop-eval-reports.ts
+  s_1616acc807a00e::t_6c130082b84db3 1,8-21
+src/renderer/src/web/workshop-git-destinations.ts
+  s_1616acc807a00e::t_a3401e371e61e8 1-16
+src/renderer/src/web/workshop-owner-feedback.ts
+  s_1616acc807a00e::t_421661188e804e 1-75
+tests/web/skill-workshop.spec.ts
+  s_1616acc807a00e::t_2f8106230ec33e 66,146-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a457e796815e6d5dd3e42e60ecb33d3486afcf02",
+  "prompts": {},
+  "sessions": {
+    "s_1616acc807a00e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4d-5b21-7790-8dc1-37624dd9aafd",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

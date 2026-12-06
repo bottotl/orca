@@ -1,0 +1,19 @@
+pnpm-workspace.yaml
+  s_991f9aa86f352e::t_a43024535fd244 86-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "44029939ef13084fb87739e9e0e3dc8cc395eff7",
+  "prompts": {},
+  "sessions": {
+    "s_991f9aa86f352e": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "4d474085-f675-49c6-be22-bc226b40f82c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

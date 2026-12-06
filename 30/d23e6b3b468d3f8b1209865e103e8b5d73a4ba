@@ -1,0 +1,22 @@
+mobile/src/i18n/locales/en.json
+  h_851b282587dcc2 7073-7074,7076-7080
+src/main/bots/bot-template-poteto-files.test.ts
+  h_851b282587dcc2 16-18,20-22
+src/main/bots/sharing/bot-share-create.test.ts
+  h_851b282587dcc2 584-586
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 35428-35429,35431-35435
+src/shared/bots/bot-template-catalog/poteto.ts
+  h_851b282587dcc2 96,98-100,117,119,121,126-127,133,135-136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "30d23e6b3b468d3f8b1209865e103e8b5d73a4ba",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

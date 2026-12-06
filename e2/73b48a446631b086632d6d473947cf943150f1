@@ -1,0 +1,33 @@
+src/main/orcad/host-runtime/orcad-automation-wake-handoff.test.ts
+  s_3e186d98812748::t_3ac6750de367ce 1-148
+src/main/orcad/host-runtime/orcad-automation-wake-handoff.ts
+  s_ba05b02a91b283::t_386b20fec9ebde 19-20,53-54,70-74,82,90-92,95,98,107-114,119-126,150,152,160-163
+src/main/orcad/host-runtime/orcad-docker-automation-wake-control.test.ts
+  s_3e186d98812748::t_69c5052ace74c4 1-103
+src/main/orcad/host-runtime/orcad-docker-automation-wake-control.ts
+  s_3e186d98812748::t_61bb015134d11b 81-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e273b48a446631b086632d6d473947cf943150f1",
+  "prompts": {},
+  "sessions": {
+    "s_3e186d98812748": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4c-f857-7231-9d37-cc0a27f9a433",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_ba05b02a91b283": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4c-c734-7810-9751-d4038b11a762",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

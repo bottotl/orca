@@ -1,0 +1,64 @@
+src/main/pi/rpc/launch/rpc-launch-resolution.ts
+  s_ab262769ad8268::t_576d7572404377 214,257
+  s_ab262769ad8268::t_0db6df093a1c07 212-213
+src/renderer/src/components/skills/catalog/skills-page-view.ts
+  s_ab262769ad8268::t_3d58ccde1c1ce6 8
+src/renderer/src/components/skills/catalog/ToolCenterEntryPoints.test.tsx
+  s_ab262769ad8268::t_9bda12856bf3b2 11,69,86-101,103-107,113-129
+  s_ab262769ad8268::t_0127e7397ae3d6 108-112
+  s_ab262769ad8268::t_afdca3338179fe 102
+  s_ab262769ad8268::t_f81123cd49ef0d 130-131
+src/main/skills/session-config/baymax-workbench-skills.integration.test.ts
+  s_ab262769ad8268::t_b5461378c11ffd 191
+  s_ab262769ad8268::t_79d71b58171c76 1-12,14-80,91-98,100-123,125,135,141,148-150,155-156,171-190,192-219
+  s_ab262769ad8268::t_576d7572404377 13,99,126-134,142
+  s_ab262769ad8268::t_33cea8167f0240 81-90,124,136-140,143-147,151-154,157-170
+src/shared/rpc-contract/skills/baymax-session-skills.ts
+  s_ab262769ad8268::t_b251c67ab8c192 24-32
+src/main/pi/rpc/launch/rpc-launch.ts
+  s_ab262769ad8268::t_576d7572404377 35,197
+src/renderer/src/components/skills/catalog/ToolCenterSessionSkills.tsx
+  s_ab262769ad8268::t_c5af3fdce0c361 3,14,26,60-73
+  s_ab262769ad8268::t_576d7572404377 21-22
+  s_ab262769ad8268::t_3d58ccde1c1ce6 1-2,4,6-13,15-19,23-25,27-59,74-121
+  s_ab262769ad8268::t_9bda12856bf3b2 5,20
+src/renderer/src/components/skills/SkillsPage.tsx
+  s_ab262769ad8268::t_3d58ccde1c1ce6 58,353
+  s_ab262769ad8268::t_2af85a5cecb0de 61
+  s_ab262769ad8268::t_afdca3338179fe 298,354
+src/renderer/src/components/skills/catalog/ToolCenterViews.tsx
+  s_ab262769ad8268::t_3d58ccde1c1ce6 24
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_ab262769ad8268::t_b251c67ab8c192 1561
+src/main/runtime/agent-session/launch/compose-structured-agent-launch.ts
+  s_ab262769ad8268::t_0db6df093a1c07 129-132,181,209-220
+  s_ab262769ad8268::t_afdca3338179fe 17
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  s_ab262769ad8268::t_0db6df093a1c07 131
+src/main/runtime/rpc/methods/skills/workbench-skill-context.ts
+  s_ab262769ad8268::t_b251c67ab8c192 1-41
+src/main/runtime/rpc/methods/skills/skills.ts
+  s_ab262769ad8268::t_b251c67ab8c192 44,91
+src/renderer/src/i18n/locales/en.json
+  s_ab262769ad8268::t_78ae4f7e47271a 40490-40498
+src/renderer/src/i18n/locales/zh.json
+  s_ab262769ad8268::t_bf800da3975a6d 33951-33959
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_ab262769ad8268::t_1f56030e64391f 1195-1198,3020
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1b90eb858c3be7038a8d867c1660840bcb3d86a3",
+  "prompts": {},
+  "sessions": {
+    "s_ab262769ad8268": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24956-ad74-76b1-b859-f01e2b3ab420",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

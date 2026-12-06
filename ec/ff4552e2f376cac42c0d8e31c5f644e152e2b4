@@ -1,0 +1,19 @@
+src/main/skills/session-config/baymax-workbench-skills.integration.test.ts
+  s_dc80d26413a5be::t_8c3e2bae43c648 127,217,220-221,252,254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ecff4552e2f376cac42c0d8e31c5f644e152e2b4",
+  "prompts": {},
+  "sessions": {
+    "s_dc80d26413a5be": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a74-59dd-7531-9430-453a58d840bc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

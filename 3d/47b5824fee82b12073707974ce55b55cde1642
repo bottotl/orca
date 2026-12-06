@@ -1,0 +1,52 @@
+src/main/usage/official-skill-quality.test.ts
+  h_851b282587dcc2 195,210-233
+src/main/usage/official-skill-quality.ts
+  h_851b282587dcc2 23,128-130,238
+src/main/usage/tool-center-skill-discovery.test.ts
+  h_851b282587dcc2 4,297-316,328-380
+src/main/usage/tool-center-skill-discovery.ts
+  h_851b282587dcc2 27-28,42-44,68
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  h_851b282587dcc2 249
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 40761-40764,40815
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 34221-34224,34333
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  h_851b282587dcc2 23,112
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  h_851b282587dcc2 197,202,210,499-501,567
+src/renderer/src/web/SkillOpsOverview.tsx
+  h_851b282587dcc2 9,30
+src/renderer/src/web/WorkshopImprove.tsx
+  h_851b282587dcc2 13,25,46
+src/renderer/src/web/WorkshopSkillMeasures.tsx
+  h_851b282587dcc2 18,22,30,85-86
+src/renderer/src/web/WorkshopUsageLeaderboard.tsx
+  h_851b282587dcc2 30,35,60,62-66,69,74,126
+src/renderer/src/web/use-workshop-usage-metrics.ts
+  h_851b282587dcc2 55-73
+src/renderer/src/web/workshop-failure-evidence.test.ts
+  h_851b282587dcc2 1-18
+src/renderer/src/web/workshop-failure-evidence.ts
+  h_851b282587dcc2 1-32
+src/renderer/src/web/workshop-usage-window.test.ts
+  h_851b282587dcc2 4,8,44-45,52-61
+src/renderer/src/web/workshop-usage-window.ts
+  h_851b282587dcc2 85-108
+src/shared/session-usage/official-skill-quality.ts
+  h_851b282587dcc2 17
+tests/web/skill-workshop.spec.ts
+  h_851b282587dcc2 139,144,150-151,291-292
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3d47b5824fee82b12073707974ce55b55cde1642",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

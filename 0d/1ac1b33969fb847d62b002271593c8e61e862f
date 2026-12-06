@@ -1,0 +1,21 @@
+src/renderer/src/components/bots/BotGroupChat.test.tsx
+  s_0db9811feb8fd1::t_3828443d733ac8 70
+src/renderer/src/lib/syntax-highlighting/textmate-core.ts
+  s_0db9811feb8fd1::t_e5b0b0680b72c4 3,37-39,43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0d1ac1b33969fb847d62b002271593c8e61e862f",
+  "prompts": {},
+  "sessions": {
+    "s_0db9811feb8fd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24855-f7bc-7762-883b-f61450631a05",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+config/scripts/mobile-web-app-task-sources-render.test.mjs
+  s_5cb82965d3267a::t_027f292a812ddb 1,5,7-8,11-12,14,16-17,19-21,24-51,54-79
+mobile/src/tasks/MobileMulticaIssueStart.tsx
+  s_5cb82965d3267a::t_036e7d45d7b29e 20-26,28-30,32-51,53-54,58,75,90,121,123,144-147,159,187-193
+mobile/src/tasks/mobile-issue-owner-knowledge-binding.ts
+  s_5cb82965d3267a::t_155f4cdcd9fe13 6
+mobile/src/tasks/MobileIssueKnowledgeChoice.tsx
+  s_5cb82965d3267a::t_77d88c1a7801c6 58-60,62-70,147
+mobile/src/i18n/locales/en.json
+  s_5cb82965d3267a::t_30555775ce3390 10360,10376
+mobile/src/new-workspace/creation/runtime/use-new-workspace-repositories.ts
+  s_5cb82965d3267a::t_ca47ff8638253a 95-97,101
+mobile/scripts/mobile-issue-detail.test-fixture.ts
+  s_5cb82965d3267a::t_5b12ab47fb5adb 1-18,20-103,105-106,112-113,115,117-120
+mobile/scripts/node-profile-isolation.live.test.ts
+  s_5cb82965d3267a::t_38c4d08d2a0613 13
+mobile/src/tasks/MobileTasksScreen.tsx
+  s_5cb82965d3267a::t_5f5298bd2775e2 16,29,32,35-36,38-39,48-63,65,67-71
+mobile/src/tasks/MobileTasksScreen.bot-items.test.tsx
+  s_5cb82965d3267a::t_9c24530c1bd1d1 6-7,9,32,43,51-52,55,66,68-76,78-103
+mobile/src/tasks/use-mobile-multica-issues.ts
+  s_5cb82965d3267a::t_364d240bdb78eb 6,9,20,44,69,91,97,99-100,104
+src/main/runtime/multica/issue-knowledge-managed-ssh-acceptance.test.ts
+  s_5cb82965d3267a::t_17bf629a22abe7 124,207,286,403-421
+mobile/src/tasks/multica-issue-rpc-operations.ts
+  s_5cb82965d3267a::t_080c3c8e425348 1,10
+mobile/src/i18n/en-runtime-required.json
+  s_5cb82965d3267a::t_0afc6a14d1bdbd 129-130,819-822,888-893,1280,1685-1691
+mobile/src/new-workspace/creation/modal/NewWorktreeModal.tsx
+  s_5cb82965d3267a::t_f6e414b96f8b5a 67,108,111
+mobile/src/tasks/multica-issue-reply-schemas.ts
+  s_5cb82965d3267a::t_d527393cac0563 7,17
+config/scripts/build/mobile-web-app/mobile-web-page-routes.mjs
+  s_5cb82965d3267a::t_93bb8fd1e1d5b9 41-42
+config/scripts/mobile-web-app-assistant-roles-render.test.mjs
+  s_5cb82965d3267a::t_eb3eec1e04f87b 38
+config/scripts/build/mobile-web-app/verify-mobile-web-app-bundle.mjs
+  s_5cb82965d3267a::t_5f34fc0d7abb98 300-302
+mobile/src/tasks/mobile-issue-remote-knowledge-binding.ts
+  s_5cb82965d3267a::t_71f7ccd52d2b01 12
+mobile/scripts/issue-managed-run-navigation.live.test.ts
+  s_5cb82965d3267a::t_e9e220cf449390 17
+config/scripts/mobile-web-app-role-management-render.spec.mjs
+  s_5cb82965d3267a::t_f5a19bfcf69341 10,157
+mobile/src/tasks/mobile-issue-remote-operations.ts
+  s_5cb82965d3267a::t_714dea7e4cd7df 4,10-14
+mobile/app/h/[hostId]/tasks.tsx
+  s_5cb82965d3267a::t_a675065f209d12 52
+mobile/src/session/MobileSessionIssueSheet.tsx
+  s_5cb82965d3267a::t_ca70de0ccf013d 21,62,75,78-79,156,223,249,275
+config/scripts/build/mobile-web-app/build-mobile-web-app-bundle.mjs
+  s_1b7a6bfabe132f::t_22e59e6de6497d 44,526-528
+config/scripts/build/mobile-web-app/mobile-web-app-chunk-grouping.mjs
+  s_1b7a6bfabe132f::t_1c0d52a97d0b71 4,104-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "48954518eb22e2cf73113c33cee256699cf1b9ac",
+  "prompts": {},
+  "sessions": {
+    "s_1b7a6bfabe132f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2469a-0b48-7710-9fc8-dcb66fe276b5",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_5cb82965d3267a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253d5-bfe2-77f1-94c5-4d13396ad828",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

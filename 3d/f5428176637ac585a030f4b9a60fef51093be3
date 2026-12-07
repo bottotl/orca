@@ -1,0 +1,27 @@
+baymax-release/AGENTS.md
+  s_b77587c89833bc::t_b9e511503d57c1 88,94
+baymax-release/jenkins/release-mobile.py
+  s_b77587c89833bc::t_6de4b2c7ff83f3 1,14,26-27,42-43,54-55,62-64,73,77,98,100,139,167,185,197,205,213
+config/jenkins/baymax/Release.Jenkinsfile
+  s_b77587c89833bc::t_32530ccb0c5862 17
+config/jenkins/baymax/run_full_release.py
+  s_b77587c89833bc::t_87e1ad6d028f38 16,1310-1372,1393
+config/jenkins/baymax/test_mobile_release.py
+  s_b77587c89833bc::t_386d25d179ce65 15-20,61-67,70-73,75,77-78,81-94,96-99,101-102,104-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3df5428176637ac585a030f4b9a60fef51093be3",
+  "prompts": {},
+  "sessions": {
+    "s_b77587c89833bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25092-f10d-7bc1-8f1d-b02dc61260c1",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

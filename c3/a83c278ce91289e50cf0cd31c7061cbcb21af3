@@ -1,0 +1,29 @@
+config/build-plugins/multica-aliases.mjs
+  s_35b2f0e9f6f481::t_76ba30888dfbdc 249-250,252-253
+docs/readme/team-knowledge.md
+  s_35b2f0e9f6f481::t_1e2c3616638e76 95
+src/renderer/src/components/team-knowledge/multica-adapter/agents-directory.test.ts
+  s_35b2f0e9f6f481::t_c8b785227735ca 57-70
+src/renderer/src/components/team-knowledge/multica-adapter/agents-directory.ts
+  s_35b2f0e9f6f481::t_86cb0ffe92f51a 46-47
+src/renderer/src/components/team-knowledge/multica-adapter/api-transport-routes.ts
+  s_35b2f0e9f6f481::t_23a5b2a3e60a3f 72-75
+src/renderer/src/components/team-knowledge/multica-adapter/api-transport.test.ts
+  s_35b2f0e9f6f481::t_ad181166e2cf3b 10,20,70-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c3a83c278ce91289e50cf0cd31c7061cbcb21af3",
+  "prompts": {},
+  "sessions": {
+    "s_35b2f0e9f6f481": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25078-7efd-7f10-87b6-02a3652b4999",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

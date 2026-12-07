@@ -1,0 +1,69 @@
+mobile/src/components/markdown/MobileMarkdown.tsx
+  s_d189604012d5ea::t_64938717aeb470 150
+mobile/src/mobile-web-shell/page-storage/page-storage-keys.test.ts
+  s_d189604012d5ea::t_e5e383ad935b61 3-4,8,176-200
+mobile/src/mobile-web-shell/page-storage/page-storage-keys.ts
+  s_d189604012d5ea::t_7eef077bbbf794 19-20,81-82,87-89,91-92,117-118,148-155,160,165-166,179-183,188-192,197,206-208,212-216
+mobile/src/new-workspace/creation/worktree-create-retry.ts
+  s_d189604012d5ea::t_a842fb2f808b35 28-32,58-59,95,169-173,193-194,280,296-302
+src/cli/specs/orchestration-send-spec.ts
+  s_d189604012d5ea::t_00f2147d23cf15 10,29-30,34-35
+src/main/bots/bot-item-dispatch-link-refs.ts
+  s_d189604012d5ea::t_031ee5724ed47c 27
+src/main/bots/bot-item-write-revisions.ts
+  s_d189604012d5ea::t_7c44b7ec3967e4 31
+src/main/bots/bot-items-ops.ts
+  s_d189604012d5ea::t_a7cc1c05cac987 25
+src/main/mcp-servers/agent-files/mcp-http-bridge.ts
+  s_d189604012d5ea::t_b61d36783c50cc 6-7,56-58,140-141,143,149-154,301-306,310-311,313-325,327
+src/main/mcp-servers/mcp-server-connection.ts
+  s_d189604012d5ea::t_e1b3e6c5eaf247 13,15-16,47-49,58-59,72,89-94,129-130,136-140,154
+src/main/mcp-servers/session-mcp-launch.test.ts
+  s_d189604012d5ea::t_2297b253d03319 1,5-6,8-14,17,20-27,29,67,181,187-429,483-633
+src/main/plugins/catalog/plugin-marketplace-install-run.ts
+  s_d189604012d5ea::t_913e2ff16ef612 1-102
+src/main/plugins/catalog/plugin-marketplace-installer.ts
+  s_d189604012d5ea::t_1402712548447c 25-26,47,55-56,194,197-199,201-204
+src/main/plugins/workers/parent-process/plugin-host-process.ts
+  s_d189604012d5ea::t_aa8c9c51764050 34,91-101,104,162,208-214,281,284,290-293
+src/main/runtime/mobile-desktop-relay/mobile-desktop-relay-phone-forward.ts
+  s_d189604012d5ea::t_144e4da98cedca 63-64,76,89,96-98
+src/main/runtime/mobile-desktop-relay/mobile-desktop-relay.ts
+  s_d189604012d5ea::t_9c624b2dce2577 4,8,87,92,95-105,178-206,211
+src/main/runtime/mobile-desktop-relay/relayed-browser-tab-create.ts
+  s_d189604012d5ea::t_109379f4500250 83-85
+src/main/runtime/orca-runtime-bots.ts
+  s_d189604012d5ea::t_755bad57e8de8b 35-39,59,76-77,143,145,200,228-258
+src/main/runtime/orchestration/db/messages/message-orca-provenance.ts
+  s_d189604012d5ea::t_08e914239814db 4-6,16,19-20
+src/main/runtime/rpc/methods/orchestration/worker/start/windows-worker-brief-pointer-sandbox-hint.test.ts
+  s_d189604012d5ea::t_7f3dcc1c6ad535 4,9,22-58,62-63,65-69,71-75,78-96,98
+src/main/runtime/rpc/methods/orchestration/worker/worker-start-preparation.ts
+  s_d189604012d5ea::t_93000c1ba4ddcc 66-85,87
+src/main/runtime/rpc/mobile/mobile-socket-wiring-types.ts
+  s_d189604012d5ea::t_12de229b815ee5 61
+src/main/runtime/rpc/responses/rpc-response.ts
+  s_d189604012d5ea::t_715083ea7623e9 172-173
+src/main/runtime/rpc/server/runtime-rpc-mobile-socket-wiring-construct.ts
+  s_d189604012d5ea::t_3f35a1f58c3a71 24,29
+src/main/runtime/workspaces/creation/workspace-creation.ts
+  s_d189604012d5ea::t_19d4e5f12b2c35 114-115,119-122,126,162-163,185,217-219
+src/shared/agent-status/process/agent-command-line-entrypoint.ts
+  s_d189604012d5ea::t_9abf6bfcafcce6 2,66-97,99-135,137-174,178-183,185,189-190,193-198,200-202,204-212,215,218-223,225,230-238
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "32c866d0a202a9d1712591eecae16f74ac1b5fcf",
+  "prompts": {},
+  "sessions": {
+    "s_d189604012d5ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a251e2-4dc6-7572-999d-e5063842a119",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

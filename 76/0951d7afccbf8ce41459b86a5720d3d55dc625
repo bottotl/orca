@@ -1,0 +1,122 @@
+docs/readme/team-knowledge.md
+  h_851b282587dcc2 5-8,31,90
+src/main/bots/bot-cloud-container-rules.test.ts
+  h_851b282587dcc2 14-15
+src/renderer/src/components/app-rail/AppRail.tsx
+  h_851b282587dcc2 256-257
+src/renderer/src/components/app-rail/app-rail-destinations.ts
+  h_851b282587dcc2 8,75
+src/renderer/src/components/dots/CloudDotsOverview.tsx
+  h_851b282587dcc2 111
+src/renderer/src/components/dots/DotsFirstConfiguration.tsx
+  h_851b282587dcc2 364
+src/renderer/src/components/dots/DotsFirstConfigurationGate.tsx
+  h_851b282587dcc2 29
+src/renderer/src/components/dots/computers/DotsSettingsLocalComputerSection.tsx
+  h_851b282587dcc2 30
+src/renderer/src/components/dots/console/DotsConsoleRecordActions.tsx
+  h_851b282587dcc2 36
+src/renderer/src/components/dots/container/DotsApplication.tsx
+  h_851b282587dcc2 52,58,62,64
+src/renderer/src/components/dots/container/DotsContainerStatus.tsx
+  h_851b282587dcc2 71-100
+src/renderer/src/components/dots/container/dots-container-slot.test.ts
+  h_851b282587dcc2 1,4,28-36,46-47,54-59,62-78,98-105
+src/renderer/src/components/dots/container/dots-container-slot.ts
+  h_851b282587dcc2 10-20,36-68,71-74,77-79,82-89
+src/renderer/src/components/dots/container/dots-phase1-acceptance.test.ts
+  h_851b282587dcc2 1-82
+src/renderer/src/components/dots/container/use-dots-container-host.ts
+  h_851b282587dcc2 14,31-34,43-48,50-52,54,97-102,110-111,122-123,142-143,161-162,171-172
+src/renderer/src/components/dots/dots-cloud-directory.ts
+  h_851b282587dcc2 1-26
+src/renderer/src/components/dots/settings/DotsSettingsComputersPane.tsx
+  h_851b282587dcc2 160,188,218,221,223,225-226
+src/renderer/src/components/dots/use-dots-bot-groups.tsx
+  h_851b282587dcc2 13-14
+src/renderer/src/components/dots/use-dots-bot-worklines.ts
+  h_851b282587dcc2 21-22
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  h_851b282587dcc2 313,316
+src/renderer/src/components/multica/child-issue-create-defaults.ts
+  h_851b282587dcc2 1-14
+src/renderer/src/components/multica/create-issue-bot-field.tsx
+  h_851b282587dcc2 10,21-22,29-30,45-48,54-56,80-81
+src/renderer/src/components/multica/create-issue-dialog.test.tsx
+  h_851b282587dcc2 1-144
+src/renderer/src/components/multica/create-issue-dialog.tsx
+  h_851b282587dcc2 6,16,18,25-26,30,32,40,44,47-50,52,54-56,58,60-89,91-117
+src/renderer/src/components/multica/create-issue-followers.tsx
+  h_851b282587dcc2 13-14,20,23-26,32,35,61,75
+src/renderer/src/components/multica/create-issue-form.tsx
+  h_851b282587dcc2 3,5-7,19,34-37,39-40,46,61-64,69,72-73,93-94,101-112,126-127,129,170,172,184,187-192,195-196,202-208,214-265,267-297,299-322,325-328,330-339,341
+src/renderer/src/components/multica/create-issue-host-form-contract.ts
+  h_851b282587dcc2 10-20
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  h_851b282587dcc2 13,42-52,85,119,129-137,143,151-152,190-196,198-207,209-255,257-262,292,296-301,306,318-319,334
+src/renderer/src/components/multica/create-issue-more-fields.tsx
+  h_851b282587dcc2 1-283
+src/renderer/src/components/multica/create-issue-property-toolbar.tsx
+  h_851b282587dcc2 9,15,23-30,38-45,47-49,51-152
+src/renderer/src/components/multica/create-issue-stage-field.tsx
+  h_851b282587dcc2 8-12,16-19,26-33,35
+src/renderer/src/components/multica/create-issue-team-space-field.tsx
+  h_851b282587dcc2 12-13,19,27
+src/renderer/src/components/multica/created-issue-execution.tsx
+  h_851b282587dcc2 18,25,116
+src/renderer/src/components/multica/issue-create-heading.tsx
+  h_851b282587dcc2 1-2,5-15,17-21,23-36
+src/renderer/src/components/multica/issue-project-picker.tsx
+  h_851b282587dcc2 4,60,67,73-90
+src/renderer/src/components/multica/property-picker.tsx
+  h_851b282587dcc2 30-33,49-52,169-177
+src/renderer/src/components/multica/stage-picker.tsx
+  h_851b282587dcc2 34-38,51-55,77-81
+src/renderer/src/components/multica/subtask-creation-dialog.tsx
+  h_851b282587dcc2 72
+src/renderer/src/components/multica/use-create-issue-attachments.tsx
+  h_851b282587dcc2 5,23,52-64,70-71,73,83-92
+src/renderer/src/components/multica/use-created-issue-jme-group.tsx
+  h_851b282587dcc2 14-15,21-24,89,93-101
+src/renderer/src/components/multica/use-issue-detail-menu.tsx
+  h_851b282587dcc2 40,316-319,323
+src/renderer/src/components/settings/appearance/appearance-sidebar-search.ts
+  h_851b282587dcc2 131
+src/renderer/src/components/team-knowledge/TeamKnowledgePage.tsx
+  h_851b282587dcc2 1-2,11,34-35,37-53,55-57,59,61-67,70-72,74
+src/renderer/src/components/team/TeamPage.tsx
+  h_851b282587dcc2 26,28-32,52-55,87-88,109-114,341,343,350-355,357,363-383,389,409-410
+src/renderer/src/components/team/TeamSessionsColumn.tsx
+  h_851b282587dcc2 1-89
+src/renderer/src/components/team/TeamViewNavigation.tsx
+  h_851b282587dcc2 1,13,18,48-55
+src/renderer/src/components/team/team-navigation-store.ts
+  h_851b282587dcc2 19-27,29,43,187-195
+src/renderer/src/components/ui/input.tsx
+  h_851b282587dcc2 12,14
+src/renderer/src/components/xteam/XTeamSpacePicker.tsx
+  h_851b282587dcc2 22,30,103-109
+src/renderer/src/dabai-dots.tsx
+  h_851b282587dcc2 19-22,83-91,245-253,256-262
+src/renderer/src/i18n/en-runtime-required.json
+  h_851b282587dcc2 6084,6104-6106,6138,6142,6144,6149,6151
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 39652,39654,39658-39660,39669,39712,39720,39731,39739,39835,39848,39852,39896,39949,40014,40083-40092,40094-40098,40436-40449,40465-40472
+src/renderer/src/i18n/locales/zh-Hant.json
+  h_851b282587dcc2 29048-29049,29112,29114,29118-29120,29124-29125,29219-29221,29257,29261,29297-29298,29324-29333,29335-29345
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 33367,33369,33373-33375,33383-33384,33445,33453,33457,33464,33560,33573,33577,33621,33664,33683-33692,33694-33701,34724-34748
+src/shared/settings/default-sidebar-entry-settings.ts
+  h_851b282587dcc2 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "760951d7afccbf8ce41459b86a5720d3d55dc625",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

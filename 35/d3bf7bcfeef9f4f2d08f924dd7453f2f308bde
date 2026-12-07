@@ -1,0 +1,24 @@
+src/main/jdme-sandbox-slots/jdme-sandbox-enter-heal.test.ts
+  h_851b282587dcc2 9,32-37
+src/main/jdme-sandbox-slots/jdme-sandbox-enter-heal.ts
+  h_851b282587dcc2 4-8
+src/main/usage/official-skill-quality.test.ts
+  h_851b282587dcc2 323
+src/renderer/src/components/dots/home/dots-home-data-plane.test.ts
+  h_851b282587dcc2 20,22-23,30-38
+src/renderer/src/components/dots/home/dots-home-worklines.ts
+  h_851b282587dcc2 62-66,71-75
+src/renderer/src/components/dots/use-dots-bot-worklines.ts
+  h_851b282587dcc2 121-127,131-133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "35d3bf7bcfeef9f4f2d08f924dd7453f2f308bde",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

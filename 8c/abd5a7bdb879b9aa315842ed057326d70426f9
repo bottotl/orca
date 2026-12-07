@@ -1,0 +1,34 @@
+src/renderer/src/components/skills/catalog/SkillCatalogDetail.tsx
+  h_851b282587dcc2 33,66-68,161-164
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  h_851b282587dcc2 25,231-240,278-290
+src/renderer/src/components/skills/catalog/ToolCenterCatalogAdvanced.tsx
+  h_851b282587dcc2 1-150
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  h_851b282587dcc2 162,236-241,251,303-390
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  h_851b282587dcc2 23,105,133-134,140,208-215,253,257,260,262-264,266-267,269-271,273,341,369
+src/renderer/src/components/skills/catalog/ToolCenterOfficialGitInstall.tsx
+  h_851b282587dcc2 16,87-91,96,116-137,149
+src/renderer/src/components/skills/catalog/ToolCenterRankedCatalogRows.tsx
+  h_851b282587dcc2 1,8,10-12,64-67
+src/renderer/src/components/skills/catalog/tool-center-skill-title.test.ts
+  h_851b282587dcc2 1-15
+src/renderer/src/components/skills/catalog/tool-center-skill-title.ts
+  h_851b282587dcc2 1-21
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 41031-41034,41049,41110-41120
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 34575-34579,34630-34633,34656
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8cabd5a7bdb879b9aa315842ed057326d70426f9",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

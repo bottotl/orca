@@ -1,0 +1,24 @@
+config/main-blocking-helper-baseline.txt
+  h_851b282587dcc2 1045,1476
+src/main/runtime/multica/issue-cloud-multica-product-api.test.ts
+  h_851b282587dcc2 1-80
+src/main/runtime/multica/issue-cloud-multica-product-api.ts
+  h_851b282587dcc2 1-65
+src/main/runtime/multica/issue-cloud-request.test.ts
+  h_851b282587dcc2 33-48
+src/main/runtime/multica/issue-cloud-request.ts
+  h_851b282587dcc2 176-184
+src/main/runtime/rpc/methods/issue-multica-product-apis.ts
+  h_851b282587dcc2 5-7,24-28,31-32,34-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "18df6a62b1f368bc7bd32ef3df6273744ecb5eea",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

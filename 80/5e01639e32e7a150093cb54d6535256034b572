@@ -1,0 +1,23 @@
+src/renderer/src/components/team-knowledge/multica-adapter/bot-mention-avatar.fixture.tsx
+  s_dcff65246c78c5::t_10171388e25b19 4,8-9
+src/renderer/src/web/WorkshopDiscover.tsx
+  s_dcff65246c78c5::t_b98dca274f90c1 27
+src/renderer/src/web/workshop-source-caption.ts
+  s_dcff65246c78c5::t_e1d7f46f0fcd6d 22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "805e01639e32e7a150093cb54d6535256034b572",
+  "prompts": {},
+  "sessions": {
+    "s_dcff65246c78c5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "b3c862c4-5b98-4fff-9762-168e24b388d6",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

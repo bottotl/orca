@@ -1,0 +1,54 @@
+src/cli/specs/skills.ts
+  s_e4c28482b15b4a::t_d896dae8e57e21 17-26
+  s_e4c28482b15b4a::t_c4d4b45217b777 16
+src/cli/skills/skill-publication-review.ts
+  s_e4c28482b15b4a::t_d896dae8e57e21 1-81
+  s_e4c28482b15b4a::t_049ec55c9c2969 82-84
+  s_e4c28482b15b4a::t_88819dff595749 85
+src/cli/dispatch/handler-group-manifest.ts
+  s_e4c28482b15b4a::t_ea259165a18b28 269-274
+docs/skill-workshop-evals.md
+  s_9e07d04cca8158::t_0a62effe70487c 125-151
+src/main/usage/official-skill-quality.test.ts
+  s_9e07d04cca8158::t_dfb39a4f9e18f0 198
+src/main/usage/official-skill-quality.ts
+  s_9e07d04cca8158::t_e15cdaa09ac2c3 237
+src/renderer/src/i18n/locales/en.json
+  s_9e07d04cca8158::t_bf529e97849008 40924,40927,40929
+src/renderer/src/i18n/locales/zh.json
+  s_9e07d04cca8158::t_e005bfae9e20ac 34363,34366,34368
+src/renderer/src/web/WorkshopShip.tsx
+  s_9e07d04cca8158::t_b9ffd3d128162d 50,66,79-85
+src/renderer/src/web/WorkshopSkillMeasures.tsx
+  s_9e07d04cca8158::t_ad905ab5db9f08 22
+src/renderer/src/web/use-workshop-usage-metrics.ts
+  s_9e07d04cca8158::t_79e6269e0bab1b 45
+src/renderer/src/web/workshop-owner-feedback.ts
+  s_9e07d04cca8158::t_ee26a3ff7d62ec 72
+src/shared/session-usage/official-skill-quality.ts
+  s_9e07d04cca8158::t_5e79cb4d0da13f 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d8be98e93bf9ed833e062b86ce911dd3b19c471a",
+  "prompts": {},
+  "sessions": {
+    "s_9e07d04cca8158": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f3f-8394-7c31-be17-de0b8c126948",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e4c28482b15b4a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f3b-7650-7a12-ba96-8ddf505167dd",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

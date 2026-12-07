@@ -1,0 +1,50 @@
+src/main/bmkb-bridge/bmkb-bridge-failure.ts
+  h_584706edc6ca75 28-33
+src/main/bmkb-bridge/bmkb-bridge-first-start.ts
+  h_584706edc6ca75 3,23-30,107-108,111,113,135-138,154-163,166-170,198-203,266-267
+src/main/bmkb-bridge/bmkb-bridge-library.test.ts
+  h_584706edc6ca75 1-171
+src/main/bmkb-bridge/bmkb-bridge-library.ts
+  h_584706edc6ca75 1-2,4-6,19-35,88-92,96-100,105-109,124-125,144-150,156-160,165-169
+src/main/bmkb-bridge/bmkb-bridge-routing-snapshot.ts
+  h_584706edc6ca75 1-159
+src/main/bmkb-bridge/bmkb-bridge-status.ts
+  h_584706edc6ca75 35-36,72-78,85
+src/main/bmkb-bridge/bmkb-bridge-summary-map.test.ts
+  h_584706edc6ca75 91-147,305
+src/main/bmkb-bridge/bmkb-bridge-summary-map.ts
+  h_584706edc6ca75 1,10-44,60-74,84,92-98,102,128-134,138-144,147-160,163-169,174-180,186,191,205-211
+src/main/bmkb-bridge/bmkb-bridge-sync-reading.ts
+  h_584706edc6ca75 1-110
+src/renderer/src/components/bmkb-bridge/bmkb-bridge-diagnostic.test.ts
+  h_584706edc6ca75 1-58
+src/renderer/src/components/bmkb-bridge/bmkb-bridge-diagnostic.ts
+  h_584706edc6ca75 1-32
+src/renderer/src/components/bmkb-bridge/bmkb-bridge-prompt.test.ts
+  h_584706edc6ca75 39-53
+src/renderer/src/components/bmkb-bridge/bmkb-bridge-prompt.ts
+  h_584706edc6ca75 9-10
+src/renderer/src/components/settings/BmkbSettingsCard.test.tsx
+  h_584706edc6ca75 189-204
+src/renderer/src/components/settings/BmkbSettingsCard.tsx
+  h_584706edc6ca75 20-25,41,44,49,63-68,145,201
+src/renderer/src/components/settings/KnowledgeBridgeBanner.tsx
+  h_584706edc6ca75 2,5-8,13,52-86,103-123,163-168,238-249,258-262,271-287
+src/renderer/src/components/settings/bmkb-sync-detail.test.tsx
+  h_584706edc6ca75 1-100
+src/shared/bmkb-bridge-summary.test.ts
+  h_584706edc6ca75 61-102
+src/shared/bmkb-bridge-summary.ts
+  h_584706edc6ca75 29-39,66-77,94-98,101-114,138-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b28d8180a131ed8901c01d29baa2ff5c976a68f3",
+  "prompts": {},
+  "humans": {
+    "h_584706edc6ca75": {
+      "author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

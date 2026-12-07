@@ -1,0 +1,43 @@
+src/main/node-runtime/bmkb-provider-install.install.test.ts
+  s_fee25e72980296::t_6d0db4418cdbf9 2-151,153-162,164-172
+  s_fee25e72980296::t_65d72bd7a859a7 1
+  s_fee25e72980296::t_f2487e24ba5fba 163
+  s_fee25e72980296::t_613e303f6b33da 152
+src/shared/jd-npm-packages.test.ts
+  s_fee25e72980296::t_c663de4f707155 12,15-16
+src/main/node-runtime/managed-tool-install.ts
+  s_fee25e72980296::t_74f412468c3ccc 27
+  s_fee25e72980296::t_50091cf9f96a4d 28-29
+  s_fee25e72980296::t_996dc129e9f6cf 116-120
+  s_fee25e72980296::t_be9c9a14db88ce 279-282
+  s_fee25e72980296::t_be4656566b936c 112
+  s_fee25e72980296::t_da941f2e4f6bcd 113-115
+src/main/node-runtime/managed-node-tool-install.ts
+  s_fee25e72980296::t_84ea7b3dec0f8d 1-69
+src/main/node-runtime/bmkb-package-install.ts
+  s_fee25e72980296::t_fdc9ce4d1d9c9b 1-33
+src/main/node-runtime/bmkb-provider-install.ts
+  s_fee25e72980296::t_c51a7a955560b4 4
+  s_fee25e72980296::t_985e50434d838f 1-3,5-90
+src/main/node-runtime/bmkb-provider-install.test.ts
+  s_fee25e72980296::t_bd2b1ed2c98487 1-72
+src/shared/jd-npm-packages.ts
+  s_fee25e72980296::t_0020cb08894d9d 39-51,54-59,63-68
+  s_fee25e72980296::t_d0d5ee4d518f40 101-103,106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6b609f403b694448c78fc42b06ec9eaf11b7f9df",
+  "prompts": {},
+  "sessions": {
+    "s_fee25e72980296": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "44dfdf00-6a24-4f43-ab51-cf31506ed901",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

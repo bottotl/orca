@@ -1,0 +1,635 @@
+config/scripts/native-build/macos/build-menu-bar-macos.mjs
+  s_c1bea628dd87a8::t_c0e46ef324c798 63-64
+mobile/plugins/android-retired-app-name.js
+  s_c1bea628dd87a8::t_c58dd334543891 6
+mobile/src/automations/automation-error.ts
+  s_c1bea628dd87a8::t_267c54b0d9e61c 64
+mobile/src/bots/bot-link-copy.ts
+  s_c1bea628dd87a8::t_3b286e1d8f3b39 40,72
+mobile/src/bots/bot-link-notice.ts
+  s_c1bea628dd87a8::t_7b85945aee3916 66
+mobile/src/bots/connectors/MobileSlackPostAsPage.tsx
+  s_c1bea628dd87a8::t_c90a1bb269c065 34,153,161
+mobile/src/bots/connectors/mobile-connector-account-copy.ts
+  s_c1bea628dd87a8::t_7d05999802e009 44
+mobile/src/components/host-connection/desktop-link-pairing-copy.ts
+  s_c1bea628dd87a8::t_32897e2367eceb 10
+mobile/src/diagnostics/troubleshoot-common-issues.tsx
+  s_c1bea628dd87a8::t_76de65f6a12402 83,163
+mobile/src/files/attachments/mobile-chat-attachment-read.ts
+  s_c1bea628dd87a8::t_c0cb6d05b32c94 31
+mobile/src/files/media/MobileDocumentPreview.tsx
+  s_c1bea628dd87a8::t_229af642b11955 36,44
+mobile/src/home/MobileHomeScreen.tsx
+  s_c1bea628dd87a8::t_7f170194b81a7c 340
+mobile/src/home/tabs/MobileHomeUsageTab.tsx
+  s_c1bea628dd87a8::t_eec832d723f8f3 225
+mobile/src/host-credentials/mobile-device-label.ts
+  s_c1bea628dd87a8::t_59c80338eef00b 3,24
+mobile/src/host-screen/identity/updates/HostOrcaUpdateSheet.tsx
+  s_c1bea628dd87a8::t_75df1092202e95 89,96,111,148,234
+mobile/src/host-screen/identity/updates/HostServerUpdateRows.tsx
+  s_c1bea628dd87a8::t_c6c0ebc6295127 279,283
+mobile/src/host-screen/identity/updates/HostUpdatesSection.tsx
+  s_c1bea628dd87a8::t_4730be512edbab 241,252,302
+mobile/src/host-screen/tool-center/HostToolCenterSheet.tsx
+  s_c1bea628dd87a8::t_e647a30b0325cd 244
+mobile/src/host-screen/workspace-actions/server-own-pairing.ts
+  s_c1bea628dd87a8::t_e1666529af545a 47
+mobile/src/mcp-servers/MobileMcpServerList.tsx
+  s_c1bea628dd87a8::t_611fd45edd402a 229,238
+mobile/src/mcp-servers/use-mcp-server-actions.ts
+  s_c1bea628dd87a8::t_28e218c1410039 154,159,276
+mobile/src/mobile-web-shell/bridge/page-lifecycle/page-ios-too-old.ts
+  s_c1bea628dd87a8::t_9646c8bfad2312 37,42,56
+mobile/src/mobile-web-shell/presentation/PageRouteUnavailableScreen.tsx
+  s_c1bea628dd87a8::t_556080eb6ebb35 68,73,78
+mobile/src/mobile-web-shell/presentation/ShellStateScreen.tsx
+  s_c1bea628dd87a8::t_6486e70c079ffc 62
+mobile/src/platform/document-viewing/document-opener-contract.ts
+  s_c1bea628dd87a8::t_8bff9a1dc8d797 24
+mobile/src/platform/document-viewing/document-opener.web.ts
+  s_c1bea628dd87a8::t_6b84c0c0d40f3b 79
+mobile/src/platform/file-sharing/file-sharer.web.ts
+  s_c1bea628dd87a8::t_757b6277d83a63 41
+mobile/src/session/mobile-terminal-chat-continuation.ts
+  s_c1bea628dd87a8::t_6153d4a5123e03 273,278,298
+mobile/src/session/native-chat/agent-session/use-mobile-structured-agent-mutation.ts
+  s_c1bea628dd87a8::t_35b7b911bd0b1f 133
+mobile/src/session/native-chat/history/mobile-native-chat-rewind-copy.ts
+  s_c1bea628dd87a8::t_ff0ac663007b37 81
+mobile/src/session/native-chat/mcp/mobile-native-chat-mcp-server-copy.ts
+  s_c1bea628dd87a8::t_e2556c4a84534d 15
+mobile/src/tasks/project-board/mobile-tasks-github-project-pickers.tsx
+  s_c1bea628dd87a8::t_42dead6a2fe5d1 332
+mobile/src/tasks/providers/jira/MobileTasksJiraConnectDrawer.tsx
+  s_c1bea628dd87a8::t_371da04fac298b 120
+native/computer-use-macos/Sources/OrcaComputerUseMacOSCore/PermissionWindowCopy.swift
+  s_c1bea628dd87a8::t_62995a66574e7f 36,39,41-42,50-52,57,60,62-63,71-73
+native/computer-use-macos/Sources/OrcaComputerUseMacOSCore/SessionLockProbe.swift
+  s_c1bea628dd87a8::t_acbc768ec31ca6 8
+native/windows-agent-hook/build.rs
+  s_c1bea628dd87a8::t_edb6f7faed3fe5 23-24
+src/main/acp/process/acp-kept-session.ts
+  s_c1bea628dd87a8::t_a3db4c27a3515c 249
+src/main/acp/session/acp-tool-free-run.ts
+  s_c1bea628dd87a8::t_52a1febddf874a 103
+src/main/acp/text-task/acp-text-task-launch.ts
+  s_c1bea628dd87a8::t_d95bda68e0ca51 127
+src/main/agent-cli-update/agent-cli-update-run.test.ts
+  s_c1bea628dd87a8::t_10889434bf8440 117
+src/main/agent-cli-update/agent-cli-update-service.ts
+  s_c1bea628dd87a8::t_4dec5e987b0f5d 307,314,320
+src/main/agent-launch/agent-launch-mode-wording.ts
+  s_c1bea628dd87a8::t_b685d7f4638cdf 59
+src/main/agent-launch/agent-launch-wsl-host-recovery.ts
+  s_c1bea628dd87a8::t_e3405443c8e8c1 54
+src/main/antigravity/antigravity-session-tool-env.ts
+  s_c1bea628dd87a8::t_b663a9ce8d6a1f 67
+src/main/antigravity/native-macos-credentials.ts
+  s_c1bea628dd87a8::t_e3c3595c49d15d 86
+src/main/automations/bot-automation-place-refs.test.ts
+  s_c1bea628dd87a8::t_164f254530314b 40
+src/main/automations/bot-automation-place-refs.ts
+  s_c1bea628dd87a8::t_fadca62e55d1eb 148
+src/main/automations/bot-trigger-people.ts
+  s_c1bea628dd87a8::t_47f1d6c0bf50c5 75,78,84
+src/main/automations/launch/automation-launch-gate.ts
+  s_c1bea628dd87a8::t_af465c28dbc368 6
+src/main/automations/observation/automation-chat-run-observation.ts
+  s_c1bea628dd87a8::t_e6574dab2ebbaa 221
+src/main/backend-desktop/backend-document-port-broker.ts
+  s_c1bea628dd87a8::t_8ff0fde842e75d 120,139
+src/main/bots/bot-items-mail-text.ts
+  s_c1bea628dd87a8::t_894206cdfb8703 74
+src/main/bots/bot-memory-ops.ts
+  s_c1bea628dd87a8::t_ec9e1946a2b076 174,248
+src/main/bots/bot-request-pending-view.ts
+  s_c1bea628dd87a8::t_a49b5f331f43f0 7,12,38
+src/main/bots/bot-request-sent-next.test.ts
+  s_c1bea628dd87a8::t_2d9a516cd27f6e 70,82
+src/main/bots/bot-request-settlement.test.ts
+  s_c1bea628dd87a8::t_d57caeaef7e888 393
+src/main/bots/bot-run-message-body.ts
+  s_c1bea628dd87a8::t_1c27fcd4255045 27
+src/main/bots/bot-run-turn-watch.ts
+  s_c1bea628dd87a8::t_e21dc609b20d3c 147
+src/main/bots/tool-oauth/bot-tool-lost-login.ts
+  s_c1bea628dd87a8::t_c66e23f285861e 25
+src/main/bots/tool-relay/bot-tool-relay-sign-in-answer.ts
+  s_c1bea628dd87a8::t_ba57a0279c5bd4 66
+src/main/browser/cdp/input/guest-file-chooser.ts
+  s_c1bea628dd87a8::t_052131ee352ab0 90
+src/main/browser/extensions/installation/browser-extension-install-store.ts
+  s_c1bea628dd87a8::t_63b90599139410 14
+src/main/browser/extensions/installation/browser-extension-worker-shim-injection.ts
+  s_c1bea628dd87a8::t_f8043dc2ed08da 83
+src/main/browser/extensions/tabs-and-windows/browser-extension-tab-open.ts
+  s_c1bea628dd87a8::t_44080eedc812a5 90
+src/main/browser/network/tunnels/remote-browser-socks-client-owner.ts
+  s_c1bea628dd87a8::t_7c27287483b4c9 170
+src/main/claude/relay/claude-kept-agent-connection.ts
+  s_c1bea628dd87a8::t_61ea6f58f6fe8d 67
+src/main/cline/cline-acp-launch-spec.ts
+  s_c1bea628dd87a8::t_3ca55fb450fd36 41
+src/main/codex/app-server/shared-servers/codex-shared-server.ts
+  s_c1bea628dd87a8::t_682a362274f974 337
+src/main/codex/structured/threads/codex-kept-snapshot.ts
+  s_c1bea628dd87a8::t_85a45842789eaa 43
+src/main/connector-cloud/connector-transport.ts
+  s_c1bea628dd87a8::t_c8288f84cf272c 69
+src/main/daemon/tool-relay-front/daemon-tool-relay-front.ts
+  s_c1bea628dd87a8::t_0d23dd4ef83314 27
+src/main/devin/devin-acp-launch-spec.ts
+  s_c1bea628dd87a8::t_680b7d861962ad 49
+src/main/hermes/hermes-session-tool-env.ts
+  s_c1bea628dd87a8::t_83789d8d03250a 33,54,96
+src/main/hermes/hook-service.ts
+  s_c1bea628dd87a8::t_5179572dd3a17e 131
+src/main/ipc/runtime-environments/connectivity/remote-server-updater-policy-gate.ts
+  s_c1bea628dd87a8::t_db9e289c95ebbb 138
+src/main/ipc/runtime-environments/connectivity/runtime-environment-remove-handler.ts
+  s_c1bea628dd87a8::t_615bebda10a979 47
+src/main/ipc/runtime-environments/relayed-wsl/relayed-wsl-host-calls.ts
+  s_c1bea628dd87a8::t_b14f30e04a6946 51,85
+src/main/ipc/runtime-environments/teammate-view/teammate-view-browser-host.ts
+  s_c1bea628dd87a8::t_add05ec36ee53a 134
+src/main/ipc/wsl/wsl-host-forget.ts
+  s_c1bea628dd87a8::t_882bc1f705af68 24
+src/main/ipc/wsl/wsl-host-handlers.ts
+  s_c1bea628dd87a8::t_5719c9d61b18fe 255
+src/main/kimi/hook-service.ts
+  s_c1bea628dd87a8::t_b33626097a8065 57,83
+src/main/managed-server/activation/orcad-stopped-incumbent-plan.ts
+  s_c1bea628dd87a8::t_c6ebbae8821932 24
+src/main/managed-server/activation/orcad-transaction-incumbent.ts
+  s_c1bea628dd87a8::t_3db7b924621941 44
+src/main/managed-server/activation/orcad-update-plan.ts
+  s_c1bea628dd87a8::t_680f58fd3ee859 46
+src/main/managed-server/install/orcad-install-artifacts.ts
+  s_c1bea628dd87a8::t_8cab7c2e0d9639 55,118
+src/main/managed-server/install/orcad-local-install.ts
+  s_c1bea628dd87a8::t_1fd96457565834 93
+src/main/managed-server/install/orcad-remote-node-runtime-commands.ts
+  s_c1bea628dd87a8::t_877d3183bca1e1 44
+src/main/managed-server/install/remote-install-local-gate.ts
+  s_c1bea628dd87a8::t_82131eb88ad0ff 110,128
+src/main/managed-server/lifecycle/orcad-managed-runtime-context.ts
+  s_c1bea628dd87a8::t_dd0dcd4a987c15 58
+src/main/managed-server/lifecycle/orcad-managed-tunnel-identity.ts
+  s_c1bea628dd87a8::t_11b7bd7b55eff7 116
+src/main/managed-server/lifecycle/orcad-rollback-admission.ts
+  s_c1bea628dd87a8::t_41534902bc3efd 29
+src/main/managed-server/lifecycle/orcad-runtime-decommission.ts
+  s_c1bea628dd87a8::t_340bd0f5444da7 58,119
+src/main/mcp-servers/agent-configs/agent-config-file-write.ts
+  s_c1bea628dd87a8::t_0ecb5c0a2175ea 93,134
+src/main/mcp-servers/agent-configs/agent-mcp-import.ts
+  s_c1bea628dd87a8::t_3ff060a82cd097 57
+src/main/mcp-servers/agent-files/mcp-http-bridge.ts
+  s_c1bea628dd87a8::t_1691025e579e43 306
+src/main/mcp-servers/mcp-host-list-sign-in.ts
+  s_c1bea628dd87a8::t_9053c12fd30d17 16
+src/main/mcp-servers/mcp-host-list.ts
+  s_c1bea628dd87a8::t_7c39c87d63a2f6 334
+src/main/mcp-servers/mcp-server-connection.ts
+  s_c1bea628dd87a8::t_6f8c2318d576be 67
+src/main/mcp-servers/session-host-mcp-delivery.ts
+  s_c1bea628dd87a8::t_bc23d080a40aa8 69,142
+src/main/mcp-servers/shared-process/shared-mcp-peer.ts
+  s_c1bea628dd87a8::t_c5f8f7567f50d6 49
+src/main/mcp-servers/terminal/terminal-mcp-adapters.ts
+  s_c1bea628dd87a8::t_c16dd628243c9f 49,91,140,164
+src/main/mcp-servers/terminal/terminal-mcp-launch.ts
+  s_c1bea628dd87a8::t_5fef52211d047d 235,278
+src/main/mcp-servers/terminal/terminal-mcp-pi-adapter.ts
+  s_c1bea628dd87a8::t_1626b9cca2a3ca 78
+src/main/native-chat/agent-session-journal/item-lifecycle/journal-payload-bounds.ts
+  s_c1bea628dd87a8::t_33776b81b2461b 34
+src/main/native-chat/agent-session-wire/publication/subscribers/agent-session-delta-prefix.test.ts
+  s_c1bea628dd87a8::t_acd56938e1871c 9,11-12
+src/main/native-chat/agent-session-wire/publication/subscribers/agent-session-delta-prefix.ts
+  s_c1bea628dd87a8::t_faf7d5d4ad38ca 3
+src/main/native-chat/agent-session-wire/structured-agent-session-replacement-catch-up.test.ts
+  s_c1bea628dd87a8::t_bd3701737c40c7 318
+src/main/native-chat/agent-session-wire/structured-agent-session-replacement-catch-up.ts
+  s_c1bea628dd87a8::t_7e310587866340 68
+src/main/node-runtime/managed-runtime-auto-update-space.test.ts
+  s_c1bea628dd87a8::t_ad992f8d0c2d8c 110
+src/main/node-runtime/managed-runtime-release-install.ts
+  s_c1bea628dd87a8::t_73ad7003df005a 222,228
+src/main/orca-profiles/managed-policy/managed-policy-reader.ts
+  s_c1bea628dd87a8::t_6f71266258c837 174,201,223-225
+src/main/orcad/artifact-slots/orcad-template-sources.ts
+  s_c1bea628dd87a8::t_7779e2403c679b 36,96
+src/main/orcad/browser-providers/electron/electron-sidecar-method-routing.ts
+  s_c1bea628dd87a8::t_6c8a21355fe91f 23,33,43
+src/main/pi/rpc/rpc-dialog-callbacks.ts
+  s_c1bea628dd87a8::t_5474a7de5f8d60 133
+src/main/plugins/cli/plugin-cli-catalog-candidates.ts
+  s_c1bea628dd87a8::t_0d23bb03c6d94b 233
+src/main/plugins/installation/plugin-catalog-install-guard.ts
+  s_c1bea628dd87a8::t_5758830db7f246 45
+src/main/plugins/testing/plugin-editor-static-check.ts
+  s_c1bea628dd87a8::t_6dffaf67aaef00 160
+src/main/plugins/workers/plugin-host-entry.ts
+  s_c1bea628dd87a8::t_9c6265f763d40e 7
+src/main/provider-relay/provider-relay-front-pins.ts
+  s_c1bea628dd87a8::t_0650f2127db19a 181,183
+src/main/provider-relay/provider-relay-kept-rebind.ts
+  s_c1bea628dd87a8::t_39097e068141dd 3,5
+src/main/provider-relay/relayed-managed-process.ts
+  s_c1bea628dd87a8::t_4faa487003884a 15-18
+src/main/rate-limits/providers/antigravity/antigravity-usage-error.ts
+  s_c1bea628dd87a8::t_9116e450e19c60 26
+src/main/runtime/agent-conversations/agent-conversation-send.ts
+  s_c1bea628dd87a8::t_1449d4ca662d0a 40,131,147
+src/main/runtime/agent-session/lifecycle/structured-agent-session-close.ts
+  s_c1bea628dd87a8::t_478392485a637c 130,133
+src/main/runtime/browser-host/commands/browser-host-page-command-admission.ts
+  s_c1bea628dd87a8::t_650bd32bef09b3 89,101
+src/main/runtime/browser/client-pages/browser-client-page-refusal-copy.ts
+  s_c1bea628dd87a8::t_d323af4be78967 10
+src/main/runtime/desktop-browser-bridge/desktop-browser-bridge-route.ts
+  s_c1bea628dd87a8::t_d81a32bd6d47cc 118,130,142
+src/main/runtime/mobile-desktop-relay/delegated-phone-grants.ts
+  s_c1bea628dd87a8::t_7048e3f75bd071 103-104
+src/main/runtime/mobile-desktop-relay/delegated-runtime-grants.test.ts
+  s_c1bea628dd87a8::t_00f8274dce3c9e 147
+src/main/runtime/mobile-desktop-relay/relay-antigravity-host-probes.test.ts
+  s_c1bea628dd87a8::t_c907dc4389434c 487,540,620,676
+src/main/runtime/mobile-desktop-relay/relay-antigravity-host-probes.ts
+  s_c1bea628dd87a8::t_6b898823458a6a 14,16
+src/main/runtime/mobile-desktop-relay/relayed-phone-replies.ts
+  s_c1bea628dd87a8::t_81c32387fe02b0 71,94,109,117
+src/main/runtime/orchestration/federation/client-asks/client-ask-listeners.ts
+  s_c1bea628dd87a8::t_f27c38368423e9 294
+src/main/runtime/orchestration/federation/client-asks/client-ask-queue.ts
+  s_c1bea628dd87a8::t_783e885a89353a 131
+src/main/runtime/orchestration/federation/peer-mail/paired-server-changes.ts
+  s_c1bea628dd87a8::t_1e2829b5daba1a 22
+src/main/runtime/orchestration/federation/peer-mail/peer-mail-delivery.ts
+  s_c1bea628dd87a8::t_e0ed6a091f73c8 119
+src/main/runtime/orchestration/legacy-remote-home/send-control-mail.ts
+  s_c1bea628dd87a8::t_7224c22aa30c26 63
+src/main/runtime/orchestration/mailbox/delivery-hold/mailbox-delivery-hold.ts
+  s_c1bea628dd87a8::t_7a3a1310e685dc 123,129
+src/main/runtime/orchestration/workers/approvals/antigravity-terminal-approval-holds.ts
+  s_c1bea628dd87a8::t_38478cfdb98a7e 196,223
+src/main/runtime/orchestration/workers/lifecycle/worker-done-resend.ts
+  s_c1bea628dd87a8::t_ebc589ea81a955 35-36
+src/main/runtime/orchestration/workers/turn-stops/awaiting-worker-start-report.ts
+  s_c1bea628dd87a8::t_a40b6cfd0d70b9 147-148,158-159
+src/main/runtime/orchestration/workers/turn-stops/chat-worker-provider-death.ts
+  s_c1bea628dd87a8::t_fd8c2e6884b17f 74,78
+src/main/runtime/orchestration/workers/turn-stops/unconfirmed-start-evidence.ts
+  s_c1bea628dd87a8::t_d6394d700525b9 45,57,71,108
+src/main/runtime/orchestration/workers/turn-stops/worker-turn-stop-wording.ts
+  s_c1bea628dd87a8::t_f5ed2a51880429 32,41,43
+src/main/runtime/push/mobile-push-delivery-policy.ts
+  s_c1bea628dd87a8::t_6b0161a4ff212e 2,51,54-55
+src/main/runtime/push/push-badge-delivery.ts
+  s_c1bea628dd87a8::t_9efa8d0124247a 2,32
+src/main/runtime/rpc/dispatch/managed-auth-rpc-fence.ts
+  s_c1bea628dd87a8::t_689ce63da1f22e 20,22,24,29
+src/main/runtime/rpc/methods/bots-caller-gates.ts
+  s_c1bea628dd87a8::t_aa487691383494 6
+src/main/runtime/rpc/methods/bots-connect-return-to-client.test.ts
+  s_c1bea628dd87a8::t_7c02563dcf4524 144,146,149
+src/main/runtime/rpc/methods/bots-connectors.test.ts
+  s_c1bea628dd87a8::t_dcaf8bb2102bcc 93
+src/main/runtime/rpc/methods/bots-create-offer-destination.test.ts
+  s_c1bea628dd87a8::t_69eb8ea8164b24 244
+src/main/runtime/rpc/methods/bots-create-offer.ts
+  s_c1bea628dd87a8::t_38f819b654215c 136,141,147,155
+src/main/runtime/rpc/methods/bots-items-owner-person.ts
+  s_c1bea628dd87a8::t_ca348e8d443dd7 14
+src/main/runtime/rpc/methods/bots-offer-answer.ts
+  s_c1bea628dd87a8::t_073a578b11b572 56
+src/main/runtime/rpc/methods/bots-remote-offers.test.ts
+  s_c1bea628dd87a8::t_f483b07720cd80 423
+src/main/runtime/rpc/methods/bots-remote-offers.ts
+  s_c1bea628dd87a8::t_1d960a1757b9e1 23,33
+src/main/runtime/rpc/methods/bots-request-outcome.ts
+  s_c1bea628dd87a8::t_2f3ef6b49668f8 22
+src/main/runtime/rpc/methods/bots-setup-home.ts
+  s_c1bea628dd87a8::t_b36334cd70bac8 22
+src/main/runtime/rpc/methods/bots-team-shares.ts
+  s_c1bea628dd87a8::t_ee7df9506325ee 19
+src/main/runtime/rpc/methods/bots-tools-host-mcp.test.ts
+  s_c1bea628dd87a8::t_813e1e78c4ecca 42
+src/main/runtime/rpc/methods/bots-tools-host-mcp.ts
+  s_c1bea628dd87a8::t_697402b0429958 22
+src/main/runtime/rpc/methods/browser/browser-profile-rpc-methods.ts
+  s_c1bea628dd87a8::t_03bda1be4ae12a 21
+src/main/runtime/rpc/methods/client-state/artifact-sharing-settings.test.ts
+  s_c1bea628dd87a8::t_9f5ee9969f9d79 161
+src/main/runtime/rpc/methods/client-state/client-ui.ts
+  s_c1bea628dd87a8::t_22806e30a90127 136,144
+src/main/runtime/rpc/methods/connector-act-card.test.ts
+  s_c1bea628dd87a8::t_013027737f4008 46
+src/main/runtime/rpc/methods/connector-act-error.ts
+  s_c1bea628dd87a8::t_37d0573f46dfc3 30
+src/main/runtime/rpc/methods/connector-act.ts
+  s_c1bea628dd87a8::t_baa2a91bd7d973 88,213
+src/main/runtime/rpc/methods/integrations/jira/jira.ts
+  s_c1bea628dd87a8::t_007fc5da51517e 56
+src/main/runtime/rpc/methods/integrations/linear/linear.ts
+  s_c1bea628dd87a8::t_4dbeebe9095216 26
+src/main/runtime/rpc/methods/mcp-servers-import.ts
+  s_c1bea628dd87a8::t_53c06c7bdd56ff 84,86,88
+src/main/runtime/rpc/methods/orchestration/federation/client-asks.test.ts
+  s_c1bea628dd87a8::t_9f2997d084b949 260
+src/main/runtime/rpc/methods/orchestration/federation/teammate-peer-mail.test.ts
+  s_c1bea628dd87a8::t_77388260c85c66 588
+src/main/runtime/rpc/methods/orchestration/messaging/client-ask-send.ts
+  s_c1bea628dd87a8::t_1398e21e2de55d 84,182
+src/main/runtime/rpc/methods/orchestration/messaging/finished-worker-mail.ts
+  s_c1bea628dd87a8::t_47aace199c0163 113
+src/main/runtime/rpc/methods/orchestration/messaging/legacy-attachment-recipient-refusal.ts
+  s_c1bea628dd87a8::t_e999a545116471 35,39
+src/main/runtime/rpc/methods/orchestration/messaging/peer-mail-local-caller.ts
+  s_c1bea628dd87a8::t_5bb0c3bd9bc8fe 25,32
+src/main/runtime/rpc/methods/orchestration/messaging/send-params-checks.ts
+  s_c1bea628dd87a8::t_f7ac684999dcdc 39
+src/main/runtime/rpc/methods/orchestration/messaging/send-question-link.ts
+  s_c1bea628dd87a8::t_174e2d5ef1b953 61,67
+src/main/runtime/rpc/methods/orchestration/worker-dock-methods.ts
+  s_c1bea628dd87a8::t_fe35c0bfff3855 39
+src/main/runtime/rpc/methods/orchestration/worker/start/placement/worker-placement-topology.ts
+  s_c1bea628dd87a8::t_cab207b4da8377 62
+src/main/runtime/rpc/methods/orchestration/worker/start/readiness/awaiting-worker-start-receipt.ts
+  s_c1bea628dd87a8::t_69dc40f67f45ae 63,65-66
+src/main/runtime/rpc/methods/orchestration/worker/start/readiness/deliver-worker-dispatch-preamble.ts
+  s_c1bea628dd87a8::t_41f2a95f0c62fb 119,121
+src/main/runtime/rpc/methods/orchestration/worker/start/readiness/placed-worker-readiness.test.ts
+  s_c1bea628dd87a8::t_d811be8a00e361 186,199
+src/main/runtime/rpc/methods/orchestration/worker/start/readiness/placed-worker-readiness.ts
+  s_c1bea628dd87a8::t_9bc1ffb27463a0 195
+src/main/runtime/rpc/methods/orchestration/worker/start/readiness/worker-start-background-readiness.ts
+  s_c1bea628dd87a8::t_cb49d938eb5d77 306
+src/main/runtime/rpc/methods/orchestration/worker/start/readiness/worker-start-readiness-settlement.ts
+  s_c1bea628dd87a8::t_ddebafb6c42353 162
+src/main/runtime/rpc/methods/orchestration/worker/start/readiness/worker-start-turn-observation.ts
+  s_c1bea628dd87a8::t_bb3dd29bee576a 69-70
+src/main/runtime/rpc/methods/orchestration/worker/start/worker-question-link.ts
+  s_c1bea628dd87a8::t_15a378aa884ab0 101,113,125
+src/main/runtime/rpc/methods/orchestration/worker/start/worker-start-receipt.test.ts
+  s_c1bea628dd87a8::t_51a27d1a9dcd3e 124,132
+src/main/runtime/rpc/methods/preflight/workspace-agent-models.ts
+  s_c1bea628dd87a8::t_65da8a6c4ed08f 24,34
+src/main/runtime/rpc/methods/skills/skills-share-method.ts
+  s_c1bea628dd87a8::t_f24fff2d6ff3ca 21,28
+src/main/runtime/rpc/methods/skills/tool-center-orca-share-operations.ts
+  s_c1bea628dd87a8::t_4266284b374a6a 55,77,118,200,228
+src/main/runtime/rpc/methods/structured-sessions/conversation/structured-agent-session-delete-method.ts
+  s_c1bea628dd87a8::t_8b03d0a8bdf7d5 15
+src/main/runtime/rpc/orchestration/mutations/orchestration-mutation-admission.ts
+  s_c1bea628dd87a8::t_6ebf2ca7769546 56
+src/main/runtime/rpc/server/pairing/delegated-phone-server-offers.ts
+  s_c1bea628dd87a8::t_387626f166ff81 21,24,112,114
+src/main/runtime/rpc/server/pairing/pairing-offer-requests.ts
+  s_c1bea628dd87a8::t_71e220da9b5d2e 61,77,191,194,197,199
+src/main/runtime/rpc/server/pairing/runtime-relay-test-invite.ts
+  s_c1bea628dd87a8::t_ef9421fc4736a3 31
+src/main/runtime/rpc/server/runtime-client-relay-admission.ts
+  s_c1bea628dd87a8::t_dafb32a2c7acfb 93
+src/main/ssh/remote-exec/ssh-remote-powershell.ts
+  s_c1bea628dd87a8::t_f2204c327e72d8 44
+src/main/startup/profile-startup/dev-instance-identity.ts
+  s_c1bea628dd87a8::t_c36cadf3cd60fa 3,71-72,90,98
+src/main/updater/testing/updater-test-harness.ts
+  s_c1bea628dd87a8::t_92c6e03c1ad2e6 80-81
+src/main/webhooks/webhook-call-inspection.test.ts
+  s_c1bea628dd87a8::t_b25d1e9372a397 58-62
+src/main/webhooks/webhook-call-inspection.ts
+  s_c1bea628dd87a8::t_45821a7a041865 20
+src/main/window/clipboard/generated-note-image-admission.ts
+  s_c1bea628dd87a8::t_f63ef969ec633a 54
+src/main/wsl/host-lifecycle/wsl-host-user-connect.ts
+  s_c1bea628dd87a8::t_ea98d0206ed407 93-94
+src/main/wsl/orcad/wsl-orcad-account-facts.ts
+  s_c1bea628dd87a8::t_dfdd6e33267048 77,116,129-130
+src/main/wsl/orcad/wsl-orcad-connection-errors.ts
+  s_c1bea628dd87a8::t_21ad1fb5601b0e 73
+src/main/wsl/orcad/wsl-orcad-host-relaunch.ts
+  s_c1bea628dd87a8::t_6b909b33681298 53,121,138,143-144,156,159-160
+src/renderer/src/app-shell/appearance/document-theme.ts
+  s_c1bea628dd87a8::t_d1e2302bb800eb 199
+src/renderer/src/components/bots/ConnectorPageBrowserPicker.tsx
+  s_c1bea628dd87a8::t_2cc1361111dc15 170,173,181,184
+src/renderer/src/components/bots/bot-create-default-host.ts
+  s_c1bea628dd87a8::t_d7e16827ea134e 102
+src/renderer/src/components/bots/bot-presentation.ts
+  s_c1bea628dd87a8::t_180479683da94c 111
+src/renderer/src/components/bots/composio/ComposioConnectCardBody.tsx
+  s_c1bea628dd87a8::t_52992386ba12dc 45,50
+src/renderer/src/components/bots/connector-trip-copy.ts
+  s_c1bea628dd87a8::t_5865c2581877a8 23
+src/renderer/src/components/bots/github/bot-github-card-face.ts
+  s_c1bea628dd87a8::t_f5866d9270f222 93
+src/renderer/src/components/bots/linear/bot-linear-card-face.ts
+  s_c1bea628dd87a8::t_2c85e945699e8b 76
+src/renderer/src/components/bots/slack/SlackSetupProblem.tsx
+  s_c1bea628dd87a8::t_a49c67c09e150b 118
+src/renderer/src/components/bots/team-share/BotTeamShareAddField.tsx
+  s_c1bea628dd87a8::t_d3660bd094f423 108
+src/renderer/src/components/browser-pane/assemble-chrome/feedback/BrowserPasskeyRequestBanner.tsx
+  s_c1bea628dd87a8::t_9ba3a9afc90e4a 40,44
+src/renderer/src/components/editor/markdown/link-routing/markdown-ssh-served-channel.ts
+  s_c1bea628dd87a8::t_08e73c529ffb38 62
+src/renderer/src/components/integrations/task-trackers/task-tracker-host-adapters.ts
+  s_c1bea628dd87a8::t_77ec21bb953735 110,148
+src/renderer/src/components/mobile/mobile-relay-mint-failure-notice.tsx
+  s_c1bea628dd87a8::t_973b01720a7c8b 95
+src/renderer/src/components/mobile/pairing/DesktopPairingNotificationToast.tsx
+  s_c1bea628dd87a8::t_b3e0920e716c79 183
+src/renderer/src/components/native-chat/links/actions/native-chat-file-link-toasts.ts
+  s_c1bea628dd87a8::t_32e219ccc49642 54
+src/renderer/src/components/native-chat/mcp/native-chat-mcp-server-text.ts
+  s_c1bea628dd87a8::t_4bc4f8ea04a4d9 22
+src/renderer/src/components/native-chat/media/files/use-native-chat-attachment-preview-actions.ts
+  s_c1bea628dd87a8::t_52320f1630cacc 77
+src/renderer/src/components/native-chat/messages/actions/native-chat-rewind-copy.ts
+  s_c1bea628dd87a8::t_0e2f22a81e6265 93
+src/renderer/src/components/right-sidebar/ai-vault/session-actions/ai-vault-session-deletability.ts
+  s_c1bea628dd87a8::t_ab5e3941e26f6d 71
+src/renderer/src/components/settings/accounts/claude/accounts-pane-claude-section.tsx
+  s_c1bea628dd87a8::t_c7be2df98dbde0 291
+src/renderer/src/components/settings/accounts/codex/accounts-pane-codex-section.tsx
+  s_c1bea628dd87a8::t_2413626c9d9a98 264
+src/renderer/src/components/settings/accounts/orca/LinkedAccountsSettings.tsx
+  s_c1bea628dd87a8::t_d1d194579eeb5c 32-39,43
+src/renderer/src/components/settings/accounts/providers/CopilotAccountsSection.tsx
+  s_c1bea628dd87a8::t_62460d7b01f8c6 144,188
+src/renderer/src/components/settings/accounts/providers/accounts-pane-gemini-section.tsx
+  s_c1bea628dd87a8::t_ca4de87ce990cd 41,64
+src/renderer/src/components/settings/accounts/usage/DeepSeekAccountsSection.tsx
+  s_c1bea628dd87a8::t_d8a5516641212e 109,142,146,200
+src/renderer/src/components/settings/accounts/usage/use-deepseek-credentials.ts
+  s_c1bea628dd87a8::t_d8796c706218cf 19
+src/renderer/src/components/settings/advanced/AdvancedPane.tsx
+  s_c1bea628dd87a8::t_9221134076afa5 169
+src/renderer/src/components/settings/advanced/account-deletion/DeleteAccountDialog.tsx
+  s_c1bea628dd87a8::t_4d84b73ade5921 188,257,274,281
+src/renderer/src/components/settings/advanced/account-deletion/DeleteAccountSection.tsx
+  s_c1bea628dd87a8::t_43e941b8c31fd3 15,19
+src/renderer/src/components/settings/advanced/advanced-search.ts
+  s_c1bea628dd87a8::t_3041408ea5a00f 82,85
+src/renderer/src/components/settings/agents/behavior/DeleteAgentHistoryWithWorkspaceSetting.tsx
+  s_c1bea628dd87a8::t_5d5dd4905d7729 56,60,129,151,160
+src/renderer/src/components/settings/agents/behavior/delete-agent-history-search.ts
+  s_c1bea628dd87a8::t_8e675b04aee35c 38,42
+src/renderer/src/components/settings/bots/PairedServerAgentAccessSwitch.tsx
+  s_c1bea628dd87a8::t_ef38d7ab7370c3 44
+src/renderer/src/components/settings/mcp-servers/McpServerAgentsGroup.tsx
+  s_c1bea628dd87a8::t_0f809792ce62ce 111,116
+src/renderer/src/components/settings/mcp-servers/McpServerRows.tsx
+  s_c1bea628dd87a8::t_0483e7cbb986fc 200-201,223
+src/renderer/src/components/settings/mcp-servers/McpServersPane.tsx
+  s_c1bea628dd87a8::t_72d92f0d40300a 190,194,197,199,231,234,236,241,246,293
+src/renderer/src/components/settings/mcp-servers/mcp-server-change-toast.ts
+  s_c1bea628dd87a8::t_7e9a8c7ea80b80 128,132,164-165,171-172
+src/renderer/src/components/settings/repository/project/ProjectSecretConnectorsSection.tsx
+  s_c1bea628dd87a8::t_8fcf11f77df9f3 111
+src/renderer/src/components/settings/runtime-environments/managed-servers/managed-server-copy.ts
+  s_c1bea628dd87a8::t_7db4568bf15e5a 192,198,204,210,216,258,264
+src/renderer/src/components/settings/runtime-environments/updates/RemoteServerUpdateDialog.tsx
+  s_c1bea628dd87a8::t_d0002ef7a72031 52
+src/renderer/src/components/settings/runtime-environments/updates/RemoteServerUpdateStatus.tsx
+  s_c1bea628dd87a8::t_b1a33bfb302914 140,146
+src/renderer/src/components/settings/ssh/server-actions/SshHostRestartServerAction.tsx
+  s_c1bea628dd87a8::t_12ea3b85a2c131 112
+src/renderer/src/components/settings/updates/ReleaseChannelSection.tsx
+  s_c1bea628dd87a8::t_1b418e216b66e4 224
+src/renderer/src/components/settings/updates/UpdateStatusRow.tsx
+  s_c1bea628dd87a8::t_bf5af51586967c 164
+src/renderer/src/components/settings/updates/update-status-details-text.ts
+  s_c1bea628dd87a8::t_61a1173439561f 63
+src/renderer/src/components/settings/wsl/hosts/WslHostConnectOnLaunchSwitch.tsx
+  s_c1bea628dd87a8::t_6ff51775e75b8d 23
+src/renderer/src/components/settings/wsl/hosts/wsl-host-deferred-update-action.ts
+  s_c1bea628dd87a8::t_c0b9ecc2848f4b 117,124,129,141
+src/renderer/src/components/sidebar/host-admission/wsl/wsl-host-row-status.ts
+  s_c1bea628dd87a8::t_9a57f0fd8fc1c5 75,86
+src/renderer/src/components/sidebar/project-admission/host-selection/AddRepoHostSelector.tsx
+  s_c1bea628dd87a8::t_43e379c6d29d5e 139,143
+src/renderer/src/components/sidebar/workspace-creation/base-ref-update/local-base-ref-suggestion-toast.tsx
+  s_c1bea628dd87a8::t_5ab8752863dd28 76,180,184
+src/renderer/src/components/sidebar/worktree-list/controls/SidebarHostScopeMenuSection.tsx
+  s_c1bea628dd87a8::t_3d7c0373f5b4a7 60
+src/renderer/src/components/sidebar/worktree-list/rows/RepoWslHostsTurnedOffIndicator.tsx
+  s_c1bea628dd87a8::t_ec3289b8f3b358 52
+src/renderer/src/components/sidebar/worktree-list/rows/project-group-create-failure.ts
+  s_c1bea628dd87a8::t_45998405c0699d 12
+src/renderer/src/components/skills/catalog/tool-center-sources.ts
+  s_c1bea628dd87a8::t_8e459f35c7fa0c 20
+src/renderer/src/components/skills/freshness/OrcaShareUpdateRows.tsx
+  s_c1bea628dd87a8::t_3c6ec2e1266caa 51,53,135,138,157,178,196,270
+src/renderer/src/components/star-nag/StarNagToast.tsx
+  s_c1bea628dd87a8::t_d928575adb4589 132
+src/renderer/src/components/status-bar/resources/pty/ResourcePtyDetails.tsx
+  s_c1bea628dd87a8::t_9bb81f61589bb3 89
+src/renderer/src/components/task-page/linear/Filters.tsx
+  s_c1bea628dd87a8::t_44626149a87d32 177
+src/renderer/src/components/workspace-cleanup/candidate-list/workspace-cleanup-row-notice.ts
+  s_c1bea628dd87a8::t_0637501d8f4ae1 23,29
+src/renderer/src/components/wsl-drive-project/WslDriveProjectGitRow.tsx
+  s_c1bea628dd87a8::t_7ee0f28587c760 116
+src/renderer/src/components/wsl-move/WslMoveProgressBody.tsx
+  s_c1bea628dd87a8::t_2774776e10c686 96
+src/renderer/src/components/wsl-move/wsl-move-orchestrator-copy.ts
+  s_c1bea628dd87a8::t_e83dc9a2a7079e 54
+src/renderer/src/lib/agent-session/launch/structured-agent-session-launch-failure.ts
+  s_c1bea628dd87a8::t_a28f7942c502a2 70
+src/renderer/src/lib/agent-session/open/paired-server-open.ts
+  s_c1bea628dd87a8::t_5051b4797ab952 31,40,59
+src/renderer/src/lib/provider-accounts/account-switch-copy.ts
+  s_c1bea628dd87a8::t_c4355e8c4f3cc8 130,150,154,196,200
+src/renderer/src/lib/provider-accounts/provider-account-action-errors.ts
+  s_c1bea628dd87a8::t_a7af733bbb3498 67
+src/renderer/src/lib/simulator/runtime/emulator-runtime-attach.ts
+  s_c1bea628dd87a8::t_a27c2e4eb8dfe0 50
+src/renderer/src/lib/stop-orchestration-worker.ts
+  s_c1bea628dd87a8::t_b476dbf810a93a 115
+src/renderer/src/lib/workspace/creation/surface-policy/client-creation-action-policy.ts
+  s_c1bea628dd87a8::t_c3ca384f2bf7d9 35
+src/renderer/src/runtime/provider-accounts/sign-in/runtime-antigravity-accounts-client.ts
+  s_c1bea628dd87a8::t_054908582cefe7 114,133
+src/renderer/src/store/slices/worktrees/teardown/archive-hook-warning-toast.ts
+  s_c1bea628dd87a8::t_659f2bccd22bc4 119,137
+src/renderer/src/store/slices/worktrees/teardown/remove-worktree-archive-warning.test.ts
+  s_c1bea628dd87a8::t_1c636006646de7 81
+src/renderer/src/web/preload-api/agents/web-agent-accounts-api.ts
+  s_c1bea628dd87a8::t_e16b2abc08953e 62,104
+src/renderer/src/web/preload-api/clipboard/web-clipboard-api.ts
+  s_c1bea628dd87a8::t_e69200a8861ba2 234
+src/renderer/src/web/preload-api/workspaces/web-workspace-cleanup-api.ts
+  s_c1bea628dd87a8::t_8f800d7a8fc038 134
+src/renderer/src/web/workshop-source-caption.ts
+  s_c1bea628dd87a8::t_f7ed95070b19d7 13
+src/shared/agent-accounts/claude/claude-sign-in-link.ts
+  s_c1bea628dd87a8::t_815fa8a107c941 4
+src/shared/agent-accounts/host-account-sign-in-types.ts
+  s_c1bea628dd87a8::t_0a0fd45aa638c8 53
+src/shared/agent-launch/permissions/claude-root-bypass-launch.ts
+  s_c1bea628dd87a8::t_add5633c473896 23
+src/shared/agent-session/failures/agent-session-failure-copy.ts
+  s_c1bea628dd87a8::t_b366f342ba03f5 108
+src/shared/ai-vault/scanning/ai-vault-scan-issue-copy.ts
+  s_c1bea628dd87a8::t_2cc77d308ea3ed 11-12
+src/shared/app-lifecycle/identity/app-identity.ts
+  s_c1bea628dd87a8::t_aee713edabe503 1-2
+src/shared/bots/bot-connectors-view.ts
+  s_c1bea628dd87a8::t_fd74e3f73f43a8 42
+src/shared/mcp-servers/mcp-env-pairs.ts
+  s_c1bea628dd87a8::t_6abf1da3d567d7 32
+src/shared/plugins/artifacts/plugin-theme-token-reference-doc.ts
+  s_c1bea628dd87a8::t_7a7db05b7b00f7 83
+src/shared/plugins/contributions/plugin-contribution-points.ts
+  s_c1bea628dd87a8::t_a07861576cad9b 267
+src/shared/plugins/contributions/plugin-mcp-server-contribution.ts
+  s_c1bea628dd87a8::t_c113d6c66b809f 67
+src/shared/plugins/contributions/plugin-panel-contribution.ts
+  s_c1bea628dd87a8::t_b0d652b2fd6088 142,171
+src/shared/plugins/installation/plugin-file-validation.ts
+  s_c1bea628dd87a8::t_eebce55a5584b6 63
+src/shared/remote-runtime/control/remote-runtime-shared-control-protocol.ts
+  s_c1bea628dd87a8::t_50a93aecd949c9 72,75,77
+src/shared/remote-runtime/control/remote-runtime-shared-control-stability.ts
+  s_c1bea628dd87a8::t_19f32ef0a6f4f8 75,104
+src/shared/remote-runtime/requests/runtime-rpc-staged-reply-read.ts
+  s_c1bea628dd87a8::t_1c5a5b6c41722d 136
+src/shared/remote-runtime/wsl-hosts/wsl-host-failure-copy.ts
+  s_c1bea628dd87a8::t_1f54bf042c2155 3
+src/shared/remote-runtime/wsl-hosts/wsl-host-stopped-message.ts
+  s_c1bea628dd87a8::t_c5da32b4e35df2 8
+src/shared/rpc-contract/bots-lifecycle-params.ts
+  s_c1bea628dd87a8::t_50647c113dad9b 114
+src/shared/rpc-contract/skills/tool-center-skill-operation.ts
+  s_c1bea628dd87a8::t_65ae0e599a9bcf 54
+src/shared/source-control/runtime/source-control-runtime-capabilities.ts
+  s_c1bea628dd87a8::t_1578c354ad580b 14
+src/shared/terminal/pty/lifecycle/terminal-host-cap-refusal.ts
+  s_c1bea628dd87a8::t_8d4b862b740376 77
+src/shared/updater/updater-failure-copy.ts
+  s_c1bea628dd87a8::t_543be58daf0c23 12
+tests/e2e/tool-center-desktop.spec.ts
+  s_c1bea628dd87a8::t_894032bbd42ae4 650-651,653,673,675,677,747-748,750
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d3bc36cd4293ad78aaee19828cfd572b6d0e8b7a",
+  "prompts": {},
+  "sessions": {
+    "s_c1bea628dd87a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25103-48eb-7070-bcfc-7757a7bbc8dc",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

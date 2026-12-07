@@ -1,0 +1,21 @@
+src/renderer/src/components/multica/multica-issue-ui/providers.tsx
+  s_35b2f0e9f6f481::t_9aa6f6404bd638 6,15,37,43,46-48
+src/renderer/src/components/team-knowledge/multica-adapter/providers.tsx
+  s_35b2f0e9f6f481::t_eb335b49d2af8f 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "528f8695c449fe99b61f8a289019f59f4d0219e8",
+  "prompts": {},
+  "sessions": {
+    "s_35b2f0e9f6f481": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25078-7efd-7f10-87b6-02a3652b4999",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

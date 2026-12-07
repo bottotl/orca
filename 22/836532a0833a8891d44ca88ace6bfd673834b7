@@ -1,0 +1,37 @@
+docs/oxygense-runtime-lifecycle.md
+  s_1fd435b4ccb0ab::t_f00d14f1e82b0d 1-71
+src/main/oxygense/oxygense-cli-command.ts
+  s_1fd435b4ccb0ab::t_9615aba1767066 9-10,37-38
+src/main/oxygense/oxygense-connection-agents.ts
+  s_1fd435b4ccb0ab::t_8916364eb2ffcc 1-145
+src/main/oxygense/oxygense-connection-state.ts
+  s_1fd435b4ccb0ab::t_df332345d95595 14-20
+src/main/oxygense/oxygense-connection.test.ts
+  s_1fd435b4ccb0ab::t_9508e34de8a43e 1-175
+src/main/oxygense/oxygense-connection.ts
+  s_1fd435b4ccb0ab::t_59ea45b38b06e4 8-10,71,76,94-101,105,114,117-132,145-154,156,158,174,187-191,195-197,202,205-217,220-223,225,229-231,236-246,256-268
+src/main/oxygense/oxygense-profile-recovery.test.ts
+  s_1fd435b4ccb0ab::t_78783782b8a896 2-3,8-9,12-18,20-21
+src/main/oxygense/oxygense-profile-recovery.ts
+  s_1fd435b4ccb0ab::t_f91d119425ec6e 2,4,7-9,11,14-15,18-24,31-34
+src/main/oxygense/oxygense-runtime-launcher.ts
+  s_1fd435b4ccb0ab::t_e7d39c0b17cf62 1-31
+tools/oxygense/runtime-inventory.mjs
+  s_1fd435b4ccb0ab::t_eacbfd2d75cf29 1-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "22836532a0833a8891d44ca88ace6bfd673834b7",
+  "prompts": {},
+  "sessions": {
+    "s_1fd435b4ccb0ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2505a-22b5-7422-96bc-27db4c6f2eb1",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

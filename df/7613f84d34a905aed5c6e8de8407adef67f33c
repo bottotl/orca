@@ -1,0 +1,46 @@
+package.json
+  h_851b282587dcc2 136
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 40709,40718,40832,40838-40841,40975-40983
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 34153,34162,34312,34318-34321,34456-34464
+src/renderer/src/web/CloudSkillPapercutTriage.tsx
+  h_851b282587dcc2 70-76
+src/renderer/src/web/CloudSkillWorkshopAuthoring.tsx
+  h_851b282587dcc2 62,100-101
+src/renderer/src/web/CloudSkillWorkshopShell.human-signals.test.tsx
+  h_851b282587dcc2 95
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  h_851b282587dcc2 124,226,529-531
+src/renderer/src/web/WorkshopCatalogGapAudit.tsx
+  h_851b282587dcc2 3,133,161
+src/renderer/src/web/WorkshopEvalSuite.test.tsx
+  h_851b282587dcc2 64,150
+src/renderer/src/web/WorkshopImprove.tsx
+  h_851b282587dcc2 39,46,48,94,123-162,165-209
+src/renderer/src/web/WorkshopReviewWorkflows.tsx
+  h_851b282587dcc2 2,57,60-64,68-72,76-80,84-88,92-96,99-130
+src/renderer/src/web/WorkshopSkillAuthorWorkflows.tsx
+  h_851b282587dcc2 113-139
+src/renderer/src/web/WorkshopUsageLeaderboard.tsx
+  h_851b282587dcc2 121,211-224,247-260
+src/renderer/src/web/workshop-source-caption.test.ts
+  h_851b282587dcc2 1-32
+src/renderer/src/web/workshop-source-caption.ts
+  h_851b282587dcc2 5,35-41
+tests/web/playwright.config.ts
+  h_851b282587dcc2 13-14
+tests/web/skill-workshop.spec.ts
+  h_851b282587dcc2 113,237-240,243-245,251-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "df7613f84d34a905aed5c6e8de8407adef67f33c",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

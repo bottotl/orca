@@ -1,0 +1,21 @@
+src/renderer/src/components/team-knowledge/multica-adapter/bot-mention-avatar.fixture.tsx
+  s_d6377d1595eadf::t_096aea7ca249eb 1-7,9-11,13-16,20-38,41-111,113,115-124
+src/renderer/src/components/team-knowledge/multica-adapter/multica-theme-adapter.css
+  s_d6377d1595eadf::t_270496052571a4 7-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c0d3120718e2858247d610454fe2c7a3a362eae3",
+  "prompts": {},
+  "sessions": {
+    "s_d6377d1595eadf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f16-263b-77c1-a428-4d21d7df3541",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

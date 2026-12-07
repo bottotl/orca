@@ -1,0 +1,31 @@
+src/renderer/src/components/dots/DotsProductSections.tsx
+  s_96b05968a67caf::t_ff4f0e8e081d9f 41,65,68,92,98
+src/renderer/src/components/dots/container/dots-starter-bot.test.ts
+  s_96b05968a67caf::t_281e834ef71e28 1,8
+src/renderer/src/components/dots/container/dots-starter-bot.ts
+  s_96b05968a67caf::t_d82acc8f8e5671 1
+src/renderer/src/components/dots/container/use-dots-starter-bot.ts
+  s_96b05968a67caf::t_82afd4f46675e6 1-2,12,23,27,119,138,144,146
+src/renderer/src/i18n/locales/en.json
+  s_96b05968a67caf::t_d0d60e6b2f6a6c 39688-39689
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_96b05968a67caf::t_f6f672e6d16dca 29135-29136
+src/renderer/src/i18n/locales/zh.json
+  s_96b05968a67caf::t_a0b65af42c97d3 33403-33404
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1e4f4627d62d5b70a5fbe531378b42e7f1f726fa",
+  "prompts": {},
+  "sessions": {
+    "s_96b05968a67caf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f05-c35b-73d0-86ff-a0c47b39e24a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

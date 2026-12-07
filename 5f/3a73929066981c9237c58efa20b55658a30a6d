@@ -1,0 +1,31 @@
+src/renderer/src/components/multica/sub-issues-agent-working-chip.tsx
+  s_96b05968a67caf::t_d5062b5bcd2985 1-4,7,10,13-14,17-18,21-23,26-29,45,51,53-65
+src/renderer/src/components/multica/system-wakeup-chip.tsx
+  s_ae59053628fb1d::t_d12fe547d4cb67 17-27,30-33,37
+src/shared/multica/wakeup-activity.test.ts
+  s_96b05968a67caf::t_3cc88067d6b355 1-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5f3a73929066981c9237c58efa20b55658a30a6d",
+  "prompts": {},
+  "sessions": {
+    "s_96b05968a67caf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f05-c35b-73d0-86ff-a0c47b39e24a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_ae59053628fb1d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f02-11e6-70f0-b93e-602a9f4e80db",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

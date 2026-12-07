@@ -1,0 +1,134 @@
+src/main/ipc/pa/home-pa-ipc.ts
+  s_3bc79d264e3dfb::t_2e45d0e9867fb2 22-25
+  s_3bc79d264e3dfb::t_ffbee581d7ee4f 7
+spec/changes/add-remote-streaming-asr/proposal.md
+  s_200008c709e478::t_a913f079f1bbe6 1-20,22-24,26-31,33-36,38-40,42-55
+  s_200008c709e478::t_36a8672f8c9ab9 21,25,32,37,41
+src/renderer/src/components/bots/items/use-bot-item-comment-editor-events.ts
+  s_200008c709e478::t_ef9acced30d926 3
+  s_200008c709e478::t_449ac51d3d0f54 1-2,4-47
+src/renderer/src/components/dots/sidebar/DotsLocalSourceList.tsx
+  s_3bc79d264e3dfb::t_814b9aa7e5ae36 33,39
+src/shared/settings/global-settings-types.ts
+  s_3bc79d264e3dfb::t_814b9aa7e5ae36 196
+src/renderer/src/components/dictation/dictation-control-events.ts
+  s_200008c709e478::t_2fd55a0cbb312e 5,7-16,18
+  s_200008c709e478::t_64f7be2616e076 6
+src/main/speech/cloud-transcription-target.ts
+  s_200008c709e478::t_0131e029a75939 31,43
+  s_200008c709e478::t_f47805dc660323 32-33,44-45
+src/renderer/src/i18n/locales/en.json
+  s_3bc79d264e3dfb::t_814b9aa7e5ae36 40186,40188,40192,41794-41795
+src/renderer/src/i18n/locales/zh.json
+  s_3bc79d264e3dfb::t_814b9aa7e5ae36 33874,33876,33880,35378-35379
+src/renderer/src/components/native-chat/composer/editor/use-native-chat-dictation.ts
+  s_200008c709e478::t_e5f186ab25d49a 5,9,41,55,71-72
+  s_200008c709e478::t_fd2a854ae7476b 10-13,16,28-30,34-35,37-40,46,48,51,53,80-81
+  s_200008c709e478::t_5263c0504e7ca7 42
+  s_200008c709e478::t_d5c4c186b6a6b5 14-15,31-33,36,47,52,57-64
+spec/changes/add-remote-streaming-asr/tasks.json
+  s_200008c709e478::t_d4fb18252d4794 41
+  s_200008c709e478::t_e0b7635b5e4527 15,17,24-27,29,36,55,66-68,70
+  s_200008c709e478::t_a913f079f1bbe6 1-6,16,18-23,28,30-35,54,56-61,71-74
+  s_200008c709e478::t_b8179a52da61d4 69
+  s_200008c709e478::t_a46f625c9334bc 7-14,37-40,42-53,62-65
+  s_200008c709e478::t_4d73f41424fa0a 75-77
+src/renderer/src/components/dictation/use-dictation-session-start.ts
+  s_200008c709e478::t_7602e743e211e2 1,3-6,11,13-28,31-74,76-238
+  s_3bc79d264e3dfb::t_21156dbb4d1a39 7-10,75
+  s_200008c709e478::t_72c5df9d5f7aa1 2,12,29-30
+spec/changes/add-remote-streaming-asr/specs/desktop-dictation/spec-delta.md
+  s_200008c709e478::t_a913f079f1bbe6 1-7,9-11,13-18,20-25,27-32,34-39,41-43,45-49,75,77-82,84-87
+  s_200008c709e478::t_107ce4be35e00d 50-74
+  s_200008c709e478::t_36a8672f8c9ab9 8,12,19,26,33,40,44,76,83
+src/renderer/src/components/dots/DotsLocalSourceMain.tsx
+  s_3bc79d264e3dfb::t_814b9aa7e5ae36 36,54
+src/renderer/src/components/dots/sidebar/DotsLocalSourceList.test.tsx
+  s_3bc79d264e3dfb::t_814b9aa7e5ae36 89-90
+src/renderer/src/components/home/HomePaSurface.tsx
+  s_3bc79d264e3dfb::t_814b9aa7e5ae36 68,92
+src/main/speech/stt-session-start.ts
+  s_200008c709e478::t_601146a5623445 99-100
+  s_200008c709e478::t_f47805dc660323 96,101-105
+  s_200008c709e478::t_0131e029a75939 6,97-98
+src/renderer/src/components/dictation/DictationController.tsx
+  s_200008c709e478::t_b22cf01f0e3240 5,55-56,84-85,137,187-188,236-240,267,297-302,306-307
+  s_200008c709e478::t_a5f916aac8eaca 57,86,133,135-136,189,305
+  s_200008c709e478::t_a46f625c9334bc 134
+  s_200008c709e478::t_55750bc2eeeaf3 158,182,186
+  s_200008c709e478::t_6c3ada8fcc79a3 215
+  s_200008c709e478::t_8c2b7910c75804 6-7,23-24,210,212-214,216-225,228,230-235
+src/main/speech/stt-session-state.ts
+  s_200008c709e478::t_f47805dc660323 39,44-47
+  s_200008c709e478::t_5fc6113b46ca46 48-49
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  s_200008c709e478::t_400920c330bf45 10-11,81,310-317
+src/main/speech/model-catalog.ts
+  s_200008c709e478::t_f47805dc660323 202,204-209
+  s_200008c709e478::t_0131e029a75939 200-201,203
+  s_200008c709e478::t_bcbd7242b1c28f 199
+src/main/pa/ensure-local-dots-bot.test.ts
+  s_3bc79d264e3dfb::t_bc2fb7ad3dd9df 2,23,30-34,40-42,44,47-48,51,53,55-56,58-59,62-72,80,87,94
+src/renderer/src/components/bots/items/BotItemCommentBox.tsx
+  s_200008c709e478::t_6f35b28d59baad 11,294-302
+  s_200008c709e478::t_8569dff15ff5e0 1
+  s_200008c709e478::t_0d176935c9e962 10,119,269
+src/main/speech/remote-asr-transcription-client.test.ts
+  s_200008c709e478::t_0899a9eda3d0a6 1-8,10-73,77-127
+  s_200008c709e478::t_276aab023511da 74-76
+  s_200008c709e478::t_0341c4218aa5fd 9
+src/main/speech/remote-asr-transcription-client.ts
+  s_200008c709e478::t_392e673f915a4a 29,134,238
+  s_200008c709e478::t_24c01f807bd7f8 1-19,21-28,30-34,36-38,41,43-65,69-73,77-82,86-90,94-102,104-133,135-153,157-160,165-175,179-220,224-227,231-232,235-236,245-257,264-269
+  s_200008c709e478::t_601146a5623445 20,35,39-40,42,103,233-234,237,239-240
+  s_200008c709e478::t_36a8672f8c9ab9 161-164,241-244
+  s_200008c709e478::t_1d8be40fb93755 66-68,74-76,83-85,91-93,154-156,176-178,221-223,228-230,258-263
+src/shared/speech/speech-types.ts
+  s_200008c709e478::t_0131e029a75939 9
+src/renderer/src/components/home/HomePaSurface.test.tsx
+  s_3bc79d264e3dfb::t_814b9aa7e5ae36 117
+src/renderer/src/components/bots/items/use-bot-item-inline-dictation.ts
+  s_200008c709e478::t_30bdf39d3902db 1-162
+src/shared/orca-profiles/persisted-ui-state-types.ts
+  s_3bc79d264e3dfb::t_814b9aa7e5ae36 53
+src/renderer/src/components/settings/voice/voice-speech-model-descriptions.ts
+  s_200008c709e478::t_0131e029a75939 18,20-21
+  s_200008c709e478::t_f47805dc660323 19,22-23
+src/renderer/src/components/home/use-home-personal-agent.ts
+  s_3bc79d264e3dfb::t_2d828891a2a36f 29,158,162-163
+  s_3bc79d264e3dfb::t_814b9aa7e5ae36 73
+src/main/pa/ensure-local-dots-bot.ts
+  s_3bc79d264e3dfb::t_bee0804246cbcc 1,6-7,15-16,23,45-48,50,53
+src/renderer/src/components/home/home-pa-state.ts
+  s_3bc79d264e3dfb::t_814b9aa7e5ae36 68
+src/renderer/src/components/dictation/use-dictation-controls.ts
+  s_200008c709e478::t_9988672d415c73 60
+  s_200008c709e478::t_6c3ada8fcc79a3 39-41
+  s_200008c709e478::t_dccba3bd677dc5 5-10,26,57-59,61-65
+src/shared/pa/home-pa-local-types.ts
+  s_3bc79d264e3dfb::t_44c3103e9cfcb8 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6eed152fce5e349dc9ad0b6496b2899709c20f8a",
+  "prompts": {},
+  "sessions": {
+    "s_200008c709e478": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250ef-e65f-7c01-9cec-1ec1207721e3",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_3bc79d264e3dfb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "57c167f5-0cf3-4d43-ae27-9d5e59b2460f",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

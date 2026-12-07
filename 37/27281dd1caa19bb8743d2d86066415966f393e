@@ -1,0 +1,27 @@
+src/renderer/src/components/settings/BmkbSettingsCard.tsx
+  s_c41ca288cfe961::t_0648187988bbad 1-224
+docs-notes/REPORT-bmkb-settings-card-20261203.md
+  s_c41ca288cfe961::t_c2145f82062ccb 1-93
+src/renderer/src/components/settings/integrations/IntegrationsPane.tsx
+  s_c41ca288cfe961::t_b50effc76e576e 7
+  s_c41ca288cfe961::t_0e2468cff37412 27
+src/renderer/src/components/settings/BmkbSettingsCard.test.tsx
+  s_c41ca288cfe961::t_a3d7ba0b6466da 107,114-116
+  s_c41ca288cfe961::t_24f3f718367244 1-106,108-113,117-199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3727281dd1caa19bb8743d2d86066415966f393e",
+  "prompts": {},
+  "sessions": {
+    "s_c41ca288cfe961": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "74666de0-aaa6-466c-9266-1bd3c41ec5c2",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "test <test@example.com>"
+    }
+  }
+}

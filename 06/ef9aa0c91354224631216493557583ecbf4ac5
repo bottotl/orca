@@ -1,0 +1,26 @@
+src/renderer/src/components/ui/tabs.tsx
+  s_57250a7575f06e::t_8a18f328b44b3e 66-73,85
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.test.tsx
+  s_57250a7575f06e::t_a7c39e85a9fdc7 229-231,258-260
+  s_57250a7575f06e::t_9bf1cd720c6be0 228,232-252,254-257,261-262
+  s_57250a7575f06e::t_3059c1d3b7626d 253
+src/renderer/src/components/magpie/ModelSourceTabs.tsx
+  s_57250a7575f06e::t_9bf1cd720c6be0 23,25-26,28-29
+  s_57250a7575f06e::t_8a18f328b44b3e 24,27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "06ef9aa0c91354224631216493557583ecbf4ac5",
+  "prompts": {},
+  "sessions": {
+    "s_57250a7575f06e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f4d-bdf9-7753-98bb-2a3aec388d09",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

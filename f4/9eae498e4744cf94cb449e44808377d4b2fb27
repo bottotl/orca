@@ -1,0 +1,59 @@
+docs/design/uber-agent-skills-baymax-inventory.md
+  s_1d6d95e001fb40::t_7daa27eb43f6e0 222
+src/main/runtime/rpc/methods/skills/managed-skill-methods.ts
+  s_1d6d95e001fb40::t_4aa0f1db518f0d 6-9,43-51,58
+src/main/usage/managed-skill-resource-usage.ts
+  s_1d6d95e001fb40::t_b44b54c9102e81 11,14-63,97-98,131-132
+src/main/usage/official-skill-quality.test.ts
+  s_1d6d95e001fb40::t_56bd647b3f064a 40-60,112-116,118,120-123,129,131,136-139
+src/main/usage/official-skill-quality.ts
+  s_1d6d95e001fb40::t_1dbf6b54a127a8 7-8,16,19-20,38,44-47,60-63,72,77,91-92,95-101,103-107,113,116-117,122-127,130,144-147,169-170,174,191
+src/main/usage/session-context-cost.test.ts
+  s_1d6d95e001fb40::t_c60bda4e818e1e 105,108-110,119-150,155-156,163-178,180,396-411,441-444,451-452,456-459,682-693
+src/main/usage/session-context-cost.ts
+  s_1d6d95e001fb40::t_7007b13b680056 13-14,109-112
+src/main/usage/session-context-journal-cost.ts
+  s_1d6d95e001fb40::t_1f1c57b95c5e6c 14-15,130,132-136,138-148,153,160,163,165,175,180,204,207-209,219,287
+src/main/usage/session-skill-shell-read.ts
+  s_1d6d95e001fb40::t_62c7a32fa946f8 4-21
+src/main/usage/session-turn-usage-store.ts
+  s_1d6d95e001fb40::t_3f5f336d98bfe1 156-157
+src/main/usage/session-usage-hooks.ts
+  s_1d6d95e001fb40::t_e371f26384ed41 3-8,16-30,45,71-74,79-80,90-101
+src/main/usage/skill-catalog-usage.test.ts
+  s_1d6d95e001fb40::t_c4245af2dd72ac 21,28-53,83-93,220-221,227-244,253,315,320,325,330,336,452
+src/main/usage/skill-ops-replay.test.ts
+  s_1d6d95e001fb40::t_a793f30c8c1a24 37,107-112,335-342,349
+src/main/usage/skill-trajectory-evaluation.ts
+  s_1d6d95e001fb40::t_5b2cc41ad8dcf4 7
+src/main/usage/skill-usage-event.test.ts
+  s_1d6d95e001fb40::t_5eafafc39fedff 1-75
+src/main/usage/skill-usage-event.ts
+  s_1d6d95e001fb40::t_727c2d95bdb9a6 1-62
+src/main/usage/skill-usage-observations.ts
+  s_1d6d95e001fb40::t_ccc953533b3467 104-105,110-111,114,125-133,135-150,162
+src/renderer/src/components/skills/catalog/platform-skill-overview.ts
+  s_1d6d95e001fb40::t_b270f2e4ea3f6e 67,71-74
+src/renderer/src/web/skill-workshop-usage.ts
+  s_1d6d95e001fb40::t_fcc9c0ede0ad7d 29-38,103-104
+src/shared/session-usage/official-skill-quality.ts
+  s_1d6d95e001fb40::t_e3162a8f4c3961 3,9-12
+src/shared/session-usage/session-context-cost.ts
+  s_1d6d95e001fb40::t_1a7e416c6da23d 39-47,66-67,135,156-158,166-168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f49eae498e4744cf94cb449e44808377d4b2fb27",
+  "prompts": {},
+  "sessions": {
+    "s_1d6d95e001fb40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2466c-9eb4-7dd2-922d-671a98c55b18",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

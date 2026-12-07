@@ -1,0 +1,19 @@
+src/main/usage/skill-usage-event.ts
+  s_e1552e4b3a3287::t_a5e1f234132dbf 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b5822419adb532c52b1273267c370e31b1747398",
+  "prompts": {},
+  "sessions": {
+    "s_e1552e4b3a3287": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b5e-59d5-76a1-8f87-1778e8c8948b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

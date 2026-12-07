@@ -1,0 +1,1627 @@
+resources/licenses/multica/vendored-source-manifest.json
+  s_1d6d95e001fb40::t_6ea54705488cdd 1-6689
+vendor/multica/packages/core/agents/builder-protocol.ts
+  s_1d6d95e001fb40::t_51b0c416513275 1-315
+vendor/multica/packages/core/agents/constants.ts
+  s_1d6d95e001fb40::t_1cd09c172f1755 1-27
+vendor/multica/packages/core/agents/conversation-starters.ts
+  s_1d6d95e001fb40::t_292fd2b3ab25c8 1-24
+vendor/multica/packages/core/agents/derive-presence.ts
+  s_1d6d95e001fb40::t_fd1ce4180f34a8 1-171
+vendor/multica/packages/core/agents/draft.ts
+  s_1d6d95e001fb40::t_adba959e702be7 1-286
+vendor/multica/packages/core/agents/effective-access.ts
+  s_1d6d95e001fb40::t_c2ee7a4696e688 1-71
+vendor/multica/packages/core/agents/failure-reason.ts
+  s_1d6d95e001fb40::t_37c37444636c31 1-25
+vendor/multica/packages/core/agents/index.ts
+  s_1d6d95e001fb40::t_e5d2806e5e66da 1-22
+vendor/multica/packages/core/agents/manual-draft-store.ts
+  s_1d6d95e001fb40::t_7a45a65d70fa28 1-91
+vendor/multica/packages/core/agents/mcp-support.ts
+  s_1d6d95e001fb40::t_9d18806911fa0b 1-38
+vendor/multica/packages/core/agents/openclaw-runtime-config.ts
+  s_1d6d95e001fb40::t_9706d7114086cb 1-103
+vendor/multica/packages/core/agents/qoder-runtime-config.ts
+  s_1d6d95e001fb40::t_9c1e4aeafef98a 1-20
+vendor/multica/packages/core/agents/queries.ts
+  s_1d6d95e001fb40::t_7d4269990920e1 1-188
+vendor/multica/packages/core/agents/runtime-binding.ts
+  s_1d6d95e001fb40::t_29b6bb920baea9 1-16
+vendor/multica/packages/core/agents/stored-draft.ts
+  s_1d6d95e001fb40::t_c5895202b468f1 1-67
+vendor/multica/packages/core/agents/types.ts
+  s_1d6d95e001fb40::t_2976d979a092cf 1-50
+vendor/multica/packages/core/agents/use-agent-activity.ts
+  s_1d6d95e001fb40::t_720cd0e48523e1 1-253
+vendor/multica/packages/core/agents/use-agent-presence.ts
+  s_1d6d95e001fb40::t_19712a3603275f 1-162
+vendor/multica/packages/core/agents/use-update-agent-allowlist.ts
+  s_1d6d95e001fb40::t_e8177042a743d4 1-53
+vendor/multica/packages/core/agents/use-workspace-agent-availability.ts
+  s_1d6d95e001fb40::t_bb72b01e87d6ec 1-56
+vendor/multica/packages/core/agents/use-workspace-presence-prefetch.ts
+  s_1d6d95e001fb40::t_2d83b5712689d8 1-29
+vendor/multica/packages/core/agents/visibility-label.ts
+  s_1d6d95e001fb40::t_597b8163b6e61c 1-40
+vendor/multica/packages/core/analytics/benign-exceptions.ts
+  s_1d6d95e001fb40::t_c3284acad9b101 1-52
+vendor/multica/packages/core/analytics/exception-dedupe.ts
+  s_1d6d95e001fb40::t_cb0696c5d73d01 1-193
+vendor/multica/packages/core/analytics/index.ts
+  s_1d6d95e001fb40::t_ecd5725ff8d81c 1-451
+vendor/multica/packages/core/analytics/redact-exception.ts
+  s_1d6d95e001fb40::t_7d82a5aafe916f 1-61
+vendor/multica/packages/core/api/client.ts
+  s_1d6d95e001fb40::t_1f5e7d39b51a71 1-6744
+vendor/multica/packages/core/api/index.ts
+  s_1d6d95e001fb40::t_ff4d1865dc19a1 1-54
+vendor/multica/packages/core/api/realtime-observer.ts
+  s_1d6d95e001fb40::t_98ed1eb4b26bde 1-94
+vendor/multica/packages/core/api/request-observer.ts
+  s_1d6d95e001fb40::t_afc99db9022de8 1-30
+vendor/multica/packages/core/api/schema.ts
+  s_1d6d95e001fb40::t_6cdb985195c47d 1-55
+vendor/multica/packages/core/api/schemas.ts
+  s_1d6d95e001fb40::t_b5ec23e19966a1 1-5396
+vendor/multica/packages/core/api/ws-client.ts
+  s_1d6d95e001fb40::t_814d068fac6e94 1-303
+vendor/multica/packages/core/appearance/anchors.ts
+  s_1d6d95e001fb40::t_6bbd33043d0b6d 1-91
+vendor/multica/packages/core/appearance/built-in-themes.ts
+  s_1d6d95e001fb40::t_6caa869e787191 1-979
+vendor/multica/packages/core/appearance/embed-tokens.ts
+  s_1d6d95e001fb40::t_913310382887a3 1-205
+vendor/multica/packages/core/appearance/index.ts
+  s_1d6d95e001fb40::t_25dd298ce868f9 1-394
+vendor/multica/packages/core/appearance/installed-themes.ts
+  s_1d6d95e001fb40::t_7cc75ed4dc5b2b 1-164
+vendor/multica/packages/core/appearance/local-fonts.ts
+  s_1d6d95e001fb40::t_5351dfead0b6d6 1-95
+vendor/multica/packages/core/appearance/palette.ts
+  s_1d6d95e001fb40::t_586d699e75d1d8 1-118
+vendor/multica/packages/core/appearance/safe-mode.ts
+  s_1d6d95e001fb40::t_7186fad4d3ed1d 1-48
+vendor/multica/packages/core/appearance/theme-archive.ts
+  s_1d6d95e001fb40::t_5e78ebe85def05 1-168
+vendor/multica/packages/core/appearance/theme-css.ts
+  s_1d6d95e001fb40::t_4afc35042b803c 1-238
+vendor/multica/packages/core/appearance/theme-export.ts
+  s_1d6d95e001fb40::t_b25af11a3d0db3 1-69
+vendor/multica/packages/core/appearance/theme-package.ts
+  s_1d6d95e001fb40::t_af62241b6d06a4 1-336
+vendor/multica/packages/core/appearance/theme-variables.ts
+  s_1d6d95e001fb40::t_3b4f3d78db676c 1-421
+vendor/multica/packages/core/appearance/themes.ts
+  s_1d6d95e001fb40::t_21c98679c2eec8 1-280
+vendor/multica/packages/core/attachments/image-sequence.ts
+  s_1d6d95e001fb40::t_fed26539fb5162 1-520
+vendor/multica/packages/core/auth/index.ts
+  s_1d6d95e001fb40::t_e2dd629e02723e 1-40
+vendor/multica/packages/core/auth/store.ts
+  s_1d6d95e001fb40::t_92f528139f4c8c 1-208
+vendor/multica/packages/core/auth/utils.ts
+  s_1d6d95e001fb40::t_0446c7e64053d2 1-21
+vendor/multica/packages/core/autopilots/queries.ts
+  s_1d6d95e001fb40::t_6290e9e4691105 1-121
+vendor/multica/packages/core/billing/app-call-limit.ts
+  s_1d6d95e001fb40::t_cd5e5e1d42ff86 1-66
+vendor/multica/packages/core/billing/guest-limit.ts
+  s_1d6d95e001fb40::t_29b631ff5356b3 1-51
+vendor/multica/packages/core/billing/index.ts
+  s_1d6d95e001fb40::t_94704ee4577a7a 1-12
+vendor/multica/packages/core/billing/member-limit.ts
+  s_1d6d95e001fb40::t_9c1cec814d93f6 1-261
+vendor/multica/packages/core/billing/mutations.ts
+  s_1d6d95e001fb40::t_3dc54e816eaec1 1-79
+vendor/multica/packages/core/billing/paid-features.ts
+  s_1d6d95e001fb40::t_e870f08461827f 1-113
+vendor/multica/packages/core/billing/queries.ts
+  s_1d6d95e001fb40::t_2e464b92e0a860 1-108
+vendor/multica/packages/core/billing/recovery.ts
+  s_1d6d95e001fb40::t_47754eaee02a0e 1-73
+vendor/multica/packages/core/billing/storage-limit.ts
+  s_1d6d95e001fb40::t_9d545beec390aa 1-119
+vendor/multica/packages/core/billing/trial-notice-store.ts
+  s_1d6d95e001fb40::t_0064d2b8626630 1-69
+vendor/multica/packages/core/billing/trial.ts
+  s_1d6d95e001fb40::t_a042da703544c2 1-416
+vendor/multica/packages/core/billing/workspace-subscription-mutations.ts
+  s_1d6d95e001fb40::t_a23718bd2a4ef6 1-151
+vendor/multica/packages/core/billing/workspace-subscription-queries.ts
+  s_1d6d95e001fb40::t_f21a384f672aef 1-89
+vendor/multica/packages/core/chat/index.ts
+  s_1d6d95e001fb40::t_00fba68020e3ea 1-40
+vendor/multica/packages/core/chat/recent-context-store.ts
+  s_1d6d95e001fb40::t_1cfbcb6fc98a21 1-115
+vendor/multica/packages/core/chat/store.ts
+  s_1d6d95e001fb40::t_faaa1553a4f0c8 1-799
+vendor/multica/packages/core/config/index.ts
+  s_1d6d95e001fb40::t_94768d7bbd85b5 1-170
+vendor/multica/packages/core/constants/upload.ts
+  s_1d6d95e001fb40::t_2c51c908beab2b 1
+vendor/multica/packages/core/docs/client.test.ts
+  s_1d6d95e001fb40::t_5a5c21fa1cad69 1-194
+vendor/multica/packages/core/docs/deletion-permissions.test.ts
+  s_1d6d95e001fb40::t_54ec0e6f5fde7e 1-36
+vendor/multica/packages/core/docs/deletion-permissions.ts
+  s_1d6d95e001fb40::t_3e4240f0e231ae 1-19
+vendor/multica/packages/core/docs/draft-store.ts
+  s_1d6d95e001fb40::t_67dac34f555038 1-26
+vendor/multica/packages/core/docs/index.ts
+  s_1d6d95e001fb40::t_e2463155c0661d 1-6
+vendor/multica/packages/core/docs/mutations.ts
+  s_1d6d95e001fb40::t_c91abb79482cab 1-181
+vendor/multica/packages/core/docs/queries.ts
+  s_1d6d95e001fb40::t_85354819bfd54f 1-74
+vendor/multica/packages/core/docs/realtime.test.ts
+  s_1d6d95e001fb40::t_a6a2979d24860f 1-96
+vendor/multica/packages/core/docs/realtime.ts
+  s_1d6d95e001fb40::t_ce8122ce11cf17 1-71
+vendor/multica/packages/core/docs/schemas.ts
+  s_1d6d95e001fb40::t_031c20d7aa080d 1-222
+vendor/multica/packages/core/docs/tree.test.ts
+  s_1d6d95e001fb40::t_9ca21f4b3b7618 1-28
+vendor/multica/packages/core/docs/tree.ts
+  s_1d6d95e001fb40::t_6fb2eb3c3e4b01 1-26
+vendor/multica/packages/core/drafts/cleanup-registry.ts
+  s_1d6d95e001fb40::t_c044cf3dba4444 1-106
+vendor/multica/packages/core/drafts/create-draft-store.ts
+  s_1d6d95e001fb40::t_d05ae7268bc16a 1-113
+vendor/multica/packages/core/drafts/draft-upload.ts
+  s_1d6d95e001fb40::t_de9ff372e3911b 1-147
+vendor/multica/packages/core/drafts/index.ts
+  s_1d6d95e001fb40::t_22a06ed26c24f9 1-3
+vendor/multica/packages/core/drafts/register-all-drafts.ts
+  s_1d6d95e001fb40::t_a30cd5663c15cc 1-33
+vendor/multica/packages/core/drafts/reply-annotation.ts
+  s_1d6d95e001fb40::t_813e3cd75d1bfe 1-93
+vendor/multica/packages/core/drafts/upload-coordinator.ts
+  s_1d6d95e001fb40::t_7748f8c1082ff3 1-131
+vendor/multica/packages/core/feature-flags/index.ts
+  s_1d6d95e001fb40::t_2254baabf41634 1
+vendor/multica/packages/core/feature-flags/keys.ts
+  s_1d6d95e001fb40::t_a1a41e1f179e23 1-13
+vendor/multica/packages/core/feedback/draft-store.ts
+  s_1d6d95e001fb40::t_7707a9c19fc6f4 1-11
+vendor/multica/packages/core/github/connection-event.ts
+  s_1d6d95e001fb40::t_c10006da3d2721 1-6
+vendor/multica/packages/core/github/connection-store.ts
+  s_1d6d95e001fb40::t_cfe8ddc7c412f8 1-43
+vendor/multica/packages/core/github/index.ts
+  s_1d6d95e001fb40::t_3359f3f5ad163c 1-9
+vendor/multica/packages/core/github/mutations.ts
+  s_1d6d95e001fb40::t_2be13c7069cffc 1-41
+vendor/multica/packages/core/github/pull-request-status.ts
+  s_1d6d95e001fb40::t_06b05c2a59e286 1-245
+vendor/multica/packages/core/github/queries.ts
+  s_1d6d95e001fb40::t_e47570ea92e373 1-67
+vendor/multica/packages/core/github/repo-ref.ts
+  s_1d6d95e001fb40::t_972b2945d48af2 1-131
+vendor/multica/packages/core/github/settings.ts
+  s_1d6d95e001fb40::t_6bfb0c5c975f18 1-53
+vendor/multica/packages/core/github/stars.ts
+  s_1d6d95e001fb40::t_3339452642228b 1-47
+vendor/multica/packages/core/github/use-github-settings.ts
+  s_1d6d95e001fb40::t_6eb18a296b2e88 1-16
+vendor/multica/packages/core/hooks.tsx
+  s_1d6d95e001fb40::t_1c28a62677406f 1-17
+vendor/multica/packages/core/hooks/use-file-upload.ts
+  s_1d6d95e001fb40::t_4dcf6dff8ba564 1-101
+vendor/multica/packages/core/i18n/create-i18n.ts
+  s_1d6d95e001fb40::t_bbb9909ae941a9 1-23
+vendor/multica/packages/core/i18n/provider.tsx
+  s_1d6d95e001fb40::t_305ea3f940c29e 1-54
+vendor/multica/packages/core/i18n/react.ts
+  s_1d6d95e001fb40::t_942abb36e74f88 1
+vendor/multica/packages/core/inbox/filters.ts
+  s_1d6d95e001fb40::t_2dc242be6fb746 1-666
+vendor/multica/packages/core/inbox/group.ts
+  s_1d6d95e001fb40::t_3fb3428f1ade7f 1-84
+vendor/multica/packages/core/inbox/index.ts
+  s_1d6d95e001fb40::t_c76003d8630b89 1-5
+vendor/multica/packages/core/inbox/mutations.ts
+  s_1d6d95e001fb40::t_d24dfc7cdbe2a4 1-497
+vendor/multica/packages/core/inbox/queries.ts
+  s_1d6d95e001fb40::t_43cfa2800c6f16 1-243
+vendor/multica/packages/core/inbox/retry.ts
+  s_1d6d95e001fb40::t_264a97c05629c7 1-57
+vendor/multica/packages/core/inbox/selection-store.ts
+  s_1d6d95e001fb40::t_fc68ecf83950c0 1-299
+vendor/multica/packages/core/inbox/snooze.ts
+  s_1d6d95e001fb40::t_e79c2b197e7cad 1-96
+vendor/multica/packages/core/inbox/ws-updaters.ts
+  s_1d6d95e001fb40::t_400d1efcf3ea1f 1-272
+vendor/multica/packages/core/index.ts
+  s_1d6d95e001fb40::t_5bbd866ab7f37e 1
+vendor/multica/packages/core/issue-statuses/hooks.ts
+  s_1d6d95e001fb40::t_f85fb5cb665136 1-32
+vendor/multica/packages/core/issue-statuses/index.ts
+  s_1d6d95e001fb40::t_2130f113d910fd 1-2
+vendor/multica/packages/core/issue-statuses/queries.ts
+  s_1d6d95e001fb40::t_0462d2ed7342c1 1-230
+vendor/multica/packages/core/issue-views/baseline.ts
+  s_1d6d95e001fb40::t_fb41952f3ff25f 1-213
+vendor/multica/packages/core/issue-workflows/hooks.ts
+  s_1d6d95e001fb40::t_bbaca6d34350b8 1-49
+vendor/multica/packages/core/issue-workflows/index.ts
+  s_1d6d95e001fb40::t_06e6c6de95315e 1-3
+vendor/multica/packages/core/issue-workflows/mutations.ts
+  s_1d6d95e001fb40::t_7baa59ce800221 1-107
+vendor/multica/packages/core/issue-workflows/queries.ts
+  s_1d6d95e001fb40::t_7b129dfeb29a6e 1-197
+vendor/multica/packages/core/issues/cache-coordinator.ts
+  s_1d6d95e001fb40::t_5d4b15b17cf905 1-735
+vendor/multica/packages/core/issues/cache-helpers.ts
+  s_1d6d95e001fb40::t_23cbfb70ae6ab7 1-211
+vendor/multica/packages/core/issues/canonical-id.ts
+  s_1d6d95e001fb40::t_d846ff24b5d901 1-153
+vendor/multica/packages/core/issues/comment-deletion.ts
+  s_1d6d95e001fb40::t_4000d5d4b6e43b 1-103
+vendor/multica/packages/core/issues/comment-trigger-outcomes.ts
+  s_1d6d95e001fb40::t_408b69dec3400c 1-84
+vendor/multica/packages/core/issues/config/index.ts
+  s_1d6d95e001fb40::t_ff84a3f2143e0a 1-9
+vendor/multica/packages/core/issues/config/priority.ts
+  s_1d6d95e001fb40::t_6bc09ed33fbb8d 1-41
+vendor/multica/packages/core/issues/config/status.ts
+  s_1d6d95e001fb40::t_43e415a7969724 1-69
+vendor/multica/packages/core/issues/date.ts
+  s_1d6d95e001fb40::t_4e9f6853724b0d 1-97
+vendor/multica/packages/core/issues/delete-cache.ts
+  s_1d6d95e001fb40::t_98088c04a48a13 1-221
+vendor/multica/packages/core/issues/deletion-permissions.ts
+  s_1d6d95e001fb40::t_951855183ec38d 1-21
+vendor/multica/packages/core/issues/index.ts
+  s_1d6d95e001fb40::t_10761a4a42b676 1-24
+vendor/multica/packages/core/issues/mutations.ts
+  s_1d6d95e001fb40::t_5ab3604261f289 1-1320
+vendor/multica/packages/core/issues/projection-refresh.ts
+  s_1d6d95e001fb40::t_eb2885f7fd843f 1-51
+vendor/multica/packages/core/issues/queries.ts
+  s_1d6d95e001fb40::t_3630ffe9a1ac7d 1-753
+vendor/multica/packages/core/issues/read-state.ts
+  s_1d6d95e001fb40::t_024b34e0ed2cc9 1-42
+vendor/multica/packages/core/issues/run-steering.ts
+  s_1d6d95e001fb40::t_710824ca5b363e 1-126
+vendor/multica/packages/core/issues/sidebar-list.ts
+  s_1d6d95e001fb40::t_b0df91a418ad32 1-337
+vendor/multica/packages/core/issues/status-category.ts
+  s_1d6d95e001fb40::t_f80d0f984fb732 1-198
+vendor/multica/packages/core/issues/store.ts
+  s_1d6d95e001fb40::t_303da6fba9bc88 1-13
+vendor/multica/packages/core/issues/stores/actor-issues-view-store.ts
+  s_1d6d95e001fb40::t_4bf580d4937168 1-48
+vendor/multica/packages/core/issues/stores/assignee-picks-store.ts
+  s_1d6d95e001fb40::t_fabce92a975039 1-84
+vendor/multica/packages/core/issues/stores/comment-collapse-store.ts
+  s_1d6d95e001fb40::t_b1c612e1eb0818 1-65
+vendor/multica/packages/core/issues/stores/comment-composer-store.ts
+  s_1d6d95e001fb40::t_b061106cc57724 1-53
+vendor/multica/packages/core/issues/stores/comment-draft-store.ts
+  s_1d6d95e001fb40::t_2bea3f608b75de 1-408
+vendor/multica/packages/core/issues/stores/create-mode-store.ts
+  s_1d6d95e001fb40::t_c6786d564d0f8f 1-61
+vendor/multica/packages/core/issues/stores/date-filter.ts
+  s_1d6d95e001fb40::t_2bf6bd1e2025e3 1-104
+vendor/multica/packages/core/issues/stores/draft-store.ts
+  s_1d6d95e001fb40::t_2f28d19d32d9eb 1-403
+vendor/multica/packages/core/issues/stores/filter-tree.ts
+  s_1d6d95e001fb40::t_acd9d877993d59 1-656
+vendor/multica/packages/core/issues/stores/index.ts
+  s_1d6d95e001fb40::t_1659aa0a95f160 1-94
+vendor/multica/packages/core/issues/stores/issue-opening-store.ts
+  s_1d6d95e001fb40::t_33666718879198 1-34
+vendor/multica/packages/core/issues/stores/issue-sidebar-sections-store.ts
+  s_1d6d95e001fb40::t_90866d3d433a37 1-103
+vendor/multica/packages/core/issues/stores/issues-scope-store.ts
+  s_1d6d95e001fb40::t_97322d26f3130e 1-58
+vendor/multica/packages/core/issues/stores/my-issues-view-store.ts
+  s_1d6d95e001fb40::t_562480d6cceb1f 1-71
+vendor/multica/packages/core/issues/stores/quick-create-store.ts
+  s_1d6d95e001fb40::t_7860f9df3e5ec4 1-114
+vendor/multica/packages/core/issues/stores/recent-issues-store.ts
+  s_1d6d95e001fb40::t_b26b7afb2cb81b 1-110
+vendor/multica/packages/core/issues/stores/resolved-expand-store.ts
+  s_1d6d95e001fb40::t_a644f9b5f47d81 1-66
+vendor/multica/packages/core/issues/stores/selection-store.ts
+  s_1d6d95e001fb40::t_736392cd7f1ee6 1-35
+vendor/multica/packages/core/issues/stores/sidebar-kept-store.ts
+  s_1d6d95e001fb40::t_406f0db3d3df64 1-37
+vendor/multica/packages/core/issues/stores/sidebar-tree-store.ts
+  s_1d6d95e001fb40::t_a4ba1b4d024a31 1-226
+vendor/multica/packages/core/issues/stores/sub-issue-display-store.ts
+  s_1d6d95e001fb40::t_09b5180c63886b 1-81
+vendor/multica/packages/core/issues/stores/sub-issues-collapse-store.ts
+  s_1d6d95e001fb40::t_7c4c6fa45ef540 1-29
+vendor/multica/packages/core/issues/stores/surface-view-store.ts
+  s_1d6d95e001fb40::t_00929846ffbf2d 1-243
+vendor/multica/packages/core/issues/stores/view-store-context.tsx
+  s_1d6d95e001fb40::t_797a636e79e26c 1-35
+vendor/multica/packages/core/issues/stores/view-store.ts
+  s_1d6d95e001fb40::t_9bdecd7810a0a2 1-1042
+vendor/multica/packages/core/issues/sub-issue-create.ts
+  s_1d6d95e001fb40::t_0b476667209a44 1-49
+vendor/multica/packages/core/issues/subscribed.ts
+  s_1d6d95e001fb40::t_44fd663d99793a 1-38
+vendor/multica/packages/core/issues/surface/membership.ts
+  s_1d6d95e001fb40::t_96778cd69237ca 1-139
+vendor/multica/packages/core/issues/surface/scope.ts
+  s_1d6d95e001fb40::t_1436269ec75318 1-81
+vendor/multica/packages/core/issues/timeline-sort.ts
+  s_1d6d95e001fb40::t_cb577b149bb2f7 1-22
+vendor/multica/packages/core/issues/unread.ts
+  s_1d6d95e001fb40::t_e961088dd30796 1-108
+vendor/multica/packages/core/issues/use-issue-deletion.ts
+  s_1d6d95e001fb40::t_4391068a7408bd 1-21
+vendor/multica/packages/core/issues/wakeups.ts
+  s_1d6d95e001fb40::t_4ca3f368631cc0 1-232
+vendor/multica/packages/core/issues/workdir.ts
+  s_1d6d95e001fb40::t_ca8e174ff20492 1-68
+vendor/multica/packages/core/issues/ws-updaters.ts
+  s_1d6d95e001fb40::t_abdd664e75eb41 1-898
+vendor/multica/packages/core/labels/queries.ts
+  s_1d6d95e001fb40::t_47ac3228c7b797 1-45
+vendor/multica/packages/core/logger.ts
+  s_1d6d95e001fb40::t_025d83fd0c9961 1-51
+vendor/multica/packages/core/markdown/index.ts
+  s_1d6d95e001fb40::t_2749fcf2707612 1
+vendor/multica/packages/core/markdown/mention-boundary.ts
+  s_1d6d95e001fb40::t_157f6a15e5b25d 1-66
+vendor/multica/packages/core/modals/index.ts
+  s_1d6d95e001fb40::t_2c6fba8626306c 1
+vendor/multica/packages/core/modals/store.ts
+  s_1d6d95e001fb40::t_afbb92b02fd54c 1-53
+vendor/multica/packages/core/paths/hooks.tsx
+  s_1d6d95e001fb40::t_62ba5ed150bfbf 1-70
+vendor/multica/packages/core/paths/index.ts
+  s_1d6d95e001fb40::t_13a6b5041f1b3d 1-4
+vendor/multica/packages/core/paths/paths.ts
+  s_1d6d95e001fb40::t_baca91ff7367c4 1-146
+vendor/multica/packages/core/paths/reserved-slugs.ts
+  s_1d6d95e001fb40::t_463b7941e71199 1-384
+vendor/multica/packages/core/paths/route-icons.ts
+  s_1d6d95e001fb40::t_38fe7599f3cbb8 1-146
+vendor/multica/packages/core/paths/spaces.ts
+  s_1d6d95e001fb40::t_1da4343253b97f 1-57
+vendor/multica/packages/core/paths/workspace-slugs.ts
+  s_1d6d95e001fb40::t_4008c1add1d3e4 1-65
+vendor/multica/packages/core/permissions/index.ts
+  s_1d6d95e001fb40::t_883b8c5594e08c 1-2
+vendor/multica/packages/core/permissions/rules.ts
+  s_1d6d95e001fb40::t_a9bb6e100c4f0c 1-272
+vendor/multica/packages/core/permissions/types.ts
+  s_1d6d95e001fb40::t_40890a99402d61 1-53
+vendor/multica/packages/core/permissions/use-current-member.ts
+  s_1d6d95e001fb40::t_f87c7584299582 1-47
+vendor/multica/packages/core/pins/index.ts
+  s_1d6d95e001fb40::t_2f82b35773f588 1-2
+vendor/multica/packages/core/pins/mutations.ts
+  s_1d6d95e001fb40::t_250bc85e421d0d 1-69
+vendor/multica/packages/core/pins/queries.ts
+  s_1d6d95e001fb40::t_c85bb97cc09d16 1-14
+vendor/multica/packages/core/platform/index.ts
+  s_1d6d95e001fb40::t_a1cf600c745877 1-2
+vendor/multica/packages/core/platform/session-cleanup.ts
+  s_1d6d95e001fb40::t_a670a3e346dc78 1-78
+vendor/multica/packages/core/platform/storage-cleanup.ts
+  s_1d6d95e001fb40::t_be9d76af01ddc2 1-80
+vendor/multica/packages/core/platform/storage.ts
+  s_1d6d95e001fb40::t_188087f7cb482f 1-18
+vendor/multica/packages/core/platform/workspace-storage.ts
+  s_1d6d95e001fb40::t_a5971dfd3ad688 1-117
+vendor/multica/packages/core/plugins/index.ts
+  s_1d6d95e001fb40::t_56a5e7c55c6d3b 1-2
+vendor/multica/packages/core/plugins/mutations.ts
+  s_1d6d95e001fb40::t_09e20cc0beb152 1-138
+vendor/multica/packages/core/plugins/queries.ts
+  s_1d6d95e001fb40::t_b45116b17bd633 1-82
+vendor/multica/packages/core/projects/activity.ts
+  s_1d6d95e001fb40::t_927bae4721b421 1-6
+vendor/multica/packages/core/projects/config.ts
+  s_1d6d95e001fb40::t_754c37936d4701 1-39
+vendor/multica/packages/core/projects/deletion-permissions.ts
+  s_1d6d95e001fb40::t_8e01591070ad46 1-20
+vendor/multica/packages/core/projects/draft-store.ts
+  s_1d6d95e001fb40::t_36634319279a82 1-37
+vendor/multica/packages/core/projects/index.ts
+  s_1d6d95e001fb40::t_b0e7799f021569 1-2
+vendor/multica/packages/core/projects/mutations.ts
+  s_1d6d95e001fb40::t_1ca41750948e10 1-181
+vendor/multica/packages/core/projects/queries.ts
+  s_1d6d95e001fb40::t_a5b150089ef1f4 1-78
+vendor/multica/packages/core/query-client.ts
+  s_1d6d95e001fb40::t_adc642908a41f3 1-46
+vendor/multica/packages/core/quick-actions/body.ts
+  s_1d6d95e001fb40::t_f418d846d3757f 1-19
+vendor/multica/packages/core/quick-actions/index.ts
+  s_1d6d95e001fb40::t_2de3f2e6fb9d7c 1-3
+vendor/multica/packages/core/quick-actions/mutations.ts
+  s_1d6d95e001fb40::t_76da0819e575ea 1-77
+vendor/multica/packages/core/quick-actions/queries.ts
+  s_1d6d95e001fb40::t_fec0b0baeefd05 1-24
+vendor/multica/packages/core/realtime/coalesced-refresh.ts
+  s_1d6d95e001fb40::t_27abfaafc1f03f 1-179
+vendor/multica/packages/core/runtimes/access.ts
+  s_1d6d95e001fb40::t_74eb4ac4d25325 1-33
+vendor/multica/packages/core/runtimes/cli-version.ts
+  s_1d6d95e001fb40::t_65924be95a54b2 1-180
+vendor/multica/packages/core/runtimes/commands.ts
+  s_1d6d95e001fb40::t_e280fd900318c5 1-49
+vendor/multica/packages/core/runtimes/custom-pricing-store.ts
+  s_1d6d95e001fb40::t_cde13ab51ba667 1-56
+vendor/multica/packages/core/runtimes/derive-health.ts
+  s_1d6d95e001fb40::t_46d2aef3cffc80 1-29
+vendor/multica/packages/core/runtimes/display.ts
+  s_1d6d95e001fb40::t_6c6e1eb308cd77 1-68
+vendor/multica/packages/core/runtimes/index.ts
+  s_1d6d95e001fb40::t_0557f74e87c745 1-14
+vendor/multica/packages/core/runtimes/local-skills.ts
+  s_1d6d95e001fb40::t_c9e73363ba813b 1-110
+vendor/multica/packages/core/runtimes/models.ts
+  s_1d6d95e001fb40::t_a6010add639705 1-157
+vendor/multica/packages/core/runtimes/mutations.ts
+  s_1d6d95e001fb40::t_669c9c17f5bec2 1-101
+vendor/multica/packages/core/runtimes/profiles.ts
+  s_1d6d95e001fb40::t_129ec31831ec08 1-103
+vendor/multica/packages/core/runtimes/qoder-schema.ts
+  s_1d6d95e001fb40::t_89d5c6a420dd65 1-97
+vendor/multica/packages/core/runtimes/queries.ts
+  s_1d6d95e001fb40::t_9d7c87875fc1e0 1-74
+vendor/multica/packages/core/runtimes/schema.ts
+  s_1d6d95e001fb40::t_cf7b6e0dba2a95 1-43
+vendor/multica/packages/core/runtimes/types.ts
+  s_1d6d95e001fb40::t_cc3caa95e0073b 1-10
+vendor/multica/packages/core/runtimes/use-daemon-setup-commands.ts
+  s_1d6d95e001fb40::t_bb72573ffece20 1-10
+vendor/multica/packages/core/runtimes/use-runtime-health.ts
+  s_1d6d95e001fb40::t_49b542d5f1de2d 1-46
+vendor/multica/packages/core/search-index/client.ts
+  s_1d6d95e001fb40::t_799505425ba6ca 1-317
+vendor/multica/packages/core/search-index/index.ts
+  s_1d6d95e001fb40::t_9e3c90c15bbd86 1
+vendor/multica/packages/core/search-index/instance.ts
+  s_1d6d95e001fb40::t_e8b212c7223672 1-52
+vendor/multica/packages/core/search-index/protocol.ts
+  s_1d6d95e001fb40::t_f817b5ffc46688 1-46
+vendor/multica/packages/core/search-index/store.ts
+  s_1d6d95e001fb40::t_03a48c9a5bcb21 1-338
+vendor/multica/packages/core/search/cancelled-rank.ts
+  s_1d6d95e001fb40::t_880c133d6977fe 1-175
+vendor/multica/packages/core/security/redact-secrets.ts
+  s_1d6d95e001fb40::t_be4050d73e05ce 1-49
+vendor/multica/packages/core/shortcuts/definitions.ts
+  s_1d6d95e001fb40::t_754d02eb74457c 1-709
+vendor/multica/packages/core/shortcuts/index.ts
+  s_1d6d95e001fb40::t_da7f0c07003997 1-3
+vendor/multica/packages/core/shortcuts/platform.ts
+  s_1d6d95e001fb40::t_9d0c3e4d0dc76f 1-75
+vendor/multica/packages/core/shortcuts/store.ts
+  s_1d6d95e001fb40::t_fb20bc036ebf85 1-203
+vendor/multica/packages/core/star-prompt/index.ts
+  s_1d6d95e001fb40::t_b980e203d51ab0 1-119
+vendor/multica/packages/core/types/api.ts
+  s_1d6d95e001fb40::t_380f59e30c5148 1-696
+vendor/multica/packages/core/types/attachment-url.ts
+  s_1d6d95e001fb40::t_152f8e943218c3 1-189
+vendor/multica/packages/core/types/doc.ts
+  s_1d6d95e001fb40::t_1a8ee0995412ee 1-137
+vendor/multica/packages/core/types/events.ts
+  s_1d6d95e001fb40::t_65e7959095559a 1-789
+vendor/multica/packages/core/types/index.ts
+  s_1d6d95e001fb40::t_71938929bc16d8 1-485
+vendor/multica/packages/core/types/property.ts
+  s_1d6d95e001fb40::t_f84395eb6fe356 1-325
+vendor/multica/packages/core/types/quick-action.ts
+  s_1d6d95e001fb40::t_e6a0a49a72b4ae 1-100
+vendor/multica/packages/core/utils.ts
+  s_1d6d95e001fb40::t_28bd7a7a67c60b 1-94
+vendor/multica/packages/core/voice/history.ts
+  s_1d6d95e001fb40::t_979e156761ad2d 1-35
+vendor/multica/packages/core/voice/hotwords.ts
+  s_1d6d95e001fb40::t_e8ebd483dcf522 1-30
+vendor/multica/packages/core/voice/index.ts
+  s_1d6d95e001fb40::t_8bce566ab9a368 1-4
+vendor/multica/packages/core/voice/models.ts
+  s_1d6d95e001fb40::t_6abd71999a0234 1-56
+vendor/multica/packages/core/voice/session.ts
+  s_1d6d95e001fb40::t_4e844dc48878b9 1-529
+vendor/multica/packages/core/voice/store.ts
+  s_1d6d95e001fb40::t_20edba197903bf 1-131
+vendor/multica/packages/core/voice/text.ts
+  s_1d6d95e001fb40::t_5af40e4d9611d4 1-73
+vendor/multica/packages/core/weixin/schema.ts
+  s_1d6d95e001fb40::t_479cadec8aa1aa 1-72
+vendor/multica/packages/core/workspace/avatar-url.ts
+  s_1d6d95e001fb40::t_5f44e1f005587f 1-12
+vendor/multica/packages/core/workspace/hooks.ts
+  s_1d6d95e001fb40::t_0f64b3c11ed315 1-197
+vendor/multica/packages/core/workspace/queries.ts
+  s_1d6d95e001fb40::t_cdb8307be13f38 1-257
+vendor/multica/packages/ui/components/common/actor-avatar.tsx
+  s_1d6d95e001fb40::t_b57a30e1986817 1-102
+vendor/multica/packages/ui/components/common/copy-check-icon.tsx
+  s_1d6d95e001fb40::t_337da06c6dfc30 1-58
+vendor/multica/packages/ui/components/common/deferred-tooltip.tsx
+  s_1d6d95e001fb40::t_075bda76764e78 1-201
+vendor/multica/packages/ui/components/common/file-upload-button.tsx
+  s_1d6d95e001fb40::t_7783ec9564be09 1-67
+vendor/multica/packages/ui/components/common/icon-button.tsx
+  s_1d6d95e001fb40::t_ffab5bf0842295 1-92
+vendor/multica/packages/ui/components/common/multica-icon.tsx
+  s_1d6d95e001fb40::t_fe9d5042b40d55 1-112
+vendor/multica/packages/ui/components/common/shimmer-text.tsx
+  s_1d6d95e001fb40::t_0be47c5270eddc 1-29
+vendor/multica/packages/ui/components/common/submit-button.tsx
+  s_1d6d95e001fb40::t_3144bcda128490 1-138
+vendor/multica/packages/ui/components/common/tooltip-hint.tsx
+  s_1d6d95e001fb40::t_a762fa1eb76125 1-41
+vendor/multica/packages/ui/components/common/truncated-tooltip.tsx
+  s_1d6d95e001fb40::t_76e94d5ca88a51 1-173
+vendor/multica/packages/ui/components/ui/alert-dialog.tsx
+  s_1d6d95e001fb40::t_3ce01c40768b35 1-193
+vendor/multica/packages/ui/components/ui/badge.tsx
+  s_1d6d95e001fb40::t_8f02ccf46a5658 1-52
+vendor/multica/packages/ui/components/ui/button.tsx
+  s_1d6d95e001fb40::t_65aaf2890437f0 1-86
+vendor/multica/packages/ui/components/ui/checkbox.tsx
+  s_1d6d95e001fb40::t_9d51fa5862dc64 1-29
+vendor/multica/packages/ui/components/ui/collapsible.tsx
+  s_1d6d95e001fb40::t_5f7d45cb96a5f3 1-84
+vendor/multica/packages/ui/components/ui/context-menu.tsx
+  s_1d6d95e001fb40::t_18624e3e3a82c8 1-272
+vendor/multica/packages/ui/components/ui/data-table.tsx
+  s_1d6d95e001fb40::t_178292549c2f3a 1-778
+vendor/multica/packages/ui/components/ui/dialog.tsx
+  s_1d6d95e001fb40::t_d9cdfbb4c66e36 1-210
+vendor/multica/packages/ui/components/ui/dropdown-menu.tsx
+  s_1d6d95e001fb40::t_35ee5b89231c72 1-320
+vendor/multica/packages/ui/components/ui/empty.tsx
+  s_1d6d95e001fb40::t_60829b549dbb2b 1-106
+vendor/multica/packages/ui/components/ui/hover-card.tsx
+  s_1d6d95e001fb40::t_0abc9fae2bc1f2 1-81
+vendor/multica/packages/ui/components/ui/input-group.tsx
+  s_1d6d95e001fb40::t_b7636811977ef3 1-215
+vendor/multica/packages/ui/components/ui/input.tsx
+  s_1d6d95e001fb40::t_d64671bc40108d 1-20
+vendor/multica/packages/ui/components/ui/kbd.tsx
+  s_1d6d95e001fb40::t_2aa1e5f686fcc9 1-222
+vendor/multica/packages/ui/components/ui/popover.tsx
+  s_1d6d95e001fb40::t_c1a7d136480373 1-120
+vendor/multica/packages/ui/components/ui/progress.tsx
+  s_1d6d95e001fb40::t_1f4a05e32a7f2e 1-83
+vendor/multica/packages/ui/components/ui/select.tsx
+  s_1d6d95e001fb40::t_cb9cdb696d8c76 1-216
+vendor/multica/packages/ui/components/ui/separator.tsx
+  s_1d6d95e001fb40::t_82fdf7f42f9051 1-25
+vendor/multica/packages/ui/components/ui/sheet.tsx
+  s_1d6d95e001fb40::t_1730c13cea708e 1-147
+vendor/multica/packages/ui/components/ui/sidebar.tsx
+  s_1d6d95e001fb40::t_cff434e3389644 1-1055
+vendor/multica/packages/ui/components/ui/skeleton.tsx
+  s_1d6d95e001fb40::t_f036be5e9075f7 1-13
+vendor/multica/packages/ui/components/ui/spinner.tsx
+  s_1d6d95e001fb40::t_e92c81ebc7a59b 1-10
+vendor/multica/packages/ui/components/ui/table.tsx
+  s_1d6d95e001fb40::t_4c772923f83510 1-116
+vendor/multica/packages/ui/components/ui/tabs.tsx
+  s_1d6d95e001fb40::t_dcb02d63c09136 1-92
+vendor/multica/packages/ui/components/ui/textarea.tsx
+  s_1d6d95e001fb40::t_fa869c5d20973c 1-18
+vendor/multica/packages/ui/components/ui/time-input.tsx
+  s_1d6d95e001fb40::t_8eac666a74e592 1-269
+vendor/multica/packages/ui/components/ui/toggle.tsx
+  s_1d6d95e001fb40::t_f697b06bd6b66e 1-44
+vendor/multica/packages/ui/components/ui/tooltip.tsx
+  s_1d6d95e001fb40::t_cb3f76f7997718 1-150
+vendor/multica/packages/ui/hooks/use-context-menu-owner.ts
+  s_1d6d95e001fb40::t_49e0012bf4aca2 1-74
+vendor/multica/packages/ui/hooks/use-mobile.ts
+  s_1d6d95e001fb40::t_25b1ec94f0c36b 1-32
+vendor/multica/packages/ui/hooks/use-scroll-fade.ts
+  s_1d6d95e001fb40::t_6dbc00eb2975b5 1-103
+vendor/multica/packages/ui/icons/create-icon.ts
+  s_1d6d95e001fb40::t_0fe9388529dead 1-63
+vendor/multica/packages/ui/icons/glyphs.ts
+  s_1d6d95e001fb40::t_8cba4aac2fb567 1-273
+vendor/multica/packages/ui/icons/index.ts
+  s_1d6d95e001fb40::t_3349ba4c1a25cf 1-307
+vendor/multica/packages/ui/lib/avatar-emoji.ts
+  s_1d6d95e001fb40::t_b4340829aee39a 1-30
+vendor/multica/packages/ui/lib/avatar-size.ts
+  s_1d6d95e001fb40::t_d2afe6e3416e54 1-24
+vendor/multica/packages/ui/lib/clipboard.ts
+  s_1d6d95e001fb40::t_9962058e76ef0a 1-208
+vendor/multica/packages/ui/lib/code-style.ts
+  s_1d6d95e001fb40::t_e53da9beef801f 1-5
+vendor/multica/packages/ui/lib/context-menu-origin.ts
+  s_1d6d95e001fb40::t_26891949ed7e34 1-35
+vendor/multica/packages/ui/lib/data-table.ts
+  s_1d6d95e001fb40::t_e73826f5bc63d4 1-84
+vendor/multica/packages/ui/lib/motion.ts
+  s_1d6d95e001fb40::t_c1d8ab0775661f 1-15
+vendor/multica/packages/ui/lib/multica-brand.ts
+  s_1d6d95e001fb40::t_91444c285afc36 1-136
+vendor/multica/packages/ui/lib/utils.ts
+  s_1d6d95e001fb40::t_ce64a586a77ac2 1-72
+vendor/multica/packages/ui/markdown/CodeBlock.tsx
+  s_1d6d95e001fb40::t_a2e5ae747a2941 1-250
+vendor/multica/packages/ui/markdown/Markdown.tsx
+  s_1d6d95e001fb40::t_86f04686e8bf29 1-458
+vendor/multica/packages/ui/markdown/file-cards.ts
+  s_1d6d95e001fb40::t_cd853886b7f032 1-129
+vendor/multica/packages/ui/markdown/index.ts
+  s_1d6d95e001fb40::t_d2c6672efb2c74 1-3
+vendor/multica/packages/ui/markdown/issue-identifiers.ts
+  s_1d6d95e001fb40::t_5b1de1056c89fa 1-113
+vendor/multica/packages/ui/markdown/linkify.ts
+  s_1d6d95e001fb40::t_2689043e652786 1-493
+vendor/multica/packages/ui/markdown/markdown.css
+  s_1d6d95e001fb40::t_b9c0ba3f2fc331 1-16
+vendor/multica/packages/ui/markdown/mentions.ts
+  s_1d6d95e001fb40::t_4f7a1c2c9ce906 1-33
+vendor/multica/packages/ui/markdown/sanitize.ts
+  s_1d6d95e001fb40::t_0ca9c95da0b192 1-75
+vendor/multica/packages/ui/styles/appearance.css
+  s_1d6d95e001fb40::t_e5591c8495caf9 1-131
+vendor/multica/packages/ui/styles/base.css
+  s_1d6d95e001fb40::t_b7ff2a3f5bde6c 1-656
+vendor/multica/packages/ui/styles/theme-variables.css
+  s_1d6d95e001fb40::t_7f529e024e6a59 1-95
+vendor/multica/packages/ui/styles/tokens.css
+  s_1d6d95e001fb40::t_44a9d02282eaa1 1-353
+vendor/multica/packages/ui/types/i18next.ts
+  s_1d6d95e001fb40::t_19390bec61016b 1-38
+vendor/multica/packages/views/agents/components/agent-avatar-stack.tsx
+  s_1d6d95e001fb40::t_b35a83a5fc9532 1-103
+vendor/multica/packages/views/agents/components/agent-live-peek-card.tsx
+  s_1d6d95e001fb40::t_44776763a944f2 1-248
+vendor/multica/packages/views/agents/components/agent-profile-card.tsx
+  s_1d6d95e001fb40::t_b82e7d171ab106 1-318
+vendor/multica/packages/views/agents/components/tabs/task-failure.ts
+  s_1d6d95e001fb40::t_e65ebc8f211e90 1-178
+vendor/multica/packages/views/agents/components/visibility-badge.tsx
+  s_1d6d95e001fb40::t_2608725bec8f89 1-46
+vendor/multica/packages/views/agents/presence.ts
+  s_1d6d95e001fb40::t_e36f6cd0cecc6f 1-111
+vendor/multica/packages/views/billing/storage-limit-notice.tsx
+  s_1d6d95e001fb40::t_4068edbcc68889 1-209
+vendor/multica/packages/views/common/actor-avatar.tsx
+  s_1d6d95e001fb40::t_1c0535c20fc8ba 1-379
+vendor/multica/packages/views/common/context-menu-scope.tsx
+  s_1d6d95e001fb40::t_957a24da0f56b5 1-173
+vendor/multica/packages/views/common/deferred-popup.tsx
+  s_1d6d95e001fb40::t_18afd293711328 1-107
+vendor/multica/packages/views/common/deferred-tooltip.tsx
+  s_1d6d95e001fb40::t_8cc0a16751d0df 1
+vendor/multica/packages/views/common/docs-locale.ts
+  s_1d6d95e001fb40::t_71b8ecdc8fdead 1-17
+vendor/multica/packages/views/common/embed-theme.ts
+  s_1d6d95e001fb40::t_2cf35ed4dbd8a1 1-77
+vendor/multica/packages/views/common/format-bytes.ts
+  s_1d6d95e001fb40::t_4880c0e394e153 1-6
+vendor/multica/packages/views/common/menu-primitives.ts
+  s_1d6d95e001fb40::t_2815344ba3a337 1-44
+vendor/multica/packages/views/common/picker-keys.ts
+  s_1d6d95e001fb40::t_69bb7fb62b0283 1-83
+vendor/multica/packages/views/common/point-menu.ts
+  s_1d6d95e001fb40::t_fcd55f484b0e93 1-108
+vendor/multica/packages/views/common/row-actions-menu.tsx
+  s_1d6d95e001fb40::t_0e17de4755ddd7 1-143
+vendor/multica/packages/views/common/shortcut-keycaps.tsx
+  s_1d6d95e001fb40::t_8aeb9ee8a7bb30 1-205
+vendor/multica/packages/views/common/single-row-fit.ts
+  s_1d6d95e001fb40::t_2705e96cf00ed0 1-88
+vendor/multica/packages/views/common/task-transcript/diff-highlight.ts
+  s_1d6d95e001fb40::t_ee8c8eaad6c79c 1-134
+vendor/multica/packages/views/common/task-transcript/redact.ts
+  s_1d6d95e001fb40::t_9761f0dd7fbd88 1
+vendor/multica/packages/views/common/title-link.ts
+  s_1d6d95e001fb40::t_6203be0c132dbc 1-30
+vendor/multica/packages/views/common/use-debounced-value.ts
+  s_1d6d95e001fb40::t_ba5a6ec7c3c171 1-14
+vendor/multica/packages/views/docs/components/doc-comment-anchors.test.ts
+  s_1d6d95e001fb40::t_7dadf639db9818 1-63
+vendor/multica/packages/views/docs/components/doc-comment-anchors.ts
+  s_1d6d95e001fb40::t_afefd76908fce7 1-94
+vendor/multica/packages/views/docs/components/doc-comments-panel.test.tsx
+  s_1d6d95e001fb40::t_e33bdd3bbe907e 1-170
+vendor/multica/packages/views/docs/components/doc-comments-panel.tsx
+  s_1d6d95e001fb40::t_9fc6c72824c66e 1-529
+vendor/multica/packages/views/docs/components/doc-history-page.tsx
+  s_1d6d95e001fb40::t_b32b902b0a211e 1-171
+vendor/multica/packages/views/docs/components/doc-live-session.test.ts
+  s_1d6d95e001fb40::t_bc32fc210ed427 1-372
+vendor/multica/packages/views/docs/components/doc-live-session.ts
+  s_1d6d95e001fb40::t_13a024013664fb 1-486
+vendor/multica/packages/views/docs/components/doc-mention-card.tsx
+  s_1d6d95e001fb40::t_74bca2af649c7e 1-56
+vendor/multica/packages/views/docs/components/doc-not-found.test.tsx
+  s_1d6d95e001fb40::t_db98811baf3159 1-204
+vendor/multica/packages/views/docs/components/doc-not-found.tsx
+  s_1d6d95e001fb40::t_363d8ab53eec56 1-71
+vendor/multica/packages/views/docs/components/doc-outline.test.tsx
+  s_1d6d95e001fb40::t_e62bdfe52e54ad 1-69
+vendor/multica/packages/views/docs/components/doc-outline.tsx
+  s_1d6d95e001fb40::t_97bc96ba48730b 1-151
+vendor/multica/packages/views/docs/components/doc-page.live-settle.test.tsx
+  s_1d6d95e001fb40::t_966363ee73eee4 1-129
+vendor/multica/packages/views/docs/components/doc-page.solo-draft.test.tsx
+  s_1d6d95e001fb40::t_d5364c624e68c7 1-175
+vendor/multica/packages/views/docs/components/doc-page.test.tsx
+  s_1d6d95e001fb40::t_d71533ab6c9be8 1-164
+vendor/multica/packages/views/docs/components/doc-page.tsx
+  s_1d6d95e001fb40::t_eb9dcbd625ad5a 1-791
+vendor/multica/packages/views/docs/components/doc-thread-runs.test.ts
+  s_1d6d95e001fb40::t_cb09d3ed27a7bb 1-38
+vendor/multica/packages/views/docs/components/doc-thread-runs.test.tsx
+  s_1d6d95e001fb40::t_376ceb611f65ee 1-68
+vendor/multica/packages/views/docs/components/doc-thread-runs.tsx
+  s_1d6d95e001fb40::t_c04dd611d776b5 1-108
+vendor/multica/packages/views/docs/components/doc-title-layout.test.tsx
+  s_1d6d95e001fb40::t_0c070f500933bf 1-281
+vendor/multica/packages/views/docs/components/doc-tree.delete.test.tsx
+  s_1d6d95e001fb40::t_a8a054fabf953e 1-69
+vendor/multica/packages/views/docs/components/doc-tree.dnd.test.tsx
+  s_1d6d95e001fb40::t_5f2832fcff9340 1-97
+vendor/multica/packages/views/docs/components/doc-tree.panel.test.tsx
+  s_1d6d95e001fb40::t_641c66f294812c 1-110
+vendor/multica/packages/views/docs/components/doc-tree.test.ts
+  s_1d6d95e001fb40::t_5812f2cd6bfdf3 1-37
+vendor/multica/packages/views/docs/components/doc-tree.tsx
+  s_1d6d95e001fb40::t_609a5b63aa973c 1-733
+vendor/multica/packages/views/docs/components/docs-home-page.test.tsx
+  s_1d6d95e001fb40::t_e1e3c81c61a36b 1-112
+vendor/multica/packages/views/docs/components/docs-home-page.tsx
+  s_1d6d95e001fb40::t_9cac752caefce9 1-180
+vendor/multica/packages/views/docs/components/docs-intro.tsx
+  s_1d6d95e001fb40::t_c42a6fba31c0a0 1-160
+vendor/multica/packages/views/docs/components/dom-throttle.ts
+  s_1d6d95e001fb40::t_756f7d22e6b409 1-35
+vendor/multica/packages/views/docs/components/move-dialog.tsx
+  s_1d6d95e001fb40::t_d0c4037696cc96 1-187
+vendor/multica/packages/views/docs/components/use-can-delete-doc.ts
+  s_1d6d95e001fb40::t_d4fedda3219c32 1-18
+vendor/multica/packages/views/docs/components/use-doc-collab.test.ts
+  s_1d6d95e001fb40::t_18bfded11c5b9f 1-104
+vendor/multica/packages/views/docs/components/use-doc-collab.ts
+  s_1d6d95e001fb40::t_f9e192bc7f33ca 1-235
+vendor/multica/packages/views/docs/components/use-doc-comment-highlights.ts
+  s_1d6d95e001fb40::t_8679c17d4e6bd5 1-114
+vendor/multica/packages/views/docs/components/use-doc-draft.test.tsx
+  s_1d6d95e001fb40::t_7e8c97730a4560 1-473
+vendor/multica/packages/views/docs/components/use-doc-draft.ts
+  s_1d6d95e001fb40::t_9acd9400eeb3d7 1-198
+vendor/multica/packages/views/docs/components/use-live-doc-title.test.tsx
+  s_1d6d95e001fb40::t_e5fd06682cb803 1-123
+vendor/multica/packages/views/docs/components/use-live-doc-title.ts
+  s_1d6d95e001fb40::t_f4e9a621a1ce35 1-90
+vendor/multica/packages/views/docs/components/use-prefetch-doc.ts
+  s_1d6d95e001fb40::t_d30f13663468ec 1-61
+vendor/multica/packages/views/docs/index.ts
+  s_1d6d95e001fb40::t_d882aec42d3ca1 1-3
+vendor/multica/packages/views/editor/attachment-card.test.tsx
+  s_1d6d95e001fb40::t_883d5cf26188fe 1-306
+vendor/multica/packages/views/editor/attachment-card.tsx
+  s_1d6d95e001fb40::t_0c34f37444043a 1-311
+vendor/multica/packages/views/editor/attachment-download-context.tsx
+  s_1d6d95e001fb40::t_ab7f269a01a8fc 1-93
+vendor/multica/packages/views/editor/attachment-link-cross-workspace.test.tsx
+  s_1d6d95e001fb40::t_b08d6d98d49525 1-205
+vendor/multica/packages/views/editor/attachment-preview-modal.test.tsx
+  s_1d6d95e001fb40::t_d9efa3c64da737 1-2109
+vendor/multica/packages/views/editor/attachment-preview-modal.tsx
+  s_1d6d95e001fb40::t_9d86a2b4e0eec0 1-2136
+vendor/multica/packages/views/editor/attachment-thumbnail.test.tsx
+  s_1d6d95e001fb40::t_e5f430c3e8669f 1-269
+vendor/multica/packages/views/editor/attachment.test.tsx
+  s_1d6d95e001fb40::t_82bdc6c29d1ce5 1-1356
+vendor/multica/packages/views/editor/attachment.tsx
+  s_1d6d95e001fb40::t_568e4c3b80d199 1-818
+vendor/multica/packages/views/editor/block-handle.tsx
+  s_1d6d95e001fb40::t_5ffccf4f8fdf6a 1-364
+vendor/multica/packages/views/editor/bubble-menu.test.tsx
+  s_1d6d95e001fb40::t_f45cb0c64c440a 1-240
+vendor/multica/packages/views/editor/bubble-menu.tsx
+  s_1d6d95e001fb40::t_643cb82bffdcaa 1-739
+vendor/multica/packages/views/editor/code-block-iframe.tsx
+  s_1d6d95e001fb40::t_fc5557d3684cd2 1-69
+vendor/multica/packages/views/editor/code-block-static.test.tsx
+  s_1d6d95e001fb40::t_a8f4e79e766df6 1-94
+vendor/multica/packages/views/editor/code-block-static.tsx
+  s_1d6d95e001fb40::t_dd5c567a9278fb 1-96
+vendor/multica/packages/views/editor/content-editor-current-issue.test.tsx
+  s_1d6d95e001fb40::t_f36b9626f40b1e 1-103
+vendor/multica/packages/views/editor/content-editor-options.test.tsx
+  s_1d6d95e001fb40::t_a72fe5a43ab6cb 1-57
+vendor/multica/packages/views/editor/content-editor-quick-actions.test.tsx
+  s_1d6d95e001fb40::t_04ba6116ef0a5c 1-576
+vendor/multica/packages/views/editor/content-editor.test.tsx
+  s_1d6d95e001fb40::t_fe35cff158843b 1-1192
+vendor/multica/packages/views/editor/content-editor.tsx
+  s_1d6d95e001fb40::t_ecc4ede5b7402a 1-1169
+vendor/multica/packages/views/editor/dynamic-block.test.tsx
+  s_1d6d95e001fb40::t_61fae65d498e7c 1-143
+vendor/multica/packages/views/editor/dynamic-block.tsx
+  s_1d6d95e001fb40::t_038bade023966f 1-681
+vendor/multica/packages/views/editor/extensions/autolink-policy.test.ts
+  s_1d6d95e001fb40::t_bff2c6eda17794 1-135
+vendor/multica/packages/views/editor/extensions/block-commands.test.ts
+  s_1d6d95e001fb40::t_dd6cd52b232304 1-222
+vendor/multica/packages/views/editor/extensions/block-commands.ts
+  s_1d6d95e001fb40::t_443c4a0169bd84 1-284
+vendor/multica/packages/views/editor/extensions/block-insert-suggestion.test.tsx
+  s_1d6d95e001fb40::t_f8089a27b41632 1-125
+vendor/multica/packages/views/editor/extensions/block-insert-suggestion.tsx
+  s_1d6d95e001fb40::t_1c6a6d02f6eda8 1-236
+vendor/multica/packages/views/editor/extensions/blur-shortcut.ts
+  s_1d6d95e001fb40::t_6b9f8261fc6d23 1-20
+vendor/multica/packages/views/editor/extensions/coalesced-awareness.test.ts
+  s_1d6d95e001fb40::t_7ff3a70e3ed4b0 1-56
+vendor/multica/packages/views/editor/extensions/coalesced-awareness.ts
+  s_1d6d95e001fb40::t_8173813cfe9dbd 1-57
+vendor/multica/packages/views/editor/extensions/code-block-view.clipboard.test.tsx
+  s_1d6d95e001fb40::t_6e0a9f9c0d4aed 1-108
+vendor/multica/packages/views/editor/extensions/code-block-view.test.tsx
+  s_1d6d95e001fb40::t_f2811e9e0c93fd 1-363
+vendor/multica/packages/views/editor/extensions/code-block-view.tsx
+  s_1d6d95e001fb40::t_72e76f74df1b67 1-166
+vendor/multica/packages/views/editor/extensions/code-block.test.ts
+  s_1d6d95e001fb40::t_bf7ee58bee45dd 1-193
+vendor/multica/packages/views/editor/extensions/code-block.ts
+  s_1d6d95e001fb40::t_ae554cd0612a3c 1-281
+vendor/multica/packages/views/editor/extensions/code.test.ts
+  s_1d6d95e001fb40::t_36d2c0782f1e91 1-183
+vendor/multica/packages/views/editor/extensions/collaboration-caret-restore.test.ts
+  s_1d6d95e001fb40::t_4b1b6b059c1412 1-58
+vendor/multica/packages/views/editor/extensions/collaboration-selection.test.ts
+  s_1d6d95e001fb40::t_1c9c2f7d6f3cac 1-63
+vendor/multica/packages/views/editor/extensions/collaboration-selection.ts
+  s_1d6d95e001fb40::t_f2b70f4702ba10 1-59
+vendor/multica/packages/views/editor/extensions/file-card-markdown.test.ts
+  s_1d6d95e001fb40::t_df3376adab2c8b 1-159
+vendor/multica/packages/views/editor/extensions/file-card.test.tsx
+  s_1d6d95e001fb40::t_d0a9cf6ad6859b 1-116
+vendor/multica/packages/views/editor/extensions/file-card.tsx
+  s_1d6d95e001fb40::t_f108154ce36d4f 1-47
+vendor/multica/packages/views/editor/extensions/file-upload.test.ts
+  s_1d6d95e001fb40::t_a593649d060b1e 1-500
+vendor/multica/packages/views/editor/extensions/file-upload.ts
+  s_1d6d95e001fb40::t_c9e4a56795be62 1-383
+vendor/multica/packages/views/editor/extensions/heading-levels.test.ts
+  s_1d6d95e001fb40::t_478c64f8531be6 1-168
+vendor/multica/packages/views/editor/extensions/highlight.test.ts
+  s_1d6d95e001fb40::t_5aa3e4a044d250 1-95
+vendor/multica/packages/views/editor/extensions/highlight.ts
+  s_1d6d95e001fb40::t_9991fbc57d7a61 1-56
+vendor/multica/packages/views/editor/extensions/image-markdown-roundtrip.test.ts
+  s_1d6d95e001fb40::t_23870a887efecf 1-103
+vendor/multica/packages/views/editor/extensions/image-view.tsx
+  s_1d6d95e001fb40::t_01d73662255db3 1-46
+vendor/multica/packages/views/editor/extensions/index.ts
+  s_1d6d95e001fb40::t_847dac7121dc19 1-303
+vendor/multica/packages/views/editor/extensions/issue-identifier-autolink.test.ts
+  s_1d6d95e001fb40::t_2cb7beba8b1a09 1-279
+vendor/multica/packages/views/editor/extensions/issue-identifier-autolink.ts
+  s_1d6d95e001fb40::t_a8cc3092ccb43f 1-354
+vendor/multica/packages/views/editor/extensions/list-item.test.ts
+  s_1d6d95e001fb40::t_8dc79b848d8544 1-429
+vendor/multica/packages/views/editor/extensions/list-item.ts
+  s_1d6d95e001fb40::t_e62d2318c47f7f 1-203
+vendor/multica/packages/views/editor/extensions/list-keyboard.test.ts
+  s_1d6d95e001fb40::t_ea40e658d6fc25 1-141
+vendor/multica/packages/views/editor/extensions/markdown-copy.ts
+  s_1d6d95e001fb40::t_e2e1a17fac184b 1-62
+vendor/multica/packages/views/editor/extensions/markdown-instance.test.ts
+  s_1d6d95e001fb40::t_f0ad8fb6f2e6cc 1-60
+vendor/multica/packages/views/editor/extensions/markdown-paste.test.ts
+  s_1d6d95e001fb40::t_25543efb4a3fab 1-522
+vendor/multica/packages/views/editor/extensions/markdown-paste.ts
+  s_1d6d95e001fb40::t_f3f62cd03e8e9d 1-505
+vendor/multica/packages/views/editor/extensions/math.test.ts
+  s_1d6d95e001fb40::t_fb5eb83d54adb0 1-90
+vendor/multica/packages/views/editor/extensions/math.tsx
+  s_1d6d95e001fb40::t_07946d88784152 1-57
+vendor/multica/packages/views/editor/extensions/mention-boundary.test.ts
+  s_1d6d95e001fb40::t_b29ec473afdc44 1-208
+vendor/multica/packages/views/editor/extensions/mention-context-menu.test.tsx
+  s_1d6d95e001fb40::t_80c52105fd6f4e 1-59
+vendor/multica/packages/views/editor/extensions/mention-extension.test.ts
+  s_1d6d95e001fb40::t_3ce45a3403588d 1-151
+vendor/multica/packages/views/editor/extensions/mention-extension.ts
+  s_1d6d95e001fb40::t_551f2cff258068 1-11
+vendor/multica/packages/views/editor/extensions/mention-recency.ts
+  s_1d6d95e001fb40::t_51d427eac96a70 1-100
+vendor/multica/packages/views/editor/extensions/mention-suggestion.doc-load.test.tsx
+  s_1d6d95e001fb40::t_b975de3f445bc9 1-94
+vendor/multica/packages/views/editor/extensions/mention-suggestion.test.tsx
+  s_1d6d95e001fb40::t_ed914ec1f92856 1-1583
+vendor/multica/packages/views/editor/extensions/mention-suggestion.tsx
+  s_1d6d95e001fb40::t_d2e561b534df98 1-1028
+vendor/multica/packages/views/editor/extensions/mention-view.test.tsx
+  s_1d6d95e001fb40::t_d4dcdbff5f690b 1-181
+vendor/multica/packages/views/editor/extensions/mention-view.tsx
+  s_1d6d95e001fb40::t_0b8dc79233e7bf 1-73
+vendor/multica/packages/views/editor/extensions/pinyin-match.test.ts
+  s_1d6d95e001fb40::t_dc0b0e2fa59381 1-50
+vendor/multica/packages/views/editor/extensions/pinyin-match.ts
+  s_1d6d95e001fb40::t_8dc7602f16a6af 1-58
+vendor/multica/packages/views/editor/extensions/select-all-delete.test.ts
+  s_1d6d95e001fb40::t_d280be4762ec99 1-92
+vendor/multica/packages/views/editor/extensions/slash-command-extension.test.ts
+  s_1d6d95e001fb40::t_b69771bf2a0f6c 1-125
+vendor/multica/packages/views/editor/extensions/slash-command-extension.ts
+  s_1d6d95e001fb40::t_914d0a0d43cacf 1-9
+vendor/multica/packages/views/editor/extensions/slash-command-suggestion.test.tsx
+  s_1d6d95e001fb40::t_1078cf83a52018 1-749
+vendor/multica/packages/views/editor/extensions/slash-command-suggestion.tsx
+  s_1d6d95e001fb40::t_7f069ff567bbe1 1-440
+vendor/multica/packages/views/editor/extensions/slash-command-utils.ts
+  s_1d6d95e001fb40::t_71dbb8729c4991 1-3
+vendor/multica/packages/views/editor/extensions/slash-command-view.tsx
+  s_1d6d95e001fb40::t_4feb88cc91cfc5 1-14
+vendor/multica/packages/views/editor/extensions/submit-shortcut.test.ts
+  s_1d6d95e001fb40::t_2ba42ffbb0ce14 1-266
+vendor/multica/packages/views/editor/extensions/submit-shortcut.ts
+  s_1d6d95e001fb40::t_a65c5875c0b117 1-112
+vendor/multica/packages/views/editor/extensions/suggestion-popup.test.tsx
+  s_1d6d95e001fb40::t_0123a163b4dc0e 1-433
+vendor/multica/packages/views/editor/extensions/suggestion-popup.tsx
+  s_1d6d95e001fb40::t_7f3647b411cc32 1-284
+vendor/multica/packages/views/editor/extensions/suggestion-trigger-arming.test.ts
+  s_1d6d95e001fb40::t_95eebcf7dfff9f 1-231
+vendor/multica/packages/views/editor/extensions/suggestion-trigger-arming.ts
+  s_1d6d95e001fb40::t_67d06e5b0b37db 1-157
+vendor/multica/packages/views/editor/extensions/table-view.test.tsx
+  s_1d6d95e001fb40::t_7bb11f9ea1b963 1-159
+vendor/multica/packages/views/editor/extensions/table-view.tsx
+  s_1d6d95e001fb40::t_6d0968e3d8c189 1-83
+vendor/multica/packages/views/editor/extensions/task-list-markdown.test.ts
+  s_1d6d95e001fb40::t_f7341dbca252d7 1-169
+vendor/multica/packages/views/editor/extensions/underline.test.ts
+  s_1d6d95e001fb40::t_47f60c10f31aac 1-132
+vendor/multica/packages/views/editor/file-card-href.test.ts
+  s_1d6d95e001fb40::t_4b69f94ba0f1f7 1-120
+vendor/multica/packages/views/editor/file-drop-overlay.tsx
+  s_1d6d95e001fb40::t_8a27c25ce8025e 1-7
+vendor/multica/packages/views/editor/hooks/use-attachment-download-state.test.tsx
+  s_1d6d95e001fb40::t_846e57a1192590 1-86
+vendor/multica/packages/views/editor/hooks/use-attachment-download-state.ts
+  s_1d6d95e001fb40::t_09e8b992e96f8c 1-36
+vendor/multica/packages/views/editor/hooks/use-attachment-html-text.ts
+  s_1d6d95e001fb40::t_89421241bbfd17 1-39
+vendor/multica/packages/views/editor/hooks/use-drag-to-scroll.ts
+  s_1d6d95e001fb40::t_833ceef7fd59d2 1-128
+vendor/multica/packages/views/editor/hooks/use-html-preview-location.test.tsx
+  s_1d6d95e001fb40::t_a8b28d276d73e5 1-119
+vendor/multica/packages/views/editor/hooks/use-html-preview-location.ts
+  s_1d6d95e001fb40::t_18dc881172ca33 1-123
+vendor/multica/packages/views/editor/hooks/use-inline-media-url.test.tsx
+  s_1d6d95e001fb40::t_8c36025d567f35 1-516
+vendor/multica/packages/views/editor/hooks/use-inline-media-url.ts
+  s_1d6d95e001fb40::t_2d6a48ae0a3eb8 1-471
+vendor/multica/packages/views/editor/hooks/use-inline-zoom.ts
+  s_1d6d95e001fb40::t_dae70534379e29 1-184
+vendor/multica/packages/views/editor/hooks/use-theme-version.test.ts
+  s_1d6d95e001fb40::t_e6080b0f2c761d 1-38
+vendor/multica/packages/views/editor/hooks/use-theme-version.ts
+  s_1d6d95e001fb40::t_aabfd51ccc9c2f 1-71
+vendor/multica/packages/views/editor/hooks/use-zoom-canvas.ts
+  s_1d6d95e001fb40::t_d692837f039e11 1-438
+vendor/multica/packages/views/editor/html-block-preview.test.tsx
+  s_1d6d95e001fb40::t_4b45a8d8735dd2 1-419
+vendor/multica/packages/views/editor/html-block-preview.tsx
+  s_1d6d95e001fb40::t_ebe3fba1ea1d47 1-351
+vendor/multica/packages/views/editor/html-preview-address.tsx
+  s_1d6d95e001fb40::t_62a645c609c7a7 1-108
+vendor/multica/packages/views/editor/html-preview-body.tsx
+  s_1d6d95e001fb40::t_0c77c5e7208032 1-53
+vendor/multica/packages/views/editor/html-preview-surface.tsx
+  s_1d6d95e001fb40::t_2b5ac57f704774 1-136
+vendor/multica/packages/views/editor/html-viewport-frame.test.tsx
+  s_1d6d95e001fb40::t_8693b7ef292614 1-216
+vendor/multica/packages/views/editor/html-viewport-frame.tsx
+  s_1d6d95e001fb40::t_018e4315d950de 1-242
+vendor/multica/packages/views/editor/image-thumbnails-context.tsx
+  s_1d6d95e001fb40::t_1fc6f930aad14d 1-30
+vendor/multica/packages/views/editor/index.ts
+  s_1d6d95e001fb40::t_1d0629aadb1912 1-51
+vendor/multica/packages/views/editor/link-hover-card.tsx
+  s_1d6d95e001fb40::t_624979789878c3 1-279
+vendor/multica/packages/views/editor/mermaid-block.tsx
+  s_1d6d95e001fb40::t_88db7ded9673a1 1-85
+vendor/multica/packages/views/editor/mermaid-diagram.test.tsx
+  s_1d6d95e001fb40::t_32c732f2087752 1-563
+vendor/multica/packages/views/editor/mermaid-diagram.tsx
+  s_1d6d95e001fb40::t_ee6fd643a53838 1-688
+vendor/multica/packages/views/editor/mermaid-viewer.test.tsx
+  s_1d6d95e001fb40::t_41fa5c2f260fa1 1-485
+vendor/multica/packages/views/editor/mermaid-viewer.tsx
+  s_1d6d95e001fb40::t_9bd8b422146b95 1-292
+vendor/multica/packages/views/editor/original-image-menu.tsx
+  s_1d6d95e001fb40::t_e25f324a00b308 1-100
+vendor/multica/packages/views/editor/overlay-owner.tsx
+  s_1d6d95e001fb40::t_2c26a665067adf 1-7
+vendor/multica/packages/views/editor/paste-as-file.ts
+  s_1d6d95e001fb40::t_855c389460c5d3 1-23
+vendor/multica/packages/views/editor/preview-sequence-context.test.tsx
+  s_1d6d95e001fb40::t_1896d966e23d54 1-846
+vendor/multica/packages/views/editor/preview-sequence-context.tsx
+  s_1d6d95e001fb40::t_4cb15fbd67e63a 1-380
+vendor/multica/packages/views/editor/readonly-content-math.test.tsx
+  s_1d6d95e001fb40::t_036abfa0e0963e 1-34
+vendor/multica/packages/views/editor/readonly-content.test.tsx
+  s_1d6d95e001fb40::t_0adfd4027605bc 1-865
+vendor/multica/packages/views/editor/readonly-content.tsx
+  s_1d6d95e001fb40::t_3391f00f7a33d7 1-46
+vendor/multica/packages/views/editor/schema/codec.ts
+  s_1d6d95e001fb40::t_fcfe819fd5dd0f 1-108
+vendor/multica/packages/views/editor/schema/file-card.ts
+  s_1d6d95e001fb40::t_d553bea265a06a 1-106
+vendor/multica/packages/views/editor/schema/formats.test.ts
+  s_1d6d95e001fb40::t_aa99da02e0629e 1-200
+vendor/multica/packages/views/editor/schema/image.ts
+  s_1d6d95e001fb40::t_a62343c138c706 1-69
+vendor/multica/packages/views/editor/schema/index.ts
+  s_1d6d95e001fb40::t_524ed159789e1e 1-107
+vendor/multica/packages/views/editor/schema/math.ts
+  s_1d6d95e001fb40::t_08a3ef079bc059 1-120
+vendor/multica/packages/views/editor/schema/mention.ts
+  s_1d6d95e001fb40::t_e8c02b23290b02 1-122
+vendor/multica/packages/views/editor/schema/schema.test.ts
+  s_1d6d95e001fb40::t_5d7b8a61965547 1-146
+vendor/multica/packages/views/editor/schema/slash-command.ts
+  s_1d6d95e001fb40::t_b071c22e92d6a6 1-70
+vendor/multica/packages/views/editor/structured-tree.test.tsx
+  s_1d6d95e001fb40::t_5e773214eec802 1-85
+vendor/multica/packages/views/editor/structured-tree.tsx
+  s_1d6d95e001fb40::t_6c60c6b4d7245b 1-242
+vendor/multica/packages/views/editor/styles/attachment.css
+  s_1d6d95e001fb40::t_552c22f3366032 1-227
+vendor/multica/packages/views/editor/styles/code.css
+  s_1d6d95e001fb40::t_352ae5ffea7a4d 1-180
+vendor/multica/packages/views/editor/styles/index.css
+  s_1d6d95e001fb40::t_2f556a333d0ccd 1-13
+vendor/multica/packages/views/editor/styles/media.css
+  s_1d6d95e001fb40::t_02be1cfbe0a35b 1-26
+vendor/multica/packages/views/editor/styles/mermaid.css
+  s_1d6d95e001fb40::t_b51b0e806a4458 1-285
+vendor/multica/packages/views/editor/styles/prose.css
+  s_1d6d95e001fb40::t_ce2a7b55b4361a 1-650
+vendor/multica/packages/views/editor/styles/shell.css
+  s_1d6d95e001fb40::t_6d4a1152909bf8 1-153
+vendor/multica/packages/views/editor/styles/zoom-canvas.css
+  s_1d6d95e001fb40::t_a0d059adbef64b 1-81
+vendor/multica/packages/views/editor/syntax-highlight.test.ts
+  s_1d6d95e001fb40::t_c385a5b9d20e3a 1-30
+vendor/multica/packages/views/editor/syntax-highlight.ts
+  s_1d6d95e001fb40::t_e27d6589d8da61 1-51
+vendor/multica/packages/views/editor/table-preview.test.tsx
+  s_1d6d95e001fb40::t_9e0b1369d32235 1-145
+vendor/multica/packages/views/editor/table-preview.tsx
+  s_1d6d95e001fb40::t_374973a38f00fa 1-274
+vendor/multica/packages/views/editor/test-utils/native-dialog.ts
+  s_1d6d95e001fb40::t_2b9fce3243b680 1-32
+vendor/multica/packages/views/editor/text-anchor.test.ts
+  s_1d6d95e001fb40::t_8a7d104b856e5e 1-159
+vendor/multica/packages/views/editor/text-anchor.ts
+  s_1d6d95e001fb40::t_007d26e217e048 1-158
+vendor/multica/packages/views/editor/title-editor.css
+  s_1d6d95e001fb40::t_4b53472dd57d13 1-18
+vendor/multica/packages/views/editor/title-editor.shortcut.test.tsx
+  s_1d6d95e001fb40::t_59c9a06eca8342 1-87
+vendor/multica/packages/views/editor/title-editor.test.tsx
+  s_1d6d95e001fb40::t_c44523bcab77f3 1-159
+vendor/multica/packages/views/editor/title-editor.tsx
+  s_1d6d95e001fb40::t_93ac15017e7e52 1-268
+vendor/multica/packages/views/editor/use-composer-submit.test.tsx
+  s_1d6d95e001fb40::t_e7bdaf71432956 1-264
+vendor/multica/packages/views/editor/use-composer-submit.ts
+  s_1d6d95e001fb40::t_8b3d82b9edcf4e 1-176
+vendor/multica/packages/views/editor/use-coordinated-uploads.test.tsx
+  s_1d6d95e001fb40::t_a7b3c6f48d1c99 1-285
+vendor/multica/packages/views/editor/use-coordinated-uploads.ts
+  s_1d6d95e001fb40::t_c075208368500c 1-550
+vendor/multica/packages/views/editor/use-download-attachment.test.tsx
+  s_1d6d95e001fb40::t_f12dc5341bfb1c 1-798
+vendor/multica/packages/views/editor/use-download-attachment.ts
+  s_1d6d95e001fb40::t_4a7794ed5735cd 1-322
+vendor/multica/packages/views/editor/use-editor-upload.test.tsx
+  s_1d6d95e001fb40::t_20b0fe932df7c5 1-145
+vendor/multica/packages/views/editor/use-editor-upload.ts
+  s_1d6d95e001fb40::t_cb99639e1feaf6 1-57
+vendor/multica/packages/views/editor/use-file-drop-zone.ts
+  s_1d6d95e001fb40::t_744fa7e1463338 1-69
+vendor/multica/packages/views/editor/use-lazy-editor.test.ts
+  s_1d6d95e001fb40::t_6683f6dc7c0a15 1-67
+vendor/multica/packages/views/editor/use-lazy-editor.ts
+  s_1d6d95e001fb40::t_6953941f0d6e51 1-159
+vendor/multica/packages/views/editor/use-open-attachment-link.test.tsx
+  s_1d6d95e001fb40::t_0a3c27fdf0b229 1-164
+vendor/multica/packages/views/editor/use-open-attachment-link.tsx
+  s_1d6d95e001fb40::t_e4e42258043b43 1-170
+vendor/multica/packages/views/editor/use-upload-gate.ts
+  s_1d6d95e001fb40::t_d444035e16f40d 1-61
+vendor/multica/packages/views/editor/utils/clipboard.test.ts
+  s_1d6d95e001fb40::t_32810bba69428f 1-73
+vendor/multica/packages/views/editor/utils/escape-markdown-label.test.ts
+  s_1d6d95e001fb40::t_0b62e67435f696 1-27
+vendor/multica/packages/views/editor/utils/escape-markdown-label.ts
+  s_1d6d95e001fb40::t_bb423470b2b1d3 1-8
+vendor/multica/packages/views/editor/utils/fence-title.test.ts
+  s_1d6d95e001fb40::t_e6af49b78f2b85 1-40
+vendor/multica/packages/views/editor/utils/fence-title.ts
+  s_1d6d95e001fb40::t_8c36dfc45eda52 1-47
+vendor/multica/packages/views/editor/utils/file-icon.ts
+  s_1d6d95e001fb40::t_16518aececa477 1-66
+vendor/multica/packages/views/editor/utils/hash-string.test.ts
+  s_1d6d95e001fb40::t_2f41a68e1df8dc 1-18
+vendor/multica/packages/views/editor/utils/hash-string.ts
+  s_1d6d95e001fb40::t_fef4df78f8a379 1-16
+vendor/multica/packages/views/editor/utils/highlight-markdown.test.ts
+  s_1d6d95e001fb40::t_629787f5de95de 1-104
+vendor/multica/packages/views/editor/utils/highlight-markdown.ts
+  s_1d6d95e001fb40::t_a205acf9c827fa 1-45
+vendor/multica/packages/views/editor/utils/highlight-match.test.ts
+  s_1d6d95e001fb40::t_3c20c79173c957 1-82
+vendor/multica/packages/views/editor/utils/highlight-match.ts
+  s_1d6d95e001fb40::t_1b21ec32db50cc 1-79
+vendor/multica/packages/views/editor/utils/html-block-document.test.ts
+  s_1d6d95e001fb40::t_d258ee3292d000 1-196
+vendor/multica/packages/views/editor/utils/html-block-document.ts
+  s_1d6d95e001fb40::t_8552133a672078 1-200
+vendor/multica/packages/views/editor/utils/iframe-fragment-nav.test.ts
+  s_1d6d95e001fb40::t_b934438c6964d1 1-223
+vendor/multica/packages/views/editor/utils/iframe-fragment-nav.ts
+  s_1d6d95e001fb40::t_e93b3b27eb11fc 1-56
+vendor/multica/packages/views/editor/utils/iframe-location-bridge.test.ts
+  s_1d6d95e001fb40::t_258cb73737e27a 1-235
+vendor/multica/packages/views/editor/utils/iframe-location-bridge.ts
+  s_1d6d95e001fb40::t_c286a0973271fa 1-138
+vendor/multica/packages/views/editor/utils/iframe-scroll-bridge.test.ts
+  s_1d6d95e001fb40::t_a441b8036ef7f4 1-264
+vendor/multica/packages/views/editor/utils/iframe-scroll-bridge.ts
+  s_1d6d95e001fb40::t_b95bb6d038d342 1-183
+vendor/multica/packages/views/editor/utils/iframe-width-bridge.test.ts
+  s_1d6d95e001fb40::t_7bee208f79af21 1-95
+vendor/multica/packages/views/editor/utils/iframe-width-bridge.ts
+  s_1d6d95e001fb40::t_988826c4f6de50 1-84
+vendor/multica/packages/views/editor/utils/image-metadata.ts
+  s_1d6d95e001fb40::t_02612b7f8366aa 1-19
+vendor/multica/packages/views/editor/utils/insert-dictation.test.ts
+  s_1d6d95e001fb40::t_774897b0bcc8c4 1-95
+vendor/multica/packages/views/editor/utils/insert-dictation.ts
+  s_1d6d95e001fb40::t_0b8afa167a50b6 1-29
+vendor/multica/packages/views/editor/utils/issue-identifiers.test.ts
+  s_1d6d95e001fb40::t_972b44ab18a4de 1-120
+vendor/multica/packages/views/editor/utils/link-handler.test.ts
+  s_1d6d95e001fb40::t_585728e4d300df 1-322
+vendor/multica/packages/views/editor/utils/link-handler.ts
+  s_1d6d95e001fb40::t_40ac58a44ddbbd 1-279
+vendor/multica/packages/views/editor/utils/mermaid-export.test.ts
+  s_1d6d95e001fb40::t_8db581f34b9a76 1-122
+vendor/multica/packages/views/editor/utils/mermaid-export.ts
+  s_1d6d95e001fb40::t_359a710c7dcec9 1-208
+vendor/multica/packages/views/editor/utils/parse-delimited.test.ts
+  s_1d6d95e001fb40::t_555909d16cb3c1 1-179
+vendor/multica/packages/views/editor/utils/parse-delimited.ts
+  s_1d6d95e001fb40::t_c08bd4912e0660 1-173
+vendor/multica/packages/views/editor/utils/parse-markdown-chunked.test.ts
+  s_1d6d95e001fb40::t_121a23cfe1d209 1-30
+vendor/multica/packages/views/editor/utils/parse-markdown-chunked.ts
+  s_1d6d95e001fb40::t_920d38c90747eb 1-77
+vendor/multica/packages/views/editor/utils/parse-structured.test.ts
+  s_1d6d95e001fb40::t_b85d6b1cd4d5f1 1-65
+vendor/multica/packages/views/editor/utils/parse-structured.ts
+  s_1d6d95e001fb40::t_ca042bb89cd8a5 1-65
+vendor/multica/packages/views/editor/utils/preprocess-channel-media.test.ts
+  s_1d6d95e001fb40::t_e1ee7809bbedc6 1-18
+vendor/multica/packages/views/editor/utils/preprocess-code.test.ts
+  s_1d6d95e001fb40::t_07c38764aa81fc 1-43
+vendor/multica/packages/views/editor/utils/preprocess-links.test.ts
+  s_1d6d95e001fb40::t_99b5fc3b2ad21d 1-187
+vendor/multica/packages/views/editor/utils/preprocess.ts
+  s_1d6d95e001fb40::t_ac3aabb1e4a501 1-59
+vendor/multica/packages/views/editor/utils/preview.test.ts
+  s_1d6d95e001fb40::t_cb59fdc8b6ef10 1-281
+vendor/multica/packages/views/editor/utils/preview.ts
+  s_1d6d95e001fb40::t_25b4ffd03383da 1-279
+vendor/multica/packages/views/editor/utils/repair-list-items.test.ts
+  s_1d6d95e001fb40::t_d7630970d77a0f 1-174
+vendor/multica/packages/views/editor/utils/repair-list-items.ts
+  s_1d6d95e001fb40::t_48e41dbaff17a9 1-104
+vendor/multica/packages/views/editor/utils/source-hash.ts
+  s_1d6d95e001fb40::t_8a4a2564997369 1-13
+vendor/multica/packages/views/editor/utils/text-preview-whitelist.generated.ts
+  s_1d6d95e001fb40::t_7f5dcaf4c39b29 1-80
+vendor/multica/packages/views/editor/utils/zoom-transform.test.ts
+  s_1d6d95e001fb40::t_51e4538bdade98 1-266
+vendor/multica/packages/views/editor/utils/zoom-transform.ts
+  s_1d6d95e001fb40::t_ebd504766afadb 1-258
+vendor/multica/packages/views/editor/zoom-canvas.tsx
+  s_1d6d95e001fb40::t_9ff85926313124 1-209
+vendor/multica/packages/views/extensions/index.ts
+  s_1d6d95e001fb40::t_2fc7fd359c1377 1
+vendor/multica/packages/views/extensions/project-folders.ts
+  s_1d6d95e001fb40::t_02b139400107aa 1-73
+vendor/multica/packages/views/i18n/index.ts
+  s_1d6d95e001fb40::t_f193a72d68757c 1-3
+vendor/multica/packages/views/i18n/resources-types.ts
+  s_1d6d95e001fb40::t_2e44a17f9eb01c 1-82
+vendor/multica/packages/views/i18n/use-locale.ts
+  s_1d6d95e001fb40::t_b15a3030ce4598 1-16
+vendor/multica/packages/views/i18n/use-t.ts
+  s_1d6d95e001fb40::t_44dbcbc46cac42 1-152
+vendor/multica/packages/views/i18n/use-time-ago.ts
+  s_1d6d95e001fb40::t_c5d49ecde16f96 1-17
+vendor/multica/packages/views/issues/actions/inbox-restore.tsx
+  s_1d6d95e001fb40::t_68c594502ae9c1 1-49
+vendor/multica/packages/views/issues/actions/index.ts
+  s_1d6d95e001fb40::t_6f4ea21a55718b 1
+vendor/multica/packages/views/issues/actions/issue-actions-context-menu.tsx
+  s_1d6d95e001fb40::t_77064141f36433 1-295
+vendor/multica/packages/views/issues/actions/issue-actions-menu-items.tsx
+  s_1d6d95e001fb40::t_52ccbe873ca929 1-663
+vendor/multica/packages/views/issues/actions/run-confirm-gate.ts
+  s_1d6d95e001fb40::t_dbb29a814e3342 1-116
+vendor/multica/packages/views/issues/actions/use-issue-actions.ts
+  s_1d6d95e001fb40::t_7c09f56e099e78 1-367
+vendor/multica/packages/views/issues/blocked-trigger-copy.ts
+  s_1d6d95e001fb40::t_b841fd1020cbc3 1-55
+vendor/multica/packages/views/issues/components/annotation-composer.tsx
+  s_1d6d95e001fb40::t_52b6178ca1c159 1-169
+vendor/multica/packages/views/issues/components/comment-annotation-selection.ts
+  s_1d6d95e001fb40::t_438bacc2675222 1-79
+vendor/multica/packages/views/issues/components/comment-input.tsx
+  s_1d6d95e001fb40::t_48cb5692ee73d0 1-416
+vendor/multica/packages/views/issues/components/comment-trigger-chips.tsx
+  s_1d6d95e001fb40::t_d03c54b34c187f 1-466
+vendor/multica/packages/views/issues/components/composer-focus.ts
+  s_1d6d95e001fb40::t_8dd0a66eecebfb 1-21
+vendor/multica/packages/views/issues/components/composer-frame.tsx
+  s_1d6d95e001fb40::t_e019f88fde62e0 1-122
+vendor/multica/packages/views/issues/components/description-preview.ts
+  s_1d6d95e001fb40::t_6e10dc0184b596 1-58
+vendor/multica/packages/views/issues/components/issue-chip.tsx
+  s_1d6d95e001fb40::t_b0f8b4a45cce4b 1-116
+vendor/multica/packages/views/issues/components/issue-hover-card.tsx
+  s_1d6d95e001fb40::t_d6e0ac47a026c5 1-374
+vendor/multica/packages/views/issues/components/issue-mention-card.tsx
+  s_1d6d95e001fb40::t_8bfc16b01a7cb5 1-131
+vendor/multica/packages/views/issues/components/issue-sidebar-section.tsx
+  s_1d6d95e001fb40::t_41083118e39981 1-109
+vendor/multica/packages/views/issues/components/pickers/assignee-picker.tsx
+  s_1d6d95e001fb40::t_62aefdae847a82 1-435
+vendor/multica/packages/views/issues/components/pickers/index.ts
+  s_1d6d95e001fb40::t_54dab4d16382e4 1
+vendor/multica/packages/views/issues/components/pickers/property-picker.tsx
+  s_1d6d95e001fb40::t_b4f9170a95195f 1-370
+vendor/multica/packages/views/issues/components/pickers/status-picker.tsx
+  s_1d6d95e001fb40::t_79da2728907b48 1-239
+vendor/multica/packages/views/issues/components/priority-icon.tsx
+  s_1d6d95e001fb40::t_53f82df2d04ccd 1-86
+vendor/multica/packages/views/issues/components/progress-ring.tsx
+  s_1d6d95e001fb40::t_b3425cc2cd9efc 1-52
+vendor/multica/packages/views/issues/components/pull-request-chips.tsx
+  s_1d6d95e001fb40::t_222514bbb76ead 1-241
+vendor/multica/packages/views/issues/components/pull-request-list.tsx
+  s_1d6d95e001fb40::t_d9c7267852e1fb 1-669
+vendor/multica/packages/views/issues/components/quick-actions-section.tsx
+  s_1d6d95e001fb40::t_3dbf573fdef771 1-329
+vendor/multica/packages/views/issues/components/reply-annotations.tsx
+  s_1d6d95e001fb40::t_2dff1571051bf6 1-69
+vendor/multica/packages/views/issues/components/reply-input.tsx
+  s_1d6d95e001fb40::t_de105b6ff4c1bf 1-433
+vendor/multica/packages/views/issues/components/status-icon.tsx
+  s_1d6d95e001fb40::t_3e539301cef99f 1-237
+vendor/multica/packages/views/issues/components/steer-attachment-notice.tsx
+  s_1d6d95e001fb40::t_15a7e90d5a882f 1-15
+vendor/multica/packages/views/issues/components/task-run-labels.ts
+  s_1d6d95e001fb40::t_ab6759fa28a250 1-127
+vendor/multica/packages/views/issues/components/terminate-task-confirm-dialog.tsx
+  s_1d6d95e001fb40::t_593fd04e8b7974 1-80
+vendor/multica/packages/views/issues/components/use-comment-uploads.ts
+  s_1d6d95e001fb40::t_8aeb395d11259f 1-59
+vendor/multica/packages/views/issues/components/use-stop-runs-before-send.ts
+  s_1d6d95e001fb40::t_f1710ece0fda76 1-27
+vendor/multica/packages/views/issues/current-issue-render-context.tsx
+  s_1d6d95e001fb40::t_433f7b347344d0 1-40
+vendor/multica/packages/views/issues/hooks/index.ts
+  s_1d6d95e001fb40::t_0d9f6317ba157e 1
+vendor/multica/packages/views/issues/hooks/use-comment-trigger-preview.ts
+  s_1d6d95e001fb40::t_1f6db72169371b 1-145
+vendor/multica/packages/views/issues/hooks/use-quick-action-menu.ts
+  s_1d6d95e001fb40::t_275b35606789ea 1-283
+vendor/multica/packages/views/issues/hooks/use-quick-action-runner.ts
+  s_1d6d95e001fb40::t_7ff965eb6f7c5a 1-48
+vendor/multica/packages/views/issues/hooks/use-recipient-actions.ts
+  s_1d6d95e001fb40::t_b666d1ce592714 1-121
+vendor/multica/packages/views/issues/hooks/use-resolve-issue-identifier.ts
+  s_1d6d95e001fb40::t_71fb326190712a 1-38
+vendor/multica/packages/views/issues/hooks/use-sticky-composer.ts
+  s_1d6d95e001fb40::t_53b92d55ffb408 1-29
+vendor/multica/packages/views/issues/surface/actions-context.tsx
+  s_1d6d95e001fb40::t_097dce517907c7 1-62
+vendor/multica/packages/views/issues/surface/activity.ts
+  s_1d6d95e001fb40::t_ceffc67475ed39 1-99
+vendor/multica/packages/views/issues/surface/execution-actors.ts
+  s_1d6d95e001fb40::t_28440375968766 1-168
+vendor/multica/packages/views/issues/surface/peek-context.tsx
+  s_1d6d95e001fb40::t_3e790de9059748 1-212
+vendor/multica/packages/views/issues/surface/use-issue-agent-state.ts
+  s_1d6d95e001fb40::t_885e15d2ca73a5 1-54
+vendor/multica/packages/views/issues/utils/status-label.ts
+  s_1d6d95e001fb40::t_d8a95e276f0498 1-43
+vendor/multica/packages/views/issues/utils/status-options.ts
+  s_1d6d95e001fb40::t_e2ee6091177d4d 1-147
+vendor/multica/packages/views/issues/utils/strip-mention-markdown.ts
+  s_1d6d95e001fb40::t_4a1eff2fd18a33 1-21
+vendor/multica/packages/views/labels/label-chip.tsx
+  s_1d6d95e001fb40::t_763b6ff9d0d4ec 1-90
+vendor/multica/packages/views/layout/app-shell-context.tsx
+  s_1d6d95e001fb40::t_bcab56dac2df4c 1-202
+vendor/multica/packages/views/layout/breadcrumb-header.tsx
+  s_1d6d95e001fb40::t_9141a79b6bb243 1-72
+vendor/multica/packages/views/layout/collection-list/collection-cells.tsx
+  s_1d6d95e001fb40::t_2a70c7da87ee2f 1-71
+vendor/multica/packages/views/layout/collection-list/collection-row-menu.tsx
+  s_1d6d95e001fb40::t_0a80d7e04fa069 1-99
+vendor/multica/packages/views/layout/collection-list/index.ts
+  s_1d6d95e001fb40::t_825f1d718e7e52 1-2
+vendor/multica/packages/views/layout/collection-list/row-context.ts
+  s_1d6d95e001fb40::t_7b675bf07fe339 1-20
+vendor/multica/packages/views/layout/collection-page.tsx
+  s_1d6d95e001fb40::t_34037f48d3a6ca 1-559
+vendor/multica/packages/views/layout/feature-intro.tsx
+  s_1d6d95e001fb40::t_7b45063ec85d41 1-381
+vendor/multica/packages/views/layout/page-header.tsx
+  s_1d6d95e001fb40::t_fe2e4de6259158 1-177
+vendor/multica/packages/views/layout/panel-nav.tsx
+  s_1d6d95e001fb40::t_8161f64176c873 1-391
+vendor/multica/packages/views/layout/panels/sidebar-tree.tsx
+  s_1d6d95e001fb40::t_81f6e1b4e8b07b 1-653
+vendor/multica/packages/views/locales/en/agents.json
+  s_1d6d95e001fb40::t_3d95cfc51d4016 1-1112
+vendor/multica/packages/views/locales/en/auth.json
+  s_1d6d95e001fb40::t_55991d422b7e3d 1-90
+vendor/multica/packages/views/locales/en/autopilots.json
+  s_1d6d95e001fb40::t_621ad3b751323a 1-626
+vendor/multica/packages/views/locales/en/billing.json
+  s_1d6d95e001fb40::t_43e29f3da7209f 1-425
+vendor/multica/packages/views/locales/en/chat.json
+  s_1d6d95e001fb40::t_95d36fe6c9c9c1 1-321
+vendor/multica/packages/views/locales/en/common.json
+  s_1d6d95e001fb40::t_b4f13c4c3c52ba 1-148
+vendor/multica/packages/views/locales/en/docs.json
+  s_1d6d95e001fb40::t_29ab5d5cf04172 1-148
+vendor/multica/packages/views/locales/en/editor.json
+  s_1d6d95e001fb40::t_8af586e43244fc 1-270
+vendor/multica/packages/views/locales/en/inbox.json
+  s_1d6d95e001fb40::t_f2f71afaa0d850 1-266
+vendor/multica/packages/views/locales/en/invite.json
+  s_1d6d95e001fb40::t_a0e1d765d742f0 1-62
+vendor/multica/packages/views/locales/en/issues.json
+  s_1d6d95e001fb40::t_f91f14931e6fe9 1-2161
+vendor/multica/packages/views/locales/en/labels.json
+  s_1d6d95e001fb40::t_781491c30c190b 1-3
+vendor/multica/packages/views/locales/en/layout.json
+  s_1d6d95e001fb40::t_ff2d0cf944c9a4 1-292
+vendor/multica/packages/views/locales/en/members.json
+  s_1d6d95e001fb40::t_03b48aa72813a7 1-24
+vendor/multica/packages/views/locales/en/modals.json
+  s_1d6d95e001fb40::t_ffaa932d677558 1-286
+vendor/multica/packages/views/locales/en/my-issues.json
+  s_1d6d95e001fb40::t_de8293424ef5ae 1-28
+vendor/multica/packages/views/locales/en/onboarding.json
+  s_1d6d95e001fb40::t_5b309fb6504a90 1-236
+vendor/multica/packages/views/locales/en/projects.json
+  s_1d6d95e001fb40::t_705331192fe7d3 1-318
+vendor/multica/packages/views/locales/en/runtimes.json
+  s_1d6d95e001fb40::t_3b29eed4749efe 1-679
+vendor/multica/packages/views/locales/en/search.json
+  s_1d6d95e001fb40::t_e1f803ecdc0385 1-169
+vendor/multica/packages/views/locales/en/settings.json
+  s_1d6d95e001fb40::t_359fe90ef1830e 1-2320
+vendor/multica/packages/views/locales/en/skills.json
+  s_1d6d95e001fb40::t_74d989e0a01603 1-433
+vendor/multica/packages/views/locales/en/squads.json
+  s_1d6d95e001fb40::t_47e1eec3b95a26 1-174
+vendor/multica/packages/views/locales/en/ui.json
+  s_1d6d95e001fb40::t_a5fb6f225c93c7 1-11
+vendor/multica/packages/views/locales/en/usage.json
+  s_1d6d95e001fb40::t_2d3a58209656fc 1-139
+vendor/multica/packages/views/locales/en/workspace.json
+  s_1d6d95e001fb40::t_c0bf629b320bd3 1-30
+vendor/multica/packages/views/locales/zh-Hans/agents.json
+  s_1d6d95e001fb40::t_38aa457340eb3e 1-1081
+vendor/multica/packages/views/locales/zh-Hans/auth.json
+  s_1d6d95e001fb40::t_70c434165553b3 1-90
+vendor/multica/packages/views/locales/zh-Hans/autopilots.json
+  s_1d6d95e001fb40::t_37e26931c4a566 1-622
+vendor/multica/packages/views/locales/zh-Hans/billing.json
+  s_1d6d95e001fb40::t_e293616d9f2e29 1-409
+vendor/multica/packages/views/locales/zh-Hans/chat.json
+  s_1d6d95e001fb40::t_4a3c6c2e291d4e 1-316
+vendor/multica/packages/views/locales/zh-Hans/common.json
+  s_1d6d95e001fb40::t_409d2008c1824d 1-148
+vendor/multica/packages/views/locales/zh-Hans/docs.json
+  s_1d6d95e001fb40::t_dec528a528e0e8 1-147
+vendor/multica/packages/views/locales/zh-Hans/editor.json
+  s_1d6d95e001fb40::t_035b7d619b46d1 1-266
+vendor/multica/packages/views/locales/zh-Hans/inbox.json
+  s_1d6d95e001fb40::t_6b49e3f0294695 1-257
+vendor/multica/packages/views/locales/zh-Hans/invite.json
+  s_1d6d95e001fb40::t_848366d79a9978 1-62
+vendor/multica/packages/views/locales/zh-Hans/issues.json
+  s_1d6d95e001fb40::t_bc1fe57955c8ef 1-2067
+vendor/multica/packages/views/locales/zh-Hans/labels.json
+  s_1d6d95e001fb40::t_9b4e368b36c694 1-3
+vendor/multica/packages/views/locales/zh-Hans/layout.json
+  s_1d6d95e001fb40::t_5c45f741f9da77 1-282
+vendor/multica/packages/views/locales/zh-Hans/members.json
+  s_1d6d95e001fb40::t_d9a0811b24e0c7 1-23
+vendor/multica/packages/views/locales/zh-Hans/modals.json
+  s_1d6d95e001fb40::t_551ff6ecdc0c84 1-284
+vendor/multica/packages/views/locales/zh-Hans/my-issues.json
+  s_1d6d95e001fb40::t_70d5d739c22651 1-27
+vendor/multica/packages/views/locales/zh-Hans/onboarding.json
+  s_1d6d95e001fb40::t_813991b0dc84c3 1-234
+vendor/multica/packages/views/locales/zh-Hans/projects.json
+  s_1d6d95e001fb40::t_a0b7e80957916c 1-309
+vendor/multica/packages/views/locales/zh-Hans/runtimes.json
+  s_1d6d95e001fb40::t_f23d7a445b3992 1-662
+vendor/multica/packages/views/locales/zh-Hans/search.json
+  s_1d6d95e001fb40::t_23f8eac9436598 1-166
+vendor/multica/packages/views/locales/zh-Hans/settings.json
+  s_1d6d95e001fb40::t_b036895bb8d0a5 1-2298
+vendor/multica/packages/views/locales/zh-Hans/skills.json
+  s_1d6d95e001fb40::t_b0d0f2c1d2eb62 1-415
+vendor/multica/packages/views/locales/zh-Hans/squads.json
+  s_1d6d95e001fb40::t_8c3b9a2217f12f 1-172
+vendor/multica/packages/views/locales/zh-Hans/ui.json
+  s_1d6d95e001fb40::t_b4847358bd4edd 1-11
+vendor/multica/packages/views/locales/zh-Hans/usage.json
+  s_1d6d95e001fb40::t_e2672c45a75ab1 1-137
+vendor/multica/packages/views/locales/zh-Hans/workspace.json
+  s_1d6d95e001fb40::t_08ce644a9bc08b 1-30
+vendor/multica/packages/views/members/member-profile-card.tsx
+  s_1d6d95e001fb40::t_7fb849fdbd2d51 1-171
+vendor/multica/packages/views/navigation/app-link.tsx
+  s_1d6d95e001fb40::t_3f8811ba3c8426 1-170
+vendor/multica/packages/views/navigation/click-intent.ts
+  s_1d6d95e001fb40::t_2511138bf65404 1-26
+vendor/multica/packages/views/navigation/context.tsx
+  s_1d6d95e001fb40::t_c9371c7c25f051 1-111
+vendor/multica/packages/views/navigation/index.ts
+  s_1d6d95e001fb40::t_19845b10551b64 1-6
+vendor/multica/packages/views/navigation/route-data-prefetch.tsx
+  s_1d6d95e001fb40::t_06b1b042560afc 1-30
+vendor/multica/packages/views/navigation/use-app-origin.ts
+  s_1d6d95e001fb40::t_a886f78fe23216 1-32
+vendor/multica/packages/views/navigation/use-intent-navigate.ts
+  s_1d6d95e001fb40::t_ccc0da33ad9046 1-40
+vendor/multica/packages/views/navigation/use-warm-route.ts
+  s_1d6d95e001fb40::t_ba9ef21e90cfc7 1-33
+vendor/multica/packages/views/platform/index.ts
+  s_1d6d95e001fb40::t_e18f521fb81ee8 1
+vendor/multica/packages/views/platform/local-directory.ts
+  s_1d6d95e001fb40::t_027eda44bb63e0 1-70
+vendor/multica/packages/views/platform/local-voice.ts
+  s_1d6d95e001fb40::t_2c949b66cef21a 1-47
+vendor/multica/packages/views/platform/open-external.ts
+  s_1d6d95e001fb40::t_35565425280b80 1-40
+vendor/multica/packages/views/platform/scroll-restoration.tsx
+  s_1d6d95e001fb40::t_2888e7879915ac 1-293
+vendor/multica/packages/views/platform/standalone.ts
+  s_1d6d95e001fb40::t_89d10d589333ce 1-71
+vendor/multica/packages/views/platform/use-immersive-mode.ts
+  s_1d6d95e001fb40::t_5fee2654281238 1-34
+vendor/multica/packages/views/platform/window-title-bar.tsx
+  s_1d6d95e001fb40::t_e355858a4af469 1-50
+vendor/multica/packages/views/plugins/index.ts
+  s_1d6d95e001fb40::t_d35800c067de0a 1-2
+vendor/multica/packages/views/plugins/plugin-hook-actions.tsx
+  s_1d6d95e001fb40::t_acfe904101bd6f 1-160
+vendor/multica/packages/views/plugins/plugin-modal-surface.tsx
+  s_1d6d95e001fb40::t_51530bf245f4d0 1-138
+vendor/multica/packages/views/plugins/plugin-surface-frame.tsx
+  s_1d6d95e001fb40::t_30d4e7dadf246f 1-170
+vendor/multica/packages/views/plugins/surface-bridge.ts
+  s_1d6d95e001fb40::t_994713dc7051d5 1-168
+vendor/multica/packages/views/plugins/surface-document.ts
+  s_1d6d95e001fb40::t_5493dda2cfbd21 1-137
+vendor/multica/packages/views/projects/components/project-archive.tsx
+  s_1d6d95e001fb40::t_42210d8c1e9f18 1-254
+vendor/multica/packages/views/projects/components/project-chip.tsx
+  s_1d6d95e001fb40::t_27f7486f2b4744 1-70
+vendor/multica/packages/views/projects/components/project-icon.tsx
+  s_1d6d95e001fb40::t_d26503353be070 1-31
+vendor/multica/packages/views/projects/components/project-mention-card.tsx
+  s_1d6d95e001fb40::t_dcd84bf2d83965 1-99
+vendor/multica/packages/views/projects/components/project-row-actions.tsx
+  s_1d6d95e001fb40::t_38da504f497e7d 1-326
+vendor/multica/packages/views/rich-content/cjk-emphasis.ts
+  s_1d6d95e001fb40::t_7f6eb931ff3e43 1-97
+vendor/multica/packages/views/rich-content/index.ts
+  s_1d6d95e001fb40::t_b9bee186ac0757 1
+vendor/multica/packages/views/rich-content/lazy-rich-block.tsx
+  s_1d6d95e001fb40::t_ab5ce353e5485a 1-179
+vendor/multica/packages/views/rich-content/markdown-limit.ts
+  s_1d6d95e001fb40::t_a784b044e16ca6 1-19
+vendor/multica/packages/views/rich-content/mounted-block-registry.ts
+  s_1d6d95e001fb40::t_9b3466e462b6d5 1-56
+vendor/multica/packages/views/rich-content/rich-code-block.tsx
+  s_1d6d95e001fb40::t_333807e4502519 1-227
+vendor/multica/packages/views/rich-content/rich-content.css
+  s_1d6d95e001fb40::t_07c8030a0b3f35 1-37
+vendor/multica/packages/views/rich-content/rich-content.tsx
+  s_1d6d95e001fb40::t_8f4a529f4aad72 1-702
+vendor/multica/packages/views/rich-content/rich-table-dialog.tsx
+  s_1d6d95e001fb40::t_84ae032b564435 1-241
+vendor/multica/packages/views/rich-content/rich-table-model.ts
+  s_1d6d95e001fb40::t_18e8882e52b892 1-214
+vendor/multica/packages/views/rich-content/rich-table.tsx
+  s_1d6d95e001fb40::t_df1ef7b2c243f8 1-648
+vendor/multica/packages/views/rich-content/scroll-root.tsx
+  s_1d6d95e001fb40::t_077cac6e943a39 1-42
+vendor/multica/packages/views/rich-content/streaming-fence.ts
+  s_1d6d95e001fb40::t_9f48a223b48720 1-116
+vendor/multica/packages/views/runtimes/components/provider-logo.tsx
+  s_1d6d95e001fb40::t_b4529042a9d167 1-495
+vendor/multica/packages/views/runtimes/components/shared.tsx
+  s_1d6d95e001fb40::t_5b5a8a5ff98c5d 1-249
+vendor/multica/packages/views/runtimes/utils.ts
+  s_1d6d95e001fb40::t_6e5f6baed462ab 1-1633
+vendor/multica/packages/views/squads/components/squad-profile-card.tsx
+  s_1d6d95e001fb40::t_850b933f7d132c 1-192
+vendor/multica/packages/views/test/i18n.tsx
+  s_1d6d95e001fb40::t_0d29d6d83a9ab3 1-59
+vendor/multica/packages/views/voice/engine.ts
+  s_1d6d95e001fb40::t_a42a931792b4f3 1-79
+vendor/multica/packages/views/voice/index.ts
+  s_1d6d95e001fb40::t_6195a8c364f145 1-3
+vendor/multica/packages/views/voice/recorder.ts
+  s_1d6d95e001fb40::t_0e4701edf437bb 1-170
+vendor/multica/packages/views/voice/use-composer-voice.ts
+  s_1d6d95e001fb40::t_2e95e784f4b24d 1-115
+vendor/multica/packages/views/voice/voice-models.tsx
+  s_1d6d95e001fb40::t_5f1b9c63a9b1a0 1-220
+vendor/multica/packages/views/voice/voice-ui.tsx
+  s_1d6d95e001fb40::t_d23ebc84b2342e 1-422
+vendor/multica/packages/views/workflows/handoff-confirm-dialog.tsx
+  s_1d6d95e001fb40::t_909fec376df59d 1-254
+vendor/multica/packages/views/workflows/handoff-form.tsx
+  s_1d6d95e001fb40::t_84e0cff526cf4c 1-682
+vendor/multica/packages/views/workflows/step-handler.ts
+  s_1d6d95e001fb40::t_45319c110aed97 1-55
+vendor/multica/packages/vitest-setup/package.json
+  s_1d6d95e001fb40::t_17ea9a90548ffd 1-9
+vendor/multica/packages/vitest-setup/web-storage.ts
+  s_1d6d95e001fb40::t_4aa26a85818e5e 1-46
+.lintstagedrc.mjs
+  s_edb06d97856b11::t_53f94c1b7e4d54 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "23a5d767ce3770416866fdbfb72086efcb33813c",
+  "prompts": {},
+  "sessions": {
+    "s_1d6d95e001fb40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2466c-9eb4-7dd2-922d-671a98c55b18",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_edb06d97856b11": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9a8f645f-1d26-4e03-8826-eff085b34644",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

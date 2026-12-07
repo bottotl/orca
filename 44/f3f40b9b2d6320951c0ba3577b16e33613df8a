@@ -1,0 +1,42 @@
+src/renderer/src/components/multica/create-issue-followers.tsx
+  h_851b282587dcc2 13-14,20,23-26,32,35,61,75
+src/renderer/src/components/multica/create-issue-form.tsx
+  h_851b282587dcc2 3,19,101-112,129,195-196,237,267-313,315,317,319,321,323-340,342
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  h_851b282587dcc2 119,151-152,306
+src/renderer/src/components/multica/create-issue-more-fields.tsx
+  h_851b282587dcc2 1-283
+src/renderer/src/components/multica/create-issue-property-toolbar.tsx
+  h_851b282587dcc2 9,15,23-30,38-45,47-49,51-152
+src/renderer/src/components/multica/create-issue-stage-field.tsx
+  h_851b282587dcc2 8-12,16-19,26-33,35
+src/renderer/src/components/multica/create-issue-team-space-field.tsx
+  h_851b282587dcc2 12-13,19,27
+src/renderer/src/components/multica/issue-create-heading.tsx
+  h_851b282587dcc2 23,25,32-33
+src/renderer/src/components/multica/property-picker.tsx
+  h_851b282587dcc2 30-33,49-52,169-177
+src/renderer/src/components/multica/stage-picker.tsx
+  h_851b282587dcc2 34-38,51-55,77-81
+src/renderer/src/components/multica/use-created-issue-jme-group.tsx
+  h_851b282587dcc2 14-15,21-24,89,93-101
+src/renderer/src/components/ui/input.tsx
+  h_851b282587dcc2 12,14
+src/renderer/src/components/xteam/XTeamSpacePicker.tsx
+  h_851b282587dcc2 22,30,103-109
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 40451-40458
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 34722-34729
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "44f3f40b9b2d6320951c0ba3577b16e33613df8a",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

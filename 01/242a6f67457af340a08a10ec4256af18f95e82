@@ -1,0 +1,26 @@
+src/main/runtime/mobile-cloud-relay/account-relay-peers.test.ts
+  h_851b282587dcc2 1-271
+src/main/runtime/mobile-cloud-relay/account-relay-peers.ts
+  h_851b282587dcc2 15,41-44,52-55,160-197,206-210,223-228,302
+src/shared/remote-runtime/host-catalog/runtime-environment-schemas.ts
+  h_851b282587dcc2 76-77
+src/shared/remote-runtime/host-store/runtime-environment-store-command.ts
+  h_851b282587dcc2 59-63
+src/shared/remote-runtime/host-store/runtime-environment-store-operations.ts
+  h_851b282587dcc2 226-241
+src/shared/remote-runtime/host-store/runtime-environment-store-worker-protocol.ts
+  h_851b282587dcc2 43-46,139-142
+src/shared/remote-runtime/host-store/runtime-environment-store.ts
+  h_851b282587dcc2 146-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "01242a6f67457af340a08a10ec4256af18f95e82",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

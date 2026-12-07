@@ -1,0 +1,25 @@
+src/renderer/src/components/home/HomePage.tsx
+  s_3bc79d264e3dfb::t_259073e1e495e8 42,51,53,55-66,75
+src/renderer/src/components/home/home-pa-session.ts
+  s_3bc79d264e3dfb::t_925f52d489a6a4 30-31,33-38
+src/renderer/src/components/home/use-home-pa-cloud-source.ts
+  s_3bc79d264e3dfb::t_a99e39be090bde 13,175-182
+src/renderer/src/components/home/use-home-personal-agent.ts
+  s_3bc79d264e3dfb::t_022e6825a32cb6 29-32,76,130-144,246-251,337
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7f1966b155758aabad15fec7e7aa2dabebc494a8",
+  "prompts": {},
+  "sessions": {
+    "s_3bc79d264e3dfb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "57c167f5-0cf3-4d43-ae27-9d5e59b2460f",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

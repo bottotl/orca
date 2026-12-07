@@ -1,0 +1,19 @@
+vendor/jdme-robot
+  s_d189604012d5ea::t_6837a89df3d115 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4889f4157ab21c4df25002d2cadcd481cec435c0",
+  "prompts": {},
+  "sessions": {
+    "s_d189604012d5ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a251e2-4dc6-7572-999d-e5063842a119",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

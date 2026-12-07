@@ -1,0 +1,27 @@
+src/renderer/src/components/team-knowledge/multica-adapter/MulticaDocsHost.tsx
+  s_35b2f0e9f6f481::t_4e6a7a8a772218 5,9,49-52,57-70
+src/renderer/src/components/team-knowledge/multica-adapter/api-transport-routes.ts
+  s_35b2f0e9f6f481::t_bc94ee8537b51a 28,115
+src/renderer/src/components/team-knowledge/multica-adapter/api-transport.test.ts
+  s_35b2f0e9f6f481::t_c7920cd575f607 6,15,65,74-77,83-118,260
+src/renderer/src/components/team-knowledge/multica-adapter/api-transport.ts
+  s_35b2f0e9f6f481::t_f4a33159eea924 4-6,13-16,19,25-39
+src/renderer/src/components/team-knowledge/multica-adapter/providers.tsx
+  s_35b2f0e9f6f481::t_f1c48ef7463aad 9,53,59,65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c7c1952e233d24195995c20c8ded308e41a2ff17",
+  "prompts": {},
+  "sessions": {
+    "s_35b2f0e9f6f481": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25078-7efd-7f10-87b6-02a3652b4999",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

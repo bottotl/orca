@@ -1,0 +1,19 @@
+docs/design/uber-agent-skills-original-scheme.md
+  s_72d9db0aa6cf1f::t_5160787594a6ec 1-196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4e01300ff9e6a81c971692485c0193816d347f10",
+  "prompts": {},
+  "sessions": {
+    "s_72d9db0aa6cf1f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e99-2ad3-77f0-80e8-340f62199bed",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

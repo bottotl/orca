@@ -1,0 +1,144 @@
+src/main/ipc/runtime-client/desktop-renderer-runtime-capabilities.ts
+  h_851b282587dcc2 86,166
+src/main/runtime/multica/issue-create.ts
+  h_851b282587dcc2 97-98
+src/main/runtime/multica/issue-relations.ts
+  h_851b282587dcc2 20-30
+src/main/runtime/multica/issue-source-context-store.ts
+  h_851b282587dcc2 13,16,20-32,37-58
+src/main/runtime/rpc/methods/issue-children-by-parents.ts
+  h_851b282587dcc2 1-27
+src/main/runtime/rpc/methods/registered-rpc-method.ts
+  h_851b282587dcc2 72,203
+src/main/runtime/rpc/methods/rpc-method-registry-dots-spreads.ts
+  h_851b282587dcc2 49,114
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  h_851b282587dcc2 19-27,100-101,207-217,232-256,258-276,281-287,290-320
+src/renderer/src/components/missions/mission-board-clear-filters.ts
+  h_851b282587dcc2 1-28
+src/renderer/src/components/missions/mission-board-create-dialogs.tsx
+  h_851b282587dcc2 1-58
+src/renderer/src/components/missions/mission-board-parent-child.tsx
+  h_851b282587dcc2 1-125
+src/renderer/src/components/missions/mission-board-surface.tsx
+  h_851b282587dcc2 1-96
+src/renderer/src/components/missions/use-oxygense-board.ts
+  h_851b282587dcc2 68-69
+src/renderer/src/components/multica/child-issue-create-defaults.test.ts
+  h_851b282587dcc2 1-62
+src/renderer/src/components/multica/child-issue-create-defaults.ts
+  h_851b282587dcc2 3,5,9-11
+src/renderer/src/components/multica/connected-host-issue-detail.tsx
+  h_851b282587dcc2 13-14,186-191,221-229
+src/renderer/src/components/multica/connected-host-issue-loading.tsx
+  h_851b282587dcc2 1-33
+src/renderer/src/components/multica/connected-issue-attachments.tsx
+  h_851b282587dcc2 1-27
+src/renderer/src/components/multica/copy-parent-fields.tsx
+  h_851b282587dcc2 1-143
+src/renderer/src/components/multica/copy-parent-issue-fields.ts
+  h_851b282587dcc2 1-50
+src/renderer/src/components/multica/create-issue-bot-choices.ts
+  h_851b282587dcc2 1-19
+src/renderer/src/components/multica/create-issue-dialog.test.tsx
+  h_851b282587dcc2 51,58
+src/renderer/src/components/multica/create-issue-dialog.tsx
+  h_851b282587dcc2 5,12,21-22,37-38,56-57,68-76,99-104,113-116
+src/renderer/src/components/multica/create-issue-form.tsx
+  h_851b282587dcc2 19,21-22,45-48,82-85,111-112,114-117,122-124,166,177-178,200-211,311-332
+src/renderer/src/components/multica/create-issue-host-disabled-reason.ts
+  h_851b282587dcc2 1-32
+src/renderer/src/components/multica/create-issue-host-form-contract.ts
+  h_851b282587dcc2 5,14-16
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  h_851b282587dcc2 8,30-31,47-49,77,253-256,322-330
+src/renderer/src/components/multica/create-issue-more-fields.tsx
+  h_851b282587dcc2 3,10-11,52-58,88-94,119,125-153,162,301,306-311
+src/renderer/src/components/multica/create-issue-parent-picker.tsx
+  h_851b282587dcc2 1-44
+src/renderer/src/components/multica/create-issue-property-toolbar.tsx
+  h_851b282587dcc2 24,39,147
+src/renderer/src/components/multica/create-issue-stage-field.tsx
+  h_851b282587dcc2 9,17,28
+src/renderer/src/components/multica/group-sub-issues-by-stage.test.ts
+  h_851b282587dcc2 1-24
+src/renderer/src/components/multica/group-sub-issues-by-stage.ts
+  h_851b282587dcc2 1-36
+src/renderer/src/components/multica/issue-detail-parent-child-props.ts
+  h_851b282587dcc2 1-16
+src/renderer/src/components/multica/issue-menu-dialog.tsx
+  h_851b282587dcc2 223-243
+src/renderer/src/components/multica/issue-parent-child-panel.tsx
+  h_851b282587dcc2 1-234
+src/renderer/src/components/multica/issue-source-context-panel.tsx
+  h_851b282587dcc2 10,15-20,25-29,138-146
+src/renderer/src/components/multica/my-issues/batch-action-toolbar.tsx
+  h_851b282587dcc2 4-5,7,20-21,97-150
+src/renderer/src/components/multica/my-issues/issue-actions-context-menu.tsx
+  h_851b282587dcc2 14,24,77-82
+src/renderer/src/components/multica/my-issues/issue-actions-menu-items.tsx
+  h_851b282587dcc2 5,8,50-60,90-116
+src/renderer/src/components/multica/my-issues/issue-grouping.ts
+  h_851b282587dcc2 10,21-23,31-33,69-71
+src/renderer/src/components/multica/my-issues/issue-list-projection.ts
+  h_851b282587dcc2 95,98,151-152
+src/renderer/src/components/multica/my-issues/issue-table-hierarchy.test.ts
+  h_851b282587dcc2 1-53
+src/renderer/src/components/multica/my-issues/issue-table-hierarchy.ts
+  h_851b282587dcc2 1-47
+src/renderer/src/components/multica/my-issues/my-issues-filter-menus.tsx
+  h_851b282587dcc2 158-165
+src/renderer/src/components/multica/my-issues/parent-child-actions-context.tsx
+  h_851b282587dcc2 1-28
+src/renderer/src/components/multica/my-issues/swimlane-view.tsx
+  h_851b282587dcc2 46-53
+src/renderer/src/components/multica/my-issues/table-view.tsx
+  h_851b282587dcc2 13,23,82-98,100-173,175-182
+src/renderer/src/components/multica/my-issues/types.ts
+  h_851b282587dcc2 19-20,23
+src/renderer/src/components/multica/my-issues/use-board-card-drag.ts
+  h_851b282587dcc2 23-24,97-111
+src/renderer/src/components/multica/my-issues/view-preference-storage.ts
+  h_851b282587dcc2 55,82,110
+src/renderer/src/components/multica/my-issues/view-store.ts
+  h_851b282587dcc2 9,69-74,137-138,150,171-172
+src/renderer/src/components/multica/native-cloud-issue-menu.tsx
+  h_851b282587dcc2 192-193
+src/renderer/src/components/multica/stores/sub-issue-display-store.ts
+  h_851b282587dcc2 1-39
+src/renderer/src/components/multica/stores/sub-issues-collapse-store.ts
+  h_851b282587dcc2 1-24
+src/renderer/src/components/multica/sub-issues-agent-working-chip.tsx
+  h_851b282587dcc2 1-24
+src/renderer/src/components/multica/use-issue-detail-menu.tsx
+  h_851b282587dcc2 3,47-59,82,110,274,332-338,349-367
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackList.tsx
+  h_851b282587dcc2 46-47
+src/shared/multica/issue-bridge.ts
+  h_851b282587dcc2 74-75
+src/shared/multica/issue-children-by-parents.ts
+  h_851b282587dcc2 1-14
+src/shared/multica/issue-create.ts
+  h_851b282587dcc2 70-71
+src/shared/multica/issue-rpc.ts
+  h_851b282587dcc2 126-136
+src/shared/multica/issue-runtime-capabilities.ts
+  h_851b282587dcc2 100,167
+src/shared/remote-runtime/protocol/electron-remote-runtime-client-capabilities.ts
+  h_851b282587dcc2 24,149
+src/shared/remote-runtime/protocol/web-runtime-client-capabilities.ts
+  h_851b282587dcc2 5,86
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  h_851b282587dcc2 136,2417
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fa85330e6fe2ca1955f285db32fc910b520c218d",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 40707-40709,40850
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 34205-34207,34370
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  h_851b282587dcc2 143
+src/renderer/src/web/CloudSkillUsageDetail.tsx
+  h_851b282587dcc2 4,73,80-88,90-93,99-140,145,148,157-166,169,172-173,188-214,216-224,226-238,248,361-368
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  h_851b282587dcc2 297-298,304-305,309,524-525,531-532,534-536,611-616,619,624
+src/renderer/src/web/SkillOpsOverview.tsx
+  h_851b282587dcc2 37
+src/renderer/src/web/WorkshopImprove.tsx
+  h_851b282587dcc2 152-181
+src/renderer/src/web/WorkshopSkillAuthorWorkflows.tsx
+  h_851b282587dcc2 1,25,35,40-44,56,60
+tests/web/skill-workshop.spec.ts
+  h_851b282587dcc2 194,197-209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c11200cdabb24de961685827d094adf3336060a9",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  s_3bc79d264e3dfb::t_8d1ee56796f3fc 25,171-179
+src/renderer/src/app-shell/startup/home-default-view.test.ts
+  s_3bc79d264e3dfb::t_78ce84d118b509 1-6,81-104
+src/renderer/src/app-shell/startup/home-default-view.ts
+  s_3bc79d264e3dfb::t_efb3c92a1e968b 63-80
+src/renderer/src/app-shell/startup/use-start-on-home.ts
+  s_3bc79d264e3dfb::t_8feb12160c2944 1-51
+src/renderer/src/components/dots/DotsBotWorklineConversation.tsx
+  s_3bc79d264e3dfb::t_38df8a831d9ed4 71
+src/renderer/src/components/native-chat/pane/actions/NativeChatEmbeddedHeader.tsx
+  s_3bc79d264e3dfb::t_8f3314308e0e02 7-8,13-14,16-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b7b5a567ca52e8d11d53e3af889d0d48ca3855df",
+  "prompts": {},
+  "sessions": {
+    "s_3bc79d264e3dfb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "57c167f5-0cf3-4d43-ae27-9d5e59b2460f",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

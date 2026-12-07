@@ -1,0 +1,21 @@
+baymax-release/jenkins/package-baymax-mobile.sh
+  s_b77587c89833bc::t_0779b38dacf34a 63
+baymax-release/jenkins/release-mobile.py
+  s_b77587c89833bc::t_c44209cd852889 77-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "60c96ee13f048c760a39042bc01782cca6583010",
+  "prompts": {},
+  "sessions": {
+    "s_b77587c89833bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25092-f10d-7bc1-8f1d-b02dc61260c1",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+baymax-release/AGENTS.md
+  s_b77587c89833bc::t_d215e6faed5627 84-95
+baymax-release/README.md
+  s_b77587c89833bc::t_845538de1d8c12 18-24
+baymax-release/jenkins/ios_file_package.py
+  s_153fbfc09358cf::t_0e4173e4256638 1-154
+baymax-release/jenkins/mobile-release.test.mjs
+  s_153fbfc09358cf::t_951ca33d01e2ac 1-87
+baymax-release/jenkins/preflight-official-worktree.py
+  s_153fbfc09358cf::t_a6fe9887ba0c58 12,29,89-94,122-138
+baymax-release/jenkins/release-mobile.py
+  s_153fbfc09358cf::t_33beeff43efd8c 1-239
+baymax-release/jenkins/testflight-release.mjs
+  s_35b2f0e9f6f481::t_94edd5a505116d 1-340
+config/jenkins/baymax/Release.Jenkinsfile
+  s_153fbfc09358cf::t_90b85a28bb8da4 16,19-20,30,36-42
+config/jenkins/baymax/install_full_release.py
+  s_b77587c89833bc::t_0b7668fa38bacb 13,31,34-35,49-74,93
+config/jenkins/baymax/run_full_release.py
+  s_b77587c89833bc::t_9155cbfbb7d433 15,33-35,90,94-97,99-103,1311,1325-1333,1335,1337,1388
+config/jenkins/baymax/test_mobile_release.py
+  s_b77587c89833bc::t_8995d52fae3024 1-80
+config/jenkins/baymax/test_wait_release.py
+  s_b77587c89833bc::t_78015bb5471644 90-115
+config/jenkins/baymax/wait_release.py
+  s_b77587c89833bc::t_53cc27420bfe13 15,22-56,86-91
+config/scripts/baymax-jss-publisher.mjs
+  s_b77587c89833bc::t_71c8127b6b16ad 7,96-136
+config/scripts/baymax-update-artifacts.mjs
+  s_b77587c89833bc::t_23dc3e1299e2b7 33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dd6e937db0077a65ace3d6204af486f9c52831b5",
+  "prompts": {},
+  "sessions": {
+    "s_153fbfc09358cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25099-71d2-7ec3-ba5c-50a5d5ae07c9",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_35b2f0e9f6f481": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25078-7efd-7f10-87b6-02a3652b4999",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b77587c89833bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25092-f10d-7bc1-8f1d-b02dc61260c1",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

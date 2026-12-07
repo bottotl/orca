@@ -1,0 +1,77 @@
+src/renderer/src/components/skills/maintenance/OfficialSkillMaintenance.tsx
+  s_f4e4b9b31dd874::t_9ccf2b25b2dd78 1-22,26-62,68-103,111-118,123-128,174,258-262
+  s_f4e4b9b31dd874::t_90e949359a6075 23-25,63-67,104-110,119,121-122,162,164,172,175
+  s_f4e4b9b31dd874::t_5969fa13d58d55 120,129-161,163,165-171,173,176-257
+src/renderer/src/components/skills/maintenance/vskill/README.md
+  s_f4e4b9b31dd874::t_658c97bb4c24d2 3
+  s_f4e4b9b31dd874::t_f00aa48645811f 1-2,4-5
+src/main/runtime/rpc/methods/skills/official-skill-maintenance.ts
+  s_f4e4b9b31dd874::t_b3c1b0d27aa0fd 4,12-16
+  s_f4e4b9b31dd874::t_fd00b97e4025fb 1-3,5-11,17-21
+src/renderer/src/components/skills/maintenance/vskill/CaseFields.tsx
+  s_f4e4b9b31dd874::t_90e949359a6075 23-28,32-37
+  s_f4e4b9b31dd874::t_f00aa48645811f 2-22,29-31,38-41
+  s_f4e4b9b31dd874::t_9d97da20c37d05 1
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_f4e4b9b31dd874::t_218b7ce1136ed5 1212,3046
+src/shared/rpc-contract/skills/official-skill-maintenance.ts
+  s_f4e4b9b31dd874::t_eeeb65a0c52339 13-14
+  s_f4e4b9b31dd874::t_0ee41dbb005d58 19-20
+  s_f4e4b9b31dd874::t_c1cc5b1d486ad4 8
+  s_f4e4b9b31dd874::t_fd00b97e4025fb 1-7,9-12,15-18,21-38
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_f4e4b9b31dd874::t_9ccf2b25b2dd78 20,35-36,45
+  s_f4e4b9b31dd874::t_90e949359a6075 328-330,343
+  s_f4e4b9b31dd874::t_780a68d65d25b7 331-342
+src/main/skills/tool-center/official-skill-maintenance-worktree.ts
+  s_f4e4b9b31dd874::t_90e949359a6075 16-19,66-74
+  s_f4e4b9b31dd874::t_f00aa48645811f 1-2,13,37
+  s_f4e4b9b31dd874::t_fd00b97e4025fb 3-12,14-15,20-36,38-65,75
+src/renderer/src/i18n/locales/zh.json
+  s_f4e4b9b31dd874::t_90e949359a6075 34968-34990
+src/main/skills/tool-center/official-skill-maintenance-publish.ts
+  s_f4e4b9b31dd874::t_20a8001df1d6b4 3,20-24,32-34,43-49,51-52,64-71,73-76,78,84,90
+  s_f4e4b9b31dd874::t_f00aa48645811f 17,28
+  s_f4e4b9b31dd874::t_90e949359a6075 13-15,50
+  s_f4e4b9b31dd874::t_75baedeb3b4a11 2,79-82
+  s_f4e4b9b31dd874::t_fd00b97e4025fb 1,4-12,16,18-19,25-27,29-31,35-42,53-63,72,77,83,85-89,91-92
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_f4e4b9b31dd874::t_2fe9a4b433f42d 277
+src/main/skills/tool-center/official-skill-maintenance.ts
+  s_f4e4b9b31dd874::t_5969fa13d58d55 50,54-56
+  s_f4e4b9b31dd874::t_90e949359a6075 68-70,81-85
+  s_f4e4b9b31dd874::t_fd00b97e4025fb 2-11,14-27,31-49,51-53,57,59-67,71-75,77-80,86-92
+  s_f4e4b9b31dd874::t_f00aa48645811f 12,58
+  s_f4e4b9b31dd874::t_323a11ee299c86 1,13,28-30,76
+src/main/skills/tool-center/official-skill-maintenance-lint.ts
+  s_f4e4b9b31dd874::t_6c4a02eb521afe 1-39
+src/renderer/src/components/skills/maintenance/SkillMaintenanceCase.tsx
+  s_f4e4b9b31dd874::t_90e949359a6075 49-53,63-68,78-80
+  s_f4e4b9b31dd874::t_9ccf2b25b2dd78 1-48,54-62,69-77,81-86
+src/renderer/src/i18n/locales/en.json
+  s_f4e4b9b31dd874::t_90e949359a6075 41395-41417
+src/renderer/src/components/skills/maintenance/vskill/EditorPanel.tsx
+  s_f4e4b9b31dd874::t_f00aa48645811f 2-65,69-72
+  s_f4e4b9b31dd874::t_02e39d3ec3412d 1
+  s_f4e4b9b31dd874::t_5969fa13d58d55 66-68
+src/main/runtime/rpc/methods/skills/skills.ts
+  s_f4e4b9b31dd874::t_fd00b97e4025fb 6,93
+resources/licenses/vskill/LICENSE
+  s_f4e4b9b31dd874::t_a831fd7b5e611e 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f9350a1f958a01f23202a08c861fd29db6ed6ac4",
+  "prompts": {},
+  "sessions": {
+    "s_f4e4b9b31dd874": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2500f-1c0f-7e73-9d67-b35c95026a3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

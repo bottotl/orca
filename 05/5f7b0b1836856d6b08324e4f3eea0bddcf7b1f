@@ -1,0 +1,25 @@
+mobile/pnpm-workspace.yaml
+  s_f4e4b9b31dd874::t_bdca913053c589 19-21,25
+mobile/src/navigation/use-shell-open-target.web.ts
+  s_f4e4b9b31dd874::t_bdca913053c589 1,4-8,36-40,44,65-66,74,103,105
+mobile/web-entry/expo-router-page.ts
+  s_f4e4b9b31dd874::t_bdca913053c589 11
+mobile/patches/react-native-gesture-handler@3.4.0.patch
+  s_f4e4b9b31dd874::t_bdca913053c589 1-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "055f7b0b1836856d6b08324e4f3eea0bddcf7b1f",
+  "prompts": {},
+  "sessions": {
+    "s_f4e4b9b31dd874": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2500f-1c0f-7e73-9d67-b35c95026a3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

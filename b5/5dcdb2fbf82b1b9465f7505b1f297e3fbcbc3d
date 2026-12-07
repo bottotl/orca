@@ -1,0 +1,32 @@
+src/cli/hosts/host-direct-access.test.ts
+  h_851b282587dcc2 7,106-115
+src/cli/hosts/host-exec.ts
+  h_851b282587dcc2 25-26,128-141
+src/cli/hosts/host-format.ts
+  h_851b282587dcc2 2,33-53
+src/main/runtime/rpc/methods/host-management/host-exec.ts
+  h_851b282587dcc2 1,11,19,53-57
+src/renderer/src/components/dots/home/dots-home-worklines-io.ts
+  h_851b282587dcc2 1-52
+src/renderer/src/components/dots/home/dots-home-worklines.test.ts
+  h_851b282587dcc2 1-65
+src/renderer/src/components/dots/home/dots-home-worklines.ts
+  h_851b282587dcc2 1-117
+src/renderer/src/components/dots/use-dots-bot-worklines.ts
+  h_851b282587dcc2 3-4,28-34,45,71,75,80,89-92,100-145,147-149,171,173-180,185-191
+src/shared/dots/dots-workstation-dispatch.test.ts
+  h_851b282587dcc2 1-52
+src/shared/dots/dots-workstation-dispatch.ts
+  h_851b282587dcc2 1-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b55dcdb2fbf82b1b9465f7505b1f297e3fbcbc3d",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

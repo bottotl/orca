@@ -1,0 +1,23 @@
+src/main/skills/install/skill-canonical-install-state.ts
+  s_b221d212d13f44::t_44ff64dc19102d 89-93
+src/main/skills/install/skill-install-transaction.ts
+  s_b221d212d13f44::t_16bbfaa8c735cc 175
+src/renderer/src/components/skills/catalog/SkillTileIcon.tsx
+  s_b221d212d13f44::t_63fc6867e1d17d 1,14-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9b2f3868c882b9df231e871fe016425c9a270d65",
+  "prompts": {},
+  "sessions": {
+    "s_b221d212d13f44": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a244a0-5692-7ba2-8060-055140821966",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

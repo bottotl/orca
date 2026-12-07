@@ -1,0 +1,99 @@
+src/main/runtime/agent-session/installation/native-chat-default-skills.test.ts
+  s_719cec396b5cc4::t_cede39de8ab7c2 2-27,29-32,34-69
+  s_719cec396b5cc4::t_2673d3244056d0 28,33
+  s_719cec396b5cc4::t_761244256f85de 1
+src/renderer/src/web/skill-workshop-usage.ts
+  s_719cec396b5cc4::t_9b38d1dba48e30 11-15
+src/main/acp/session/start/acp-structured-handshake.ts
+  s_719cec396b5cc4::t_190d689993aeaf 271
+src/main/runtime/structured-agent-launch-sources.ts
+  s_719cec396b5cc4::t_0bbd6068d453c2 94-97
+  s_719cec396b5cc4::t_c1c460d602cd20 15,93
+  s_719cec396b5cc4::t_f8fea22baa2432 98
+src/main/skills/bundled-skill-install/always-on-skills.ts
+  s_719cec396b5cc4::t_03f082866c26bd 1-6
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_719cec396b5cc4::t_9b38d1dba48e30 187-191,196,213-218,226,262
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.test-support.ts
+  s_719cec396b5cc4::t_9b38d1dba48e30 65,125
+src/main/runtime/agent-session/installation/structured-agent-at-rest-discovery.ts
+  s_719cec396b5cc4::t_c1c460d602cd20 5,15,25-27,32-33,71,74
+src/main/acp/turns/acp-structured-turns-steering.test.ts
+  s_719cec396b5cc4::t_7028c1cf695231 109
+  s_719cec396b5cc4::t_a20834ef7da355 127
+  s_719cec396b5cc4::t_3a2077bb2079cd 97-108,110-126,128-132
+src/main/acp/turns/acp-structured-turn-settlement.ts
+  s_719cec396b5cc4::t_bb414599a7bbf7 43-44,65-70,74-75
+src/main/acp/launch/acp-structured-launch-skill-roots.ts
+  s_719cec396b5cc4::t_190d689993aeaf 5-12,21-33
+  s_719cec396b5cc4::t_bb414599a7bbf7 18
+  s_719cec396b5cc4::t_b9f9b0875b4d31 13-17,19-20
+src/main/acp/launch/acp-structured-launch-contract.ts
+  s_719cec396b5cc4::t_190d689993aeaf 40
+src/shared/tool-center/platform-skill-policy.ts
+  s_719cec396b5cc4::t_c1c460d602cd20 54
+  s_719cec396b5cc4::t_0bbd6068d453c2 51
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  s_719cec396b5cc4::t_190d689993aeaf 121
+  s_719cec396b5cc4::t_c1c460d602cd20 98
+src/main/pi/rpc/launch/rpc-launch-resolution.ts
+  s_719cec396b5cc4::t_b9f9b0875b4d31 204
+src/main/runtime/workspaces/workspace-structured-session-host.ts
+  s_719cec396b5cc4::t_c1c460d602cd20 137
+src/main/acp/turns/acp-turn-dispatch-contract.ts
+  s_719cec396b5cc4::t_190d689993aeaf 32
+src/renderer/src/web/CloudSkillPapercutTriage.tsx
+  s_719cec396b5cc4::t_9b38d1dba48e30 73-75
+docs/design/baymax-skill-landing-plan.md
+  s_719cec396b5cc4::t_9b38d1dba48e30 149
+src/main/runtime/agent-session/launch/compose-structured-agent-launch.ts
+  s_719cec396b5cc4::t_0bbd6068d453c2 33-36
+  s_719cec396b5cc4::t_190d689993aeaf 192,205
+  s_719cec396b5cc4::t_c1c460d602cd20 158-167,197-198,206-208,226
+src/main/acp/launch/acp-structured-launch-resolution.ts
+  s_719cec396b5cc4::t_b9f9b0875b4d31 49,169,198,216,236
+  s_719cec396b5cc4::t_186e499289c8c7 225-228
+  s_719cec396b5cc4::t_190d689993aeaf 229,299
+src/main/runtime/agent-session/installation/structured-agent-session-runtime-contract.ts
+  s_719cec396b5cc4::t_c1c460d602cd20 77-78
+src/main/bots/bot-own-skills.ts
+  s_719cec396b5cc4::t_03f082866c26bd 17,206,215
+src/main/native-chat/native-chat-skill-roots.ts
+  s_719cec396b5cc4::t_03f082866c26bd 30,32,34,39-43,58-64
+  s_09884ef7dc302c::t_c802ed7910c211 65
+src/main/acp/turns/acp-structured-turn-flight.ts
+  s_719cec396b5cc4::t_bb414599a7bbf7 68,125-130,139-140
+src/main/runtime/agent-session/installation/native-chat-default-skills.ts
+  s_719cec396b5cc4::t_190d689993aeaf 7,67
+  s_719cec396b5cc4::t_03f082866c26bd 2-6,8-15,22-45,47-52,57-66,68-69
+  s_719cec396b5cc4::t_0bbd6068d453c2 53-56
+  s_719cec396b5cc4::t_9b38d1dba48e30 1,16-21,46
+src/shared/tool-center/platform-skill-policy.test.ts
+  s_719cec396b5cc4::t_c1c460d602cd20 14-15
+src/main/runtime/agent-session/installation/runtime-structured-agent-session-bootstrap.ts
+  s_719cec396b5cc4::t_c1c460d602cd20 171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fdf3aeaa5aa1dbda54bccb656602d63c2285849c",
+  "prompts": {},
+  "sessions": {
+    "s_09884ef7dc302c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2454c-73b1-79f1-915f-4a21a354ac01",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_719cec396b5cc4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2454c-73ab-72f0-bec6-8f63b8f3642c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

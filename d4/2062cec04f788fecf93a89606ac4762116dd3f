@@ -1,0 +1,142 @@
+src/main/ipc/skills/skills.ts
+  s_22e9c79dae835e::t_c2a6808639fcd5 106-109
+  s_22e9c79dae835e::t_71530ae58fea35 1-2,98-104,110
+  s_22e9c79dae835e::t_24add40ebc8d0b 105
+src/main/runtime/rpc/methods/skills/tool-center-catalog.ts
+  s_22e9c79dae835e::t_fb4b8d1e504edd 1,45-47,49
+  s_22e9c79dae835e::t_c2a6808639fcd5 52-61
+  s_22e9c79dae835e::t_6cb3600357f3c0 48
+src/main/runtime/agent-session/installation/structured-agent-session-host-assembly.ts
+  s_22e9c79dae835e::t_f62444d46e0a76 1,51,135-136,138-142,200
+  s_22e9c79dae835e::t_fb4b8d1e504edd 201-202
+  s_22e9c79dae835e::t_e84b6bc6eff86f 137
+src/main/usage/tool-center-skill-discovery.test.ts
+  s_22e9c79dae835e::t_c2a6808639fcd5 98-101
+  s_22e9c79dae835e::t_548c40fac7ff0a 1,74-80,91,93,97,103-106,125
+src/main/usage/session-context-journal-cost.ts
+  s_22e9c79dae835e::t_96c0f4c2a52115 2,9
+  s_22e9c79dae835e::t_f62444d46e0a76 1,71,102-105,121-128,165,167,208-216,233
+  s_22e9c79dae835e::t_c2a6808639fcd5 166,202-207
+  s_22e9c79dae835e::t_9f5e48d8e26b32 21-30,131,133-158
+src/renderer/src/web/CloudSkillUsageDetail.tsx
+  s_22e9c79dae835e::t_c2a6808639fcd5 94-99
+  s_22e9c79dae835e::t_82598b6987001c 1
+src/main/usage/managed-skill-resource-usage.ts
+  s_22e9c79dae835e::t_71530ae58fea35 31-39,46-56,69,79
+src/renderer/src/web/skill-workshop-usage.ts
+  s_22e9c79dae835e::t_c2a6808639fcd5 1-4,30,69-82
+  s_22e9c79dae835e::t_9f5e48d8e26b32 92-98
+  s_22e9c79dae835e::t_d2b14dc156aebd 83-91,99-107
+src/main/runtime/rpc/methods/skills/tool-center-official-git-install.ts
+  s_22e9c79dae835e::t_fb4b8d1e504edd 1,53-55
+src/main/usage/skill-replay.ts
+  s_22e9c79dae835e::t_fb4b8d1e504edd 1
+  s_22e9c79dae835e::t_c2a6808639fcd5 75-78
+src/shared/session-usage/official-skill-quality.ts
+  s_22e9c79dae835e::t_b56da4f9171762 5-8,39
+  s_22e9c79dae835e::t_c2a6808639fcd5 18,20-37
+  s_22e9c79dae835e::t_fe01230a32b33b 1-4,9-17,19,38,40-46
+src/main/usage/session-context-cost.ts
+  s_22e9c79dae835e::t_19cd44aca92416 39
+  s_22e9c79dae835e::t_f62444d46e0a76 229,287
+  s_22e9c79dae835e::t_9f5e48d8e26b32 268
+  s_22e9c79dae835e::t_71530ae58fea35 114
+  s_22e9c79dae835e::t_c2a6808639fcd5 115-116,173-177
+  s_22e9c79dae835e::t_fb4b8d1e504edd 230-231,288-289
+  s_22e9c79dae835e::t_f9596b4c98e4dc 1,190
+src/main/usage/official-skill-quality-job.ts
+  s_22e9c79dae835e::t_e5e136eb751ed5 1-9,14-22,26-38,49-61,79-95
+  s_22e9c79dae835e::t_c2a6808639fcd5 10-13,23-25,39-48,62-64,66-78
+  s_22e9c79dae835e::t_19cd44aca92416 65
+src/main/usage/official-skill-install-usage.ts
+  s_22e9c79dae835e::t_fb4b8d1e504edd 1-26
+cloud/patches/jdme-robot-official-skill-quality.patch
+  s_22e9c79dae835e::t_34dbf80c742007 1-210
+src/main/skills/managed-remove/skill-remove-transaction.ts
+  s_22e9c79dae835e::t_fb4b8d1e504edd 1,204-206
+src/main/usage/session-usage-hooks.ts
+  s_22e9c79dae835e::t_fb4b8d1e504edd 47
+  s_22e9c79dae835e::t_c2a6808639fcd5 25-33,37-44,54-66
+  s_22e9c79dae835e::t_f62444d46e0a76 1-2,4-5,9-11,13,17-18,20-22,24,34-36,45-46,49-53,67-70
+  s_22e9c79dae835e::t_4b4f4897a293a4 16,23
+  s_22e9c79dae835e::t_19cd44aca92416 6-8
+  s_22e9c79dae835e::t_a2ed1bbfbd15a9 3,12,14-15,19,48
+src/main/usage/official-skill-quality.test.ts
+  s_22e9c79dae835e::t_c2a6808639fcd5 1-6,11-44,53-117
+  s_22e9c79dae835e::t_19cd44aca92416 7-10,45-48
+  s_22e9c79dae835e::t_58affcfd44a278 49-52
+src/main/usage/skill-usage-actor.ts
+  s_22e9c79dae835e::t_e5e136eb751ed5 1-12
+src/main/usage/session-skill-cost-samples.ts
+  s_22e9c79dae835e::t_96c0f4c2a52115 3-6,72,94-123
+  s_22e9c79dae835e::t_71530ae58fea35 51-55
+  s_22e9c79dae835e::t_ef4b5b421b2520 1,58-71,73-93
+src/main/usage/session-skill-read-telemetry.ts
+  s_22e9c79dae835e::t_9f5e48d8e26b32 28-34,51-54
+src/main/usage/official-skill-quality.ts
+  s_22e9c79dae835e::t_c2a6808639fcd5 3-15,124-125,196-198
+  s_22e9c79dae835e::t_58affcfd44a278 167-190
+  s_22e9c79dae835e::t_548c40fac7ff0a 48-83
+  s_22e9c79dae835e::t_4b4f4897a293a4 1,111
+  s_22e9c79dae835e::t_fcb4364e5a1452 2,16-47,84-110,112-123,126-166,191-195,199-203
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  s_22e9c79dae835e::t_c2a6808639fcd5 6-10
+  s_22e9c79dae835e::t_d41bdb4c6403c2 40,43
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_22e9c79dae835e::t_ba1961f12e31bd 307
+  s_22e9c79dae835e::t_19cd44aca92416 271-306,308-311
+src/renderer/src/web/OfficialSkillQualityDetail.tsx
+  s_22e9c79dae835e::t_c2a6808639fcd5 17-86
+  s_22e9c79dae835e::t_abdbbf44cf4f29 1-16,87-98
+src/main/usage/session-turn-usage-store.ts
+  s_22e9c79dae835e::t_fb4b8d1e504edd 1,155,161
+  s_22e9c79dae835e::t_c2a6808639fcd5 156-160,162-165
+src/main/core-desktop/desktop-core-composition.ts
+  s_22e9c79dae835e::t_fb4b8d1e504edd 1,279
+src/main/usage/tool-center-skill-discovery.ts
+  s_22e9c79dae835e::t_4b4f4897a293a4 72-83
+  s_22e9c79dae835e::t_71530ae58fea35 26
+  s_22e9c79dae835e::t_fb4b8d1e504edd 1,50-51
+  s_22e9c79dae835e::t_c2a6808639fcd5 46-49,57-59
+  s_22e9c79dae835e::t_0a47185b865e35 27,32
+docs/design/baymax-skill-landing-plan.md
+  s_22e9c79dae835e::t_8eee6bb1fee0ca 153,155,170,189-201,207-211,247,252,284
+docs/design/uber-agent-skills-baymax-inventory.md
+  s_22e9c79dae835e::t_4f0e71401d1f34 38-41
+resources/skills/current-manifest.json
+  s_22e9c79dae835e::t_934197990cbe61 119,123,126-128
+resources/skills/released-digests.json
+  s_22e9c79dae835e::t_35672e059972ff 104
+skills/find-skills/SKILL.md
+  s_22e9c79dae835e::t_a2297fc674ea19 9
+src/main/orcad/host-runtime/orcad-usage-service.ts
+  s_22e9c79dae835e::t_451b59627b85c9 1,30,64
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_22e9c79dae835e::t_1107ce52b66aad 21
+src/main/usage/session-context-cost.test.ts
+  s_22e9c79dae835e::t_63a7049d7ac3f7 1,105-131
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_22e9c79dae835e::t_e80189441b4877 213-221
+src/renderer/src/i18n/locales/zh.json
+  s_22e9c79dae835e::t_fa555ffbe27ced 33949-33967
+src/shared/session-usage/session-context-cost.ts
+  s_22e9c79dae835e::t_aed3dbf9eec91e 35,57
+src/shared/session-usage/session-turn-usage.ts
+  s_22e9c79dae835e::t_537c22d199d117 45-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d42062cec04f788fecf93a89606ac4762116dd3f",
+  "prompts": {},
+  "sessions": {
+    "s_22e9c79dae835e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2461e-3c40-7f43-9b5a-2d1ede3cc9ed",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+src/main/acp/joycode-app-server-requests.test.ts
+  s_08dbbf28eafa67::t_fc72ad4c534008 1-52
+src/renderer/src/i18n/locales/en.json
+  s_08dbbf28eafa67::t_ba985e05e37e21 1672
+  s_08dbbf28eafa67::t_66b5918e311f09 1673
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-host-delivery.ts
+  s_08dbbf28eafa67::t_1055ce0fc65173 1,163
+src/main/native-chat/agent-session-wire/options/structured-agent-session-live-permission.ts
+  s_08dbbf28eafa67::t_1d6faee751317d 1,19-22
+  s_08dbbf28eafa67::t_4062dff7dd49ce 23-24
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-input-selection.ts
+  s_08dbbf28eafa67::t_1d6faee751317d 22-23,28
+  s_08dbbf28eafa67::t_1055ce0fc65173 1,48-63
+  s_08dbbf28eafa67::t_03cad741f42f69 64
+src/shared/rpc-contract/bots-lifecycle-params.ts
+  s_08dbbf28eafa67::t_ba985e05e37e21 148
+src/renderer/src/components/settings/bots/BotGeneralSettings.tsx
+  s_08dbbf28eafa67::t_ba985e05e37e21 3,127,129-138,140-164,166-187,189
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-delivery-loop-deps.ts
+  s_08dbbf28eafa67::t_6ef188c9f63350 54-55
+  s_08dbbf28eafa67::t_de00cb1fb92f83 56-58
+  s_11a05a21707057::t_0770642f0c3f88 22,59-61
+src/main/native-chat/agent-session-wire/options/structured-agent-session-launch-permission.ts
+  s_08dbbf28eafa67::t_1d6faee751317d 1-4,65-79
+  s_08dbbf28eafa67::t_6ef188c9f63350 26-29,31-33,82
+  s_08dbbf28eafa67::t_b0a6a3736de4a7 60-64,80-81
+src/main/native-chat/agent-session-wire/startup/structured-agent-session-provider-open.ts
+  s_08dbbf28eafa67::t_1d6faee751317d 102
+  s_08dbbf28eafa67::t_6ef188c9f63350 111,113
+  s_08dbbf28eafa67::t_5999247f04c72f 112
+src/main/runtime/group-chat/group-delivery-bot.ts
+  s_08dbbf28eafa67::t_6ef188c9f63350 211
+  s_08dbbf28eafa67::t_1055ce0fc65173 1,196-210
+src/main/acp/joycode-app-server-requests.ts
+  s_08dbbf28eafa67::t_5b02fa095b2c98 7,57-64
+src/main/runtime/group-chat/group-bot-command-approval.ts
+  s_08dbbf28eafa67::t_6ef188c9f63350 8-61,102
+  s_08dbbf28eafa67::t_1d6faee751317d 1
+  s_08dbbf28eafa67::t_1055ce0fc65173 2-7,62-101
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-delivery-permission.ts
+  s_08dbbf28eafa67::t_1d6faee751317d 1
+  s_08dbbf28eafa67::t_1055ce0fc65173 2-34
+src/main/runtime/group-chat/group-bot-command-approval.test.ts
+  s_08dbbf28eafa67::t_158909078b2c43 143
+  s_08dbbf28eafa67::t_c2fe2fc4732d03 1-142,144-171
+src/shared/bots/bot-record-schemas.ts
+  s_08dbbf28eafa67::t_ba985e05e37e21 160
+src/renderer/src/i18n/locales/zh.json
+  s_08dbbf28eafa67::t_ba985e05e37e21 1083
+  s_08dbbf28eafa67::t_b68b7a221c751b 1084
+src/main/runtime/rpc/methods/bots.ts
+  s_08dbbf28eafa67::t_ba985e05e37e21 60-66
+src/main/native-chat/agent-session-journal/journal-group-command-approval.ts
+  s_08dbbf28eafa67::t_1d6faee751317d 1-37
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-delivery-loop.ts
+  s_08dbbf28eafa67::t_8197613251d363 17-20,200,283-284
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-fresh-input-admission.ts
+  s_11a05a21707057::t_0453562839e9e2 27-28,31-32,45-49
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-opening-send.ts
+  s_08dbbf28eafa67::t_fe315179572e15 1,5-8,23-24,28-41
+src/main/native-chat/agent-session-wire/structured-agent-session-group-approval.test.ts
+  s_08dbbf28eafa67::t_bff98824a2e186 1-93
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-input-handover.ts
+  s_11a05a21707057::t_b1cde2a81234c0 43,120,160,164-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5fa90c3ea68bfa21d874f1b9da05517aa2cade63",
+  "prompts": {},
+  "sessions": {
+    "s_08dbbf28eafa67": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a236ce-daf8-7a50-b260-ffe4a0b16db4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_11a05a21707057": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23698-a7dc-7a82-9d10-fba4e8b19057",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+src/main/jdme-sandbox-slots/jdme-sandbox-enter-linux-once.ts
+  s_60698ff0a2e208::t_77b35cb4d083f5 18-21,159-163
+  s_60698ff0a2e208::t_1d4f1aac578f6d 2-3,92
+  s_60698ff0a2e208::t_b27d8321baaf4e 65,84-91,94,96,128-158,164-169
+src/main/jdme-sandbox-slots/jdme-sandbox-multi-client-pairing.test.ts
+  s_60698ff0a2e208::t_71e687dad48a5a 22-123
+  s_e4c28482b15b4a::t_dc218856e10155 1-21,124-146
+src/main/ipc/runtime-environments/runtime-environments.ts
+  s_9eaaff6fdcb6af::t_635d56e4407b56 27,305-311
+src/main/jdme-sandbox-slots/jdme-sandbox-enter-heal.test.ts
+  s_6f30cbafc68313::t_7bacf51012a269 6,63-76
+src/main/jdme-sandbox-slots/jdme-sandbox-enter-heal.ts
+  s_96b05968a67caf::t_f9b18bc6b33963 51-64
+src/main/jdme-sandbox-slots/jdme-sandbox-runtime-naming.ts
+  s_9eaaff6fdcb6af::t_2dc16c50a6e9d3 4,7-24,31-34,36,38
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_96b05968a67caf::t_65617ce2b173d1 25,172-175,186
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4def87819ad6c7ee5542abdf5faa1075f415b4b4",
+  "prompts": {},
+  "sessions": {
+    "s_60698ff0a2e208": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f49-9933-71d1-8dca-6b43e51e156c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_6f30cbafc68313": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8cf8becf-7bb5-4843-9abe-7ab1c91e07a9",
+        "model": "glm-5.3"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_96b05968a67caf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f05-c35b-73d0-86ff-a0c47b39e24a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_9eaaff6fdcb6af": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f3c-7c68-78b2-867f-6ed03b083358",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e4c28482b15b4a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f3b-7650-7a12-ba96-8ddf505167dd",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+src/cli/skills/load-managed-skill-command.ts
+  s_88a32524fd3a59::t_13612dbde23b30 7-10,42,47,49-53
+src/main/usage/session-context-cost.ts
+  s_88a32524fd3a59::t_13612dbde23b30 21
+  s_88a32524fd3a59::t_68028f463cd685 29,77-83,259,289-294
+src/renderer/src/web/skill-workshop-spec.ts
+  s_88a32524fd3a59::t_93d0426610fe47 9-10,22,54-62,85,115-116,147-151,157
+src/main/skills/tool-center/run-managed-skill-script.ts
+  s_88a32524fd3a59::t_13612dbde23b30 1,3,9-42,61
+  s_88a32524fd3a59::t_68028f463cd685 2,4-8,43-60
+src/renderer/src/web/CloudSkillWorkshopAuthoring.tsx
+  s_88a32524fd3a59::t_93d0426610fe47 57,95-97
+src/main/skills/tool-center/load-managed-skill.ts
+  s_88a32524fd3a59::t_68028f463cd685 4,30,35
+  s_88a32524fd3a59::t_13612dbde23b30 42-45,56-57
+src/main/runtime/orca-runtime-bot-session-host.ts
+  s_88a32524fd3a59::t_68028f463cd685 64,67
+src/shared/rpc-contract/skills/skills-load-params.ts
+  s_88a32524fd3a59::t_13612dbde23b30 31,34
+  s_1616acc807a00e::t_cd5617e54a99d8 30
+src/main/skills/tool-center/load-skill-prerequisite.ts
+  s_88a32524fd3a59::t_68028f463cd685 6
+  s_88a32524fd3a59::t_13612dbde23b30 4-5,7-58
+  s_1616acc807a00e::t_ff08a4ab600a96 1-3
+src/main/bots/bot-structured-session-wiring.ts
+  s_88a32524fd3a59::t_68028f463cd685 80-84,201
+  s_1616acc807a00e::t_15908f9c16ebf6 166,175,183,205
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  s_88a32524fd3a59::t_68028f463cd685 88-92,103-106
+src/main/native-chat/native-chat-skill-roots.ts
+  s_88a32524fd3a59::t_68028f463cd685 18,62-63
+src/main/runtime/agent-session/installation/structured-agent-session-runtime-contract.ts
+  s_88a32524fd3a59::t_68028f463cd685 115-119
+src/main/runtime/agent-session/launch/compose-structured-agent-launch.ts
+  s_88a32524fd3a59::t_68028f463cd685 4,131-141,190-192,249
+  s_1616acc807a00e::t_3a7b1de855f5fa 130
+src/main/runtime/structured-agent-launch-sources.ts
+  s_88a32524fd3a59::t_68028f463cd685 74,77-78
+src/main/skills/session-config/resolve-baymax-session-skills.ts
+  s_88a32524fd3a59::t_68028f463cd685 1,18-19,24-25,29-31,34,46-50,52-53,98-101,103,119-122,124-126,137,142-148,152-153,164
+  s_88a32524fd3a59::t_93d0426610fe47 13-17,51,78-89,102,118,123,138-141,149-151,154-163,165-166
+src/main/bots/runtime-bot-managed-skill-launch.ts
+  s_88a32524fd3a59::t_68028f463cd685 15,23-24,33,53-56
+src/shared/session-usage/session-context-cost.ts
+  s_88a32524fd3a59::t_68028f463cd685 59-60
+src/renderer/src/i18n/locales/en.json
+  s_88a32524fd3a59::t_93d0426610fe47 40625,40635
+src/renderer/src/i18n/locales/zh.json
+  s_88a32524fd3a59::t_93d0426610fe47 34086,34096
+src/main/usage/session-skill-cost-samples.ts
+  s_88a32524fd3a59::t_93d0426610fe47 1-4,128-176
+src/main/bots/bot-managed-skill-launch.ts
+  s_88a32524fd3a59::t_13612dbde23b30 40,51,56,68,89-91,93
+  s_1616acc807a00e::t_e6d57879fb8bc1 22,86-87,92,94-99,228,246-248
+src/cli/skills/bundled-skill-guides.ts
+  s_1616acc807a00e::t_29685d01a7dc60 417-423
+src/main/skills/session-config/baymax-workbench-skills.integration.test.ts
+  s_88a32524fd3a59::t_b7ccc0e93f9edc 1,28-30,72-108,112,183,185-190,219-228
+src/main/skills/tool-center/load-skill-prerequisite.test.ts
+  s_1616acc807a00e::t_a98cea327fa919 1-121
+src/main/skills/tool-center/plugin-tool-center-skill.test.ts
+  s_1616acc807a00e::t_324b4b17ec506d 302-316,342-350
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_1616acc807a00e::t_a055a085ec3f4b 226,236-237
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "379f04e12dd728f06f8439c7a7703d8835cca0b9",
+  "prompts": {},
+  "sessions": {
+    "s_1616acc807a00e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4d-5b21-7790-8dc1-37624dd9aafd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_88a32524fd3a59": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4d-69e0-73d1-9340-e14635a213c2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

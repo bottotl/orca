@@ -1,0 +1,51 @@
+src/renderer/src/web/WorkshopOwnerFix.tsx
+  s_e4c28482b15b4a::t_2e59d9fa75f32b 1,13-14,19,28
+src/renderer/src/web/CloudSkillUsageDetail.tsx
+  s_e4c28482b15b4a::t_2e59d9fa75f32b 104,177
+src/renderer/src/web/WorkshopImprove.tsx
+  s_e4c28482b15b4a::t_2e59d9fa75f32b 8,175-177,189
+src/renderer/src/web/workshop-owner-feedback.ts
+  s_e4c28482b15b4a::t_2e59d9fa75f32b 1,31-32,72-91,94
+docs/skill-workshop-evals.md
+  s_e4c28482b15b4a::t_93134ee153e272 9
+src/main/usage/skill-ops-replay.test.ts
+  s_60698ff0a2e208::t_03e2a395855680 152-160,202
+src/main/usage/skill-papercuts.ts
+  s_e4c28482b15b4a::t_3c2afcc80162fd 171,194-198,204,240-245,250-251
+src/main/usage/skill-replay.ts
+  s_60698ff0a2e208::t_84166e3864c20e 132
+src/renderer/src/components/skills/catalog/SkillPapercutReview.tsx
+  s_60698ff0a2e208::t_434784a6fb5cc7 5,45,58-59,85,90,96,104,115
+src/renderer/src/i18n/locales/en.json
+  s_60698ff0a2e208::t_42dab03467a477 40632-40633
+src/renderer/src/i18n/locales/zh.json
+  s_60698ff0a2e208::t_4625d1ec3e3ced 34079-34080
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_e4c28482b15b4a::t_5b498d98416a47 695-698,739-744,758,760,770
+src/renderer/src/web/use-host-skill-papercuts.ts
+  s_e4c28482b15b4a::t_13056bf0345d18 15-19,44-52,64-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e8a1476d9be44a1375c9d3579efc5ad0eb2d1056",
+  "prompts": {},
+  "sessions": {
+    "s_60698ff0a2e208": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f49-9933-71d1-8dca-6b43e51e156c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e4c28482b15b4a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f3b-7650-7a12-ba96-8ddf505167dd",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

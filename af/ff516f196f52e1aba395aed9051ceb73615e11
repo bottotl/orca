@@ -1,0 +1,67 @@
+src/cli/automations/automation-wait-label.test.ts
+  s_510aadb31b6c22::t_5e5ba06a018487 13-16
+src/cli/automations/automation-watch-pr.test.ts
+  s_510aadb31b6c22::t_3cb5043dcaa7ee 73-87
+src/cli/automations/automation-watch-pr.ts
+  s_510aadb31b6c22::t_3ac5e83d088eee 8,75-79,90-98,103
+src/cli/automations/automations.ts
+  s_510aadb31b6c22::t_a3b571dbe3930b 188-189
+src/cli/handlers/orchestration-worker-cli.test.ts
+  s_510aadb31b6c22::t_5fc2ff13e2ddf7 15-18,309-338
+src/cli/orchestration/workers/worker-launch-handler.ts
+  s_510aadb31b6c22::t_15b37a126248f8 12,34-37,64-67,69-75,100,120-121,129
+src/cli/specs/automations.ts
+  s_510aadb31b6c22::t_dd03e04d5bb8e5 119-120
+src/main/automations/bot-automation-launch.test.ts
+  s_510aadb31b6c22::t_0fe7f8fce1dcd1 257,263,266,285-287
+src/main/bots/bot-managed-skill-launch.ts
+  s_510aadb31b6c22::t_df0442e8504f4f 220-221
+src/main/bots/bot-preamble.ts
+  s_510aadb31b6c22::t_fdf0862cf0cc70 185
+src/main/runtime/background-jobs/background-job-polling.test.ts
+  s_510aadb31b6c22::t_95fc16beed8354 1-81
+src/main/runtime/background-jobs/background-job-service.ts
+  s_510aadb31b6c22::t_e211e59c57ba0b 51,58,116-136
+src/main/runtime/rpc/methods/background-jobs.ts
+  s_510aadb31b6c22::t_6ffc42fc495115 50-55
+src/main/runtime/rpc/methods/orchestration/messaging/finished-worker-mail.ts
+  s_510aadb31b6c22::t_e9c970793f79a0 63-68,79
+src/main/runtime/rpc/methods/orchestration/messaging/orchestration-send-method-handler.ts
+  s_510aadb31b6c22::t_ec072951a46d17 68,201-203,262,271-272
+src/main/runtime/rpc/methods/orchestration/messaging/send-point-to-point.ts
+  s_510aadb31b6c22::t_f68bd8a8f26ce0 30,35,42,56,68-71,84,95,116-117
+src/main/runtime/rpc/methods/orchestration/messaging/tracing-worker-report.test.ts
+  s_510aadb31b6c22::t_725627230b3a8a 1-130
+src/main/runtime/rpc/methods/orchestration/messaging/tracing-worker-report.ts
+  s_510aadb31b6c22::t_660f91bf9af76b 1-63
+src/main/runtime/rpc/methods/orchestration/worker/start/launch/worker-start-validation.ts
+  s_510aadb31b6c22::t_4398ff1939e9c1 20,89
+src/main/runtime/rpc/methods/orchestration/worker/start/local-worker-start-dispatch.ts
+  s_510aadb31b6c22::t_8a45256f62a6c3 28,125,157
+src/main/runtime/rpc/methods/orchestration/worker/start/worker-model-option-seed.test.ts
+  s_510aadb31b6c22::t_397ae14ccc2425 36,88-104,355
+src/main/skills/session-config/baymax-workbench-skills.integration.test.ts
+  s_510aadb31b6c22::t_bd7361c7ae8f7c 113,146-151
+src/shared/orchestration/orchestration-runtime-capabilities.ts
+  s_510aadb31b6c22::t_f7dd76656ab8d9 13-14,109
+src/shared/orchestration/workers/tracing-worker.ts
+  s_510aadb31b6c22::t_749ff757a57a17 1-16
+src/shared/rpc-contract/orchestration/orchestration-worker-start-params.ts
+  s_510aadb31b6c22::t_06a296ef83cb4d 22,67-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "afff516f196f52e1aba395aed9051ceb73615e11",
+  "prompts": {},
+  "sessions": {
+    "s_510aadb31b6c22": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a85-827f-7f30-9355-7ec7d010b2ce",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

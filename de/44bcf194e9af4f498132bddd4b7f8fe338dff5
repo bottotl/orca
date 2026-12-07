@@ -1,0 +1,92 @@
+mobile/src/host-screen/tool-center/HostToolCenterSheet.tsx
+  s_b221d212d13f44::t_eb1f52c2a3af00 231
+  s_b221d212d13f44::t_45089ea2ccda3e 232
+src/renderer/src/i18n/locales/zh.json
+  s_b221d212d13f44::t_d1a678c414a87a 33990-33996,34001
+src/cli/discovery/command-scoped-flag-help.ts
+  s_b221d212d13f44::t_5d86687d23d6ed 217-218
+  s_b221d212d13f44::t_9c6bfe1a9a644f 214
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_b221d212d13f44::t_eb1f52c2a3af00 77-78,95-96,181,186
+  s_b221d212d13f44::t_b8bac13f0ce305 20,182-185
+src/shared/plugins/catalog/plugin-marketplace.ts
+  s_b221d212d13f44::t_ae1a19b60e572c 12,24,228,274,277-278
+src/main/runtime/rpc/methods/skills/tool-center-skill-operations.ts
+  s_b221d212d13f44::t_c792a6d46a5086 65-69
+src/main/runtime/rpc/methods/skills/tool-center-official-git-install.ts
+  s_b221d212d13f44::t_c792a6d46a5086 1-49
+src/main/skills/install/skill-install-source-package-id.ts
+  s_b221d212d13f44::t_c792a6d46a5086 7-8
+src/shared/skills/installation/skill-install-contract.ts
+  s_b221d212d13f44::t_c792a6d46a5086 2,18
+src/main/skills/tool-center/skill-catalog-source.ts
+  s_b221d212d13f44::t_c792a6d46a5086 13-14
+src/cli/handlers/tool-catalog.ts
+  s_b221d212d13f44::t_5d86687d23d6ed 27-31
+  s_b221d212d13f44::t_eb1f52c2a3af00 19
+  s_b221d212d13f44::t_6329025e157476 20-26
+src/main/skills/cloud/tool-catalog-cloud.ts
+  s_b221d212d13f44::t_5d86687d23d6ed 48,50,55-57,62-76,84
+skills/find-skills/SKILL.md
+  s_b221d212d13f44::t_eb1f52c2a3af00 18-25
+mobile/src/i18n/locales/zh.json
+  s_b221d212d13f44::t_d1a678c414a87a 2786
+src/shared/rpc-contract/skills/tool-center-skill-operation.ts
+  s_b221d212d13f44::t_c792a6d46a5086 3-6,19,42-47,83
+src/cli/specs/diagnostics.ts
+  s_b221d212d13f44::t_5d86687d23d6ed 29-40,44-45,72,90
+src/main/plugins/installation/plugin-git-repository.ts
+  s_b221d212d13f44::t_5d86687d23d6ed 29
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_b221d212d13f44::t_eb1f52c2a3af00 239-243
+  s_b221d212d13f44::t_18f52834b1056e 21,41,238,244-248,265-270
+src/renderer/src/components/skills/catalog/ToolCenterOfficialGitInstall.tsx
+  s_b221d212d13f44::t_eb1f52c2a3af00 1-96,98-100,102-111,113-115,117-136,141,145-146,150-151
+  s_b221d212d13f44::t_f1b79905432567 97,101,112,116,137-140,142-144,147-149
+mobile/src/i18n/locales/zh-Hant.json
+  s_b221d212d13f44::t_d1a678c414a87a 2223
+src/main/skills/tool-center/official-git-skill-store.ts
+  s_b221d212d13f44::t_c792a6d46a5086 2-8,10-12,14-16,23,25,27-43,45-46,49-56,71-76,78-87
+  s_b221d212d13f44::t_5d86687d23d6ed 1,9,13,17-22,24,57-70,77
+  s_b221d212d13f44::t_e98f944d5743dd 26,44,47-48
+src/shared/tool-center/tool-center-contract.ts
+  s_b221d212d13f44::t_c792a6d46a5086 10-11,17-20,70-71
+src/renderer/src/components/skills/catalog/tool-center-sources.ts
+  s_b221d212d13f44::t_eb1f52c2a3af00 23-24
+cloud/patches/jdme-robot-official-git-tool-catalog.patch
+  s_b221d212d13f44::t_da01c048177b99 1-118
+src/main/plugins/catalog/plugin-marketplace-service.ts
+  s_b221d212d13f44::t_b10ec3280a644e 7,60-62,285
+src/main/plugins/catalog/plugin-marketplace-team-policy.test.ts
+  s_b221d212d13f44::t_0f38aa4557a9c2 70
+src/main/plugins/catalog/plugin-marketplace-team-policy.ts
+  s_b221d212d13f44::t_26baef8f59cf23 90
+src/main/plugins/installation/plugin-install-trust.test.ts
+  s_b221d212d13f44::t_cf1cc9b8606d3a 5,43
+src/main/plugins/plugin-marketplace-defaults.ts
+  s_b221d212d13f44::t_bcca5e333ce453 1-4,6,8-11,13-19
+src/main/runtime/rpc/methods/skills/tool-center-official-git-cli.integration.test.ts
+  s_b221d212d13f44::t_9dd4e49173f6a1 1-126
+src/main/skills/install/skill-install-transaction-result.ts
+  s_b221d212d13f44::t_5068426237171f 62-64
+src/main/skills/install/skill-install-transaction.ts
+  s_b221d212d13f44::t_c053cc14a18a6c 175-179
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  s_b221d212d13f44::t_d74acc81ec57c4 164-211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "de44bcf194e9af4f498132bddd4b7f8fe338dff5",
+  "prompts": {},
+  "sessions": {
+    "s_b221d212d13f44": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a244a0-5692-7ba2-8060-055140821966",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

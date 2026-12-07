@@ -1,0 +1,62 @@
+src/renderer/src/web/WorkshopHumanSignals.tsx
+  s_1616acc807a00e::t_bda1972c0dd146 1-5,8-12,15-80,82-171,173-226
+  s_ba05b02a91b283::t_6865be181ae796 6-7,13-14,81,172
+src/shared/rpc-contract/skills/skill-human-signal.ts
+  s_1616acc807a00e::t_bda1972c0dd146 6-74
+  s_1616acc807a00e::t_6b677a864193d6 1-5,75
+src/main/usage/skill-human-signals.ts
+  s_1616acc807a00e::t_392bdd1cc1b9d8 45
+  s_1616acc807a00e::t_4b85a7eb583fd4 1-44,46-69
+src/renderer/src/i18n/locales/zh.json
+  s_1616acc807a00e::t_bda1972c0dd146 34240-34256
+src/shared/rpc-contract/skills/skill-eval-suite.ts
+  s_1616acc807a00e::t_bda1972c0dd146 40,61,213
+src/renderer/src/i18n/locales/en.json
+  s_1616acc807a00e::t_bda1972c0dd146 40760-40776
+src/renderer/src/web/WorkshopReview.tsx
+  s_1616acc807a00e::t_bda1972c0dd146 8-9,95-97
+docs/skill-workshop-evals.md
+  s_0a18a2cf22c6b3::t_098869e05fb2f6 73-118
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_1616acc807a00e::t_cee76d9d728a4f 1512,1514
+src/main/runtime/rpc/methods/session-usage.ts
+  s_1616acc807a00e::t_64fec5b3fb1606 1-5,24,45-62,137,149-166
+src/main/usage/skill-human-signals.test.ts
+  s_1616acc807a00e::t_d37d476ce3636d 1-187
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_0a18a2cf22c6b3::t_393ba195c99e6c 445-526
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_1616acc807a00e::t_d9b9370162a911 1200-1203,2965,2967
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e9c5bdb519659ee5d2142f8b50fd52906b27aae2",
+  "prompts": {},
+  "sessions": {
+    "s_0a18a2cf22c6b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4e-ba88-73b0-9321-5060c0109c73",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1616acc807a00e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4d-5b21-7790-8dc1-37624dd9aafd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_ba05b02a91b283": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4c-c734-7810-9751-d4038b11a762",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

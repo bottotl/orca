@@ -1,0 +1,49 @@
+src/renderer/src/components/native-chat/host-access/BotConversationStarters.fixture.tsx
+  s_c1a404b61aed1b::t_850fdbf98b1084 1-25
+src/renderer/src/i18n/locales/en.json
+  s_c1a404b61aed1b::t_bf5f7cd3e27d7a 33636-33639
+src/renderer/src/components/native-chat/host-access/BotConversationStarters.test.tsx
+  s_c1a404b61aed1b::t_850fdbf98b1084 1-45
+src/renderer/src/components/native-chat/host-access/NativeChatEmptyPane.tsx
+  s_c1a404b61aed1b::t_850fdbf98b1084 18-21,25-34
+  s_c1a404b61aed1b::t_bf5f7cd3e27d7a 1,13
+src/renderer/src/components/bots/bot-chat-persona.tsx
+  s_c1a404b61aed1b::t_850fdbf98b1084 1-2,17-20,22,27,33
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_c1a404b61aed1b::t_850fdbf98b1084 140-152
+  s_dbe0d2645f43c4::t_0fa3f8fca65eb5 154-156
+  s_c1a404b61aed1b::t_5a6f00f86918eb 153
+src/renderer/src/components/native-chat/session/structured/native-chat-structured-session-history-pane.tsx
+  s_c1a404b61aed1b::t_850fdbf98b1084 68-73
+  s_c1a404b61aed1b::t_bf5f7cd3e27d7a 59,63
+src/renderer/src/i18n/locales/zh.json
+  s_c1a404b61aed1b::t_bf5f7cd3e27d7a 29089-29092
+src/renderer/src/components/native-chat/host-access/BotConversationStarters.tsx
+  s_c1a404b61aed1b::t_850fdbf98b1084 13-16,19-23,25,27,30-31,40,43-49,51,53-55,57-59,62-74,79-81,84,86-104
+  s_c1a404b61aed1b::t_bf5f7cd3e27d7a 1-12,17-18,24,26,28-29,32-39,41-42,50,52,56,60-61,75-76,78,82-83,105
+  s_c1a404b61aed1b::t_b50ca77b7fc676 85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3836079bbf6bf7696722a8bad99b33da2779d64b",
+  "prompts": {},
+  "sessions": {
+    "s_c1a404b61aed1b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2463f-1645-7793-8492-88e37db6558c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    },
+    "s_dbe0d2645f43c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305f-d547-7263-94f8-883d8f5f93e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

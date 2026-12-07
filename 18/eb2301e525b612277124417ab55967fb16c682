@@ -1,0 +1,22 @@
+src/main/codex/structured/journal/codex-turn-token-spend.ts
+  s_5ba932cfcf41ea::t_773d5f3c0e61b5 67,71
+src/main/usage/session-context-cost.test.ts
+  s_5ba932cfcf41ea::t_324bc0bfe5e404 291-297,302-313,338-346,487-490,501-502
+  s_5ba932cfcf41ea::t_3f5aa6cfbb8d1c 407,419,428,437,456,458
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "18eb2301e525b612277124417ab55967fb16c682",
+  "prompts": {},
+  "sessions": {
+    "s_5ba932cfcf41ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b50-0d77-7920-8f89-3fb5c7883bfa",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

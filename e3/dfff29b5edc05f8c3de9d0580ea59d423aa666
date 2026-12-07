@@ -1,0 +1,49 @@
+src/renderer/src/assets/main.css
+  s_4abfcf2fd2de7e::t_22800f46e3bdaa 5,9-24,27
+src/renderer/src/components/multica/create-issue-dialog.test.tsx
+  s_4abfcf2fd2de7e::t_900fea2d2f1246 14-59,127,149,158,161
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_4abfcf2fd2de7e::t_b850024cbdd278 5-8,29-32,64-67,226-285,287-320
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  s_4abfcf2fd2de7e::t_3f84aa7fdbb929 185,188-195,256
+src/renderer/src/components/multica/create-issue-more-fields.tsx
+  s_4abfcf2fd2de7e::t_9f8c23609b54be 14,58,95,127-144,146-149,181-184,207-210,233-236,277,283
+src/renderer/src/components/multica/create-issue-parent-child.fixture.tsx
+  s_4abfcf2fd2de7e::t_4fe89ebc49c07d 4-7,162-164,261-338
+src/renderer/src/components/multica/create-issue-property-toolbar.tsx
+  s_4abfcf2fd2de7e::t_b20c3d13655e87 9-10,16-18,76,78,120,122
+src/renderer/src/components/multica/create-issue-stage-field.tsx
+  s_4abfcf2fd2de7e::t_cbd8d2d52cab14 1,4,39-55
+src/renderer/src/components/multica/parent-child-wired-entries.fixture.tsx
+  s_4abfcf2fd2de7e::t_82c3b343b3b0d6 2,7,118,124-133,135
+src/renderer/src/components/multica/sub-issues-agent-working-chip.tsx
+  s_4abfcf2fd2de7e::t_a7999d56f5c579 2-3,6-12,14-17,27-28,33,35-40,47,50-61
+src/renderer/src/components/multica/workspace-agent-working-chip.tsx
+  s_4abfcf2fd2de7e::t_7e2634245b9bf1 2-5,8-9,13-17,19-22,63-65,67-68,72-77
+vendor/multica/packages/ui/components/common/border-beam.tsx
+  s_4abfcf2fd2de7e::t_b267fa95b8a48c 1-12
+vendor/multica/packages/ui/components/ui/switch.tsx
+  s_4abfcf2fd2de7e::t_64ee2c8c68e994 1-32
+vendor/multica/packages/views/common/pill-button.tsx
+  s_4abfcf2fd2de7e::t_d7bc75e9653094 1-131
+vendor/multica/packages/views/issues/components/sub-issues-agent-working-chip.tsx
+  s_4abfcf2fd2de7e::t_7c54e8d8e5e5a0 1-80
+vendor/multica/packages/views/issues/components/workspace-agent-working-chip.tsx
+  s_4abfcf2fd2de7e::t_22be7c1c4d853e 1-237
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e3dfff29b5edc05f8c3de9d0580ea59d423aa666",
+  "prompts": {},
+  "sessions": {
+    "s_4abfcf2fd2de7e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f3a-5917-7750-b9bb-4507ae47b378",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

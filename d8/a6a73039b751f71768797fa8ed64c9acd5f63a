@@ -1,0 +1,18 @@
+src/renderer/src/components/dots/home/DotsLongtermDiskEntry.test.ts
+  h_851b282587dcc2 17,20
+src/renderer/src/components/dots/home/DotsLongtermDiskEntry.tsx
+  h_851b282587dcc2 7,15-31,52-59,61
+src/shared/dots/dots-longterm-disk.ts
+  h_851b282587dcc2 3,38-49,52-62,65-77,80-142,145-153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d8a6a73039b751f71768797fa8ed64c9acd5f63a",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

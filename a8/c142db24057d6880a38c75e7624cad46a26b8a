@@ -1,0 +1,58 @@
+config/scripts/ci/unit-selection/check-test-file-runners.mjs
+  s_40380087bb594c::t_aaa3a31d175366 60-65
+  s_40380087bb594c::t_7da695a65c7675 59
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_40380087bb594c::t_29f8d2749d3ce4 31,86,95
+tests/web/skill-workshop.spec.ts
+  s_40380087bb594c::t_2aae425a83d63b 4,14-15,19-45,48-53,69-74,105,114-115,121,127,132,140-143,154-161
+  s_40380087bb594c::t_a0e5d0bf052ebb 46-47,106-113,128-131,136,144-153
+  s_40380087bb594c::t_7095cc2b697701 162
+src/renderer/src/i18n/locales/en.json
+  s_40380087bb594c::t_5ed5fbd72fd884 40582-40589
+src/renderer/src/i18n/locales/zh.json
+  s_40380087bb594c::t_5ed5fbd72fd884 34043-34050
+src/renderer/src/web/CloudSkillWorkshopAuthoring.tsx
+  s_40380087bb594c::t_29f8d2749d3ce4 13-14,18,117
+src/renderer/src/web/WorkshopEvalSuite.test.tsx
+  s_40380087bb594c::t_29f8d2749d3ce4 9
+  s_40380087bb594c::t_5a077376642bc1 36-71
+src/renderer/src/web/WorkshopReview.tsx
+  s_40380087bb594c::t_29f8d2749d3ce4 10-11,16,78
+src/shared/rpc-contract/skills/skill-eval-suite.ts
+  s_40380087bb594c::t_a0e5d0bf052ebb 198-205
+  s_40380087bb594c::t_29f8d2749d3ce4 183-197,206-210
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  s_40380087bb594c::t_29f8d2749d3ce4 24,31,60
+src/renderer/src/web/WorkshopEvalPublication.tsx
+  s_40380087bb594c::t_5ed5fbd72fd884 1-107,112-121
+  s_40380087bb594c::t_a0e5d0bf052ebb 108-111
+src/cli/skills/skill-eval-command.ts
+  s_40380087bb594c::t_a0e5d0bf052ebb 156
+  s_40380087bb594c::t_29f8d2749d3ce4 12,35,157,160-161,165-166,172
+src/main/runtime/rpc/methods/session-usage.ts
+  s_40380087bb594c::t_29f8d2749d3ce4 114-120,125
+  s_40380087bb594c::t_a0e5d0bf052ebb 121-124
+src/renderer/src/web/WorkshopEvalSuite.tsx
+  s_40380087bb594c::t_29f8d2749d3ce4 13,16-24,31,131,157-168
+src/main/skills/cloud/platform-skill-usage-reporter.test.ts
+  s_40380087bb594c::t_a0e5d0bf052ebb 1,6-10,16,146-223
+  s_40380087bb594c::t_458beced2545a2 224
+docs/skill-workshop-evals.md
+  s_40380087bb594c::t_5c70c599b5ef9e 55-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a8c142db24057d6880a38c75e7624cad46a26b8a",
+  "prompts": {},
+  "sessions": {
+    "s_40380087bb594c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24999-1dad-7af2-88f8-db4d91935fb3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

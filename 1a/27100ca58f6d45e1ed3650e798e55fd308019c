@@ -1,0 +1,92 @@
+src/renderer/src/web/cloud-workbench-route.ts
+  s_1a5462e36e9aee::t_0f69be4f4288ea 8-10,22-34,106
+  s_1a5462e36e9aee::t_7bff3d7e6ade80 18-21
+src/renderer/src/web/WorkshopUsageLeaderboard.tsx
+  s_1a5462e36e9aee::t_3db5a85a8b4cf3 3-4,20-22,28-29,42,46-50,52-53,55-56,64,75,79,84-86
+  s_1a5462e36e9aee::t_7bff3d7e6ade80 35,80-83
+  s_1a5462e36e9aee::t_d39480cf7c0bc8 51
+src/renderer/src/web/CloudSkillUsageDetail.tsx
+  s_1a5462e36e9aee::t_7bff3d7e6ade80 79-82,114-117
+  s_1a5462e36e9aee::t_9040616ec76631 3-4,15-19,28-29,38-39,45,57-60,66,78,83-84,100,107,122-123,125-127,130-134,136,139,213-214
+  s_1a5462e36e9aee::t_333ec0c41bc550 10,108,124
+  s_1a5462e36e9aee::t_d39480cf7c0bc8 141
+  s_1a5462e36e9aee::t_0b2eb59f05bc5c 44,128-129,138
+src/renderer/src/web/WorkshopEvalReports.tsx
+  s_1a5462e36e9aee::t_333ec0c41bc550 1-55,78-105,107-113,120-158
+  s_1a5462e36e9aee::t_7bff3d7e6ade80 56-77,114-119
+  s_1a5462e36e9aee::t_93b89958e2ee58 106
+src/renderer/src/i18n/locales/en.json
+  s_1a5462e36e9aee::t_93b89958e2ee58 40624-40625,40699-40705,40707-40708,40738,40756-40757,40845
+  s_1a5462e36e9aee::t_d39480cf7c0bc8 40706,40877
+  s_1a5462e36e9aee::t_1b36803d4e3521 40862-40866,40879
+src/renderer/src/web/WorkshopImprove.tsx
+  s_1a5462e36e9aee::t_9040616ec76631 44-45
+  s_1a5462e36e9aee::t_45edc1e237a72c 114
+  s_1a5462e36e9aee::t_7bff3d7e6ade80 5-9,12-18,106-112,115-121
+src/renderer/src/web/WorkshopReview.tsx
+  s_1a5462e36e9aee::t_eacf775f33c60f 97-102
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  s_1a5462e36e9aee::t_7bff3d7e6ade80 80-84
+  s_1a5462e36e9aee::t_271091d0627c62 1-2,31,41,75,77,87,96-98,106-108,111,118-139,154,177-185,191-195
+src/renderer/src/web/WorkshopSkillMeasures.tsx
+  s_1a5462e36e9aee::t_9040616ec76631 1,84-88,106,110,117-118
+  s_1a5462e36e9aee::t_93b89958e2ee58 22,59,64
+  s_1a5462e36e9aee::t_7bff3d7e6ade80 7-13,20,108
+  s_1a5462e36e9aee::t_d39480cf7c0bc8 65-68
+  s_1a5462e36e9aee::t_333ec0c41bc550 60-61
+src/renderer/src/web/WorkshopEvalSuite.test.tsx
+  s_1a5462e36e9aee::t_45edc1e237a72c 34,63-66,76,104,125
+  s_1a5462e36e9aee::t_f7ec9d2c55b550 150-156
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_1a5462e36e9aee::t_7bff3d7e6ade80 71-73,114-117,119-122,127-130,135-138
+  s_1a5462e36e9aee::t_0f69be4f4288ea 7-14,16,40-46,48-51,56-63,69-70,75,91-93,96-104,111-113,118,124-126,131-134,139-144,161-164,175-177,179-185
+  s_1a5462e36e9aee::t_93b89958e2ee58 123
+  s_1a5462e36e9aee::t_271091d0627c62 15,47,165-173,178
+src/renderer/src/i18n/locales/zh.json
+  s_1a5462e36e9aee::t_d39480cf7c0bc8 34175,34203
+  s_1a5462e36e9aee::t_93b89958e2ee58 34085-34086,34160-34165,34196-34202,34204-34205,34207,34222-34223,34236,34242,34251,34342
+src/renderer/src/web/WorkshopEvalSuite.tsx
+  s_1a5462e36e9aee::t_333ec0c41bc550 16,170
+src/renderer/src/web/use-workshop-usage-metrics.ts
+  s_1a5462e36e9aee::t_d39480cf7c0bc8 1,8
+  s_1a5462e36e9aee::t_333ec0c41bc550 28-29
+  s_1a5462e36e9aee::t_be41b05b46165c 30,32-33,36-40
+  s_1a5462e36e9aee::t_7bff3d7e6ade80 31,34-35
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_1a5462e36e9aee::t_45edc1e237a72c 125-126,183-184,186,188-189,321-324,381-383,387,514,522,603,714-716
+  s_1a5462e36e9aee::t_d39480cf7c0bc8 187,461
+  s_1a5462e36e9aee::t_7bff3d7e6ade80 177-181,517-519,526-530,709-713
+src/renderer/src/web/WorkshopEvalPublication.tsx
+  s_1a5462e36e9aee::t_7bff3d7e6ade80 2-6,34-35,106-113
+src/renderer/src/web/use-workshop-cost-metrics.ts
+  s_1a5462e36e9aee::t_3db5a85a8b4cf3 26,29,33,37
+  s_1a5462e36e9aee::t_7bff3d7e6ade80 27-28,30-32
+src/renderer/src/web/CloudSkillWorkshopAuthoring.tsx
+  s_1a5462e36e9aee::t_271091d0627c62 8,123
+  s_1a5462e36e9aee::t_45edc1e237a72c 31,33
+  s_1a5462e36e9aee::t_eacf775f33c60f 32
+tests/web/skill-workshop.spec.ts
+  s_1a5462e36e9aee::t_ed074f3e1b34c5 95-97,105-107,109-121,142-145,182-184,219,223-224,226-229,265-268
+  s_1a5462e36e9aee::t_7bff3d7e6ade80 98-104,220-222
+  s_1a5462e36e9aee::t_b67d55e8ed25c0 13,92-94,108,122-124
+src/renderer/src/web/SkillOpsOverview.tsx
+  s_1a5462e36e9aee::t_d39480cf7c0bc8 94
+  s_1a5462e36e9aee::t_3db5a85a8b4cf3 1-2,4,9,14-19,22,28,31-36,41,43-64,73,77-78,85-88,91-93,95-100,111-120
+  s_1a5462e36e9aee::t_7bff3d7e6ade80 37-39,66-72,74-76,79-84,101-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1a27100ca58f6d45e1ed3650e798e55fd308019c",
+  "prompts": {},
+  "sessions": {
+    "s_1a5462e36e9aee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b3c-f81c-7f22-9314-1f15d728d1f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

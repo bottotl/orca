@@ -1,0 +1,24 @@
+src/renderer/src/components/team-knowledge/TeamKnowledgeDoc.tsx
+  h_851b282587dcc2 5-12,38,57-58,64-66,78,89-91,95,103-104,107,109-146,156,183,192,239,245,252-256,266-286,292-293,325,348
+src/renderer/src/components/team-knowledge/team-doc-quote.ts
+  h_851b282587dcc2 74-75,81-87,90
+src/renderer/src/components/team-knowledge/team-knowledge.fixture.tsx
+  h_851b282587dcc2 12-15,152-153,156-158,162-164,282-427
+src/renderer/src/i18n/en-runtime-required.json
+  h_851b282587dcc2 6490-6491
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 41004-41005
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 34627-34628
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fd5ab53c0b7ae0e99e5483e7724cbc4782d202ea",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

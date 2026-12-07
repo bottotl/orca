@@ -1,0 +1,84 @@
+src/renderer/src/components/agent/AgentLaunchMagpieModels.tsx
+  s_57250a7575f06e::t_5c45fda6f30709 1-84
+src/renderer/src/components/native-chat/session/options/controls/NativeChatSessionOptionPickers.tsx
+  s_57250a7575f06e::t_3713a89a6d656e 117-119
+  s_57250a7575f06e::t_757e0ce25eebf6 38,83,108,116,127,186,199,209,271-272,274,276,288-289,315,329,370
+src/renderer/src/components/magpie/ModelSourceTabs.tsx
+  s_57250a7575f06e::t_a3caaa48c4977c 1-35
+src/renderer/src/i18n/locales/en.json
+  s_57250a7575f06e::t_2bf46165e0263a 38426-38432
+src/renderer/src/components/settings/MagpieValidation.fixture.tsx
+  s_57250a7575f06e::t_5c45fda6f30709 22,34,36-48,50,54-89,96,108-117,123
+  s_57250a7575f06e::t_174d33a1d30a98 35,49
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.test.tsx
+  s_57250a7575f06e::t_40b5debbb0feaa 60-61,65,90,153,181,190-230
+  s_d6377d1595eadf::t_10cba879beb622 231
+src/renderer/src/i18n/locales/zh.json
+  s_57250a7575f06e::t_2bf46165e0263a 32174-32180
+mobile/src/i18n/locales/en.json
+  s_57250a7575f06e::t_8f89d5634b5d1f 4035-4038
+mobile/src/i18n/locales/zh-Hant.json
+  s_57250a7575f06e::t_12b870e1f797da 633-636
+mobile/src/i18n/locales/zh.json
+  s_57250a7575f06e::t_ec6aefc2c1146f 721-724
+mobile/src/session/native-chat/input/session-options/MobileNativeChatModelSearchList.tsx
+  s_d6377d1595eadf::t_b43d0b92bc7415 27
+mobile/src/session/native-chat/input/session-options/MobileNativeChatModelSourcePane.tsx
+  s_57250a7575f06e::t_c5a3e06ab32062 1-94
+mobile/src/session/native-chat/input/session-options/MobileNativeChatSessionOptionPickers.tsx
+  s_d6377d1595eadf::t_fe9314f41911a9 10,60,79,131,286-287,289,293
+mobile/src/session/native-chat/input/session-options/use-mobile-native-chat-session-option-controller.ts
+  s_d6377d1595eadf::t_a565fd7ab32f2a 151,154,156
+src/renderer/src/components/agent/AgentLaunchSetupPanel.tsx
+  s_57250a7575f06e::t_7750edab635778 8-12,27-29,157,179,181-187,230-245,274,303-304,390,405,407
+src/renderer/src/components/agent/launch-settings/AgentChoiceControls.tsx
+  s_d6377d1595eadf::t_9ca685731fad39 25-26,146-171,174-184
+src/renderer/src/components/agent/use-setup-model-highlight.ts
+  s_d6377d1595eadf::t_1bee65d633707f 7-30
+src/renderer/src/components/dots/DotsModelPicker.tsx
+  s_57250a7575f06e::t_6b28aa48d36a2c 6,84,86-87,89-90,96
+src/renderer/src/components/dots/NativeAssistantModelPreference.tsx
+  s_d6377d1595eadf::t_95bacaa5523e0c 7,131-132
+src/renderer/src/components/dots/NativeAssistantWorkModel.tsx
+  s_d6377d1595eadf::t_64f025263b64f3 332
+src/renderer/src/components/dots/NativeAssistantWorkModelPicker.tsx
+  s_d6377d1595eadf::t_e4fc891c15d21b 5,11,18,37-38
+src/renderer/src/components/magpie/CatalogModelPopover.tsx
+  s_57250a7575f06e::t_adbea187e3e817 1-69
+src/renderer/src/components/magpie/CatalogModelSourcePicker.tsx
+  s_57250a7575f06e::t_055187175ee848 1-32
+src/renderer/src/components/magpie/MagpieModelSourceUnavailable.tsx
+  s_57250a7575f06e::t_7bfba3fb0a3406 1-47
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.tsx
+  s_57250a7575f06e::t_e8558c55bf52bc 3-4,18,33,44,63,65-68,79,85-107,111,117-155,157-171,173-216
+src/renderer/src/components/native-chat/composer/controls/NativeChatComposerActions.tsx
+  s_d6377d1595eadf::t_b38aad8494901e 294
+src/renderer/src/components/native-chat/session/options/controls/NativeChatHarnessSwitcherPopover.tsx
+  s_57250a7575f06e::t_0d5a90e5088469 19-20,31-32,51-52,136-148
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_57250a7575f06e::t_7fff2f3d2b2ce1 28812-28818
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ca86f253056f9626463ac402863a0f9b3bd9bf50",
+  "prompts": {},
+  "sessions": {
+    "s_57250a7575f06e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f4d-bdf9-7753-98bb-2a3aec388d09",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_d6377d1595eadf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f16-263b-77c1-a428-4d21d7df3541",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

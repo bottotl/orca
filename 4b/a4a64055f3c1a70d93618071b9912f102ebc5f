@@ -1,0 +1,21 @@
+src/renderer/src/components/native-chat/bot-items/BotItemChip.tsx
+  s_c1a404b61aed1b::t_8f378ff25386bf 5,96
+src/renderer/src/components/native-chat/markdown/native-chat-markdown-item-links.test.tsx
+  s_c1a404b61aed1b::t_37e9eea752275b 6,36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4ba4a64055f3c1a70d93618071b9912f102ebc5f",
+  "prompts": {},
+  "sessions": {
+    "s_c1a404b61aed1b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2463f-1645-7793-8492-88e37db6558c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

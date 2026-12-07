@@ -1,0 +1,67 @@
+config/scripts/ci/unit-selection/check-test-file-runners.mjs
+  s_992632a83af7b8::t_9fb53e06a208c7 66-71
+  s_40380087bb594c::t_e67b4fd84f31f8 65
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_992632a83af7b8::t_309f302ef68937 5-7,33-54,109-110,118-119,122
+src/renderer/src/web/WorkshopEvalResults.tsx
+  s_992632a83af7b8::t_89afa8584888a9 1-56,58-76
+  s_992632a83af7b8::t_eca3bb49063e84 57
+src/renderer/src/web/CloudSkillWorkshopAuthoring.tsx
+  s_992632a83af7b8::t_309f302ef68937 6-7,15-16,21-22,121-127
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  s_992632a83af7b8::t_309f302ef68937 11,25,32,119
+src/renderer/src/web/CloudSkillUsageDetail.tsx
+  s_992632a83af7b8::t_309f302ef68937 10-11,18,23,126
+src/renderer/src/web/workshop-eval-reports.ts
+  s_992632a83af7b8::t_89afa8584888a9 1-6
+src/renderer/src/web/WorkshopEvalSuite.tsx
+  s_992632a83af7b8::t_89afa8584888a9 5,14-16,18-26,32-33,124-125,127-134,150,159
+tests/web/skill-workshop.spec.ts
+  s_992632a83af7b8::t_67ac701bda75e6 76-78,81,83
+  s_992632a83af7b8::t_fb25e867c86cb4 82
+src/renderer/src/web/WorkshopReview.tsx
+  s_992632a83af7b8::t_309f302ef68937 1-2,12-14,19-20,54,56-58,81-85
+  s_992632a83af7b8::t_67ac701bda75e6 70-75
+src/renderer/src/web/WorkshopEvalSettingsEcho.tsx
+  s_992632a83af7b8::t_89afa8584888a9 1-130,132-159
+  s_992632a83af7b8::t_3ebdb8843d04c8 131
+src/renderer/src/web/WorkshopEvalSuite.test.tsx
+  s_992632a83af7b8::t_67ac701bda75e6 3-37,39-76,78,80-81,83-148,152-153
+  s_992632a83af7b8::t_0ba9c5ed2f0f6e 79,149-151
+src/renderer/src/i18n/locales/en.json
+  s_992632a83af7b8::t_f36b2383d5a656 40590-40600,40749-40750
+src/renderer/src/i18n/locales/zh.json
+  s_81fcd790adfad8::t_400e655be601ce 34051-34061,34229-34230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6a86465a8c168d19f94a4d38ceb381e33e31b265",
+  "prompts": {},
+  "sessions": {
+    "s_40380087bb594c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24999-1dad-7af2-88f8-db4d91935fb3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_81fcd790adfad8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24998-fedf-7213-9e7b-791be9afc782",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_992632a83af7b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2499a-77b3-7692-9a14-f109ebf6cba5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

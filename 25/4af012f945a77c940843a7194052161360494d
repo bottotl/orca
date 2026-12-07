@@ -1,0 +1,35 @@
+src/main/runtime/rpc/methods/skills/managed-skill-methods.ts
+  s_1e9821114790d4::t_a624d99d72618a 8,16-17,26,33,42
+  s_1e9821114790d4::t_5f73d5375a0afa 11
+  s_1e9821114790d4::t_6c36ee9e3cc08f 57-59
+src/main/usage/session-context-cost.ts
+  s_1e9821114790d4::t_2f9d98390ad67f 76,78-79,156,161,230-234
+  s_1e9821114790d4::t_6c36ee9e3cc08f 157-160
+  s_1e9821114790d4::t_17314023a58bfa 1,77
+src/main/usage/managed-skill-resource-usage.ts
+  s_1e9821114790d4::t_a624d99d72618a 15,53
+  s_1e9821114790d4::t_6c36ee9e3cc08f 31-47
+  s_1e9821114790d4::t_d54cd67e06ec3b 9
+src/main/usage/skill-ops-replay.test.ts
+  s_1e9821114790d4::t_415ab64e61d3cb 46,52,115,157-158,210,253,287
+  s_1e9821114790d4::t_6c36ee9e3cc08f 207-209,211-212
+  s_1e9821114790d4::t_5f73d5375a0afa 29,107,195,201
+src/main/usage/session-skill-cost-samples.ts
+  s_1e9821114790d4::t_48fb17abd4a6dd 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "254af012f945a77c940843a7194052161360494d",
+  "prompts": {},
+  "sessions": {
+    "s_1e9821114790d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2441b-bf90-7d20-b405-d1ec99bc7178",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

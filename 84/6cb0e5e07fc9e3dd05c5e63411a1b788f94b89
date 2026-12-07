@@ -1,0 +1,36 @@
+src/main/bots/bot-managed-skill-launch.ts
+  s_5e49f5785517f2::t_3ebb7438673159 190
+skill-guides/orchestration/references/coordinator-loop.md
+  s_5e49f5785517f2::t_3ebb7438673159 31
+src/cli/orchestration/workers/worker-launch-handler.ts
+  s_5e49f5785517f2::t_3ebb7438673159 34,46,49-61,63-67,84-87,93-95,113-119
+  s_5e49f5785517f2::t_fc4a8fb2c778e9 33,62
+src/shared/agent-session/options/catalog-providers/agent-session-option-catalog-claude-codex.ts
+  s_5e49f5785517f2::t_3ebb7438673159 126,229
+src/shared/agent-session/options/catalog-providers/agent-session-option-catalog-types.ts
+  s_5e49f5785517f2::t_3ebb7438673159 56
+src/cli/skills/bundled-skill-guides.ts
+  s_5e49f5785517f2::t_3ebb7438673159 7277-7281,7498
+skill-guides/orchestration.md
+  s_5e49f5785517f2::t_3ebb7438673159 94-98
+src/cli/specs/orchestration-worker-specs.ts
+  s_5e49f5785517f2::t_3ebb7438673159 8,31,43,57
+src/cli/handlers/orchestration-worker-cli.test.ts
+  s_5e49f5785517f2::t_a8c70e8587be22 15,260-305
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "846cb0e5e07fc9e3dd05c5e63411a1b788f94b89",
+  "prompts": {},
+  "sessions": {
+    "s_5e49f5785517f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bca-3e2e-7d41-b560-8e64f68a303d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

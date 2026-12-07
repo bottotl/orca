@@ -1,0 +1,27 @@
+src/main/plugins/plugin-mission-profile-registry.ts
+  s_977ffbe7c67ad1::t_483310de638322 107-114
+  s_977ffbe7c67ad1::t_2aea0b3812baa8 91-98
+src/renderer/src/components/plugins/presentation/plugin-status-presentation.ts
+  s_977ffbe7c67ad1::t_daaa0ac175d8e1 113
+src/renderer/src/components/plugins/page/PluginDetailPage.tsx
+  s_977ffbe7c67ad1::t_daaa0ac175d8e1 164,174,179
+  s_977ffbe7c67ad1::t_2aea0b3812baa8 180-183
+src/renderer/src/components/plugins/list/PluginManagerRows.tsx
+  s_977ffbe7c67ad1::t_daaa0ac175d8e1 78,151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fc8188bd9e2e8fd890e7807b41447d71b9cc2fd5",
+  "prompts": {},
+  "sessions": {
+    "s_977ffbe7c67ad1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23c20-de8f-77b2-ab66-1b466ae4b0c4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

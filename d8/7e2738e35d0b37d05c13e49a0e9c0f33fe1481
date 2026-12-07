@@ -1,0 +1,21 @@
+resources/licenses/multica/vendored-source-manifest.json
+  s_edb06d97856b11::t_086d7802da2ef2 9
+src/renderer/src/components/team-knowledge/multica-adapter/portal-root.test.ts
+  s_edb06d97856b11::t_e0304cfa6aa8d0 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d87e2738e35d0b37d05c13e49a0e9c0f33fe1481",
+  "prompts": {},
+  "sessions": {
+    "s_edb06d97856b11": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9a8f645f-1d26-4e03-8826-eff085b34644",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

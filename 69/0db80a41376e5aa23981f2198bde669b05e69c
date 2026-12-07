@@ -1,0 +1,40 @@
+src/renderer/src/components/onboarding/JdToolsSetupStrip.fixture.tsx
+  s_b550e72ced0c87::t_4a7686ab7d3478 12,48-53,97
+  s_b550e72ced0c87::t_6749bef53ca1d5 90-96,98-103
+src/renderer/src/components/onboarding/JdToolsSetupStrip.tsx
+  s_b550e72ced0c87::t_a358be4fe5c287 12-16,38,53,106-108,112-115,131,138-142,145-156,316,333-342
+src/renderer/src/components/status-bar/jd-tools-health.fixture.tsx
+  s_b550e72ced0c87::t_95636dc0427782 140-149,392-394,396-401,403-404
+  s_b550e72ced0c87::t_6097f8de771e78 395,402
+  s_b550e72ced0c87::t_d9c173e6fffd59 405
+src/renderer/src/components/status-bar/JdToolsHealthSegment.tsx
+  s_b550e72ced0c87::t_e38ae1bc2ef808 7,125-133,151
+src/renderer/src/components/status-bar/ManagedToolInstallSegment.tsx
+  s_b550e72ced0c87::t_ee74bf477d9e25 2,19,33
+  s_b550e72ced0c87::t_6097f8de771e78 39-41
+src/renderer/src/components/status-bar/jd-tools-health-build-sources.ts
+  s_b550e72ced0c87::t_a7e461cee35f9b 10,139,141-142
+src/renderer/src/components/status-bar/jd-tools-health-panel.tsx
+  s_b550e72ced0c87::t_7ef54251e5a39d 11,13,29-33,139
+  s_b550e72ced0c87::t_6097f8de771e78 200
+src/renderer/src/components/status-bar/jd-tools-health-model.ts
+  s_b550e72ced0c87::t_efeb4b27831fa7 240-254,274-275
+  s_b550e72ced0c87::t_a4ac2dc613a770 21-22,110,268-273,276
+  s_b550e72ced0c87::t_6097f8de771e78 7-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "690db80a41376e5aa23981f2198bde669b05e69c",
+  "prompts": {},
+  "sessions": {
+    "s_b550e72ced0c87": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bea-1717-74a0-aa75-e04019ae3b44",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+src/renderer/src/web/paired-root.tsx
+  s_0b656d3b8c3362::t_fef61ce3fdb23c 50,62,119
+  s_0b656d3b8c3362::t_f7f75ec6cc044f 184,187
+src/renderer/src/web/pairing/web-pairing.ts
+  s_0b656d3b8c3362::t_fef61ce3fdb23c 1,137-139
+src/renderer/src/web/pairing/WebConnect.tsx
+  s_0b656d3b8c3362::t_3c554f0b643b79 204
+src/renderer/src/components/skills/catalog/ToolCenterSkillOverview.tsx
+  s_0b656d3b8c3362::t_98d1e72e29e074 26-30,64-70,121-123,139-141
+  s_0b656d3b8c3362::t_b3804186dea109 1-25,31-63,71-120,124-130,132-133,136-138,142-211
+  s_0b656d3b8c3362::t_f630ba497132ef 131,134-135
+src/renderer/src/components/skills/catalog/platform-skill-overview.ts
+  s_0b656d3b8c3362::t_0a35b69d8d7062 1-29,31-55,58-59,61-80
+  s_0b656d3b8c3362::t_98d1e72e29e074 60
+  s_0b656d3b8c3362::t_b41184bbd323b6 30,56-57
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_0b656d3b8c3362::t_0a35b69d8d7062 11,117,123-125,131,192-198
+  s_0b656d3b8c3362::t_98d1e72e29e074 118-122
+src/renderer/src/components/skills/catalog/ToolCenterViews.tsx
+  s_0b656d3b8c3362::t_b3804186dea109 22
+  s_0b656d3b8c3362::t_d5ab2be9684a27 4
+src/main/runtime/rpc/methods/session-usage.ts
+  s_0b656d3b8c3362::t_40185c0f627390 53-56
+  s_0b656d3b8c3362::t_98d1e72e29e074 2-5
+src/shared/rpc-contract/skill-catalog-usage-params.ts
+  s_0b656d3b8c3362::t_40185c0f627390 6,9-11,16-44,48,56-60,62-63
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_0b656d3b8c3362::t_b3804186dea109 257
+src/renderer/src/store/slices/ui/ui-slice-task-actions.ts
+  s_0b656d3b8c3362::t_b3804186dea109 25
+src/renderer/src/web/cloud-workbench-route.test.ts
+  s_0b656d3b8c3362::t_98d1e72e29e074 1-34
+src/main/usage/skill-catalog-usage.ts
+  s_0b656d3b8c3362::t_40185c0f627390 3-5,13,34,51,58-104,140,146,170
+src/main/usage/skill-catalog-usage.test.ts
+  s_0b656d3b8c3362::t_f7f75ec6cc044f 11-14,110-128,237,242
+  s_0b656d3b8c3362::t_7fac4fe449e0f7 3,146,235-236,238-241,243-244
+src/renderer/src/components/skills/catalog/ToolCenterSkillOverview.test.tsx
+  s_0b656d3b8c3362::t_98d1e72e29e074 1-100,106-143,145-146
+  s_0b656d3b8c3362::t_c03b0711707cf5 147-165
+  s_0b656d3b8c3362::t_677bd65696a69b 101-105,144
+src/renderer/src/web/CloudWorkbench.tsx
+  s_0b656d3b8c3362::t_fef61ce3fdb23c 22-23,167-170,185,248,261-263
+src/renderer/src/web/cloud-workbench-route.ts
+  s_0b656d3b8c3362::t_98d1e72e29e074 36-43
+  s_0b656d3b8c3362::t_fef61ce3fdb23c 6,44-45,66-67
+src/renderer/src/components/skills/catalog/SkillReadCost.tsx
+  s_0b656d3b8c3362::t_0a35b69d8d7062 1-16,19-36,38-52,56-59,61-63,65-88
+  s_0b656d3b8c3362::t_98d1e72e29e074 53-55
+  s_0b656d3b8c3362::t_9e81d1e4cc526f 17-18,37,60,64
+src/renderer/src/web/CloudWorkbenchComputer.tsx
+  s_0b656d3b8c3362::t_fef61ce3fdb23c 87,92,321
+  s_0b656d3b8c3362::t_98d1e72e29e074 282-284
+src/renderer/src/components/skills/catalog/SkillCatalogDetail.tsx
+  s_0b656d3b8c3362::t_0a35b69d8d7062 11,14,21-22,24,26-28,31,34,51-53,85-87
+  s_0b656d3b8c3362::t_24e87ccad4e7b1 88
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  s_0b656d3b8c3362::t_98d1e72e29e074 75,77-78,93-94
+src/renderer/src/components/skills/SkillsPage.tsx
+  s_0b656d3b8c3362::t_b3804186dea109 53,301,351-353
+  s_0b656d3b8c3362::t_739a5325ed300d 89
+  s_0b656d3b8c3362::t_2589fb60fb0875 27,34,174,207
+src/renderer/src/App.tsx
+  s_0b656d3b8c3362::t_f7f75ec6cc044f 5,62,92-102
+src/renderer/src/components/skills/catalog/SkillsPageHeader.tsx
+  s_0b656d3b8c3362::t_98d1e72e29e074 104-162
+  s_0b656d3b8c3362::t_b3804186dea109 22,39,93
+src/renderer/src/components/skills/catalog/ToolCenterEntryPoints.test.tsx
+  s_0b656d3b8c3362::t_39cb5174fcc378 6-8,65-86
+src/renderer/src/components/skills/catalog/skills-page-view.ts
+  s_0b656d3b8c3362::t_b45345989fef04 1-3,6-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3958a2eebcd6f30aca77737001bff953daf183ed",
+  "prompts": {},
+  "sessions": {
+    "s_0b656d3b8c3362": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23c86-b04c-73a2-9a0e-ff75d2c91f4d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

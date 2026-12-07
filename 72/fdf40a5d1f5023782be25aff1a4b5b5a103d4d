@@ -1,0 +1,26 @@
+config/scripts/web-build/execution/verify-web-build.test.mjs
+  s_53828053c50878::t_e8e4a47b9a4bb0 1-34,36-45
+  s_53828053c50878::t_db86c431afd180 35
+config/scripts/web-build/execution/verify-web-build.mjs
+  s_53828053c50878::t_e8e4a47b9a4bb0 4-6,9-13,15-19,21-34
+package.json
+  s_53828053c50878::t_e8e4a47b9a4bb0 175
+vite.web.config.mts
+  s_53828053c50878::t_e8e4a47b9a4bb0 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "72fdf40a5d1f5023782be25aff1a4b5b5a103d4d",
+  "prompts": {},
+  "sessions": {
+    "s_53828053c50878": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24700-fc83-7c21-a443-cf9202511410",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

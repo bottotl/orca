@@ -1,0 +1,119 @@
+mobile/app.config.js
+  s_171c4541479320::t_5bd6f0eed186a7 28-47
+mobile/src/bots/items/live-activity/use-bot-live-activity.ts
+  s_171c4541479320::t_7cc13bed813616 1-13
+mobile/src/bots/items/live-activity/use-bot-live-activity.web.ts
+  s_171c4541479320::t_0194bfdffc393b 4-7,21-25,35,39
+  s_171c4541479320::t_e32f1e1bf2a679 27-34,36-38,40,48-54,68-73
+  s_171c4541479320::t_7cc13bed813616 1-3,8-20,26,41-47,55-67,74
+mobile/modules/orca-bot-live-activity/expo-module.config.json
+  s_171c4541479320::t_b398064e396ed7 1,3,5-6
+  s_171c4541479320::t_16cccba78f773c 2,4
+mobile/modules/orca-bot-live-activity/ios/OrcaBotLiveActivity.podspec
+  s_171c4541479320::t_90e9dc5c606bad 10
+  s_171c4541479320::t_b398064e396ed7 1-9,11-15
+mobile/src/bots/items/MobileBotItemPage.tsx
+  s_171c4541479320::t_e51b3b2e47e26a 57-58,64,84,292-296
+  s_171c4541479320::t_5e5ece821e4284 297
+  s_171c4541479320::t_cab32dafe34ed0 18,24,51,105
+mobile/fastlane/Fastfile
+  s_171c4541479320::t_e21659f58efe3f 19,214-219,237-238,244
+mobile/src/mobile-web-shell/bridge/native-capabilities/bridge-native-verb-boot.ts
+  s_171c4541479320::t_6a2d44f37e3cd1 5,39-40
+mobile/docs/ios-signing-and-release.md
+  s_171c4541479320::t_16cccba78f773c 13
+  s_171c4541479320::t_e21659f58efe3f 109-110,118-119,150-152
+mobile/src/session/MobileSessionBotItemsHost.tsx
+  s_171c4541479320::t_e51b3b2e47e26a 318
+mobile/src/bots/items/live-activity/bot-live-activity-native.ts
+  s_171c4541479320::t_651b8548598f2b 1-24
+config/scripts/build/mobile-web-app/mobile-web-page-routes.mjs
+  s_171c4541479320::t_25568647675eb8 155,193
+mobile/src/bots/items/live-activity/load-bot-live-activity-module.ios.ts
+  s_171c4541479320::t_651b8548598f2b 1-6
+mobile/src/bots/items/live-activity/serve-bot-live-activity.ts
+  s_171c4541479320::t_e32f1e1bf2a679 29-34,58-62,77-80
+  s_171c4541479320::t_d109848ffed69d 21,23
+  s_171c4541479320::t_7cc13bed813616 1-20,22,24-28,35-57,63-76,81-83
+mobile/src/bots/host-bot-refresh.ts
+  s_171c4541479320::t_651b8548598f2b 23-24,37-38,72-76
+mobile/src/bots/MobileBotGroupItems.tsx
+  s_171c4541479320::t_e51b3b2e47e26a 349
+mobile/app/_layout.tsx
+  s_171c4541479320::t_e51b3b2e47e26a 37,269
+mobile/src/i18n/locales/zh.json
+  s_171c4541479320::t_8728cedd445300 7312-7319
+mobile/src/bots/MobileBotPanel.tsx
+  s_171c4541479320::t_e51b3b2e47e26a 51,79,355
+mobile/web-entry/web-overrides.json
+  s_171c4541479320::t_7cc13bed813616 165,167
+  s_171c4541479320::t_25568647675eb8 166
+  s_171c4541479320::t_a8b48b9999124e 164
+mobile/src/platform/use-native-device-verbs.ts
+  s_171c4541479320::t_7cc13bed813616 24-25,27-29,48,82-83,86,100
+  s_171c4541479320::t_b567d4ab660bb1 26,84-85
+mobile/modules/orca-bot-live-activity/ios/OrcaBotLiveActivityModule.swift
+  s_171c4541479320::t_c5db94aab485e9 37-38
+  s_171c4541479320::t_d1e00ea5cf1016 6-10,14-18
+  s_171c4541479320::t_b6652c44749040 1-5,11-13,19-35,39-81,83-90,92-109
+  s_171c4541479320::t_90e9dc5c606bad 36,82,91
+mobile/src/bots/items/live-activity/MobileBotLiveActivityRow.tsx
+  s_171c4541479320::t_e32f1e1bf2a679 1,3,6,9,21-22,29,40,49
+  s_171c4541479320::t_55e4cf22820a97 39,41-47
+  s_171c4541479320::t_e51b3b2e47e26a 2,4-5,7-8,10-20,23-28,30-38,48,50-53
+mobile/modules/orca-bot-live-activity/widget/BotLiveActivityWidget.swift
+  s_171c4541479320::t_b6652c44749040 1-62
+mobile/src/bots/items/live-activity/bot-live-activity-store.ts
+  s_171c4541479320::t_55e4cf22820a97 32-35
+  s_171c4541479320::t_e51b3b2e47e26a 1-31,36-46
+mobile/src/i18n/locales/zh-Hant.json
+  s_171c4541479320::t_8728cedd445300 5844-5851
+mobile/modules/orca-bot-live-activity/package.json
+  s_171c4541479320::t_b398064e396ed7 1-5
+mobile/modules/orca-bot-live-activity/widget/Info.plist
+  s_171c4541479320::t_651b8548598f2b 1-13
+mobile/src/mobile-web-shell/bridge/native-capabilities/bridge-bot-live-activity-verb.ts
+  s_171c4541479320::t_25568647675eb8 3
+  s_171c4541479320::t_7a217256d29d4f 16-22
+  s_171c4541479320::t_6a2d44f37e3cd1 1-2,4-15,23-24
+mobile/src/bots/items/live-activity/bot-live-activity-state.ts
+  s_171c4541479320::t_95c3234518149a 21,23
+  s_171c4541479320::t_651b8548598f2b 1-20,22,24-45
+mobile/plugins/ios-bot-live-activity.js
+  s_171c4541479320::t_55e4cf22820a97 32-35,40-42,48-51,53-54
+  s_171c4541479320::t_28058eea3d7a09 24-25
+  s_171c4541479320::t_e21659f58efe3f 26-31,36-39,43
+  s_171c4541479320::t_72168c8c0d42ef 1-19,21-23,44-47,52,55-58,60-71
+  s_171c4541479320::t_651b8548598f2b 20,59
+mobile/app.json
+  s_171c4541479320::t_72168c8c0d42ef 109
+mobile/src/bots/items/bot-item-page-styles.ts
+  s_171c4541479320::t_cab32dafe34ed0 1-47
+mobile/src/mobile-web-shell/bridge/native-capabilities/bridge-native-verbs.ts
+  s_171c4541479320::t_7a217256d29d4f 64,196
+mobile/src/bots/items/live-activity/MobileBotLiveActivitySync.tsx
+  s_171c4541479320::t_e51b3b2e47e26a 1-31,35-93
+  s_171c4541479320::t_55e4cf22820a97 32-34
+mobile/src/bots/items/live-activity/load-bot-live-activity-module.ts
+  s_171c4541479320::t_651b8548598f2b 1-5
+mobile/src/i18n/locales/en.json
+  s_171c4541479320::t_8728cedd445300 7138-7145
+mobile/modules/orca-bot-live-activity/ios/BotLiveActivityAttributes.swift
+  s_171c4541479320::t_b6652c44749040 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a555d8c16dbdaf9456d897ff9dc01d4defca597d",
+  "prompts": {},
+  "sessions": {
+    "s_171c4541479320": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2404b-9ea8-73c0-937b-0e7af33adb5c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

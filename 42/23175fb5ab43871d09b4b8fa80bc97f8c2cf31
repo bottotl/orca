@@ -1,0 +1,76 @@
+src/main/usage/skill-replay.ts
+  s_22c09651e32ab2::t_6cd77eb1e3c83b 27-28,96,126,135-136,140
+src/main/skills/cloud/platform-skill-usage-reporter.ts
+  s_22c09651e32ab2::t_6cd77eb1e3c83b 37,41,48-52,94,106
+src/cli/skills/skills.ts
+  s_22c09651e32ab2::t_24971ea5a0b287 12-13,29-31,33-34
+  s_22c09651e32ab2::t_bca78c5f91e425 32
+src/cli/specs/skills.ts
+  s_22c09651e32ab2::t_24971ea5a0b287 4,102-106,108-113
+src/renderer/src/i18n/locales/en.json
+  s_22c09651e32ab2::t_2cbc61c27562d3 40527-40545
+src/renderer/src/web/WorkshopEvalSuite.tsx
+  s_22c09651e32ab2::t_2cbc61c27562d3 23-200
+  s_22c09651e32ab2::t_13534282778c9b 1-22,201-209
+src/cli/skills/skill-eval-command.test.ts
+  s_22c09651e32ab2::t_8cdb4ae5b50f4a 17
+  s_22c09651e32ab2::t_59e018e46b08dc 1-16,18-179
+src/main/usage/skill-eval-suite.test-fixture.ts
+  s_22c09651e32ab2::t_8cdb4ae5b50f4a 1-34
+src/cli/skills/skill-eval-cleanroom.ts
+  s_22c09651e32ab2::t_2cbc61c27562d3 56-64,69-73,81-85,93-95,107-111,129-133,136-140,151-153
+  s_22c09651e32ab2::t_79319c4022d66e 1-35,38,41,43-52,54-55,65-68,74-80,86-92,96-106,112-122,125-128,134-135,141-150,154-159
+  s_22c09651e32ab2::t_c6887963ab2d6a 36-37,39-40,42,53,123-124
+src/cli/skills/skill-eval-command.ts
+  s_22c09651e32ab2::t_24971ea5a0b287 1-16,18-27,31-33,45-51,55-59,64-78,83-98,108-113,119,125-128,135-136,142,148-166,169-183
+  s_22c09651e32ab2::t_59e018e46b08dc 35-39,52-54
+  s_22c09651e32ab2::t_2cbc61c27562d3 41-44,60-63,79-82,99-107,114-118,120-124,129-134,137-141,143-147,167-168
+  s_22c09651e32ab2::t_cfcf0465115f5d 17,28-30,34,40,184-194
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_22c09651e32ab2::t_6cd77eb1e3c83b 1508-1509
+src/renderer/src/i18n/locales/zh.json
+  s_22c09651e32ab2::t_2cbc61c27562d3 33988-34006
+src/cli/agents/baymax-session.ts
+  s_22c09651e32ab2::t_79319c4022d66e 7-8,49-54,76-79,82-92,98-105,112,134,147,159
+  s_22c09651e32ab2::t_2cbc61c27562d3 80-81,93-97,120
+src/shared/rpc-contract/skills/skill-eval-suite.ts
+  s_22c09651e32ab2::t_15ecd11bf7c289 1-5,10-12,50-61,67,84-85,147-148,162,164-167,181-187
+  s_22c09651e32ab2::t_6cd77eb1e3c83b 168-169,180,188-200
+  s_22c09651e32ab2::t_124e1739bbb7a6 6-9,13,16-21,24-49,62-64,86-122,124-135,137-138,141-143,163
+  s_22c09651e32ab2::t_2cbc61c27562d3 14-15,22-23,65-66,68-83,123,136,139-140,144-146,149-161,170-179
+src/main/usage/skill-eval-suite.test.ts
+  s_22c09651e32ab2::t_8cdb4ae5b50f4a 10
+  s_22c09651e32ab2::t_a49935fb7016e4 1-9,11-91
+src/main/runtime/rpc/methods/session-usage.ts
+  s_22c09651e32ab2::t_6cd77eb1e3c83b 1-5,94-117
+src/cli/skills/skill-eval-flags.ts
+  s_22c09651e32ab2::t_24971ea5a0b287 1,9-10
+  s_22c09651e32ab2::t_2cbc61c27562d3 2-8
+src/main/usage/skill-eval-suite.ts
+  s_22c09651e32ab2::t_2cbc61c27562d3 39-44,47-49,54-62
+  s_22c09651e32ab2::t_6cd77eb1e3c83b 1-38,45-46,50-53,63-83
+docs/skill-workshop-evals.md
+  s_22c09651e32ab2::t_32674dcbd9926a 1-54
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_22c09651e32ab2::t_eb893bb4613d81 8,74
+src/renderer/src/web/WorkshopEvalSuite.test.tsx
+  s_22c09651e32ab2::t_cd0de9db0477ad 1-35
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_22c09651e32ab2::t_b2aaf6f44146ae 1175,2933-2934
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4223175fb5ab43871d09b4b8fa80bc97f8c2cf31",
+  "prompts": {},
+  "sessions": {
+    "s_22c09651e32ab2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24855-f7e0-79d2-b943-ba22298bd28f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

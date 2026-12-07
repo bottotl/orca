@@ -1,0 +1,338 @@
+src/renderer/src/store/slices/ui/ui-slice-task-actions.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 25
+src/main/native-chat/native-chat-skill-roots.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 58-65
+src/cli/plugins/plugin-install-selectors.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 31,76,81,90
+src/main/runtime/rpc/methods/plugins/plugin-install-methods.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1,116-123
+src/main/runtime/push/bot-live-activity-push-starts.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-105
+src/main/ipc/mobile.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 186,208-219
+  s_b2fb3090591c63::t_2813593c0cf059 220-221
+src/cli/discovery/root-help-text-primary.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 162
+src/renderer/src/components/native-chat/links/actions/use-native-chat-link-actions.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 8,72-78
+src/main/usage/tool-center-skill-discovery.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-167
+src/main/plugins/artifacts/plugin-content-hash.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 4-8,50-53
+src/main/runtime/rpc/server/pairing/bot-live-activity-phone-account.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-17
+cloud/README.md
+  s_b2fb3090591c63::t_18eb85442b7c5e 55-62
+src/main/runtime/rpc/callers/rpc-caller-typed-by.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 17,19-21,25-28,30,54-55,57-61,68
+src/main/runtime/skills-mcp-launch.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-30
+src/renderer/src/components/settings/mobile/MobilePane.tsx
+  s_b2fb3090591c63::t_18eb85442b7c5e 427
+src/main/runtime/mission/mission-installed-profiles.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 19-20,33-35
+src/main/runtime/push/linked-push-anchor.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 9-12,15,34,65,81-139
+cloud/apps/push/src/http/live-activity-send.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 5,14-37,49-50
+package.json
+  s_b2fb3090591c63::t_18eb85442b7c5e 267
+src/main/mcp-servers/agent-files/mcp-code-mode-gateway.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-3,9-13,15-18,54,79-82,90-91,101-136,138,177-184,213
+src/main/runtime/push/desktop-push-service.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-5,39,42,57,62,70-71,78-87,98-111,123-132,144-151,193-195,218-222,259-263,297,299
+src/main/skills/session-config/baymax-configured-chat-skills.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-91
+src/main/runtime/structured-agent-launch-sources.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 74-78
+src/shared/skills/installation/skill-install-contract.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 84
+src/cli/plugins/plugin-install.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 44,227,231,236-240,243-248,253
+src/shared/rpc-contract/plugins/plugins-params.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 243-244
+cloud/apps/push/src/http/live-activity-send.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 58-99
+src/cli/discovery/root-help-text-secondary.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 103
+src/shared/session-usage/session-turn-usage.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 45
+src/main/runtime/rpc/server/pairing/paired-device-revocations.ts
+  s_b2fb3090591c63::t_197d7613a3d80b 1-56
+src/renderer/src/web/use-workshop-cost-metrics.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-39
+src/main/skills/session-config/baymax-session-config.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-95
+src/cli/dispatch/handler-group-manifest.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 200-203
+  s_b2fb3090591c63::t_50f317f4754245 199
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_b2fb3090591c63::t_18eb85442b7c5e 49-53,62,73-75
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 27,99
+mobile/modules/orca-bot-live-activity/ios/BotLiveActivityAttributes.swift
+  s_b2fb3090591c63::t_18eb85442b7c5e 18-22
+src/renderer/src/i18n/locales/zh.json
+  s_b2fb3090591c63::t_18eb85442b7c5e 33947,33961-33964,33975-33977
+src/renderer/src/web/SkillOpsOverview.tsx
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-113
+mobile/modules/orca-bot-live-activity/ios/OrcaBotLiveActivityModule.swift
+  s_b2fb3090591c63::t_18eb85442b7c5e 31,38-53,61,70-76,90-91,127,136-139,141-152,162-164
+src/shared/tool-center/tool-center-contract.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 59-70,82-89,96-100
+src/cli/skills-mcp-server.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-62
+src/main/runtime/rpc/methods/skills/tool-center-catalog-cli.integration.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 6-7,10-11,97-134
+src/cli/mcp/mcp-code-mode-gateway.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-2,25,27-29,67-76
+src/main/runtime/rpc/methods/skills/baymax-agent-run.integration.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-126
+src/main/backend/core-runtime-aux-services.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 36-38,42-47
+src/main/bots/tool-relay/bot-tool-relay-sign-in-answer.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 8
+src/main/runtime/rpc/rpc-pairing-context.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 36
+src/renderer/src/components/skills/SkillsPage.tsx
+  s_b2fb3090591c63::t_18eb85442b7c5e 89,359
+src/shared/rpc-contract/notifications/notifications-params.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 4-6,14-25
+  s_b2fb3090591c63::t_512e450b78ed48 3
+src/shared/tool-center/tool-center-install-link.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-19
+src/main/runtime/rpc/server/pairing/device-entry.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 4-8,44-47
+src/main/runtime/rpc/methods/notifications/notifications.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 61
+src/main/plugins/artifacts/plugin-content-safety.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 53,70-79
+  s_b2fb3090591c63::t_030d66af393be7 80
+src/main/runtime/rpc/methods/bots-items-waiting-compat.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 53-59,61-62
+src/main/usage/skill-catalog-usage.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 54-58
+src/renderer/src/web/CloudSkillUsageDetail.tsx
+  s_b2fb3090591c63::t_18eb85442b7c5e 1,3,27,39,59,67,81,85,87-89,94,116
+src/renderer/src/web/skill-workshop-usage.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 19-23,29,38-39
+src/preload/api/mobile/mobile-api.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 82,85-88
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  s_b2fb3090591c63::t_18eb85442b7c5e 142,163
+src/main/runtime/assistant-cli-mcp-launch.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 7
+src/main/core-desktop/desktop-core-composition.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 38,275-277
+src/main/usage/skill-replay.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 74,77,82-86,103,106-107
+src/shared/rpc-contract/skills/tool-center-skill-operation.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 37-38
+src/main/bots/bot-items-input.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 112
+src/preload/api/mobile/mobile-bridge.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 70,74-77
+  s_b2fb3090591c63::t_7de4bd30366a67 78
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_b2fb3090591c63::t_18eb85442b7c5e 19,29-30,34,121-125,129
+src/cli/agents/agent-handler-groups.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 15-18
+  s_b2fb3090591c63::t_da8507c635320e 14
+mobile/src/bots/items/live-activity/sync-live-activity-tokens.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 8,44-97
+src/main/bots/bot-items-edits.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 82-83
+src/main/runtime/rpc/methods/skills/remember-tool-center-install.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-25
+src/main/skills/package-archive/skill-package-creation.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 84-103
+mobile/src/transport/connection/host-entry-opener.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 2,132,136,140-141,189-190
+src/main/plugins/plugin-marketplace-installer.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 8-12,414-510
+  s_b2fb3090591c63::t_aab82514bb5520 511-516
+src/main/runtime/rpc/methods/skills/skills.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1,6,64-75,89
+src/main/runtime/rpc/methods/skills/tool-center-agent-caller.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 4-12
+src/cli/agents/agent-run.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-61
+src/main/usage/tool-center-skill-discovery.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-127
+src/main/runtime/push/bot-live-activity-push-service.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1,3-6,9,12,24-26,28-34,41-46,50,52,60,69-70,77-82,84-87,102-116,132,159-171,205,245-247
+skills/find-skills/SKILL.md
+  s_b2fb3090591c63::t_18eb85442b7c5e 3,9-13,16-17,20,25,32,50
+src/main/core-desktop/desktop-core.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 68
+src/main/core-desktop/desktop-core-shutdown.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 59-60
+src/main/runtime/rpc/methods/skills/tool-center-catalog.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-54
+src/main/runtime/agent-session/launch/compose-structured-agent-launch.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 35,207-219
+src/main/ipc/register-lazy-mobile-handlers.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 12
+src/main/startup/cloud-startup/main-process-push-startup.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-2,15,18-23,25,33
+src/main/usage/session-context-cost.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 75-84
+src/cli/specs/mcp.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 17-35
+  s_b2fb3090591c63::t_e694748b1dfddb 16
+src/main/runtime/push/push-gateway-origin.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-2,10-46
+src/main/runtime/group-chat/group-bot-command-approval.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 11,109-141
+  s_b2fb3090591c63::t_a8565325156e2b 142-143
+src/cli/cli-main.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 16,86-89,188-192,194-204,248-252
+src/main/runtime/rpc/callers/rpc-caller-typed-by.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 25-56
+src/main/runtime/rpc/methods/skills/tool-center-official-git-install.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1,4,15-19,33,52-67
+src/main/skills/session-config/baymax-session-config.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-52
+src/cli/specs/agent-launch.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 37-49
+  s_b2fb3090591c63::t_3af3a5f92e3966 36
+src/cli/mcp/mcp-runtime-connection.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-43
+src/main/runtime/push/push-unregister-drain.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-120
+src/main/runtime/push/push-unregister-outbox.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 15,29-30,44-48
+src/main/runtime/rpc/methods/bots-items-add.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 41,53-54,113-117,119,125-129
+src/main/skills/session-config/resolve-baymax-session-skills.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-94
+src/cli/handlers/tool-catalog.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 20-21,30-33,56-71,76-82
+cloud/apps/push/src/providers/apns/apns-client.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 5,85,96,104-110
+src/shared/tool-center/platform-skill-policy.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 40
+src/main/bots/bot-items-write-floor.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 21,120-143
+  s_b2fb3090591c63::t_a1c098e327f04b 144
+src/main/runtime/group-chat/group-bot-live-activity-account.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-33
+src/cli/mcp/mcp-connect.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 10,37,40-43
+src/cli/mcp/mcp-call.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-72
+src/main/runtime/rpc/methods/mcp-call.integration.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-106
+src/main/skills/session-config/baymax-skill-budget.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-57
+src/renderer/src/components/skills/catalog/skills-page-view.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 3,10-14,16,18,25-32
+src/cli/handlers/tool-center-skills.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 17-18,21-23,32,41-44,52-56,190
+src/renderer/src/components/mobile/paired-mobile-devices.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 12
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  s_b2fb3090591c63::t_18eb85442b7c5e 1,3-4,11,66-104,160,168,170,173-174,182-184,187-197,199-204,209,211-215,227,231,233,237-239,241-266,268,272-273,304
+src/renderer/src/i18n/locales/en.json
+  s_b2fb3090591c63::t_18eb85442b7c5e 40423,40437-40440,40452-40454
+src/shared/skills/packages/package-mcp-policy.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 5-7,16,19-20
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 7,251
+src/renderer/src/web/preload-api/host-capabilities/web-mobile-api.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 14
+src/cli/agents/baymax-session.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-177
+src/main/skills/tool-center/plugin-tool-center-skill.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 51-54,59,76
+src/cli/specs/diagnostics.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 56,66-68,70,74-75,101,106
+src/main/runtime/rpc/methods/skills/tool-center-cli-test-fixture.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 7,14-15,38-44,75-80,100-115
+  s_b2fb3090591c63::t_45cc6fdf1b0418 116
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_b2fb3090591c63::t_18eb85442b7c5e 55,66-67,86-87,120,129,200
+src/shared/notifications/bot-live-activity-push.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 6-30,37,50-64
+src/main/bots/bot-request-asker.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 20,52,320,336
+src/main/runtime/rpc/server/runtime-rpc-mobile-devices.ts
+  s_b2fb3090591c63::t_197d7613a3d80b 15,119-122
+  s_b2fb3090591c63::t_18eb85442b7c5e 1,38-49,130,132,193-196,209-210,264-268,273-277
+src/main/runtime/rpc/methods/skills/tool-center-official-git-cli.integration.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 6-8,10-16,20-62,64-108,111-126,128-130,157,164-237
+src/main/runtime/group-chat/group-delivery-bot.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1,3,234
+src/shared/agent-session/journal/agent-journal-typed-by.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 9,15,20
+src/main/runtime/rpc/server/pairing/device-registry-row-validation.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 5-9,106-120
+src/main/skills/cloud/tool-catalog-cloud.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 48,64,78-87
+  s_b2fb3090591c63::t_f288f77a45f730 88-90
+src/main/runtime/workspaces/workspace-structured-session-host.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 13,130
+src/cli/specs/plugin-install.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 21-22,26
+src/main/native-chat/agent-session-journal/durable-rows/journal-storage-schema.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 207-208,214
+mobile/src/bots/items/live-activity/serve-bot-live-activity.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 17,41-43
+src/main/runtime/push/bot-live-activity-gateway-registration.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-130
+src/main/runtime/rpc/methods/skills/tool-center-skill-operations.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1,20,33,35-37,39,41-43,45-105,108-136
+src/main/runtime/rpc/methods/orchestration/messaging/bot-turn-origin.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 35-39,60-64
+src/main/runtime/rpc/server/pairing/device-registry-store.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 159-208
+src/shared/rpc-contract/skills/baymax-session-skills.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-23
+src/main/skills/cloud/periodic-tool-catalog-rebuild.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-57
+mobile/src/bots/items/live-activity/bot-live-activity-native.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 21
+src/main/mcp-servers/mcp-server-connection.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 27,104-113,116,122
+src/main/bots/bot-typed-in-orca.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 110-122
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 21
+src/renderer/src/components/skills/catalog/ToolCenterEntryPoints.test.tsx
+  s_b2fb3090591c63::t_18eb85442b7c5e 9-10,89-117
+  s_b2fb3090591c63::t_db62fe3a3e3eef 118
+src/main/usage/skill-ops-replay.test.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 243-250
+src/main/bots/bot-item-live-activity-start.ts
+  s_b2fb3090591c63::t_18eb85442b7c5e 1-17
+src/renderer/src/components/settings/mobile/pairing/MobilePairedDevicesSection.tsx
+  s_b2fb3090591c63::t_18eb85442b7c5e 1,11,18-19,66-115
+docs/design/baymax-skill-landing-plan.md
+  s_b2fb3090591c63::t_fd8074860018fd 67,71-76,80-86,90-158,160,162,164-166,168,170,172,174,176-183,185,187,189,199,206,217,223,227,235,244,272
+pnpm-lock.yaml
+  s_b2fb3090591c63::t_d8f8bd0df39a69 283-285,6313-6315,13221-13224
+resources/skills/current-manifest.json
+  s_b2fb3090591c63::t_759e41f0f26681 119,123,126-128
+resources/skills/released-digests.json
+  s_b2fb3090591c63::t_f52f42f5a902d4 99,101
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_b2fb3090591c63::t_08ff10b2a2fe74 1526
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_b2fb3090591c63::t_1c5dc646798e71 1169,2955
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "795009e5492de9ab78d1584b4d436e6b6513db65",
+  "prompts": {},
+  "sessions": {
+    "s_b2fb3090591c63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa8-f662-7841-913a-d7214421c2ce",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

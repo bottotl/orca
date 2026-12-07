@@ -1,0 +1,19 @@
+src/renderer/src/components/skills/catalog/ToolCenterOfficialGitInstall.tsx
+  s_b221d212d13f44::t_f89d4604c8cf2f 61,63-83,126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "52d2ea66c3a36fa924e0db37bce1fd3c9f1a5216",
+  "prompts": {},
+  "sessions": {
+    "s_b221d212d13f44": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a244a0-5692-7ba2-8060-055140821966",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

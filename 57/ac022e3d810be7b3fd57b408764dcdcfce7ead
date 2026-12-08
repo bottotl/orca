@@ -1,0 +1,21 @@
+src/main/startup/desktop-orca-account-service.ts
+  s_8981aa11835f59::t_2fc382c6e5fbd8 12-19,31
+src/main/startup/main-window/main-window-core-services.ts
+  s_8981aa11835f59::t_179cea3c2c0e32 7,115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "57ac022e3d810be7b3fd57b408764dcdcfce7ead",
+  "prompts": {},
+  "sessions": {
+    "s_8981aa11835f59": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25188-890c-7b43-89e0-0ea65b659389",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+src/renderer/src/components/bots/bot-host-copy.ts
+  s_8981aa11835f59::t_8d5cdd391313ca 66-67
+src/renderer/src/components/dots/DotsFirstConfiguration.tsx
+  s_8981aa11835f59::t_aea1d98e7de504 220
+src/renderer/src/components/dots/computers/DotsComputerAddDialog.tsx
+  s_8981aa11835f59::t_595869deab8e3c 112
+src/renderer/src/components/dots/computers/DotsComputerCopyDialog.tsx
+  s_8981aa11835f59::t_7deee81cc4b552 178
+src/renderer/src/components/dots/computers/DotsComputerExecPanel.tsx
+  s_8981aa11835f59::t_faf4a058f608f1 176
+src/renderer/src/components/dots/computers/DotsComputerFilesPanel.tsx
+  s_8981aa11835f59::t_2a2bc26f632a15 197,263
+src/renderer/src/components/dots/container/DotsContainerStatus.tsx
+  s_8981aa11835f59::t_09d79ed702e64c 34,37,65
+src/renderer/src/components/dots/container/DotsHomeConvergenceDialog.tsx
+  s_8981aa11835f59::t_9669aa5e453723 124
+src/renderer/src/components/dots/settings/DotsComputerRenameDialog.tsx
+  s_8981aa11835f59::t_908edc273e1aca 76,80
+src/renderer/src/components/dots/settings/DotsSettingsComputersPane.tsx
+  s_8981aa11835f59::t_498c85babfda2c 160,391
+src/renderer/src/components/dots/settings/DotsSettingsDialog.tsx
+  s_8981aa11835f59::t_46324a8f403f1f 35
+src/renderer/src/components/dots/settings/DotsSettingsGeneralPane.tsx
+  s_8981aa11835f59::t_58d6f3ca858f4a 46,114,127
+src/renderer/src/components/group-chat/GroupConversationDissolveControls.tsx
+  s_8981aa11835f59::t_27edd97c0d0c7c 286
+src/renderer/src/components/group-chat/group-conversation-list-status-label.ts
+  s_8981aa11835f59::t_c2c71877e45d98 9
+src/renderer/src/components/home/HomePaControlCard.tsx
+  s_8981aa11835f59::t_e83dede4a3880a 324
+src/renderer/src/components/multica/copy-parent-fields.tsx
+  s_8981aa11835f59::t_d9e38152c14dcd 131
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_8981aa11835f59::t_d17dcbfe73c9c0 275
+src/renderer/src/components/multica/create-issue-multica-shell.tsx
+  s_8981aa11835f59::t_7a8643d345c8fc 154
+src/renderer/src/components/multica/create-issue-parent-picker.tsx
+  s_8981aa11835f59::t_7a201ee36c8373 40
+src/renderer/src/components/multica/issue-activity-block.tsx
+  s_8981aa11835f59::t_771168c0ec3fb0 128
+src/renderer/src/components/native-chat/bot-items/BotItemChip.tsx
+  s_8981aa11835f59::t_6c114830b951ab 95
+src/renderer/src/components/settings/bots/BotToolCenterSkills.tsx
+  s_8981aa11835f59::t_13d5cfcc247fd4 192
+src/renderer/src/components/skills/freshness/O2SkillUpdateRows.tsx
+  s_8981aa11835f59::t_d1a54302290e71 113
+src/renderer/src/components/skills/freshness/OrcaShareUpdateRows.tsx
+  s_8981aa11835f59::t_d29941a64b4fb5 170-173
+src/renderer/src/components/skills/freshness/SkillsShUpdateRows.tsx
+  s_8981aa11835f59::t_97b51b3e1d8c26 130-133
+src/renderer/src/components/team/TeamBotDirectory.tsx
+  s_8981aa11835f59::t_7329a03cd02a24 1
+src/renderer/src/components/team/TeamOxygenSeDirectory.tsx
+  s_8981aa11835f59::t_0dd97c3a121760 1
+src/renderer/src/components/xteam/XTeamChoice.tsx
+  s_8981aa11835f59::t_e510787242a3f0 1
+src/renderer/src/i18n/en-runtime-required.json
+  s_8981aa11835f59::t_83848b4df9ac18 59-61,124,169-184,196-199,208-212,231-235,285-292,324-328,361-363,523-525,784-799,822-832,835,855,1103-1111,1147,1178-1185,1231,1237-1277,1290,1357-1360,1453-1461,1464-1478,1504-1508,1579,1583-1584,1597-1598,1601-1604,1653-1655,1706-1708,1749-1753,1755-1767,1819-1822,1859,1994-2005,2117-2123,2129-2149,2188-2192,2263-2271,2342,2475-2477,2501-2728,2830-2844,3030-3032,3156-3158,3518-3519,3649,3652,3714-3717,3729-3730,3733,3737,3739,3741,3743,3758,3761-3762,3765-3788,3794-3795,3798-3802,3808-3818,4049-4059,4088-4098,4101-4122,4397-4404,4786-4790,4912,4983-4985,5023-5028,5034,5053-5054,5207-5210,5285,5317-5318,5324,5326-5327,5359,5365-5369,5464,5468-5469,5633-5851,5920-5929,5942-6090,6093-6113,6116-6129,6148-6178,6189-6247,6306-6311,6335-6381,6459,6583-6585,6668-6691,7056-7060,7193-7199,7210-7333,7335,7343-7407,7412-7444
+src/renderer/src/i18n/locales/en.json
+  s_8981aa11835f59::t_8d424d4ab90043 766-768,774-782,789-849,1520-1521,2012-2013,2209-2210,2227-2231,2571-2576,2784-2974,3085-3087,3396-3397,3482-3484,4879-4894,6285-6286,6328-6329,6600-6601,6940-6971,8340-8341,8357-8362,8556-8574,8725-8726,8905-8911,9066-9068,9143-9146,9662-9666,9710-9711,9727-9730,10300-10301,11206-11210,11314-11316,11978-11979,12827-12830,14049-14050,14614-14616,15585-15593,16151-16168,16172-16173,16420-16425,16515-16518,16544-16582,18564-18565,18776-18778,19657-19658,21403-21404,22208-22210,22609-22612,22645-22647,24061-24062,26634-26639,26940-26941,27029-27030,27123-27126,27299-27301,27341-27344,27420-27429,27976-27977,28278-28283,28518-28520,28703-28704,28757-28762,28894-28901,29039-29061,29069-29071,29096-29099,29306-29308,30187-30188,30201-30206,30458-30459,30975-30977,31204-31244,31445-31447,31463-31468,31602-31607,31623-31624,31630-31655,31692-31693,31877-31879,31966-31967,32075-32080,32089-32096,32557-32558,32580-32583,33404-33406,33846-33852,34374-34384,34477-34479,34581-34582,35449-35453,35554-35556,37046-37062,37408-37413,37463,37516-37517,37707-37708,38103-38105,38596-38599,38637-38640,38701-38717,40733-40735,41321-41339,41344-41437,41480-41489,41753-41757,41825-41847,41877-41932,42432-42438,42478-42505,42592-42703,42841-42843,42853-42856,42977,42997-43018
+src/renderer/src/i18n/locales/es.json
+  s_8981aa11835f59::t_a4c3882f20ef65 21751
+src/renderer/src/i18n/locales/ja.json
+  s_8981aa11835f59::t_2ece65eb0cf4c5 22741
+src/renderer/src/i18n/locales/tr.json
+  s_8981aa11835f59::t_dae6aaba996b5e 21854
+src/renderer/src/i18n/locales/zh.json
+  s_8981aa11835f59::t_7733f68ea49b94 29136,29174-29175,34971,35371
+src/shared/plugins/languages/protected-copy-keys.json
+  s_8981aa11835f59::t_860a5cc8c5d78e 201-204,1214-1220,1269,1507-1509,1620,1914-1941,1949-1958,1960-1961,2099-2125,2151-2152,2626-2632,2634-2639,2641,2675-2683,2707
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a80d5199d6ecb8163021f50e2d49c088db1d4a75",
+  "prompts": {},
+  "sessions": {
+    "s_8981aa11835f59": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25188-890c-7b43-89e0-0ea65b659389",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

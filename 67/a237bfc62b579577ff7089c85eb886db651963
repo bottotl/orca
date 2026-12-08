@@ -1,0 +1,19 @@
+config/scripts/build/mobile-web-app/verify-mobile-web-app-bundle.mjs
+  s_d189604012d5ea::t_2d56e9008664ff 185-186
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "67a237bfc62b579577ff7089c85eb886db651963",
+  "prompts": {},
+  "sessions": {
+    "s_d189604012d5ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a251e2-4dc6-7572-999d-e5063842a119",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

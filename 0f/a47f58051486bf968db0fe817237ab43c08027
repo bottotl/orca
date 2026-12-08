@@ -1,0 +1,47 @@
+src/shared/skills/skill-file-references.ts
+  s_4abfcf2fd2de7e::t_2bb240b8fc6b51 26
+  s_4abfcf2fd2de7e::t_ae08492bd2eb26 18-22,50-63
+  s_4abfcf2fd2de7e::t_ce7c46ef48f100 1-17,23-25,27-49,64-97
+src/shared/skills/skill-structure-lint.test.ts
+  s_4abfcf2fd2de7e::t_2bb240b8fc6b51 279-310,312-357
+  s_4abfcf2fd2de7e::t_ae08492bd2eb26 311
+src/shared/skills/skill-lint-check.ts
+  s_4abfcf2fd2de7e::t_748cbc16dcbf40 70
+  s_4abfcf2fd2de7e::t_a3bff0760d4d5b 12-16
+src/cli/skills/skill-lint-directory.ts
+  s_4abfcf2fd2de7e::t_748cbc16dcbf40 1,9
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_4abfcf2fd2de7e::t_2bb240b8fc6b51 494-504
+src/shared/skills/skill-frontmatter-lint.ts
+  s_4abfcf2fd2de7e::t_748cbc16dcbf40 218
+  s_4abfcf2fd2de7e::t_ae08492bd2eb26 205-208
+  s_4abfcf2fd2de7e::t_70839b5b40f477 1-9,65,67-73,85-91,150-204,209-217,219-228
+src/shared/skills/skill-structure-lint.ts
+  s_d6377d1595eadf::t_449444bb31646e 2,64-65,105
+src/shared/skills/skill-content-lint.ts
+  s_4abfcf2fd2de7e::t_551ae2b3b66ea3 1-6,9,44-48,97-109,117-119,127,140,155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0fa47f58051486bf968db0fe817237ab43c08027",
+  "prompts": {},
+  "sessions": {
+    "s_4abfcf2fd2de7e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f3a-5917-7750-b9bb-4507ae47b378",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_d6377d1595eadf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f16-263b-77c1-a428-4d21d7df3541",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

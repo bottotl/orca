@@ -1,0 +1,21 @@
+src/main/runtime/agent-session/installation/native-chat-default-skills.test.ts
+  s_1e9821114790d4::t_dceaadfaae8643 1,27-28,31,66-69
+src/main/runtime/agent-session/installation/native-chat-default-skills.ts
+  s_1e9821114790d4::t_2a7aa49f0ccd76 2,86-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5426e24e5fd6549d639c9c444acc36bb3c1598d6",
+  "prompts": {},
+  "sessions": {
+    "s_1e9821114790d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2441b-bf90-7d20-b405-d1ec99bc7178",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

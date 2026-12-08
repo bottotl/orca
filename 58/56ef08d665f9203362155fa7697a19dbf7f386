@@ -1,0 +1,43 @@
+src/renderer/src/i18n/en-runtime-required.json
+  s_82f87b39276fc3::t_8550e360a9dc04 5951
+src/main/updater/lifecycle/updater-install-support.ts
+  s_82f87b39276fc3::t_ddcce105e2a9ba 34,235-241
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_82f87b39276fc3::t_f493a720f1806a 24263-24264
+src/shared/updater/updater-failure-copy.ts
+  s_82f87b39276fc3::t_bb741208269568 7-8
+src/renderer/src/i18n/locales/en.json
+  s_82f87b39276fc3::t_cce85c8186e33f 31828
+src/renderer/src/components/maintenance/update-card/update-card-error-model.ts
+  s_82f87b39276fc3::t_e0a031e99ee6cb 89-95
+src/main/updater/mac-install/updater-mac-install.test.ts
+  s_82f87b39276fc3::t_feb62c3c90d46b 6,45-80
+src/main/updater/updater-events.ts
+  s_82f87b39276fc3::t_d3e6e8c9559df4 2,323
+src/renderer/src/app-shell/updates/updater-message-copy.ts
+  s_82f87b39276fc3::t_6be6116ecfe3e2 36-37
+src/renderer/src/i18n/locales/zh.json
+  s_82f87b39276fc3::t_08dd824e01b30e 26517-26518
+src/main/updater/lifecycle/updater-install-execution.ts
+  s_82f87b39276fc3::t_c5e91e019ef1dc 248,333
+src/main/updater/lifecycle/updater-coded-error.ts
+  s_82f87b39276fc3::t_6203eab53885c7 23-37
+src/renderer/src/components/settings/updates/UpdateStatusRow.tsx
+  s_82f87b39276fc3::t_0c9b2c44d66bc8 21-24,140-142,283-287,295
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5856ef08d665f9203362155fa7697a19dbf7f386",
+  "prompts": {},
+  "sessions": {
+    "s_82f87b39276fc3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253a5-37ee-7602-8ae1-0bb428b129d7",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

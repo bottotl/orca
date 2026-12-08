@@ -1,0 +1,29 @@
+src/main/runtime/agent-session/installation/native-chat-default-skills.test.ts
+  s_1e9821114790d4::t_0aeab99e024493 8-11,14-16,41,51-70
+src/main/runtime/agent-session/installation/native-chat-default-skills.ts
+  s_1e9821114790d4::t_006f49cebf336b 6-10,15-19,43,54-85,98-111,114-119
+src/main/runtime/rpc/methods/skills/skill-discovery-rpc.ts
+  s_1e9821114790d4::t_a1a3a39fe52cbe 1-3,92-100
+src/main/usage/session-context-cost.ts
+  s_1e9821114790d4::t_d6a3d4eb5e7801 16-17,124-127,137
+src/main/usage/session-context-journal-cost.ts
+  s_1e9821114790d4::t_02d644cf71b387 74-78
+src/main/usage/skill-usage-event.ts
+  s_1e9821114790d4::t_2f8d8388df1423 3-6,9-17,30-33,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c75514da3b8de89681c665f4f6eb11c9d02822dd",
+  "prompts": {},
+  "sessions": {
+    "s_1e9821114790d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2441b-bf90-7d20-b405-d1ec99bc7178",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

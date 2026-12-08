@@ -1,0 +1,29 @@
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_5d52afed2d36c7::t_35ed34c0a249b0 53,90-93,96,104-121,126,141,173,185,214,265-268
+src/renderer/src/components/skills/catalog/ToolCenterCatalogAdvanced.tsx
+  s_5d52afed2d36c7::t_8417c27866517a 7,21-23,37-38,45-46,61-80
+src/renderer/src/i18n/locales/en.json
+  s_5d52afed2d36c7::t_80373e444e9f50 41137,41150
+src/renderer/src/i18n/locales/zh.json
+  s_5d52afed2d36c7::t_4286a2174b14b2 34542,34677
+src/main/runtime/rpc/methods/skills/tool-center-official-git-cli.integration.test.ts
+  s_5d52afed2d36c7::t_7b7fe1d4016f9a 207
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  s_5d52afed2d36c7::t_564a73bcd82138 2,6-11,228,255-311
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "137ed53aa66fab08281a779f36ff7f1246dcc73f",
+  "prompts": {},
+  "sessions": {
+    "s_5d52afed2d36c7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25030-f45b-7742-87fc-05f77df3e6cc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+docs/skill-workshop-evals.md
+  s_e4c28482b15b4a::t_1ec0876bc357fd 11-16
+src/renderer/src/web/workshop-mined-prompts.test.ts
+  s_e4c28482b15b4a::t_f6508ca210463d 39,50-51
+src/renderer/src/web/workshop-mined-prompts.ts
+  s_e4c28482b15b4a::t_a66863a9d4b74a 22
+src/renderer/src/web/workshop-owner-feedback.ts
+  s_e4c28482b15b4a::t_3a648273563f8e 75-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d1047a6ce8247857a416237f6f1910f8b8557ce9",
+  "prompts": {},
+  "sessions": {
+    "s_e4c28482b15b4a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f3b-7650-7a12-ba96-8ddf505167dd",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

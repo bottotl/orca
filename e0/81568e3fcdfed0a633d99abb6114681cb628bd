@@ -1,0 +1,25 @@
+src/main/codex/structured/journal/codex-structured-journal-contracts.ts
+  s_1b7a6bfabe132f::t_055cab61c6ad57 34
+src/main/codex/structured/journal/codex-structured-journal-generic-frames.ts
+  s_1b7a6bfabe132f::t_6c30609b781a98 61-68,76
+src/main/codex/structured/journal/codex-turn-failures.ts
+  s_1b7a6bfabe132f::t_454cc1c5bdd313 2-6,73,110,218-228
+src/main/codex/structured/session-lifecycle/codex-structured-session-journal.ts
+  s_1b7a6bfabe132f::t_9cca75d546c2b5 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e081568e3fcdfed0a633d99abb6114681cb628bd",
+  "prompts": {},
+  "sessions": {
+    "s_1b7a6bfabe132f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2469a-0b48-7710-9fc8-dcb66fe276b5",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

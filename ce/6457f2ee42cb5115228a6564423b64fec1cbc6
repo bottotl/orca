@@ -1,0 +1,23 @@
+src/main/runtime/group-chat/group-bot-lifecycle.test-fixture.ts
+  s_e9ba58edb4892b::t_ed63ab3d36c4fd 1-223
+src/main/runtime/group-chat/group-bot-lifecycle.test.ts
+  s_e9ba58edb4892b::t_10a3696af8390c 1-50
+src/main/workspaces/cleanup/workspace-cleanup-group-bot.test.ts
+  s_e9ba58edb4892b::t_ac569fd9ff3da5 1-186
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ce6457f2ee42cb5115228a6564423b64fec1cbc6",
+  "prompts": {},
+  "sessions": {
+    "s_e9ba58edb4892b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250f2-1477-7480-97b3-d513acb36800",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

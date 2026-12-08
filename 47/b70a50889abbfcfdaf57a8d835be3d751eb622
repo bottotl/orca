@@ -1,0 +1,33 @@
+docs/readme/team-knowledge.md
+  s_35b2f0e9f6f481::t_4c84adcc2aa01f 95
+src/main/runtime/multica/team-doc-agent-mention-wake.ts
+  s_35b2f0e9f6f481::t_6f60a7a9a1f3f6 12-17,48-49,51
+src/main/runtime/rpc/methods/team-knowledge.test.ts
+  s_35b2f0e9f6f481::t_d037bc1293ea2b 3-6,8-15,55-110
+src/main/runtime/rpc/methods/team-knowledge.ts
+  s_35b2f0e9f6f481::t_c549c654bb2efd 35-38,210-224
+src/renderer/src/components/team-knowledge/multica-adapter/agents-directory.test.ts
+  s_35b2f0e9f6f481::t_5fc1dc3b94b0b0 5-7,10-11,15,37-39,43-44,56,62-75,79-82
+src/renderer/src/components/team-knowledge/multica-adapter/agents-directory.ts
+  s_35b2f0e9f6f481::t_173691883f0807 5-7,39-41,46
+src/renderer/src/components/team-knowledge/multica-adapter/api-transport-routes.ts
+  s_35b2f0e9f6f481::t_06a4c94e498984 77
+src/renderer/src/components/team-knowledge/multica-adapter/api-transport.test.ts
+  s_35b2f0e9f6f481::t_40416e234f5160 48-53,82-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "47b70a50889abbfcfdaf57a8d835be3d751eb622",
+  "prompts": {},
+  "sessions": {
+    "s_35b2f0e9f6f481": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25078-7efd-7f10-87b6-02a3652b4999",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

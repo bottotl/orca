@@ -1,0 +1,31 @@
+src/renderer/src/components/missions/IssueBoardHostNotices.test.tsx
+  s_19b561502397be::t_4fe77f382848d2 1-141
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_19b561502397be::t_9e6ec10b8e12f7 361
+src/renderer/src/components/missions/oxygense-board-notice.tsx
+  s_19b561502397be::t_625508bf1f45c2 13,22,28-31,56,102-106,108-126
+src/renderer/src/components/missions/use-oxygense-board.ts
+  s_19b561502397be::t_8273e8bf51e149 10-11,31-49,65,74-75,146,162,249,267
+src/renderer/src/i18n/en-runtime-required.json
+  s_19b561502397be::t_ee4d2b9b2a7791 6334-6337
+src/renderer/src/i18n/locales/en.json
+  s_19b561502397be::t_ae18b7aa4cfe98 39149-39150
+src/renderer/src/i18n/locales/zh.json
+  s_19b561502397be::t_1e7b09ad66a01b 32843
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5503db91785494a700e6b93aa619c66bdc830364",
+  "prompts": {},
+  "sessions": {
+    "s_19b561502397be": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250bf-f3b2-7703-b9da-ca4705b622a0",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

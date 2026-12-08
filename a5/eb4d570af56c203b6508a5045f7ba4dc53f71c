@@ -1,0 +1,21 @@
+mobile/src/mobile-web-shell/generations/generation-store-file-system.test.ts
+  s_8981aa11835f59::t_603952f2e2532d 1-56
+mobile/src/mobile-web-shell/generations/generation-store-file-system.ts
+  s_8981aa11835f59::t_f802147db461f6 73,78,117,136,147,150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a5eb4d570af56c203b6508a5045f7ba4dc53f71c",
+  "prompts": {},
+  "sessions": {
+    "s_8981aa11835f59": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25188-890c-7b43-89e0-0ea65b659389",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

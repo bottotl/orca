@@ -1,0 +1,35 @@
+src/main/magpie/inference-gateway.test.ts
+  s_1b7a6bfabe132f::t_e062886e8a37a4 17-18,138-174
+src/main/magpie/inference-launch.ts
+  s_1e9821114790d4::t_d6340b1d82b724 235-236,247-251
+src/main/runtime/agent-session/protection/joycode-runtime-protection.ts
+  s_1b7a6bfabe132f::t_61880e9b7e6485 135-138,143-149,224-226
+src/shared/joycode-runtime-client.test.ts
+  s_1b7a6bfabe132f::t_fc9fa10246c561 16-17,25,36,39-40
+src/shared/joycode-runtime-gateway.ts
+  s_1b7a6bfabe132f::t_2aef3341d0e445 39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "60a6f242d398b3b33e873e00f17dc885f72d402c",
+  "prompts": {},
+  "sessions": {
+    "s_1b7a6bfabe132f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2469a-0b48-7710-9fc8-dcb66fe276b5",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1e9821114790d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2441b-bf90-7d20-b405-d1ec99bc7178",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

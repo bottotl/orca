@@ -1,0 +1,53 @@
+src/main/codex/app-server/codex-relay-reattach-rows.test.ts
+  s_5cb82965d3267a::t_13fe310a9d1acc 26
+src/main/codex/structured/background-work/codex-background-command-tracker.ts
+  s_1e9821114790d4::t_ad5d58b943160b 241-243
+src/main/codex/structured/background-work/codex-background-task-frames.ts
+  s_1e9821114790d4::t_9d0c55ead6f03a 38-39
+src/main/codex/structured/background-work/codex-background-task-tracker.ts
+  s_bf790a6011d43e::t_9de0a8563c7178 53-54
+src/main/codex/structured/background-work/codex-background-terminals.ts
+  s_1e9821114790d4::t_0932533da97e7f 17,59,63-64,74-75,77,80,86-127
+src/main/codex/structured/session-lifecycle/codex-structured-session-start.ts
+  s_bf790a6011d43e::t_39be7798636b7e 4,7,246-247,262,264-265,267
+src/main/codex/structured/threads/codex-kept-background-commands.test.ts
+  s_5cb82965d3267a::t_a725447732434c 1-73
+src/main/codex/structured/threads/codex-kept-background-commands.ts
+  s_5cb82965d3267a::t_0a4a8a167f584a 1-169
+src/main/codex/structured/threads/codex-kept-reopen.ts
+  s_bf790a6011d43e::t_0785bdb4d3a44c 8,37,54-71
+src/main/codex/structured/threads/codex-kept-snapshot.ts
+  s_bf790a6011d43e::t_8cfe651528a776 38,52,54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d99921378f268514fe1184f99f441e5990814a24",
+  "prompts": {},
+  "sessions": {
+    "s_1e9821114790d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2441b-bf90-7d20-b405-d1ec99bc7178",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_5cb82965d3267a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253d5-bfe2-77f1-94c5-4d13396ad828",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bf790a6011d43e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253d8-60ff-7401-94b5-6f01ac29547f",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

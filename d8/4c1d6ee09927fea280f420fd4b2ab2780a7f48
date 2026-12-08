@@ -1,0 +1,25 @@
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_e9ba58edb4892b::t_e1dba4e904bf6c 134
+src/main/runtime/group-chat/group-delivery-bot.ts
+  s_e9ba58edb4892b::t_f695fde2b41ac4 107
+src/main/runtime/group-chat/group-session-context.test.ts
+  s_e9ba58edb4892b::t_02b85749f7637d 1-40
+src/main/runtime/group-chat/group-session-context.ts
+  s_e9ba58edb4892b::t_d8eebedd098987 5,12,128,142-144,160,164-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d84c1d6ee09927fea280f420fd4b2ab2780a7f48",
+  "prompts": {},
+  "sessions": {
+    "s_e9ba58edb4892b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250f2-1477-7480-97b3-d513acb36800",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

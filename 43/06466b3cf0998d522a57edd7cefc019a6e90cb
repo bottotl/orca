@@ -1,0 +1,21 @@
+baymax-release/README.md
+  s_d189604012d5ea::t_3e6fc3d0be8e75 72,74-79
+config/scripts/ci/unit-selection/check-test-file-runners.mjs
+  s_d189604012d5ea::t_184d39b0c7669d 27,29-32,34-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4306466b3cf0998d522a57edd7cefc019a6e90cb",
+  "prompts": {},
+  "sessions": {
+    "s_d189604012d5ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a251e2-4dc6-7572-999d-e5063842a119",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

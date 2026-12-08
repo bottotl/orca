@@ -1,0 +1,1042 @@
+config/build-plugins/multica-aliases.mjs
+  h_851b282587dcc2 152,197,249-257
+config/electron-builder.config.cjs
+  h_851b282587dcc2 373
+config/main-blocking-helper-baseline.txt
+  h_851b282587dcc2 911
+config/scripts/native-build/macos/build-menu-bar-macos.mjs
+  h_851b282587dcc2 63-64
+docs/oxygense-runtime-lifecycle.md
+  h_851b282587dcc2 1-83
+docs/readme/team-knowledge.md
+  h_851b282587dcc2 21,23,34,42,95
+mobile/plugins/android-retired-app-name.js
+  h_851b282587dcc2 6
+mobile/src/automations/automation-error.ts
+  h_851b282587dcc2 64
+mobile/src/bots/bot-link-copy.ts
+  h_851b282587dcc2 40,72
+mobile/src/bots/bot-link-notice.ts
+  h_851b282587dcc2 66
+mobile/src/bots/connectors/MobileSlackPostAsPage.tsx
+  h_851b282587dcc2 34,153,161
+mobile/src/bots/connectors/mobile-connector-account-copy.ts
+  h_851b282587dcc2 44
+mobile/src/bots/host-bots-operations.ts
+  h_851b282587dcc2 48
+mobile/src/bots/host-bots-read.ts
+  h_851b282587dcc2 29
+mobile/src/bots/use-open-bot-home.ts
+  h_851b282587dcc2 3,54-63
+mobile/src/components/host-connection/desktop-link-pairing-copy.ts
+  h_851b282587dcc2 10
+mobile/src/components/sheets/PickerModal.tsx
+  h_851b282587dcc2 126
+mobile/src/diagnostics/troubleshoot-common-issues.tsx
+  h_851b282587dcc2 83,163
+mobile/src/files/attachments/mobile-chat-attachment-read.ts
+  h_851b282587dcc2 31
+mobile/src/files/media/MobileDocumentPreview.tsx
+  h_851b282587dcc2 36,44
+mobile/src/home/MobileHomeScreen.tsx
+  h_851b282587dcc2 340
+mobile/src/home/tabs/MobileHomeUsageTab.tsx
+  h_851b282587dcc2 225
+mobile/src/host-credentials/mobile-device-label.ts
+  h_851b282587dcc2 3,24
+mobile/src/host-screen/identity/updates/HostOrcaUpdateSheet.tsx
+  h_851b282587dcc2 89,96,111,148,234
+mobile/src/host-screen/identity/updates/HostServerUpdateRows.tsx
+  h_851b282587dcc2 279,283
+mobile/src/host-screen/identity/updates/HostUpdatesSection.tsx
+  h_851b282587dcc2 241,252,302
+mobile/src/host-screen/tool-center/HostToolCenterSheet.tsx
+  h_851b282587dcc2 244
+mobile/src/host-screen/workspace-actions/server-own-pairing.ts
+  h_851b282587dcc2 47
+mobile/src/i18n/en-runtime-required.json
+  h_851b282587dcc2 79,839-840,898,1504-1523,1750-1753,2006-2010,2022,2059-2166,2221,2309-2314,2322-2341,2515,2518-2519,2531,2941-2950,2962
+mobile/src/i18n/locales/de.json
+  h_851b282587dcc2 39,144,165,191,273,980,1004,1013,1063,1082,1090,1098,1110,1138-1139,1149,1152,1179,1258,1795,1878,1931,2083,2211,2308-2309,2311,2341,2382,2403,2407-2408,2413,2423,2437,2486,2614-2615,2694,3675,3779,3782-3783,4036,4041,4338,4972,5237,5320,5329-5331,5385,5651,5656,5905,5933,5938-5941,5947,6054-6057,6092,6155,6571-6572,7151-7152,7316,7318,7373-7374,7377,7462,7470,7493-7495,7506,7509,7526,7558-7559,7561,7574,7588,7706,7718-7719,7725,7734,7745,7769-7770,7779,7790,7805-7807,7819,7825,7853,7898,7914,7920,8073-8074,8106-8107,8112-8113
+mobile/src/i18n/locales/en.json
+  h_851b282587dcc2 2834,2840,4522,6255,7092
+mobile/src/i18n/locales/es.json
+  h_851b282587dcc2 46,216,1025,1049,1058,1108,1127,1135,1143,1155,1183-1184,1194,1197,1224,1306,1342-1345,1428,2115,2198,2251,2406,2539,2623-2624,2626,2660,2687-2688,2705,2726,2730-2731,2736,2746,2909,2944,2997,4020,4203,4205,4268,4272,4338,4376,4379-4380,4610,4615,5405,5672,5749,5755,5764-5766,5772-5774,5825,6086,6091,6096,6307,6384,6389-6392,6398,6507-6510,6547,6615,7039-7040,7625-7626,7790,7792,7847-7848,7851,7936,7944,7967-7969,7980,7983,8000,8032-8033,8035,8048,8062,8182,8194-8195,8201,8210,8221,8245-8246,8255,8266,8281-8283,8295,8301,8329,8374,8390,8396,8491
+mobile/src/i18n/locales/fr.json
+  h_851b282587dcc2 39,209,525-528,1044,1068,1077,1127,1146,1154,1162,1174,1202-1203,1213,1216,1243,1365,1938,2021,2074,2227,2358,2442-2443,2445,2479,2520,2541,2545-2546,2551,2561,2570,2725,2806,3666,3827,3852,3912,3916,3944,4023,4026-4027,4257,4262,5052,5319,5402,5411-5413,5470,5728,5733,5935,5940-5943,5949,6058-6061,6098,6166,6590-6591,7176-7177,7341,7343,7398-7399,7402,7487,7495,7518-7520,7531,7534,7551,7583-7584,7586,7599,7613,7733,7745-7746,7752,7761,7772,7796-7797,7806,7817,7832-7834,7846,7852,7880,7925,7941,7947
+mobile/src/i18n/locales/ja.json
+  h_851b282587dcc2 39,80,144,165,191,273,967,991,1000,1050,1069,1077,1085,1097,1125-1126,1136,1139,1166,1243,1497,1780,1863,1916,2067,2195,2292-2293,2295,2321,2362,2383,2387-2388,2393,2403,2465,2593,2673,3004,3653,3755,3758-3759,4010,4015,4784,5049,5132,5141-5143,5197,5451,5456,5461,5746,5751-5754,5865-5868,5903,5961,6369-6370,6946-6947,7111,7113,7168-7169,7172,7257,7265,7288-7290,7301,7304,7321,7353-7354,7356,7369,7383,7499,7511-7512,7518,7527,7538,7562-7563,7572,7583,7598-7600,7612,7618,7646,7691,7707,7713,7864-7865,7897-7898,7903-7904
+mobile/src/i18n/locales/ko.json
+  h_851b282587dcc2 39,165,167,278,461,485,494,544,563,571,579,591,619-620,630,633,660,1269,1603,1806,1889,1942,2094,2222,2234-2235,2237,2352,2396,2417,2421-2422,2427,2437,2445,2449-2450,2501,2629,2709,3686,3799,3802-3803,3819,4044,4049,4346,5001,5275,5358,5375-5377,5423,5690,5695,5944,6091,6096-6099,6105,6116,6119,6136,6168-6169,6171,6184,6198,6263-6264,6270,6279,6290,6314-6315,6324,6335,6350-6352,6364,6370,6398,6443,6567-6570,7008,7836
+mobile/src/i18n/locales/pt.json
+  h_851b282587dcc2 40,173,970,994,1003,1053,1072,1080,1088,1100,1128-1129,1139,1142,1169,1250,1832,1915,1968,2125,2256,2340-2341,2343,2380,2418,2439,2443-2444,2449,2459,2634,2715,3727,3867,3870-3871,4101,4106,4405,4992,5323,5406,5415-5417,5474,5741,5746,5996,6024,6029-6032,6038,6147-6150,6187,6255,6679-6680,7265-7266,7430,7432,7487-7488,7491,7576,7584,7607-7609,7620,7623,7640,7672-7673,7675,7688,7702,7822,7834-7835,7841,7850,7861,7885-7886,7895,7906,7921-7923,7935,7941,7969,8014,8030,8036
+mobile/src/i18n/locales/ru.json
+  h_851b282587dcc2 39,168,942,1463,1546,1599,1753,1887,1980,2018,2039,2043-2044,2049,2059,2072,2221,2304,3344,3454,3457-3458,3956,4482,4751,4831,4843-4845,4905,5172,5328-5331,5337,6075,6077,6176,6211,6226,6236,6239,6246-6247,6249,6326-6327,6359-6360,6365-6366
+mobile/src/i18n/locales/tr.json
+  h_851b282587dcc2 39,150,866,1379,1452,1508,1667,1795,1811,1941,1962,1966-1967,1972,1982,2142,2218,3215,3331,3334-3335,4281,4557,4626,4638-4640,4690,4954,5110-5113,5119,5833-5834,5925,5928,5945,5977-5978,5980,5993,6007,6083-6084,6116-6117,6122-6123
+mobile/src/i18n/locales/zh-Hant.json
+  h_851b282587dcc2 46,87,151,172,198,280,935,980,1228,1596,1679,1732,1885,2015,2044,2118,2145-2146,2163,2184,2188-2189,2194,2204,2211,2265,2294,2421,2456,2508,2994,3643,3750,3753-3754,4233,4624,4745,5010,5087,5093,5102-5104,5110-5112,5160,5421,5426,5597,5674,5679-5682,5688,5790-5793,5857,6522-6524,6535,6538,6555,6587-6588,6590,6603,6617,6772,6999,7030-7031,7037,7046,7057,7081-7082,7091,7102,7117-7119,7131,7137,7165,7210,7234,7240,7329,7384-7385,7417-7418,7423-7424
+mobile/src/i18n/locales/zh.json
+  h_851b282587dcc2 46,201,1052,1807,2125,2208,2261,2418,2549,2566,2607,2647,2722,2743,2747-2748,2753,2763,2771,2776-2777,2823,2982,3064,4451,4454-4455,5668,5922,5994,6003-6005,6011-6013,6062,6330,6335,6340,6639-6642,6952,8560,9298-9299,9331-9332,9337-9338
+mobile/src/mcp-servers/MobileMcpServerList.tsx
+  h_851b282587dcc2 229,238
+mobile/src/mcp-servers/use-mcp-server-actions.ts
+  h_851b282587dcc2 154,159,276
+mobile/src/mobile-web-shell/bridge/page-lifecycle/page-ios-too-old.ts
+  h_851b282587dcc2 37,42,56
+mobile/src/mobile-web-shell/presentation/PageRouteUnavailableScreen.tsx
+  h_851b282587dcc2 68,73,78
+mobile/src/mobile-web-shell/presentation/ShellStateScreen.tsx
+  h_851b282587dcc2 62
+mobile/src/platform/document-viewing/document-opener-contract.ts
+  h_851b282587dcc2 24
+mobile/src/platform/document-viewing/document-opener.web.ts
+  h_851b282587dcc2 79
+mobile/src/platform/file-sharing/file-sharer.web.ts
+  h_851b282587dcc2 41
+mobile/src/session/mobile-terminal-chat-continuation.ts
+  h_851b282587dcc2 273,278,298
+mobile/src/session/native-chat/agent-session/use-mobile-structured-agent-mutation.ts
+  h_851b282587dcc2 133
+mobile/src/session/native-chat/history/mobile-native-chat-rewind-copy.ts
+  h_851b282587dcc2 81
+mobile/src/session/native-chat/mcp/mobile-native-chat-mcp-server-copy.ts
+  h_851b282587dcc2 15
+mobile/src/tasks/project-board/mobile-tasks-github-project-pickers.tsx
+  h_851b282587dcc2 332
+mobile/src/tasks/providers/jira/MobileTasksJiraConnectDrawer.tsx
+  h_851b282587dcc2 120
+mobile/src/xteam/MobileIssueXTeamAction.tsx
+  h_851b282587dcc2 14,106,313,319,350
+mobile/src/xteam/mobile-xteam-space-options.ts
+  h_851b282587dcc2 1-29
+mobile/src/xteam/use-mobile-xteam-destination.ts
+  h_851b282587dcc2 2,9-14,30,79-90,92-97,143-148,170,173,185-187
+native/computer-use-macos/Sources/OrcaComputerUseMacOSCore/PermissionWindowCopy.swift
+  h_851b282587dcc2 36,39,41-42,50-52,57,60,62-63,71-73
+native/computer-use-macos/Sources/OrcaComputerUseMacOSCore/SessionLockProbe.swift
+  h_851b282587dcc2 8
+native/windows-agent-hook/build.rs
+  h_851b282587dcc2 23-24
+resources/skills/current-manifest.json
+  h_851b282587dcc2 23,27,30-32
+resources/skills/released-digests.json
+  h_851b282587dcc2 32
+skill-guides/baymax-knowledge.md
+  h_851b282587dcc2 23-27,32
+skills/baymax-knowledge/SKILL.md
+  h_851b282587dcc2 23-27,32
+src/cli/knowledge-handler-group.ts
+  h_851b282587dcc2 9
+src/cli/skills/bundled-skill-guides.ts
+  h_851b282587dcc2 3258-3262,3267
+src/cli/specs/knowledge-doc.ts
+  h_851b282587dcc2 12,181-198
+src/cli/workspaces/knowledge-doc-comment.ts
+  h_851b282587dcc2 28-29
+src/cli/workspaces/knowledge-doc-folder.ts
+  h_851b282587dcc2 23,30-31,43,56,58
+src/cli/workspaces/knowledge-doc-read.ts
+  h_851b282587dcc2 40,45-46,48,55-56,65,77,87,110,118,132,149-150,152
+src/cli/workspaces/knowledge-doc-resolve.ts
+  h_851b282587dcc2 4,10,20,22,24-27,29,56-57,64,82,108,112
+src/cli/workspaces/knowledge-doc-write.ts
+  h_851b282587dcc2 65-66,86,89,118,121,148,151,165-167
+src/cli/workspaces/knowledge-doc.test.ts
+  h_851b282587dcc2 45,59-64,73-77,82,100,109,122
+src/cli/workspaces/knowledge-doc.ts
+  h_851b282587dcc2 3-5,13-24
+src/main/acp/process/acp-kept-session.ts
+  h_851b282587dcc2 249
+src/main/acp/session/acp-tool-free-run.ts
+  h_851b282587dcc2 103
+src/main/acp/text-task/acp-text-task-launch.ts
+  h_851b282587dcc2 127
+src/main/agent-cli-update/agent-cli-update-run.test.ts
+  h_851b282587dcc2 117
+src/main/agent-cli-update/agent-cli-update-service.ts
+  h_851b282587dcc2 307,314,320
+src/main/agent-launch/agent-launch-mode-wording.ts
+  h_851b282587dcc2 59
+src/main/agent-launch/agent-launch-wsl-host-recovery.ts
+  h_851b282587dcc2 54
+src/main/antigravity/antigravity-session-tool-env.ts
+  h_851b282587dcc2 67
+src/main/antigravity/native-macos-credentials.ts
+  h_851b282587dcc2 86
+src/main/automations/bot-automation-place-refs.test.ts
+  h_851b282587dcc2 40
+src/main/automations/bot-automation-place-refs.ts
+  h_851b282587dcc2 148
+src/main/automations/bot-trigger-people.ts
+  h_851b282587dcc2 75,78,84
+src/main/automations/launch/automation-launch-gate.ts
+  h_851b282587dcc2 6
+src/main/automations/observation/automation-chat-run-observation.ts
+  h_851b282587dcc2 221
+src/main/backend-desktop/backend-document-port-broker.ts
+  h_851b282587dcc2 120,139
+src/main/bots/bot-chat-session.test.ts
+  h_851b282587dcc2 3,78,82,185-191
+src/main/bots/bot-home-lifecycle.ts
+  h_851b282587dcc2 9-15,22,46
+src/main/bots/bot-items-mail-text.ts
+  h_851b282587dcc2 74
+src/main/bots/bot-memory-ops.ts
+  h_851b282587dcc2 174,248
+src/main/bots/bot-request-pending-view.ts
+  h_851b282587dcc2 7,12,38
+src/main/bots/bot-request-sent-next.test.ts
+  h_851b282587dcc2 70,82
+src/main/bots/bot-request-settlement.test.ts
+  h_851b282587dcc2 393
+src/main/bots/bot-run-message-body.ts
+  h_851b282587dcc2 27
+src/main/bots/bot-run-turn-watch.ts
+  h_851b282587dcc2 147
+src/main/bots/tool-oauth/bot-tool-lost-login.ts
+  h_851b282587dcc2 25
+src/main/bots/tool-relay/bot-tool-relay-sign-in-answer.ts
+  h_851b282587dcc2 66
+src/main/browser/cdp/input/guest-file-chooser.ts
+  h_851b282587dcc2 90
+src/main/browser/extensions/installation/browser-extension-install-store.ts
+  h_851b282587dcc2 14
+src/main/browser/extensions/installation/browser-extension-worker-shim-injection.ts
+  h_851b282587dcc2 83
+src/main/browser/extensions/tabs-and-windows/browser-extension-tab-open.ts
+  h_851b282587dcc2 90
+src/main/browser/network/tunnels/remote-browser-socks-client-owner.ts
+  h_851b282587dcc2 170
+src/main/claude/relay/claude-kept-agent-connection.ts
+  h_851b282587dcc2 67
+src/main/cline/cline-acp-launch-spec.ts
+  h_851b282587dcc2 41
+src/main/codex/app-server/shared-servers/codex-shared-server.ts
+  h_851b282587dcc2 337
+src/main/codex/structured/threads/codex-kept-snapshot.ts
+  h_851b282587dcc2 43
+src/main/connector-cloud/connector-transport.ts
+  h_851b282587dcc2 69
+src/main/daemon/tool-relay-front/daemon-tool-relay-front.ts
+  h_851b282587dcc2 27
+src/main/devin/devin-acp-launch-spec.ts
+  h_851b282587dcc2 49
+src/main/hermes/hermes-session-tool-env.ts
+  h_851b282587dcc2 33,54,96
+src/main/hermes/hook-service.ts
+  h_851b282587dcc2 131
+src/main/ipc/runtime-environments/connectivity/remote-server-updater-policy-gate.ts
+  h_851b282587dcc2 138
+src/main/ipc/runtime-environments/connectivity/runtime-environment-remove-handler.ts
+  h_851b282587dcc2 47
+src/main/ipc/runtime-environments/relayed-wsl/relayed-wsl-host-calls.ts
+  h_851b282587dcc2 51,85
+src/main/ipc/runtime-environments/teammate-view/teammate-view-browser-host.ts
+  h_851b282587dcc2 134
+src/main/ipc/wsl/wsl-host-forget.ts
+  h_851b282587dcc2 24
+src/main/ipc/wsl/wsl-host-handlers.ts
+  h_851b282587dcc2 255
+src/main/kimi/hook-service.ts
+  h_851b282587dcc2 57,83
+src/main/managed-server/activation/orcad-stopped-incumbent-plan.ts
+  h_851b282587dcc2 24
+src/main/managed-server/activation/orcad-transaction-incumbent.ts
+  h_851b282587dcc2 44
+src/main/managed-server/activation/orcad-update-plan.ts
+  h_851b282587dcc2 46
+src/main/managed-server/install/orcad-install-artifacts.ts
+  h_851b282587dcc2 55,118
+src/main/managed-server/install/orcad-local-install.ts
+  h_851b282587dcc2 93
+src/main/managed-server/install/orcad-remote-node-runtime-commands.ts
+  h_851b282587dcc2 44
+src/main/managed-server/install/remote-install-local-gate.ts
+  h_851b282587dcc2 110,128
+src/main/managed-server/lifecycle/orcad-managed-runtime-context.ts
+  h_851b282587dcc2 58
+src/main/managed-server/lifecycle/orcad-managed-tunnel-identity.ts
+  h_851b282587dcc2 116
+src/main/managed-server/lifecycle/orcad-rollback-admission.ts
+  h_851b282587dcc2 29
+src/main/managed-server/lifecycle/orcad-runtime-decommission.ts
+  h_851b282587dcc2 58,119
+src/main/mcp-servers/agent-configs/agent-config-file-write.ts
+  h_851b282587dcc2 93,134
+src/main/mcp-servers/agent-configs/agent-mcp-import.ts
+  h_851b282587dcc2 57
+src/main/mcp-servers/agent-files/mcp-http-bridge.ts
+  h_851b282587dcc2 306
+src/main/mcp-servers/mcp-host-list-sign-in.ts
+  h_851b282587dcc2 16
+src/main/mcp-servers/mcp-host-list.ts
+  h_851b282587dcc2 334
+src/main/mcp-servers/mcp-server-connection.ts
+  h_851b282587dcc2 67
+src/main/mcp-servers/session-host-mcp-delivery.ts
+  h_851b282587dcc2 69,142
+src/main/mcp-servers/shared-process/shared-mcp-peer.ts
+  h_851b282587dcc2 49
+src/main/mcp-servers/terminal/terminal-mcp-adapters.ts
+  h_851b282587dcc2 49,91,140,164
+src/main/mcp-servers/terminal/terminal-mcp-launch.ts
+  h_851b282587dcc2 235,278
+src/main/mcp-servers/terminal/terminal-mcp-pi-adapter.ts
+  h_851b282587dcc2 78
+src/main/native-chat/agent-session-journal/item-lifecycle/journal-payload-bounds.ts
+  h_851b282587dcc2 34
+src/main/native-chat/agent-session-wire/publication/subscribers/agent-session-delta-prefix.test.ts
+  h_851b282587dcc2 9,11-12
+src/main/native-chat/agent-session-wire/publication/subscribers/agent-session-delta-prefix.ts
+  h_851b282587dcc2 3
+src/main/native-chat/agent-session-wire/structured-agent-session-replacement-catch-up.test.ts
+  h_851b282587dcc2 318
+src/main/native-chat/agent-session-wire/structured-agent-session-replacement-catch-up.ts
+  h_851b282587dcc2 68
+src/main/node-runtime/bmkb-package-install.ts
+  h_851b282587dcc2 1-33
+src/main/node-runtime/bmkb-provider-install.install.test.ts
+  h_851b282587dcc2 1-178
+src/main/node-runtime/bmkb-provider-install.test.ts
+  h_851b282587dcc2 1-3,6-20,23-25,28-43,46-70
+src/main/node-runtime/bmkb-provider-install.ts
+  h_851b282587dcc2 1-95
+src/main/node-runtime/managed-node-tool-install.ts
+  h_851b282587dcc2 1-69
+src/main/node-runtime/managed-runtime-auto-update-space.test.ts
+  h_851b282587dcc2 110
+src/main/node-runtime/managed-runtime-release-install.ts
+  h_851b282587dcc2 222,228
+src/main/node-runtime/managed-tool-install.test.ts
+  h_851b282587dcc2 17,21,46-49
+src/main/node-runtime/managed-tool-install.ts
+  h_851b282587dcc2 27-29,112-120,279-282
+src/main/orca-profiles/managed-policy/managed-policy-reader.ts
+  h_851b282587dcc2 174,201,223-225
+src/main/orcad/artifact-slots/orcad-template-sources.ts
+  h_851b282587dcc2 36,96
+src/main/orcad/browser-providers/electron/electron-sidecar-method-routing.ts
+  h_851b282587dcc2 23,33,43
+src/main/oxygense/oxygense-cli-command.ts
+  h_851b282587dcc2 9-10,37-38
+src/main/oxygense/oxygense-connection-agents.ts
+  h_851b282587dcc2 1-145
+src/main/oxygense/oxygense-connection-state.ts
+  h_851b282587dcc2 14-20
+src/main/oxygense/oxygense-connection.test.ts
+  h_851b282587dcc2 1-219
+src/main/oxygense/oxygense-connection.ts
+  h_851b282587dcc2 3-7,68,73,91-98,102,111,114-129,142-144,146-163,165,181,194-198,202-204,208-240,242-246,248-249,253-263,268-278
+src/main/oxygense/oxygense-executor-selection.ts
+  h_851b282587dcc2 39-43
+src/main/oxygense/oxygense-group-message.ts
+  h_851b282587dcc2 12
+src/main/oxygense/oxygense-issue-deliver.ts
+  h_851b282587dcc2 50,57,69-72,96-97
+src/main/oxygense/oxygense-profile-recovery.test.ts
+  h_851b282587dcc2 2-3,8-9,12-18,20-21
+src/main/oxygense/oxygense-profile-recovery.ts
+  h_851b282587dcc2 2,4,7-9,11,14-15,18-24,31-34
+src/main/oxygense/oxygense-runtime-launcher.ts
+  h_851b282587dcc2 1-31
+src/main/oxygense/oxygense-runtime-recovery.ts
+  h_851b282587dcc2 1-71
+src/main/pi/rpc/rpc-dialog-callbacks.ts
+  h_851b282587dcc2 133
+src/main/plugins/cli/plugin-cli-catalog-candidates.ts
+  h_851b282587dcc2 233
+src/main/plugins/installation/plugin-catalog-install-guard.ts
+  h_851b282587dcc2 45
+src/main/plugins/testing/plugin-editor-static-check.ts
+  h_851b282587dcc2 160
+src/main/plugins/workers/plugin-host-entry.ts
+  h_851b282587dcc2 7
+src/main/provider-relay/provider-relay-front-pins.ts
+  h_851b282587dcc2 181,183
+src/main/provider-relay/provider-relay-kept-rebind.ts
+  h_851b282587dcc2 3,5
+src/main/provider-relay/relayed-managed-process.ts
+  h_851b282587dcc2 15-18
+src/main/rate-limits/providers/antigravity/antigravity-usage-error.ts
+  h_851b282587dcc2 26
+src/main/runtime/agent-conversations/agent-conversation-send.ts
+  h_851b282587dcc2 40,131,147
+src/main/runtime/agent-session/lifecycle/structured-agent-session-close.ts
+  h_851b282587dcc2 130,133
+src/main/runtime/browser-host/commands/browser-host-page-command-admission.ts
+  h_851b282587dcc2 89,101
+src/main/runtime/browser/client-pages/browser-client-page-refusal-copy.ts
+  h_851b282587dcc2 10
+src/main/runtime/desktop-browser-bridge/desktop-browser-bridge-route.ts
+  h_851b282587dcc2 118,130,142
+src/main/runtime/group-chat/group-bot-chat-task-complete.test.ts
+  h_851b282587dcc2 1-50
+src/main/runtime/group-chat/group-bot-chat-task-complete.ts
+  h_851b282587dcc2 85-89,157-161
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  h_851b282587dcc2 134
+src/main/runtime/group-chat/group-conversation-squad-drain.ts
+  h_851b282587dcc2 26,119-120,124,132,165-184,264
+src/main/runtime/group-chat/group-conversation-squad-session.test.ts
+  h_851b282587dcc2 1-51
+src/main/runtime/group-chat/group-conversation-squad-session.ts
+  h_851b282587dcc2 1,4-7,13-38
+src/main/runtime/group-chat/group-delivery-bot.ts
+  h_851b282587dcc2 2,107,152
+src/main/runtime/group-chat/group-delivery-reply.ts
+  h_851b282587dcc2 87,102
+src/main/runtime/group-chat/group-ose-expert-delivery.test.ts
+  h_851b282587dcc2 1-139
+src/main/runtime/group-chat/group-ose-expert-delivery.ts
+  h_851b282587dcc2 17-38,45,48,64-71,82-87,92,95,111,114
+src/main/runtime/group-chat/group-session-context.test.ts
+  h_851b282587dcc2 1-40
+src/main/runtime/group-chat/group-session-context.ts
+  h_851b282587dcc2 5,12,128,142-144,160,164-166
+src/main/runtime/mobile-desktop-relay/delegated-phone-grants.ts
+  h_851b282587dcc2 103-104
+src/main/runtime/mobile-desktop-relay/delegated-runtime-grants.test.ts
+  h_851b282587dcc2 147
+src/main/runtime/mobile-desktop-relay/relay-antigravity-host-probes.test.ts
+  h_851b282587dcc2 487,540,620,676
+src/main/runtime/mobile-desktop-relay/relay-antigravity-host-probes.ts
+  h_851b282587dcc2 14,16
+src/main/runtime/mobile-desktop-relay/relayed-phone-replies.ts
+  h_851b282587dcc2 71,94,109,117
+src/main/runtime/multica/team-doc-agent-mention-wake.test.ts
+  h_851b282587dcc2 7,16
+src/main/runtime/multica/team-doc-agent-mention-wake.ts
+  h_851b282587dcc2 8,12-17,19,35-37,45,47-49,51,58,64,66-67
+src/main/runtime/multica/team-doc-session-scope.ts
+  h_851b282587dcc2 1-101
+src/main/runtime/orchestration/federation/client-asks/client-ask-listeners.ts
+  h_851b282587dcc2 294
+src/main/runtime/orchestration/federation/client-asks/client-ask-queue.ts
+  h_851b282587dcc2 131
+src/main/runtime/orchestration/federation/peer-mail/paired-server-changes.ts
+  h_851b282587dcc2 22
+src/main/runtime/orchestration/federation/peer-mail/peer-mail-delivery.ts
+  h_851b282587dcc2 119
+src/main/runtime/orchestration/legacy-remote-home/send-control-mail.ts
+  h_851b282587dcc2 63
+src/main/runtime/orchestration/mailbox/delivery-hold/mailbox-delivery-hold.ts
+  h_851b282587dcc2 123,129
+src/main/runtime/orchestration/workers/approvals/antigravity-terminal-approval-holds.ts
+  h_851b282587dcc2 196,223
+src/main/runtime/orchestration/workers/lifecycle/worker-done-resend.ts
+  h_851b282587dcc2 35-36
+src/main/runtime/orchestration/workers/turn-stops/awaiting-worker-start-report.ts
+  h_851b282587dcc2 147-148,158-159
+src/main/runtime/orchestration/workers/turn-stops/chat-worker-provider-death.ts
+  h_851b282587dcc2 74,78
+src/main/runtime/orchestration/workers/turn-stops/unconfirmed-start-evidence.ts
+  h_851b282587dcc2 45,57,71,108
+src/main/runtime/orchestration/workers/turn-stops/worker-turn-stop-wording.ts
+  h_851b282587dcc2 32,41,43
+src/main/runtime/push/mobile-push-delivery-policy.ts
+  h_851b282587dcc2 2,51,54-55
+src/main/runtime/push/push-badge-delivery.ts
+  h_851b282587dcc2 2,32
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  h_851b282587dcc2 1615-1616,1621
+src/main/runtime/rpc/dispatch/managed-auth-rpc-fence.ts
+  h_851b282587dcc2 20,22,24,29
+src/main/runtime/rpc/methods/bots-caller-gates.ts
+  h_851b282587dcc2 6
+src/main/runtime/rpc/methods/bots-connect-return-to-client.test.ts
+  h_851b282587dcc2 144,146,149
+src/main/runtime/rpc/methods/bots-connectors.test.ts
+  h_851b282587dcc2 93
+src/main/runtime/rpc/methods/bots-create-offer-destination.test.ts
+  h_851b282587dcc2 244
+src/main/runtime/rpc/methods/bots-create-offer.ts
+  h_851b282587dcc2 136,141,147,155
+src/main/runtime/rpc/methods/bots-create.ts
+  h_851b282587dcc2 4,101
+src/main/runtime/rpc/methods/bots-items-owner-person.ts
+  h_851b282587dcc2 14
+src/main/runtime/rpc/methods/bots-offer-answer.ts
+  h_851b282587dcc2 56
+src/main/runtime/rpc/methods/bots-remote-offers.test.ts
+  h_851b282587dcc2 423
+src/main/runtime/rpc/methods/bots-remote-offers.ts
+  h_851b282587dcc2 23,33
+src/main/runtime/rpc/methods/bots-request-outcome.ts
+  h_851b282587dcc2 22
+src/main/runtime/rpc/methods/bots-setup-home.ts
+  h_851b282587dcc2 22
+src/main/runtime/rpc/methods/bots-team-shares.ts
+  h_851b282587dcc2 19
+src/main/runtime/rpc/methods/bots-tools-host-mcp.test.ts
+  h_851b282587dcc2 42
+src/main/runtime/rpc/methods/bots-tools-host-mcp.ts
+  h_851b282587dcc2 22
+src/main/runtime/rpc/methods/browser/browser-profile-rpc-methods.ts
+  h_851b282587dcc2 21
+src/main/runtime/rpc/methods/client-state/artifact-sharing-settings.test.ts
+  h_851b282587dcc2 161
+src/main/runtime/rpc/methods/client-state/client-ui.ts
+  h_851b282587dcc2 136,144
+src/main/runtime/rpc/methods/connector-act-card.test.ts
+  h_851b282587dcc2 46
+src/main/runtime/rpc/methods/connector-act-error.ts
+  h_851b282587dcc2 30
+src/main/runtime/rpc/methods/connector-act.ts
+  h_851b282587dcc2 88,213
+src/main/runtime/rpc/methods/integrations/jira/jira.ts
+  h_851b282587dcc2 56
+src/main/runtime/rpc/methods/integrations/linear/linear.ts
+  h_851b282587dcc2 26
+src/main/runtime/rpc/methods/issue-xteam.ts
+  h_851b282587dcc2 126
+src/main/runtime/rpc/methods/mcp-servers-import.ts
+  h_851b282587dcc2 84,86,88
+src/main/runtime/rpc/methods/orchestration/federation/client-asks.test.ts
+  h_851b282587dcc2 260
+src/main/runtime/rpc/methods/orchestration/federation/teammate-peer-mail.test.ts
+  h_851b282587dcc2 588
+src/main/runtime/rpc/methods/orchestration/messaging/client-ask-send.ts
+  h_851b282587dcc2 84,182
+src/main/runtime/rpc/methods/orchestration/messaging/finished-worker-mail.ts
+  h_851b282587dcc2 113
+src/main/runtime/rpc/methods/orchestration/messaging/legacy-attachment-recipient-refusal.ts
+  h_851b282587dcc2 35,39
+src/main/runtime/rpc/methods/orchestration/messaging/peer-mail-local-caller.ts
+  h_851b282587dcc2 25,32
+src/main/runtime/rpc/methods/orchestration/messaging/send-params-checks.ts
+  h_851b282587dcc2 39
+src/main/runtime/rpc/methods/orchestration/messaging/send-question-link.ts
+  h_851b282587dcc2 61,67
+src/main/runtime/rpc/methods/orchestration/worker-dock-methods.ts
+  h_851b282587dcc2 39
+src/main/runtime/rpc/methods/orchestration/worker/start/placement/worker-placement-topology.ts
+  h_851b282587dcc2 62
+src/main/runtime/rpc/methods/orchestration/worker/start/readiness/awaiting-worker-start-receipt.ts
+  h_851b282587dcc2 63,65-66
+src/main/runtime/rpc/methods/orchestration/worker/start/readiness/deliver-worker-dispatch-preamble.ts
+  h_851b282587dcc2 119,121
+src/main/runtime/rpc/methods/orchestration/worker/start/readiness/placed-worker-readiness.test.ts
+  h_851b282587dcc2 186,199
+src/main/runtime/rpc/methods/orchestration/worker/start/readiness/placed-worker-readiness.ts
+  h_851b282587dcc2 195
+src/main/runtime/rpc/methods/orchestration/worker/start/readiness/worker-start-background-readiness.ts
+  h_851b282587dcc2 306
+src/main/runtime/rpc/methods/orchestration/worker/start/readiness/worker-start-readiness-settlement.ts
+  h_851b282587dcc2 162
+src/main/runtime/rpc/methods/orchestration/worker/start/readiness/worker-start-turn-observation.ts
+  h_851b282587dcc2 69-70
+src/main/runtime/rpc/methods/orchestration/worker/start/worker-question-link.ts
+  h_851b282587dcc2 101,113,125
+src/main/runtime/rpc/methods/orchestration/worker/start/worker-start-receipt.test.ts
+  h_851b282587dcc2 124,132
+src/main/runtime/rpc/methods/oxygense-expert-dispatch.ts
+  h_851b282587dcc2 2,8-9
+src/main/runtime/rpc/methods/oxygense.ts
+  h_851b282587dcc2 77-78,82,99,108,114
+src/main/runtime/rpc/methods/preflight/workspace-agent-models.ts
+  h_851b282587dcc2 24,34
+src/main/runtime/rpc/methods/skills/skills-share-method.ts
+  h_851b282587dcc2 21,28
+src/main/runtime/rpc/methods/skills/tool-center-orca-share-operations.ts
+  h_851b282587dcc2 55,77,118,200,228
+src/main/runtime/rpc/methods/structured-sessions/conversation/structured-agent-session-delete-method.ts
+  h_851b282587dcc2 15
+src/main/runtime/rpc/methods/team-knowledge-access.ts
+  h_851b282587dcc2 1-74
+src/main/runtime/rpc/methods/team-knowledge.test.ts
+  h_851b282587dcc2 3-6,8-15,49-52,55-148
+src/main/runtime/rpc/methods/team-knowledge.ts
+  h_851b282587dcc2 2,14,16-38,43,47-48,53,55,57,63-65,70,72,85,87,100,102,117,119,132,136,144,146-148,153,155,160,162-165,170,172,177,179-186,191,193-197,210-225,232,234-235,243,245-246,254,256-262,267,269,280,282,290,292,300,302
+src/main/runtime/rpc/methods/xteam.ts
+  h_851b282587dcc2 15,18,31-38,45,47,60,63-64
+src/main/runtime/rpc/orchestration/mutations/orchestration-mutation-admission.ts
+  h_851b282587dcc2 56
+src/main/runtime/rpc/server/pairing/delegated-phone-server-offers.ts
+  h_851b282587dcc2 21,24,112,114
+src/main/runtime/rpc/server/pairing/pairing-offer-requests.ts
+  h_851b282587dcc2 61,77,191,194,197,199
+src/main/runtime/rpc/server/pairing/runtime-relay-test-invite.ts
+  h_851b282587dcc2 31
+src/main/runtime/rpc/server/runtime-client-relay-admission.ts
+  h_851b282587dcc2 93
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  h_851b282587dcc2 15
+src/main/skills/session-config/baymax-workbench-skills.integration.test.ts
+  h_851b282587dcc2 8,157,167-169,241-243
+src/main/ssh/remote-exec/ssh-remote-powershell.ts
+  h_851b282587dcc2 44
+src/main/startup/deep-link-state.ts
+  h_851b282587dcc2 1-5,26,35-38,68,97-99,121-126,165,174
+src/main/startup/main-process-ipc-bootstrap.ts
+  h_851b282587dcc2 92-95
+src/main/startup/open-routing/orca-protocol-registration.ts
+  h_851b282587dcc2 15-21
+src/main/startup/profile-startup/dev-instance-identity.ts
+  h_851b282587dcc2 3,71-72,90,98
+src/main/updater/testing/updater-test-harness.ts
+  h_851b282587dcc2 80-81
+src/main/usage/skill-catalog-usage.test.ts
+  h_851b282587dcc2 324,328-334,377,409,414-450,459,463
+src/main/usage/skill-catalog-usage.ts
+  h_851b282587dcc2 25-26,106-149,171-178,202-205,212,214-227
+src/main/usage/skill-ops-replay.test.ts
+  h_851b282587dcc2 120
+src/main/usage/skill-replay.ts
+  h_851b282587dcc2 238
+src/main/webhooks/webhook-call-inspection.test.ts
+  h_851b282587dcc2 58-62
+src/main/webhooks/webhook-call-inspection.ts
+  h_851b282587dcc2 20
+src/main/window/clipboard/generated-note-image-admission.ts
+  h_851b282587dcc2 54
+src/main/wsl/host-lifecycle/wsl-host-user-connect.ts
+  h_851b282587dcc2 93-94
+src/main/wsl/orcad/wsl-orcad-account-facts.ts
+  h_851b282587dcc2 77,116,129-130
+src/main/wsl/orcad/wsl-orcad-connection-errors.ts
+  h_851b282587dcc2 73
+src/main/wsl/orcad/wsl-orcad-host-relaunch.ts
+  h_851b282587dcc2 53,121,138,143-144,156,159-160
+src/main/xteam/xteam-client.test.ts
+  h_851b282587dcc2 110-129
+src/main/xteam/xteam-client.ts
+  h_851b282587dcc2 7-8,11-29,98,118,123-141
+src/main/xteam/xteam-waker-client.ts
+  h_851b282587dcc2 88
+src/renderer/src/app-shell/appearance/document-theme.ts
+  h_851b282587dcc2 199
+src/renderer/src/components/bots/BotHomeChat.shared-agent.test.tsx
+  h_851b282587dcc2 7,15,17,249,255-261
+src/renderer/src/components/bots/BotHomeChat.tsx
+  h_851b282587dcc2 9,40-41
+src/renderer/src/components/bots/BotRow.tsx
+  h_851b282587dcc2 23-24,204-208
+src/renderer/src/components/bots/ConnectorPageBrowserPicker.tsx
+  h_851b282587dcc2 170,173,181,184
+src/renderer/src/components/bots/bot-create-default-host.ts
+  h_851b282587dcc2 102
+src/renderer/src/components/bots/bot-presentation.ts
+  h_851b282587dcc2 111
+src/renderer/src/components/bots/bot-settings-open.ts
+  h_851b282587dcc2 7-9,13-14,21
+src/renderer/src/components/bots/composio/ComposioConnectCardBody.tsx
+  h_851b282587dcc2 45,50
+src/renderer/src/components/bots/connector-trip-copy.ts
+  h_851b282587dcc2 23
+src/renderer/src/components/bots/github/bot-github-card-face.ts
+  h_851b282587dcc2 93
+src/renderer/src/components/bots/linear/bot-linear-card-face.ts
+  h_851b282587dcc2 76
+src/renderer/src/components/bots/settings-view/BotSettingsSubpage.tsx
+  h_851b282587dcc2 2,7,30-43,80-81,83
+src/renderer/src/components/bots/settings-view/bot-settings-place.ts
+  h_851b282587dcc2 4,23,32-48
+src/renderer/src/components/bots/slack/SlackSetupProblem.tsx
+  h_851b282587dcc2 118
+src/renderer/src/components/bots/team-share/BotTeamShareAddField.tsx
+  h_851b282587dcc2 108
+src/renderer/src/components/browser-pane/assemble-chrome/feedback/BrowserPasskeyRequestBanner.tsx
+  h_851b282587dcc2 40,44
+src/renderer/src/components/editor/markdown/link-routing/markdown-ssh-served-channel.ts
+  h_851b282587dcc2 62
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  h_851b282587dcc2 10,59,65-66
+src/renderer/src/components/group-chat/GroupConversationThreadContent.tsx
+  h_851b282587dcc2 119-121,236
+src/renderer/src/components/group-chat/GroupSpacePicker.tsx
+  h_851b282587dcc2 13-15,36,41,46-56,59,70,98-103,106,116,121,127-145,170-172,183
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  h_851b282587dcc2 4,248,251-256
+src/renderer/src/components/integrations/task-trackers/task-tracker-host-adapters.ts
+  h_851b282587dcc2 110,148
+src/renderer/src/components/missions/IssueBoardHostNotices.test.tsx
+  h_851b282587dcc2 1-141
+src/renderer/src/components/missions/IssueBoardHostNotices.tsx
+  h_851b282587dcc2 7-16,19,25-33,38,43-44,47-48,54-61,64-151,156-171,173-210,218,254,257-259,266,312
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  h_851b282587dcc2 361
+src/renderer/src/components/missions/oxygense-board-notice.tsx
+  h_851b282587dcc2 13,22,28-31,56,102-106,108-126
+src/renderer/src/components/missions/use-oxygense-board.ts
+  h_851b282587dcc2 10-11,31-49,65,74-75,146,162,249,267
+src/renderer/src/components/mobile/mobile-relay-mint-failure-notice.tsx
+  h_851b282587dcc2 95
+src/renderer/src/components/mobile/pairing/DesktopPairingNotificationToast.tsx
+  h_851b282587dcc2 183
+src/renderer/src/components/multica/multica-issue-ui/providers.tsx
+  h_851b282587dcc2 6,15,37,43,46-48
+src/renderer/src/components/multica/use-issue-xteam.ts
+  h_851b282587dcc2 100-105,136
+src/renderer/src/components/multica/use-xteam-destination.ts
+  h_851b282587dcc2 6-7,38-40,47-51,54-56,84
+src/renderer/src/components/multica/use-xteam-spaces.ts
+  h_851b282587dcc2 45
+src/renderer/src/components/multica/xteam-destination-picker.tsx
+  h_851b282587dcc2 2,5-7,18-19,21-24,31,36-39,76-83
+src/renderer/src/components/native-chat/links/actions/native-chat-file-link-toasts.ts
+  h_851b282587dcc2 54
+src/renderer/src/components/native-chat/mcp/native-chat-mcp-server-text.ts
+  h_851b282587dcc2 22
+src/renderer/src/components/native-chat/media/files/use-native-chat-attachment-preview-actions.ts
+  h_851b282587dcc2 77
+src/renderer/src/components/native-chat/messages/actions/native-chat-rewind-copy.ts
+  h_851b282587dcc2 93
+src/renderer/src/components/oxygense/OxygenSeBotConnection.tsx
+  h_851b282587dcc2 1-372
+src/renderer/src/components/oxygense/OxygenSeConnection.tsx
+  h_851b282587dcc2 25,32,69,77,90-91,96-98,104,197,215,217-221,248,251-259,273-278,317-318,333
+src/renderer/src/components/oxygense/OxygenSeConnectionDiagnostics.tsx
+  h_851b282587dcc2 1-33
+src/renderer/src/components/oxygense/OxygenSeConnectionStatus.tsx
+  h_851b282587dcc2 3,11,23,45,47-61,63-106
+src/renderer/src/components/oxygense/use-oxygense-connection.test.tsx
+  h_851b282587dcc2 1-110
+src/renderer/src/components/oxygense/use-oxygense-connection.ts
+  h_851b282587dcc2 11,13-19,27,77-81,95-116
+src/renderer/src/components/right-sidebar/ai-vault/session-actions/ai-vault-session-deletability.ts
+  h_851b282587dcc2 71
+src/renderer/src/components/settings/accounts/claude/accounts-pane-claude-section.tsx
+  h_851b282587dcc2 291
+src/renderer/src/components/settings/accounts/codex/accounts-pane-codex-section.tsx
+  h_851b282587dcc2 264
+src/renderer/src/components/settings/accounts/orca/LinkedAccountsSettings.tsx
+  h_851b282587dcc2 32-39,43
+src/renderer/src/components/settings/accounts/providers/CopilotAccountsSection.tsx
+  h_851b282587dcc2 144,188
+src/renderer/src/components/settings/accounts/providers/accounts-pane-gemini-section.tsx
+  h_851b282587dcc2 41,64
+src/renderer/src/components/settings/accounts/usage/DeepSeekAccountsSection.tsx
+  h_851b282587dcc2 109,142,146,200
+src/renderer/src/components/settings/accounts/usage/use-deepseek-credentials.ts
+  h_851b282587dcc2 19
+src/renderer/src/components/settings/advanced/AdvancedPane.tsx
+  h_851b282587dcc2 169
+src/renderer/src/components/settings/advanced/account-deletion/DeleteAccountDialog.tsx
+  h_851b282587dcc2 188,257,274,281
+src/renderer/src/components/settings/advanced/account-deletion/DeleteAccountSection.tsx
+  h_851b282587dcc2 15,19
+src/renderer/src/components/settings/advanced/advanced-search.ts
+  h_851b282587dcc2 82,85
+src/renderer/src/components/settings/agents/behavior/DeleteAgentHistoryWithWorkspaceSetting.tsx
+  h_851b282587dcc2 56,60,129,151,160
+src/renderer/src/components/settings/agents/behavior/delete-agent-history-search.ts
+  h_851b282587dcc2 38,42
+src/renderer/src/components/settings/bots/PairedServerAgentAccessSwitch.tsx
+  h_851b282587dcc2 44
+src/renderer/src/components/settings/mcp-servers/McpServerAgentsGroup.tsx
+  h_851b282587dcc2 111,116
+src/renderer/src/components/settings/mcp-servers/McpServerRows.tsx
+  h_851b282587dcc2 200-201,223
+src/renderer/src/components/settings/mcp-servers/McpServersPane.tsx
+  h_851b282587dcc2 190,194,197,199,231,234,236,241,246,293
+src/renderer/src/components/settings/mcp-servers/mcp-server-change-toast.ts
+  h_851b282587dcc2 128,132,164-165,171-172
+src/renderer/src/components/settings/repository/project/ProjectSecretConnectorsSection.tsx
+  h_851b282587dcc2 111
+src/renderer/src/components/settings/runtime-environments/managed-servers/managed-server-copy.ts
+  h_851b282587dcc2 192,198,204,210,216,258,264
+src/renderer/src/components/settings/runtime-environments/updates/RemoteServerUpdateDialog.tsx
+  h_851b282587dcc2 52
+src/renderer/src/components/settings/runtime-environments/updates/RemoteServerUpdateStatus.tsx
+  h_851b282587dcc2 140,146
+src/renderer/src/components/settings/ssh/server-actions/SshHostRestartServerAction.tsx
+  h_851b282587dcc2 112
+src/renderer/src/components/settings/updates/ReleaseChannelSection.tsx
+  h_851b282587dcc2 224
+src/renderer/src/components/settings/updates/UpdateStatusRow.tsx
+  h_851b282587dcc2 164
+src/renderer/src/components/settings/updates/update-status-details-text.ts
+  h_851b282587dcc2 63
+src/renderer/src/components/settings/wsl/hosts/WslHostConnectOnLaunchSwitch.tsx
+  h_851b282587dcc2 23
+src/renderer/src/components/settings/wsl/hosts/wsl-host-deferred-update-action.ts
+  h_851b282587dcc2 117,124,129,141
+src/renderer/src/components/sidebar/host-admission/wsl/wsl-host-row-status.ts
+  h_851b282587dcc2 75,86
+src/renderer/src/components/sidebar/project-admission/host-selection/AddRepoHostSelector.tsx
+  h_851b282587dcc2 139,143
+src/renderer/src/components/sidebar/workspace-creation/base-ref-update/local-base-ref-suggestion-toast.tsx
+  h_851b282587dcc2 76,180,184
+src/renderer/src/components/sidebar/worktree-list/controls/SidebarHostScopeMenuSection.tsx
+  h_851b282587dcc2 60
+src/renderer/src/components/sidebar/worktree-list/rows/RepoWslHostsTurnedOffIndicator.tsx
+  h_851b282587dcc2 52
+src/renderer/src/components/sidebar/worktree-list/rows/project-group-create-failure.ts
+  h_851b282587dcc2 12
+src/renderer/src/components/skills/catalog/SkillCatalogDetail.tsx
+  h_851b282587dcc2 42,53,185
+src/renderer/src/components/skills/catalog/SkillContrast.tsx
+  h_851b282587dcc2 25,30,40,43
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  h_851b282587dcc2 252
+src/renderer/src/components/skills/catalog/ToolCenterSkillOverview.test.tsx
+  h_851b282587dcc2 76
+src/renderer/src/components/skills/catalog/ToolCenterSkillOverview.tsx
+  h_851b282587dcc2 210
+src/renderer/src/components/skills/catalog/tool-center-sources.ts
+  h_851b282587dcc2 20
+src/renderer/src/components/skills/freshness/OrcaShareUpdateRows.test.tsx
+  h_851b282587dcc2 30-31,36-37
+src/renderer/src/components/skills/freshness/OrcaShareUpdateRows.tsx
+  h_851b282587dcc2 51,53,135,138,157,178,196,270
+src/renderer/src/components/star-nag/StarNagToast.tsx
+  h_851b282587dcc2 132
+src/renderer/src/components/status-bar/resources/pty/ResourcePtyDetails.tsx
+  h_851b282587dcc2 89
+src/renderer/src/components/task-page/linear/Filters.tsx
+  h_851b282587dcc2 177
+src/renderer/src/components/team-knowledge/TeamKnowledgePage.tsx
+  h_851b282587dcc2 3-10,13-14,19,44-90,94,98-99,103,111-134,139,141-220,222
+src/renderer/src/components/team-knowledge/multica-adapter/MulticaDocsHost.tsx
+  h_851b282587dcc2 5,9,49-52,57-70
+src/renderer/src/components/team-knowledge/multica-adapter/agents-directory.test.ts
+  h_851b282587dcc2 5-7,10-11,15,37-39,43-44,56,61-83
+src/renderer/src/components/team-knowledge/multica-adapter/agents-directory.ts
+  h_851b282587dcc2 5-7,39-41,46,49,61
+src/renderer/src/components/team-knowledge/multica-adapter/api-transport-http.ts
+  h_851b282587dcc2 71,73,98-101,103,113-116,118-119
+src/renderer/src/components/team-knowledge/multica-adapter/api-transport-routes.ts
+  h_851b282587dcc2 4-8,27-28,31,54-56,68-72,75-86,101,112,119,124,128,138,147,160,246,256,265,280,283-302,304-306,310-318,320-323
+src/renderer/src/components/team-knowledge/multica-adapter/api-transport.test.ts
+  h_851b282587dcc2 2,6,12,15,31,48-53,70,76-86,89-93,98-134,141,156,170,216,261,275-276
+src/renderer/src/components/team-knowledge/multica-adapter/api-transport.ts
+  h_851b282587dcc2 4-6,8-10,13-16,18-19,25-39
+src/renderer/src/components/team-knowledge/multica-adapter/auth-store.ts
+  h_851b282587dcc2 74-77
+src/renderer/src/components/team-knowledge/multica-adapter/bot-mention-avatar.fixture.tsx
+  h_851b282587dcc2 13,20,26,32,118
+src/renderer/src/components/team-knowledge/multica-adapter/docs-navigation.test.ts
+  h_851b282587dcc2 2-5,10-11,15,23,32,39,48-49,54-56
+src/renderer/src/components/team-knowledge/multica-adapter/docs-navigation.tsx
+  h_851b282587dcc2 2,16-17,26-27,51,53-54,67,69,110,112,133,145,149,154-161
+src/renderer/src/components/team-knowledge/multica-adapter/docs-paths.ts
+  h_851b282587dcc2 1-3
+src/renderer/src/components/team-knowledge/multica-adapter/editor-overlay-theme.test.ts
+  h_851b282587dcc2 16
+src/renderer/src/components/team-knowledge/multica-adapter/editor-overlay-theme.ts
+  h_851b282587dcc2 17-18,26,30,40
+src/renderer/src/components/team-knowledge/multica-adapter/members-directory.ts
+  h_851b282587dcc2 11-12,26,44-48,51,63
+src/renderer/src/components/team-knowledge/multica-adapter/portal-root.test.tsx
+  h_851b282587dcc2 1-38
+src/renderer/src/components/team-knowledge/multica-adapter/portal-root.ts
+  h_851b282587dcc2 1,3,5-8
+src/renderer/src/components/team-knowledge/multica-adapter/providers.tsx
+  h_851b282587dcc2 4,9,11-12,16,28,30,33-34,39-48,50-53,56,58-62,66-68,70
+src/renderer/src/components/team-knowledge/multica-adapter/query-provider.tsx
+  h_851b282587dcc2 5,7,17-25,30-33,36-43,45,49
+src/renderer/src/components/team-knowledge/multica-adapter/realtime.ts
+  h_851b282587dcc2 6,43,46-55
+src/renderer/src/components/team-knowledge/multica-adapter/ui/alert-dialog.tsx
+  h_851b282587dcc2 3,30
+src/renderer/src/components/team-knowledge/multica-adapter/ui/context-menu.tsx
+  h_851b282587dcc2 3,19,48
+src/renderer/src/components/team-knowledge/multica-adapter/ui/dialog.tsx
+  h_851b282587dcc2 3,51
+src/renderer/src/components/team-knowledge/multica-adapter/ui/dropdown-menu.tsx
+  h_851b282587dcc2 3,29,65
+src/renderer/src/components/team-knowledge/multica-adapter/ui/hover-card.tsx
+  h_851b282587dcc2 3,55-58
+src/renderer/src/components/team-knowledge/multica-adapter/ui/popover.tsx
+  h_851b282587dcc2 3,48
+src/renderer/src/components/team-knowledge/multica-adapter/ui/select.tsx
+  h_851b282587dcc2 3,88
+src/renderer/src/components/team-knowledge/multica-adapter/ui/sheet.tsx
+  h_851b282587dcc2 3,25-29
+src/renderer/src/components/team-knowledge/multica-adapter/ui/tooltip.tsx
+  h_851b282587dcc2 3,106
+src/renderer/src/components/team-knowledge/multica-adapter/workspace-id-stub.ts
+  h_851b282587dcc2 1-2,4
+src/renderer/src/components/team-knowledge/team-knowledge-store.ts
+  h_851b282587dcc2 3-4,9,11-12,20,22-23,25,27-30,37,39-45,47-59,70
+src/renderer/src/components/team-knowledge/team-knowledge.fixture.tsx
+  h_851b282587dcc2 3,15,144-149,151,160,163-178,189-193,218,224-249,255,266,277,297,316,327,332-364
+src/renderer/src/components/team/TeamPage.tsx
+  h_851b282587dcc2 1-4,13,36,62,74-78,164,166-169,179-180,188-189,231,277,366-367
+src/renderer/src/components/team/TeamSessionsColumn.tsx
+  h_851b282587dcc2 19,38,42,55,70-74,76
+src/renderer/src/components/team/team-created-conversation.test.tsx
+  h_851b282587dcc2 11,59-65,69,172-217
+src/renderer/src/components/team/team-navigation-store.ts
+  h_851b282587dcc2 7,42,56
+src/renderer/src/components/team/use-preferred-team-space.ts
+  h_851b282587dcc2 1-40
+src/renderer/src/components/team/use-select-group-conversation.ts
+  h_851b282587dcc2 3,106,108-114,134-136
+src/renderer/src/components/team/use-team-conversation-route.ts
+  h_851b282587dcc2 11,24,42-43,46-48,67,105
+src/renderer/src/components/workspace-cleanup/candidate-list/workspace-cleanup-row-notice.ts
+  h_851b282587dcc2 23,29
+src/renderer/src/components/wsl-drive-project/WslDriveProjectGitRow.tsx
+  h_851b282587dcc2 116
+src/renderer/src/components/wsl-move/WslMoveProgressBody.tsx
+  h_851b282587dcc2 96
+src/renderer/src/components/wsl-move/wsl-move-orchestrator-copy.ts
+  h_851b282587dcc2 54
+src/renderer/src/components/xteam/SpaceChoice.test.tsx
+  h_851b282587dcc2 1-181
+src/renderer/src/components/xteam/SpaceChoice.tsx
+  h_851b282587dcc2 1-52
+src/renderer/src/components/xteam/XTeamChoice.tsx
+  h_851b282587dcc2 1-3,5,7-14,16-33,35-51,55-59,63-143
+src/renderer/src/components/xteam/XTeamSpacePicker.tsx
+  h_851b282587dcc2 9-11,63-66,68,98-100,103-107,110-132,134-135,139-140,154
+src/renderer/src/components/xteam/xteam-space-history.ts
+  h_851b282587dcc2 2-7,9,11-14,16-35,41-48,50-51,53
+src/renderer/src/hooks/ipc-events/bot-deep-link-ipc-bridge.ts
+  h_851b282587dcc2 1,25-27
+src/renderer/src/i18n/en-runtime-required.json
+  h_851b282587dcc2 2-4,46-47,50-51,86,106,153-154,172-187,1122-1123,1175-1177,1179,1181,1391-1392,1643-1644,1660-1661,1667,1687,2386,2400,2415-2429,3282,3292,3983-3988,4343,4433,4468-4471,4506,4521,4838,4870,5087-5227,5263,5299-5308,5323-5326,5329-5331,5334-5337,5339-5535,5579-5581,5602-5651,5673,5730,5733,5832,5887-5888,5894-5896,5919-5920,6270,6453-6575
+src/renderer/src/i18n/locales/de.json
+  h_851b282587dcc2 164,1557,2669,7832,7838,8158,8479,15979,16193,16206,21655,22025,22027,22316,22775
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 2597,2617,2621-2622,2625,2647-2648,2663,2675-2677,15969,16060,16065-16066,16071,16093,16097,18323,21847,26991,33538,35550,37096-37099,37135,39097-39119,39127,39149-39150,39171-39174,40758-40759,40768-40770,41419-41425
+src/renderer/src/i18n/locales/es.json
+  h_851b282587dcc2 938,23994
+src/renderer/src/i18n/locales/fr.json
+  h_851b282587dcc2 1950
+src/renderer/src/i18n/locales/ja.json
+  h_851b282587dcc2 1204,23902
+src/renderer/src/i18n/locales/ko.json
+  h_851b282587dcc2 959,966,1011,1021,1023,1059,1073,1358,2050,2211-2212,2214,2479,2488,4515,7408,7410-7411,7788,12470,12486-12489,12528-12529,13318-13319,13322-13326,14187,21267,21487,21490-21491,25210,25212,25226,25331,26027,26612,26983,27036,27041,27383,27584,27669-27670,27677,27702,27712,27714,27722-27723,27741,27762,27817-27818,27882-27883,28311,28371,28395,28435,28457,28465,29166,29226,29228,29230,29249,29253,29312-29313,29338,29340,29480,29542,29598-29599,29696,29699,29702,29704,29710-29713,29715-29717,29722,29990,30025,30088,30145,30173-30176,30195,30214,30221-30222,30232,30488-30490
+src/renderer/src/i18n/locales/pt.json
+  h_851b282587dcc2 2598
+src/renderer/src/i18n/locales/ru.json
+  h_851b282587dcc2 2542
+src/renderer/src/i18n/locales/tr.json
+  h_851b282587dcc2 301,526,738,1435,2196,2333,2567,4405,7588,8266,12106,12286,12500,12632,13119-13120,14301,17251,17290,18866,18877,21501,21933-21934,23111,23140-23141,23324,23373-23375,23856,23933,24652
+src/renderer/src/i18n/locales/zh-Hant.json
+  h_851b282587dcc2 1766
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 1576,14428,14433-14434,14439,14459,14463,19975,27901,31097-31100,32791-32813,32820-32821,32829,32843,32864-32867,34057,34062,34148-34149,34158-34160,34626,34628-34630,34634,34693,34961-34967
+src/renderer/src/lib/agent-session/launch/structured-agent-session-launch-failure.ts
+  h_851b282587dcc2 70
+src/renderer/src/lib/agent-session/open/bot-home-chat-activation.ts
+  h_851b282587dcc2 1-26
+src/renderer/src/lib/agent-session/open/paired-server-open.ts
+  h_851b282587dcc2 31,40,59
+src/renderer/src/lib/bot-catalog.ts
+  h_851b282587dcc2 4-5,22,337-343,361
+src/renderer/src/lib/provider-accounts/account-switch-copy.ts
+  h_851b282587dcc2 130,150,154,196,200
+src/renderer/src/lib/provider-accounts/provider-account-action-errors.ts
+  h_851b282587dcc2 67
+src/renderer/src/lib/simulator/runtime/emulator-runtime-attach.ts
+  h_851b282587dcc2 50
+src/renderer/src/lib/stop-orchestration-worker.ts
+  h_851b282587dcc2 115
+src/renderer/src/lib/workspace/creation/surface-policy/client-creation-action-policy.ts
+  h_851b282587dcc2 35
+src/renderer/src/runtime/group-conversation-spaces.ts
+  h_851b282587dcc2 4,12-18
+src/renderer/src/runtime/multica-team-knowledge-client.ts
+  h_851b282587dcc2 28-34,49-59,61-70,72-80
+src/renderer/src/runtime/provider-accounts/sign-in/runtime-antigravity-accounts-client.ts
+  h_851b282587dcc2 114,133
+src/renderer/src/store/slices/worktrees/teardown/archive-hook-warning-toast.ts
+  h_851b282587dcc2 119,137
+src/renderer/src/store/slices/worktrees/teardown/remove-worktree-archive-warning.test.ts
+  h_851b282587dcc2 81
+src/renderer/src/web/preload-api/agents/web-agent-accounts-api.ts
+  h_851b282587dcc2 62,104
+src/renderer/src/web/preload-api/clipboard/web-clipboard-api.ts
+  h_851b282587dcc2 234
+src/renderer/src/web/preload-api/workspaces/web-workspace-cleanup-api.ts
+  h_851b282587dcc2 134
+src/renderer/src/web/workshop-source-caption.ts
+  h_851b282587dcc2 13
+src/shared/agent-accounts/claude/claude-sign-in-link.ts
+  h_851b282587dcc2 4
+src/shared/agent-accounts/host-account-sign-in-types.ts
+  h_851b282587dcc2 53
+src/shared/agent-launch/permissions/claude-root-bypass-launch.ts
+  h_851b282587dcc2 23
+src/shared/agent-session/failures/agent-session-failure-copy.ts
+  h_851b282587dcc2 108
+src/shared/ai-vault/scanning/ai-vault-scan-issue-copy.ts
+  h_851b282587dcc2 11-12
+src/shared/app-lifecycle/identity/app-identity.ts
+  h_851b282587dcc2 1-2
+src/shared/bot-deep-link.ts
+  h_851b282587dcc2 1,36
+src/shared/bots/bot-connectors-view.ts
+  h_851b282587dcc2 42
+src/shared/bots/bot-template-catalog/ose-expert-bridge.ts
+  h_851b282587dcc2 2,6-9
+src/shared/bundled-skill-install-projections.ts
+  h_851b282587dcc2 11
+src/shared/group-chat/group-space-id.ts
+  h_851b282587dcc2 15
+src/shared/jd-npm-packages.test.ts
+  h_851b282587dcc2 12,15-16
+src/shared/jd-npm-packages.ts
+  h_851b282587dcc2 39-51,54-59,63-68,101-103,106
+src/shared/mcp-servers/mcp-env-pairs.ts
+  h_851b282587dcc2 32
+src/shared/multica/issue-xteam.ts
+  h_851b282587dcc2 34
+src/shared/multica/team-doc-deep-link.ts
+  h_851b282587dcc2 1-16
+src/shared/multica/team-doc-failure.ts
+  h_851b282587dcc2 24,26,30-33
+src/shared/multica/team-knowledge-scope.ts
+  h_851b282587dcc2 1-105
+src/shared/multica/team-knowledge.ts
+  h_851b282587dcc2 8
+src/shared/oxygense-connection.ts
+  h_851b282587dcc2 8-15,49
+src/shared/plugins/artifacts/plugin-theme-token-reference-doc.ts
+  h_851b282587dcc2 83
+src/shared/plugins/contributions/plugin-contribution-points.ts
+  h_851b282587dcc2 267
+src/shared/plugins/contributions/plugin-mcp-server-contribution.ts
+  h_851b282587dcc2 67
+src/shared/plugins/contributions/plugin-panel-contribution.ts
+  h_851b282587dcc2 142,171
+src/shared/plugins/installation/plugin-file-validation.ts
+  h_851b282587dcc2 63
+src/shared/remote-runtime/control/remote-runtime-shared-control-protocol.ts
+  h_851b282587dcc2 72,75,77
+src/shared/remote-runtime/control/remote-runtime-shared-control-stability.ts
+  h_851b282587dcc2 75,104
+src/shared/remote-runtime/requests/runtime-rpc-staged-reply-read.ts
+  h_851b282587dcc2 136
+src/shared/remote-runtime/wsl-hosts/wsl-host-failure-copy.ts
+  h_851b282587dcc2 3
+src/shared/remote-runtime/wsl-hosts/wsl-host-stopped-message.ts
+  h_851b282587dcc2 8
+src/shared/rpc-contract/bots-lifecycle-params.ts
+  h_851b282587dcc2 114
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  h_851b282587dcc2 280-298,3090-3113
+src/shared/rpc-contract/skill-catalog-usage-params.ts
+  h_851b282587dcc2 26
+src/shared/rpc-contract/skills/tool-center-skill-operation.ts
+  h_851b282587dcc2 54
+src/shared/source-control/runtime/source-control-runtime-capabilities.ts
+  h_851b282587dcc2 14
+src/shared/terminal/pty/lifecycle/terminal-host-cap-refusal.ts
+  h_851b282587dcc2 77
+src/shared/updater/updater-failure-copy.ts
+  h_851b282587dcc2 12
+src/shared/xteam-contract.ts
+  h_851b282587dcc2 13,15-16,18
+src/shared/xteam-space-picker.ts
+  h_851b282587dcc2 1-72
+tests/e2e/tool-center-desktop.spec.ts
+  h_851b282587dcc2 650-651,653,673,675,677,747-748,750
+tools/oxygense/runtime-inventory.mjs
+  h_851b282587dcc2 1-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d5ce294eab9a0034f6a8ac83f306dbfb34b68a0b",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

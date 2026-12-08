@@ -1,0 +1,21 @@
+mobile/package.json
+  s_d189604012d5ea::t_55ccadc19ecd75 61
+mobile/pnpm-lock.yaml
+  s_d189604012d5ea::t_d4d8f4235d0a88 288-290,3916-3921,10479-10483
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e95e85c3cc013d9d6b66d07186a30375cb8bb135",
+  "prompts": {},
+  "sessions": {
+    "s_d189604012d5ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a251e2-4dc6-7572-999d-e5063842a119",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

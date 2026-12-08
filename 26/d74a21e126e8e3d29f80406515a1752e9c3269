@@ -1,0 +1,460 @@
+src/renderer/src/store/slices/ui/ui-slice-hydration-actions.ts
+  s_8aea926f60e0eb::t_d24e30f3ca9008 95
+  s_8aea926f60e0eb::t_f26a198721172d 237
+  s_8aea926f60e0eb::t_aab2b5a640440a 238-240
+  s_8aea926f60e0eb::t_465dcc5d87a84e 42-44,241-248
+src/renderer/src/i18n/locales/en.json
+  s_8aea926f60e0eb::t_5af9f1d460e8e7 41826
+  s_8aea926f60e0eb::t_b8fcbc5bbe37d0 40175-40195,41689,41753-41825
+src/renderer/src/components/dots/DotsCloudEnableCard.tsx
+  s_8aea926f60e0eb::t_bfde9c62dcb49b 1-33
+AGENTS.md
+  s_4a3fdde6d5cca9::t_9f5d18efedb0e3 50
+src/renderer/src/components/home/HomePage.tsx
+  s_8aea926f60e0eb::t_e93e399ea2ff61 2-3,5-7,12,38-39,64-65,89,101,155-158
+  s_8aea926f60e0eb::t_f06769b94ea939 8
+  s_e5651d81abaa4c::t_f2d38746de2bd8 9,22-32,50-57,75-78,81-84
+  s_8aea926f60e0eb::t_1f6ff90b9ff76d 1,11,13-21,33-37,59,97,102-142,144-154
+  s_8aea926f60e0eb::t_b62bb2f1271372 87-88
+  s_8aea926f60e0eb::t_f60ecfd2dc483c 143
+  s_8aea926f60e0eb::t_ab6887af41a756 4,10,40-49,58,60-63,66-74,79-80,85-86,90-96,98-100
+src/renderer/src/components/sidebar/chrome/SidebarNav.tsx
+  s_8aea926f60e0eb::t_00560462dc8a06 25
+  s_8aea926f60e0eb::t_48abe7216cb891 130
+src/renderer/src/components/dots/use-dots-workspace-sections.tsx
+  s_3bc79d264e3dfb::t_d19279ce895c9b 17-27
+  s_3bc79d264e3dfb::t_832675bac13eed 119
+  s_3bc79d264e3dfb::t_134088f6dcf055 5-9
+  s_3bc79d264e3dfb::t_c42b3ae317f695 43
+  s_3bc79d264e3dfb::t_c7c810dd65f837 1-3,10-13,15-16,28-42,45-52,53-65,67-76,77-118,120-128
+  s_3bc79d264e3dfb::t_eb8ac7ecdfd2ff 66
+  s_3bc79d264e3dfb::t_5abbf6cc6d4afe 44
+  s_200008c709e478::t_4f8983d2a40beb 4,14
+src/renderer/src/app-shell/startup/home-default-view.test.ts
+  s_8aea926f60e0eb::t_3276dfaef03db3 36,38,47-48
+  s_8aea926f60e0eb::t_7cdb884e6a7f5a 2,4-5,8-12,51-75
+  s_8aea926f60e0eb::t_99055d22446a1e 3,6-7,13,16,19-20,24,27-34,49-50
+  s_8aea926f60e0eb::t_3a0574e89f9c3d 35,37,39-46
+  s_8aea926f60e0eb::t_e69a0a5b94c9a0 1,14-15,17-18,21-23,25-26,76
+src/renderer/src/components/home/HomePage.fixture.tsx
+  s_8aea926f60e0eb::t_2a6381e85df4f7 57
+  s_e5651d81abaa4c::t_f2d38746de2bd8 4,19-29,32-35,65-74,81-90,97-106
+  s_8aea926f60e0eb::t_dff993efd01c72 1,7,96,107-108
+  s_8aea926f60e0eb::t_e67d451d33824a 14,17-18,30
+  s_8aea926f60e0eb::t_02c64b4950032f 2-3,5-6,8-11,13,31,36-39,41-56,58-64,75-80,91-95
+  s_8aea926f60e0eb::t_8ee2321653d971 12,15,40
+  s_8aea926f60e0eb::t_4ad38a95954dc4 16
+src/preload/api-types.ts
+  s_8aea926f60e0eb::t_964f71a632966f 69
+  s_8aea926f60e0eb::t_26b78bdd694c95 200
+  s_8aea926f60e0eb::t_fa966fa5ddccd1 70,201
+src/main/jme/jme-assistant-receiver.ts
+  s_8c040d9dcf4b2e::t_d7d510238c8ff3 262-263
+  s_8c040d9dcf4b2e::t_e8a8f98a2e6ab5 48-49
+  s_3bc79d264e3dfb::t_6e6d0944a04d49 20
+  s_3bc79d264e3dfb::t_7a9d43f6a7deb7 278
+src/shared/pa/home-pa-cloud-types.ts
+  s_8c040d9dcf4b2e::t_00032a29fce484 1-19
+src/renderer/src/components/dots/sidebar/DotsLocalSourceList.test.tsx
+  s_8aea926f60e0eb::t_3727b26f856823 1-92
+src/main/jme/jme-assistant-event.test.ts
+  s_8c040d9dcf4b2e::t_e556aac7877e96 7
+  s_8c040d9dcf4b2e::t_212518fc65f20e 118-127
+src/main/pa/pa-capability-store.test.ts
+  s_8aea926f60e0eb::t_8f0a72faa8ec48 1-3,8-59,71-72,82-98,106-108,118-136,146
+  s_e5651d81abaa4c::t_e7121dce8a9cf7 4-7,60-70,73-81,99-105,109-117,137-145
+src/renderer/src/components/settings/computer-use/PaControlSettingsSection.test.tsx
+  s_8aea926f60e0eb::t_138c5f7c8116ee 1-36
+src/main/persistence/loading-store/github-cache/github-cache-database.ts
+  s_3bc79d264e3dfb::t_0eb4a14337de87 18-20
+  s_3bc79d264e3dfb::t_6953637c47514c 66-67,76
+  s_3bc79d264e3dfb::t_272706043ab3a9 120,127-142
+  s_3bc79d264e3dfb::t_5d9a9213c2834c 143-144
+src/renderer/src/components/sidebar/chrome/SidebarHomeNavButton.test.tsx
+  s_8aea926f60e0eb::t_25db6e7972b19c 1-5,25-34,40-50,52-69,76-97
+  s_8aea926f60e0eb::t_7c0480e6a1d5b5 6-24
+  s_8aea926f60e0eb::t_f1688801b4e488 35-37,51,70-75
+  s_8aea926f60e0eb::t_e4477b0a569bd5 38-39
+src/main/ipc/pa/home-pa-ipc.ts
+  s_8aea926f60e0eb::t_2462cedc96c1f3 1-31
+src/renderer/src/components/dots/sidebar/DotsSourceSwitch.test.tsx
+  s_8aea926f60e0eb::t_ae29f90c391444 1-41
+src/main/ipc/register-core-handlers/register-core-handlers.ts
+  s_8aea926f60e0eb::t_c24181813489ee 176-177
+  s_8aea926f60e0eb::t_538ac0fe187af1 31-33
+  s_8aea926f60e0eb::t_561caab894492a 178
+src/renderer/src/components/dots/sidebar/DotsLocalSourceList.fixture.tsx
+  s_8aea926f60e0eb::t_30f7ce9198f775 1-22
+src/renderer/src/components/home/HomePaTargetSwitch.tsx
+  s_8aea926f60e0eb::t_27205d7666533b 1-82
+src/main/pa/pa-capability-service.test.ts
+  s_8aea926f60e0eb::t_220aea1b4a5668 1-14
+src/renderer/src/components/home/home-pa-container.test.ts
+  s_8aea926f60e0eb::t_53faef7ac5c76b 1-57
+src/main/jme/jme-assistant-event.ts
+  s_8c040d9dcf4b2e::t_f100bf7bc0d8da 113-116
+  s_8c040d9dcf4b2e::t_5820804a3a824a 100-106,109-112,117-123
+  s_3bc79d264e3dfb::t_4c4275fe617cbc 107-108
+src/renderer/src/components/dots/DotsLocalSourceMain.tsx
+  s_3bc79d264e3dfb::t_33aed12d20069b 1-4,6-61
+  s_3bc79d264e3dfb::t_febdef5404a9c9 5
+src/renderer/src/components/home/home-pa-state.test.ts
+  s_8aea926f60e0eb::t_489dd1620277d8 1-61
+  s_8aea926f60e0eb::t_cfb2f74c9862e7 62-108
+src/renderer/src/app-shell/use-ticket-mode-view-redirect.ts
+  s_8aea926f60e0eb::t_4e7fee429948e7 8
+src/main/jme/jme-assistant-receiver.test.ts
+  s_8c040d9dcf4b2e::t_d0e38b9a6187a3 88-89
+  s_8c040d9dcf4b2e::t_5b0a5b15e7e0ad 101
+  s_8c040d9dcf4b2e::t_efa77e6d9825c7 82
+  s_8c040d9dcf4b2e::t_20c0fabf2385a2 439-450
+src/renderer/src/components/home/home-pa-container.ts
+  s_8aea926f60e0eb::t_6dc9a7156d9fa7 1-57
+src/renderer/src/store/slices/ui/ui-slice-hydration-sanitizers.test.ts
+  s_8aea926f60e0eb::t_dbca4c8aba2a53 1-2,9-10,12-14,16-17,22,44
+  s_8aea926f60e0eb::t_4a8a9e8426e79e 11,15,23
+  s_8aea926f60e0eb::t_5e53f2dfc5eef0 18-21
+  s_e5651d81abaa4c::t_8b763162e5eccb 3-8,24-43
+src/renderer/src/components/home/HomePaControlCard.test.tsx
+  s_8aea926f60e0eb::t_5c4b92e0a37726 1-115
+  s_8aea926f60e0eb::t_99cc5d889c8a32 116-128
+src/main/pa/pa-capability-service.ts
+  s_8aea926f60e0eb::t_fdd3b82d69774e 1-27
+  s_8aea926f60e0eb::t_219e7d06f24344 28-29
+src/main/pa/pa-audit-log.ts
+  s_8aea926f60e0eb::t_b1c5268cf916eb 1-106
+src/main/runtime/rpc/methods/pa/pa-inspect-environment.test.ts
+  s_8aea926f60e0eb::t_61dd5c147c3603 1-71
+src/renderer/src/components/home/home-pa-cloud-ensure.ts
+  s_8c040d9dcf4b2e::t_3305a6c9c16a17 1-29
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_8aea926f60e0eb::t_b77b7876088733 139
+  s_8aea926f60e0eb::t_d5c1fe776217a5 208-213
+src/main/runtime/rpc/methods/rpc-method-registry.ts
+  s_8aea926f60e0eb::t_7f5893d8a4836e 168
+  s_8aea926f60e0eb::t_faa06f2bafc0be 48
+src/renderer/src/components/dots/use-dots-cloud-auto-open.ts
+  s_3bc79d264e3dfb::t_dbb316aa472727 1-61
+src/shared/bot-soul.ts
+  s_3bc79d264e3dfb::t_b3f91f4fa23e13 7-8
+  s_4a3fdde6d5cca9::t_4ab45fcd093ed4 21
+  s_4a3fdde6d5cca9::t_44dac24ff17ee0 4
+src/renderer/src/components/home/use-home-personal-agent.ts
+  s_3bc79d264e3dfb::t_d020c00ea84281 108,112-113
+  s_8aea926f60e0eb::t_ac88c0be6b0234 227,230,237-238
+  s_8aea926f60e0eb::t_9a23a8112469bb 28
+  s_3bc79d264e3dfb::t_2f6aca8c8ef980 29-30
+  s_8aea926f60e0eb::t_502514fd1598c3 218
+  s_3bc79d264e3dfb::t_2be57c17842d2e 286-287
+  s_3bc79d264e3dfb::t_93bd24bb73b938 146,194,280
+  s_e5651d81abaa4c::t_f2d38746de2bd8 43-46,80-82,84,94-96,125,142,175-179,186,191,200,226,239-247,249,298-300
+  s_8aea926f60e0eb::t_b12bc2cdae9369 62
+  s_8aea926f60e0eb::t_8f6fa015a10fc2 2-5,9,16,19,23-27,42,49,63,72-73,76-79,83,90,92-93,97-98,115-118,121-124,127-141,143-145,147-174,180-185,187-190,192-193,195-199,201-216,219,222,251,259,261-269,272-279,281-285,289-293,295,297,303,305-315
+  s_8c040d9dcf4b2e::t_a38e0057306057 294
+  s_8aea926f60e0eb::t_d97a404551ae74 65-70
+  s_8c040d9dcf4b2e::t_4bb437a7e42fa8 114
+  s_3bc79d264e3dfb::t_a42c8043c60e61 99-107,109-111
+  s_8aea926f60e0eb::t_fbfa9f80b92c5e 6-8,10-15,17,31-41,47-48,50-61,64,71,74-75,91,119-120,126,217,220-221,223-225,228-229,231-236,248,250,252-258,260,270-271,288,296,301-302,304,316-320
+  s_8aea926f60e0eb::t_565325cc7e5f49 18,20
+  s_8aea926f60e0eb::t_cf0358b99ba076 1,21
+  s_8aea926f60e0eb::t_7180c23a90e824 22
+  s_3bc79d264e3dfb::t_abbd2b92422fe1 85-89
+src/renderer/src/components/home/HomePaTargetSwitch.test.tsx
+  s_8aea926f60e0eb::t_5d2598d2b6cebf 1-85
+src/renderer/src/components/dots/DotsCloudEnableCard.test.tsx
+  s_8aea926f60e0eb::t_c90e7c6d526e41 1-18
+src/renderer/src/components/home/use-home-pa-cloud-source.ts
+  s_3bc79d264e3dfb::t_c2e3664bb3c60f 1-15,17-233
+  s_3bc79d264e3dfb::t_5a98b90d8e0212 16
+src/shared/rpc-contract/client-ui/client-ui-params.ts
+  s_8aea926f60e0eb::t_41b2c2faa4af37 79
+  s_8aea926f60e0eb::t_81bb42f56c80fa 113-118
+src/renderer/src/components/dots/DotsBotWorklineConversation.tsx
+  s_8aea926f60e0eb::t_6b4cfc04a7dcb5 20-21,35-36
+  s_8aea926f60e0eb::t_6d1136364482eb 57-79,83-87
+src/renderer/src/store/slices/ui/ui-slice-hydration-sanitizers.ts
+  s_8c040d9dcf4b2e::t_f100bf7bc0d8da 135-162
+  s_8aea926f60e0eb::t_0a5ee7ba8f9e2b 181-184,187-188
+  s_8aea926f60e0eb::t_8b89debe3616ef 165-167
+  s_8aea926f60e0eb::t_3d14d47ce393cd 185-186
+src/main/jme/jme-inbound-notify.ts
+  s_3bc79d264e3dfb::t_cf9605b37e6fbf 1-19
+src/renderer/src/components/home/home-pa-session.ts
+  s_8aea926f60e0eb::t_5d803de5f11020 1-43
+  s_8aea926f60e0eb::t_5ed8f3ccc088cd 44-57
+src/renderer/src/components/settings/page/settings-capability-section-renderers.tsx
+  s_8aea926f60e0eb::t_16e23bd96686b8 8
+  s_8aea926f60e0eb::t_6d6c65aefb1106 214-219
+src/renderer/src/components/home/pa-capability-session.ts
+  s_8aea926f60e0eb::t_ed14b3cd72b7fc 1-25
+src/renderer/src/components/dots/home/dots-home-worklines-io.ts
+  s_8aea926f60e0eb::t_37f3e6fa9f9178 13,17-25,28,40-45,47-50
+src/main/pa/ensure-local-dots-bot.test.ts
+  s_8aea926f60e0eb::t_16b00d8442ae42 1-105
+  s_8aea926f60e0eb::t_3f3e27f356b071 106-108
+src/renderer/src/components/home/home-pa-state.ts
+  s_8aea926f60e0eb::t_54539d7957bd47 1-61
+  s_8aea926f60e0eb::t_c35c0ec46fd6bc 62-97
+src/renderer/src/components/home/home-pa-error-message.ts
+  s_3bc79d264e3dfb::t_b7a180da91b9a3 1-4
+src/shared/pa/home-pa-local-types.ts
+  s_8aea926f60e0eb::t_3d827817c5a33b 1-10
+src/main/runtime/runtime-assistant-automations.ts
+  s_8c040d9dcf4b2e::t_68e57f1241275c 50,53
+  s_8c040d9dcf4b2e::t_7528f09d090c34 162-172
+src/renderer/src/components/dots/use-dots-bot-worklines.ts
+  s_8aea926f60e0eb::t_f0b9a31b72fa3c 88-93,98-99,113-114,120-121,123,128-134,141,144,147-155,160-169
+  s_8aea926f60e0eb::t_e03a89309e80db 29,31
+  s_8aea926f60e0eb::t_f3a5886e3081ba 158-159
+src/shared/orca-profiles/constants.ts
+  s_3bc79d264e3dfb::t_16d268052b9077 138-139
+src/renderer/src/components/dots/use-dots-local-source.ts
+  s_3bc79d264e3dfb::t_a79d279a893fe8 108
+  s_3bc79d264e3dfb::t_7bba486c697f74 35
+  s_3bc79d264e3dfb::t_2e6f75f44d9036 8
+  s_3bc79d264e3dfb::t_d791591706ed72 1-7,11-34,36-37,39-64,70-107,109-111
+  s_3bc79d264e3dfb::t_eea58a3ae5ec37 112-132
+  s_3bc79d264e3dfb::t_379a2f3c69267b 65-69
+  s_3bc79d264e3dfb::t_c82545c67b9eed 38
+  s_3bc79d264e3dfb::t_fa265cf18b723a 9-10
+src/main/runtime/rpc/methods/lazy-rpc-method-groups.ts
+  s_8aea926f60e0eb::t_9cf84b9a5c746d 43-45
+src/renderer/src/components/dots/sidebar/DotsSourceSwitch.tsx
+  s_8aea926f60e0eb::t_152095e0dd5559 1-52
+src/shared/ui-chrome/ui-chrome-types.ts
+  s_8aea926f60e0eb::t_9467ae5033665a 139
+config/build-plugins/main-chunk-budget-guard.ts
+  s_65c8c16ac3cbb4::t_dd67a1e3cfa3bb 203
+  s_65c8c16ac3cbb4::t_1ff25f7d749f10 62-64,191,196
+src/shared/settings/global-settings-types.ts
+  s_8aea926f60e0eb::t_18beba3df4ce4b 192-193
+  s_8aea926f60e0eb::t_c5a51faa5bfc91 194-195
+  s_8aea926f60e0eb::t_44d393ec6db143 196-197
+src/renderer/src/components/home/HomePaControlCard.tsx
+  s_8aea926f60e0eb::t_8dbba00bff91cb 290-296
+  s_8aea926f60e0eb::t_93caafe93f5dcf 1-92,94,97-100,102,107,109-146,148-162,164,171,173-223,225-264,266-289,297-344
+  s_8aea926f60e0eb::t_1e296aabe9b480 265
+  s_e5651d81abaa4c::t_a88c8f020e1917 93,95-96,101,103-106,108,147,163,165-170,172,224
+src/renderer/src/components/dots/DotsLocalBotConversation.tsx
+  s_8aea926f60e0eb::t_137968907f97c8 1-33
+src/shared/settings/default-global-settings.ts
+  s_3bc79d264e3dfb::t_62c57017142519 24
+  s_3bc79d264e3dfb::t_0630d5b321dc80 188
+src/main/pa/pa-capability-store.ts
+  s_8aea926f60e0eb::t_9cd49550d628f3 1-211
+  s_8aea926f60e0eb::t_2b9139d2880e8a 212-213
+src/renderer/src/components/dots/sidebar/DotsLocalSourceList.tsx
+  s_8aea926f60e0eb::t_d7ad1753781fb2 1-62
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_3bc79d264e3dfb::t_bf4d45cdedf482 25-28
+  s_8c040d9dcf4b2e::t_f6aee8ea2dbbeb 130
+  s_3bc79d264e3dfb::t_b93d219e647d15 280
+  s_3bc79d264e3dfb::t_92be1c2d721e30 131
+  s_3bc79d264e3dfb::t_e7af1a770521eb 21
+src/shared/pa/pa-capability-types.ts
+  s_8aea926f60e0eb::t_699e64e9265689 88-93
+  s_8aea926f60e0eb::t_b83541cbfe7917 1-38,40-41,43-52,54-65,67-71,73-82,84-87,94-100,102-108,110-112,114-120,122-130
+  s_8aea926f60e0eb::t_6f601767a79ac0 39
+  s_8aea926f60e0eb::t_b514a6917887d8 42
+  s_8aea926f60e0eb::t_01d3936b8a77dc 53
+  s_8aea926f60e0eb::t_902b4c2893099b 66
+  s_8aea926f60e0eb::t_43b1b7f0cb6cae 72
+  s_8aea926f60e0eb::t_a9249d73855359 83
+  s_8aea926f60e0eb::t_37fa034221248b 101
+  s_8aea926f60e0eb::t_7399aecc455306 109
+  s_8aea926f60e0eb::t_a53da69c490fbf 113
+  s_8aea926f60e0eb::t_5df75fa2b2856f 121
+src/renderer/src/components/home/HomePaSurface.test.tsx
+  s_8aea926f60e0eb::t_3417fe5242959d 1-120
+src/shared/pa/home-pa-setting-defaults.ts
+  s_3bc79d264e3dfb::t_c9364391b22e44 1-10
+src/renderer/src/components/home/home-pa-session.test.ts
+  s_e5651d81abaa4c::t_8b763162e5eccb 2-6,36-47
+  s_8aea926f60e0eb::t_9a0629d6a0de98 1,7-35,48
+src/renderer/src/components/sidebar/chrome/SidebarHomeNavButton.tsx
+  s_8aea926f60e0eb::t_4e1838fa5ec551 41
+  s_8aea926f60e0eb::t_7b5201a5f29f44 1-4,9-25,40,42-67
+  s_8aea926f60e0eb::t_18e86c8739f29b 5-6,33-37
+  s_8aea926f60e0eb::t_a01ded7bd1f3c5 7-8,26-32,38-39
+src/main/ipc/pa/home-pa-cloud-sandbox-handlers.ts
+  s_3bc79d264e3dfb::t_2f22055be01b92 28
+  s_3bc79d264e3dfb::t_d860c13f86d722 32
+  s_3bc79d264e3dfb::t_f6b9500be3ba7a 1-4,6-9,11-13,23-27,29-31,33-62
+  s_3bc79d264e3dfb::t_5fec7a74036537 10
+  s_3bc79d264e3dfb::t_e37224ab25b33d 14-22
+  s_3bc79d264e3dfb::t_9e7d33897f9ffb 5
+src/renderer/src/components/dots/home/dots-home-worklines-io.test.ts
+  s_8aea926f60e0eb::t_870e7de1fc180f 1-46
+src/renderer/src/components/home/HomePaSurface.tsx
+  s_8aea926f60e0eb::t_6564126cec5e4e 4
+  s_8aea926f60e0eb::t_03178bc366fc35 87-95,98-104
+  s_8aea926f60e0eb::t_9bb9099d9bbcfd 1-3,5-86,96-97,105-108
+  s_8aea926f60e0eb::t_ceb1c0a00d0856 109-121
+src/main/pa/ensure-local-dots-bot.ts
+  s_8aea926f60e0eb::t_49cd93782f2b17 1-77
+src/main/runtime/rpc/methods/pa/pa-inspect-environment.ts
+  s_8aea926f60e0eb::t_ae992e161e4792 56-57
+  s_8aea926f60e0eb::t_cf1fbf048e2b1c 129-130
+  s_8aea926f60e0eb::t_f8768e0d5c8526 1-55,58-71,74-81,83-128,131-134
+  s_8aea926f60e0eb::t_caa88bac344da0 72-73,82
+src/preload/api/home-pa-api.ts
+  s_8aea926f60e0eb::t_35cd8c6683fd02 1-2,4-6,9-11,14
+  s_8c040d9dcf4b2e::t_f699c63974e298 3,7-8,12-13
+src/shared/group-chat/squad-captain-dispatch-prompt.ts
+  s_4a3fdde6d5cca9::t_f65eb53a7223eb 19,21,23,25
+src/renderer/src/app-shell/startup/home-default-view.ts
+  s_8aea926f60e0eb::t_b81e4204e48a73 11-18,30-32,37-49
+  s_8aea926f60e0eb::t_efacf1a49c6708 51-56
+  s_8aea926f60e0eb::t_14fb50d3f2dd85 3,5,7-9,21-22,24,26-29,34-36,50,58-59,61
+  s_8aea926f60e0eb::t_b4dd99311f6bf8 1-2,4,6,10,19-20,23,25,33,57,60,62
+src/preload/index.ts
+  s_8aea926f60e0eb::t_c131e4e8fc7180 94
+  s_8aea926f60e0eb::t_8c57798ec69bcb 220
+  s_8aea926f60e0eb::t_f8665e7392b8e4 95,221
+src/renderer/src/components/settings/computer-use/PaControlSettingsSection.tsx
+  s_8aea926f60e0eb::t_cc118d51b674e6 1-9,11-28
+  s_8aea926f60e0eb::t_c9593c4a86dd09 10
+src/renderer/src/i18n/locales/zh.json
+  s_8aea926f60e0eb::t_ceffe02eabfb02 35410
+  s_8aea926f60e0eb::t_3719071e0e6c9d 33863-33883,35273,35337-35409
+src/main/ipc/pa/pa-capability-ipc.ts
+  s_8aea926f60e0eb::t_3d838d5127da39 1,3-10,12,15-24,26-93,95-132
+  s_8aea926f60e0eb::t_013294a1a04763 2,11,13-14,25,94
+src/preload/api/pa-capability-api.ts
+  s_8aea926f60e0eb::t_f1ce360aacb494 1-21
+src/renderer/src/dabai-dots.tsx
+  s_3bc79d264e3dfb::t_680afd551e621a 31
+  s_3bc79d264e3dfb::t_618feabb92cf01 108
+  s_3bc79d264e3dfb::t_bc3eed66ff22aa 110
+  s_3bc79d264e3dfb::t_4cd218290dc5c2 163
+  s_3bc79d264e3dfb::t_7ab1dbd6a9929d 304-305
+  s_3bc79d264e3dfb::t_fd7c4120b87e70 32
+  s_3bc79d264e3dfb::t_000d62003cbbbf 23
+  s_3bc79d264e3dfb::t_ddd269db00c4b9 12
+  s_3bc79d264e3dfb::t_ffa66680f5eb12 339-346,355,360
+  s_3bc79d264e3dfb::t_5bd75964e68299 2,174-184
+  s_3bc79d264e3dfb::t_a4e4ff74e68ae5 30
+  s_3bc79d264e3dfb::t_55b55b3685b3ab 113,191-206
+  s_3bc79d264e3dfb::t_fa40d2f010d134 82-107,109
+  s_3bc79d264e3dfb::t_4a847ca341b4ba 21-22
+  s_3bc79d264e3dfb::t_49f33c68bc1a84 24
+  s_3bc79d264e3dfb::t_9eaa321711f065 111-112
+  s_3bc79d264e3dfb::t_9e5b2e353b1c56 207-209
+  s_3bc79d264e3dfb::t_537ebeddfdea08 301-303
+  s_3bc79d264e3dfb::t_10e8410163b529 306-308
+  s_3bc79d264e3dfb::t_2a74f924c4704a 338
+  s_3bc79d264e3dfb::t_b272916a0ace50 347-349,352-354
+  s_3bc79d264e3dfb::t_762d95326eda3e 356-359
+  s_3bc79d264e3dfb::t_b9327976a41f5a 361
+  s_3bc79d264e3dfb::t_d9bbd63b28a932 129-132,210-211,240-243,254-263,296-300,334,350-351
+src/shared/ui-chrome/top-level-view.ts
+  s_8aea926f60e0eb::t_2115f342325ba6 6
+src/renderer/src/components/home/home-pa-cloud-ensure.test.ts
+  s_8c040d9dcf4b2e::t_f100bf7bc0d8da 19-21,25
+  s_8c040d9dcf4b2e::t_f222138d0cce75 1-18,22-24,26-46
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  s_8aea926f60e0eb::t_f344b5855aa63e 2
+  s_8aea926f60e0eb::t_beba1d3e10340a 25
+  s_8aea926f60e0eb::t_f0bb28f5350a03 159-161,174-178
+  s_8aea926f60e0eb::t_185d005d097127 24
+  s_8aea926f60e0eb::t_c36469df726e2f 35
+  s_8aea926f60e0eb::t_71034b77ba7e43 162-163,165,167-168
+  s_8aea926f60e0eb::t_b643319424927c 158,170-173,179
+  s_8aea926f60e0eb::t_eb23d36bbf0d9d 164,166,169
+  s_8aea926f60e0eb::t_2aafa90e28bcfa 208-209
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_3bc79d264e3dfb::t_2a8f6c064624a1 405,460
+  s_8c040d9dcf4b2e::t_601cd087eadf28 2227-2228
+config/build-plugins/main-chunk-groups.ts
+  s_65c8c16ac3cbb4::t_980a99ff1b3c8c 107-110
+src/main/ipc/jdme-sandbox-ipc-result.ts
+  s_3bc79d264e3dfb::t_b8dee7bb281222 1-28
+src/renderer/src/app-shell/storage/use-persisted-ui-writer.ts
+  s_8aea926f60e0eb::t_e5e0ec6ecdb02f 204-206
+src/renderer/src/components/dots/home/dots-home-worklines.test.ts
+  s_8aea926f60e0eb::t_dc97ba7697c50e 5,67-121
+src/renderer/src/components/dots/home/dots-home-worklines.ts
+  s_8aea926f60e0eb::t_8ab071f4273e17 126-166,174,176-179
+src/renderer/src/components/dots/sidebar/DotsBotSidebarRow.tsx
+  s_8aea926f60e0eb::t_3a4e866a707e15 114-116
+src/renderer/src/components/dots/sidebar/DotsSidebar.tsx
+  s_8aea926f60e0eb::t_8593bfb8a3277c 28,42,81
+src/renderer/src/components/dots/use-dots-workspace-startup.ts
+  s_8aea926f60e0eb::t_0f4e1ce43bf84d 10-42,44-45,49,52
+src/renderer/src/store/slices/ui/home-pa-persistence.test.ts
+  s_8aea926f60e0eb::t_ca180dc3cf5279 1-16
+src/renderer/src/store/slices/ui/persisted-ui-write-baseline.ts
+  s_8aea926f60e0eb::t_df86334deaabb1 7-9,48-50
+src/renderer/src/store/slices/ui/ui-slice-task-actions.ts
+  s_8aea926f60e0eb::t_5aeaa9b8cce4bb 18-26
+src/shared/orca-profiles/persisted-ui-state-types.ts
+  s_8aea926f60e0eb::t_9df5ebe1926827 51-56
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_8c040d9dcf4b2e::t_1c7d2bb1fbc487 341,2802
+src/shared/wsl-move/wsl-move-ui-dispositions.ts
+  s_8aea926f60e0eb::t_2ec4efe0ae18cb 89-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "26d74a21e126e8e3d29f80406515a1752e9c3269",
+  "prompts": {},
+  "sessions": {
+    "s_200008c709e478": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250ef-e65f-7c01-9cec-1ec1207721e3",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_3bc79d264e3dfb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "57c167f5-0cf3-4d43-ae27-9d5e59b2460f",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_4a3fdde6d5cca9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253c7-117a-7ae0-9db9-b8352b6e3340",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_65c8c16ac3cbb4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7e513d10-1f89-42d4-91f2-278294881bd6",
+        "model": "JoyAI-Code-1.6"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_8aea926f60e0eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "262f0878-e5d0-4c35-b028-aad5db26465a",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_8c040d9dcf4b2e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7b2e832d-319c-478b-b85b-846398d3fd55",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_e5651d81abaa4c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "00e92420-a5ad-4df6-a6e9-bf3ddf0c0727",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

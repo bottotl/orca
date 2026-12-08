@@ -6,6 +6,7 @@ src/renderer/src/store/slices/ui/ui-slice-hydration-actions.ts
 src/renderer/src/i18n/locales/en.json
   s_8aea926f60e0eb::t_5af9f1d460e8e7 41826
   s_8aea926f60e0eb::t_b8fcbc5bbe37d0 40175-40195,41689,41753-41825
+  s_3bc79d264e3dfb::t_0b941e1c94f96c 41752
 src/renderer/src/components/dots/DotsCloudEnableCard.tsx
   s_8aea926f60e0eb::t_bfde9c62dcb49b 1-33
 AGENTS.md
@@ -206,6 +207,7 @@ src/renderer/src/components/dots/use-dots-bot-worklines.ts
   s_8aea926f60e0eb::t_f0b9a31b72fa3c 88-93,98-99,113-114,120-121,123,128-134,141,144,147-155,160-169
   s_8aea926f60e0eb::t_e03a89309e80db 29,31
   s_8aea926f60e0eb::t_f3a5886e3081ba 158-159
+  s_3bc79d264e3dfb::t_57ad1c170e60b1 135
 src/shared/orca-profiles/constants.ts
   s_3bc79d264e3dfb::t_16d268052b9077 138-139
 src/renderer/src/components/dots/use-dots-local-source.ts
@@ -317,6 +319,7 @@ src/renderer/src/components/settings/computer-use/PaControlSettingsSection.tsx
 src/renderer/src/i18n/locales/zh.json
   s_8aea926f60e0eb::t_ceffe02eabfb02 35410
   s_8aea926f60e0eb::t_3719071e0e6c9d 33863-33883,35273,35337-35409
+  s_3bc79d264e3dfb::t_0b941e1c94f96c 35336
 src/main/ipc/pa/pa-capability-ipc.ts
   s_8aea926f60e0eb::t_3d838d5127da39 1,3-10,12,15-24,26-93,95-132
   s_8aea926f60e0eb::t_013294a1a04763 2,11,13-14,25,94
@@ -365,6 +368,7 @@ src/renderer/src/app-shell/AppWorkspaceShell.tsx
 src/main/runtime/rpc/callers/teammate-method-classes.json
   s_3bc79d264e3dfb::t_2a8f6c064624a1 405,460
   s_8c040d9dcf4b2e::t_601cd087eadf28 2227-2228
+  s_3bc79d264e3dfb::t_a7b865c11fcf31 672,878,959,1121,1123,1125-1126,1376,1566
 config/build-plugins/main-chunk-groups.ts
   s_65c8c16ac3cbb4::t_980a99ff1b3c8c 107-110
 src/main/ipc/jdme-sandbox-ipc-result.ts
@@ -375,6 +379,7 @@ src/renderer/src/components/dots/home/dots-home-worklines.test.ts
   s_8aea926f60e0eb::t_dc97ba7697c50e 5,67-121
 src/renderer/src/components/dots/home/dots-home-worklines.ts
   s_8aea926f60e0eb::t_8ab071f4273e17 126-166,174,176-179
+  s_3bc79d264e3dfb::t_4164b1040655a0 167-173,175
 src/renderer/src/components/dots/sidebar/DotsBotSidebarRow.tsx
   s_8aea926f60e0eb::t_3a4e866a707e15 114-116
 src/renderer/src/components/dots/sidebar/DotsSidebar.tsx

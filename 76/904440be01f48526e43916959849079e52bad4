@@ -1,0 +1,57 @@
+config/scripts/runtime-web-relay.integration.test.mjs
+  s_a0b7a79d523e4b::t_00801da09876b3 22-28,32,97,104-106,130-147,224-242,247-253,255-265,354
+src/main/jd-sso/jdme-owned-account.ts
+  s_a9330b109981d0::t_9b882ea420073a 8-15,23-24,53-54
+src/main/runtime/mobile-cloud-relay/account-relay-discovery-contract.ts
+  s_a9330b109981d0::t_728f3e463e6e76 1-42
+src/main/runtime/mobile-cloud-relay/account-relay-peers.test.ts
+  s_a9330b109981d0::t_6ea87ac1a24e96 10,14-17,19-21,27-28,30-32,39,42-49,117,123,226-271,338-449
+src/main/runtime/mobile-cloud-relay/account-relay-peers.ts
+  s_a9330b109981d0::t_48a7adccb53d81 3-4,21-28,78-82,110,116-121,137,150,182,191-196,198,200-204,206,279-304
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant.test.ts
+  s_a9330b109981d0::t_224ee03d06470f 1-84
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant.ts
+  s_a9330b109981d0::t_6b4a8a4e751002 74-75,81,86
+src/main/runtime/mobile-cloud-relay/authentication/relay-auth-context.ts
+  s_a9330b109981d0::t_8a9140a9e79300 5-8,15,28-33,36-46,48
+src/main/runtime/mobile-cloud-relay/authentication/relay-auth-coordinator.test.ts
+  s_a9330b109981d0::t_b25ada9c83ba6d 3,47-78
+src/main/runtime/mobile-cloud-relay/authentication/relay-auth-coordinator.ts
+  s_a9330b109981d0::t_9dbabb3a3c0589 19-24,35,137-144,146-147,164,173-182,283,286-289,292-297
+src/main/runtime/mobile-cloud-relay/authentication/relay-auth-identity.ts
+  s_a9330b109981d0::t_99bd28e6a1dc8f 13-17,22-23
+src/main/runtime/mobile-cloud-relay/authentication/relay-readiness.ts
+  s_a9330b109981d0::t_8d49657dfdf829 146-179
+src/main/runtime/mobile-cloud-relay/desktop-relay-service-guards.ts
+  s_a9330b109981d0::t_322cd3f94e5132 17-18,20
+src/main/runtime/mobile-cloud-relay/desktop-relay-service.ts
+  s_a9330b109981d0::t_71d37e5c9a6c44 149-150,193-194
+src/main/runtime/mobile-cloud-relay/relay-host-install.ts
+  s_a9330b109981d0::t_fc72e3c7d4baee 4-8,16,147,164-166,169-174,192-202,213-217
+src/main/runtime/mobile-cloud-relay/relay-session-broker.test.ts
+  s_a9330b109981d0::t_14e45e96788d05 99,696-730
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "76904440be01f48526e43916959849079e52bad4",
+  "prompts": {},
+  "sessions": {
+    "s_a0b7a79d523e4b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2559e-fc1d-76a2-a3f8-29a6acce1e34",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a9330b109981d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a255d6-41c0-72c1-8a97-e1381c9fda30",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

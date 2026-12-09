@@ -1,0 +1,18 @@
+config/scripts/desktop-distribution/runtime-verification/verify-packaged-main-chunks.cjs
+  h_584706edc6ca75 14-16
+config/build-plugins/main-chunk-groups.ts
+  h_584706edc6ca75 34-36
+config/packaged-runtime-node-modules.cjs
+  h_584706edc6ca75 79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c6b81c9628733071e8da1e8d23a420e120ec4454",
+  "prompts": {},
+  "humans": {
+    "h_584706edc6ca75": {
+      "author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

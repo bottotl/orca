@@ -1,0 +1,21 @@
+src/main/automations/bot-automation-service-wiring.ts
+  s_3bc79d264e3dfb::t_83fc3a7b1c7a92 17
+src/renderer/src/components/home/use-home-personal-agent.ts
+  s_3bc79d264e3dfb::t_3d81c313dd9abf 124-125,279
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "466d4930bdc2664859fb600d90387f51abcfa662",
+  "prompts": {},
+  "sessions": {
+    "s_3bc79d264e3dfb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "57c167f5-0cf3-4d43-ae27-9d5e59b2460f",
+        "model": "unknown"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

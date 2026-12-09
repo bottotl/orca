@@ -1,0 +1,27 @@
+src/main/persistence/loading-store/state-serialization-secret-handling.ts
+  s_5cc4f9aee4bf45::t_e6b00cfc578b27 34-44
+src/main/persistence/loading-store/primary-state-write-snapshot.ts
+  s_5cc4f9aee4bf45::t_e6b00cfc578b27 1-108
+src/main/persistence/loading-store/profile-state-selective-write.ts
+  s_5cc4f9aee4bf45::t_e6b00cfc578b27 14,23-24,27-28,41-45
+src/main/persistence/loading-store/primary-state-writes.ts
+  s_5cc4f9aee4bf45::t_e6b00cfc578b27 13,253
+src/main/persistence/loading-store/primary-state-write-local.ts
+  s_5cc4f9aee4bf45::t_e6b00cfc578b27 2,8,12,22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "06041ca8b9755c8afaf55f615ccc364ac95e9bfe",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

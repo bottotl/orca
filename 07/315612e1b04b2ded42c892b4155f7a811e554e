@@ -1,0 +1,75 @@
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_68938739270ec5::t_654525d7bb4fa3 28,36,258-263
+  s_68938739270ec5::t_c4dc6018473f6d 264-266
+src/renderer/src/web/CloudSkillUsageDetail.tsx
+  s_68938739270ec5::t_da829f0ce10638 1-4,8,23-24,32,41-43,45-50,60,67,71,73,77-79,82,90,196
+  s_68938739270ec5::t_654525d7bb4fa3 91-99,102-135,137-138,140-141,143-144,146-147,195
+  s_68938739270ec5::t_c0701bd71d3268 100-101,148-153,155-156,158-171,173-192,194
+src/renderer/src/web/WorkshopSkillMeasures.tsx
+  s_68938739270ec5::t_da829f0ce10638 2-11,13-28,56-60,66-91,94-117
+  s_68938739270ec5::t_654525d7bb4fa3 1,12,29-30,32-39,42-55,61-65
+  s_68938739270ec5::t_144cdf3d79d489 31,40-41,92-93
+src/renderer/src/web/WorkshopUsageLeaderboard.tsx
+  s_68938739270ec5::t_083dbbac27bd72 1-42,44-55,57-58,60-83,90,94-96,98-127,129,131-132,134-142
+  s_68938739270ec5::t_fc4bd27f625967 43,56,59,84-89,91-93,97,128,130,133
+src/renderer/src/web/CloudSkillWorkshopAuthoring.tsx
+  s_68938739270ec5::t_39d45b90dd3dd1 120
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_68938739270ec5::t_39d45b90dd3dd1 123-154
+src/renderer/src/i18n/locales/en.json
+  s_68938739270ec5::t_d0a941c2c82a90 40865
+  s_68938739270ec5::t_655e6774c06313 40617-40620,40740-40749,40816-40817,40848-40864,40866,40894-40900
+src/renderer/src/web/WorkshopHostPapercuts.tsx
+  s_68938739270ec5::t_39d45b90dd3dd1 98-101
+src/renderer/src/web/SkillOpsOverview.tsx
+  s_68938739270ec5::t_39d45b90dd3dd1 17,20-23,29,62,64-69,77-81,83,88-96,113,132-135,137-138
+  s_68938739270ec5::t_a6fc6283ac6aa7 112,114-115,136
+src/renderer/src/components/skills/catalog/SkillPapercutReport.tsx
+  s_68938739270ec5::t_39d45b90dd3dd1 61-71,73-90
+  s_68938739270ec5::t_de118c40236532 50-55
+src/main/usage/tool-center-skill-discovery.ts
+  s_68938739270ec5::t_a741df391d68e1 44,68-70,74,80
+  s_68938739270ec5::t_654525d7bb4fa3 32,38,79,82,96
+src/shared/tool-center/tool-center-contract.ts
+  s_68938739270ec5::t_a741df391d68e1 66
+src/renderer/src/web/use-workshop-usage-metrics.ts
+  s_68938739270ec5::t_083dbbac27bd72 1-36,40-49
+  s_68938739270ec5::t_654525d7bb4fa3 37-39
+src/renderer/src/web/WorkshopImprove.tsx
+  s_68938739270ec5::t_da829f0ce10638 33
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  s_68938739270ec5::t_39d45b90dd3dd1 96,110-114,142
+  s_68938739270ec5::t_083dbbac27bd72 2,16-17,90-95,97-108,205,207
+src/main/usage/tool-center-skill-discovery.test.ts
+  s_68938739270ec5::t_bcc9c58f841b1c 274-296
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_68938739270ec5::t_9517c666451b7b 28,361
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  s_68938739270ec5::t_131d91146638e6 249-296
+src/renderer/src/components/skills/catalog/ToolCenterRankedCatalogRows.tsx
+  s_68938739270ec5::t_66ee6bb6a2d187 1-59
+src/renderer/src/i18n/locales/zh.json
+  s_68938739270ec5::t_5343d62f82b64b 34039-34041,34161-34172,34192-34200,34275,34329,34473-34478
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_68938739270ec5::t_d9a7940d51b58d 175,178,184,186,191-193,237-238,242,244,248-250,254-256,270-271,281,283,289,291,407-411,414-415,484,490-492,504,533,544-547,549,570,648-653
+src/renderer/src/web/use-workshop-cost-metrics.ts
+  s_68938739270ec5::t_a28acf8312a049 30
+tests/web/skill-workshop.spec.ts
+  s_68938739270ec5::t_e8f8d5f44195db 37-42,109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "07315612e1b04b2ded42c892b4155f7a811e554e",
+  "prompts": {},
+  "sessions": {
+    "s_68938739270ec5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b22-13d4-7273-8982-f84cf732cbc0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

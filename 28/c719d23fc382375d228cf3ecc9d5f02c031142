@@ -1,0 +1,59 @@
+src/main/bmkb-bridge/bmkb-bridge-runtime.ts
+  s_0280a33dd8d611::t_d071dcb6d25734 5-8,20-21,35,38,47-54
+  s_0280a33dd8d611::t_158a9a6d387fc7 4
+src/main/node-runtime/managed-tool-resolution.ts
+  s_0280a33dd8d611::t_158a9a6d387fc7 1-87
+src/main/bmkb-bridge/bmkb-bridge-mcp.ts
+  s_0280a33dd8d611::t_d071dcb6d25734 49
+  s_0280a33dd8d611::t_158a9a6d387fc7 1
+src/main/node-runtime/shared-toolchain-entry.test.ts
+  s_0280a33dd8d611::t_d071dcb6d25734 57-64
+src/main/node-runtime/managed-tool-node-runtime.ts
+  s_0280a33dd8d611::t_e1c1071a982f2a 2-4,23-25,29-34,102-107,109-113,126-130
+  s_0280a33dd8d611::t_d071dcb6d25734 116-121
+  s_0280a33dd8d611::t_e3ae0b5b87659b 108,114-115,122-125
+src/main/o2/oxygen-cli-runtime.ts
+  s_0280a33dd8d611::t_a7cbb74ae4bd7e 3,9,49-52,54-57,78-104
+src/main/node-runtime/jdme-tool-resolution.test.ts
+  s_0280a33dd8d611::t_158a9a6d387fc7 1,18,65,88,90
+  s_0280a33dd8d611::t_cae80a7e2b625b 3,9,27-28,57,91
+  s_0280a33dd8d611::t_0de9812711ef8a 64,68-71
+  s_0280a33dd8d611::t_dd42905fd4fae8 2,4-8,10-17,19-26,29-56,58-63,74-82,84-87,89,92-109,119
+src/main/o2/oxygen-cli-install.ts
+  s_0280a33dd8d611::t_e3ae0b5b87659b 11,25,87-90
+  s_0280a33dd8d611::t_e1c1071a982f2a 2,12-13,22-24,26-27,38-40
+  s_0280a33dd8d611::t_cae80a7e2b625b 14-19,28-37
+src/main/node-runtime/shared-toolchain-entry.ts
+  s_0280a33dd8d611::t_a7cbb74ae4bd7e 25,57,60-62,76-83
+src/main/xingyun/xingyun-host-tool.ts
+  s_0280a33dd8d611::t_e3ae0b5b87659b 3-4,7-14
+src/main/o2/oxygen-cli-shared-binding.test.ts
+  s_0280a33dd8d611::t_305cfa66c5d7f7 5,8-12,15,64-67
+  s_0280a33dd8d611::t_d071dcb6d25734 13-14
+src/main/node-runtime/jd-npm-bundle.ts
+  s_0280a33dd8d611::t_e3ae0b5b87659b 10,22-24
+src/main/xingyun/local-xingyun-cli.ts
+  s_0280a33dd8d611::t_0de9812711ef8a 6,13
+src/main/node-runtime/managed-tool-install.ts
+  s_0280a33dd8d611::t_a7cbb74ae4bd7e 1-2,33-38,40-41,106-109,148,152-165,168,183-186
+  s_0280a33dd8d611::t_158a9a6d387fc7 39
+src/main/node-runtime/jdme-image-tool.ts
+  s_0280a33dd8d611::t_5863a6b47bfa14 1-13,29,31-45
+  s_0280a33dd8d611::t_e3ae0b5b87659b 14-28,30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "28c719d23fc382375d228cf3ecc9d5f02c031142",
+  "prompts": {},
+  "sessions": {
+    "s_0280a33dd8d611": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1febf-5fdb-7c81-bbc3-ef07f13c481e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+src/renderer/src/components/skills/SkillsPage.tsx
+  s_41d8aabad15d37::t_79a2cbdd6fb668 89,359
+src/renderer/src/components/skills/catalog/skills-page-view.ts
+  s_41d8aabad15d37::t_79a2cbdd6fb668 3,10,14,16,18,25,28
+  s_41d8aabad15d37::t_1313b0375500b4 12,26-27
+  s_41d8aabad15d37::t_35543d56daacc9 11,13,29-32
+src/cli/handlers/tool-catalog.ts
+  s_41d8aabad15d37::t_9eb0fe75c3f7db 59-69,77-81
+  s_41d8aabad15d37::t_1e8ff868574e65 20-21,30-33,56-58,70-71,76,82
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_41d8aabad15d37::t_24fed38aa6d0b3 7,251
+src/main/usage/skill-replay.ts
+  s_41d8aabad15d37::t_c6cb541e814cbd 74,77,103,106-107
+src/shared/session-usage/session-turn-usage.ts
+  s_41d8aabad15d37::t_c6cb541e814cbd 45
+src/main/usage/tool-center-skill-discovery.test.ts
+  s_41d8aabad15d37::t_9eb0fe75c3f7db 1-95,98-119,123-127
+  s_41d8aabad15d37::t_24fed38aa6d0b3 96-97,120-122
+src/main/core-desktop/desktop-core-composition.ts
+  s_41d8aabad15d37::t_ebbe1aaebfb0ec 38
+  s_41d8aabad15d37::t_79a2cbdd6fb668 275-277
+src/main/runtime/skills-mcp-launch.ts
+  s_41d8aabad15d37::t_b55c1a0eb090ca 26
+  s_41d8aabad15d37::t_e96734eb2a4776 1-25,27-30
+src/cli/specs/diagnostics.ts
+  s_41d8aabad15d37::t_1e8ff868574e65 56,66-68,70,74-75
+src/main/runtime/workspaces/workspace-structured-session-host.ts
+  s_41d8aabad15d37::t_332af94e2afa22 7,110
+src/main/runtime/rpc/methods/skills/tool-center-catalog.ts
+  s_41d8aabad15d37::t_e10bcccf22f558 21
+  s_41d8aabad15d37::t_9eb0fe75c3f7db 35-42
+  s_41d8aabad15d37::t_f29bad7e07c5ff 1-20,22-34,43-53
+src/main/runtime/rpc/methods/skills/skills.ts
+  s_41d8aabad15d37::t_93ee5fbd0b34ea 5,93
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_41d8aabad15d37::t_79a2cbdd6fb668 19,29-30,34,121-125,129
+src/shared/tool-center/tool-center-install-link.ts
+  s_41d8aabad15d37::t_1313b0375500b4 1-19
+src/renderer/src/components/native-chat/links/actions/use-native-chat-link-actions.ts
+  s_41d8aabad15d37::t_1313b0375500b4 8,72-78
+skills/find-skills/SKILL.md
+  s_41d8aabad15d37::t_d13ee42e16b3ac 3,9,12-13,16-17,20,25,32,50
+  s_b2fb3090591c63::t_5fff9158cb69cd 10-11
+src/main/runtime/rpc/methods/skills/tool-center-official-git-install.ts
+  s_41d8aabad15d37::t_a7881133239a60 1,4,33,52-67
+  s_41d8aabad15d37::t_9eb0fe75c3f7db 15-19
+src/shared/tool-center/tool-center-contract.ts
+  s_41d8aabad15d37::t_262ef5700cb758 59-66,69-70,82-89,96-100
+  s_41d8aabad15d37::t_1313b0375500b4 67-68
+src/renderer/src/store/slices/ui/ui-slice-task-actions.ts
+  s_41d8aabad15d37::t_1313b0375500b4 25
+src/renderer/src/components/skills/catalog/ToolCenterEntryPoints.test.tsx
+  s_41d8aabad15d37::t_3a7ed9c30f2a27 9-10,89-117
+  s_b2fb3090591c63::t_cba8f44ce73500 118
+src/main/skills/cloud/periodic-tool-catalog-rebuild.ts
+  s_41d8aabad15d37::t_79a2cbdd6fb668 1,46-48,50-51,53-55
+  s_41d8aabad15d37::t_1671eb6e5d0b67 4-11,13,29-30,32-33,41-43,57
+  s_41d8aabad15d37::t_3e49c9a45be5ce 2-3,12,14-28,31,34-40,44-45,49,52,56
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  s_41d8aabad15d37::t_a7881133239a60 11,231
+src/main/usage/session-context-cost.ts
+  s_41d8aabad15d37::t_9eb0fe75c3f7db 75-78
+  s_41d8aabad15d37::t_a7881133239a60 79-84
+src/cli/skills-mcp-server.ts
+  s_41d8aabad15d37::t_b55c1a0eb090ca 59
+  s_41d8aabad15d37::t_9eb0fe75c3f7db 32-33,43-44
+  s_41d8aabad15d37::t_e96734eb2a4776 1-31,34-42,45-58,60-62
+src/main/runtime/rpc/methods/skills/tool-center-official-git-cli.integration.test.ts
+  s_41d8aabad15d37::t_9eb0fe75c3f7db 189-199,216-224,233-235
+  s_41d8aabad15d37::t_12cdf3f62e90d0 12-13,212-213,230
+  s_41d8aabad15d37::t_84bc8a15568311 7-8,10-11,14-16,97-99,157,164-183,185-188,200-211,214-215,225-229,231-232,236-237
+  s_41d8aabad15d37::t_ba23dfce81211f 184
+src/main/runtime/assistant-cli-mcp-launch.ts
+  s_41d8aabad15d37::t_332af94e2afa22 7
+src/main/core-desktop/desktop-core-shutdown.ts
+  s_41d8aabad15d37::t_ebbe1aaebfb0ec 59-60
+src/main/skills/cloud/tool-catalog-cloud.ts
+  s_41d8aabad15d37::t_262ef5700cb758 48,64,78-87
+  s_41d8aabad15d37::t_362ba43731f790 88-90
+src/main/usage/tool-center-skill-discovery.ts
+  s_41d8aabad15d37::t_1313b0375500b4 13,59-62
+  s_41d8aabad15d37::t_9eb0fe75c3f7db 166
+  s_41d8aabad15d37::t_4218d418374f4e 1-12,14-58,63-165,167
+src/main/usage/skill-catalog-usage.ts
+  s_41d8aabad15d37::t_c6cb541e814cbd 54-58
+src/cli/cli-main.ts
+  s_41d8aabad15d37::t_332af94e2afa22 82-85
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  s_41d8aabad15d37::t_ba23dfce81211f 142,163
+src/main/runtime/rpc/methods/skills/tool-center-agent-caller.ts
+  s_41d8aabad15d37::t_93ee5fbd0b34ea 4-12
+src/main/runtime/rpc/methods/skills/tool-center-skill-operations.ts
+  s_41d8aabad15d37::t_332af94e2afa22 20,48-56,65,91
+src/main/core-desktop/desktop-core.ts
+  s_41d8aabad15d37::t_ebbe1aaebfb0ec 68
+src/shared/tool-center/platform-skill-policy.ts
+  s_41d8aabad15d37::t_c6cb541e814cbd 40
+src/renderer/src/web/skill-workshop-usage.ts
+  s_41d8aabad15d37::t_c6cb541e814cbd 29
+src/main/runtime/rpc/methods/skills/tool-center-catalog-cli.integration.test.ts
+  s_41d8aabad15d37::t_9eb0fe75c3f7db 109-124,126,128-130
+  s_41d8aabad15d37::t_b55c1a0eb090ca 98
+  s_41d8aabad15d37::t_caee307f68a712 6-7,10-11,97,99-107,125,127,131-134
+  s_41d8aabad15d37::t_24fed38aa6d0b3 108
+docs/design/baymax-skill-landing-plan.md
+  s_41d8aabad15d37::t_4aeae0ad65c395 146-156,162-173,189,199,206,217,223,227,235,244,272
+resources/skills/current-manifest.json
+  s_b2fb3090591c63::t_c8a43d0f674659 119,123,126-128
+resources/skills/released-digests.json
+  s_b2fb3090591c63::t_ac615e84f2b2c3 99,101
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_b2fb3090591c63::t_85440cb046b766 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d9c5bd976a8c0e1c323263762301f711261819d2",
+  "prompts": {},
+  "sessions": {
+    "s_41d8aabad15d37": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a245ec-27b9-71d1-a991-e75125f74d76",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b2fb3090591c63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa8-f662-7841-913a-d7214421c2ce",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

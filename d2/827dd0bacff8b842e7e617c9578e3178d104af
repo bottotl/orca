@@ -1,0 +1,24 @@
+src/main/orcad/daemon/orcad-daemon-retirement.ts
+  h_851b282587dcc2 9-12,25,27-36,38,40
+src/main/orcad/diagnostics/orcad-terminal-census.test.ts
+  h_851b282587dcc2 32-36,453,468-469,476,484
+src/main/orcad/host-lifecycle/idle-exit/orcad-managed-idle-exit-host.ts
+  h_851b282587dcc2 84-90,100-102
+src/main/orcad/host-lifecycle/idle-exit/orcad-managed-idle-exit.test.ts
+  h_851b282587dcc2 1-69
+src/main/orcad/host-lifecycle/idle-exit/orcad-managed-idle-exit.ts
+  h_851b282587dcc2 1-2,41-45,76-77,79-84
+src/main/runtime/rpc/server/runtime-rpc-idle-passive-control.test.ts
+  h_851b282587dcc2 174-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d2827dd0bacff8b842e7e617c9578e3178d104af",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

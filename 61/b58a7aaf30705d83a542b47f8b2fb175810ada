@@ -1,0 +1,135 @@
+src/renderer/src/components/status-bar/ManagedToolInstallSegment.test.tsx
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 2,25-30,33-34,37,61-91
+src/renderer/src/components/dots/DotsWorklineCreateDialog.test.tsx
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 130-153
+src/renderer/src/components/dots/DotsAssistantReconnectButton.tsx
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-91
+src/renderer/src/components/dots/DotsNewWorklineDialog.tsx
+  s_57b14c782bb827::t_877f58179a8146 1-5,8-9,19-20,33-34,43-66,70-88
+src/renderer/src/components/native-chat/NativeChatBotHomeScope.tsx
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 13,16-18,28-29,35-36,83-89
+src/main/runtime/rpc/methods/bots-kickoff.test.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-110
+src/renderer/src/components/dots/DotsPage.test.tsx
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 24-52,105-139
+src/main/runtime/rpc/methods/magpie-gateways.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-2,27-32
+src/main/magpie/gateway-service.test.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1,158-176
+src/renderer/src/components/bots/BotAgentLaunchPicker.tsx
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 68
+src/main/plugins/plugin-assistant-creation.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-5,7,78-82,85-92
+src/cli/discovery/root-help-text-primary.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 12
+src/main/core-desktop/desktop-core-composition.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 225-229
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 384,465,1674,1907
+src/renderer/src/components/bots/use-bot-agent-setup.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 66-68,77
+src/shared/magpie-inference.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 45-47,89-100
+src/main/plugins/dots-welcome.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-2
+src/renderer/src/components/agent/agent-launch-setup-state.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 10,198-199,201-203
+src/main/runtime/assistant-native-session-creation.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 3-4,14,16-27,31-53
+src/main/runtime/assistant-native-welcome-recovery.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-81
+src/renderer/src/components/baymax-doctor/BaymaxDoctorButton.tsx
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 97-139
+src/main/baymax-doctor/magpie-inference-check.test.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-83
+src/main/plugins/native-assistant-identity.test.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 170-184
+src/renderer/src/components/native-chat/native-chat-bot-kickoff-view.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 30,47-48,106
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_57b14c782bb827::t_877f58179a8146 24619
+src/cli/handlers/diagnostics.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-4,21-32
+src/main/plugins/plugin-assistant-record.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 98-100
+src/renderer/src/components/bots/BotFirstScreen.tsx
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-4,11-12,52-60,63,128,133,177-187,191-202,204-205,207-233,235-264,273,287,291,318-323
+src/shared/bot-types.ts
+  s_57b14c782bb827::t_877f58179a8146 22,67-68
+src/renderer/src/components/baymax-doctor/BaymaxDoctorButton.test.tsx
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-38
+src/main/runtime/assistant-work-model-selection.test.ts
+  s_57b14c782bb827::t_56e69287beb00a 14,18
+  s_57b14c782bb827::t_62f912347270ac 17,19-20
+src/main/magpie/routing-presets.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-5,36-51,67-78
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.test.tsx
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 139,208,233,258
+src/cli/specs/diagnostics.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 6-11
+src/main/magpie/inference-launch.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1,30,34,104
+src/main/runtime/rpc/methods/bots-kickoff.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-2,8-15,37-45,90-154
+src/main/bots/bot-chat-session.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 39,356-357
+src/shared/rpc-contract/baymax-doctor-params.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-20
+src/main/baymax-doctor/magpie-inference-check.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-74
+src/shared/rpc-contract/bots-params.ts
+  s_57b14c782bb827::t_877f58179a8146 252-255
+src/shared/agent-launch/choices/environment-default-inference-route.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 2-4,21,24,72-75
+src/main/runtime/rpc/methods/bots-agent-choices.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 84
+src/shared/agent-launch/choices/environment-default-inference-route.test.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 18,24-25
+src/renderer/src/components/bots/use-bot-agent-choices.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 30
+src/main/runtime/assistant-native-welcome-recovery.test.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-90
+src/renderer/src/components/dots/use-native-assistant-auto-create.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 11,14,18-20,22,25-28
+src/main/bots/bot-start-options.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 5-6,31-46
+src/renderer/src/components/dots/DotsPage.tsx
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 17,25-29,178-182,258,308-313,318-323,326-331
+src/renderer/src/i18n/locales/zh.json
+  s_57b14c782bb827::t_877f58179a8146 27287,28897,30639-30641
+src/renderer/src/i18n/locales/en.json
+  s_57b14c782bb827::t_877f58179a8146 33552,34134,35358-35360
+src/shared/native-chat/input/session-options/native-chat-session-option-labels.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1,122
+src/cli/core-handler-groups.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 69
+src/main/bots/bot-kickoff-retry.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 22,26-33,79,103-106
+src/renderer/src/components/bots/BotFirstScreen.fixture.tsx
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 93-105,111,132-136
+  s_57b14c782bb827::t_da4ed2611d97a5 110
+src/shared/agent-launch/picker/agent-launch-picker-catalog.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 24,176-180
+src/main/runtime/assistant-native-startup.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-32
+src/renderer/src/components/status-bar/ManagedToolInstallSegment.tsx
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1,124-126,188-190,196-209
+src/main/baymax-doctor/baymax-doctor.ts
+  s_57b14c782bb827::t_f8e40b7d3a2e6f 1-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "61b58a7aaf30705d83a542b47f8b2fb175810ada",
+  "prompts": {},
+  "sessions": {
+    "s_57b14c782bb827": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20c2c-9722-7c03-98eb-a8e83f93987d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

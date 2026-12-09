@@ -1,0 +1,19 @@
+pnpm-workspace.yaml
+  s_45a91cf7c4f90c::t_fb2044cedb19a5 121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "727537d6ef33a3e9c15c19481a9c457c4d18fdac",
+  "prompts": {},
+  "sessions": {
+    "s_45a91cf7c4f90c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c58-6e28-79d0-b9aa-04cfeb36e337",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,116 @@
+src/renderer/src/components/multica/issue-followers.tsx
+  s_8d72c15822336d::t_1dfb2da4927b87 51,59,67-68
+src/renderer/src/components/expert-teams/use-expert-team-member-states.ts
+  s_8d72c15822336d::t_c26facb768c9f5 55-57
+src/renderer/src/components/skills/O2SkillBrowser.tsx
+  s_b287b36cdcfda0::t_3e741dd1024007 51-53
+src/renderer/src/web/ExternalEmbedApp.tsx
+  s_b287b36cdcfda0::t_a35d3804dbc38d 204
+src/renderer/src/components/onex/OnexImportDialog.tsx
+  s_b287b36cdcfda0::t_78470a6e1515d6 162-163
+src/renderer/src/components/multica/cloud-issue-page.tsx
+  s_b287b36cdcfda0::t_634d3b5874c11e 181
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_b287b36cdcfda0::t_f9fccb7e8d99cd 134,184-186,190
+src/renderer/src/components/missions/use-native-cloud-board.ts
+  s_8d72c15822336d::t_7317f194bf0375 91
+src/renderer/src/components/settings/MagpieWebButton.tsx
+  s_8d72c15822336d::t_68efe1e39e42ad 52-71,73-78,80-88,90-94
+src/renderer/src/components/missions/MissionProfileEditor.tsx
+  s_8d72c15822336d::t_c07fd00dff1a59 75
+src/renderer/src/components/group-chat/GroupSpacePicker.tsx
+  s_8d72c15822336d::t_cf39a0eaa05fbb 87
+src/renderer/src/components/shared-context/SharedContextBindingDialog.tsx
+  s_8d72c15822336d::t_27fdcedbd3ba8b 63
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_b287b36cdcfda0::t_035c8e892ee3c8 199
+src/renderer/src/components/coding/use-coding-connection.ts
+  s_8d72c15822336d::t_38cbe6d6751bdd 138-150,159
+src/renderer/src/components/group-chat/use-group-conversation.ts
+  s_b287b36cdcfda0::t_f9fccb7e8d99cd 131
+src/renderer/src/components/native-chat/AssistantConversationCard.tsx
+  s_b287b36cdcfda0::t_9993883a6dc638 95
+src/renderer/src/components/new-workspace/AddFolderWorkspaceProjectsDialog.tsx
+  s_b287b36cdcfda0::t_9356352b5ed9b3 154-155,160
+src/renderer/src/components/multica/session-issue-knowledge-send.tsx
+  s_b287b36cdcfda0::t_f9fccb7e8d99cd 165-170,176-179
+src/renderer/src/components/oxygense/use-oxygense-connection.ts
+  s_b287b36cdcfda0::t_9afe9769cbeafb 64
+src/renderer/src/components/magpie/OxygenModelConnectButton.tsx
+  s_8d72c15822336d::t_532d2b27156353 59-85
+src/renderer/src/components/onex/OnexImportProgress.tsx
+  s_b287b36cdcfda0::t_c1cf8408e6e808 45
+src/renderer/src/components/terminal-pane/TerminalShareDialog.tsx
+  s_8d72c15822336d::t_402cecaf3be96a 55
+src/renderer/src/components/shared-context/SharedContextInvitationAccept.tsx
+  s_8d72c15822336d::t_4bb2fef0656f5d 65
+src/renderer/src/components/multica/issue-execution-dialog.tsx
+  s_b287b36cdcfda0::t_06f026c96daf1d 134,164
+src/renderer/src/web/CloudWorkbench.tsx
+  s_8d72c15822336d::t_688cfbcbe93842 84-99,101-120
+src/renderer/src/components/coding/coding-repository-picker.tsx
+  s_8d72c15822336d::t_421bec38f34601 59-61
+src/renderer/src/components/sidebar/useAddRepoContainingGitFlow.ts
+  s_8d72c15822336d::t_fc2dbf6ab2334e 40-43,46-70
+src/renderer/src/components/dots/use-dots-lifecycle.ts
+  s_8d72c15822336d::t_cf39a0eaa05fbb 36-38
+src/renderer/src/components/expert-teams/use-expert-team-room.ts
+  s_8d72c15822336d::t_2abb8faa4f4a2e 37
+src/renderer/src/components/multica/use-issue-subtasks.tsx
+  s_8d72c15822336d::t_80f913eb6ceac3 72
+src/renderer/src/components/missions/MissionDelegationInput.tsx
+  s_8d72c15822336d::t_66dce0f48a57b5 54-66,68-87
+src/renderer/src/components/magpie/JoyCodeModelConnectButton.tsx
+  s_8d72c15822336d::t_532d2b27156353 59-85
+src/renderer/src/components/dots/NativeAssistantComputerList.tsx
+  s_b287b36cdcfda0::t_f9fccb7e8d99cd 66
+src/renderer/src/components/missions/MissionPackManager.tsx
+  s_8d72c15822336d::t_2be0f0c7d0fd82 173
+src/renderer/src/components/multica/cloud-issue-jme-panel.tsx
+  s_8d72c15822336d::t_5d7bf5edbad455 79
+src/renderer/src/components/multica/use-cloud-issue-read.ts
+  s_8d72c15822336d::t_0d6c892dd977bd 24-26
+src/renderer/src/components/multica/issue-detail-menu.tsx
+  s_8d72c15822336d::t_c8083ebd96ab4b 175
+src/renderer/src/components/multica/issue-review-attachments.tsx
+  s_8d72c15822336d::t_212c658bdff0a2 123
+src/renderer/src/components/shared-context/SharedContextWorkspaceOptions.tsx
+  s_8d72c15822336d::t_8060f388368c23 71
+src/renderer/src/components/group-chat/GroupThreadCardActions.tsx
+  s_b287b36cdcfda0::t_0858b842fad573 81
+src/renderer/src/components/sidebar/KnowledgeSidebarEntry.tsx
+  s_8d72c15822336d::t_e47738abdf4304 48
+src/renderer/src/components/multica/xteam-conversation.tsx
+  s_8d72c15822336d::t_f9e59564bd80d4 121-127,134
+src/renderer/src/components/group-chat/GroupSquadRenameAction.tsx
+  s_8d72c15822336d::t_827c38f055b5ab 72-73
+  s_8d72c15822336d::t_cf39a0eaa05fbb 60-71
+src/renderer/src/components/group-chat/GroupThreadNavigation.tsx
+  s_8d72c15822336d::t_3d8909cef28bbc 69,95-98,102
+src/renderer/src/components/multica/roles/use-role-capability-catalog.ts
+  s_8d72c15822336d::t_e2b230180b0f99 85-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c5abe8c9cd768333d1acb93bea1b839cf403a12b",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b287b36cdcfda0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf24-76c2-7533-bc3e-6759cc0a7d38",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

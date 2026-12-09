@@ -1,0 +1,39 @@
+.gitattributes
+  s_dcff65246c78c5::t_0675d2cad6d1c1 92
+config/scripts/static-analysis/renderer-styles/check-has-restyle-scope.mjs
+  s_dcff65246c78c5::t_ee456dbaae837d 20
+src/main/usage/official-skill-quality.test.ts
+  s_dcff65246c78c5::t_fe41307c9319c6 323
+src/renderer/src/components/team-knowledge/multica-adapter/agents-directory.test.ts
+  s_dcff65246c78c5::t_fbe1ab24891f38 1-57
+src/renderer/src/components/team-knowledge/multica-adapter/agents-directory.ts
+  s_dcff65246c78c5::t_269bf47127faad 8,50-51,53,56-82
+src/renderer/src/components/team-knowledge/multica-adapter/bot-agent-avatar-url.test.ts
+  s_dcff65246c78c5::t_63a9fd6cc2c56b 1-73
+src/renderer/src/components/team-knowledge/multica-adapter/bot-agent-avatar-url.ts
+  s_dcff65246c78c5::t_2183b09c08081e 1-33
+src/renderer/src/components/team-knowledge/multica-adapter/editor-overlay-theme.test.ts
+  s_dcff65246c78c5::t_51168c88b82b0e 1-34
+src/renderer/src/components/team-knowledge/multica-adapter/editor-overlay-theme.ts
+  s_dcff65246c78c5::t_c73f95dcc16ede 1-55
+src/renderer/src/components/team-knowledge/multica-adapter/multica-theme-adapter.css
+  s_dcff65246c78c5::t_61b198a288a523 1-45
+src/renderer/src/components/team-knowledge/multica-adapter/providers.tsx
+  s_dcff65246c78c5::t_88c3e249a2fc11 15,20,38,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "20034a83b04533e1dba92a103d6e68647ff9b1cb",
+  "prompts": {},
+  "sessions": {
+    "s_dcff65246c78c5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "b3c862c4-5b98-4fff-9762-168e24b388d6",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

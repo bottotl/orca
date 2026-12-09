@@ -1,0 +1,25 @@
+src/main/runtime/dots-watchdog-observation.ts
+  s_4937023feae624::t_f2664fca61fcdc 1,15-16,41
+src/main/runtime/runtime-assistant-automations.ts
+  s_4937023feae624::t_f2664fca61fcdc 99
+docs/dots-general-implementation.md
+  s_4937023feae624::t_02320ef958e834 28,34
+docs/dots-v5-cloud-release.md
+  s_4937023feae624::t_a3db04ad70eb51 32-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9434e21a7ca622e1256c6aa8edf63e7150475f4d",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

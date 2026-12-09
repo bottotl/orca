@@ -1,0 +1,149 @@
+src/cli/automations/automation-wait-label.test.ts
+  s_1616acc807a00e::t_598ec45de51a34 13-16
+src/cli/automations/automation-watch-pr.test.ts
+  s_1616acc807a00e::t_d8253d597a8054 73-87
+src/cli/automations/automation-watch-pr.ts
+  s_1616acc807a00e::t_d983bd941e4797 8,75-79,90-98,103
+src/cli/automations/automations.ts
+  s_1616acc807a00e::t_f46f489132f2fc 188-189
+src/cli/handlers/orchestration-worker-cli.test.ts
+  s_1616acc807a00e::t_dd10842d1bcfa0 15-18,309-338
+src/cli/orchestration/workers/worker-launch-handler.ts
+  s_1616acc807a00e::t_5c3f7c3cb927b0 12,34-37,64-67,69-75,100,120-121,129
+src/cli/skills/bundled-skill-guides.ts
+  s_1616acc807a00e::t_c04954380720ab 417-423
+src/cli/skills/load-managed-skill-command.ts
+  s_1616acc807a00e::t_ded664a971e793 7-10,42,47,49-53
+src/cli/specs/automations.ts
+  s_1616acc807a00e::t_b6fc716903c8c3 119-120
+src/main/automations/bot-automation-launch.test.ts
+  s_1616acc807a00e::t_34b7620a21e39b 257,263,266,285-287
+src/main/bots/bot-managed-skill-launch.ts
+  s_1616acc807a00e::t_0d4e8f52c0b1ce 22,40,51,56,68,86-87,89-99,220-221,228,246-248
+src/main/bots/bot-preamble.ts
+  s_1616acc807a00e::t_8e81b3dcf54759 185
+src/main/bots/bot-structured-session-wiring.ts
+  s_1616acc807a00e::t_30d1a58218963f 80-84,166,175,183,201,205
+src/main/bots/runtime-bot-managed-skill-launch.ts
+  s_1616acc807a00e::t_cd53bcdcd92bf7 15,23-24,33,53-56
+src/main/native-chat/native-chat-skill-roots.ts
+  s_1616acc807a00e::t_33c413b4d53822 18,62-63
+src/main/runtime/agent-session/installation/structured-agent-session-runtime-contract.ts
+  s_1616acc807a00e::t_c6fe228ee85e71 115-119
+src/main/runtime/agent-session/launch/compose-structured-agent-launch.ts
+  s_1616acc807a00e::t_87b4d975343e0e 4,130-141,190-192,249
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  s_1616acc807a00e::t_af42776165b3ef 88-92,103-106
+src/main/runtime/background-jobs/background-job-polling.test.ts
+  s_1616acc807a00e::t_5208b3cc65ee1d 1-81
+src/main/runtime/background-jobs/background-job-service.ts
+  s_1616acc807a00e::t_47f18e03334a84 51,58,116-136
+src/main/runtime/orca-runtime-bot-session-host.ts
+  s_1616acc807a00e::t_77d2f5a8bb02cb 64,67
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_1616acc807a00e::t_98738b60cd7055 1553,1564
+src/main/runtime/rpc/methods/background-jobs.ts
+  s_1616acc807a00e::t_55c7a54281ec67 50-55
+src/main/runtime/rpc/methods/orchestration/messaging/finished-worker-mail.ts
+  s_1616acc807a00e::t_0744f97bbb8b23 63-68,79
+src/main/runtime/rpc/methods/orchestration/messaging/orchestration-send-method-handler.ts
+  s_1616acc807a00e::t_20b0b953eacf21 68,201-203,262,271-272
+src/main/runtime/rpc/methods/orchestration/messaging/send-point-to-point.ts
+  s_1616acc807a00e::t_56e36e758f8078 30,35,42,56,68-71,84,95,116-117
+src/main/runtime/rpc/methods/orchestration/messaging/tracing-worker-report.test.ts
+  s_1616acc807a00e::t_ac61af29bca7e0 1-130
+src/main/runtime/rpc/methods/orchestration/messaging/tracing-worker-report.ts
+  s_1616acc807a00e::t_0751d24db8cff2 1-63
+src/main/runtime/rpc/methods/orchestration/worker/start/launch/worker-start-validation.ts
+  s_1616acc807a00e::t_f398686242cbb8 20,89
+src/main/runtime/rpc/methods/orchestration/worker/start/local-worker-start-dispatch.ts
+  s_1616acc807a00e::t_a5b87b3f870047 28,125,157
+src/main/runtime/rpc/methods/orchestration/worker/start/worker-model-option-seed.test.ts
+  s_1616acc807a00e::t_195fd5603885cb 36,88-104,355
+src/main/runtime/rpc/methods/skills/baymax-persona-methods.ts
+  s_1616acc807a00e::t_514736c20c060a 1-49
+src/main/runtime/rpc/methods/skills/skills.ts
+  s_1616acc807a00e::t_b9f9f28e01a8c3 45,93
+src/main/runtime/rpc/methods/skills/workbench-skill-context.ts
+  s_1616acc807a00e::t_614011374a867d 6-7,16
+src/main/runtime/rpc/methods/skills/workbench-skill-directory.ts
+  s_1616acc807a00e::t_863e168ddc12d2 1-23
+src/main/runtime/structured-agent-launch-sources.ts
+  s_1616acc807a00e::t_dec86027b0d50f 74,77-78
+src/main/skills/session-config/baymax-session-config.test.ts
+  s_1616acc807a00e::t_fef068dee570db 41,53-142
+src/main/skills/session-config/baymax-session-config.ts
+  s_1616acc807a00e::t_ba306472bb69f8 8-15,28-30,34-40,54,60,63-84,86-87,91-128,130,167
+src/main/skills/session-config/baymax-workbench-skills.integration.test.ts
+  s_1616acc807a00e::t_a4eb9097ce3e58 1,26,29-30,32,73-109,113-154,225-226,228-233,258-260,263-272
+src/main/skills/session-config/resolve-baymax-session-skills.ts
+  s_1616acc807a00e::t_43d217eda9e76d 1,13-19,24-25,29-31,34,46-53,78-89,98-103,118-126,137-166
+src/main/skills/tool-center/load-managed-skill.ts
+  s_1616acc807a00e::t_c1d18b6763747b 4,30,35,42-45,56-57
+src/main/skills/tool-center/load-skill-prerequisite.test.ts
+  s_1616acc807a00e::t_385a829ace72b6 1-121
+src/main/skills/tool-center/load-skill-prerequisite.ts
+  s_1616acc807a00e::t_3091006f95fa89 1-58
+src/main/skills/tool-center/plugin-tool-center-skill.test.ts
+  s_1616acc807a00e::t_5c7b6711f5130c 302-316,342-350
+src/main/skills/tool-center/run-managed-skill-script.ts
+  s_1616acc807a00e::t_c4e3051e6c244b 1-61
+src/main/usage/session-context-cost.ts
+  s_1616acc807a00e::t_5000b49219ff42 21,29,77-83,259,289-294
+src/main/usage/session-skill-cost-samples.ts
+  s_1616acc807a00e::t_88a5c04ea2f3ab 1-4,128-176
+src/renderer/src/components/skills/SkillsPage.tsx
+  s_1616acc807a00e::t_1b933250f87f44 358
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_1616acc807a00e::t_04ec3088034a18 28-29,34,39,147
+src/renderer/src/components/skills/catalog/ToolCenterEntryPoints.test.tsx
+  s_1616acc807a00e::t_713c11ebd38b4d 12,89-95,168-208
+src/renderer/src/components/skills/catalog/ToolCenterPersonaEditor.tsx
+  s_1616acc807a00e::t_c9c2239111aa0c 1-107
+src/renderer/src/components/skills/catalog/ToolCenterPersonas.tsx
+  s_1616acc807a00e::t_6ed1392e181e83 1-212
+src/renderer/src/components/skills/catalog/ToolCenterSessionSkills.tsx
+  s_1616acc807a00e::t_fdf0275b214a6d 9-10,18,53
+src/renderer/src/components/skills/catalog/use-tool-center-workbench-id.ts
+  s_1616acc807a00e::t_ba050263827de5 1-14
+src/renderer/src/i18n/locales/en.json
+  s_1616acc807a00e::t_ef955d145fd5fb 40625,40635
+src/renderer/src/i18n/locales/zh.json
+  s_1616acc807a00e::t_27f9db179aeab9 34086,34096
+src/renderer/src/web/CloudSkillWorkshopAuthoring.tsx
+  s_1616acc807a00e::t_eb0a3e2f73cca5 59,97-99
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_1616acc807a00e::t_a504e034e8abb4 351,361-362
+src/renderer/src/web/skill-workshop-spec.ts
+  s_1616acc807a00e::t_233c2805307ade 9-10,22,54-62,85,115-116,147-151,157
+src/shared/orchestration/orchestration-runtime-capabilities.ts
+  s_1616acc807a00e::t_c13b48b91f3595 13-14,109
+src/shared/orchestration/workers/tracing-worker.ts
+  s_1616acc807a00e::t_714f2d37b599ae 1-16
+src/shared/rpc-contract/orchestration/orchestration-worker-start-params.ts
+  s_1616acc807a00e::t_183452eebd9d2a 22,67-83
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_1616acc807a00e::t_54ed141fe37ace 1195,3017,3028
+src/shared/rpc-contract/skills/baymax-personas.ts
+  s_1616acc807a00e::t_71878bc6385a31 1-35
+src/shared/rpc-contract/skills/skills-load-params.ts
+  s_1616acc807a00e::t_c880a91fe69140 30-31,34
+src/shared/session-usage/session-context-cost.ts
+  s_1616acc807a00e::t_164397d1fe650e 59-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2953f004eca2267903b39517f9e6e76fb90a681e",
+  "prompts": {},
+  "sessions": {
+    "s_1616acc807a00e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4d-5b21-7790-8dc1-37624dd9aafd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+config/main-blocking-helper-baseline.txt
+  s_88a32524fd3a59::t_6090280a754877 1153
+docs/reference/plugin-authoring.md
+  s_88a32524fd3a59::t_45536be80a6638 720-754
+docs/reference/plugin-catalog.md
+  s_88a32524fd3a59::t_818307c70e8f6f 111
+docs/reference/plugin-host-api.md
+  s_88a32524fd3a59::t_43afff6fd3e732 410
+docs/reference/plugin-manifest.md
+  s_88a32524fd3a59::t_cfb0d4c9323a2f 43,290
+docs/schemas/plugins/orca-catalog.v2.schema.json
+  s_88a32524fd3a59::t_5c177d2c065476 584
+docs/schemas/plugins/orca-plugin.v2.schema.json
+  s_88a32524fd3a59::t_e605ef503f6a09 275-294
+skill-guides/orca-plugin-authoring.md
+  s_88a32524fd3a59::t_e95c7350e68cb1 49-57
+skill-guides/orca-plugin-authoring/references/manifest.md
+  s_88a32524fd3a59::t_53a70d2bd5f90e 46,67
+src/cli/skills/bundled-skill-guides.ts
+  s_88a32524fd3a59::t_169bd934f003de 6092-6100,6743,6764
+src/main/plugins/artifacts/plugin-artifact-validation.ts
+  s_88a32524fd3a59::t_98c04cd66a1f79 6,127-130,288
+src/main/plugins/artifacts/plugin-declarative-content-integrity.ts
+  s_88a32524fd3a59::t_1c4587f3476b0a 18
+src/main/plugins/artifacts/plugin-manifest-file.ts
+  s_88a32524fd3a59::t_6312f985157050 4-5,11-13,15-39,42,47
+src/main/plugins/artifacts/plugin-skill-group.ts
+  s_88a32524fd3a59::t_fd4dd4bf57077e 1-62
+src/main/plugins/catalog/plugin-marketplace-installer.ts
+  s_88a32524fd3a59::t_3ba6266a08584c 126-127
+src/main/plugins/catalog/plugin-marketplace-skill-preview.ts
+  s_88a32524fd3a59::t_22c91ab89fd175 1-14
+src/main/plugins/discovery/plugin-discovery.ts
+  s_88a32524fd3a59::t_9bb69416162f56 30-34,108-110,112
+src/main/plugins/installation/plugin-install.ts
+  s_88a32524fd3a59::t_32c127113b295d 3,30-33,58-67
+src/main/plugins/plugin-marketplace-installer.test.ts
+  s_88a32524fd3a59::t_91e1d8cdb6009b 2,17,50-51,87-107,198,213,229,459-489,491-493,496-533,535-559,561-594,597-624
+src/main/runtime/agent-session/installation/native-chat-default-skills.test.ts
+  s_88a32524fd3a59::t_4e6afb4eb9df2c 9-10,53-63
+src/main/runtime/rpc/methods/plugins/plugin-install-methods.ts
+  s_88a32524fd3a59::t_8738d3552bb637 163-170
+src/main/skills/bundled-skill-install/always-on-skills.ts
+  s_88a32524fd3a59::t_79592af479e701 2-4,10-31
+src/main/skills/cloud/tool-catalog-cloud.ts
+  s_88a32524fd3a59::t_a38fdf9258bfd4 48
+src/main/skills/tool-center/execution-host-tool-catalog.ts
+  s_88a32524fd3a59::t_a7b157fae96b31 10,18-31,44-64,67,69,72-74
+src/main/skills/tool-center/plugin-tool-center-skill.ts
+  s_88a32524fd3a59::t_5d36901caa5bc1 5-10,23-66,91,107-114,136,154-158
+src/renderer/src/components/plugins/page/PluginAddsSection.tsx
+  s_88a32524fd3a59::t_528c633c380c40 94,266
+src/renderer/src/components/plugins/presentation/plugin-access-profile.ts
+  s_88a32524fd3a59::t_9b6f949a47ffdc 67
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_88a32524fd3a59::t_e9dc813e6fc36f 21,51,70-72,105,121-132,256-257,362,376-377,382-385
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  s_88a32524fd3a59::t_2870417b137d72 139,146-149,162,167,172-180
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_88a32524fd3a59::t_b756979924ac01 14,44,47,58-74,161-162,168,175-189,193,259-261
+src/renderer/src/components/skills/catalog/ToolCenterPluginInstall.test.tsx
+  s_88a32524fd3a59::t_4d86db03e191ec 25-47,49-55,57-95,97-115
+src/renderer/src/components/skills/catalog/ToolCenterPluginInstall.tsx
+  s_88a32524fd3a59::t_74126baa8e6329 38,53-62,159,198,207-208,269
+src/renderer/src/components/skills/catalog/ToolCenterXTeamBrowse.test.tsx
+  s_88a32524fd3a59::t_d5f8fdcb805d95 98-100
+src/renderer/src/i18n/locales/en.json
+  s_88a32524fd3a59::t_ea74eedc1a5b70 40786,40789-40790,40792
+src/renderer/src/i18n/locales/zh.json
+  s_88a32524fd3a59::t_09d61c88b991d0 34265,34268-34269,34271,34300-34303,34305
+src/shared/plugins/contributions/plugin-contribution-points.ts
+  s_88a32524fd3a59::t_b705d39332a07f 3,50-51,84,95,115,150-155,294
+src/shared/plugins/contributions/plugin-contribution-summary.ts
+  s_88a32524fd3a59::t_e077b68b9f8c73 92
+src/shared/plugins/manifest/plugin-schema-field-docs.ts
+  s_88a32524fd3a59::t_10073c7d5ae0f3 8-9
+src/shared/tool-center/platform-skill-policy.test.ts
+  s_88a32524fd3a59::t_e3951cf5880cd9 2,19-28
+src/shared/tool-center/platform-skill-policy.ts
+  s_88a32524fd3a59::t_e22a7332c2ec66 9,63-80
+src/shared/tool-center/tool-center-contract.ts
+  s_88a32524fd3a59::t_40448f4d49f9a4 84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "879e5131ee85668224e719acc05723b85704375c",
+  "prompts": {},
+  "sessions": {
+    "s_88a32524fd3a59": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4d-69e0-73d1-9340-e14635a213c2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

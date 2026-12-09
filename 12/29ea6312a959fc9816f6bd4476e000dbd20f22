@@ -1,0 +1,20 @@
+config/packaged-runtime-node-modules.cjs
+  s_55b971db7eebb2::t_067dfc2e0180fe 165
+  s_55b971db7eebb2::t_4a553d00f4984e 162-164,166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1229ea6312a959fc9816f6bd4476e000dbd20f22",
+  "prompts": {},
+  "sessions": {
+    "s_55b971db7eebb2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2168e-7b71-7531-86b5-8d2484e412c0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

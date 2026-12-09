@@ -1,0 +1,57 @@
+docs/jd-tool-entry-support.md
+  s_fb4bce46d555d2::t_c0490099143912 1-12
+src/main/oxygense/oxygense-connection.ts
+  s_fb4bce46d555d2::t_36d74eabc0f52d 8-10,12-13,81,93-97
+  s_fb4bce46d555d2::t_adc4990e1a3e58 11,83-84,86
+src/renderer/src/components/oxygense/OxygenSeConnection.test.tsx
+  s_fb4bce46d555d2::t_e173a2113972b2 44,59-60,63-99
+src/main/node-runtime/managed-tool-install.ts
+  s_fb4bce46d555d2::t_36d74eabc0f52d 149-152,197,208-211,215-217
+src/main/ipc/single-flight-promise.ts
+  s_fb4bce46d555d2::t_36d74eabc0f52d 2-4,6,13
+src/main/node-runtime/oxygense-install.ts
+  s_fb4bce46d555d2::t_36d74eabc0f52d 75,86-88
+src/main/node-runtime/oxygense-install.test.ts
+  s_fb4bce46d555d2::t_e173a2113972b2 30-35
+src/main/node-runtime/oxygense-readiness.ts
+  s_fb4bce46d555d2::t_36d74eabc0f52d 2-5,22-25,28-30,33,35
+src/renderer/src/components/oxygense/use-oxygense-connection.ts
+  s_fb4bce46d555d2::t_8d7f37d69e076e 24,52-54,88-90,142
+src/main/oxygense/oxygense-connection-prepare.ts
+  s_fb4bce46d555d2::t_36d74eabc0f52d 3,7,10-11,18-37
+src/renderer/src/components/oxygense/OxygenSeConnection.tsx
+  s_fb4bce46d555d2::t_8d7f37d69e076e 48,91
+src/main/oxygense/oxygense-connection.test.ts
+  s_fb4bce46d555d2::t_5ecbd1ee9d4cd2 6,37-41
+  s_fb4bce46d555d2::t_e173a2113972b2 15-36,42-78
+  s_fb4bce46d555d2::t_8d7f37d69e076e 108-110,118
+src/main/node-runtime/oxygense-readiness.test.ts
+  s_fb4bce46d555d2::t_8d7f37d69e076e 28,39,41
+src/main/oxygense/oxygense-cli-command.ts
+  s_fb4bce46d555d2::t_36d74eabc0f52d 3,12-19,38,55-65
+  s_fb4bce46d555d2::t_c38acc9618a272 23-28,33-37
+  s_fb4bce46d555d2::t_adc4990e1a3e58 2,5-11,20-22,29-32
+src/renderer/src/i18n/locales/en.json
+  s_fb4bce46d555d2::t_9473dfa3a9cb2b 31094-31101
+src/renderer/src/i18n/locales/zh.json
+  s_fb4bce46d555d2::t_9473dfa3a9cb2b 23948-23955
+src/renderer/src/components/oxygense/OxygenSeConnectionStatus.tsx
+  s_fb4bce46d555d2::t_8d7f37d69e076e 15,25,33-35,66,87
+  s_fb4bce46d555d2::t_553a14c1103a01 31-32,36-41,63,67,76-77,85-86,88-89,100-104,107-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "37a142cd6e0d99ad55eaaf689ea4f3b460610e36",
+  "prompts": {},
+  "sessions": {
+    "s_fb4bce46d555d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a200ac-118f-7e13-a13c-12c39986657f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

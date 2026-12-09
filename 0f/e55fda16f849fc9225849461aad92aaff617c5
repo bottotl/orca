@@ -1,0 +1,25 @@
+config/scripts/issue-knowledge-send-relay-acceptance.test.mjs
+  s_bc81ea575c0e64::t_2472054ee6e734 23-43
+mobile/src/storage/knowledge-recovery-store.ts
+  s_bc81ea575c0e64::t_3e5236e8096f16 1,33
+mobile/src/storage/native-request-storage.ts
+  s_bc81ea575c0e64::t_8629768dff8500 1-12
+mobile/src/storage/sedimentation-recovery-store.ts
+  s_bc81ea575c0e64::t_0bca67317939ba 1,35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0fe55fda16f849fc9225849461aad92aaff617c5",
+  "prompts": {},
+  "sessions": {
+    "s_bc81ea575c0e64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca69-c2dc-7c51-8ff0-a8d56b5dbe30",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

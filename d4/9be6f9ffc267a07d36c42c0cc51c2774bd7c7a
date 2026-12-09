@@ -1,0 +1,80 @@
+src/main/mcp-servers/mcp-host-list.ts
+  s_5e49f5785517f2::t_b95b872daa20f5 262
+src/shared/mcp-servers/mcp-servers.ts
+  s_5e49f5785517f2::t_ee999f6c92a960 123
+  s_5e49f5785517f2::t_14a2328456c211 135-136
+src/main/mcp-servers/session-mcp-code-mode.ts
+  s_5e49f5785517f2::t_b95b872daa20f5 1-3,67-81
+  s_5e49f5785517f2::t_14a2328456c211 4-25,31-56,62,66,82
+  s_5e49f5785517f2::t_1b285d5ae6bd38 26-30,57-61,63-65
+src/main/mcp-servers/mcp-host-list-launch.ts
+  s_5e49f5785517f2::t_1b285d5ae6bd38 120-122,128-130
+  s_5e49f5785517f2::t_14a2328456c211 17,96-98,101-107,124,135,150-151,164,175,179,198,217
+  s_5e49f5785517f2::t_ee999f6c92a960 22-25,41-42
+src/main/mcp-servers/terminal/terminal-mcp-servers.ts
+  s_5e49f5785517f2::t_14a2328456c211 1,122
+  s_5e49f5785517f2::t_1b285d5ae6bd38 107-109,123,125-136,143-154
+src/cli/mcp/mcp-connect.ts
+  s_5e49f5785517f2::t_1b285d5ae6bd38 80-92,95-97,100-105,107
+  s_5e49f5785517f2::t_4b40b1f6d94cea 16,93-94
+src/cli/mcp/mcp-code-mode-gateway.test.ts
+  s_5e49f5785517f2::t_b30552f2887717 1-5,7-71
+  s_5e49f5785517f2::t_0bba21c3d72b82 6
+src/main/mcp-servers/session-mcp-launch.test.ts
+  s_5e49f5785517f2::t_b95b872daa20f5 9
+  s_5e49f5785517f2::t_b30552f2887717 69-110
+config/electron-builder.config.cjs
+  s_5e49f5785517f2::t_67038eceab9159 508-509,572-573,628-629
+src/main/mcp-servers/mcp-server-connection.ts
+  s_5e49f5785517f2::t_14a2328456c211 115-117,144,152,159
+src/main/mcp-servers/session-mcp-launch.ts
+  s_5e49f5785517f2::t_b95b872daa20f5 21
+  s_5e49f5785517f2::t_14a2328456c211 63,71,97,121,131,153,159,161,169
+  s_5e49f5785517f2::t_ee999f6c92a960 127
+  s_5e49f5785517f2::t_1b285d5ae6bd38 46-50,122-126,128-130,154-158
+src/cli/specs/mcp.ts
+  s_5e49f5785517f2::t_ee999f6c92a960 17-23
+  s_5e49f5785517f2::t_7d2cc55ee00f90 16
+src/main/mcp-servers/terminal/terminal-mcp-launch.test.ts
+  s_5e49f5785517f2::t_b95b872daa20f5 9
+  s_5e49f5785517f2::t_67038eceab9159 207-219
+  s_5e49f5785517f2::t_9628e98e2765ca 220-221
+src/main/runtime/rpc/methods/bot-rpc-methods.ts
+  s_5e49f5785517f2::t_b95b872daa20f5 37,83
+src/shared/rpc-contract/mcp-servers-params.ts
+  s_5e49f5785517f2::t_ee999f6c92a960 143-146
+src/main/runtime/rpc/methods/mcp-server-code-mode.ts
+  s_5e49f5785517f2::t_b95b872daa20f5 1-16
+src/cli/mcp/mcp-list.ts
+  s_5e49f5785517f2::t_ee999f6c92a960 1-3,8-27,39-40
+src/cli/dispatch/handler-group-manifest.ts
+  s_5e49f5785517f2::t_ee999f6c92a960 200
+config/build-plugins/cli-main-entry-names.ts
+  s_5e49f5785517f2::t_343772f3f0c73c 44-46
+skill-guides/baymax-cli/references/integrations.md
+  s_5e49f5785517f2::t_3c789a8da66343 8-16
+src/cli/skills/bundled-skill-guides.ts
+  s_5e49f5785517f2::t_9da6cd5bb47f76 1719-1727
+src/main/mcp-servers/agent-files/mcp-code-mode-gateway.ts
+  s_5e49f5785517f2::t_4fa7c55d452038 1-191
+src/main/skills/tool-center/plugin-tool-center-skill.test.ts
+  s_5e49f5785517f2::t_57b2e289ab06ae 317-322
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_5e49f5785517f2::t_798983b542ba22 945,2543
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d49be6f9ffc267a07d36c42c0cc51c2774bd7c7a",
+  "prompts": {},
+  "sessions": {
+    "s_5e49f5785517f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bca-3e2e-7d41-b560-8e64f68a303d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

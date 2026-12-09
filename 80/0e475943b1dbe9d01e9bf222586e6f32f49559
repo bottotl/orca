@@ -1,0 +1,23 @@
+src/main/daemon/provider-relay/provider-relay-directory.ts
+  s_a778a40e3a449d::t_2835d7279baed7 3-5
+src/renderer/src/components/app-rail/app-rail-destinations.ts
+  s_a778a40e3a449d::t_c64cef82974fd6 60
+src/renderer/src/components/app-rail/app-rail-destinations.test.ts
+  s_a778a40e3a449d::t_f6363e7af172da 60-71,73-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "800e475943b1dbe9d01e9bf222586e6f32f49559",
+  "prompts": {},
+  "sessions": {
+    "s_a778a40e3a449d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c53-d14c-7350-b875-44fc434893a8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

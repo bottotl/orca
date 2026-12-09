@@ -1,0 +1,20 @@
+config/build-plugins/main-chunk-budget-guard.ts
+  s_3bc79d264e3dfb::t_b36ba5c10f2fa2 85-87
+  s_3bc79d264e3dfb::t_afe178828a42e7 83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ca3bf53921ad37d6d9fc62d7e3610fb97033f6b1",
+  "prompts": {},
+  "sessions": {
+    "s_3bc79d264e3dfb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "57c167f5-0cf3-4d43-ae27-9d5e59b2460f",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

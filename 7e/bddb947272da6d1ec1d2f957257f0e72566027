@@ -1,0 +1,26 @@
+config/scripts/baymax-runtime-update-artifacts.mjs
+  h_851b282587dcc2 21
+config/scripts/baymax-runtime-update-artifacts.test.mjs
+  h_851b282587dcc2 10
+config/scripts/check-openclaw-memory-vendor.mjs
+  h_851b282587dcc2 7
+config/scripts/development/launch/orca-dev-bin.test.mjs
+  h_851b282587dcc2 42,52-54,75-77,89-91
+config/scripts/native-chat-stop-toast-pointer-fixture.mjs
+  h_851b282587dcc2 8
+config/scripts/native-chat-stop-toast-pointer.test.mjs
+  h_851b282587dcc2 28
+config/scripts/runtime-web-relay.integration.test.mjs
+  h_851b282587dcc2 16-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7ebddb947272da6d1ec1d2f957257f0e72566027",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

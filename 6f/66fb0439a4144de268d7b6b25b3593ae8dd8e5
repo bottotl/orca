@@ -1,0 +1,123 @@
+src/shared/distribution-update-source.json
+  s_085b0a9834a6d3::t_17a98566e7cb4e 1-5
+src/main/updater.distribution-source.test.ts
+  s_085b0a9834a6d3::t_dba76a7fdf7fea 48
+  s_085b0a9834a6d3::t_724ddf6b3c64cf 20-31,47,65
+  s_085b0a9834a6d3::t_435b2fec5cf6fd 80-82
+  s_085b0a9834a6d3::t_e439e72b599740 95-103
+  s_085b0a9834a6d3::t_8d5ee4c7f19f45 1-4,6-16,18-19,32-46,49-64,66-79,83-94,104
+  s_085b0a9834a6d3::t_b836f14f3e5218 5,17
+config/scripts/baymax-jss-publisher.mjs
+  s_085b0a9834a6d3::t_146d582219a62c 1-28,30-33,44-67,80-82,90-91,93-108,113,117-121,123-138,140,144-145,148-154
+  s_085b0a9834a6d3::t_712e51e395ba53 41,111,139
+  s_085b0a9834a6d3::t_cc7f56b40c93c6 34-40,42-43
+  s_085b0a9834a6d3::t_b836f14f3e5218 29
+  s_085b0a9834a6d3::t_435b2fec5cf6fd 71-73,86,109-110,112,146-147
+  s_085b0a9834a6d3::t_e439e72b599740 92,122
+  s_085b0a9834a6d3::t_dba76a7fdf7fea 68-70,74,78-79,83-85
+  s_085b0a9834a6d3::t_2f32aba0ab02ac 75-77,87-89,114-116,141-143
+config/scripts/publish-baymax-update.mjs
+  s_085b0a9834a6d3::t_146d582219a62c 1-15,34-37
+  s_085b0a9834a6d3::t_435b2fec5cf6fd 16-28
+  s_085b0a9834a6d3::t_2f32aba0ab02ac 29-33
+config/scripts/verify-macos-release-env.mjs
+  s_085b0a9834a6d3::t_127119d43c79d1 13-16
+  s_085b0a9834a6d3::t_b187583b196b8f 12,17-18
+  s_085b0a9834a6d3::t_bbfa94fd641db8 3-4,6-11,19-20,25-27,31
+  s_085b0a9834a6d3::t_49cb62708ace52 21-24,28-29
+src/main/updater-nudge.test.ts
+  s_085b0a9834a6d3::t_8d5ee4c7f19f45 3-6
+src/main/updater-distribution-metadata.test.ts
+  s_085b0a9834a6d3::t_50b6bf0e62c8c0 1-12
+src/main/updater/updater-setup.ts
+  s_085b0a9834a6d3::t_17a98566e7cb4e 2-5,169-171
+src/main/updater/updater-release-feed.ts
+  s_085b0a9834a6d3::t_17a98566e7cb4e 3-5,123-142
+  s_085b0a9834a6d3::t_3528d053c14645 2
+config/dev-app-update.yml
+  s_085b0a9834a6d3::t_ec13b4288cc52f 1-3
+config/electron-builder.config.cjs
+  s_085b0a9834a6d3::t_b187583b196b8f 883,889,900
+  s_085b0a9834a6d3::t_127119d43c79d1 56-59,806,817-819,867
+  s_085b0a9834a6d3::t_bbfa94fd641db8 576-578
+  s_085b0a9834a6d3::t_ec13b4288cc52f 90-94,224-225,515,575,669,768-769
+src/main/updater/updater-build-selection.ts
+  s_085b0a9834a6d3::t_17a98566e7cb4e 2,89-91,101-106,108
+  s_085b0a9834a6d3::t_cf086750d0d2ce 107
+config/scripts/electron-builder-mac-channel-config.test.mjs
+  s_085b0a9834a6d3::t_38d6a6d43cd09e 8,48,57
+  s_085b0a9834a6d3::t_cd0bf9ed20e526 49-56
+  s_085b0a9834a6d3::t_5f09ac037c30dd 85,87-88,102,108,121,127,140-145,147
+  s_085b0a9834a6d3::t_2e5789307f0357 101
+config/scripts/electron-builder-config.test.mjs
+  s_085b0a9834a6d3::t_fabcb16c34f401 86
+  s_085b0a9834a6d3::t_435b2fec5cf6fd 21-25
+  s_085b0a9834a6d3::t_78e2a7d78c30d5 19-20,26-32
+docs/readme/baymax-updates.md
+  s_085b0a9834a6d3::t_fabcb16c34f401 1-93
+src/shared/release-channel.ts
+  s_085b0a9834a6d3::t_17a98566e7cb4e 2,231-234
+src/main/updater-nudge.ts
+  s_085b0a9834a6d3::t_17a98566e7cb4e 2,13-15
+src/main/updater-test-module-loader.ts
+  s_085b0a9834a6d3::t_b836f14f3e5218 1,13-19
+config/scripts/baymax-update-artifacts.mjs
+  s_085b0a9834a6d3::t_6d73e559f2a124 85-86,88-90
+  s_085b0a9834a6d3::t_dba76a7fdf7fea 3,36
+  s_085b0a9834a6d3::t_146d582219a62c 1-2,4-6,8-16,20-22,28-35,40-56,60-67,71-72,76-83,92,97-103,107-129
+  s_085b0a9834a6d3::t_2f32aba0ab02ac 37-39,57-59,68-70,73-75,104-106
+  s_085b0a9834a6d3::t_2e5789307f0357 84,87,91
+  s_085b0a9834a6d3::t_50b6bf0e62c8c0 7,17-19
+  s_085b0a9834a6d3::t_435b2fec5cf6fd 23-27,93-96
+config/scripts/macos-release-signing.test.mjs
+  s_085b0a9834a6d3::t_bbfa94fd641db8 1-9,12-13,22-27,39-42,47-51,55-62
+  s_085b0a9834a6d3::t_127119d43c79d1 16-17
+  s_085b0a9834a6d3::t_49cb62708ace52 10-11,28-38,43-46,52-54
+  s_085b0a9834a6d3::t_b187583b196b8f 14-15,18-21
+src/shared/distribution-update-source.test.ts
+  s_085b0a9834a6d3::t_8d5ee4c7f19f45 6-8,10-18,22-23
+  s_085b0a9834a6d3::t_435b2fec5cf6fd 2-5,9,19-21
+  s_085b0a9834a6d3::t_50b6bf0e62c8c0 1
+src/shared/distribution-update-source.ts
+  s_085b0a9834a6d3::t_17a98566e7cb4e 1-16
+config/scripts/macos-release-signing.cjs
+  s_085b0a9834a6d3::t_b187583b196b8f 52-55
+  s_085b0a9834a6d3::t_127119d43c79d1 56-60
+  s_085b0a9834a6d3::t_bbfa94fd641db8 1-2,9-16,20-29,33,37-38,46-51
+  s_085b0a9834a6d3::t_49cb62708ace52 3-8,17-19,30-32,34-36,39-45
+config/scripts/baymax-update-artifacts.test.mjs
+  s_085b0a9834a6d3::t_78e2a7d78c30d5 1-30,32-36,50-63,67-74,100,105,109,113-120,124,128-129,183
+  s_085b0a9834a6d3::t_8d8b2cc65c9d88 175-177
+  s_085b0a9834a6d3::t_6d73e559f2a124 134-138,140,143-152
+  s_085b0a9834a6d3::t_712e51e395ba53 85
+  s_085b0a9834a6d3::t_2e5789307f0357 130-133,139,153-160,182
+  s_085b0a9834a6d3::t_2f32aba0ab02ac 31,81-83,89-91,97-99
+  s_085b0a9834a6d3::t_e439e72b599740 141-142,161-174,178-181
+  s_085b0a9834a6d3::t_435b2fec5cf6fd 37-49,64-66,75-80,84,86-88,92-96,101-104,106-108,110-112,121-123,125-127
+src/main/updater-changelog.ts
+  s_085b0a9834a6d3::t_ec13b4288cc52f 46-48
+  s_085b0a9834a6d3::t_17a98566e7cb4e 2
+src/shared/release-channel.test.ts
+  s_085b0a9834a6d3::t_8d5ee4c7f19f45 1-5
+src/main/updater-changelog.test.ts
+  s_085b0a9834a6d3::t_8d5ee4c7f19f45 3-6
+config/scripts/build-computer-macos.mjs
+  s_085b0a9834a6d3::t_b187583b196b8f 4,26-27,75
+  s_085b0a9834a6d3::t_127119d43c79d1 84-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6f66fb0439a4144de268d7b6b25b3593ae8dd8e5",
+  "prompts": {},
+  "sessions": {
+    "s_085b0a9834a6d3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a134b8-fc09-77f0-b1c2-43783b9c0bee",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

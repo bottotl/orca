@@ -1,0 +1,30 @@
+src/main/bmkb-bridge/bmkb-bridge-library.ts
+  h_3e97fd1e211a54 96,98,177
+src/main/bmkb-bridge/bmkb-bridge-mcp.test.ts
+  h_3e97fd1e211a54 50,57,62,67,77,86
+src/main/bmkb-bridge/bmkb-bridge-mcp.ts
+  h_3e97fd1e211a54 3,20-22,27
+src/main/runtime/bmkb-mcp-launch.test.ts
+  h_3e97fd1e211a54 51,63-64,69,87
+src/main/runtime/bmkb-mcp-launch.ts
+  h_3e97fd1e211a54 10-13
+src/main/runtime/structured-agent-mcp-launch.test.ts
+  h_3e97fd1e211a54 84-107
+src/main/runtime/structured-agent-mcp-launch.ts
+  h_3e97fd1e211a54 25,49-52,54
+src/main/runtime/terminal/launch/terminal-agent-bmkb-mcp-config.ts
+  h_3e97fd1e211a54 67
+src/main/runtime/workspaces/workspace-structured-session-host.ts
+  h_3e97fd1e211a54 102-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f59d8cd1bca4cf0d04a0a8cf2779ee71888612b7",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

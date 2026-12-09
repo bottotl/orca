@@ -1,0 +1,154 @@
+cloud/packages/connector-contract/package.json
+  h_3e97fd1e211a54 38-41
+src/cli/index.ts
+  h_3e97fd1e211a54 65
+src/cli/oxygense/codex-protocol.ts
+  h_3e97fd1e211a54 24-32,139,142,148,152,156,166
+src/cli/oxygense/native-task.ts
+  h_3e97fd1e211a54 11-12,25-26,51-53,61-62,64,66,68-74,76,80,83,85-87,90,100-101,124-127,133-134,138-150,186,198
+src/main/connector-cloud/connector-hello.ts
+  h_3e97fd1e211a54 19
+src/main/connector-cloud/connector-wake-channel.ts
+  h_3e97fd1e211a54 7
+src/main/connector-cloud/connector-wake-socket.ts
+  h_3e97fd1e211a54 12
+src/main/oxygense/oxygense-connection-state.ts
+  h_3e97fd1e211a54 1-40
+src/main/oxygense/oxygense-connection.test.ts
+  h_3e97fd1e211a54 9,126-138,168-177,179-182,184-230,234-265,267
+src/main/oxygense/oxygense-connection.ts
+  h_3e97fd1e211a54 1,16,18-20,30-35,44,48,59,100,117-120,143-145,224,229,233,236-237,239,285,295-298
+src/main/oxygense/oxygense-executor-selection.ts
+  h_3e97fd1e211a54 1-49
+src/main/runtime/group-chat/group-conversation-binding.ts
+  h_3e97fd1e211a54 78,82-87
+src/main/runtime/group-chat/group-conversation-delivery.test.ts
+  h_3e97fd1e211a54 7-8,14,20-25,86-88,610-691
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  h_3e97fd1e211a54 33-38,41,46,68,84,94-108,112-117,122-127,133-134,168-169,187
+src/main/runtime/group-chat/group-conversation-squad-drain.test.ts
+  h_3e97fd1e211a54 5-12,17-22,52-53,55-58,64,112-114,145-156
+src/main/runtime/group-chat/group-conversation-squad-drain.ts
+  h_3e97fd1e211a54 25-26,80,87-107,109-113,120,123-125,140
+src/main/runtime/group-chat/group-conversation-squad-session.ts
+  h_3e97fd1e211a54 1-45
+src/main/runtime/group-chat/group-conversation-squad-task.test.ts
+  h_3e97fd1e211a54 61-64,72-92
+src/main/runtime/group-chat/group-conversation-squad-task.ts
+  h_3e97fd1e211a54 16,27,42,51
+src/main/runtime/group-chat/group-delivery-bot.ts
+  h_3e97fd1e211a54 1-210
+src/main/runtime/group-chat/group-delivery-reply.ts
+  h_3e97fd1e211a54 65,77-78
+src/main/runtime/group-chat/group-delivery-role-start.ts
+  h_3e97fd1e211a54 1-9,57-101
+src/main/runtime/rpc/methods/oxygense-bot-execution.ts
+  h_3e97fd1e211a54 1-70
+src/main/runtime/rpc/methods/oxygense.ts
+  h_3e97fd1e211a54 1,12,25,51-55,67-77
+src/main/webhooks/webhook-call-inspection.ts
+  h_3e97fd1e211a54 5
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  h_3e97fd1e211a54 52-54
+src/renderer/src/components/bots/templates/DesktopBotTemplatesDialog.tsx
+  h_3e97fd1e211a54 1-31
+src/renderer/src/components/group-chat/GroupBotMemberDialog.tsx
+  h_3e97fd1e211a54 1-242
+src/renderer/src/components/group-chat/GroupConversationCreateMenu.tsx
+  h_3e97fd1e211a54 26,35-36
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  h_3e97fd1e211a54 23,104,339-341,346,348-350,352,363
+src/renderer/src/components/group-chat/GroupConversationDetailsHeader.tsx
+  h_3e97fd1e211a54 10
+src/renderer/src/components/group-chat/GroupConversationDialog.test.tsx
+  h_3e97fd1e211a54 84-85
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  h_3e97fd1e211a54 57
+src/renderer/src/components/group-chat/GroupConversationEntryDialog.tsx
+  h_3e97fd1e211a54 1-26
+src/renderer/src/components/group-chat/GroupConversationLiveFeed.tsx
+  h_3e97fd1e211a54 153-155
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  h_3e97fd1e211a54 53-55,88,124,155,164,189-204
+src/renderer/src/components/group-chat/GroupConversationMemberToolbar.tsx
+  h_3e97fd1e211a54 3,12,24,50,52
+src/renderer/src/components/group-chat/GroupConversationMembersList.tsx
+  h_3e97fd1e211a54 47,59
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  h_3e97fd1e211a54 144,158
+src/renderer/src/components/group-chat/GroupConversationSquadTaskCreateDialog.tsx
+  h_3e97fd1e211a54 33
+src/renderer/src/components/group-chat/GroupMemberMention.tsx
+  h_3e97fd1e211a54 21-23
+src/renderer/src/components/group-chat/GroupMessageSender.tsx
+  h_3e97fd1e211a54 27,31
+src/renderer/src/components/group-chat/group-chat-display.ts
+  h_3e97fd1e211a54 17
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  h_3e97fd1e211a54 206,214-216
+src/renderer/src/components/group-chat/group-conversation-role-selection.ts
+  h_3e97fd1e211a54 56,69-71
+src/renderer/src/components/group-chat/group-message-live-status-slots.test.ts
+  h_3e97fd1e211a54 65-86
+src/renderer/src/components/group-chat/group-message-live-status-slots.ts
+  h_3e97fd1e211a54 48,60,109-110
+src/renderer/src/components/group-chat/group-message-process-affordance.test.ts
+  h_3e97fd1e211a54 17,22,28
+src/renderer/src/components/group-chat/group-message-process-affordance.ts
+  h_3e97fd1e211a54 11-15
+src/renderer/src/components/group-chat/group-native-session-reveal.ts
+  h_3e97fd1e211a54 1-36
+src/renderer/src/components/group-chat/squad-task-panel-helpers.ts
+  h_3e97fd1e211a54 41,43-45
+src/renderer/src/components/group-chat/use-group-execution.test.ts
+  h_3e97fd1e211a54 20-22,151-173
+src/renderer/src/components/group-chat/use-group-execution.ts
+  h_3e97fd1e211a54 1,20-23,29-30,44,54-60,211,217-221,230-235,237-242,244-246
+src/renderer/src/components/multica/issue-bot-group-menu.tsx
+  h_3e97fd1e211a54 61-65,88-90
+src/renderer/src/components/oxygense/OxygenSeBotSelection.tsx
+  h_3e97fd1e211a54 1-49
+src/renderer/src/components/oxygense/OxygenSeConnection.tsx
+  h_3e97fd1e211a54 1-3,29-32,39-43,45-49,66-69,72-78,94-96,100-103,132-135,195-210,223-226,233-236,248-251,254-259,268-271,278-283,294-300,313
+src/renderer/src/components/oxygense/OxygenSeRegistrationDialogContent.tsx
+  h_3e97fd1e211a54 1-29
+src/renderer/src/components/oxygense/use-oxygense-connection.ts
+  h_3e97fd1e211a54 16-17,65,73
+src/renderer/src/components/team/TeamPage.tsx
+  h_3e97fd1e211a54 28,390-391,393-397
+src/renderer/src/components/team/team-created-conversation.test.tsx
+  h_3e97fd1e211a54 85-86,159,165-167
+src/renderer/src/i18n/en-runtime-required.json
+  h_3e97fd1e211a54 4411-4421,4424-4433
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 32925-32938,33200-33201
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 28298-28311,28565-28566
+src/shared/bots/bot-sidebar-chat-groups.test.ts
+  h_3e97fd1e211a54 1-25
+src/shared/bots/bot-sidebar-chat-groups.ts
+  h_3e97fd1e211a54 5,7-9,12-13
+src/shared/group-chat/group-conversation.ts
+  h_3e97fd1e211a54 31-39,63-67,156-157,252-253
+src/shared/group-chat/squad-captain-dispatch-prompt.ts
+  h_3e97fd1e211a54 15,20
+src/shared/group-chat/squad-leader-wake.ts
+  h_3e97fd1e211a54 20,50
+src/shared/oxygense-connection.ts
+  h_3e97fd1e211a54 10-11,19-20
+src/shared/oxygense-execution.ts
+  h_3e97fd1e211a54 23-30
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  h_3e97fd1e211a54 281,2513
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7c7ea03f399782e986ad169196f663b3259a23ee",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

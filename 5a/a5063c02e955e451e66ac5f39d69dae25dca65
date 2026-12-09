@@ -1,0 +1,29 @@
+src/shared/group-chat/group-conversation-request.test.ts
+  s_67019f5776c9c5::t_b61d6953a1f2d0 14-16
+  s_67019f5776c9c5::t_4a0157a62a3ad4 10-13,17-30
+src/shared/group-chat/group-conversation-thread.ts
+  s_67019f5776c9c5::t_994141034fad77 12
+src/shared/group-chat/group-thread-command.ts
+  s_67019f5776c9c5::t_994141034fad77 40-45
+  s_67019f5776c9c5::t_d41bbd4b7c15d9 38-39
+src/shared/group-chat/group-conversation-request.ts
+  s_67019f5776c9c5::t_994141034fad77 77-86
+src/renderer/src/runtime/group-conversation-client.ts
+  s_67019f5776c9c5::t_994141034fad77 75-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5aa5063c02e955e451e66ac5f39d69dae25dca65",
+  "prompts": {},
+  "sessions": {
+    "s_67019f5776c9c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f784-be2e-7ad2-920d-5c2e64da693c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

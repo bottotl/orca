@@ -1,0 +1,33 @@
+mobile/src/transport/connection/mobile-endpoint-supervisor-relay-credential.test.ts
+  s_3a03d5852c04a3::t_f261f6cac8913b 43-49,58,67-72
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant.test.ts
+  s_3a03d5852c04a3::t_3fb930b2dc0279 5,12-13,22-77,79-92,94-108,110-119,121-133
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant.ts
+  s_3a03d5852c04a3::t_806233690d5cf7 10,18-21,30-34,109-115,159-163,175-185,188-189,193-208,210-211,213,217,233-258
+src/main/runtime/mobile-cloud-relay/desktop-relay-service.ts
+  s_3a03d5852c04a3::t_74815098eb7f8c 25-28,187-188,201,232-233,250
+src/main/runtime/mobile-cloud-relay/pairing/relay-pairing-authorization.ts
+  s_3a03d5852c04a3::t_b6488a97783344 5-10
+src/main/runtime/mobile-cloud-relay/relay-host-install.ts
+  s_3a03d5852c04a3::t_a49296bb5604b6 11,18,110-112,115-116,118-120,141-143,145-158,160-177,182,184-187,190-192,195-196,206-209,211-214
+src/main/runtime/mobile-cloud-relay/relay-host-public-routing.test-fixture.ts
+  s_3a03d5852c04a3::t_2adae4778f422e 1-173
+src/main/runtime/mobile-cloud-relay/relay-session-broker.test.ts
+  s_3a03d5852c04a3::t_dcf21014cc3090 5,51-54,66-75,87-88,110,244-257
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "741b7eaebb0a070284ab7d70f492fd41b00ee744",
+  "prompts": {},
+  "sessions": {
+    "s_3a03d5852c04a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b19-1317-7ac2-b28c-d3f349946aea",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

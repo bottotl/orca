@@ -1,0 +1,18 @@
+src/main/runtime/group-chat/group-codex-context.ts
+  h_851b282587dcc2 1-35
+src/main/runtime/structured-agent-launch-context.test.ts
+  h_851b282587dcc2 316-349
+src/main/runtime/structured-agent-launch-context.ts
+  h_851b282587dcc2 1,75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "421cae00eb743a0440f200533acef7e53b6a2b09",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

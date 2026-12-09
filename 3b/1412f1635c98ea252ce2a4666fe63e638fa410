@@ -1,0 +1,35 @@
+src/main/mac-shared-node/mac-shared-node-agent.ts
+  s_a0b7a79d523e4b::t_6c289300075f0b 29,111-128,153,158-159,164,178,192-194
+src/main/mac-shared-node/mac-shared-node-state.ts
+  s_a0b7a79d523e4b::t_f1caa6314bb943 55-58
+src/main/mac-shared-node/mac-shared-node.test.ts
+  s_a0b7a79d523e4b::t_2c1f800635b2ad 223,225,228-233,254-267,319-321,351-357
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_a0b7a79d523e4b::t_e2d5eaf8c4e5b0 1237
+src/main/runtime/rpc/methods/mac-shared-node.ts
+  s_a0b7a79d523e4b::t_689e9b42d63a28 63-72
+src/renderer/src/components/settings/accounts/orca/MacSharedNodeSettings.tsx
+  s_a0b7a79d523e4b::t_c5f5da9bbc13c5 5-14,31,76-94,129,139-195
+src/renderer/src/i18n/locales/en.json
+  s_a0b7a79d523e4b::t_e6fe0157e88da0 41775-41778
+src/renderer/src/i18n/locales/zh.json
+  s_a0b7a79d523e4b::t_6d154c47c428a1 32556-32559
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_a0b7a79d523e4b::t_6fe1b413e61160 2648
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3b1412f1635c98ea252ce2a4666fe63e638fa410",
+  "prompts": {},
+  "sessions": {
+    "s_a0b7a79d523e4b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2559e-fc1d-76a2-a3f8-29a6acce1e34",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

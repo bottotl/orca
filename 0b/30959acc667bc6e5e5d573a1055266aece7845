@@ -1,0 +1,21 @@
+src/main/bots/bot-turn-window.ts
+  s_8981aa11835f59::t_50333c2e8e0a99 19,194,212
+src/main/runtime/push/linked-push-anchor.test.ts
+  s_8981aa11835f59::t_eda325d38deff0 6-8,10-11,13-19,94-143,145-196,198-221,223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0b30959acc667bc6e5e5d573a1055266aece7845",
+  "prompts": {},
+  "sessions": {
+    "s_8981aa11835f59": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25188-890c-7b43-89e0-0ea65b659389",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+src/main/runtime/mobile-cloud-relay/account-relay-peers.ts
+  h_851b282587dcc2 40-43,51-54,159-196,205-209,222-227,301
+src/shared/remote-runtime/host-catalog/runtime-environment-schemas.ts
+  h_851b282587dcc2 76-77
+src/main/runtime/mobile-cloud-relay/account-relay-peers.test.ts
+  h_851b282587dcc2 1-10,12-271
+  h_851b282587dcc2 11
+src/shared/remote-runtime/host-store/runtime-environment-preferences-operations.ts
+  s_ee04f76e4548e6::t_11940641496f0d 22-23,31-34,37-50
+  h_851b282587dcc2 14-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a97c2642f91f590898db8bc5d53337d1907d6666",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  },
+  "sessions": {
+    "s_ee04f76e4548e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3ba-c7bc-73b0-9e73-014152cc410d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackList.test.tsx
+  s_d258ca2875ce57::t_fc2962e2ccef0a 72
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackList.tsx
+  s_d258ca2875ce57::t_c449f92e5000a7 26-27,29-31,40,46-47,50,58,66,113
+src/shared/public-feedback-contract.ts
+  s_d258ca2875ce57::t_c449f92e5000a7 7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "b606db837e61c32738778822ad754740a9a12b3a",
+  "prompts": {},
+  "sessions": {
+    "s_d258ca2875ce57": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6d5-56d7-7b43-83c7-a1221866cd13",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

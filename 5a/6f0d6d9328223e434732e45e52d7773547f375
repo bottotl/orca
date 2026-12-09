@@ -1,0 +1,19 @@
+config/scripts/development/setup/install-dev-cli.mjs
+  s_ca0cc04f958cf2::t_193917a987fa07 63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "5a6f0d6d9328223e434732e45e52d7773547f375",
+  "prompts": {},
+  "sessions": {
+    "s_ca0cc04f958cf2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d2c-a1a1-75e3-a7dc-34c2a3027bb0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

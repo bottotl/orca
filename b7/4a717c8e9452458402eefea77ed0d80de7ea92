@@ -1,0 +1,60 @@
+src/cli/agents/agent-run.ts
+  s_0a79f7e52e91ca::t_c6ab0cea921ade 3,8-14,33-37,39-43,45,54,59-61,69,78-113
+  s_bc936d75b75a2a::t_59dd1074e2645e 114
+src/cli/specs/session.ts
+  s_0a79f7e52e91ca::t_c6ab0cea921ade 6,13
+src/main/runtime/rpc/methods/skills/baymax-agent-run.integration.test.ts
+  s_0a79f7e52e91ca::t_96ae5a330f1a7b 6,92,103,105-106,108
+  s_0a79f7e52e91ca::t_2b9ecb41b25cff 5,10,15,46,64,91,93-102,104,107,109-111,120,143-144,146-158,167-173
+  s_0a79f7e52e91ca::t_6d26c8af860f0c 11,145
+  s_0a79f7e52e91ca::t_d3a8cd8b644f61 12,112,118-119,159-166
+src/cli/session-format.ts
+  s_0a79f7e52e91ca::t_c6ab0cea921ade 5,7-11,38-51
+src/cli/discovery/root-help-text-secondary.ts
+  s_0a79f7e52e91ca::t_c6ab0cea921ade 107
+src/main/runtime/rpc/methods/session-tabs/session-tabs.ts
+  s_0a79f7e52e91ca::t_c6ab0cea921ade 2-6,51,54-57
+  s_0a79f7e52e91ca::t_2b9ecb41b25cff 52-53
+src/shared/from-issue/owner-session-query.ts
+  s_0a79f7e52e91ca::t_c4c1cdb2c0226d 91
+  s_0a79f7e52e91ca::t_c6ab0cea921ade 11,29,51-52,92-97,101,107-110
+src/cli/agents/baymax-session.ts
+  s_0a79f7e52e91ca::t_dc0141a103f825 12,26,66-70,77,91,98,101,109,113-117,136,152,175
+  s_0a79f7e52e91ca::t_20501495393cdd 120-126
+src/cli/specs/agent-launch.ts
+  s_0a79f7e52e91ca::t_c6ab0cea921ade 39-40,43-44,48-49
+src/main/skills/session-config/baymax-agent-run-store.ts
+  s_0a79f7e52e91ca::t_c4c1cdb2c0226d 10,13,15-21,35-39
+  s_0a79f7e52e91ca::t_e9ca1d20c35e76 54-60
+  s_0a79f7e52e91ca::t_dc0141a103f825 1-9,11-12,14,22-34,40-53,61-85
+src/shared/rpc-contract/session-tabs/baymax-agent-run-summary.ts
+  s_0a79f7e52e91ca::t_dc0141a103f825 1,3,5,14-15
+  s_0a79f7e52e91ca::t_c4c1cdb2c0226d 2,4,6-13
+src/shared/skills/baymax-turn-message.ts
+  s_0a79f7e52e91ca::t_dc0141a103f825 1,3,5,23-25
+  s_0a79f7e52e91ca::t_c4c1cdb2c0226d 2,4,6-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b74a717c8e9452458402eefea77ed0d80de7ea92",
+  "prompts": {},
+  "sessions": {
+    "s_0a79f7e52e91ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24916-15f4-7761-ac55-bd692448c331",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bc936d75b75a2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24916-1767-7460-9d4f-28ae552016f8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

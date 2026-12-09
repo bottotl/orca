@@ -1,0 +1,27 @@
+src/shared/session-usage/official-skill-quality.ts
+  s_9e07d04cca8158::t_5e79cb4d0da13f 15
+src/main/usage/official-skill-quality.test.ts
+  s_9e07d04cca8158::t_dfb39a4f9e18f0 198
+src/renderer/src/web/use-workshop-usage-metrics.ts
+  s_9e07d04cca8158::t_79e6269e0bab1b 45
+src/renderer/src/web/WorkshopSkillMeasures.tsx
+  s_9e07d04cca8158::t_ad905ab5db9f08 22
+src/main/usage/official-skill-quality.ts
+  s_9e07d04cca8158::t_e15cdaa09ac2c3 237
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "11fb4b8b95db3e4adb12c861205997612dbe7ea9",
+  "prompts": {},
+  "sessions": {
+    "s_9e07d04cca8158": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f3f-8394-7c31-be17-de0b8c126948",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

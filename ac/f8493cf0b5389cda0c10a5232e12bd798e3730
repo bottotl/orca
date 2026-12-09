@@ -1,0 +1,49 @@
+src/main/codex-accounts/runtime-home-catalog-probe-prep.test.ts
+  s_5cc4f9aee4bf45::t_1d408ff847fe4d 66
+src/main/codex-accounts/runtime-home-managed-auth-recovery.test.ts
+  s_5cc4f9aee4bf45::t_792243b0ed7a83 102,116,121,131,140,192,204,259
+src/main/codex-accounts/runtime-home-mirror-login-copy.test.ts
+  s_5cc4f9aee4bf45::t_b5b7753ac94fd2 52,58
+src/main/codex-accounts/runtime-home-per-account-homes.test.ts
+  s_5cc4f9aee4bf45::t_84630811055ad3 84,87,89,142,201
+src/main/codex-accounts/runtime-home-real-home-lane-routing.test.ts
+  s_5cc4f9aee4bf45::t_3b51ea5d08b867 62,78,97,157,191,206,242,293,308
+src/main/codex-accounts/runtime-home-service-launch.ts
+  s_5cc4f9aee4bf45::t_5bcfba13b51aad 12,45,49,59,72,82
+src/main/codex-accounts/runtime-home-service-managed-home.ts
+  s_5cc4f9aee4bf45::t_e86321be5482a5 102,105,133
+src/main/codex-accounts/runtime-home-service-per-account-migration.test.ts
+  s_5cc4f9aee4bf45::t_0a3a01b438e21e 115,147,167,203
+src/main/codex-accounts/runtime-home-service-state.ts
+  s_5cc4f9aee4bf45::t_cd80b3d4d3e7e7 42,64
+src/main/codex-accounts/runtime-home-service.ts
+  s_5cc4f9aee4bf45::t_16582cf9a36f1d 2,26
+src/main/codex-accounts/runtime-home-system-resource-materialization.test.ts
+  s_5cc4f9aee4bf45::t_19f53cbdd3ea9c 62,64,91,147,177
+src/main/codex-accounts/runtime-home-wsl-managed-accounts.test.ts
+  s_5cc4f9aee4bf45::t_515fe0acd3f79a 104-105,163,174,246,254,329
+src/main/codex-accounts/runtime-home-wsl-session-bridge.test.ts
+  s_5cc4f9aee4bf45::t_9916569e3f2d44 194,201,209
+src/main/codex-accounts/runtime-home-wsl-system-default.test.ts
+  s_5cc4f9aee4bf45::t_c20f7c9b3988b8 148
+src/main/codex/configuration/settings/codex-runtime-config-readiness.test.ts
+  s_5cc4f9aee4bf45::t_f9c88bd53d8705 112,116,122,127,131-132,136,143,148,153
+src/main/codex/configuration/settings/codex-runtime-config-readiness.ts
+  s_5cc4f9aee4bf45::t_1e3604b4c74c39 1,19,79-91,96,102,111-112,118,127-131,133-135,144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "acf8493cf0b5389cda0c10a5232e12bd798e3730",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

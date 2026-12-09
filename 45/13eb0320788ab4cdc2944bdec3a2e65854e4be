@@ -1,0 +1,62 @@
+src/main/skills/discovery/read-skill-index-metadata.ts
+  s_06dafab900deb3::t_15fd092dcd5ac3 1-34
+src/main/native-chat/native-chat-skill-roots.ts
+  s_06dafab900deb3::t_15fd092dcd5ac3 44-51,65
+src/main/usage/skill-catalog-usage.ts
+  s_06dafab900deb3::t_15fd092dcd5ac3 1-26,32-59,73-128
+  s_06dafab900deb3::t_7a65766f3d5152 60-72
+  s_06dafab900deb3::t_69c73203824541 27-31
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  s_06dafab900deb3::t_7a65766f3d5152 70-71
+  s_06dafab900deb3::t_c5611f21a05b0a 1-69,72-73
+src/main/usage/skill-catalog-usage.test.ts
+  s_06dafab900deb3::t_7a65766f3d5152 1-110
+  s_06dafab900deb3::t_0696e4076b4474 111-115
+src/main/bots/bot-skill-projects.ts
+  s_06dafab900deb3::t_15fd092dcd5ac3 3,13,40
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_06dafab900deb3::t_69c73203824541 20-21,303-310
+src/main/bots/bot-managed-skill-launch.ts
+  s_06dafab900deb3::t_15fd092dcd5ac3 1-2,70-71,76-83,129,180
+  s_06dafab900deb3::t_69c73203824541 37,183
+  s_06dafab900deb3::t_442e5cdfc227d9 72-75
+src/shared/rpc-contract/skill-catalog-usage-params.ts
+  s_06dafab900deb3::t_69c73203824541 7-21,26-39
+  s_06dafab900deb3::t_15fd092dcd5ac3 1-6,22-25,40-44
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_06dafab900deb3::t_7a65766f3d5152 58,67-75,80,89,95,131-137,160-168,216
+  s_06dafab900deb3::t_69c73203824541 1-57,59-66,76-79,81-88,90-94,96-130,138-159,169-215,217-226
+src/main/skills/tool-center/plugin-tool-center-skill.test.ts
+  s_06dafab900deb3::t_69c73203824541 237
+  s_06dafab900deb3::t_7ef9f3705cbbe7 235-236
+src/main/runtime/rpc/methods/session-usage.ts
+  s_06dafab900deb3::t_15fd092dcd5ac3 1-2,46-50
+  s_06dafab900deb3::t_e3b0aba3a5173b 51
+src/main/bots/runtime-bot-managed-skill-launch.ts
+  s_06dafab900deb3::t_15fd092dcd5ac3 1-2
+  s_06dafab900deb3::t_7a65766f3d5152 3,37-41
+src/shared/tool-center/platform-skill-policy.ts
+  s_06dafab900deb3::t_15fd092dcd5ac3 1-35
+src/main/runtime/agent-session/launch/compose-structured-agent-launch.ts
+  s_06dafab900deb3::t_66b3eec03e0e98 4,244-281
+src/main/usage/session-context-cost.test.ts
+  s_06dafab900deb3::t_c78de7682ad0df 23,123-131,133
+src/main/usage/session-context-cost.ts
+  s_06dafab900deb3::t_4d67d180b1b69c 1,45-61,66-69,169,171-175,195,205,273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4513eb0320788ab4cdc2944bdec3a2e65854e4be",
+  "prompts": {},
+  "sessions": {
+    "s_06dafab900deb3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23a6d-a467-72a1-8060-8b05b6a5d3b6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

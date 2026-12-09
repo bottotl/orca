@@ -1,0 +1,18 @@
+src/main/bmkb-bridge/bmkb-bridge-provision.test.ts
+  h_ecac91bbf58fce 7,9-10,62-105
+src/main/bmkb-bridge/bmkb-bridge-provision.ts
+  h_ecac91bbf58fce 4,10-11,43-72
+src/main/bmkb-bridge/bmkb-bridge.ts
+  h_ecac91bbf58fce 9-14,210-214
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8d9ce53d729b98dde533d87f050367687d3102cd",
+  "prompts": {},
+  "humans": {
+    "h_ecac91bbf58fce": {
+      "author": "test <test@example.com>"
+    }
+  }
+}

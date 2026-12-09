@@ -1,0 +1,105 @@
+config/scripts/diagnostics/memory-soak/README.md
+  s_fd69ae9dd83994::t_a3bcdf34ca52cb 1-38
+config/scripts/diagnostics/memory-soak/RESULTS.md
+  s_2faaf7bccd7126::t_920c29d045b0c6 1-42
+config/scripts/diagnostics/memory-soak/capture-heap.mjs
+  s_a98c837db6464e::t_1d3eeae2ee716a 1-41
+config/scripts/diagnostics/memory-soak/guard-process-tree.mjs
+  s_fd69ae9dd83994::t_e667422198062e 1-162
+config/scripts/diagnostics/memory-soak/guard-process-tree.test.mjs
+  s_fd69ae9dd83994::t_762d329f0288cd 1-117
+config/scripts/diagnostics/memory-soak/renderer-metrics.mjs
+  s_dca1a0835d2253::t_aaad420f9ff2b7 1-45
+config/scripts/diagnostics/memory-soak/report-metrics.mjs
+  s_e3aaaa77a9be85::t_6883dde18499f5 1-108
+config/scripts/diagnostics/memory-soak/run-soak.mjs
+  s_6e80e8c894f77f::t_10b196c6ac0f60 1-124
+config/scripts/diagnostics/memory-soak/launch.mjs
+  s_1506f69eb88553::t_29eaf9a95d04e8 1-200
+config/scripts/diagnostics/memory-soak/launch.test.mjs
+  s_1506f69eb88553::t_f72b653877cbd1 1-164
+config/scripts/diagnostics/memory-soak/owned-dev.mjs
+  s_57d4bc3eabfa8b::t_9aa03e12bd22ba 1-41
+config/scripts/diagnostics/memory-soak/summarize-heaps.mjs
+  s_30429c100cec99::t_b56648303e20c8 1-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3d06238e1791044d849d9d42fd8d39aa40826c58",
+  "prompts": {},
+  "sessions": {
+    "s_1506f69eb88553": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cacb-c10c-7f30-9109-7d5a2ff75d98",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_2faaf7bccd7126": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cae9-8f5a-76d1-ba82-1bf225fc894e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_30429c100cec99": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca2c-ec70-79a2-a682-bd488b2911e1",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_57d4bc3eabfa8b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cabe-05bd-75d0-b690-351e4318c2b3",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_6e80e8c894f77f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca61-f15b-7963-8e56-74534103f8f4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a98c837db6464e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca49-6163-7db0-bb3b-50cf238aa5f5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_dca1a0835d2253": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca84-b93c-7fb0-9c69-9ddd24d6e444",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e3aaaa77a9be85": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca8c-d11f-7651-aa92-2130a7d41efe",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_fd69ae9dd83994": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cabf-feb9-7c21-b195-10795aff26ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

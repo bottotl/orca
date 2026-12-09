@@ -1,0 +1,34 @@
+src/renderer/src/components/missions/mission-board-toolbar-actions.tsx
+  s_2592ca75b24e65::t_8429752ce2a86e 9
+src/renderer/src/components/task-page/SourceBar.tsx
+  s_2592ca75b24e65::t_8429752ce2a86e 5,16-17,21-22,25,52-57,59-65,67,117
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_2592ca75b24e65::t_8429752ce2a86e 51,67,197,341
+src/renderer/src/components/task-page/Surface.test.tsx
+  s_2592ca75b24e65::t_b84d858f40e83c 51
+  s_2592ca75b24e65::t_8d52e280ce1d7d 42,83-85
+  s_2592ca75b24e65::t_420b49149eaf3a 52-57,60-67
+  s_2592ca75b24e65::t_6f1fa387504dcf 1-41,43-50,58-59,68-82,86-108
+src/renderer/src/components/task-page/SourceBar.fixture.tsx
+  s_2592ca75b24e65::t_8429752ce2a86e 6,45-47
+src/renderer/src/components/multica/my-issues/my-issues-header.tsx
+  s_2592ca75b24e65::t_8429752ce2a86e 43,59,169-171
+src/renderer/src/components/task-page/Surface.tsx
+  s_2592ca75b24e65::t_8429752ce2a86e 1,23,27,31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "2cadfb165c1b92ba886f2175616274e4f06470e9",
+  "prompts": {},
+  "sessions": {
+    "s_2592ca75b24e65": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2121e-adaf-7cc2-ad6d-6775048e5328",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

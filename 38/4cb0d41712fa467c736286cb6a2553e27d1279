@@ -1,0 +1,22 @@
+src/main/jdme-sandbox-slots/jdme-sandbox-enter-heal-flow.test.ts
+  h_851b282587dcc2 15,39-43,63-65,136,169,172-176,178-205,212,215,220-226,228-238,244-336,338-418
+src/main/jdme-sandbox-slots/jdme-sandbox-enter-heal.test.ts
+  h_851b282587dcc2 4,41-61
+src/main/jdme-sandbox-slots/jdme-sandbox-enter-heal.ts
+  h_851b282587dcc2 4,32-50
+src/main/jdme-sandbox-slots/jdme-sandbox-enter-runtime-restart.ts
+  h_851b282587dcc2 1-110
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  h_851b282587dcc2 23,28,171,176,179-180,182,185-215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "384cb0d41712fa467c736286cb6a2553e27d1279",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+src/main/runtime/multica/role-skill-launch.test.ts
+  s_a4f0a45a5061ba::t_26ef259e331288 3,165-223,403-406,454-458
+src/main/runtime/multica/builtin-jd-roles/installed-skills.json
+  s_a4f0a45a5061ba::t_26ef259e331288 1-112
+src/renderer/src/components/group-chat/GroupConversationsPage.test.tsx
+  s_a4f0a45a5061ba::t_26ef259e331288 4-8,11-19,21,23-24,27-30,32-33,46,48-77,80-90,92-97,99-115
+src/main/runtime/multica/builtin-xteam-waker-roles/manifest.json
+  s_a4f0a45a5061ba::t_26ef259e331288 3-4,49-50
+src/main/runtime/multica/builtin-jd-onex-delivery.test.ts
+  s_a4f0a45a5061ba::t_26ef259e331288 8-12,19,29-42
+src/renderer/src/components/group-chat/group-topic-messages.ts
+  s_a4f0a45a5061ba::t_26ef259e331288 1-16
+src/renderer/src/components/group-chat/GroupThreadNavigation.test.tsx
+  s_a4f0a45a5061ba::t_26ef259e331288 163-199
+src/main/runtime/multica/role-skill-refresh.ts
+  s_a4f0a45a5061ba::t_26ef259e331288 10-16,29-36,46-54
+src/main/runtime/multica/builtin-jd-roles/mission-profile-pack.json
+  s_a4f0a45a5061ba::t_26ef259e331288 677-678,690-691,703-704,716-717,770,779
+src/main/runtime/multica/builtin-xteam-waker-role-pack.test.ts
+  s_a4f0a45a5061ba::t_26ef259e331288 4-6,18-31
+src/renderer/src/components/group-chat/GroupConversationLiveFeed.tsx
+  s_a4f0a45a5061ba::t_26ef259e331288 24,45,53,103
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  s_a4f0a45a5061ba::t_26ef259e331288 5
+src/main/runtime/multica/role-skill-launch.ts
+  s_a4f0a45a5061ba::t_26ef259e331288 35-39,41-45,132-133,139-140,176,181-182,187,189-191,201,228-239,252,256-257
+src/main/runtime/multica/builtin-jd-role-pack.ts
+  s_a4f0a45a5061ba::t_26ef259e331288 2,16,29-66,72,90-93,136-138
+config/scripts/sync-xteam-waker-market-skills.mjs
+  s_a4f0a45a5061ba::t_26ef259e331288 1-154
+src/main/runtime/multica/builtin-xteam-waker-roles/market-skills.json
+  s_a4f0a45a5061ba::t_26ef259e331288 1-336
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_a4f0a45a5061ba::t_26ef259e331288 7,12-13,34,63,193-229,243-255,283-291,294-301
+src/main/runtime/multica/builtin-jd-roles/released-instructions.json
+  s_a4f0a45a5061ba::t_26ef259e331288 24-25
+src/main/runtime/multica/builtin-jd-roles/roles/jd-onex.json
+  s_a4f0a45a5061ba::t_26ef259e331288 6
+src/renderer/src/components/group-chat/GroupMessageTopic.tsx
+  s_a4f0a45a5061ba::t_26ef259e331288 1-37
+src/renderer/src/components/group-chat/GroupThreadNavigation.tsx
+  s_a4f0a45a5061ba::t_26ef259e331288 113-115,156
+config/scripts/sync-jd-onex-installed-skills.mjs
+  s_a4f0a45a5061ba::t_26ef259e331288 1-161
+src/main/runtime/multica/builtin-jd-roles/manifest.json
+  s_a4f0a45a5061ba::t_26ef259e331288 3-4,9-10
+src/main/runtime/multica/builtin-xteam-waker-role-pack.ts
+  s_a4f0a45a5061ba::t_26ef259e331288 12,15,38,63-66,70-106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "17fe879db9a07b15da0cdfde1a9e2eaf494be1a2",
+  "prompts": {},
+  "sessions": {
+    "s_a4f0a45a5061ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20790-fce9-7a62-a8cb-690d009843ab",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

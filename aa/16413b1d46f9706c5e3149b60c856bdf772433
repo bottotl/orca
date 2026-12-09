@@ -1,0 +1,24 @@
+src/main/runtime/multica/issue-cloud-group-search-path.test.ts
+  h_3e97fd1e211a54 4-7
+src/main/runtime/multica/issue-cloud-request.ts
+  h_3e97fd1e211a54 87
+src/shared/group-chat/group-conversation-request.ts
+  h_3e97fd1e211a54 1,51
+src/shared/group-chat/group-search-request.test.ts
+  h_3e97fd1e211a54 1-55
+src/shared/group-chat/group-search-request.ts
+  h_3e97fd1e211a54 1-13
+src/shared/group-chat/group-search.test.ts
+  h_3e97fd1e211a54 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "aa16413b1d46f9706c5e3149b60c856bdf772433",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

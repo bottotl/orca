@@ -1,0 +1,24 @@
+src/renderer/src/assets/main.css
+  h_851b282587dcc2 10-13,19,21,27,32-37
+src/renderer/src/components/team-knowledge/TeamKnowledgePage.tsx
+  h_851b282587dcc2 31-43,69-90,99,103
+src/renderer/src/components/team-knowledge/multica-adapter/MulticaDocsHost.tsx
+  h_851b282587dcc2 41
+src/renderer/src/components/team-knowledge/multica-adapter/multica-theme-adapter.css
+  h_851b282587dcc2 49-89
+src/renderer/src/components/team-knowledge/multica-adapter/providers.tsx
+  h_851b282587dcc2 33
+src/renderer/src/components/team/TeamPage.fixture.tsx
+  h_851b282587dcc2 2-9,13-100,113-142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0d12a834087d557a92d3f1ce9fef2dc125f227f0",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

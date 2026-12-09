@@ -1,0 +1,26 @@
+src/main/runtime/multica/builtin-jd-role-pack.ts
+  s_5cc4f9aee4bf45::t_79b48ee1dc9d00 1
+  s_5cc4f9aee4bf45::t_58fd098c2e43dc 88
+src/main/runtime/multica/role-archive-side-effects.ts
+  s_5cc4f9aee4bf45::t_af4f7b00bdaedb 97
+src/main/runtime/multica/host-role-cloud-sync.ts
+  s_5cc4f9aee4bf45::t_79b48ee1dc9d00 1,120
+src/main/jdme-sandbox-slots/jdme-dots-owner-execution.ts
+  s_5cc4f9aee4bf45::t_79b48ee1dc9d00 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0e6c6a12a9546db4435fdbd8122b020600396f9c",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

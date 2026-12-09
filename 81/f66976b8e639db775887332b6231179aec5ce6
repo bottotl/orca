@@ -1,0 +1,21 @@
+src/renderer/src/components/multica/issue-activity-block.tsx
+  s_dbe0d2645f43c4::t_fbc787c028b8c7 75,77
+src/main/runtime/repositories/runtime-domain-org-prepare.test.ts
+  s_dbe0d2645f43c4::t_d63441942be345 330
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "81f66976b8e639db775887332b6231179aec5ce6",
+  "prompts": {},
+  "sessions": {
+    "s_dbe0d2645f43c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305f-d547-7263-94f8-883d8f5f93e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

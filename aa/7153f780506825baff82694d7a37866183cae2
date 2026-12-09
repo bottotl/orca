@@ -1,0 +1,47 @@
+baymax-release/AGENTS.md
+  s_6b9e674d862488::t_aaaa2380506197 139
+baymax-release/jenkins/wait-release-and-resume.mjs
+  s_6b9e674d862488::t_53dc8a2c2ed814 3,8-14,17-26,28-31
+config/jenkins/baymax/wait_release.py
+  s_6b9e674d862488::t_063076b2c6ab27 21,41-42,107-112,116-117,119
+resources/skills/current-manifest.json
+  s_6b9e674d862488::t_dee3d3da567193 135,139,142-144
+resources/skills/released-digests.json
+  s_6b9e674d862488::t_6cc26eb02c818d 90
+skill-guides/jd-business-tools.md
+  s_6b9e674d862488::t_1f96c2c115084e 8-9,136-177
+skills/jd-business-tools/SKILL.md
+  s_6b9e674d862488::t_44444415d056bc 8-9,148-189
+src/cli/skills/bundled-skill-guides.ts
+  s_6b9e674d862488::t_35216961fa547f 3387-3388,3528-3569,8088
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_6b9e674d862488::t_97278f5139ea34 22
+src/shared/bundled-skill-install-projections.ts
+  s_6b9e674d862488::t_a95dc037618692 31
+tools/background-task/README.md
+  s_6b9e674d862488::t_98a54d5d1f9153 1-62
+tools/background-task/app-server.mjs
+  s_6b9e674d862488::t_b7e4b771a52afc 1-64
+tools/background-task/jd-results.mjs
+  s_6b9e674d862488::t_1e0ba329c94d5d 1-134
+tools/background-task/start.mjs
+  s_6b9e674d862488::t_3327751b70974a 1-122
+tools/background-task/worker.mjs
+  s_6b9e674d862488::t_e7ce4efdb9bd08 1-236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "aa7153f780506825baff82694d7a37866183cae2",
+  "prompts": {},
+  "sessions": {
+    "s_6b9e674d862488": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21232-cc22-72b3-b183-f8fdbb815e36",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

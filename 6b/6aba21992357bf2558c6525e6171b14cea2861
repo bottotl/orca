@@ -1,0 +1,31 @@
+config/build-plugins/main-chunk-entry-groups.ts
+  s_868a6b461e4ff1::t_6fe8032849fd0a 137
+config/build-plugins/main-chunk-groups.ts
+  s_868a6b461e4ff1::t_6c007c48b10a3b 165-169,243-245,270-271
+package.json
+  s_868a6b461e4ff1::t_462aef522a4361 3
+src/main/git/worktrees/catalog/canonical-worktree-path.ts
+  s_868a6b461e4ff1::t_f737bca72a0f1d 1-75
+src/main/git/worktrees/catalog/worktree-path-comparison.ts
+  s_868a6b461e4ff1::t_6627fc2cb73ee7 7-8,10
+src/main/lib/worktree-background-fs-semaphore.ts
+  s_868a6b461e4ff1::t_0c20fabb8cbf50 2
+src/main/workspaces/space-analysis/workspace-reclaimable-bytes.ts
+  s_868a6b461e4ff1::t_78afe9a7c1d37c 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6b6aba21992357bf2558c6525e6171b14cea2861",
+  "prompts": {},
+  "sessions": {
+    "s_868a6b461e4ff1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2564a-f13f-7642-bf2e-2a626e90bb93",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

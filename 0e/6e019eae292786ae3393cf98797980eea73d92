@@ -1,0 +1,35 @@
+config/scripts/replay-openclaw-manager-search.test.mjs
+  s_a08a49d5cd10d0::t_73def6ed07ee9c 26-57,59-72,74-84,86-100,102-107
+  s_a08a49d5cd10d0::t_297785347e06e1 1-25,58,73,85,101
+config/patches/openclaw-manager-search.src.patch
+  s_a08a49d5cd10d0::t_c6853416ff4a73 1-74
+config/patches/openclaw-manager-search-replay.md
+  s_a08a49d5cd10d0::t_810e84eed263b0 1-23
+config/patches/openclaw-manager-search-replay.json
+  s_a08a49d5cd10d0::t_be1d76de9388d7 5,297-299,307-314,332-334,349-352,371-376,389,392-393,412-413,433-434
+  s_a08a49d5cd10d0::t_bae7bc16ea64c3 1-4,6-296,300-306,315-331,335-348,353-370,377-388,390-391,394-411,414-432,435-444
+config/scripts/openclaw-consolidation-projection.mjs
+  s_a08a49d5cd10d0::t_be1d76de9388d7 31,34,40-50,113-121,123-125,127,129,131-134,138-147,152,158-159,161,166-174,181,195-197,199-201,206-214,218,221-225,229-235,242-244,249-253,257
+  s_a08a49d5cd10d0::t_fee91174a240d0 248
+  s_a08a49d5cd10d0::t_73b7dd67888df9 236-241
+  s_a08a49d5cd10d0::t_810e84eed263b0 135-137,148-150,164-165,178-180,215-217,226-228,245-247
+config/scripts/replay-openclaw-manager-search.mjs
+  s_a08a49d5cd10d0::t_79226c13932ed0 1-36,40-47,51-64,68-84,88-101,105-106
+  s_a08a49d5cd10d0::t_810e84eed263b0 37-39,48-50,65-67,85-87,102-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0e6e019eae292786ae3393cf98797980eea73d92",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

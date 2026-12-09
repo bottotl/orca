@@ -1,0 +1,20 @@
+src/main/jd-sso/jdme-orca-session-store.test.ts
+  s_0dbbb747af1761::t_aa8f9d1a100523 7,12,30,49,59
+  s_0dbbb747af1761::t_bcf647fb7d21e2 8-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "57221d3c40dd757a7056b5566b1435d1526ca6b1",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+src/main/bots/bot-home.ts
+  h_851b282587dcc2 2,30-36,65-68
+src/main/bots/bot-package-apply.test.ts
+  h_851b282587dcc2 1-65
+src/main/bots/bot-package-apply.ts
+  h_851b282587dcc2 15-17,44-48
+src/main/bots/bot-template-create.ts
+  h_851b282587dcc2 64,66-67
+src/main/bots/bot-template-poteto-files.test.ts
+  h_851b282587dcc2 49-59
+src/main/bots/bot-template-poteto-files.ts
+  h_851b282587dcc2 5-10,12-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a569790cbc1b33690b8553d2db27dff97e20d7cd",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+src/renderer/src/web/PublicBotMarketplace.test.tsx
+  s_6f5a94aba751a3::t_5297a027588a6e 37-38,40
+src/shared/bots/bot-templates.ts
+  s_6f5a94aba751a3::t_5297a027588a6e 11,128
+src/shared/bots/bot-template-view.test.ts
+  s_6f5a94aba751a3::t_5297a027588a6e 1-17
+src/renderer/src/components/bots/templates/BotTemplatesDialog.test.tsx
+  s_6f5a94aba751a3::t_5297a027588a6e 162,166-167
+src/shared/bots/bot-template-catalog/baymax.ts
+  s_6f5a94aba751a3::t_edc1dd1466d428 3-50
+src/shared/bots/bot-template-view.ts
+  s_6f5a94aba751a3::t_5297a027588a6e 96
+mobile/src/bots/MobileBotTemplatesSheet.tsx
+  s_6f5a94aba751a3::t_5297a027588a6e 66-67,120-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2d014af2b657975beff4773040e5d81562b6e030",
+  "prompts": {},
+  "sessions": {
+    "s_6f5a94aba751a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21806-b249-7951-85ec-bf02adf54517",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

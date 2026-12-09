@@ -1,0 +1,59 @@
+src/main/runtime/rpc/server/pairing/device-entry.ts
+  s_171c4541479320::t_955d55df617017 5,44
+src/main/runtime/rpc/server/pairing/device-registry-store.ts
+  s_171c4541479320::t_955d55df617017 159-162,170-171
+  s_171c4541479320::t_16f483a8193fc6 163-169
+src/main/runtime/push/push-gateway-origin.ts
+  s_171c4541479320::t_955d55df617017 10-16,46
+  s_171c4541479320::t_e57000d20ee8bb 1-2,17-45
+src/main/runtime/push/push-unregister-outbox.ts
+  s_171c4541479320::t_955d55df617017 15,29-30,44
+  s_171c4541479320::t_16f483a8193fc6 45-48
+src/main/runtime/push/push-unregister-drain.ts
+  s_171c4541479320::t_fa8fdd5c9a40ae 1-120
+src/main/runtime/push/desktop-push-service.ts
+  s_171c4541479320::t_e57000d20ee8bb 39,123
+  s_171c4541479320::t_fa8fdd5c9a40ae 1,62,98-111,221-222,297,299
+  s_171c4541479320::t_316d34fb7fbb69 84
+  s_171c4541479320::t_16f483a8193fc6 2-5,42,57,70-71,78-83,85-87,124-132,144-151,193-195,218-220,259-263
+src/main/runtime/push/bot-live-activity-push-starts.ts
+  s_171c4541479320::t_16f483a8193fc6 1,18-19,63
+src/main/runtime/rpc/server/runtime-rpc-mobile-devices.ts
+  s_171c4541479320::t_955d55df617017 170-171
+  s_171c4541479320::t_16f483a8193fc6 282-286,291-295
+src/main/startup/cloud-startup/main-process-push-startup.ts
+  s_171c4541479320::t_e57000d20ee8bb 1-2,15,18-23,25,33
+src/main/runtime/rpc/server/pairing/device-registry-row-validation.ts
+  s_171c4541479320::t_955d55df617017 6,106-108
+src/main/runtime/push/bot-live-activity-gateway-registration.ts
+  s_171c4541479320::t_955d55df617017 1-54,60-71,77-87,99-130
+  s_171c4541479320::t_16f483a8193fc6 55-59,72-76,88-98
+src/shared/notifications/bot-live-activity-push.ts
+  s_171c4541479320::t_16f483a8193fc6 27-29
+  s_171c4541479320::t_955d55df617017 20-26,30
+src/main/backend/core-runtime-aux-services.ts
+  s_171c4541479320::t_e57000d20ee8bb 36-38,42-47
+src/main/runtime/push/bot-live-activity-push-service.ts
+  s_171c4541479320::t_16f483a8193fc6 1,24-26,28-34,69-70,168-169,205,245-246
+  s_171c4541479320::t_60882efa935e3f 247
+cloud/README.md
+  s_171c4541479320::t_1d87a62ae5e31a 55-62
+src/main/runtime/push/linked-push-anchor.test.ts
+  s_171c4541479320::t_67f0ea199d6a5f 9-12,34,65,102-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8bcd58191165789bb48bfcd57d603a8278496c91",
+  "prompts": {},
+  "sessions": {
+    "s_171c4541479320": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2404b-9ea8-73c0-937b-0e7af33adb5c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

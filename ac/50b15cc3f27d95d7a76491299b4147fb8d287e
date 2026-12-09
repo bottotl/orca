@@ -1,0 +1,19 @@
+config/reliability-gates.jsonc
+  s_5cc4f9aee4bf45::t_15d3ac60e1b988 1086-1087,1667,7046,8095,12727,12731,14614,14760,14806,14855,15156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ac50b15cc3f27d95d7a76491299b4147fb8d287e",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

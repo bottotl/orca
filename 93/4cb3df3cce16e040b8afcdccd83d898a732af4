@@ -1,0 +1,33 @@
+src/main/ipc/jd-sso-handlers.ts
+  s_1ca17b2974766f::t_ec39a95b60af84 11,34-41,43
+src/main/jd-sso/jdme-erp-silent-o2-refresh.test.ts
+  s_1ca17b2974766f::t_eb91e8cb029d2d 1-96
+src/main/jd-sso/jdme-erp-silent-o2-refresh.ts
+  s_1ca17b2974766f::t_13adc404910091 1-70
+src/renderer/src/web/CloudWorkbench.test.tsx
+  s_1ca17b2974766f::t_5fc79d26114111 101-102,124-125,153-180
+src/renderer/src/web/CloudWorkbench.tsx
+  s_1ca17b2974766f::t_4bc5ccfcdc4ce3 13-17,27-31,58,63-69,71-73,92-93,121-126,128,136,141-143
+src/renderer/src/web/cloud-workbench-client.ts
+  s_1ca17b2974766f::t_8a3f0dab4411f2 50-51,74,88,90,155,159,176,179,209
+src/renderer/src/web/cloud-workbench-identity-recovery.test.ts
+  s_1ca17b2974766f::t_4ff56c81dd101c 1-42
+src/renderer/src/web/cloud-workbench-identity-recovery.ts
+  s_1ca17b2974766f::t_33643d987c4aab 1-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "934cb3df3cce16e040b8afcdccd83d898a732af4",
+  "prompts": {},
+  "sessions": {
+    "s_1ca17b2974766f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d742701c-ce36-4d1f-b711-4109209a2331",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

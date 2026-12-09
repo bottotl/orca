@@ -1,0 +1,19 @@
+baymax-release/README.md
+  s_3696db0d86a39c::t_55da5c16b8d397 9-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3d6ef11d2fa7cdafd2fd62314c97394b1db1c02d",
+  "prompts": {},
+  "sessions": {
+    "s_3696db0d86a39c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2168d-1fc6-7923-99f2-359a830b610a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+src/packages/dots-runtime/scripts/container-install.py
+  s_671be3cb184baf::t_c5d9d4515aaf31 3,141-150,156,270-271,313-315,351,384
+src/packages/dots-runtime/test/test_container_install.py
+  s_671be3cb184baf::t_f17c0521a4c9c8 115-116,141-147,189-211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "048b82f3c35ae7ea7d75f699563a5331ae729b7f",
+  "prompts": {},
+  "sessions": {
+    "s_671be3cb184baf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0f-b02c-7532-b1de-f4794fa9a10b",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

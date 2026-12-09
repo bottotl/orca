@@ -1,0 +1,38 @@
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_14ce6e44274e30::t_f837f7c0c85888 22848-22897
+mobile/src/i18n/locales/zh.json
+  s_14ce6e44274e30::t_f837f7c0c85888 3976-3990
+src/renderer/src/i18n/locales/zh.json
+  s_14ce6e44274e30::t_f837f7c0c85888 23943-23987
+  s_894b7350c0ac63::t_d41c504260ae9f 23988-23990
+mobile/src/i18n/locales/zh-Hant.json
+  s_14ce6e44274e30::t_f837f7c0c85888 3976-3990
+mobile/src/i18n/locales/en.json
+  s_14ce6e44274e30::t_380bcd0980b843 5907-5921
+src/renderer/src/i18n/locales/en.json
+  s_894b7350c0ac63::t_8b44efab25b641 28859-28906
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cf8358dc59b72d0aa7f00641d7c665895aabbe79",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_894b7350c0ac63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1af06-61d9-7982-b967-5b48b3ca7556",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

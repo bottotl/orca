@@ -1,0 +1,21 @@
+src/renderer/src/components/multica/roles/role-nav.test.tsx
+  s_e39e3bf2fa42c6::t_3e8ecd7a352a69 5-15,18-20,23-30,32-39,42-52
+src/renderer/src/components/multica/roles/role-nav.tsx
+  s_e39e3bf2fa42c6::t_9c36d134209050 1,5,14,16-23,26-31,33-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "da5f6a45debf75e27f07a959553a4e92851dfadb",
+  "prompts": {},
+  "sessions": {
+    "s_e39e3bf2fa42c6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d3d2-f8c7-7180-865f-9a1a1f827c76",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

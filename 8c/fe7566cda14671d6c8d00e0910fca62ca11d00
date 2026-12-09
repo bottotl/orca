@@ -1,0 +1,27 @@
+src/main/codex/configuration/settings/codex-reserved-model-provider-rewrite.ts
+  s_e55850d06916d7::t_6d996c8355af70 10
+src/renderer/src/components/group-chat/load-available-direct-role-contacts.ts
+  s_e55850d06916d7::t_5cc74464ae9a32 47,50,62,67,81-83,85-95
+src/renderer/src/components/group-chat/resolve-local-direct-contact-host.ts
+  s_e55850d06916d7::t_14243aaba0508b 4-9,20-35,40-41
+src/renderer/src/components/group-chat/use-group-execution.ts
+  s_e55850d06916d7::t_8cbfbd57b438b1 141-148,227-230
+src/renderer/src/components/multica/roles/role-host-role-list-view.tsx
+  s_e55850d06916d7::t_b1820a22afe9b5 134-136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8cfe7566cda14671d6c8d00e0910fca62ca11d00",
+  "prompts": {},
+  "sessions": {
+    "s_e55850d06916d7": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "dad9d15e-7318-46ea-9c09-41d843dca3ba",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

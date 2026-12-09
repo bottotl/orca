@@ -1,0 +1,19 @@
+config/scripts/orcad-distribution/server-bundle/orcad-worker-artifacts.test.mjs
+  s_8f361f737ff7af::t_b6013c9ac3f737 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "71a60d48ff028ad9b577774f1d7178cdd9457079",
+  "prompts": {},
+  "sessions": {
+    "s_8f361f737ff7af": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a218d4-4997-7583-84c7-e76a07c012f4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

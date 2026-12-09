@@ -1,0 +1,52 @@
+src/main/ipc/runtime-client/desktop-renderer-runtime-capabilities.ts
+  h_851b282587dcc2 87-89,170-172
+src/main/orcad/orcad-multica-api-client.test.ts
+  h_851b282587dcc2 1-69
+src/main/orcad/orcad-multica-api-client.ts
+  h_851b282587dcc2 1-116
+src/main/orcad/orcad-multica-api-credential.test.ts
+  h_851b282587dcc2 1-22
+src/main/orcad/orcad-multica-api-credential.ts
+  h_851b282587dcc2 1-49
+src/main/runtime/rpc/methods/issue-multica-product-apis.ts
+  h_851b282587dcc2 1-106
+src/main/runtime/rpc/methods/registered-rpc-method.ts
+  h_851b282587dcc2 73,205
+src/main/runtime/rpc/methods/rpc-method-registry-dots-spreads.ts
+  h_851b282587dcc2 50,116
+src/renderer/src/components/multica/host-issue-followers.tsx
+  h_851b282587dcc2 10,60-63
+src/renderer/src/components/multica/issue-parent-child-panel.tsx
+  h_851b282587dcc2 22,120
+src/renderer/src/components/multica/sub-issues-agent-working-chip.tsx
+  h_851b282587dcc2 1-5,8-10,12-14,17-51
+src/renderer/src/components/multica/system-wakeup-chip.tsx
+  h_851b282587dcc2 1-78
+src/renderer/src/components/multica/unsubscribe-subtree-action.tsx
+  h_851b282587dcc2 1-57
+src/renderer/src/runtime/multica-product-api-client.ts
+  h_851b282587dcc2 1-74
+src/shared/multica/child-done-stage-progress.test.ts
+  h_851b282587dcc2 1-35
+src/shared/multica/child-done-stage-progress.ts
+  h_851b282587dcc2 1-127
+src/shared/multica/issue-system-wakeup.ts
+  h_851b282587dcc2 1-48
+src/shared/multica/issue-unsubscribe-subtree.ts
+  h_851b282587dcc2 1-14
+src/shared/multica/workspace-working-agent.ts
+  h_851b282587dcc2 1-25
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  h_851b282587dcc2 231-232,295,2508,2510,2512-2513
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f4bb1d992eaa40773fa74cec4c1dd099acc5985f",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+src/main/runtime/multica/issue-dots-start.test.ts
+  s_00bd00ce6c6e79::t_9f9ea06b0dd442 23,96-100,135-138
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_00bd00ce6c6e79::t_f3031e64cfb0f9 2,82,142-144
+  s_00bd00ce6c6e79::t_9e989154c2c35a 145-146,216
+src/renderer/src/components/multica/issue-work-method-selector.tsx
+  s_00bd00ce6c6e79::t_68e6768c06c2cc 2,258-266
+  s_00bd00ce6c6e79::t_f1f1e003a6f8a2 285
+src/main/runtime/rpc/methods/role-work-method-resources.ts
+  s_00bd00ce6c6e79::t_54ee7d44b0d58d 19,32-35
+src/main/runtime/multica/role-work-method-catalog.ts
+  s_00bd00ce6c6e79::t_54ee7d44b0d58d 13,24-26
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  s_00bd00ce6c6e79::t_5332e687505d1d 150
+src/renderer/src/components/multica/issue-work-method-picker.test.tsx
+  s_00bd00ce6c6e79::t_31573cb7796ed0 26,47
+  s_00bd00ce6c6e79::t_c32be8c829cc3a 28-38,42-45
+  s_00bd00ce6c6e79::t_0010b78d827715 1-7,25,27,39-41,46,48-49
+  s_00bd00ce6c6e79::t_01fe0a76dbc984 8-24
+src/renderer/src/components/multica/issue-work-method-picker.tsx
+  s_00bd00ce6c6e79::t_68e6768c06c2cc 3-9,15-19,30-36,50-53,61-64,71-75,83-87
+  s_00bd00ce6c6e79::t_5cbd5bb4c32951 60,94
+  s_00bd00ce6c6e79::t_c32be8c829cc3a 25
+  s_00bd00ce6c6e79::t_2c9cae3fb37c4f 1-2,10-14,20-24,26-29,37-49,54-59,65-70,76-82,88-93,95-97
+src/renderer/src/components/multica/create-issue-work-methods.test.tsx
+  s_00bd00ce6c6e79::t_f1f1e003a6f8a2 11-22,27,37-38
+  s_00bd00ce6c6e79::t_e8dabdccbe5ab9 6,9-10,23-26,39-51
+  s_00bd00ce6c6e79::t_faf5f27d8c9318 36
+  s_00bd00ce6c6e79::t_1c62d0ef01fee9 28-35
+src/main/runtime/rpc/methods/role-work-method-resources.test.ts
+  s_00bd00ce6c6e79::t_3241684fe02105 30-32,36,38-39,44-56
+  s_00bd00ce6c6e79::t_31573cb7796ed0 29,37
+  s_00bd00ce6c6e79::t_ea6006554709a6 33-35,40-43
+src/renderer/src/components/multica/create-issue-dialog.test.tsx
+  s_00bd00ce6c6e79::t_b426ec15b429ba 184
+  s_00bd00ce6c6e79::t_90dcac4c0b7993 24-25,64,89-91
+  s_00bd00ce6c6e79::t_3cdf6bc629e814 173-183,185-191
+src/renderer/src/components/multica/issue-clarification-option.tsx
+  s_00bd00ce6c6e79::t_f3031e64cfb0f9 1-40
+  s_00bd00ce6c6e79::t_e6f624294291d3 41-48
+src/main/runtime/multica/dots-planning-templates.ts
+  s_00bd00ce6c6e79::t_5cbd5bb4c32951 9-17
+  s_00bd00ce6c6e79::t_54ee7d44b0d58d 1-8,18-51
+  s_00bd00ce6c6e79::t_75491fc85df13a 52-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "17ddb57496eb0c4e77b0e3d21e707b42d940199d",
+  "prompts": {},
+  "sessions": {
+    "s_00bd00ce6c6e79": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19c71-b6b6-7d80-94d6-ba3029fe1fa8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

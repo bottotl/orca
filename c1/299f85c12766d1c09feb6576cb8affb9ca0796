@@ -1,0 +1,66 @@
+config/scripts/orcad-distribution/jd-tools/package-jd-npm-bundle.mjs
+  s_c0cda74ab1892e::t_1d6e9ae1d3c1cd 36-42
+  s_c0cda74ab1892e::t_56a1d25e1a77f4 33-35
+  s_c0cda74ab1892e::t_b85604f6e075b9 43-44
+  s_c0cda74ab1892e::t_dd883a893d6885 20-32
+baymax-release/jenkins/mac_notary_journal.py
+  s_c0cda74ab1892e::t_18b6a2c04c22c2 31-41
+baymax-release/jenkins/notarize-baymax-package.sh
+  s_c0cda74ab1892e::t_bf3fc3c29e1626 14-16,18-24,79,134-135
+baymax-release/jenkins/package-baymax-linux.sh
+  s_c0cda74ab1892e::t_b65a79374f5008 67-70,76
+baymax-release/jenkins/package-baymax-mac.sh
+  s_c0cda74ab1892e::t_d348c4567324b5 10-11,34-36,45-49,62,66,71-74,89,99-100,119-121,185-186,188-189,194-197,206,210-220,225,237,274-277
+baymax-release/jenkins/package-baymax-mobile.sh
+  s_c0cda74ab1892e::t_8989283b43f2f7 52-60,62,73,76,97
+baymax-release/jenkins/package-baymax-server.sh
+  s_c0cda74ab1892e::t_51f7ccb60717a4 15
+baymax-release/jenkins/rollout-baymax-docker.py
+  s_c0cda74ab1892e::t_eb4d9e841dfead 14-151,284-285,299-306,360-374,376-379
+baymax-release/jenkins/verify-baymax-release.py
+  s_c0cda74ab1892e::t_86c8fabac7e85b 61-76,121-134,226,231-237,241-242
+chrome-extension/onex-task-import/ui.test.cjs
+  s_c0cda74ab1892e::t_31a6ee65fb9462 3,11-16
+config/electron-builder.config.cjs
+  s_c0cda74ab1892e::t_d515a6b0574957 33-35,523-524,527-636
+config/jenkins/baymax/Release.Jenkinsfile
+  s_c0cda74ab1892e::t_2fa60b6009f33a 12-13,16
+config/jenkins/baymax/deploy-personal-cloud.sh
+  s_c0cda74ab1892e::t_b6323cb7463d92 13-14,19,21-26,28,32-49,51-64,113-122,125,143,190-199
+config/jenkins/baymax/install_full_release.py
+  s_c0cda74ab1892e::t_7ea1f5fd70539c 33-36,141-154
+config/scripts/build-chrome-extension.mjs
+  s_c0cda74ab1892e::t_4cce819bedcf38 5,13-34,37,102,109,118,121
+config/scripts/desktop-distribution/asar-unpack-follow-deps.cjs
+  s_c0cda74ab1892e::t_7649e741c61b6d 1-302
+config/scripts/desktop-distribution/runtime-verification/code-start-mask.cjs
+  s_c0cda74ab1892e::t_7cb1b1dfa886e3 1-119
+config/scripts/desktop-distribution/runtime-verification/verify-packaged-main-chunks.cjs
+  s_c0cda74ab1892e::t_1f49eac14d63ea 14-15,73-194,257,259-261
+config/scripts/desktop-distribution/runtime-verification/verify-packaged-serve-payload.cjs
+  s_c0cda74ab1892e::t_1b90f4b6aa4078 4,92,95-100
+config/scripts/macos/terminal-host-bundle/macos-terminal-host-bundle.cjs
+  s_c0cda74ab1892e::t_0752d35c5029b7 17-20,46-59,421-425,466
+config/scripts/orcad-distribution/template/packaged-orcad-template.cjs
+  s_c0cda74ab1892e::t_721ba5dae0d72c 45-47
+config/scripts/orcad-distribution/template/verify-packaged-orcad-template.cjs
+  s_c0cda74ab1892e::t_04ab7724f1b8bc 213-218
+src/cli/browser-extension/extension-installation.ts
+  s_c0cda74ab1892e::t_3b7714e3391157 2,80-82,84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c1299f85c12766d1c09feb6576cb8affb9ca0796",
+  "prompts": {},
+  "sessions": {
+    "s_c0cda74ab1892e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235de-8a34-7263-96b3-2a0428801eb2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

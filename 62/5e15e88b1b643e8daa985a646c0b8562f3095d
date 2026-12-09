@@ -1,0 +1,32 @@
+src/renderer/src/components/multica/issue-associated-session-reveal.test.ts
+  s_9f87ee339ae146::t_72eaec7bcab581 18-19,23-27,114-118,125-135,137
+  s_894b7350c0ac63::t_28703deb8f69d5 119-124
+  s_9f87ee339ae146::t_5868ad339e67a6 17,21-22,28,103-113,136
+  s_9f87ee339ae146::t_fdd266ec5f8d35 20
+src/renderer/src/components/multica/issue-native-session-reveal.ts
+  s_9f87ee339ae146::t_d986e1ce7f07e6 19-20,64-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "625e15e88b1b643e8daa985a646c0b8562f3095d",
+  "prompts": {},
+  "sessions": {
+    "s_894b7350c0ac63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1af06-61d9-7982-b967-5b48b3ca7556",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_9f87ee339ae146": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1af05-9f1b-7dc3-bc07-d051b9d0f0a4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

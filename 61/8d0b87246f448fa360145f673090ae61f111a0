@@ -1,0 +1,29 @@
+src/main/runtime/rpc/methods/session-usage.ts
+  s_d6377d1595eadf::t_67c20d71517ef4 91-95
+src/main/skills/session-config/resolve-baymax-session-skills.ts
+  s_d6377d1595eadf::t_22a6efb47a7b8e 22,140-148
+src/main/skills/tool-center/verified-guide-identity.ts
+  s_d6377d1595eadf::t_7e3e8112358430 1-31
+src/main/usage/skill-catalog-usage.test.ts
+  s_d6377d1595eadf::t_49aa3e85a78200 100-102
+src/renderer/src/components/skills/catalog/ToolCenterSkillOverview.test.tsx
+  s_d6377d1595eadf::t_400e6f148adb84 9,185,218-220,304-310,318-322
+src/shared/rpc-contract/skill-catalog-usage-params.ts
+  s_d6377d1595eadf::t_cdf3d3b2f23ed2 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "618d0b87246f448fa360145f673090ae61f111a0",
+  "prompts": {},
+  "sessions": {
+    "s_d6377d1595eadf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f16-263b-77c1-a428-4d21d7df3541",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

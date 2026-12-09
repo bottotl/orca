@@ -1,0 +1,29 @@
+src/renderer/src/i18n/locales/en.json
+  s_2572aa16862c55::t_eb378c81534a34 38617,39084-39086
+src/renderer/src/components/group-chat/GroupConversationEntryDialog.tsx
+  s_2572aa16862c55::t_39846dfb201e60 1,11,24-26
+src/renderer/src/components/group-chat/GroupConversationMemberToolbar.tsx
+  s_2572aa16862c55::t_39846dfb201e60 1,42-44
+  s_2572aa16862c55::t_8efc7793bff911 45-47
+src/renderer/src/i18n/locales/zh.json
+  s_2572aa16862c55::t_b0d8e3b91c0b33 32632,32831-32833
+src/renderer/src/components/group-chat/GroupOxygenSeInviteDialog.tsx
+  s_2572aa16862c55::t_39846dfb201e60 1-107
+  s_2572aa16862c55::t_4879ad216ba824 108-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a813fa04130939ffbfcc17d73dd2cf4ce6844d1d",
+  "prompts": {},
+  "sessions": {
+    "s_2572aa16862c55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24591-4f0a-7132-b181-732918cf34d1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

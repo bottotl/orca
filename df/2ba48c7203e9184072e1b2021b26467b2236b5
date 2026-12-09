@@ -1,0 +1,57 @@
+mobile/src/host-credentials/mobile-alternate-relay-store.ts
+  s_3a03d5852c04a3::t_3fc09702b0c936 1-66
+mobile/src/transport/relay/mobile-alternate-relay-enrollment.ts
+  s_3a03d5852c04a3::t_616f78acdfc6e4 1-182
+mobile/src/transport/relay/mobile-preferred-relay-dial.ts
+  s_3a03d5852c04a3::t_17435f8de1b041 1-127
+src/main/runtime/mobile-cloud-relay/demand/relay-demand-ledger.ts
+  s_3a03d5852c04a3::t_e183e01305377f 46,59-65,67-70,80-81
+src/main/runtime/mobile-cloud-relay/desktop-relay-service-guards.ts
+  s_3a03d5852c04a3::t_800b39bf411801 10-15
+src/main/runtime/mobile-cloud-relay/desktop-relay-service.ts
+  s_3a03d5852c04a3::t_5f93c70292b594 26,180-188,260
+src/main/runtime/mobile-cloud-relay/origin-lifecycle/relay-control-origin.ts
+  s_3a03d5852c04a3::t_2333283cf67769 2,65
+src/main/runtime/mobile-cloud-relay/pairing/relay-pairing-authorization.ts
+  s_3a03d5852c04a3::t_f397c9deab5af0 4-9,41-73
+src/main/runtime/mobile-cloud-relay/relay-host-install.ts
+  s_3a03d5852c04a3::t_aa9ee9231b7953 15-16,132-137
+src/main/runtime/mobile-cloud-relay/relay-host-pairing-provider.ts
+  s_3a03d5852c04a3::t_7a59c036ebde1d 1-179
+src/main/runtime/rpc/mobile/mobile-device-auth-resolvers.ts
+  s_3a03d5852c04a3::t_12028abd792fde 4-8,25-29
+src/main/runtime/rpc/mobile/mobile-socket-device-key.ts
+  s_3a03d5852c04a3::t_d2ede3607858a5 10,20-43,73-75
+src/main/runtime/rpc/mobile/mobile-socket-wiring-types.ts
+  s_3a03d5852c04a3::t_9a1780cf51b2f5 21
+src/main/runtime/rpc/server/pairing/alternate-relay-binding.ts
+  s_3a03d5852c04a3::t_cf29cdcb1b75a2 1-62
+src/main/runtime/rpc/server/pairing/device-entry.ts
+  s_3a03d5852c04a3::t_621c3ada30f4f3 38
+src/main/runtime/rpc/server/pairing/device-registry-row-validation.ts
+  s_3a03d5852c04a3::t_00ece580a0466f 99-102
+src/main/runtime/rpc/server/pairing/device-registry.ts
+  s_3a03d5852c04a3::t_bd270ac7573996 1,197,200
+src/main/runtime/rpc/server/runtime-rpc-mobile-devices.ts
+  s_3a03d5852c04a3::t_d815d0670a5cee 1,130-135,295-304
+src/main/runtime/rpc/server/runtime-rpc-pairing.ts
+  s_3a03d5852c04a3::t_1a6af16a3328f2 1,192-193
+src/main/runtime/rpc/transports/relay-transport.ts
+  s_3a03d5852c04a3::t_76e0efbecb5541 52,76,95,191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "df2ba48c7203e9184072e1b2021b26467b2236b5",
+  "prompts": {},
+  "sessions": {
+    "s_3a03d5852c04a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b19-1317-7ac2-b28c-d3f349946aea",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

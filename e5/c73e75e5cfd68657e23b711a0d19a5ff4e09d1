@@ -1,0 +1,23 @@
+src/renderer/src/components/xingyun/xingyun-xteam-action.test.tsx
+  s_a76788143f24e7::t_d2a9fccbd1291b 32-34,153-154,156-158,204-205,207-209
+src/renderer/src/components/multica/use-issue-xteam.ts
+  s_a76788143f24e7::t_d2a9fccbd1291b 4-7,11,159,182
+src/renderer/src/components/multica/use-issue-xteam.test.tsx
+  s_a76788143f24e7::t_d2a9fccbd1291b 21-23,102,104-105,114,116-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "e5c73e75e5cfd68657e23b711a0d19a5ff4e09d1",
+  "prompts": {},
+  "sessions": {
+    "s_a76788143f24e7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2115f-4a15-7310-948a-d6090b30f15b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

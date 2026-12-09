@@ -1,0 +1,28 @@
+src/shared/multica/issue-cloud-jme.ts
+  h_851b282587dcc2 2,4
+src/renderer/src/components/multica/cloud-issue-page.test.tsx
+  s_9fe0ed6cf2f7d5::t_0d13423a21a27b 149-151
+src/renderer/src/components/multica/issue-jme-binding-control.test.tsx
+  h_851b282587dcc2 72,126-127,149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "30cb84789252faa467c9d02879f124711918a87a",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  },
+  "sessions": {
+    "s_9fe0ed6cf2f7d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212c9-8044-7893-bc70-576c09b80381",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

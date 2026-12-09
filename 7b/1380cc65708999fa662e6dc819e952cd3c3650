@@ -1,0 +1,19 @@
+package.json
+  s_eba94f75c97930::t_a99aa8a2ff11a9 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7b1380cc65708999fa662e6dc819e952cd3c3650",
+  "prompts": {},
+  "sessions": {
+    "s_eba94f75c97930": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "3f158377-34d4-4fd7-8f57-a008c101cc2e",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

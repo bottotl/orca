@@ -1,0 +1,22 @@
+config/vitest.config.ts
+  s_5cc4f9aee4bf45::t_7063d562dbdbb5 1,32
+config/scripts/test-runtime/execution-policy/vitest-related-input.mjs
+  s_5cc4f9aee4bf45::t_7063d562dbdbb5 1,6,21-31
+  s_5cc4f9aee4bf45::t_ac869e5c67b665 32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "56b90e0091ac8d4a6e42fb2a8c10becf668ae310",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

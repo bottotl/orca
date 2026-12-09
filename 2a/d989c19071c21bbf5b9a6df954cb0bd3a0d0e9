@@ -1,0 +1,30 @@
+src/main/codex/structured/journal/codex-journal-skill-read.ts
+  s_cf1b41cabe9b38::t_0e8b359838e8c9 7,14,23-25,28,30
+  s_cf1b41cabe9b38::t_531afdf0016c5f 15,22
+src/main/codex/structured/journal/codex-structured-journal-translation.ts
+  s_cf1b41cabe9b38::t_e88e121f90e480 256,258-259
+src/main/usage/session-context-cost.test.ts
+  s_cf1b41cabe9b38::t_be672ef694f141 2,30,322,457-460
+  s_cf1b41cabe9b38::t_ab3d91eede9423 319,337
+  s_cf1b41cabe9b38::t_eca0a48b5e236c 343-347,380-385
+  s_cf1b41cabe9b38::t_0b5b7647a6ceee 394-395,398,400,402-404,413,432,434
+  s_cf1b41cabe9b38::t_1b696927a7d4c3 15,294-301,320,341,348-352,379,386-393,396-397,399,401,405-412,414-431,433,461-469,477-478,482
+src/main/usage/session-context-cost.ts
+  s_cf1b41cabe9b38::t_9ccac3d9104522 84-85,93-95,105-106,113,154-163,165,167
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2ad989c19071c21bbf5b9a6df954cb0bd3a0d0e9",
+  "prompts": {},
+  "sessions": {
+    "s_cf1b41cabe9b38": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b45-b58c-7052-9557-24535c5ea5ed",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

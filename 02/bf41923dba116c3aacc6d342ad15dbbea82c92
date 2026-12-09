@@ -1,0 +1,119 @@
+.gitattributes
+  s_296c462d407236::t_a72849cbbfddde 90-91
+.oxfmtrc.json
+  s_296c462d407236::t_8c3938eb463afc 24-25
+config/build-plugins/multica-aliases.mjs
+  s_296c462d407236::t_13a1cf6ba4eb93 1-58
+config/build-plugins/react-compiler.ts
+  s_296c462d407236::t_f74c4e48c7f612 25
+config/oxlint-anti-slop.json
+  s_296c462d407236::t_ccbe2d5861bc6a 20
+config/oxlint-zod-prefer-lazy-ratchet.json
+  s_296c462d407236::t_2796cc0250fe72 23
+config/scripts/ci/unit-selection/check-test-file-runners.mjs
+  s_296c462d407236::t_45cda2cce76a04 143-152,202-205
+config/scripts/ci/unit-selection/dependency-graph/ci-unit-dependency-graph.mjs
+  s_296c462d407236::t_6113fcae48b7a3 30-38
+config/scripts/ci/unit-selection/dependency-graph/ci-unit-files.mjs
+  s_296c462d407236::t_5dcb25405d8938 13-15,39-40,43-44
+config/scripts/multica-vendor/closure.mjs
+  s_296c462d407236::t_8e4a4c6b81eb05 17,435-436
+config/scripts/multica-vendor/policy.mjs
+  s_296c462d407236::t_bf66e0c3b1a08e 16-18
+config/scripts/preflight/changed-checks/check-changed-code-quality.mjs
+  s_296c462d407236::t_faac4af01b3576 19
+config/scripts/preflight/changed-checks/check-changed-direct-tests.mjs
+  s_296c462d407236::t_4f4b5a75a0c5d1 12-15
+config/scripts/preflight/changed-checks/check-changed-selection.mjs
+  s_296c462d407236::t_86c1f19fe75ba5 217-226,250
+config/vitest.config.ts
+  s_296c462d407236::t_20c1d7ee6ab614 2-3,89,109-111,211-233
+electron.vite.config.ts
+  s_296c462d407236::t_3a9b698691e661 8,287-288
+package.json
+  s_296c462d407236::t_74f65dfa835583 258-260,269-284,286,288,296,298-306,318,321-323,335,348,414,434,443,447
+pnpm-lock.yaml
+  s_296c462d407236::t_f22243a938cc00 244-252,277-324,328-330,334-336,358-360,364-390,424-426,433-435,437-441,471-472,505,507-508,511,553,592,664,704-706,764-766,792,804,883,886,957,973,989,1034,1084-1086,1117-1119,1258-1287,1294-1296,1303-1348,1644-1646,1666-1668,1678-1693,1724-1729,1996-1998,2011-2013,4264-4291,4303-4308,4454-4491,4571-4579,4672-4688,4725-4751,4783-4791,4850-4891,4983-5075,5100-5102,5313-5315,5847-5850,5896-5901,5916-5919,5923-5924,5926-5927,5929,5932-5939,5941-5943,5945-5946,5948-5950,5952-5954,5956-5958,5960-6137,6569-6591,6701-6703,6812-6815,6880-6883,6899-6901,6942-6948,6996-6998,7032-7034,7064-7075,7130-7132,7144-7149,7157-7161,7242-7244,7270-7272,7301-7303,7348-7352,7440-7442,7483-7485,7623-7651,7690-7702,7754-7756,7908-7910,7931-7933,8028-8033,8038-8041,8388-8390,8424-8426,8435-8437,8442-8444,8449-8451,8465-8468,8728-8730,8744-8749,8808-8810,8815-8818,8834-8837,8842-8845,8862-8865,8920-8922,9034-9037,9207-9210,9217-9225,9230-9237,9303-9306,9311-9323,9337-9341,9363-9366,9455-9459,9473-9483,9630-9657,9674-9675,9682-9701,9966-9970,9975,9979,9988-9989,9994-10005,10031-10038,10279-10280,10301-10304,12017,12022-12031,12033,12035,12042-12053,12066,12076,12133-12145,12160,12162,12179-12182,12224-12229,12246-12257,12271-12274,12306,12319,12356-12371,12430-12546,12571-12572,12722-12729,12732,12736,12744,12746,12754,13234-13235,13265-13272,13290-13297,13300-13501,13510-13511,13539-13542,13678,13687,14065-14075,14215-14216,14448-14451,14544-14547,14560-14561,14593-14596,14631-14632,14651-14652,14677-14707,14765-14766,14795-14798,14807-14810,14867-14870,14904-14905,14935-14936,14973-14974,15051,15083,15195-15221,15294-15301,15505-15520,15593-15600,15665-15666,15878-15879,15902-15903,15972-15978,15985-15990,16123,16459-16460,16495-16496,16520-16526,16537-16538,16541-16542,16553-16556,16827-16828,16851-16854,16905-16906,16909-16912,16925-16928,16934-16937,16959-16960,17034-17035,17147-17148,17166,17179,17183,17196,17200,17203,17214,17220,17226,17229,17240,17246,17256-17259,17270-17275,17278-17284,17328-17329,17332-17338,17347-17348,17382-17385
+src/renderer/src/assets/main.css
+  s_296c462d407236::t_0fce57ac42f58a 5-7
+src/renderer/src/components/team-knowledge/multica-adapter/MulticaDocsHost.tsx
+  s_296c462d407236::t_6e6418c1bdad30 1-49
+src/renderer/src/components/team-knowledge/multica-adapter/api-transport.test.ts
+  s_296c462d407236::t_d4d33bf7654758 1-124
+src/renderer/src/components/team-knowledge/multica-adapter/auth-store.ts
+  s_296c462d407236::t_70eb5ad91fb9a9 1-126
+src/renderer/src/components/team-knowledge/multica-adapter/members-directory.ts
+  s_296c462d407236::t_09a91724e440de 1-68
+src/renderer/src/components/team-knowledge/multica-adapter/motion-provider.tsx
+  s_296c462d407236::t_762ac88700fd8e 1-7
+src/renderer/src/components/team-knowledge/multica-adapter/query-provider.tsx
+  s_296c462d407236::t_94c575b5cef546 1-22
+src/renderer/src/components/team-knowledge/multica-adapter/realtime.ts
+  s_296c462d407236::t_ae6ae52ca58b6f 1-69
+vite.web.config.mts
+  s_296c462d407236::t_2a12528a7e622d 2,69-70
+.oxlintrc.json
+  s_296c462d407236::t_54ac23dbbb9d1b 501-502
+config/oxlint-code-quality-casting.json
+  s_296c462d407236::t_221223cf30dd07 16
+config/oxlint-code-quality-native-plugins.json
+  s_296c462d407236::t_625b0d2d5b9416 46
+config/oxlint-code-quality-type-aware.json
+  s_296c462d407236::t_303b2b612efdf6 35
+config/oxlint-dead-classes.json
+  s_296c462d407236::t_ecfdb29b5f2ba2 76-83
+config/oxlint-design-system.json
+  s_296c462d407236::t_053132265d2a29 53-60
+config/oxlint-js-plugins.json
+  s_296c462d407236::t_b37972b8022a92 54-60
+config/oxlint-performance-audit-type-aware.json
+  s_296c462d407236::t_932ccea25af4a8 18-25
+config/oxlint-performance-audit.json
+  s_296c462d407236::t_97cb422dd47a33 46-53
+config/oxlint-react-doctor.json
+  s_296c462d407236::t_192e546dc06bfe 60
+config/tsconfig.tc.web.json
+  s_296c462d407236::t_2694bbf3eeacc2 130-131,136-146
+config/tsconfig.web.json
+  s_296c462d407236::t_26eed7a5f4ce8c 22-32
+src/renderer/src/components/team-knowledge/TeamKnowledgePage.tsx
+  s_296c462d407236::t_8623f0e794fd83 1,4-8,10,12-13,15-18,20-63
+src/renderer/src/components/team-knowledge/multica-adapter/api-transport-http.ts
+  s_296c462d407236::t_e1b4de115e73c7 1-123
+src/renderer/src/components/team-knowledge/multica-adapter/api-transport-routes.ts
+  s_1d6d95e001fb40::t_85aab8c0815b17 1-267
+src/renderer/src/components/team-knowledge/multica-adapter/api-transport.ts
+  s_296c462d407236::t_33e491887636fa 1-22
+src/renderer/src/components/team-knowledge/multica-adapter/docs-navigation.tsx
+  s_1d6d95e001fb40::t_9abcb0d6b46314 1-150
+src/renderer/src/components/team-knowledge/multica-adapter/i18n-resources.ts
+  s_1d6d95e001fb40::t_730a82f6444931 1-48
+src/renderer/src/components/team-knowledge/multica-adapter/multica-theme.css
+  s_1d6d95e001fb40::t_edcabd808f0909 1-1351
+src/renderer/src/components/team-knowledge/multica-adapter/providers.tsx
+  s_1d6d95e001fb40::t_18b54fa46434ff 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "02bf41923dba116c3aacc6d342ad15dbbea82c92",
+  "prompts": {},
+  "sessions": {
+    "s_1d6d95e001fb40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2466c-9eb4-7dd2-922d-671a98c55b18",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_296c462d407236": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b5a-7daf-79a0-bd65-2c0670649f49",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

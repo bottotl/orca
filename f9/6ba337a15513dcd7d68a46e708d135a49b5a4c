@@ -1,0 +1,23 @@
+src/main/runtime/session-lifecycle/projection/build-headless-mobile-session-browser-tabs.ts
+  s_8d72c15822336d::t_b760df5e290edd 316-318,320-321,323-324,326-328
+  s_8d72c15822336d::t_3d34bb72c99551 314-315
+  s_8d72c15822336d::t_6f8b2e34433fb7 313,319,322,325
+src/main/daemon/providers/adapter/daemon-pty-adapter.ts
+  s_8d72c15822336d::t_c58b9f8361583b 254-268
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f96ba337a15513dcd7d68a46e708d135a49b5a4c",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

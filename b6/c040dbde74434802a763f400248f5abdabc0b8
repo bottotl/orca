@@ -1,0 +1,31 @@
+evidence/dots-artifact-preview/09-dom-probe.json
+  s_5c0f72c9160494::t_295ff293488fc6 1-288
+evidence/dots-artifact-preview/reaccept-port.txt
+  s_5c0f72c9160494::t_295ff293488fc6 1
+evidence/dots-artifact-preview/REPORT.md
+  s_5c0f72c9160494::t_295ff293488fc6 1-50
+evidence/dots-artifact-preview/08-success.json
+  s_5c0f72c9160494::t_295ff293488fc6 1-6
+evidence/dots-artifact-preview/05-after.json
+  s_5c0f72c9160494::t_295ff293488fc6 1-6
+evidence/dots-artifact-preview/re-14-dom-verify.json
+  s_5c0f72c9160494::t_295ff293488fc6 1-13
+evidence/dots-artifact-preview/re-final.json
+  s_5c0f72c9160494::t_295ff293488fc6 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b6c040dbde74434802a763f400248f5abdabc0b8",
+  "prompts": {},
+  "sessions": {
+    "s_5c0f72c9160494": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "a7675376-c662-4da8-85a3-24db49fd6338",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

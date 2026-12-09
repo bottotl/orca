@@ -1,0 +1,43 @@
+src/renderer/src/components/dots/use-dots-conversation-history.ts
+  s_f92a9db6405325::t_57bdbd51b4f035 49-56
+  s_f92a9db6405325::t_f97e94341c0db6 35,44-47
+src/renderer/src/components/dots/CloudDotsChat.tsx
+  s_f92a9db6405325::t_8b9b72b0cc9b9e 43-44,48,118-120,143
+  s_f92a9db6405325::t_19b2a899fae9f8 174,177-180,193-204
+src/packages/dots-runtime/UPSTREAM.json
+  s_f92a9db6405325::t_7b83df2de2a5ae 5,67,80
+src/packages/dots-runtime/src/from-issue-bridge.ts
+  s_f92a9db6405325::t_6d42f429362c59 6,13,36-40,168-172
+src/packages/dots-runtime/src/profile.ts
+  s_f92a9db6405325::t_13af02e4dc730f 106
+src/packages/dots-runtime/test/from-issue-bridge.test.ts
+  s_f92a9db6405325::t_e582e6d4b3f15b 34-37,70,78,179-184
+src/packages/dots-runtime/upstream
+  s_6037d23fd4eb3a::t_ae84a418d23f61 1
+src/shared/dots-conversation.ts
+  s_f92a9db6405325::t_0db53982a0c9e1 38-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "46f7898039ab5038d56b1627b7a941b9fbd11635",
+  "prompts": {},
+  "sessions": {
+    "s_6037d23fd4eb3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce50-e4d8-7fc3-8818-e7564afa6b25",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_f92a9db6405325": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf5f-4289-74d1-815b-5e52614a38ba",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

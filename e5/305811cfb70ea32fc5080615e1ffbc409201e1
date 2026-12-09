@@ -1,0 +1,102 @@
+src/main/usage/skill-ops-replay.test.ts
+  s_1616acc807a00e::t_ff36c783b905a6 12,24-27,78,126-250
+  s_1616acc807a00e::t_ad714dd6ce5a10 251
+src/cli/specs/skills.ts
+  s_1616acc807a00e::t_ff36c783b905a6 4,136-138,142-156,159-162
+src/renderer/src/components/skills/catalog/SkillPapercutReview.tsx
+  s_1616acc807a00e::t_ff36c783b905a6 1-125
+src/main/runtime/agent-session/installation/native-chat-default-skills.test.ts
+  s_1616acc807a00e::t_ff36c783b905a6 45-47
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_1616acc807a00e::t_ff36c783b905a6 61-68,446,451,468,474,493-495,607-608,625,634,638,647
+  s_1616acc807a00e::t_4af002416e0370 550-606,609-624,626-633,635-637,639-646,648-670
+src/shared/rpc-contract/skills/skill-papercut-params.ts
+  s_1616acc807a00e::t_ff36c783b905a6 15-69,73-79,94,105-107,131-152
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_1616acc807a00e::t_ff36c783b905a6 125-128
+src/main/usage/skill-papercuts.ts
+  s_1616acc807a00e::t_ff36c783b905a6 4-6,8-9,11,13,15-16,26-29,31-34,36-65,68,77,83-94,103-273
+src/main/runtime/rpc/methods/session-usage.ts
+  s_1616acc807a00e::t_ff36c783b905a6 111-115
+src/main/bots/bot-cloud-container-rules.test.ts
+  s_1616acc807a00e::t_ff36c783b905a6 21-28
+src/renderer/src/components/skills/catalog/SkillCatalogDetail.tsx
+  s_1616acc807a00e::t_ff36c783b905a6 30,220
+skills/log-papercut/SKILL.md
+  s_1616acc807a00e::t_ff36c783b905a6 3,8-10,13-21,24-26
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_1616acc807a00e::t_ff36c783b905a6 1560
+src/cli/skills/bundled-skill-guides.ts
+  s_1616acc807a00e::t_ff36c783b905a6 417-423,2929,2931,2934-2941,2944,2946,2948-2950
+src/cli/skills/skill-papercut-flags.ts
+  s_1616acc807a00e::t_ff36c783b905a6 1-48
+skill-guides/baymax-cli/references/skill-papercuts.md
+  s_1616acc807a00e::t_ff36c783b905a6 1,3,6-13,16,18,20-22
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_1616acc807a00e::t_ff36c783b905a6 30
+src/main/bots/bot-preamble.ts
+  s_1616acc807a00e::t_ff36c783b905a6 37
+src/renderer/src/web/WorkshopHostPapercuts.tsx
+  s_1616acc807a00e::t_ff36c783b905a6 1-157
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  s_1616acc807a00e::t_ff36c783b905a6 4,26-27,37-38,123-127
+  s_1616acc807a00e::t_e07492e6c5c1d8 128
+src/shared/rpc-contract/skills/skill-replay-params.ts
+  s_1616acc807a00e::t_ff36c783b905a6 11
+src/main/skills/session-config/baymax-workbench-skills.integration.test.ts
+  s_1616acc807a00e::t_ff36c783b905a6 32
+src/renderer/src/web/cloud-workbench-route.ts
+  s_1616acc807a00e::t_ff36c783b905a6 15-20
+src/renderer/src/i18n/locales/en.json
+  s_1616acc807a00e::t_ff36c783b905a6 40578-40584,40586-40617
+src/main/runtime/rpc/methods/skills/skill-papercut-methods.ts
+  s_1616acc807a00e::t_ff36c783b905a6 3-4,10-15,20-25,31-64,80-82,85,99-123
+  s_1616acc807a00e::t_76f9a469c454dc 124
+src/renderer/src/components/skills/catalog/SkillPapercuts.tsx
+  s_1616acc807a00e::t_ff36c783b905a6 1-4,10,12,34-142,146-149,154-156,175-178,180-183,192-198
+src/renderer/src/i18n/locales/zh.json
+  s_1616acc807a00e::t_ff36c783b905a6 34039-34045,34047-34078
+src/renderer/src/components/skills/catalog/ToolCenterPersonas.tsx
+  s_1616acc807a00e::t_ff36c783b905a6 81-91,109-111,115-117
+src/cli/skills/skills.ts
+  s_1616acc807a00e::t_ff36c783b905a6 13,73-75,82-84
+src/renderer/src/web/WorkshopRegressionCase.tsx
+  s_1616acc807a00e::t_ff36c783b905a6 5,10-11,15-16,23
+src/renderer/src/web/WorkshopImprove.tsx
+  s_1616acc807a00e::t_ff36c783b905a6 95-97
+src/renderer/src/components/skills/catalog/SkillPapercutReport.tsx
+  s_1616acc807a00e::t_ff36c783b905a6 1-133
+src/main/usage/skill-papercuts.test.ts
+  s_1616acc807a00e::t_ff36c783b905a6 1,4-6,60-68,72-78,100-102,159-233
+  s_1616acc807a00e::t_24a098850b8a58 234-235
+src/main/usage/skill-replay.ts
+  s_1616acc807a00e::t_ff36c783b905a6 1,27-35,103-120,133,139
+src/renderer/src/web/CloudSkillPapercutTriage.tsx
+  s_1616acc807a00e::t_ff36c783b905a6 8,43,48,109-118,128-130
+src/renderer/src/web/WorkshopReview.tsx
+  s_1616acc807a00e::t_ff36c783b905a6 97-107
+src/renderer/src/components/skills/catalog/ToolCenterSkillOverview.tsx
+  s_1616acc807a00e::t_ff36c783b905a6 15,129-131,133
+resources/skills/current-manifest.json
+  s_1616acc807a00e::t_08860212ddd2c9 263,267,270-272
+resources/skills/released-digests.json
+  s_1616acc807a00e::t_39ccd1b61c6c05 188-189
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_1616acc807a00e::t_c9f30ca81355ea 1205-1209,3028
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e5305811cfb70ea32fc5080615e1ffbc409201e1",
+  "prompts": {},
+  "sessions": {
+    "s_1616acc807a00e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4d-5b21-7790-8dc1-37624dd9aafd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

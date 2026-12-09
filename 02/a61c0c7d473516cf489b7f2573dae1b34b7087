@@ -1,0 +1,19 @@
+src/renderer/src/components/native-chat/host-access/BotConversationStarters.tsx
+  s_c1a404b61aed1b::t_38a92018e38018 77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "02a61c0c7d473516cf489b7f2573dae1b34b7087",
+  "prompts": {},
+  "sessions": {
+    "s_c1a404b61aed1b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2463f-1645-7793-8492-88e37db6558c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

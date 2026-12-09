@@ -1,0 +1,56 @@
+src/main/runtime/multica/issue-cloud-host-workers.ts
+  s_5cc4f9aee4bf45::t_99e3ffef951780 50-53,58,76
+  s_5cc4f9aee4bf45::t_85959329e7f440 116-118
+src/main/runtime/multica/chat-task-runtime.ts
+  s_5cc4f9aee4bf45::t_99e3ffef951780 10-11,92,97,182,189,192,196,202,210,221,230,238,255,274
+src/main/runtime/multica/issue-execution-runtime-client.ts
+  s_5cc4f9aee4bf45::t_99e3ffef951780 25,160,211
+src/main/runtime/multica/issue-cloud-host-service.ts
+  s_5cc4f9aee4bf45::t_99e3ffef951780 132-141
+src/main/runtime/multica/chat-task-runtime-store.ts
+  s_5cc4f9aee4bf45::t_99e3ffef951780 3,63,66,112,118,139,142,160,166
+src/main/runtime/multica/issue-cloud-native-execution.ts
+  s_5cc4f9aee4bf45::t_99e3ffef951780 72-75,92,237,240
+  s_5cc4f9aee4bf45::t_3d6e75a110d111 42
+src/main/runtime/multica/issue-cloud-host-drain-recovery.ts
+  s_5cc4f9aee4bf45::t_99e3ffef951780 38,48,67,124
+  s_5cc4f9aee4bf45::t_e10b78905eb29c 168,212
+src/main/runtime/multica/issue-cloud-accepted-execution.ts
+  s_5cc4f9aee4bf45::t_99e3ffef951780 45
+src/main/orcad/orcad-managed-issue-host.ts
+  s_5cc4f9aee4bf45::t_eb4eb947c3bc66 225
+src/main/runtime/multica/chat-task-runtime-http.test-fixture.ts
+  s_5cc4f9aee4bf45::t_fa7373161fcd3c 201
+src/main/runtime/multica/chat-task-runtime-http.test.ts
+  s_5cc4f9aee4bf45::t_1f225c4b0bb423 78,103,138
+src/main/runtime/multica/chat-task-runtime-store.test.ts
+  s_5cc4f9aee4bf45::t_809cbea1198bf7 81,88,97,113,115-117,157,190,230,234,240,243,249,255,261,320,333,335
+src/main/runtime/multica/chat-task-runtime.test.ts
+  s_5cc4f9aee4bf45::t_9c4686e09ccd37 197,267,292,303,396,500,505,516,520,532,548,556,558,570,574,593,598,609,617
+src/main/runtime/multica/issue-cloud-execution-occupancy.test.ts
+  s_5cc4f9aee4bf45::t_d8b41e6c9ec062 52-53,55-56,62,69
+src/main/runtime/multica/issue-cloud-host-activation.ts
+  s_5cc4f9aee4bf45::t_35ddb4df9a0950 169
+src/main/runtime/multica/issue-cloud-host-drain-recovery.test.ts
+  s_5cc4f9aee4bf45::t_aa1bdbef3ad1e4 46,107,131,142,148,153,160,165,167,169,224,295,312,316,341
+src/main/runtime/multica/issue-cloud-native-accepted.test.ts
+  s_5cc4f9aee4bf45::t_500bb0a0a77bf3 29,44,46,61
+src/main/runtime/multica/issue-cloud-native-execution.test.ts
+  s_5cc4f9aee4bf45::t_b83b818e575073 28,54,76,79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5c7d566fa1453be040ee44acbd34419f8e6ec9c6",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+src/main/bots/bot-template-skills/poteto/poteto-mode/references/baymax-tools.md
+  s_ae7c91ded5c184::t_37bdccb97a6cbd 82-85
+src/main/bots/bot-template-poteto-files.ts
+  s_1b7a6bfabe132f::t_8a97928c6fd590 3-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bcfe924ea79d2144e9fe59cf92db2e7cc903a037",
+  "prompts": {},
+  "sessions": {
+    "s_1b7a6bfabe132f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2469a-0b48-7710-9fc8-dcb66fe276b5",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_ae7c91ded5c184": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bb0-2eac-7482-b515-c7cd1dab04e1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

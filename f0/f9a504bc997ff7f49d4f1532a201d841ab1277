@@ -1,0 +1,41 @@
+src/shared/bmkb-bridge-summary.ts
+  s_a70dc31f551c70::t_28aa5d1f1eecbd 1-73
+src/main/bmkb-bridge/bmkb-bridge-summary-map.ts
+  s_a70dc31f551c70::t_f2d8dd9eed6ea1 1-110
+src/preload/api/bmkb-bridge.ts
+  s_a70dc31f551c70::t_c2cac3c4f960b3 1-27
+src/main/bmkb-bridge/bmkb-host-preparation.ts
+  s_a70dc31f551c70::t_dbef3ad62a8967 50-51
+src/main/ipc/jd-sso-handlers.ts
+  s_a70dc31f551c70::t_f3110b2ea62cd5 94-97
+  s_a70dc31f551c70::t_034f0c88e20a9b 222-236
+  s_a70dc31f551c70::t_9fa62cac0d1354 13-15
+src/shared/bmkb-bridge-summary.test.ts
+  s_a70dc31f551c70::t_df45c952b59ab2 1-48
+src/main/bmkb-bridge/bmkb-bridge-summary-map.test.ts
+  s_a70dc31f551c70::t_2d954487d8d449 1-239
+src/preload/index.ts
+  s_a70dc31f551c70::t_e3b14542c730f1 91
+  s_a70dc31f551c70::t_0c94804f607b8c 211
+src/preload/api-types.ts
+  s_a70dc31f551c70::t_9bbd68fbc2827d 191
+  s_a70dc31f551c70::t_6108928f908cc9 66
+src/main/ipc/jd-sso-handlers.test.ts
+  s_a70dc31f551c70::t_44c5b3d79026ae 127-137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f0f9a504bc997ff7f49d4f1532a201d841ab1277",
+  "prompts": {},
+  "sessions": {
+    "s_a70dc31f551c70": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e8f1f442-c6ad-4e0f-8c3a-c227f156919c",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

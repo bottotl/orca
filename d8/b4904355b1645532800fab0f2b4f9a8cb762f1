@@ -1,0 +1,37 @@
+src/main/usage/official-skill-quality.test.ts
+  s_41d17441c6d1b8::t_0a86c6679fca79 112-116,118,120-123,136-139
+src/main/usage/official-skill-quality.ts
+  s_41d17441c6d1b8::t_63b09affa36775 7-8,16,19-20,38,44-47,61-63,72,77,91-92,97-98,123,130,169-170,174,191
+src/main/usage/session-context-cost.test.ts
+  s_41d17441c6d1b8::t_b1597304352f13 170-171,176-177
+src/shared/session-usage/official-skill-quality.ts
+  s_41d17441c6d1b8::t_5214bd7bd066f8 3,9-12
+src/main/usage/session-usage-hooks.ts
+  s_edb06d97856b11::t_84505ae2dc4a31 3-7,16-30,72-74,80,98-99
+src/renderer/src/web/skill-workshop-usage.ts
+  s_edb06d97856b11::t_a2e8a232ec94a1 29-38,103-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d8b4904355b1645532800fab0f2b4f9a8cb762f1",
+  "prompts": {},
+  "sessions": {
+    "s_41d17441c6d1b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b51-d231-7cb2-9911-d5fbfbeab15d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_edb06d97856b11": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9a8f645f-1d26-4e03-8826-eff085b34644",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

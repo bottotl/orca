@@ -1,0 +1,37 @@
+src/renderer/src/components/group-chat/GroupConversationCreateForm.tsx
+  s_438ce62b5dd29a::t_4c032c5b750b75 125
+src/renderer/src/components/group-chat/GroupConversationLiveFeed.tsx
+  s_438ce62b5dd29a::t_1219d96e6646d9 71
+src/renderer/src/components/group-chat/GroupConversationMessages.test.tsx
+  s_438ce62b5dd29a::t_95a718b7520518 12,28,36,42-77
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_438ce62b5dd29a::t_0339558b4811fc 3,16,39-40,47,148-163
+src/renderer/src/components/group-chat/SquadDispatchModePicker.tsx
+  s_438ce62b5dd29a::t_6239afb6ac7b67 1-81
+src/renderer/src/components/group-chat/group-chat-display.ts
+  s_438ce62b5dd29a::t_2ebfbda24aea69 25-26
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  s_438ce62b5dd29a::t_e960366255f333 1-319
+src/renderer/src/components/multica/comment-input.tsx
+  s_438ce62b5dd29a::t_9955f330386eb3 20-24,68,119-121,123-124,126-146,199-201,241-264
+src/shared/group-chat/squad-dispatch-mode.test.ts
+  s_438ce62b5dd29a::t_e6f2720aeae300 1-61
+src/shared/group-chat/squad-dispatch-mode.ts
+  s_438ce62b5dd29a::t_8498ee06b31b02 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "61448bbcde5a7c23fad6d271953841ae70b6e3cf",
+  "prompts": {},
+  "sessions": {
+    "s_438ce62b5dd29a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "79abf207-502f-4219-80a0-5132bd31aea9",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

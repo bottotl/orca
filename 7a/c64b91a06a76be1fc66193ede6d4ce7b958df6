@@ -1,0 +1,50 @@
+config/build-plugins/main-chunk-budget-guard.ts
+  h_851b282587dcc2 62-64,191,196,203
+config/scripts/dots-longterm-disk-live-acceptance.mjs
+  h_851b282587dcc2 1-157
+src/main/bots/bot-cloud-container-rules.ts
+  h_851b282587dcc2 8-9
+src/main/bots/bot-preamble.ts
+  h_851b282587dcc2 83
+src/main/joyspace/dots-longterm-disk.live.test.ts
+  h_851b282587dcc2 1-71
+src/main/joyspace/dots-longterm-disk.test.ts
+  h_851b282587dcc2 1-152
+src/main/joyspace/dots-longterm-disk.ts
+  h_851b282587dcc2 1-249
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  h_851b282587dcc2 1170
+src/main/runtime/rpc/methods/dots-longterm-disk.ts
+  h_851b282587dcc2 1-20
+src/main/runtime/rpc/methods/issue-review-methods.ts
+  h_851b282587dcc2 5,11-12
+src/renderer/src/components/dots/NativeAssistantOverview.tsx
+  h_851b282587dcc2 23,146-164
+src/renderer/src/components/dots/home/DotsLongtermDiskEntry.test.ts
+  h_851b282587dcc2 1-25
+src/renderer/src/components/dots/home/DotsLongtermDiskEntry.tsx
+  h_851b282587dcc2 1-95
+src/renderer/src/components/dots/settings/DotsSettingsGeneralPane.tsx
+  h_851b282587dcc2 15,88-107
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 39677-39685
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 33392-33400
+src/shared/dots/dots-longterm-disk.test.ts
+  h_851b282587dcc2 1-73
+src/shared/dots/dots-longterm-disk.ts
+  h_851b282587dcc2 1-189
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  h_851b282587dcc2 85,2156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7ac64b91a06a76be1fc66193ede6d4ce7b958df6",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

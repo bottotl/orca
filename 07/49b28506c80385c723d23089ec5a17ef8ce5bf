@@ -1,0 +1,54 @@
+src/main/node-runtime/jdme-image-tool.ts
+  s_4f26cf88309d19::t_bc805700fa20e9 1,29,39-42
+src/main/node-runtime/managed-tool-install.ts
+  s_4f26cf88309d19::t_bc805700fa20e9 161
+src/main/node-runtime/managed-tool-resolution.ts
+  s_4f26cf88309d19::t_bc805700fa20e9 73,76
+src/renderer/src/components/settings/DockerO2SignIn.tsx
+  s_4f26cf88309d19::t_bc805700fa20e9 3,98
+src/renderer/src/components/status-bar/MagpieSetupSegment.tsx
+  s_4f26cf88309d19::t_bc805700fa20e9 26
+src/main/node-runtime/jdme-tool-resolution.test.ts
+  s_4f26cf88309d19::t_bc805700fa20e9 52
+src/renderer/src/i18n/locales/en.json
+  s_4f26cf88309d19::t_873698a03b8201 24514
+src/renderer/src/components/missions/mission-board-created-issue.test.tsx
+  s_4f26cf88309d19::t_bc805700fa20e9 24-25,27-32,34-36
+src/renderer/src/components/magpie/use-magpie-setup.ts
+  s_4f26cf88309d19::t_bc805700fa20e9 3,106-110
+tests/e2e/bmkb-knowledge-cli.spec.ts
+  s_4f26cf88309d19::t_075f9f8ed5abbf 8-9
+  s_4f26cf88309d19::t_5cd22fb6b99913 7,95-97
+src/renderer/src/components/missions/oxygense-board-notice.tsx
+  s_4f26cf88309d19::t_bc805700fa20e9 4-6,31-33,46-49,52,143-148,166-179
+src/renderer/src/components/dots/sidebar/DotsBaymaxEntry.tsx
+  s_4f26cf88309d19::t_873698a03b8201 24-25
+src/renderer/src/components/native-chat/messages/notices/joycode-preparation.test.tsx
+  s_4f26cf88309d19::t_bc805700fa20e9 9-15
+src/main/jd-sso/jd-tool-sso-regression.test.ts
+  s_4f26cf88309d19::t_bc805700fa20e9 193
+src/renderer/src/components/settings/JdToolsAgentInstall.test.tsx
+  s_4f26cf88309d19::t_bc805700fa20e9 28-29,35,37
+src/renderer/src/components/dots/avatar/use-dabai-launcher.ts
+  s_4f26cf88309d19::t_873698a03b8201 28-29
+src/renderer/src/i18n/en-runtime-required.json
+  s_4f26cf88309d19::t_d0897eab5a0fc9 1577-1591,1910
+src/renderer/src/components/settings/use-joycode-fallback-install.ts
+  s_4f26cf88309d19::t_bc805700fa20e9 81-83,90,105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "0749b28506c80385c723d23089ec5a17ef8ce5bf",
+  "prompts": {},
+  "sessions": {
+    "s_4f26cf88309d19": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2026f-6cd3-7fa3-8c78-0eb87e7f0968",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

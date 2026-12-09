@@ -1,0 +1,23 @@
+src/renderer/src/components/dots/DotsBotWorklineConversation.tsx
+  s_3bc79d264e3dfb::t_eb11285af0104e 21-22,38-39,71-79
+src/renderer/src/components/home/HomePage.fixture.tsx
+  s_3bc79d264e3dfb::t_9f9191a5bbb2f4 70,87,104
+src/renderer/src/components/home/HomePage.tsx
+  s_3bc79d264e3dfb::t_b7b5dfbde0a07b 18,37,44,46-48,61-66,147,156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c4d96eea6bcfb901260bee8f0689ff3be6b7ffb5",
+  "prompts": {},
+  "sessions": {
+    "s_3bc79d264e3dfb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "57c167f5-0cf3-4d43-ae27-9d5e59b2460f",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

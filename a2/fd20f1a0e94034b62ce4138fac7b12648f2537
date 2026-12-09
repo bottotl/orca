@@ -1,0 +1,53 @@
+src/shared/jdme-sandbox-actions.ts
+  s_07ff090dc49fb1::t_c8741563e8ca5e 5
+src/renderer/src/dabai-dots.tsx
+  s_07ff090dc49fb1::t_58fbc40ebec761 18,337-338
+src/main/jdme-sandbox-slots/dots-application.ts
+  s_07ff090dc49fb1::t_3a71f04008e4f3 1-24
+src/renderer/src/components/dots/container/dots-container-slot.ts
+  s_07ff090dc49fb1::t_58fbc40ebec761 15
+src/renderer/src/components/dots/container/use-dots-container-host.ts
+  s_07ff090dc49fb1::t_58fbc40ebec761 18,39,42-44,72-74,113
+  s_07ff090dc49fb1::t_b19c0c8ca10ef5 68-71
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_07ff090dc49fb1::t_58fbc40ebec761 32
+  s_07ff090dc49fb1::t_b19c0c8ca10ef5 1-4
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_07ff090dc49fb1::t_b19c0c8ca10ef5 6-7
+src/shared/dots-cloud-application.ts
+  s_07ff090dc49fb1::t_3ce544b3d3e925 5
+  s_07ff090dc49fb1::t_b19c0c8ca10ef5 9-15
+  s_07ff090dc49fb1::t_58fbc40ebec761 1-4,6-8,16-17
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-entry-lifecycle.ts
+  s_07ff090dc49fb1::t_c8741563e8ca5e 21-22,42-44
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-service.ts
+  s_07ff090dc49fb1::t_c8741563e8ca5e 185-186
+  s_07ff090dc49fb1::t_3a71f04008e4f3 171
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_07ff090dc49fb1::t_3a71f04008e4f3 1,137
+  s_07ff090dc49fb1::t_c8741563e8ca5e 266,269-273
+  s_07ff090dc49fb1::t_58fbc40ebec761 111,133-136,138
+src/renderer/src/components/dots/container/DotsApplication.tsx
+  s_07ff090dc49fb1::t_58fbc40ebec761 2,7-13,35-36,43,47-57,69,75,83,89,96,110-113
+  s_07ff090dc49fb1::t_3a71f04008e4f3 1,20,22,24-26,40-42,44-46,63,80
+  s_07ff090dc49fb1::t_b19c0c8ca10ef5 3-6,14-19,21,23,27-34,37-39,58-62,64,66-68,70-74,76-79,81-82,84-88,90-95,97-109
+  s_07ff090dc49fb1::t_0627d2f5a26e68 65
+vendor/jdme-robot
+  s_07ff090dc49fb1::t_68a3c3ed8caecf 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a2fd20f1a0e94034b62ce4138fac7b12648f2537",
+  "prompts": {},
+  "sessions": {
+    "s_07ff090dc49fb1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23cdb-1bc2-7921-820a-f2a5fc54eee5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

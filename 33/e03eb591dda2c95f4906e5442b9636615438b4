@@ -1,0 +1,111 @@
+src/main/magpie/inference-launch.ts
+  s_60c45546e1106c::t_3ca9b2bb5fff10 11,155-157
+src/shared/agent-launch/choices/environment-default-inference-route.ts
+  s_d95512f293126d::t_3f0e986d2cb397 1,25-27
+src/renderer/src/i18n/locales/en.json
+  s_60c45546e1106c::t_fbe061230299cf 36763-36768
+  s_60c45546e1106c::t_331e1415d1e8ba 36650-36666,36795-36796
+src/main/magpie/joycode-model-connection.ts
+  s_d95512f293126d::t_e232891bcf2626 79-80
+  s_d95512f293126d::t_92bd7dbb19be8b 78
+src/main/magpie/gateway-service.test.ts
+  s_5c7a3432ecf510::t_0ef6b8fbe2a7f9 115-120,159-161,165-201,204-210,212-218,220-237
+  s_60c45546e1106c::t_5f8792ea290f05 64,202-203,211,219
+  s_60c45546e1106c::t_d4f93f1de6c3ba 238-239
+src/renderer/src/components/magpie/JoyCodeModelConnectButton.tsx
+  s_60c45546e1106c::t_331e1415d1e8ba 8,65-86,89-90,93-98,134-142
+src/renderer/src/components/native-chat/session/options/controls/NativeChatModelCombobox.tsx
+  s_60c45546e1106c::t_bf08ea271144c5 33-37,74,98-122,143,230-234
+  s_60c45546e1106c::t_4c9319092bbbfd 235
+src/renderer/src/components/native-chat/magpie-model-presentation.ts
+  s_60c45546e1106c::t_3ca9b2bb5fff10 24-35,56-68,73
+  s_60c45546e1106c::t_331e1415d1e8ba 69-72
+src/main/magpie/gateway-plugin-source.test.ts
+  s_5c7a3432ecf510::t_0ef6b8fbe2a7f9 202-229
+src/main/magpie/gateway-service.ts
+  s_d95512f293126d::t_e232891bcf2626 194,236-237,239-243,270
+  s_d95512f293126d::t_5f90c02efd060e 5
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.tsx
+  s_60c45546e1106c::t_bf08ea271144c5 3-4,18-19,21,87-175,183-188,190-191,194-196,198,205-207,210
+src/shared/magpie-routing-preset-ids.ts
+  s_60c45546e1106c::t_3ca9b2bb5fff10 33-36
+  s_60c45546e1106c::t_7f159d50efa7f5 7-8
+  s_d95512f293126d::t_3f0e986d2cb397 1,9
+  s_60c45546e1106c::t_331e1415d1e8ba 6
+  s_d95512f293126d::t_c8d9c5c71acd90 37
+src/shared/joycode-model-catalog.ts
+  s_d95512f293126d::t_e232891bcf2626 28,30,33,50
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_e675bf51b08155::t_dcd7c2bddc0316 28537-28560
+src/main/magpie/oxygen-model-connection.ts
+  s_d95512f293126d::t_e232891bcf2626 41-42
+  s_d95512f293126d::t_d056cc8506bcd6 40
+src/renderer/src/i18n/locales/zh.json
+  s_60c45546e1106c::t_331e1415d1e8ba 31550-31566,31659-31664,31691-31692
+src/main/magpie/routing-presets.ts
+  s_60c45546e1106c::t_7f159d50efa7f5 5,76
+src/main/magpie/joycode-gateway-sync.ts
+  s_d95512f293126d::t_e232891bcf2626 53
+src/shared/magpie-inference.ts
+  s_60c45546e1106c::t_331e1415d1e8ba 53-56
+  s_d95512f293126d::t_3f0e986d2cb397 1-5,20-22
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.test.tsx
+  s_e675bf51b08155::t_dcd7c2bddc0316 115,459
+  s_5c7a3432ecf510::t_0ef6b8fbe2a7f9 375,378,390-395
+  s_60c45546e1106c::t_778af087869ff2 93-96,114,120,192,216,242,272-289,291-295,314,341
+src/main/magpie/gateway-plugin-source.ts
+  s_d95512f293126d::t_3f0e986d2cb397 33,35-39,46,49-50,57,197-198
+  s_60c45546e1106c::t_331e1415d1e8ba 32
+  s_60c45546e1106c::t_3ca9b2bb5fff10 29-31,34,40-45,47-48,51-56,58,130-133,154,181-182
+src/main/magpie/managed-routing-presets.ts
+  s_60c45546e1106c::t_7f159d50efa7f5 5-34,39-48,53,55-89,96-110,113-131
+  s_60c45546e1106c::t_331e1415d1e8ba 1-4,35-38,49-52,90-95,111-112
+  s_d95512f293126d::t_2c08faea4d740d 54
+src/renderer/src/components/native-chat/MagpieModelDetails.tsx
+  s_60c45546e1106c::t_bf08ea271144c5 57-61
+src/shared/magpie-managed-route-ids.ts
+  s_d95512f293126d::t_3f0e986d2cb397 2
+  s_60c45546e1106c::t_331e1415d1e8ba 1,3-8
+src/main/magpie/magpie-program.ts
+  s_d95512f293126d::t_1bac8fa80eea78 1,20-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "33e03eb591dda2c95f4906e5442b9636615438b4",
+  "prompts": {},
+  "sessions": {
+    "s_5c7a3432ecf510": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c72-95ab-7561-a09f-6b0f0b3c890c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_60c45546e1106c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c86-f736-79c1-a211-8c5556f06cba",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_d95512f293126d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c8a-36ff-7bf2-bd57-70cee9ac0e26",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e675bf51b08155": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22cb1-4d5a-7ac0-9259-d3760334cd68",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

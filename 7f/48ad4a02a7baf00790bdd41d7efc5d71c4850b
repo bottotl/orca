@@ -1,0 +1,33 @@
+src/renderer/src/runtime/issue-cloud-read-error.test.ts
+  s_8dbdb3ecbd8427::t_251a8dded2b961 69,76
+src/renderer/src/web/web-runtime-connection-auth.ts
+  s_8dbdb3ecbd8427::t_6a451124b1ad0b 68
+src/renderer/src/web/web-token-framing.ts
+  s_8dbdb3ecbd8427::t_dd17cc30fdd462 6,10,32,36,40-43,50,54,113
+src/main/browser/guest-lifecycle/manager/viewport/browser-manager-tab-identity.test.ts
+  s_b287b36cdcfda0::t_202a69d0c131d1 132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7f48ad4a02a7baf00790bdd41d7efc5d71c4850b",
+  "prompts": {},
+  "sessions": {
+    "s_8dbdb3ecbd8427": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d02b-0cf0-7eb0-b033-b84ccf8b3a63",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b287b36cdcfda0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf24-76c2-7533-bc3e-6759cc0a7d38",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

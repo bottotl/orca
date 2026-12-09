@@ -1,0 +1,65 @@
+src/renderer/src/components/task-page/Surface.tsx
+  s_d3e20974ef1c8c::t_255b3938c8c2e2 1,7-9,25,30-51,56-60
+  s_d3e20974ef1c8c::t_adb0fa6985cd4c 3-6,27,53-55
+src/renderer/src/web/CloudGroupChatShell.tsx
+  s_d3e20974ef1c8c::t_adb0fa6985cd4c 1,79,108
+src/renderer/src/components/multica/my-issues/board-view.tsx
+  s_d3e20974ef1c8c::t_a453ce93187924 2,60
+  s_013ccf8d75c04d::t_e6227f88cef4aa 10-22,26-36,62-67,127-128
+  s_d3e20974ef1c8c::t_b0aa5313bae991 68-104,106-126
+src/renderer/src/components/multica/my-issues/my-issues-header.tsx
+  s_d3e20974ef1c8c::t_adb0fa6985cd4c 1-5,7,11,42,57,106-107,110-112,116,131,135,165-186,188-191,198-199
+src/renderer/src/components/task-page/TaskPage.tsx
+  s_d3e20974ef1c8c::t_255b3938c8c2e2 87
+src/renderer/src/components/multica/my-issues/board-column.tsx
+  s_d3e20974ef1c8c::t_a453ce93187924 1,27
+src/renderer/src/components/team/TeamPage.tsx
+  s_d3e20974ef1c8c::t_adb0fa6985cd4c 3-11,180-183,185-202
+src/renderer/src/components/group-chat/GroupChatLayout.tsx
+  s_d3e20974ef1c8c::t_adb0fa6985cd4c 1-2,7-12
+src/renderer/src/web/CloudIssuesShell.tsx
+  s_d3e20974ef1c8c::t_adb0fa6985cd4c 1,128,153
+src/renderer/src/components/workbench/workbench-page-header.tsx
+  s_d3e20974ef1c8c::t_adb0fa6985cd4c 1-20,22-33
+  s_d3e20974ef1c8c::t_d858ab42c2fb51 21
+src/renderer/src/components/workbench/workbench-layout.tsx
+  s_013ccf8d75c04d::t_ea0b992fdf6a81 1-8,11-23,26-28,30-31,33-41
+src/renderer/src/components/team/TeamsPage.tsx
+  s_d3e20974ef1c8c::t_adb0fa6985cd4c 1-4,37,40,42,50,52,56
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_d3e20974ef1c8c::t_a453ce93187924 325-326
+  s_d3e20974ef1c8c::t_255b3938c8c2e2 1-2,13,50,65,190-192
+src/renderer/src/components/task-page/SourceBar.tsx
+  s_d3e20974ef1c8c::t_adb0fa6985cd4c 62
+src/renderer/src/components/multica/roles/role-digital-employee-toolbar.tsx
+  s_d3e20974ef1c8c::t_f7a92d01d8c65b 56-67,69-90,92-103,105-113,116-158
+src/renderer/src/components/task-page/Frame.tsx
+  s_d3e20974ef1c8c::t_adb0fa6985cd4c 1-2,14-19
+src/renderer/src/components/multica/my-issues/my-issues-page.tsx
+  s_013ccf8d75c04d::t_ea0b992fdf6a81 3-4,11-18,23,30-31,36,43-46,49-60,78-79,82
+  s_d3e20974ef1c8c::t_a453ce93187924 9-10,24-26,32-33,37-40,47,63-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "b39483fb6f8c728999648553cab5ec4b56e877c1",
+  "prompts": {},
+  "sessions": {
+    "s_013ccf8d75c04d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f416-e39e-7f60-b2c8-31e73c6041a9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_d3e20974ef1c8c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f3c5-fcfe-7d21-8649-64b8ab57f1c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

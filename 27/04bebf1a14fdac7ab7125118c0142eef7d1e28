@@ -1,0 +1,33 @@
+skill-guides/xteam-context.md
+  s_634f55fd59c10a::t_3b2e2bccdf39a9 6,78-88,100,106-107,112-126
+  s_634f55fd59c10a::t_7be966be25598b 127
+src/cli/skills/bundled-skill-guides.ts
+  s_634f55fd59c10a::t_3b2e2bccdf39a9 8175,8247-8257,8269,8275-8276,8281-8296,8458
+skills/xteam-context/SKILL.md
+  s_634f55fd59c10a::t_3b2e2bccdf39a9 6,78-88,100,106-107,112-126
+  s_634f55fd59c10a::t_c7324ca5395bee 127
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_634f55fd59c10a::t_3b2e2bccdf39a9 39
+src/shared/bundled-skill-install-projections.ts
+  s_634f55fd59c10a::t_3b2e2bccdf39a9 87
+resources/skills/current-manifest.json
+  s_634f55fd59c10a::t_21b0fdc9f82159 407,411,414-416
+resources/skills/released-digests.json
+  s_634f55fd59c10a::t_8ddc321c98afea 402
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2704bebf1a14fdac7ab7125118c0142eef7d1e28",
+  "prompts": {},
+  "sessions": {
+    "s_634f55fd59c10a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23f2a-25ec-71a0-9da0-ea97e422af1e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

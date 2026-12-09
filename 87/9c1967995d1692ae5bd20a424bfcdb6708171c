@@ -1,0 +1,41 @@
+src/main/usage/skill-catalog-usage.test.ts
+  s_1e9821114790d4::t_179ad52cc5372d 324,328-334,377,409,422,426
+src/main/usage/skill-catalog-usage.ts
+  s_1e9821114790d4::t_cababfd4713d29 25-26,106-148,170-177,201-204,211,213-226
+src/main/usage/skill-ops-replay.test.ts
+  s_1e9821114790d4::t_ea6c4f8b9e5c0b 120
+src/main/usage/skill-replay.ts
+  s_1e9821114790d4::t_f2f29b64b06374 238
+src/renderer/src/components/skills/catalog/SkillCatalogDetail.tsx
+  s_1e9821114790d4::t_38a91d118f6a14 42,53,185
+src/renderer/src/components/skills/catalog/SkillContrast.tsx
+  s_1e9821114790d4::t_698f2fbdeeeb44 25,30,40,43
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_1e9821114790d4::t_e865f8cc52a58e 252
+src/renderer/src/components/skills/catalog/ToolCenterSkillOverview.test.tsx
+  s_1e9821114790d4::t_8b7b03d1af0a54 76
+src/renderer/src/components/skills/catalog/ToolCenterSkillOverview.tsx
+  s_1e9821114790d4::t_d7d10baecff46b 210
+src/renderer/src/i18n/locales/en.json
+  s_1e9821114790d4::t_e7af76ad0ced6f 40758-40759,40768-40770
+src/renderer/src/i18n/locales/zh.json
+  s_1e9821114790d4::t_f510aabbdfba4b 34148-34149,34158-34160
+src/shared/rpc-contract/skill-catalog-usage-params.ts
+  s_1e9821114790d4::t_3fd61e16d3d4a0 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "879c1967995d1692ae5bd20a424bfcdb6708171c",
+  "prompts": {},
+  "sessions": {
+    "s_1e9821114790d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2441b-bf90-7d20-b405-d1ec99bc7178",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

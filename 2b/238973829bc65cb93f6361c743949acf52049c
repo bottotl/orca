@@ -1,0 +1,34 @@
+src/shared/bundled-skill-install-projections.ts
+  s_00bd00ce6c6e79::t_7e463fcfec641c 17-20,45-48
+skills/grill-me/SKILL.md
+  s_00bd00ce6c6e79::t_7e463fcfec641c 1-23
+src/cli/bundled-skill-guides.ts
+  s_00bd00ce6c6e79::t_7e463fcfec641c 2370-2397,2957-2993,5133-5139,5182-5185
+  s_00bd00ce6c6e79::t_c9efee3b78605a 5186-5188
+config/scripts/generate-bundled-skill-guides.mjs
+  s_00bd00ce6c6e79::t_43142436bd35a4 16-17,38-39
+skill-guides/openspec-planning.md
+  s_00bd00ce6c6e79::t_43142436bd35a4 1-32
+src/main/runtime/plugin-assistant-capability-instructions.ts
+  s_00bd00ce6c6e79::t_43142436bd35a4 17
+skills/openspec-planning/SKILL.md
+  s_00bd00ce6c6e79::t_7e463fcfec641c 1-32
+skill-guides/grill-me.md
+  s_00bd00ce6c6e79::t_43142436bd35a4 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2b238973829bc65cb93f6361c743949acf52049c",
+  "prompts": {},
+  "sessions": {
+    "s_00bd00ce6c6e79": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19c71-b6b6-7d80-94d6-ba3029fe1fa8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

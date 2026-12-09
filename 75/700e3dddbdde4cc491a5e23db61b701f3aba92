@@ -1,0 +1,18 @@
+src/renderer/src/components/multica/roles/role-host-template-workflow.tsx
+  h_3e97fd1e211a54 42-43,50,58-62,66,97-111
+src/renderer/src/components/multica/roles/role-template-recruit.test.tsx
+  h_3e97fd1e211a54 1-53
+src/renderer/src/components/multica/roles/role-template-recruit.tsx
+  h_3e97fd1e211a54 53-54,71,82,88-98,108,130,164-168,232-244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "75700e3dddbdde4cc491a5e23db61b701f3aba92",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

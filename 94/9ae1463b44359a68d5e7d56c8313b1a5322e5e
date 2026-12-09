@@ -1,0 +1,24 @@
+src/main/dots-memory/memory-promote-explain-rpc.test.ts
+  s_bc7ce21b83a41b::t_6f09c78e392640 13-14,71,90
+  s_bc7ce21b83a41b::t_de7fa72d43ab81 36-37
+src/main/runtime/rpc/terminal-agent-prompt-socket.test.ts
+  s_bc7ce21b83a41b::t_cc6441a154b3a7 82-84
+src/main/ipc/workspace-cleanup/workspace-cleanup-merge-evidence-real-git.test.ts
+  s_bc7ce21b83a41b::t_d35a8e28efb582 189-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "949ae1463b44359a68d5e7d56c8313b1a5322e5e",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

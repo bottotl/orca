@@ -1,0 +1,36 @@
+src/renderer/src/hooks/ipc-events/app-lifetime-ipc-bridge.ts
+  s_3bc79d264e3dfb::t_01af0f19088a17 170-174
+  s_3bc79d264e3dfb::t_b3b87bffb32791 169
+src/main/notifications/inbound-notification-delivery.ts
+  s_3bc79d264e3dfb::t_f66871d4a6094b 27,33
+  s_3bc79d264e3dfb::t_86a551241ff9e2 26
+src/preload/api/window-ui/ui-command-event-api.ts
+  s_3bc79d264e3dfb::t_35e3e9b3f51acf 143
+src/main/host/electron-runtime-desktop-surface.ts
+  s_3bc79d264e3dfb::t_f66871d4a6094b 1,5-7,20-32,36,42-43
+  s_3bc79d264e3dfb::t_28cad9d9bb4cc0 41,44-45
+src/main/runtime/runtime-assistant-automations.ts
+  s_3bc79d264e3dfb::t_f66871d4a6094b 154,165
+src/renderer/src/web/preload-api/preferences/web-ui-api.ts
+  s_3bc79d264e3dfb::t_44cb5df6d4ff38 262
+src/main/runtime/construction/runtime-desktop-surface.ts
+  s_3bc79d264e3dfb::t_f66871d4a6094b 35-36
+src/preload/api/window-ui/ui-bridge-tab-and-browser-commands.ts
+  s_3bc79d264e3dfb::t_7147521c834f43 210-214
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d82efbee4e79be7c5e9cd301ca7b528839adcb43",
+  "prompts": {},
+  "sessions": {
+    "s_3bc79d264e3dfb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "57c167f5-0cf3-4d43-ae27-9d5e59b2460f",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

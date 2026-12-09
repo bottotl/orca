@@ -1,0 +1,27 @@
+src/main/mac-shared-node/mac-member-launchd.ts
+  s_068a48c2c0244d::t_25b25afa3ebc98 62-63,91-92
+src/main/mac-shared-node/mac-member-launcher.ts
+  s_068a48c2c0244d::t_3f9652943232b4 2,18,91
+src/main/mac-shared-node/mac-member-runtime.ts
+  s_068a48c2c0244d::t_c193ec52ecf246 1-78
+src/main/mac-shared-node/mac-shared-node-desktop.ts
+  s_068a48c2c0244d::t_a48bdd8a27f55e 2-3
+src/main/mac-shared-node/mac-shared-node.test.ts
+  s_068a48c2c0244d::t_2831602e5a21bb 94-95,134-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1c1f2faa96aff93bbcb393915c961e6cfd8a4f5c",
+  "prompts": {},
+  "sessions": {
+    "s_068a48c2c0244d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25513-fb84-7842-a68a-e53fe184cf6e",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

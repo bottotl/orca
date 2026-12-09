@@ -1,0 +1,25 @@
+src/main/runtime/group-chat/group-delivery-turn-body.ts
+  s_3bc79d264e3dfb::t_1c53fc4e410bfe 9-10
+src/main/bots/bot-group-turn-body.ts
+  s_3bc79d264e3dfb::t_1c53fc4e410bfe 18
+src/shared/group-chat/squad-captain-dispatch-prompt.ts
+  s_3bc79d264e3dfb::t_1c53fc4e410bfe 19,22
+src/main/runtime/orchestration/workers/launch/worker-dispatch-preamble.ts
+  s_3bc79d264e3dfb::t_1c53fc4e410bfe 137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "861d60de49da9a07e0aeb801502384ed62f7729f",
+  "prompts": {},
+  "sessions": {
+    "s_3bc79d264e3dfb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "57c167f5-0cf3-4d43-ae27-9d5e59b2460f",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+config/scripts/build/mobile-web-app/mobile-web-page-routes.mjs
+  s_1b7a6bfabe132f::t_0f111fff4cc512 42
+config/scripts/build/mobile-web-app/mobile-web-page-routes.test.mjs
+  s_1b7a6bfabe132f::t_76a3b17f3cc77a 7,59-70
+config/scripts/mobile-web-app-task-sources-render.test.mjs
+  s_1b7a6bfabe132f::t_a2315ec7344f1b 44-52,66
+mobile/app/+native-intent.tsx
+  s_1b7a6bfabe132f::t_3dfacb0cea4767 7-9
+mobile/src/host-screen/tool-center/host-tool-center-operations.test.ts
+  s_1b7a6bfabe132f::t_7f0516689c53d0 6,12-21
+mobile/src/host-screen/tool-center/host-tool-center-operations.ts
+  s_1b7a6bfabe132f::t_a6aba2457bf1df 49-55
+mobile/src/mobile-web-shell/bridge/bridge-native-only-methods.ts
+  s_1b7a6bfabe132f::t_5c392d5f082884 3
+mobile/src/navigation/retired-xteam-link.test.ts
+  s_1b7a6bfabe132f::t_a5669f91a03a12 1-14
+mobile/src/tasks/MobileTasksScreen.tsx
+  s_1b7a6bfabe132f::t_090974675a7e20 67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ccd6cd48a1aa0ac57190975d26273b78ed44b131",
+  "prompts": {},
+  "sessions": {
+    "s_1b7a6bfabe132f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2469a-0b48-7710-9fc8-dcb66fe276b5",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

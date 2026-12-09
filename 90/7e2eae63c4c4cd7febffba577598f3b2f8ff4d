@@ -1,0 +1,39 @@
+src/main/ipc/pa/home-pa-ipc.ts
+  s_3bc79d264e3dfb::t_efd3ad5b194e53 8-12,40-66
+src/main/jme/jme-inbox-store.test.ts
+  s_3bc79d264e3dfb::t_281a6716704c03 1-63
+src/main/jme/jme-inbox-store.ts
+  s_3bc79d264e3dfb::t_3ad993e99262c7 1-146
+src/main/runtime/runtime-assistant-automations.ts
+  s_3bc79d264e3dfb::t_a2846597073fa9 54,166-169
+src/preload/api/home-pa-api.ts
+  s_3bc79d264e3dfb::t_a42d04390726d0 4-7,13-15,20-22
+src/renderer/src/components/home/HomePage.tsx
+  s_3bc79d264e3dfb::t_67f311a6d270e7 9,81
+src/renderer/src/components/home/JmeInboxCard.tsx
+  s_3bc79d264e3dfb::t_d6782959ff6051 1-103
+src/renderer/src/components/home/use-jme-inbox.ts
+  s_3bc79d264e3dfb::t_7c98ee56c33bf1 1-68
+src/renderer/src/i18n/locales/en.json
+  s_3bc79d264e3dfb::t_f51bc97f3f6250 43002-43011
+src/renderer/src/i18n/locales/zh.json
+  s_3bc79d264e3dfb::t_27cd0f6f6485a7 35396-35405
+src/shared/pa/home-pa-jme-inbox-types.ts
+  s_3bc79d264e3dfb::t_fe7f846d413d7a 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "907e2eae63c4c4cd7febffba577598f3b2f8ff4d",
+  "prompts": {},
+  "sessions": {
+    "s_3bc79d264e3dfb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "57c167f5-0cf3-4d43-ae27-9d5e59b2460f",
+        "model": "unknown"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+src/main/bmkb-bridge/bmkb-bridge-status.ts
+  s_df8029de08e4c5::t_bf41acc7b666ed 54-55
+  s_df8029de08e4c5::t_be97d91794b015 10
+  s_df8029de08e4c5::t_a63cf1b551044e 123
+  s_df8029de08e4c5::t_512ab79139c482 70
+src/renderer/src/components/settings/BmkbSettingsCard.tsx
+  s_df8029de08e4c5::t_adbd53a6f7c08c 221-231
+  s_df8029de08e4c5::t_906d9f6e54a576 6
+  s_df8029de08e4c5::t_ee8f45afef4a19 14-42
+src/main/bmkb-bridge/bmkb-bridge-options.ts
+  s_df8029de08e4c5::t_33d41364c6708e 29-30
+  s_df8029de08e4c5::t_c669a5ad7de801 5
+src/main/bmkb-bridge/bmkb-bridge-wire-runtime.ts
+  s_df8029de08e4c5::t_c66c851add9456 1-51
+src/main/bmkb-bridge/bmkb-bridge.ts
+  s_df8029de08e4c5::t_718232487c673e 20
+  s_df8029de08e4c5::t_f9213bf89c96eb 310
+  s_df8029de08e4c5::t_b1f275c949522f 5
+  s_df8029de08e4c5::t_ed87d89fb6562d 63-68
+  s_df8029de08e4c5::t_e92a2b21cb3e42 223
+  s_df8029de08e4c5::t_0cafafec0ca8df 14
+  s_df8029de08e4c5::t_f9b4174e62ac07 92
+  s_df8029de08e4c5::t_343a5f34de614b 47
+  s_df8029de08e4c5::t_7473321cede40a 233
+  s_df8029de08e4c5::t_60419282b140cc 309
+src/main/bmkb-bridge/bmkb-host-preparation.ts
+  s_df8029de08e4c5::t_bb71e5868d1ced 22
+  s_df8029de08e4c5::t_94bf86433a0b88 47-48
+src/main/bmkb-bridge/bmkb-bridge-autowire.ts
+  s_df8029de08e4c5::t_e810a303ee381c 1-71
+src/main/bmkb-bridge/bmkb-bridge-summary-map.ts
+  s_df8029de08e4c5::t_d9f1d59b420032 1-5
+  s_df8029de08e4c5::t_2f2a4227241b76 50-53,59,61-72,76,82-86
+  s_df8029de08e4c5::t_5a4062c47c8c75 54-58,60
+  s_df8029de08e4c5::t_7574fdee4fef5a 49,87
+src/main/bmkb-bridge/bmkb-bridge-registration.ts
+  s_df8029de08e4c5::t_906aab825eb8cf 1-39
+src/shared/bmkb-bridge-summary.ts
+  s_df8029de08e4c5::t_d8d8fc3bf8100c 173
+  s_df8029de08e4c5::t_ac623adef9b7de 86-87
+  s_df8029de08e4c5::t_d1f1d1d55c35d5 12-19
+  s_df8029de08e4c5::t_1ae92f3d1bed37 115,118,120-121
+  s_df8029de08e4c5::t_9598f7f6479f1e 108-109
+  s_df8029de08e4c5::t_2f3d0d221c58fe 114,116-117,119,122-124
+src/main/bmkb-bridge/bmkb-bridge-wire.ts
+  s_df8029de08e4c5::t_eb75401ca614e7 1-137
+docs/readme/team-knowledge.md
+  s_df8029de08e4c5::t_f0ee9e27e9f0a3 126-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f2392caeefc49c208608576cfc2e4d83f248d9eb",
+  "prompts": {},
+  "sessions": {
+    "s_df8029de08e4c5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4c4e3243-1d82-4c94-ae98-d781d3770f61",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

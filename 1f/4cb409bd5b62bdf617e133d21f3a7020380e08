@@ -1,0 +1,61 @@
+src/cli/cli-main.ts
+  s_bc6dc80c68e6e7::t_fef76d953ca16a 190
+  s_bc6dc80c68e6e7::t_d43565239b516b 16,174-178,180-189,234-238
+src/main/runtime/structured-agent-launch-sources.ts
+  s_bc6dc80c68e6e7::t_98b4d44d828135 77
+src/cli/specs/plugin-install.ts
+  s_bc6dc80c68e6e7::t_d43565239b516b 21-22
+src/main/runtime/rpc/methods/skills/tool-center-skill-operations.ts
+  s_bc6dc80c68e6e7::t_d43565239b516b 48-53,55-59
+src/main/skills/session-config/resolve-baymax-session-skills.ts
+  s_bc6dc80c68e6e7::t_98b4d44d828135 5,14,19-20,35,61,70,76-79,81-92
+  s_bc6dc80c68e6e7::t_3dd0750c4f390e 80
+src/cli/specs/diagnostics.ts
+  s_bc6dc80c68e6e7::t_d43565239b516b 103
+src/main/skills/session-config/baymax-skill-budget.ts
+  s_bc6dc80c68e6e7::t_98b4d44d828135 1-57
+src/main/runtime/rpc/methods/skills/baymax-agent-run.integration.test.ts
+  s_bc6dc80c68e6e7::t_3dd0750c4f390e 5-6,16-22,27,34-39,59-70,102,105-112,120-121
+  s_bc6dc80c68e6e7::t_b20d9003ca9104 15
+src/main/plugins/plugin-marketplace-installer.test.ts
+  s_bc6dc80c68e6e7::t_fef76d953ca16a 9-11,414,447-457,459-492,494-499,502,506-510
+src/cli/handlers/tool-center-skills.ts
+  s_bc6dc80c68e6e7::t_fef76d953ca16a 32
+  s_bc6dc80c68e6e7::t_d43565239b516b 21-23,43,52-56
+src/main/skills/session-config/baymax-configured-chat-skills.test.ts
+  s_bc6dc80c68e6e7::t_fef76d953ca16a 4-5,26-29,31-43,58,76,78-86
+  s_bc6dc80c68e6e7::t_3dd0750c4f390e 30,77
+src/main/runtime/rpc/methods/skills/tool-center-cli-test-fixture.ts
+  s_bc6dc80c68e6e7::t_7a21ffc6915881 7,14-15,38-44,75-80,100-115
+  s_bc6dc80c68e6e7::t_54e6d9106cab12 116
+src/main/runtime/rpc/methods/skills/tool-center-official-git-cli.integration.test.ts
+  s_bc6dc80c68e6e7::t_fef76d953ca16a 11-53,55-75,77-96,99-114,116-118
+  s_bc6dc80c68e6e7::t_7a21ffc6915881 6,76
+src/cli/agents/baymax-session.ts
+  s_bc6dc80c68e6e7::t_98b4d44d828135 2,13-17,163-164,166,172-175
+  s_bc6dc80c68e6e7::t_fef76d953ca16a 167,169-170
+docs/design/baymax-skill-landing-plan.md
+  s_bc6dc80c68e6e7::t_5745ce408cb103 150,171
+package.json
+  s_bc6dc80c68e6e7::t_c55b15986c7255 263
+pnpm-lock.yaml
+  s_bc6dc80c68e6e7::t_f8e3bb8bcbb473 281-283,6558-6560,13841-13844
+src/main/skills/session-config/baymax-session-config.ts
+  s_bc6dc80c68e6e7::t_ddaacd280d59ef 11-15,35-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1f4cb409bd5b62bdf617e133d21f3a7020380e08",
+  "prompts": {},
+  "sessions": {
+    "s_bc6dc80c68e6e7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a245c6-3847-7873-baed-9f1169e76c6f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

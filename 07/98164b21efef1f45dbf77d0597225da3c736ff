@@ -1,0 +1,42 @@
+src/main/startup/runtime-startup/main-process-runtime-launch.ts
+  s_1d6d95e001fb40::t_dd1ceb567e9ac9 209
+  s_1d6d95e001fb40::t_bcec0fcb2c2d0a 210-214
+mobile/modules/orca-bot-live-activity/ios/BotLiveActivityAttributes.swift
+  s_1d6d95e001fb40::t_c6e5e8f983b12f 3-12,14,28
+config/electron-builder.config.cjs
+  s_1d6d95e001fb40::t_bcec0fcb2c2d0a 813-825
+native/macos-bot-widget/BotProgressWidget.swift
+  s_1d6d95e001fb40::t_c6e5e8f983b12f 1-77
+src/main/bots/macos-bot-progress-widget.ts
+  s_1d6d95e001fb40::t_bcec0fcb2c2d0a 1-72
+native/macos-bot-widget/binding.gyp
+  s_1d6d95e001fb40::t_8590aa9df9a4d6 6-7
+  s_1d6d95e001fb40::t_0b53b6f49dfb63 1-5,8-10
+config/scripts/desktop-distribution/macos/sign-mac-release-bundle.py
+  s_1d6d95e001fb40::t_dc28a975c3e311 8,21-35,37-38,48,62-72,93,96-98,102
+config/scripts/desktop-distribution/macos/test_sign_mac_release_bundle.py
+  s_1d6d95e001fb40::t_bb31e66357807e 4,18-25,31,45-47,52
+config/scripts/desktop-distribution/macos/package-bot-widget.py
+  s_1d6d95e001fb40::t_1d56018c8316af 38-39
+  s_1d6d95e001fb40::t_0b53b6f49dfb63 1-37,40-52
+native/macos-bot-widget/publish.c
+  s_1d6d95e001fb40::t_c6e5e8f983b12f 1-22
+native/macos-bot-widget/Publish.swift
+  s_1d6d95e001fb40::t_c6e5e8f983b12f 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0798164b21efef1f45dbf77d0597225da3c736ff",
+  "prompts": {},
+  "sessions": {
+    "s_1d6d95e001fb40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2466c-9eb4-7dd2-922d-671a98c55b18",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    }
+  }
+}

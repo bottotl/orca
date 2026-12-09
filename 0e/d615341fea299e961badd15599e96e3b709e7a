@@ -1,0 +1,33 @@
+src/main/node-runtime/bmkb-package-install.ts
+  s_19b561502397be::t_dbd3d566237263 22,30
+src/main/node-runtime/bmkb-provider-install.test.ts
+  s_19b561502397be::t_8a3b0f9e6a24d7 28,30,43,46,50,52-53,56,58,61,64,66,68,70
+src/main/node-runtime/bmkb-provider-install.ts
+  s_1e9821114790d4::t_d03a4c1c9153bf 1,37-41,44,46,65,68-69,74,77,79-80,87-89,91
+src/main/node-runtime/managed-tool-install.ts
+  s_19b561502397be::t_f33f571698bcce 119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0ed615341fea299e961badd15599e96e3b709e7a",
+  "prompts": {},
+  "sessions": {
+    "s_19b561502397be": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250bf-f3b2-7703-b9da-ca4705b622a0",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1e9821114790d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2441b-bf90-7d20-b405-d1ec99bc7178",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

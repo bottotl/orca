@@ -1,0 +1,19 @@
+config/main-blocking-helper-baseline.txt
+  s_5ff8fb693a8663::t_fada6b7d0e7849 1406
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "101b183dc861bb1e8eee735862cd4d9ad204bdf5",
+  "prompts": {},
+  "sessions": {
+    "s_5ff8fb693a8663": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f7a-d19b-7871-96fe-1b9f0ec92316",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

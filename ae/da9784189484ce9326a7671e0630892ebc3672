@@ -1,0 +1,31 @@
+src/renderer/src/components/skills/maintenance/OfficialSkillMaintenance.tsx
+  s_f4e4b9b31dd874::t_63d59c1f6747d7 1-2,26,29,32-33,77-96,98-111,113-154,156-168,171-173,175,178-210,212-240
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_f4e4b9b31dd874::t_63d59c1f6747d7 25,43,157-171,294
+src/renderer/src/i18n/locales/en.json
+  s_f4e4b9b31dd874::t_63d59c1f6747d7 41397
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_f4e4b9b31dd874::t_63d59c1f6747d7 2,35,44,337-348
+src/renderer/src/i18n/locales/zh.json
+  s_f4e4b9b31dd874::t_63d59c1f6747d7 34970
+src/renderer/src/components/skills/maintenance/vskill/EditorPanel.tsx
+  s_f4e4b9b31dd874::t_63d59c1f6747d7 53-58,67,72
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  s_f4e4b9b31dd874::t_85db1a814f1e02 255-296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "aeda9784189484ce9326a7671e0630892ebc3672",
+  "prompts": {},
+  "sessions": {
+    "s_f4e4b9b31dd874": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2500f-1c0f-7e73-9d67-b35c95026a3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+resources/licenses/multica/docs-ui-source-manifest.json
+  s_1b7a6bfabe132f::t_e54d48ca99e936 1-144
+resources/licenses/multica/docs-cli-source-manifest.json
+  s_1b7a6bfabe132f::t_10d97d95f16b1a 1-100
+docs/readme/team-knowledge.md
+  s_1b7a6bfabe132f::t_c8091c393aeceb 3-105,116
+resources/licenses/multica/team-knowledge-types-source-manifest.json
+  s_1b7a6bfabe132f::t_59246478818441 1-72
+docs/multica-task-collaboration-architecture.md
+  s_2572aa16862c55::t_6e7d484daaaa02 213-226,236-246
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f2b5a5c8a037059137d8375ec6637998ffb5e9a4",
+  "prompts": {},
+  "sessions": {
+    "s_1b7a6bfabe132f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2469a-0b48-7710-9fc8-dcb66fe276b5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_2572aa16862c55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24591-4f0a-7132-b181-732918cf34d1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_fd528823e8d35d::t_f869126cf8839d 34,53-55
+  s_fd528823e8d35d::t_e7fde4cd5b66e5 180
+  s_fd528823e8d35d::t_63fd7eee292468 13,43,52
+  s_fd528823e8d35d::t_a212a08ace9d0a 249-252
+src/renderer/src/components/group-chat/group-message-process-affordance.ts
+  s_fd528823e8d35d::t_f2fb7ba4f64380 1-4,6-15
+  s_fd528823e8d35d::t_b0fdb7e345f932 5
+src/renderer/src/components/group-chat/group-message-process-affordance.test.ts
+  s_fd528823e8d35d::t_5deb1c633feff2 1-37
+src/renderer/src/components/group-chat/group-conversation-messages-props.ts
+  s_fd528823e8d35d::t_e6a72d5bcddc22 2,4-5,25
+  s_fd528823e8d35d::t_2c716cb684e368 1,3,6-24,26-27
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_fd528823e8d35d::t_0227421e4b0d72 30
+  s_fd528823e8d35d::t_00d391e409c7f8 166-171
+  s_fd528823e8d35d::t_f68dd9df75b167 2,11,15,18,34
+  s_fd528823e8d35d::t_a8d274da3a7838 7
+  s_fd528823e8d35d::t_867da0ae629e08 8-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ee8112e75f608f19a4401d17ce971c8ff4869887",
+  "prompts": {},
+  "sessions": {
+    "s_fd528823e8d35d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

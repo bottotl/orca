@@ -1,0 +1,21 @@
+src/renderer/src/components/home/HomePaTargetSwitch.tsx
+  s_3bc79d264e3dfb::t_44c596a8deafe1 43
+src/renderer/src/components/home/HomePage.tsx
+  s_3bc79d264e3dfb::t_f3d5bc5a3ce661 41-74,76-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d3f72782cd3aed4630e6c87d2a9cf4a558213682",
+  "prompts": {},
+  "sessions": {
+    "s_3bc79d264e3dfb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "57c167f5-0cf3-4d43-ae27-9d5e59b2460f",
+        "model": "unknown"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

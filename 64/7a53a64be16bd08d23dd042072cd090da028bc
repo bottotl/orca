@@ -1,0 +1,19 @@
+src/shared/skills/skill-file-references.ts
+  s_4abfcf2fd2de7e::t_fb5bd4877c24c8 33-52,54-55,58,60-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "647a53a64be16bd08d23dd042072cd090da028bc",
+  "prompts": {},
+  "sessions": {
+    "s_4abfcf2fd2de7e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f3a-5917-7750-b9bb-4507ae47b378",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

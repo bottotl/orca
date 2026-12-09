@@ -1,0 +1,19 @@
+vite.web.config.mts
+  s_d967b06aef14c4::t_ce8dfc6f6ee065 10-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d62528321166330269841a963b4914b8df70b915",
+  "prompts": {},
+  "sessions": {
+    "s_d967b06aef14c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235e4-c6a9-7020-8703-bac433080abe",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

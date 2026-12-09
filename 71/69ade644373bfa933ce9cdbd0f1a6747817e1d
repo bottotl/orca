@@ -1,0 +1,54 @@
+src/main/claude/structured/launch/claude-structured-message-options.test.ts
+  h_851b282587dcc2 52-80
+src/main/claude/structured/launch/claude-structured-message-options.ts
+  h_851b282587dcc2 56-57,60
+src/main/magpie/gateway-service.ts
+  h_851b282587dcc2 230-239
+src/main/magpie/joycode-model-connection.ts
+  h_851b282587dcc2 15,80
+src/main/magpie/oxygen-model-connection.ts
+  h_851b282587dcc2 7,42
+src/main/runtime/multica/issue-list-store.test.ts
+  h_851b282587dcc2 230-245
+src/main/runtime/multica/issue-timeline.ts
+  h_851b282587dcc2 104-108,111-120
+src/main/window/cloud-dots-window.test.ts
+  h_851b282587dcc2 1,3,38,92-97,100
+src/main/window/cloud-dots-window.ts
+  h_851b282587dcc2 79-80,88,112
+src/renderer/src/components/multica/cloud-issue-jme-panel.tsx
+  h_851b282587dcc2 78-93,116,349-390,392
+src/renderer/src/components/multica/issue-activity-block.test.tsx
+  h_851b282587dcc2 3-4,7-10,12-54
+src/renderer/src/components/multica/issue-activity-block.tsx
+  h_851b282587dcc2 5,7,61,73-94
+src/renderer/src/components/multica/issue-jme-binding-control.test.tsx
+  h_851b282587dcc2 9,156-157,175-177,187,194-197
+src/renderer/src/components/native-chat/NativeChatMagpieLocalization.test.tsx
+  h_851b282587dcc2 76-79,96
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.tsx
+  h_851b282587dcc2 95
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 37398-37403
+src/renderer/src/i18n/locales/zh-Hant.json
+  h_851b282587dcc2 28653-28658
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 32270-32275
+src/shared/multica/activity.ts
+  h_851b282587dcc2 24
+src/shared/multica/issue-cloud-jme.ts
+  h_851b282587dcc2 3-4,28-29,69
+src/shared/multica/native-issue-cloud.ts
+  h_851b282587dcc2 84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7169ade644373bfa933ce9cdbd0f1a6747817e1d",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

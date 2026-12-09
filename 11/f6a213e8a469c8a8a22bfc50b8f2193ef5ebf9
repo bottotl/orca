@@ -1,0 +1,18 @@
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  h_3e97fd1e211a54 340-342
+src/renderer/src/components/group-chat/GroupThreadNavigation.tsx
+  h_3e97fd1e211a54 173-175
+src/renderer/src/runtime/group-conversation-client.ts
+  h_3e97fd1e211a54 29-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "11f6a213e8a469c8a8a22bfc50b8f2193ef5ebf9",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

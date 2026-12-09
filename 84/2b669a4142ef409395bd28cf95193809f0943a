@@ -1,0 +1,19 @@
+src/cli/skills/bundled-skill-guides.ts
+  s_510aadb31b6c22::t_6746fa0f6a57a5 417-423
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "842b669a4142ef409395bd28cf95193809f0943a",
+  "prompts": {},
+  "sessions": {
+    "s_510aadb31b6c22": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a85-827f-7f30-9355-7ec7d010b2ce",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

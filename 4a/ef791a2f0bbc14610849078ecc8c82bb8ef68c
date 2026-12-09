@@ -1,0 +1,25 @@
+src/main/ipc/runtime-environments/runtime-environment-tailscale-response.ts
+  s_8d72c15822336d::t_cdaef46117ed6c 8
+src/main/ipc/runtime-environments/runtime-environment-unreachable-hint.ts
+  s_8d72c15822336d::t_b195e9858581d5 10
+src/main/onex/onex-import-service.ts
+  s_8d72c15822336d::t_d66a789195215a 17
+src/main/runtime/repositories/runtime-repository-clone-controller.ts
+  s_8d72c15822336d::t_11e32168b2f6d3 93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4aef791a2f0bbc14610849078ecc8c82bb8ef68c",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_24c4b456056e56::t_fabfc7d01cbab4 21
+docs/design/baymax-skill-landing-plan.md
+  s_24c4b456056e56::t_9c6c16004c6a21 172,191
+src/main/usage/tool-center-skill-discovery.ts
+  s_24c4b456056e56::t_0930ae008a1c4a 21,35-37,44-45,50-55,96,102-107,135,138-140,148-154
+src/shared/tool-center/tool-center-contract.ts
+  s_24c4b456056e56::t_ade6bc374a259e 99,106
+  s_24c4b456056e56::t_5afd43e5910a7a 100-105
+src/main/runtime/rpc/methods/skills/tool-center-catalog.ts
+  s_24c4b456056e56::t_ade6bc374a259e 36-43
+src/cli/skills-mcp-server.ts
+  s_24c4b456056e56::t_ade6bc374a259e 44
+skills/find-skills/SKILL.md
+  s_24c4b456056e56::t_9c6c16004c6a21 3,11
+src/cli/handlers/tool-catalog.ts
+  s_24c4b456056e56::t_5afd43e5910a7a 80
+  s_24c4b456056e56::t_92c1edf1cf63f8 78-79
+src/main/usage/tool-center-skill-discovery.test.ts
+  s_24c4b456056e56::t_9c6c16004c6a21 159-169
+  s_24c4b456056e56::t_615ff8cb4ef190 24-25,37,109,112,122,136-158,170-222
+resources/skills/current-manifest.json
+  s_24c4b456056e56::t_f0c40f10aeb70c 119,126-128
+resources/skills/released-digests.json
+  s_24c4b456056e56::t_412c9dbc94fe5f 105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "63a71832012ca78b9159c0d55c6a8814cc06e20f",
+  "prompts": {},
+  "sessions": {
+    "s_24c4b456056e56": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24916-0fe6-7a63-b7dd-0f3d075cd75f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,211 @@
+config/zod-prefer-lazy-baseline.txt
+  s_1e9821114790d4::t_98b35e7ede50b2 105
+mobile/src/bots/MobileBotWhoCanAsk.tsx
+  s_1e9821114790d4::t_cba0982f03e3da 87
+mobile/src/bots/mobile-permission-mode-copy.ts
+  s_1e9821114790d4::t_760de85a8e739f 51
+mobile/src/i18n/locales/zh.json
+  s_1e9821114790d4::t_e68f0f9aca9125 3580
+mobile/src/roles/MobileRoleCustomArgs.tsx
+  s_1e9821114790d4::t_589983b25a9e44 66
+mobile/src/session/native-chat/transcript/sending/use-mobile-native-chat-message-send.ts
+  s_1e9821114790d4::t_991d42f75ef851 145,284
+src/cli/accounts/account-selection.ts
+  s_1e9821114790d4::t_0dffc18671c45f 26,29,113,115,204-205
+src/cli/accounts/data-account-commands.ts
+  s_1e9821114790d4::t_10be7ecc9a357c 147,197-200,218,243
+src/main/acp/joycode-acp-account-binding.ts
+  s_1e9821114790d4::t_51fcbff87219c3 25-26,45-46
+src/main/acp/joycode-acp-launch-spec.ts
+  s_1e9821114790d4::t_4af0fd457034c1 4,8-13,29,33-34,36
+src/main/acp/joycode-app-server-adapter.ts
+  s_1e9821114790d4::t_7c65fa1c9d617e 25,29-32,44,47,50-67,88-91,102-114,117-122,126,129,138-145
+src/main/acp/joycode-app-server-launch.ts
+  s_1e9821114790d4::t_6e0b2fc25e83cc 9,16-18,93,100-101,103-107,109-115,117-121,130-137,145-147,149,152-161,163-164,168,170
+src/main/acp/joycode-app-server-requests.test.ts
+  s_1e9821114790d4::t_3a361e309c9bd1 2-7,14,58-163
+src/main/acp/joycode-app-server-requests.ts
+  s_1e9821114790d4::t_6b2661aef8a3f0 6-10,12-32,36-40,44-47,54,57,60,63-65,78,85-86,93-94,97,106-121
+src/main/acp/joycode-compat-regression.test.ts
+  s_1e9821114790d4::t_fab11d4e62c2de 1-140
+src/main/acp/joycode-custom-channel-home.ts
+  s_1e9821114790d4::t_5b765cfec92e44 92-94,107-109
+src/main/ai-vault/discovery/session-scanner-agent-sources.ts
+  s_1e9821114790d4::t_25eb9986dbc274 39
+src/main/ai-vault/discovery/session-scanner-candidates.ts
+  s_1e9821114790d4::t_fb38d41701f9ff 13,28,31-33
+src/main/ai-vault/structured-sessions/structured-session-ownership.ts
+  s_1e9821114790d4::t_20f95ef5da6c0a 216-218
+src/main/bots/bot-background-agents.test.ts
+  s_1e9821114790d4::t_305c7717b2f301 16,19-21
+src/main/bots/bot-structured-session-wiring.ts
+  s_1e9821114790d4::t_3227f17cc95338 45
+src/main/codex/structured/acquisition/codex-structured-session-acquire.ts
+  s_1e9821114790d4::t_c49558d859650f 48,50,144,161
+src/main/codex/structured/session-lifecycle/codex-session-mcp.ts
+  s_1e9821114790d4::t_62b33346fad0c3 135-137,207-209
+src/main/codex/structured/session-lifecycle/codex-structured-session-start.ts
+  s_1e9821114790d4::t_444cec1feb5608 120
+src/main/codex/structured/threads/codex-structured-thread-catch-up.ts
+  s_1e9821114790d4::t_a5cb6a7fc9b2a2 21,34,58,72,90-98,252,299-305
+src/main/codex/structured/threads/codex-structured-thread-history-pages.ts
+  s_1e9821114790d4::t_c2b8396b69360e 10-11,231-246
+src/main/codex/structured/turns/codex-structured-dispatch-echo.ts
+  s_1e9821114790d4::t_af5e0dfd856b91 112-124
+src/main/magpie/gateway-plugin-source.ts
+  s_1e9821114790d4::t_2d3d33579aeaa3 14,81,110-112,117,223-251,254-264
+src/main/magpie/gateway-service.ts
+  s_1e9821114790d4::t_c82d80993ac602 3,29-30
+src/main/magpie/joycode-gateway-sync.ts
+  s_1e9821114790d4::t_b74be2f2694af2 44,48-50,60-67
+src/main/magpie/joycode-model-connection.ts
+  s_1e9821114790d4::t_d82658854b15b9 7,21-22
+src/main/managed-data-accounts/account-profile-service.ts
+  s_1e9821114790d4::t_402879c55e17a9 156-159,164-166
+src/main/mcp-servers/agent-configs/agent-mcp-config-locations.ts
+  s_1e9821114790d4::t_eb53d3135cd4a3 14,86-87,129-130,154,236
+src/main/native-chat/agent-session-wire/observations/structured-agent-session-status-ownership.ts
+  s_1e9821114790d4::t_95ab71867f5526 196
+src/main/native-chat/agent-session-wire/operations/structured-agent-session-chat-stop.ts
+  s_1e9821114790d4::t_52343294488945 124
+src/main/native-chat/chat-deletion/orca-chat-delete.ts
+  s_1e9821114790d4::t_4a93ff4712dcb3 158
+src/main/orcad/orcad-cloud-inference-defaults.ts
+  s_1e9821114790d4::t_64761f2ce1d8b7 212-217,236
+src/main/runtime/agent-session/protection/joycode-runtime-models.ts
+  s_1e9821114790d4::t_8feb54cfe1861c 4,6-9,21-43,48-67
+src/main/runtime/agent-session/protection/joycode-runtime-protection.ts
+  s_1e9821114790d4::t_4cc8b6e2aa6da2 10-11,28-66,80,110,121,124,148-152,176,181
+src/main/runtime/orchestration/addressing/groups/group-addressing.ts
+  s_1e9821114790d4::t_cfe11115b82c13 10,28
+src/main/runtime/terminal/launch/runtime-agent-terminal-joycode-channel.ts
+  s_1e9821114790d4::t_0a9f1f2f4d0929 12,31-76,95-97,109
+src/main/runtime/terminal/launch/runtime-agent-terminal-joycode-effort.ts
+  s_1e9821114790d4::t_fc58512a544bb0 4,6,9,32
+src/main/runtime/terminal/launch/runtime-agent-terminal-startup.ts
+  s_1e9821114790d4::t_97ca6e27c131ab 289-292,299
+src/main/runtime/terminal/launch/terminal-agent-bmkb-mcp-config.ts
+  s_1e9821114790d4::t_5a8e9e67bfeb92 41
+src/main/skills/dong/dong-skill-usage.ts
+  s_1e9821114790d4::t_454735cfb19a7c 78
+src/main/usage/joycode-issue-usage-source.ts
+  s_1e9821114790d4::t_658ee091e45af3 41-42
+src/renderer/src/components/bots/BotFirstScreen.tsx
+  s_1e9821114790d4::t_b2604a5db43117 1,9,185
+src/renderer/src/components/dots/DotsAssistantReconnectButton.tsx
+  s_1e9821114790d4::t_1a00131dca47f4 4-5,15
+src/renderer/src/components/multica/roles/role-custom-args.tsx
+  s_1e9821114790d4::t_75c950a4913fdd 63
+src/renderer/src/components/multica/runtimes/provider-logo.tsx
+  s_1e9821114790d4::t_48641cf146e0c5 12,382-390
+src/renderer/src/components/native-chat/NativeChatModelSourcePicker.tsx
+  s_1e9821114790d4::t_19dfc51ab74881 18,81
+src/renderer/src/components/native-chat/composer/pickers/use-native-chat-picker-command-dispatch.ts
+  s_1e9821114790d4::t_34481392ba0971 85
+src/renderer/src/components/native-chat/composer/submit/use-native-chat-pty-composer-send.ts
+  s_1e9821114790d4::t_9c73e4e089c55e 151
+src/renderer/src/components/native-chat/conversation/slots/use-native-chat-transcript-row-context.ts
+  s_1e9821114790d4::t_def9fe936a0379 38
+src/renderer/src/components/native-chat/session/options/controls/native-chat-permission-mode-labels.ts
+  s_1e9821114790d4::t_7c432971888b64 78
+src/renderer/src/components/native-chat/session/options/terminal/use-native-chat-session-option-command.ts
+  s_1e9821114790d4::t_b24aa14c3a0016 106
+src/renderer/src/components/right-sidebar/plugin-panel-assistant-open.ts
+  s_1e9821114790d4::t_367f686529253b 3,11
+src/renderer/src/components/settings/MagpieSettings.tsx
+  s_1e9821114790d4::t_68b500563b957b 147-151
+src/renderer/src/components/settings/accounts/AccountsPane.tsx
+  s_1e9821114790d4::t_1f5f421d23e39d 321-322,370-376
+src/renderer/src/components/sidebar/workspace-card/activity/title-derived-pane-agent-identity.ts
+  s_1e9821114790d4::t_6ae1f6bece48b0 11
+src/renderer/src/runtime/hosted-terminals/creation/agent-launch/agent-resume-host-authority-capability.ts
+  s_1e9821114790d4::t_c727dafe7869c6 15-16,51-52
+src/shared/agent-launch/permissions/agent-permission-args.ts
+  s_1e9821114790d4::t_f715f9fc9efcb3 67-75,79-80,105,142,225-227,234,240-241
+src/shared/agent-launch/startup/agent-launch-account-env.ts
+  s_1e9821114790d4::t_b9b9b7e1e8f347 14-15
+src/shared/agent-launch/startup/agent-resume-argv.ts
+  s_1e9821114790d4::t_0cba3093a8c7d7 31-32,98
+src/shared/agent-launch/startup/agent-startup-update-prompt.ts
+  s_1e9821114790d4::t_14960bcb2cf55c 7
+src/shared/agent-launch/startup/automation-extra-agent-args.ts
+  s_1e9821114790d4::t_1276fcfc0ed6a9 38-41,51-52
+src/shared/agent-launch/startup/tui-agent-launch-command.ts
+  s_1e9821114790d4::t_6029e552b93bf9 36,43-46
+src/shared/agent-launch/startup/tui-agent-resume-startup.ts
+  s_1e9821114790d4::t_43e2e4016c76a5 57,64,123-125
+src/shared/agent-runtime-protection.ts
+  s_1e9821114790d4::t_063d9f90f97de5 1-10,43-46
+src/shared/agent-session/lifecycle/agent-session-resume.ts
+  s_1e9821114790d4::t_d0a7d59254f995 16
+src/shared/agent-session/lifecycle/launch/agent-session-setup-commands.ts
+  s_1e9821114790d4::t_0452ffcf8e0ea3 29-33
+src/shared/agent-session/lifecycle/resume/agent-session-resume-runtime-capabilities.ts
+  s_1e9821114790d4::t_141e478a6a9fbc 22-23,36-37
+src/shared/agent-session/options/agent-session-option-catalog.ts
+  s_1e9821114790d4::t_bf5681b6d44302 10-11,32
+src/shared/agent-session/options/catalog-providers/agent-session-option-catalog-claude-codex.ts
+  s_1e9821114790d4::t_534249c79de40c 259-309
+src/shared/agent-session/options/permissions/agent-session-interaction-mode.ts
+  s_1e9821114790d4::t_7f95c70b93f96a 49
+src/shared/agent-session/options/permissions/structured-agent-session-permission-option.ts
+  s_1e9821114790d4::t_6d44bf24a95b33 44
+src/shared/agent-session/options/structured-agent-session-options.ts
+  s_1e9821114790d4::t_3e2d09b503926b 194-195
+src/shared/agent-session/view/structured-agent-session-slash-menu.ts
+  s_1e9821114790d4::t_5778be67a69d48 13-17,80
+src/shared/agent-status/lifecycle/agent-interrupt-intent.ts
+  s_1e9821114790d4::t_1d8913c46a4fd1 29-30,38
+src/shared/agent-status/process/agent-node-package-entrypoints.ts
+  s_1e9821114790d4::t_67e85821145268 4-5
+src/shared/agent-status/process/agent-process-recognition.ts
+  s_1e9821114790d4::t_31588bb2b812b5 83-85
+src/shared/agent-status/title/agent-name-token-match.ts
+  s_1e9821114790d4::t_855a191bc172ed 8
+src/shared/agent-status/title/agent-title-identity.ts
+  s_1e9821114790d4::t_dfee4d228aab97 93-95
+src/shared/agent-status/title/agent-title-name-anchoring.ts
+  s_1e9821114790d4::t_dd9309af01909c 17
+src/shared/agent-status/title/synthetic-agent-title.ts
+  s_1e9821114790d4::t_3d416b62f9a9de 16,35-40
+src/shared/agent-status/title/terminal-title-agent-type.ts
+  s_1e9821114790d4::t_ba977d314a6be8 143-145,204
+src/shared/ai-vault/resume/ai-vault-resume-command.ts
+  s_1e9821114790d4::t_058b4eb808c696 64-65,72,76,83-86,96,103-104,190,193-199
+src/shared/bots/bot-access-reach.ts
+  s_1e9821114790d4::t_5a102dd46ab63c 54
+src/shared/bots/bot-first-look.ts
+  s_1e9821114790d4::t_682a57508613f8 35-42
+src/shared/bots/bot-look-around.ts
+  s_1e9821114790d4::t_75c63e79fa09f2 11-15
+src/shared/joycode-model-catalog.ts
+  s_1e9821114790d4::t_3c306141c3a5d8 10,17-19,29-88,100-104,113-119,129,131-136
+src/shared/joycode-runtime-client.test.ts
+  s_1e9821114790d4::t_b830ed78d3bbd5 172-233
+src/shared/joycode-runtime-client.ts
+  s_1e9821114790d4::t_a1223ed20a99f5 93-99,176-180
+src/shared/magpie-gateways.ts
+  s_1e9821114790d4::t_6b85041c313ae5 26-32
+src/shared/mcp-servers/mcp-servers.ts
+  s_1e9821114790d4::t_a261de79a5cf69 58
+src/shared/native-chat/input/commands/native-chat-agent-profiles.ts
+  s_1e9821114790d4::t_09f5562e0bc8f4 79-83
+src/shared/skills/installation/skill-install-providers.ts
+  s_1e9821114790d4::t_9448588b68f343 20-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6323c5ac7df61c582501cee5085c29746d2d5a6a",
+  "prompts": {},
+  "sessions": {
+    "s_1e9821114790d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2441b-bf90-7d20-b405-d1ec99bc7178",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

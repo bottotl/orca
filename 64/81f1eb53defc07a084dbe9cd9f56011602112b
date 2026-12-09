@@ -1,0 +1,23 @@
+src/main/usage/usage-scan-worker-entry-path.test.ts
+  s_254ee5fcd3dd51::t_40c6c8b150bd58 1-68
+src/main/usage/usage-scan-worker-entry-path.ts
+  s_254ee5fcd3dd51::t_751a12b47ac9f1 1-17
+src/main/usage/usage-scan-worker-spawn.ts
+  s_254ee5fcd3dd51::t_4fd1a0ffb55764 4-6,30,32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6481f1eb53defc07a084dbe9cd9f56011602112b",
+  "prompts": {},
+  "sessions": {
+    "s_254ee5fcd3dd51": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "cd2a6d88-75fa-4353-89a1-b1ff0b970163",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

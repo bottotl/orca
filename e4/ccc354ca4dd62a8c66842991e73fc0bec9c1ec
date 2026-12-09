@@ -1,0 +1,39 @@
+src/main/usage/tool-center-skill-discovery.ts
+  s_bc936d75b75a2a::t_3e2fa679763f0a 15-16,25-33,84,87-88
+src/main/ipc/skills/skills.ts
+  s_bc936d75b75a2a::t_3e2fa679763f0a 1,101,106
+src/main/runtime/rpc/methods/skills/tool-center-catalog-cli.integration.test.ts
+  s_bc936d75b75a2a::t_c0a3dae76e2a50 46-48,50-52
+  s_bc936d75b75a2a::t_618c391ec36ac4 13-14,117,120-141
+  s_bc936d75b75a2a::t_72693a0a771657 32-38,42-45,180-191
+  s_bc936d75b75a2a::t_cf8b02d5e7d399 118-119,195
+  s_bc936d75b75a2a::t_3e2fa679763f0a 49
+  s_24c4b456056e56::t_d16eef0436153e 142
+src/main/runtime/rpc/methods/skills/tool-center-catalog.ts
+  s_bc936d75b75a2a::t_3e2fa679763f0a 10-13,35,38-39
+  s_bc936d75b75a2a::t_73292ef502d67b 40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e4ccc354ca4dd62a8c66842991e73fc0bec9c1ec",
+  "prompts": {},
+  "sessions": {
+    "s_24c4b456056e56": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24916-0fe6-7a63-b7dd-0f3d075cd75f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bc936d75b75a2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24916-1767-7460-9d4f-28ae552016f8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

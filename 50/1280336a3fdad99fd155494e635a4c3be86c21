@@ -1,0 +1,57 @@
+spec/changes/add-remote-streaming-asr/proposal.md
+  s_3bc79d264e3dfb::t_12fac2c6a5be82 1-55
+spec/changes/add-remote-streaming-asr/specs/desktop-dictation/spec-delta.md
+  s_3bc79d264e3dfb::t_07779b58e6c57f 1-87
+spec/changes/add-remote-streaming-asr/tasks.json
+  s_3bc79d264e3dfb::t_da840ce8c90cfe 1-77
+src/main/speech/cloud-transcription-target.ts
+  s_3bc79d264e3dfb::t_21f1eab38976ff 31-33,43-45
+src/main/speech/model-catalog.ts
+  s_3bc79d264e3dfb::t_9b14c2e1ef5f73 199-209
+src/main/speech/remote-asr-transcription-client.test.ts
+  s_3bc79d264e3dfb::t_9a4f2e1d31b2b8 1-127
+src/main/speech/remote-asr-transcription-client.ts
+  s_3bc79d264e3dfb::t_c137a5ad7e053f 1-269
+src/main/speech/stt-session-start.ts
+  s_3bc79d264e3dfb::t_c9df833846f83a 6,96-105
+src/main/speech/stt-session-state.ts
+  s_3bc79d264e3dfb::t_6f299d57af388c 39,44-49
+src/renderer/src/components/bots/items/BotItemCommentBox.tsx
+  s_3bc79d264e3dfb::t_9d19b9e5f1544c 1,10-11,119,269,294-302
+src/renderer/src/components/bots/items/use-bot-item-comment-editor-events.ts
+  s_3bc79d264e3dfb::t_178c5485100dc0 1-47
+src/renderer/src/components/bots/items/use-bot-item-inline-dictation.ts
+  s_3bc79d264e3dfb::t_c2d9b01919e8f1 1-162
+src/renderer/src/components/dictation/DictationController.tsx
+  s_3bc79d264e3dfb::t_88bd7202ee993b 5-7,23-24,55-57,84-86,133-137,158,182,186-189,210,212-225,228,230-240,267,297-302,305-307
+src/renderer/src/components/dictation/dictation-control-events.ts
+  s_3bc79d264e3dfb::t_4777fe5d0ce273 5-16,18
+src/renderer/src/components/dictation/use-dictation-controls.ts
+  s_3bc79d264e3dfb::t_d701737e2b984e 5-10,26,39-41,57-65
+src/renderer/src/components/dictation/use-dictation-session-start.ts
+  s_3bc79d264e3dfb::t_1974f562504265 1-238
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  s_3bc79d264e3dfb::t_eb8e579e116c6f 10-11,81,310-317
+src/renderer/src/components/native-chat/composer/editor/use-native-chat-dictation.ts
+  s_3bc79d264e3dfb::t_28032e812753ad 5,9-16,28-42,46-48,51-53,55,57-64,71-72,80-81
+src/renderer/src/components/settings/voice/voice-speech-model-descriptions.ts
+  s_3bc79d264e3dfb::t_6400795656bb20 18-23
+src/shared/speech/speech-types.ts
+  s_3bc79d264e3dfb::t_e7e18d16bac1bd 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "501280336a3fdad99fd155494e635a4c3be86c21",
+  "prompts": {},
+  "sessions": {
+    "s_3bc79d264e3dfb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "57c167f5-0cf3-4d43-ae27-9d5e59b2460f",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

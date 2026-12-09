@@ -1,0 +1,21 @@
+src/renderer/src/components/remote-development/RemoteDevelopmentPage.tsx
+  s_5484d124e94e89::t_f40902ce8f3cb6 17-19,63-68,74-85,230-267,281,354-355,365-367
+src/shared/jdme-remote-development.ts
+  s_5484d124e94e89::t_75212a22aa6983 3,16,46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a56a027e9db30f041deb3fb70a96df3f8ffc9808",
+  "prompts": {},
+  "sessions": {
+    "s_5484d124e94e89": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15702-85ec-7660-85b3-9d68e76f245d",
+        "model": "unknown"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

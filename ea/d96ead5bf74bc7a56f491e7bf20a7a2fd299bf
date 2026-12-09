@@ -1,0 +1,29 @@
+resources/icon-source/generate.sh
+  s_3ab8079eec9bc8::t_eeb3e1d51001dd 23
+src/main/window/desktop-integration/app-icon.test.ts
+  s_3ab8079eec9bc8::t_2656721756899e 72,129,137,145,148,153,155-156,170
+src/main/window/desktop-integration/app-icon.ts
+  s_3ab8079eec9bc8::t_aaa02758de91f8 13,17,49-50,52-55,247-250
+src/main/window/desktop-integration/mac-dock-icon-scripts.ts
+  s_3ab8079eec9bc8::t_1401b6860600db 1
+src/renderer/src/components/settings/appearance/AppIconSelector.tsx
+  s_3ab8079eec9bc8::t_11af0865655c90 116-118,139,151-158,164-171
+src/shared/app-lifecycle/identity/app-icon.ts
+  s_3ab8079eec9bc8::t_d84c4b62f3814b 4,6,9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ead96ead5bf74bc7a56f491e7bf20a7a2fd299bf",
+  "prompts": {},
+  "sessions": {
+    "s_3ab8079eec9bc8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21ba5-f57b-7d32-966d-195aff043159",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+resources/skills/current-manifest.json
+  h_851b282587dcc2 39,43,46-48
+resources/skills/released-digests.json
+  h_851b282587dcc2 39
+skill-guides/baymax-cli/references/issue-handoff.md
+  h_851b282587dcc2 15,17
+skill-guides/baymax-project-organization.md
+  h_851b282587dcc2 16,35,37-41,47-52
+skills/baymax-project-organization/SKILL.md
+  h_851b282587dcc2 16,35,37-41,47-52
+src/cli/skills/bundled-skill-guides.ts
+  h_851b282587dcc2 2230,2232,3041,3060,3062-3066,3072-3077
+src/cli/specs/domain-org.ts
+  h_851b282587dcc2 10-11
+src/main/bots/bot-preamble.ts
+  h_851b282587dcc2 33,76
+src/main/runtime/multica/issue-start-session-recovery.ts
+  h_851b282587dcc2 44
+src/main/runtime/repositories/runtime-domain-org-joined-spaces.ts
+  h_851b282587dcc2 1-221
+src/main/runtime/repositories/runtime-domain-org-prepare.test.ts
+  h_851b282587dcc2 1,26-28,35-38,46,57-91,149,160-162,165,186-188,203-205,220-238,241,249,265,271,285-286,329-484
+src/main/runtime/repositories/runtime-domain-org-prepare.ts
+  h_851b282587dcc2 26-29,43-47,56,58-59,61-70,72,80-82,107,164,179-184,186
+src/main/runtime/repositories/runtime-domain-org-space-resolution.ts
+  h_851b282587dcc2 1-323
+src/main/runtime/rpc/methods/bots-issue-routing-execution.ts
+  h_851b282587dcc2 1-292
+src/main/runtime/rpc/methods/bots-issue-routing-handoff.ts
+  h_851b282587dcc2 47,63-65
+src/main/runtime/rpc/methods/bots-issue-routing-rules.test.ts
+  h_851b282587dcc2 6,10-19,23,25-27,29-31,33,36,74-82,84,87-98,102-184,186,188,198-207,209-231,233-269,271-287,289-303,306-392,394-421,423-457,460-569
+src/main/runtime/rpc/methods/bots-issue-routing-rules.ts
+  h_851b282587dcc2 24,26,102,106,111-121,125-135
+src/main/runtime/rpc/methods/issue-start-session-association.ts
+  h_851b282587dcc2 6,10,51-60
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  h_851b282587dcc2 16
+src/shared/bots/bot-template-catalog/baymax.ts
+  h_851b282587dcc2 17,22,129
+src/shared/bots/bot-template-catalog/main-dot.ts
+  h_851b282587dcc2 24
+src/shared/bundled-skill-install-projections.ts
+  h_851b282587dcc2 15
+src/shared/domain-org/match-hints.ts
+  h_851b282587dcc2 45-50
+src/shared/domain-org/match.test.ts
+  h_851b282587dcc2 107-150
+src/shared/rpc-contract/projects/domain-org-params.ts
+  h_851b282587dcc2 4-16,18,27,62-78,80-105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "320e2476f20d1796578786820e6efa5863ad580a",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

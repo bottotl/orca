@@ -1,0 +1,28 @@
+src/cli/memory-mcp-server.ts
+  s_a08a49d5cd10d0::t_b98f3454d5b8e1 31-40,60,64-65
+src/cli/memory-mcp-server.test.ts
+  s_a08a49d5cd10d0::t_75606d07012d17 76
+src/main/dots-memory/memory-mcp-stdio.test.ts
+  s_a08a49d5cd10d0::t_6f5084355a9067 6-9,34-41,360-444,448-451,455-520,525,528
+  s_a08a49d5cd10d0::t_97af72540bb71f 445-447,452-454
+  s_a08a49d5cd10d0::t_2f5d75f1d78cbe 521-524,526-527,529-576
+docs/dots-openclaw-memory-implementation.md
+  s_a08a49d5cd10d0::t_b5c23ff25a809e 3,5
+  s_a08a49d5cd10d0::t_30f5566594f7df 439,463,467-474
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c9c9fdce277005aec4eae5de870dd8aaebb5131f",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

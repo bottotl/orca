@@ -1,0 +1,41 @@
+src/renderer/src/components/multica/host-issue-detail.tsx
+  s_38d887bcd9134a::t_e41d123a1d3f5e 24,331
+src/renderer/src/components/multica/issue-comment-work-details.test.tsx
+  s_38d887bcd9134a::t_5e792a4f7a8b15 19,97-108,272-276
+src/renderer/src/components/multica/issue-comment-work-details.tsx
+  s_8af846d1e8dbf4::t_493252153b55aa 115-127,137
+src/renderer/src/components/multica/issue-detail.tsx
+  s_38d887bcd9134a::t_f6468cbe1f3bfd 59,89,136
+src/renderer/src/components/multica/issue-execution-progress.test.tsx
+  s_8af846d1e8dbf4::t_d969d605e878d4 1-248
+src/renderer/src/components/multica/issue-execution-progress.tsx
+  s_8af846d1e8dbf4::t_560fec69208a12 1-187
+src/renderer/src/components/native-chat/StructuredAgentSessionStatusBridge.tsx
+  s_38d887bcd9134a::t_ba9d58b4bc4ce0 41,48
+src/renderer/src/hooks/use-structured-agent-session-status-summary.ts
+  s_38d887bcd9134a::t_ba90b1f1587da2 1-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f1cab6fe755d1ad272b36768f8e54607fa37179f",
+  "prompts": {},
+  "sessions": {
+    "s_38d887bcd9134a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1778a-a10f-7e21-a364-dc69951eb75e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_8af846d1e8dbf4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a177b9-c950-7d32-b5b1-afb66e85e528",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

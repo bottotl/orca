@@ -1,0 +1,33 @@
+src/renderer/src/components/settings/MissionProfilePackageSettings.tsx
+  s_6fc60cf665b51d::t_99256375e4a80d 5,283
+  s_6fc60cf665b51d::t_cd743d7523fa63 252,282,284-302,304-336,338-339,345-346
+  s_6fc60cf665b51d::t_0b5304e280dbb5 24
+  s_6fc60cf665b51d::t_a8a5ed68a0cbaf 76,107,185,192,340-344,347-348,350-351
+src/renderer/src/components/settings/PluginMissionProfileConsentPreview.tsx
+  s_6fc60cf665b51d::t_bde9545f2f7be5 5-10,32-35,65-67,69-70
+  s_6fc60cf665b51d::t_99256375e4a80d 11,36,39,42-43,45-49,51-61,63-64,71,76
+  s_6fc60cf665b51d::t_0b5304e280dbb5 4,13-20,23-24,27,38,62
+  s_6fc60cf665b51d::t_05d0f5aa2cc864 40-41,50,68
+  s_6fc60cf665b51d::t_8a00f613aa5a10 12
+src/renderer/src/components/settings/MissionProfilePackageSettings.test.tsx
+  s_6fc60cf665b51d::t_99256375e4a80d 95-96
+  s_6fc60cf665b51d::t_c3e5f7a64e3c7d 73-83,85-91
+  s_6fc60cf665b51d::t_860c0e72eaf041 2,55-72,84,92-94,97-103
+  s_6fc60cf665b51d::t_46f5fbf243c4d4 104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b3ca1c3619aba6ccbe8c8d125aaeb8c9c1c92ebc",
+  "prompts": {},
+  "sessions": {
+    "s_6fc60cf665b51d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13030-cd6e-7ad0-bc9e-a5edfb1a8489",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

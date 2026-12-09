@@ -1,0 +1,55 @@
+src/renderer/src/runtime/sync-runtime-graph/mobile-session-surfaces.ts
+  s_140f979a0780e1::t_c745b2f2f48311 82-83,85-86
+  s_f20753cb579b06::t_f0fd8aeb5469e7 1,84
+src/renderer/src/store/open-plugin-editor-panel.test.ts
+  s_140f979a0780e1::t_c745b2f2f48311 39-61
+  s_140f979a0780e1::t_b95ea391ffae91 67-141
+src/renderer/src/store/open-plugin-editor-panel.ts
+  s_140f979a0780e1::t_c745b2f2f48311 19-27
+  s_f20753cb579b06::t_86396963fe656f 1-2,18,28,30
+src/renderer/src/lib/workspace-session-editor-drafts.test.ts
+  s_140f979a0780e1::t_b95ea391ffae91 212-234
+src/renderer/src/runtime/sync-runtime-graph-plugin-panel-tabs.test.ts
+  s_140f979a0780e1::t_b95ea391ffae91 1-62
+src/renderer/src/runtime/web-session-tabs-sync-editor-ownership.test.ts
+  s_140f979a0780e1::t_b95ea391ffae91 280-289,313,317-324
+  s_f20753cb579b06::t_611791bde3ed38 290-312,314-316
+src/renderer/src/store/slices/editor/actions/hydrated-editor-session-state.test.ts
+  s_140f979a0780e1::t_b95ea391ffae91 88-119
+src/renderer/src/lib/workspace-session.ts
+  s_f20753cb579b06::t_9e87e20164d0b3 1,130
+src/renderer/src/runtime/web-session-tabs-sync/terminal-surfaces.ts
+  s_f20753cb579b06::t_e1c196a78ed4e4 1,50-52
+src/renderer/src/store/plugin-editor-panel-recovery.ts
+  s_f20753cb579b06::t_9636f30f5d2fca 1-79
+src/renderer/src/store/slices/editor/actions/hydrated-editor-session-state.ts
+  s_f20753cb579b06::t_844794cd692198 1,63-66
+src/shared/plugins/plugin-tab-key.test.ts
+  s_f20753cb579b06::t_8a02b2d8b6d040 1-22
+src/shared/plugins/plugin-tab-key.ts
+  s_f20753cb579b06::t_924163b6d9530d 35-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "434aacbacf05f772f3fc0d3c668f341b229934b6",
+  "prompts": {},
+  "sessions": {
+    "s_140f979a0780e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1625e-604c-7f02-87fe-6bfa1fe9fc42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_f20753cb579b06": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a16257-e12b-7e11-bd94-1b646467a182",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

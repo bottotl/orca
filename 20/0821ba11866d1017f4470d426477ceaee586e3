@@ -1,0 +1,25 @@
+src/main/runtime/group-chat/group-conversation-pending-deliveries.ts
+  s_901b60f9004ad7::t_54bc8ed7fc5986 16-37,41-42,44,47
+src/renderer/src/components/group-chat/load-available-direct-role-contacts.ts
+  s_901b60f9004ad7::t_d7c86d2ca3e83e 47
+src/renderer/src/components/group-chat/resolve-local-direct-contact-host.ts
+  s_901b60f9004ad7::t_9f7bbe74ac02c8 4,6
+src/renderer/src/components/multica/roles/role-host-role-list-view.tsx
+  s_901b60f9004ad7::t_48fb5b3abb75dc 136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "200821ba11866d1017f4470d426477ceaee586e3",
+  "prompts": {},
+  "sessions": {
+    "s_901b60f9004ad7": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "0597fbc8-aa31-408f-af58-355a36f7b859",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

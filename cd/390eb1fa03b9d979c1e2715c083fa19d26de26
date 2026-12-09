@@ -1,0 +1,36 @@
+src/renderer/src/components/group-chat/GroupSpacePicker.tsx
+  s_f078ec84f3977f::t_7e5f7584b196a6 53
+  s_f078ec84f3977f::t_cea06d473e8653 10-26
+  s_f078ec84f3977f::t_78d085cf1cb80c 76
+src/renderer/src/runtime/group-conversation-client.ts
+  s_f078ec84f3977f::t_2ac9336fbe2d8d 197-198
+  s_f078ec84f3977f::t_2f6fe594623adf 16
+src/renderer/src/web/cloud-workbench-client.ts
+  s_f078ec84f3977f::t_af445bc25166ef 140-152
+src/renderer/src/runtime/group-conversation-spaces.ts
+  s_f078ec84f3977f::t_cdb26bea6dfd02 13-15
+  s_f078ec84f3977f::t_12935451290998 1-12,16-20
+src/main/runtime/multica/issue-cloud-request.ts
+  s_f078ec84f3977f::t_95f1adbe298eeb 122-124
+src/shared/group-chat/group-conversation.ts
+  s_f078ec84f3977f::t_637d92da9b015a 221-226
+src/shared/group-chat/group-conversation-request.ts
+  s_f078ec84f3977f::t_45a03f98fb0d29 17
+  s_f078ec84f3977f::t_46f0b3caf80b8b 204-205
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cd390eb1fa03b9d979c1e2715c083fa19d26de26",
+  "prompts": {},
+  "sessions": {
+    "s_f078ec84f3977f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "fb16c208-ae65-4378-b7b7-52189ac181cc",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+package.json
+  s_7485c1235051c0::t_aa2b468493c17e 3
+vendor/jdme-robot
+  s_6b4668f4ba21ba::t_d9c5e121671620 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4d90344d3c552ac01b7c7e4ca63c48e169accab7",
+  "prompts": {},
+  "sessions": {
+    "s_6b4668f4ba21ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f8e-f87d-7971-9878-6ca4e7a6e042",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_7485c1235051c0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23db5-29c3-7490-bd83-c82a5bf12526",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

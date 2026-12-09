@@ -1,0 +1,39 @@
+src/renderer/src/components/settings/OpenCliCommandTerminal.tsx
+  s_636afb80b8d7cb::t_a7482f1775767c 6,29,36
+  s_636afb80b8d7cb::t_f262ce72744260 25,37-56
+  s_636afb80b8d7cb::t_24a9448f451a6b 1-5,7-24,26-28,30-35,57-60
+src/renderer/src/components/settings/OpenCliCommandTerminal.test.tsx
+  s_636afb80b8d7cb::t_28c941d700a724 8-12,30-37
+  s_636afb80b8d7cb::t_057e3679fa8741 1-7,13-29,38-48
+src/renderer/src/components/settings/OpenCliPane.tsx
+  s_636afb80b8d7cb::t_f8a04cbc86b374 17,29,151-156
+src/renderer/src/components/settings/OpenCliAdapterDetails.tsx
+  s_636afb80b8d7cb::t_f8a04cbc86b374 1-45,49-68
+  s_636afb80b8d7cb::t_28c941d700a724 46-48
+src/renderer/src/components/settings/OpenCliConnectionSetting.test.tsx
+  s_636afb80b8d7cb::t_9a5891e90ca885 1-6,12-40
+  s_636afb80b8d7cb::t_cb56f7e0762397 7-11
+src/renderer/src/components/settings/OpenCliConnectionSetting.tsx
+  s_636afb80b8d7cb::t_24a9448f451a6b 18
+  s_636afb80b8d7cb::t_f262ce72744260 127-134
+src/renderer/src/components/settings/OpenCliPane.test.tsx
+  s_636afb80b8d7cb::t_a7482f1775767c 59-61,63
+  s_636afb80b8d7cb::t_9d6b41349666eb 9-10,14-15,54-58,62,64-71
+  s_636afb80b8d7cb::t_28c941d700a724 11-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "61081c0b263b064a266ef52800834a2546e89edf",
+  "prompts": {},
+  "sessions": {
+    "s_636afb80b8d7cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1251f-a2c9-7783-8372-96fda47d6d47",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

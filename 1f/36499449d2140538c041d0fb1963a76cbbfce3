@@ -1,0 +1,61 @@
+src/main/computer/computer-provider-unavailable-message.ts
+  s_0dbbb747af1761::t_379dbc6e644c19 5,11
+package.json
+  s_0dbbb747af1761::t_379dbc6e644c19 94
+src/main/computer/sidecar-client.test.ts
+  s_0dbbb747af1761::t_379dbc6e644c19 120
+src/main/computer/computer-provider-unavailable-message.test.ts
+  s_0dbbb747af1761::t_379dbc6e644c19 7
+README.md
+  s_0dbbb747af1761::t_379dbc6e644c19 366-373
+src/renderer/src/components/new-workspace/use-workspace-role-session.test.tsx
+  s_0dbbb747af1761::t_379dbc6e644c19 10,23-25,251-287
+src/renderer/src/components/new-workspace/WorkspaceRolePicker.tsx
+  s_0dbbb747af1761::t_379dbc6e644c19 2,4-5,14-15,18,30-32,42-49,53-64,77-82
+src/renderer/src/components/tab-bar/TabRoleSessionMenuItem.test.tsx
+  s_0dbbb747af1761::t_379dbc6e644c19 1-165
+src/renderer/src/components/tab-bar/TabRoleSessionMenuItem.tsx
+  s_0dbbb747af1761::t_379dbc6e644c19 1-152
+src/renderer/src/i18n/locales/en.json
+  s_0dbbb747af1761::t_379dbc6e644c19 21871-21880
+docs/site/content/docs/cli/computer-use.mdx
+  s_0dbbb747af1761::t_379dbc6e644c19 26
+src/renderer/src/i18n/locales/zh.json
+  s_0dbbb747af1761::t_379dbc6e644c19 21489-21498
+src/renderer/src/components/multica/issue-execution-receipts.test.tsx
+  s_0dbbb747af1761::t_379dbc6e644c19 105
+src/shared/computer-use-error-recovery.ts
+  s_0dbbb747af1761::t_379dbc6e644c19 98-99
+src/shared/computer-use-error-recovery.test.ts
+  s_0dbbb747af1761::t_379dbc6e644c19 14-34
+config/build-plugins/plain-node-entry-names.ts
+  s_0dbbb747af1761::t_379dbc6e644c19 12
+src/main/computer/sidecar-client.ts
+  s_0dbbb747af1761::t_379dbc6e644c19 106
+src/renderer/src/components/new-workspace/use-workspace-role-session.ts
+  s_0dbbb747af1761::t_379dbc6e644c19 5,28-30,37-38,47,50-56,61,125,127-132,148-154,176-177,189,238-239
+src/renderer/src/components/tab-bar/tab-bar-create-menu-controller.ts
+  s_0dbbb747af1761::t_379dbc6e644c19 11-12
+src/renderer/src/components/tab-bar/use-tab-bar-create-menu-controller.ts
+  s_0dbbb747af1761::t_379dbc6e644c19 71,277-278
+src/renderer/src/components/tab-bar/tab-bar-surface.tsx
+  s_0dbbb747af1761::t_379dbc6e644c19 1,81-82,284-287,293-299
+src/main/shared-context/unbound-account-boundary.test.ts
+  s_0dbbb747af1761::t_86a6b6b5decce1 48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1f36499449d2140538c041d0fb1963a76cbbfce3",
+  "prompts": {},
+  "sessions": {
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

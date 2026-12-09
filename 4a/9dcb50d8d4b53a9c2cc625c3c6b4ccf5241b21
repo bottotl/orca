@@ -1,0 +1,21 @@
+src/main/orcad/host-runtime/orcad-automation-wake-handoff.test.ts
+  s_68938739270ec5::t_a361842b272655 81-90
+src/main/orcad/host-runtime/orcad-automation-wake-handoff.ts
+  s_68938739270ec5::t_f882f4ad52b50d 70-72,77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4a9dcb50d8d4b53a9c2cc625c3c6b4ccf5241b21",
+  "prompts": {},
+  "sessions": {
+    "s_68938739270ec5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b22-13d4-7273-8982-f84cf732cbc0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+config/zod-prefer-lazy-baseline.txt
+  s_dbe0d2645f43c4::t_ae82822da01fd9 426,535
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f1ffaa2d7b080915c347ce25cc0390059761b4dd",
+  "prompts": {},
+  "sessions": {
+    "s_dbe0d2645f43c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305f-d547-7263-94f8-883d8f5f93e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

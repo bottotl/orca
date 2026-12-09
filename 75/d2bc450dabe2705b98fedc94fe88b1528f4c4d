@@ -1,0 +1,47 @@
+cloud/patches/jdme-robot-org-peer-skills.patch
+  s_ae59053628fb1d::t_a45e1f1a816415 1-296
+docs/design/baymax-skill-landing-plan.md
+  s_72d9db0aa6cf1f::t_a5decefd56faa0 172
+skills/find-skills/SKILL.md
+  s_72d9db0aa6cf1f::t_8ef42e4bf30207 3,11
+src/main/skills/cloud/org-peer-skills.ts
+  s_72d9db0aa6cf1f::t_4d855aabc8eb86 1-61
+docs/design/uber-agent-skills-baymax-inventory.md
+  s_ae59053628fb1d::t_ca9c3aa36d4cfb 40,217
+resources/skills/current-manifest.json
+  s_ae59053628fb1d::t_c5ea5ce428c314 119,123,126-128
+resources/skills/released-digests.json
+  s_ae59053628fb1d::t_d93f7617f1b6da 110
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_ae59053628fb1d::t_eae14f60da7445 21
+src/main/skills/cloud/org-peer-skills.test.ts
+  s_ae59053628fb1d::t_2928e2272d92ae 1-52
+src/main/usage/tool-center-skill-discovery.test.ts
+  s_ae59053628fb1d::t_e5ab639949c5d3 381-431
+src/main/usage/tool-center-skill-discovery.ts
+  s_ae59053628fb1d::t_12de126d419b52 22-23,49,53,61,63,73-75,95,116,122-128,139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "75d2bc450dabe2705b98fedc94fe88b1528f4c4d",
+  "prompts": {},
+  "sessions": {
+    "s_72d9db0aa6cf1f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e99-2ad3-77f0-80e8-340f62199bed",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_ae59053628fb1d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f02-11e6-70f0-b93e-602a9f4e80db",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

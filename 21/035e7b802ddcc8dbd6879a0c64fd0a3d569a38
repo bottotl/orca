@@ -1,0 +1,30 @@
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSharedContainersView.tsx
+  s_efd977ee097d73::t_dd8a55672a271c 5-6,111-112
+  s_efd977ee097d73::t_0f4e29f3418bd6 3-4
+docs/jdme-sandbox-base-images.md
+  s_efd977ee097d73::t_8008c374c8050c 13
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxContainerCreationCard.tsx
+  s_efd977ee097d73::t_77cb833e678a97 19,195
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxOwnedContainersView.tsx
+  s_efd977ee097d73::t_7d0c66f65521ef 2-5,121-122
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-placeholder-slots.ts
+  s_efd977ee097d73::t_68c464ca3128d3 26-27,50
+src/shared/jdme-sandbox-os.ts
+  s_efd977ee097d73::t_64e5df74197022 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "21035e7b802ddcc8dbd6879a0c64fd0a3d569a38",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

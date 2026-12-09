@@ -1,0 +1,20 @@
+src/packages/dots-runtime/src/xingyun-collection/daily-advance-run.ts
+  h_3e97fd1e211a54 281-284
+src/packages/dots-runtime/src/xingyun-demand-get.ts
+  h_3e97fd1e211a54 38-40,44
+src/packages/dots-runtime/test/xingyun-daily-advance-card-read.test.mjs
+  h_3e97fd1e211a54 30-53
+src/packages/dots-runtime/test/xingyun-demand-get.test.mjs
+  h_3e97fd1e211a54 5-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "75b480d2d857ecd58e0db5819480b22935ebd830",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+src/renderer/src/components/multica/cloud-issue-page.test.tsx
+  s_581f98e18d7b57::t_4eafa6f74ff7ea 149
+src/renderer/src/components/multica/issue-jme-binding-control.test.tsx
+  s_581f98e18d7b57::t_48b7c46da08a87 72,108,147
+  s_581f98e18d7b57::t_4ff3619d72b37f 9,154-155,173-175,185,192-195
+src/renderer/src/components/multica/cloud-issue-jme-panel.tsx
+  s_581f98e18d7b57::t_376b3847788d5f 78-93,116,349-390,392
+src/renderer/src/i18n/locales/zh.json
+  s_581f98e18d7b57::t_2980cd4baacf84 32349-32354
+src/shared/multica/issue-cloud-jme.ts
+  s_581f98e18d7b57::t_01f51bb5476ab7 3,28-29,69
+  s_581f98e18d7b57::t_f314d725a46ca1 4
+src/renderer/src/i18n/locales/en.json
+  s_581f98e18d7b57::t_c6be7273ef3af1 37544-37549
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_581f98e18d7b57::t_c12da8e7156032 28770-28775
+vendor/jdme-robot
+  s_581f98e18d7b57::t_2eae23b4a34cda 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d26e8efe24bc1d24f05262bc1644fd00dcfcd2cd",
+  "prompts": {},
+  "sessions": {
+    "s_581f98e18d7b57": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22fa7-2ac9-71b2-a039-7fa04c53315b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

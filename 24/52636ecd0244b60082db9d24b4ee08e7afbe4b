@@ -1,0 +1,31 @@
+src/main/orca-profiles/cloud-session/profile-cloud-session-refresh.test.ts
+  s_ac80e00696a6ae::t_bb2bd223d91462 241-252,255-256,258,260-262,264-270,272,274-275
+  s_ac80e00696a6ae::t_bddaa0664d663c 253-254,257,259,273
+  s_ac80e00696a6ae::t_26ce6b08d7ea6d 6-12,263,271,276
+src/main/skills/cloud/skill-cloud-auth.ts
+  s_ac80e00696a6ae::t_a787d3fb18e57e 16-19,22-23,93-94,133
+  s_ac80e00696a6ae::t_bb2bd223d91462 20-21
+src/main/orca-profiles/cloud-session/profile-cloud-session-refresh.ts
+  s_ac80e00696a6ae::t_a787d3fb18e57e 49-52,248-251
+src/main/skills/cloud/platform-skill-usage-reporter.ts
+  s_ac80e00696a6ae::t_a787d3fb18e57e 10,27-32,37,53-54,88-94
+src/main/skills/cloud/platform-skill-usage-reporter.test.ts
+  s_ac80e00696a6ae::t_26ce6b08d7ea6d 7,20-21,47,53-77,118-129,132-133
+  s_ac80e00696a6ae::t_bddaa0664d663c 52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2452636ecd0244b60082db9d24b4ee08e7afbe4b",
+  "prompts": {},
+  "sessions": {
+    "s_ac80e00696a6ae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24116-fd84-7eb2-a738-929d05ceb0f0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

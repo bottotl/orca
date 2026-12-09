@@ -1,0 +1,19 @@
+mobile/app.json
+  s_b77587c89833bc::t_15b96979a4169b 5,82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "62978f623fe04df17d14ab482cbf3903f0db55b0",
+  "prompts": {},
+  "sessions": {
+    "s_b77587c89833bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25092-f10d-7bc1-8f1d-b02dc61260c1",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

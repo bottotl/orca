@@ -1,0 +1,22 @@
+src/renderer/src/components/terminal-pane/terminal-link-osc-file-targets.test.ts
+  h_16a3173cc7373a 381-404
+src/renderer/src/components/terminal-pane/terminal-osc-link-routing.ts
+  h_16a3173cc7373a 17,94-118
+src/renderer/src/components/terminal-pane/terminal-pane-pane-links.ts
+  h_16a3173cc7373a 20,199-201,203
+src/shared/terminal-dsh-file-link.test.ts
+  h_16a3173cc7373a 1-25
+src/shared/terminal-dsh-file-link.ts
+  h_16a3173cc7373a 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "676c19f9470a97fea6413c953265465b4eef2cb1",
+  "prompts": {},
+  "humans": {
+    "h_16a3173cc7373a": {
+      "author": "zhaoyiteng1 <zhaoyiteng1@jd.com>"
+    }
+  }
+}

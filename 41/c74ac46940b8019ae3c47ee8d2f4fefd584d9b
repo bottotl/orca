@@ -1,0 +1,55 @@
+src/main/runtime/group-chat/group-bot-command-approval.test.ts
+  s_7a5a227a44a5e5::t_309ec594b25516 108,152
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_7a5a227a44a5e5::t_309ec594b25516 184
+.zcode/plans/plan-sess_36755b7a-66c7-4c0a-b08d-14251f5665a4.md
+  s_7a5a227a44a5e5::t_309ec594b25516 1-135
+src/renderer/src/components/missions/mission-board-detail.tsx
+  s_7a5a227a44a5e5::t_309ec594b25516 7,22,34,82
+src/shared/bot-roster.ts
+  s_7a5a227a44a5e5::t_1a9e8ceffa52e7 17,92,105
+src/shared/bots/bot-template-view.ts
+  s_7a5a227a44a5e5::t_309ec594b25516 101-102
+src/main/bots/sharing/bot-share-create.test.ts
+  s_7a5a227a44a5e5::t_56081c892a9750 539-549
+src/renderer/src/components/settings/bots/BotGeneralSettings.tsx
+  s_7a5a227a44a5e5::t_309ec594b25516 183
+src/shared/bots/bot-templates.ts
+  s_7a5a227a44a5e5::t_309ec594b25516 65
+src/renderer/src/components/multica/issue-source-presentation.ts
+  s_7a5a227a44a5e5::t_309ec594b25516 18
+src/shared/bots/bot-template-catalog/baymax.ts
+  s_7a5a227a44a5e5::t_f0853fe0b80997 151-154,157-161
+src/main/runtime/group-chat/group-bot-command-approval.ts
+  s_7a5a227a44a5e5::t_309ec594b25516 87
+mobile/src/i18n/locales/en.json
+  s_7a5a227a44a5e5::t_56081c892a9750 6913-6914,6916-6917
+src/shared/bots/bot-template-catalog/appcli.ts
+  s_7a5a227a44a5e5::t_ed930d4dca7d2d 7-8,11-13,22-28,32-33
+src/renderer/src/components/status-bar/jd-tools-health-panel.tsx
+  s_7a5a227a44a5e5::t_309ec594b25516 11-12,29,138,211-213
+src/renderer/src/components/missions/use-native-cloud-board.ts
+  s_7a5a227a44a5e5::t_309ec594b25516 16-17,146,148-150
+src/renderer/src/i18n/locales/en.json
+  s_7a5a227a44a5e5::t_56081c892a9750 35128-35129,35131-35132
+src/renderer/src/components/multica/issue-source-details.tsx
+  s_7a5a227a44a5e5::t_309ec594b25516 3,15,20,24-34
+vendor/jdme-robot
+  s_7a5a227a44a5e5::t_b5a96a72df37e3 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "41c74ac46940b8019ae3c47ee8d2f4fefd584d9b",
+  "prompts": {},
+  "sessions": {
+    "s_7a5a227a44a5e5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ee4-21c2-7473-a7bc-f69076ebbc9a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

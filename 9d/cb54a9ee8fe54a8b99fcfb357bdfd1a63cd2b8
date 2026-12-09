@@ -1,0 +1,65 @@
+src/renderer/src/web/CloudSkillPapercutTriage.tsx
+  s_9c18c4204ecb68::t_8ccae13793688e 38,55,58,70,103,114,199-201
+  s_9c18c4204ecb68::t_23bb9da5ef6264 5-7,11,21-24,28-30,53,57,98-102,104-105,107,202-204
+tests/web/skill-workshop.spec.ts
+  s_9c18c4204ecb68::t_0d58f17b40f31f 66,146-158
+src/renderer/src/web/skill-workshop-usage.ts
+  s_9c18c4204ecb68::t_c5a7bc5e57e2bd 6,41,75-86,118-119
+  s_9c18c4204ecb68::t_23bb9da5ef6264 70-71
+src/renderer/src/web/WorkshopEvalSettingsEcho.tsx
+  s_9c18c4204ecb68::t_c5a7bc5e57e2bd 7,127
+src/renderer/src/web/CloudSkillUsageDetail.tsx
+  s_9c18c4204ecb68::t_23bb9da5ef6264 11,20-21,27-28,83-86,200-203
+  s_9c18c4204ecb68::t_b64d5a4cdfcad7 204-206
+src/renderer/src/web/workshop-owner-feedback.ts
+  s_9c18c4204ecb68::t_c5a7bc5e57e2bd 1-75
+src/renderer/src/web/WorkshopHostedEvaluations.tsx
+  s_9c18c4204ecb68::t_0d58f17b40f31f 75-77
+  s_9c18c4204ecb68::t_23bb9da5ef6264 1,12,17-25,52-55
+src/renderer/src/web/workshop-git-destinations.ts
+  s_9c18c4204ecb68::t_9e1d46845b6889 1-13
+  s_9c18c4204ecb68::t_980aa52df7e9a5 14-16
+src/renderer/src/web/WorkshopShip.tsx
+  s_9c18c4204ecb68::t_9e1d46845b6889 5,17-18,94-95
+src/renderer/src/web/workshop-eval-reports.ts
+  s_9c18c4204ecb68::t_23bb9da5ef6264 1,8-11
+  s_9c18c4204ecb68::t_c5a7bc5e57e2bd 12-21
+src/renderer/src/web/WorkshopReview.tsx
+  s_9c18c4204ecb68::t_23bb9da5ef6264 2,17,94-101
+  s_9c18c4204ecb68::t_0d58f17b40f31f 25
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_9c18c4204ecb68::t_0d58f17b40f31f 42-43,104-116,127-134,193-290,298
+  s_9c18c4204ecb68::t_e2136c6bdf3150 291-297,299-300
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  s_9c18c4204ecb68::t_23bb9da5ef6264 7,10,13,28,37,43,56,71-73,75-76,78,89-113,115,157-160,195-197
+  s_9c18c4204ecb68::t_0d58f17b40f31f 47,74
+  s_9c18c4204ecb68::t_3cce0fd9da5b7c 44-45,198-199,362
+src/renderer/src/web/CloudSkillWorkshopAuthoring.tsx
+  s_9c18c4204ecb68::t_23bb9da5ef6264 7,17,25,131
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_9c18c4204ecb68::t_23bb9da5ef6264 6,38,43-45,128,140
+src/renderer/src/web/WorkshopOwnerFix.tsx
+  s_9c18c4204ecb68::t_c5a7bc5e57e2bd 1-54
+docs/skill-workshop-evals.md
+  s_9c18c4204ecb68::t_e6ad6e6cef92c2 5-10
+src/renderer/src/i18n/locales/en.json
+  s_9c18c4204ecb68::t_89130dda571222 40749-40756
+src/renderer/src/i18n/locales/zh.json
+  s_9c18c4204ecb68::t_e08187fe211413 34204-34211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9dcb54a9ee8fe54a8b99fcfb357bdfd1a63cd2b8",
+  "prompts": {},
+  "sessions": {
+    "s_9c18c4204ecb68": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4d-5aff-7a32-8612-7f5242e5e9d6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

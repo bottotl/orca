@@ -1,0 +1,21 @@
+src/shared/execution-host/execution-host-display-labels.ts
+  s_b0124e1400bdf4::t_a95966fecdad4b 107-111
+src/shared/multica/my-host-roles-display.ts
+  s_b0124e1400bdf4::t_af4c7d24141ee0 90-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9553efe6da2d552ebae2bbe2df03d6e8106643e7",
+  "prompts": {},
+  "sessions": {
+    "s_b0124e1400bdf4": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "5db8d8ea-367e-4ba5-84c8-24b810152c0a",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

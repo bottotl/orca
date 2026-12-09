@@ -1,0 +1,77 @@
+config/scripts/ci/sharding/ci-unit-timing-reporter.test.mjs
+  s_6037d23fd4eb3a::t_e71dbc0365e230 71-74,149
+config/scripts/ci/unit-cache/ci-unit-module-cache.test.mjs
+  s_6037d23fd4eb3a::t_777b70e6bd7a45 4-5
+config/scripts/desktop-build/output-contracts/dark-build-switches.test.mjs
+  s_6037d23fd4eb3a::t_57a888cfadc60c 7-13
+config/scripts/localization/catalog-validation/protected-copy-keys.test.mjs
+  s_6037d23fd4eb3a::t_13423c47af4f62 32
+config/scripts/mobile-web-app/preview/mobile-web-app-html-preview-render.test.mjs
+  s_6037d23fd4eb3a::t_b853ec8d408fff 8,21
+config/scripts/native-build/windows/build-windows-cli-launcher.test.mjs
+  s_6037d23fd4eb3a::t_bf109844dcebe7 8,15-19,35-38,282-286
+config/scripts/orcad-distribution/server-bundle/orcad-entry-build.test.mjs
+  s_6037d23fd4eb3a::t_6f58770afaec86 2,28
+config/scripts/release/javascript-artifacts/release-javascript-artifact.test.mjs
+  s_6037d23fd4eb3a::t_76681c8b71d728 1
+src/main/__fixtures__/shell-wrapper-snapshots/daemon-bash-rcfile.txt
+  s_6037d23fd4eb3a::t_2ea279ebafb973 128-129,148-150,156,167-168
+src/main/__fixtures__/shell-wrapper-snapshots/daemon-fish-init.txt
+  s_6037d23fd4eb3a::t_26654b65883646 15-17,23-25
+src/main/__fixtures__/shell-wrapper-snapshots/daemon-zsh-zshenv.txt
+  s_6037d23fd4eb3a::t_61042ead321044 205-206,225-227,233,244-245
+src/main/__fixtures__/shell-wrapper-snapshots/local-bash-rcfile.txt
+  s_6037d23fd4eb3a::t_6c20c08f388474 130-131,150-152,158,169-170
+src/main/__fixtures__/shell-wrapper-snapshots/local-fish-init.txt
+  s_6037d23fd4eb3a::t_a9c65486855b4d 15-17,23-25
+src/main/__fixtures__/shell-wrapper-snapshots/local-zsh-zshenv.txt
+  s_6037d23fd4eb3a::t_0181d711252f8a 234-235,254-256,262,273-274
+src/main/codex/codex-project-trust-ownership.test.ts
+  s_6037d23fd4eb3a::t_dbca65d3586b1d 26-27,39,41
+src/main/ipc/pty/pty-session-liveness-and-ownership.test.ts
+  s_6037d23fd4eb3a::t_be244b2eff35a8 3,54-55
+src/main/managed-server/install/orcad-remote-primitives.test.ts
+  s_6037d23fd4eb3a::t_b4b2ddd28293e8 1,12-13
+src/main/orcad/orcad-launcher-isolation.integration.test.ts
+  s_6037d23fd4eb3a::t_225af4b3dd3cc2 53
+src/main/runtime/rpc/methods/orchestration/messaging/check.test.ts
+  s_6037d23fd4eb3a::t_81db3c144de9e0 9
+src/main/runtime/rpc/methods/ssh/ssh-target-management.test.ts
+  s_6037d23fd4eb3a::t_3722557783d32d 1,18-19
+src/main/runtime/terminal/agent-teams/claude-agent-teams-service.test.ts
+  s_6037d23fd4eb3a::t_dc9187d2f074a3 17-18,20
+src/main/runtime/terminal/launch/claude-agent-teams-shim-env.test.ts
+  s_6037d23fd4eb3a::t_259c4e8d79a864 28,49
+src/main/runtime/workspaces/startup/runtime-worktree-agent-startup.test.ts
+  s_6037d23fd4eb3a::t_ac1800558de35b 64,87,96-97,115-116
+src/main/source-control/hosted-review-creation-coding.test.ts
+  s_6037d23fd4eb3a::t_a0bacd86681aac 1,19,24-27,45-48
+src/renderer/src/components/multica/issue-sedimentation-request-identity.test.ts
+  s_6037d23fd4eb3a::t_fae660fdbeca09 21-22
+src/renderer/src/components/native-chat/structured-agent-session-knowledge-request-identity.test.ts
+  s_6037d23fd4eb3a::t_7bb88d36cead0b 26-27
+src/renderer/src/components/sidebar/worktree-list/grouping/isolated-workspace-grouping.test.ts
+  s_6037d23fd4eb3a::t_1e7e6befb915ee 118,162,167,301,303-307,327-332
+src/renderer/src/runtime/runtime-workspace-attachment-capabilities.test.ts
+  s_6037d23fd4eb3a::t_62a38317738fe0 6-8
+src/renderer/src/store/slices/runtime-status-stale-active-host.test.ts
+  s_6037d23fd4eb3a::t_6ed8971b1efc32 3-4
+src/shared/sidebar-list/folder-workspace-lanes.test.ts
+  s_6037d23fd4eb3a::t_3bab8ca1c83d3e 39-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "55b477c77987da5ff1d8f83f15aa3ffe8685d697",
+  "prompts": {},
+  "sessions": {
+    "s_6037d23fd4eb3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce50-e4d8-7fc3-8818-e7564afa6b25",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

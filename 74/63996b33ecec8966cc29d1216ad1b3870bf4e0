@@ -1,0 +1,55 @@
+src/renderer/src/i18n/locales/fr.json
+  s_d0ba58cea6b9f0::t_75809eec4026d9 3-17
+  s_d0ba58cea6b9f0::t_938814e6d07ef8 2,18,14956
+src/renderer/src/components/feature-wall/feature-wall-setup-progress.test.ts
+  s_d0ba58cea6b9f0::t_70a75e477f2fef 86,88,120,122,209,212-239
+src/renderer/src/components/feature-wall/ConnectIntegrationsList.test.tsx
+  s_d0ba58cea6b9f0::t_1196d19706c2a7 1,3,5,8-14,16-19,21,24-30,32-37,60-71,74-83,88-96
+  s_d0ba58cea6b9f0::t_938814e6d07ef8 40-50,52-55,57
+  s_d0ba58cea6b9f0::t_9e1cd90631de56 39
+src/renderer/src/components/feature-wall/feature-wall-setup-checklist-localized-copy.ts
+  s_d0ba58cea6b9f0::t_37038de41e295a 69
+src/renderer/src/components/feature-wall/ConnectIntegrationsList.tsx
+  s_d0ba58cea6b9f0::t_37038de41e295a 1-7,9,11-19,21-27,32-56,58-74,77-78,80-81,83-97,99-103,106-114,116-117,119-120,123-131,134-148,150
+  s_d0ba58cea6b9f0::t_d68faf2db74800 75-76,98,104-105,121-122,132-133
+src/shared/feature-wall-setup-steps.ts
+  s_d0ba58cea6b9f0::t_37038de41e295a 63
+src/renderer/src/components/feature-wall/feature-wall-setup-progress.ts
+  s_d0ba58cea6b9f0::t_70a75e477f2fef 13,18
+  s_d0ba58cea6b9f0::t_37038de41e295a 8,87-90
+  s_d0ba58cea6b9f0::t_ec7afc130a2f54 14-17
+src/renderer/src/i18n/locales/ja.json
+  s_d0ba58cea6b9f0::t_75809eec4026d9 3-17
+  s_d0ba58cea6b9f0::t_938814e6d07ef8 2,18
+  s_d0ba58cea6b9f0::t_1391702dca21a2 14851
+src/renderer/src/i18n/locales/ko.json
+  s_d0ba58cea6b9f0::t_938814e6d07ef8 2,18,14844
+  s_d0ba58cea6b9f0::t_75809eec4026d9 3-17
+src/renderer/src/i18n/locales/zh.json
+  s_d0ba58cea6b9f0::t_938814e6d07ef8 2-18,14893
+src/renderer/src/i18n/locales/es.json
+  s_d0ba58cea6b9f0::t_75809eec4026d9 3-17
+  s_d0ba58cea6b9f0::t_938814e6d07ef8 2,18,14854
+src/renderer/src/i18n/locales/en.json
+  s_d0ba58cea6b9f0::t_938814e6d07ef8 2-18,15116
+src/shared/global-settings-types.ts
+  s_d0ba58cea6b9f0::t_37038de41e295a 373-374
+src/renderer/src/i18n/en-runtime-required.json
+  s_d0ba58cea6b9f0::t_727b4ef587b670 469-481,1546-1548,3207-3215,3223-3230,3234-3238
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7463996b33ecec8966cc29d1216ad1b3870bf4e0",
+  "prompts": {},
+  "sessions": {
+    "s_d0ba58cea6b9f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1252e-0846-77f3-b34a-a74fe24428f4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

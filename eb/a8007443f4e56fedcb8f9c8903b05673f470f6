@@ -1,0 +1,102 @@
+src/renderer/src/web/paired-main.tsx
+  s_cd650a0d3a827d::t_91848f95dd1b9f 6-7
+src/renderer/src/components/multica/roles/role-collaboration-panel.tsx
+  s_cdcc224c406b23::t_8511ead6a45c49 108-111,114-120
+  s_cd650a0d3a827d::t_186e205ac22bef 211-213,215-218,232
+  s_cd650a0d3a827d::t_0f07f69778a0d7 155-156
+  s_cd650a0d3a827d::t_9ca6055f44a642 9,11,21-24,32,38-40
+  s_cdcc224c406b23::t_b09265c90cf31b 41-42,121-122,157-158,233-234,243,269-270
+src/renderer/src/web/paired-root.tsx
+  s_cd650a0d3a827d::t_8b0c70463e4022 121-122
+src/renderer/src/components/group-chat/GroupConversationCreateForm.tsx
+  s_cd650a0d3a827d::t_bd577d144b2fdb 3,5
+  s_cd650a0d3a827d::t_4cb6abfcf7b63c 50,91-118
+src/renderer/src/components/group-chat/GroupRoleField.tsx
+  s_cd650a0d3a827d::t_623c403cc85df4 6
+  s_cd650a0d3a827d::t_c0bc831224cefb 120-135,137-140,156
+  s_cdcc224c406b23::t_c9eaefb76bbb6d 25-26
+  s_cdcc224c406b23::t_736c4eb44b30ee 249-256
+src/shared/multica/role-lending-cloud-command.test.ts
+  s_cd650a0d3a827d::t_2154fb1e198420 1-96
+src/renderer/src/components/group-chat/GroupCloudBorrowedRolePanel.tsx
+  s_cdcc224c406b23::t_56e2359fdbd472 1-92
+src/renderer/src/assets/main.css
+  s_cd650a0d3a827d::t_850f90768a56dc 436-441
+  s_cd650a0d3a827d::t_fea8444c77ae01 435
+src/renderer/src/components/multica/roles/role-manager.tsx
+  s_cdcc224c406b23::t_13e8228e480d1d 4-7
+  s_cd650a0d3a827d::t_3ef51da19b639d 3
+  s_cdcc224c406b23::t_7890c2c4b207df 24,27-31,34,37-40,43-51,54-69
+src/renderer/src/components/multica/roles/role-host-manager.tsx
+  s_cdcc224c406b23::t_13e8228e480d1d 1-364
+src/renderer/src/components/team/TeamPage.tsx
+  s_cd650a0d3a827d::t_86a02453f3e3ce 131,134,144,146
+src/renderer/src/components/group-chat/group-role-borrowed-select.ts
+  s_cdcc224c406b23::t_ad5e3f13ced995 1-20
+src/shared/multica/role-lending-cloud-command.ts
+  s_cd650a0d3a827d::t_0dd0f8b1acef45 1-2,4-81,87-88,91,93-114,116-121
+  s_cd650a0d3a827d::t_888e5cb0253438 82-86,89-90,92
+  s_cdcc224c406b23::t_a3f6e940bce0de 3
+  s_cd650a0d3a827d::t_4057a8ac09292b 115
+src/renderer/src/web/cloud-workbench-main.tsx
+  s_cd650a0d3a827d::t_f63dc732c49be5 7
+src/renderer/src/web/cloud-workbench-group-chat.test.ts
+  s_cd650a0d3a827d::t_c79a3b934cd7aa 5-45
+src/renderer/src/web/CloudWorkbench.test.tsx
+  s_cd650a0d3a827d::t_e70837ad60f0ad 198
+src/renderer/src/web/cloud-workbench-issue-api.ts
+  s_cd650a0d3a827d::t_9bcca4fb2d68c1 3
+  s_cd650a0d3a827d::t_f109549ab5b593 74-78
+src/shared/multica/issue-cloud-browser.ts
+  s_cd650a0d3a827d::t_50ca151a720849 11
+  s_cd650a0d3a827d::t_ebf17c35fec2ee 74
+src/renderer/src/runtime/cloud-role-lending-client.ts
+  s_cdcc224c406b23::t_79eb1b2289a59f 9,12
+  s_cd650a0d3a827d::t_77aca6116d392f 3-5,7,20-23,26-27,29-30,33,35-36,38-47
+  s_9d15f076071779::t_d56963a6773320 1-2,6,8,10-11,13-19,24-25,28,31-32,34,37,48-51
+  s_cdcc224c406b23::t_7510d4064c6d55 52-55
+src/renderer/src/components/group-chat/GroupChatLayout.tsx
+  s_9d15f076071779::t_0c5e879d974542 59
+src/renderer/src/components/multica/roles/roles-page.tsx
+  s_b9afc8d698e5ce::t_1e9a08e71250d2 3,10-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "eba8007443f4e56fedcb8f9c8903b05673f470f6",
+  "prompts": {},
+  "sessions": {
+    "s_9d15f076071779": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "4a618848-31d7-4212-bcba-abb8cab52e04",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_b9afc8d698e5ce": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "45d01b8d-dec0-47c4-8c39-be6cf2570ddd",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_cd650a0d3a827d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "158a3afb-f6c9-40e6-9fe1-86954eec42ea",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_cdcc224c406b23": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9fcaa41c-a35e-433e-8f31-d2b4b985e054",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+src/renderer/src/components/skills/catalog/ToolCenterPersonas.tsx
+  s_d61f2da17152b4::t_c3f98daa6b8cd3 95-103,209-225
+  s_d61f2da17152b4::t_ddb51e415dc3fb 226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a393f5c5d3336bc8323ef8b2c674ed06c3d5a4e1",
+  "prompts": {},
+  "sessions": {
+    "s_d61f2da17152b4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a8a-00fa-7e32-83c4-dd5303339ec0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

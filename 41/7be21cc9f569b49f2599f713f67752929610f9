@@ -1,0 +1,38 @@
+src/main/persistence/existing-profile-default-cohorts.test.ts
+  h_851b282587dcc2 215-236
+src/main/persistence/loading-store/profile-loading/normalize-loaded-global-settings.ts
+  h_851b282587dcc2 37,129
+src/main/runtime/rpc/methods/skills/tool-center-skill-operation-access.test.ts
+  h_851b282587dcc2 1-85
+src/main/runtime/rpc/methods/skills/tool-center-skill-operation-access.ts
+  h_851b282587dcc2 1-48
+src/main/runtime/rpc/methods/skills/tool-center-skill-operations.ts
+  h_851b282587dcc2 19,57
+src/renderer/src/components/cmd-j/quick-actions.ts
+  h_851b282587dcc2 3,24,184-201
+src/renderer/src/components/cmd-j/tool-center-quick-action.test.ts
+  h_851b282587dcc2 1-46
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 34435
+src/shared/settings/default-global-settings.ts
+  h_851b282587dcc2 192-193
+src/shared/settings/default-sidebar-entry-settings.ts
+  h_851b282587dcc2 9-11
+src/shared/settings/global-settings-types.ts
+  h_851b282587dcc2 208,210-211
+src/shared/settings/show-skills-button-default.test.ts
+  h_851b282587dcc2 1-39
+src/shared/settings/show-skills-button-default.ts
+  h_851b282587dcc2 1-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "417be21cc9f569b49f2599f713f67752929610f9",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

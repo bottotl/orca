@@ -1,0 +1,115 @@
+src/main/runtime/hosts/direct-access/host-net-policy.ts
+  s_b2fb3090591c63::t_23235baf33583b 1-56
+src/renderer/src/components/dots/computers/dots-computer-copy.ts
+  s_2572aa16862c55::t_4d00daaf6ca23b 1-96
+src/renderer/src/components/dots/computers/DotsSettingsLocalComputerSection.fixture.tsx
+  s_171c4541479320::t_79646fce4b658d 1-51
+src/renderer/src/components/dots/computers/dots-computer-net-forward.ts
+  s_2572aa16862c55::t_63fe8d2be337bc 1-26
+src/renderer/src/components/dots/computers/use-dots-computers.ts
+  s_b2fb3090591c63::t_c89a7a3a3d5f05 6,68-83,214-230,277
+src/shared/remote-runtime/session-graph/runtime-session-contracts.ts
+  s_2572aa16862c55::t_ff06767728bc04 12,103-104
+src/renderer/src/i18n/locales/en.json
+  s_2572aa16862c55::t_ab16dd52e6e4ee 40058-40065
+src/main/runtime/rpc/methods/host-management/host-net.ts
+  s_2572aa16862c55::t_e836137723b5a4 1-52
+src/shared/remote-runtime/protocol/host-power.ts
+  s_2572aa16862c55::t_1ae64a65edbb74 1-9
+src/main/power/host-power-state.ts
+  s_41d8aabad15d37::t_3394598974b681 1-39
+src/cli/hosts/host-format.ts
+  s_41d8aabad15d37::t_b6d2951038b35c 37-42
+src/main/host/electron-http-client.ts
+  s_b2fb3090591c63::t_a5d61bc87744d8 12,76-77
+src/renderer/src/components/dots/computers/DotsSettingsLocalComputerSection.tsx
+  s_b2fb3090591c63::t_b4939599febd3a 1-87
+src/main/network/http-client.ts
+  s_b2fb3090591c63::t_5b981c93f27b93 17-19
+src/main/host/electron-manual-redirect-fetch.ts
+  s_b2fb3090591c63::t_8c585a6fcdadbf 25,43-45
+src/renderer/src/components/dots/computers/DotsComputerCopyDialog.tsx
+  s_b2fb3090591c63::t_eff425d1ccf97e 23-24
+src/renderer/src/components/dots/settings/DotsSettingsComputersPane.tsx
+  s_b2fb3090591c63::t_c4fe90607a7205 40-41,100-109,152-157,169-183,214,216-217,222-226,253-258
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_2572aa16862c55::t_03ce79bd1f529f 29313-29320
+src/main/runtime/hosts/direct-access/host-net-fetch.test.ts
+  s_171c4541479320::t_6ffc0b37ca959e 1-133
+src/shared/remote-runtime/protocol/host-runtime-capabilities.ts
+  s_2572aa16862c55::t_28d110b73aec34 21-24,76-78
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_2572aa16862c55::t_5fdaee1a5ed347 876,2359-2361
+src/main/runtime/hosts/direct-access/host-net-policy.test.ts
+  s_171c4541479320::t_808a6200471a13 1-46
+src/main/runtime/rpc/methods/rpc-method-registry.ts
+  s_2572aa16862c55::t_a61f64b620a8cc 10,136
+src/shared/rpc-contract/host-management/host-net-params.ts
+  s_b2fb3090591c63::t_37b85c87f03f1c 1-42
+src/shared/remote-runtime/protocol/host-net-capabilities.ts
+  s_b2fb3090591c63::t_f780a2bef24096 1-2
+src/main/runtime/rpc/methods/lazy-host-rpc-method-groups.ts
+  s_2572aa16862c55::t_f18046cc79d570 34-37
+src/renderer/src/components/dots/computers/DotsComputerNetForwardSwitch.tsx
+  s_2572aa16862c55::t_252d1b22dbca52 1-34
+src/cli/hosts/host-live-probe.ts
+  s_b2fb3090591c63::t_5126dcab8016d7 6-10,31-34,53,86-87,103-104
+src/main/runtime/hosts/direct-access/host-net-fetch.ts
+  s_b2fb3090591c63::t_2687b772a19b2f 1-105
+src/main/runtime/rpc/methods/host-management/status.ts
+  s_41d8aabad15d37::t_3489332ad90181 13,38,41,54-55
+src/renderer/src/i18n/locales/zh.json
+  s_2572aa16862c55::t_653e23bccff98f 33657-33664
+src/renderer/src/components/dots/computers/dots-computer-types.ts
+  s_b2fb3090591c63::t_eea28263da3804 12-16,25,47-51,119-124,136-139,161-164
+src/main/power/host-power-state.test.ts
+  s_b44ce1db052c2a::t_a876283eb8d95b 1-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "87cc854ef5f04af987310742723d38bbe2d8123b",
+  "prompts": {},
+  "sessions": {
+    "s_171c4541479320": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2404b-9ea8-73c0-937b-0e7af33adb5c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_2572aa16862c55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24591-4f0a-7132-b181-732918cf34d1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_41d8aabad15d37": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a245ec-27b9-71d1-a991-e75125f74d76",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b2fb3090591c63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa8-f662-7841-913a-d7214421c2ce",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b44ce1db052c2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2463c-e1b5-7ed1-b910-69d15b819219",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

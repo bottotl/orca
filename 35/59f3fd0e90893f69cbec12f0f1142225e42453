@@ -1,0 +1,25 @@
+docs/readme/team-knowledge.md
+  s_5d52afed2d36c7::t_a3972d86948469 21
+src/renderer/src/components/team-knowledge/TeamKnowledgePage.tsx
+  s_5d52afed2d36c7::t_b8320e4a9d98ab 122
+src/renderer/src/i18n/locales/en.json
+  s_5d52afed2d36c7::t_45410174cf1907 41388
+src/renderer/src/i18n/locales/zh.json
+  s_5d52afed2d36c7::t_eb6eeeeba1ab14 34931
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3559f3fd0e90893f69cbec12f0f1142225e42453",
+  "prompts": {},
+  "sessions": {
+    "s_5d52afed2d36c7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25030-f45b-7742-87fc-05f77df3e6cc",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

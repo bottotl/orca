@@ -1,0 +1,21 @@
+src/renderer/src/web/CloudSkillPapercutTriage.tsx
+  s_ba05b02a91b283::t_758208b302dd97 5-7,18-21,25-27,33,48,59,61-68,70,77,134-139
+src/renderer/src/web/WorkshopReview.tsx
+  s_ba05b02a91b283::t_7b1c2292a26178 2,17,25,96-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7b6582241afe6a0a36e072b45837efc82663b19c",
+  "prompts": {},
+  "sessions": {
+    "s_ba05b02a91b283": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4c-c734-7810-9751-d4038b11a762",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

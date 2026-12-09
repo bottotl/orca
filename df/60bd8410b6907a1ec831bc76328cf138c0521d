@@ -1,0 +1,19 @@
+src/packages/dots-runtime/scripts/build-stock-issue.mjs
+  s_729111649ae326::t_fb28c77c06ec26 144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "df60bd8410b6907a1ec831bc76328cf138c0521d",
+  "prompts": {},
+  "sessions": {
+    "s_729111649ae326": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f186-1664-7cf3-a442-1d49f86427f9",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@zbmac-kw4fxwh96j.0.40.255.10.in-addr.arpa>"
+    }
+  }
+}

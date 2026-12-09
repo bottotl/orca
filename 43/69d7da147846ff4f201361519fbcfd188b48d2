@@ -1,0 +1,24 @@
+src/main/managed-server/activation/orcad-update-plan.test.ts
+  h_851b282587dcc2 1-83
+src/main/managed-server/activation/orcad-update-plan.ts
+  h_851b282587dcc2 63-64,212-230,232-239
+src/main/orcad/diagnostics/orcad-idle-terminal-proof.test.ts
+  h_851b282587dcc2 1-99
+src/main/orcad/diagnostics/orcad-terminal-census.test.ts
+  h_851b282587dcc2 34,37-58,97,448-478
+src/main/orcad/diagnostics/orcad-terminal-census.ts
+  h_851b282587dcc2 3,28-58,102-106,111-112,164-168,207,224-227,251,278-280
+src/shared/remote-runtime/orcad-lifecycle/orcad-terminal-census.ts
+  h_851b282587dcc2 24-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4369d7da147846ff4f201361519fbcfd188b48d2",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

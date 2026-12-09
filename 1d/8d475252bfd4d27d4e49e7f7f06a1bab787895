@@ -1,0 +1,37 @@
+src/main/runtime/group-chat/group-bot-chat-task-complete.test.ts
+  s_e9ba58edb4892b::t_4567cf1fb9ca21 1-50
+src/main/runtime/group-chat/group-conversation-squad-session.test.ts
+  s_e9ba58edb4892b::t_179987c9e234eb 1-51
+src/main/runtime/group-chat/group-bot-chat-task-complete.ts
+  s_e9ba58edb4892b::t_e458241a785aa6 85-89,157-161
+src/main/runtime/group-chat/group-conversation-squad-drain.ts
+  s_c1bea628dd87a8::t_985ae163e29325 26,119-120,124,132,165-184,264
+src/main/runtime/group-chat/group-conversation-squad-session.ts
+  s_e9ba58edb4892b::t_ad352f28159d90 1,4-7,13-38
+src/main/runtime/group-chat/group-delivery-reply.ts
+  s_e9ba58edb4892b::t_844b1bb8fd7a75 87,102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1d8d475252bfd4d27d4e49e7f7f06a1bab787895",
+  "prompts": {},
+  "sessions": {
+    "s_c1bea628dd87a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25103-48eb-7070-bcfc-7757a7bbc8dc",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e9ba58edb4892b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250f2-1477-7480-97b3-d513acb36800",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

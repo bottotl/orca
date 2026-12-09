@@ -1,0 +1,26 @@
+src/main/runtime/group-chat/group-conversation-delivery.test.ts
+  h_851b282587dcc2 53-66,68-97,99-110,112-126,128-156,158
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  h_851b282587dcc2 17,66,69,92,97,202
+src/shared/group-chat/group-conversation.ts
+  h_851b282587dcc2 1-3,86
+src/shared/group-chat/group-delivery.ts
+  h_851b282587dcc2 1-17
+src/shared/group-chat/group-jme-delivery-authorization.test.ts
+  h_851b282587dcc2 1-161
+src/shared/group-chat/group-jme-delivery-authorization.ts
+  h_851b282587dcc2 1-44
+src/shared/group-chat/squad-leader-wake.ts
+  h_851b282587dcc2 40,44-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b45ae46e0210192559de2425f4edfbd0f6361c5b",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

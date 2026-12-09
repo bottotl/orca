@@ -1,0 +1,67 @@
+src/renderer/src/web/WorkshopEvalSuite.test.tsx
+  s_577ed99bb3a040::t_fb14c56def5ff9 1-35
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_577ed99bb3a040::t_fb14c56def5ff9 9,87
+src/renderer/src/i18n/locales/en.json
+  s_577ed99bb3a040::t_fb14c56def5ff9 40527-40545
+docs/reference/magpie-existing-agent-acceptance.md
+  s_577ed99bb3a040::t_fb14c56def5ff9 93-94
+src/cli/specs/skills.ts
+  s_577ed99bb3a040::t_523608bc79a46e 107-108,127
+  s_577ed99bb3a040::t_fb14c56def5ff9 4,113,115-117,119-124
+src/main/runtime/rpc/methods/session-usage.ts
+  s_577ed99bb3a040::t_fb14c56def5ff9 1-5,94-117
+src/renderer/src/web/WorkshopEvalSuite.tsx
+  s_577ed99bb3a040::t_fb14c56def5ff9 1-209
+src/main/usage/skill-eval-suite.test-fixture.ts
+  s_577ed99bb3a040::t_fb14c56def5ff9 1-34
+src/main/usage/skill-eval-suite.test.ts
+  s_577ed99bb3a040::t_fb14c56def5ff9 1-91
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_577ed99bb3a040::t_fb14c56def5ff9 1508-1509
+src/cli/skills/skill-eval-command.ts
+  s_577ed99bb3a040::t_fb14c56def5ff9 1-194
+src/cli/agents/baymax-session.ts
+  s_577ed99bb3a040::t_fb14c56def5ff9 7-8,49-54,76-105,112,120,134,147,159
+src/shared/rpc-contract/skills/skill-eval-suite.ts
+  s_577ed99bb3a040::t_fb14c56def5ff9 1-200
+src/cli/skills/skill-eval-flags.ts
+  s_577ed99bb3a040::t_fb14c56def5ff9 1-10
+src/renderer/src/i18n/locales/zh.json
+  s_577ed99bb3a040::t_fb14c56def5ff9 33988-34006
+src/cli/skills/skill-eval-cleanroom.ts
+  s_577ed99bb3a040::t_fb14c56def5ff9 1-159
+src/main/usage/skill-replay.ts
+  s_577ed99bb3a040::t_fb14c56def5ff9 27-28,96,126,135-136,140
+src/cli/skills/skill-eval-command.test.ts
+  s_577ed99bb3a040::t_fb14c56def5ff9 1-179
+src/main/usage/skill-eval-suite.ts
+  s_577ed99bb3a040::t_fb14c56def5ff9 1-83
+src/cli/skills/skills.ts
+  s_577ed99bb3a040::t_523608bc79a46e 4,31-32,67-68
+  s_577ed99bb3a040::t_fb14c56def5ff9 13-14,49-54
+src/main/skills/cloud/platform-skill-usage-reporter.ts
+  s_577ed99bb3a040::t_fb14c56def5ff9 37,41,48-52,94,106
+docs/design/uber-agent-skills-baymax-inventory.md
+  s_577ed99bb3a040::t_5db84b196c3c8a 248
+docs/skill-workshop-evals.md
+  s_577ed99bb3a040::t_0e1ca45c16327c 1-54
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_577ed99bb3a040::t_ddf9f6aaab8358 1175,2933-2934
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b97f2def3fef9d466090ec8ef6e265ac36ac7267",
+  "prompts": {},
+  "sessions": {
+    "s_577ed99bb3a040": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24862-be2d-7900-a286-2c9bc2553d5a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

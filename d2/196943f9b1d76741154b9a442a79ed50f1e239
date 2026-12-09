@@ -1,0 +1,27 @@
+src/renderer/src/components/group-chat/GroupJmeMirrorDialog.tsx
+  s_033c4fe7485295::t_35213e0802023e 51,73
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_033c4fe7485295::t_35213e0802023e 28875,28878
+src/renderer/src/i18n/locales/zh.json
+  s_033c4fe7485295::t_35213e0802023e 32458,32461
+src/renderer/src/i18n/locales/en.json
+  s_033c4fe7485295::t_35213e0802023e 37747,37750
+vendor/jdme-robot
+  s_033c4fe7485295::t_0d540a2266e4d8 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d2196943f9b1d76741154b9a442a79ed50f1e239",
+  "prompts": {},
+  "sessions": {
+    "s_033c4fe7485295": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23274-98db-71d0-a6d7-fdceda901c23",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

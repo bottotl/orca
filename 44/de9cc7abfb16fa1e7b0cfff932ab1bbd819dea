@@ -1,0 +1,27 @@
+src/main/usage/session-skill-shell-read.ts
+  s_15d76c9789df4b::t_5134abfdee11eb 9-10,78-82
+  s_15d76c9789df4b::t_a60eaf4d5575fe 1-8,11-25,33,35-65,67-76,83-89
+  s_15d76c9789df4b::t_1f986b443d2127 26-32,34,66,77
+src/main/usage/session-context-cost.test.ts
+  s_15d76c9789df4b::t_0a6345f91557d8 34-54,73-74,80,86,99,110-122,208-213,220-227,246,261,271,295
+  s_15d76c9789df4b::t_10123159f68dff 219
+  s_15d76c9789df4b::t_5134abfdee11eb 214-218,228-245,247-260,262-270,272-294,296-306
+src/main/usage/session-context-cost.ts
+  s_15d76c9789df4b::t_c65c4913366bfb 14,213,233-235,244,246-250,253-255
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "44de9cc7abfb16fa1e7b0cfff932ab1bbd819dea",
+  "prompts": {},
+  "sessions": {
+    "s_15d76c9789df4b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ab9-d24d-7581-b846-d889df35d829",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

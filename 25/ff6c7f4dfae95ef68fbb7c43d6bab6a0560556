@@ -1,0 +1,20 @@
+src/main/usage/official-skill-quality-job.ts
+  h_851b282587dcc2 7,24-44,54,64,83-84
+src/main/usage/official-skill-quality.test.ts
+  h_851b282587dcc2 11,13,236-345
+src/main/usage/official-skill-quality.ts
+  h_851b282587dcc2 84-86
+src/main/usage/skill-replay.ts
+  h_851b282587dcc2 83-87,90-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "25ff6c7f4dfae95ef68fbb7c43d6bab6a0560556",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

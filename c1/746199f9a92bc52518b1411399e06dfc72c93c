@@ -1,0 +1,19 @@
+baymax-release/jenkins/package-baymax-mac.sh
+  s_4084707188be87::t_ce80cca90cf69f 234-235
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c1746199f9a92bc52518b1411399e06dfc72c93c",
+  "prompts": {},
+  "sessions": {
+    "s_4084707188be87": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a239a0-9ce9-71f3-baf7-f526ed241f5e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

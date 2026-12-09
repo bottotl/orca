@@ -1,0 +1,42 @@
+mobile/src/session/native-chat/agent-session/agent-session-write-notice-copy.ts
+  s_7c818a49fafc2b::t_789dd20f359798 214-238
+mobile/src/i18n/locales/zh.json
+  s_7c818a49fafc2b::t_789dd20f359798 4192-4196
+mobile/src/i18n/locales/en.json
+  s_7c818a49fafc2b::t_789dd20f359798 3639-3643
+src/main/magpie/inference-launch.ts
+  s_7c818a49fafc2b::t_789dd20f359798 17-30,48-51,57-60,75-79,84-85,98-101,107-108,117-118
+src/main/native-chat/agent-session-wire/options/structured-agent-session-message-options.ts
+  s_7c818a49fafc2b::t_789dd20f359798 4,54,78
+src/main/native-chat/agent-session-wire/structured-agent-session-inference-switch.test.ts
+  s_7c818a49fafc2b::t_789dd20f359798 24-28,35-36,73-76,82-85,88-96
+  s_7c818a49fafc2b::t_09cf36a1e2df24 97
+src/renderer/src/components/native-chat/messages/notices/agent-session-write-notice-text.ts
+  s_7c818a49fafc2b::t_ef212ee5e20054 164-188
+src/renderer/src/i18n/locales/en.json
+  s_7c818a49fafc2b::t_0126aff147a200 26206-26210
+src/renderer/src/i18n/locales/zh.json
+  s_7c818a49fafc2b::t_a8075f58ac46f0 20640-20644
+src/shared/agent-session/failures/agent-session-refusal-details.ts
+  s_7c818a49fafc2b::t_8491bc2e90a344 67-71
+src/shared/agent-session/failures/agent-session-refusal-reason-words.ts
+  s_7c818a49fafc2b::t_4d46b2e55fb130 106-110
+src/shared/agent-session/failures/agent-session-write-notice-copy.ts
+  s_7c818a49fafc2b::t_efcbf2acf4b3b4 91-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7cf58ee35f94c3eda1348a41b991dd3167e2c017",
+  "prompts": {},
+  "sessions": {
+    "s_7c818a49fafc2b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2403e-68d5-7c82-b83f-3f06fb210e4a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+src/main/bots/bot-managed-skill-launch.ts
+  s_d3f039d4c59c30::t_0a416a8440c783 88,197
+src/renderer/src/components/skills/catalog/ToolCenterSkillOverview.tsx
+  s_d3f039d4c59c30::t_258a00f57c8f67 14-15,126-129,137-138,142,182-188,365
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_d3f039d4c59c30::t_d42d7c63b68cb5 36-44,65,103,140
+  s_d3f039d4c59c30::t_ce59c8087048a9 141-143
+src/cli/dispatch/handler-group-manifest.ts
+  s_d3f039d4c59c30::t_0a416a8440c783 259-266
+src/renderer/src/components/multica/issue-source-presentation.ts
+  s_7815334ee3b486::t_993b99954475c2 18
+src/renderer/src/components/skills/catalog/SkillContrast.tsx
+  s_d3f039d4c59c30::t_bfcc4769af0518 1-17,21-90
+  s_d3f039d4c59c30::t_ce59c8087048a9 18-20
+src/cli/specs/skills.ts
+  s_d3f039d4c59c30::t_0a416a8440c783 99-104
+  s_07ff090dc49fb1::t_53c4d5c3c3441a 97-98
+src/renderer/src/components/skills/catalog/SkillEvaluation.tsx
+  s_d3f039d4c59c30::t_ce59c8087048a9 57-59
+  s_d3f039d4c59c30::t_bfcc4769af0518 1-56,60-72
+src/main/usage/skill-catalog-usage.ts
+  s_d3f039d4c59c30::t_ce59c8087048a9 110-113,123-125,138-142,154-156
+  s_d3f039d4c59c30::t_131cbb9b4f013e 5-6,23-24,42,84,94-100,104-109,114-122,126-137,143-153,157-181,183-190,204,232,244,288,314
+  s_d3f039d4c59c30::t_57b34a790b176a 16-19,101
+  s_d3f039d4c59c30::t_bc865d204775aa 83,102,242-243
+  s_d3f039d4c59c30::t_e8d3fb9196f08a 103
+  s_d3f039d4c59c30::t_8c2c8d7e835f9b 245
+src/main/usage/skill-papercuts.ts
+  s_d3f039d4c59c30::t_ce59c8087048a9 50-53,63-64,66-68
+  s_d3f039d4c59c30::t_57b34a790b176a 65
+  s_d3f039d4c59c30::t_8989f4e6c7a280 1-49,54-62,69
+src/shared/session-usage/session-turn-usage.ts
+  s_d3f039d4c59c30::t_90a4ab867b8de8 38-39
+  s_d3f039d4c59c30::t_57b34a790b176a 215-235
+src/renderer/src/components/skills/catalog/platform-skill-overview.ts
+  s_d3f039d4c59c30::t_258a00f57c8f67 13,42-46,50-54
+src/shared/session-usage/session-usage-summary.ts
+  s_d3f039d4c59c30::t_90a4ab867b8de8 33
+  s_d3f039d4c59c30::t_57b34a790b176a 3
+src/main/runtime/rpc/methods/skills/skills.ts
+  s_d3f039d4c59c30::t_8989f4e6c7a280 49,69
+src/main/usage/skill-papercuts.test.ts
+  s_d3f039d4c59c30::t_e4fb69a31447e0 6-8,68-72,74,77-101
+  s_d3f039d4c59c30::t_991a7676c25a60 5,24,35-38
+  s_d3f039d4c59c30::t_174101037f0668 1-4,9-12,18-23,25-34,39-42,49,53-57,102-104,114-131
+  s_d3f039d4c59c30::t_ce59c8087048a9 13-17,43-48,50-52,58-67,73,75-76,105-113
+src/main/usage/skill-catalog-usage.test.ts
+  s_d3f039d4c59c30::t_991a7676c25a60 269
+  s_d3f039d4c59c30::t_ce59c8087048a9 260-268,299-302,307-310,333-336,367-370,372-375,383
+  s_d3f039d4c59c30::t_174101037f0668 13-14,20,232-233,238,253-259,270-298,303-306,311-332,337-366,371,376-381
+  s_d3f039d4c59c30::t_8f16c85ec69e41 382,384
+src/renderer/src/components/missions/MissionBoardPage.tsx
+  s_7815334ee3b486::t_488964e86c62c6 184
+src/shared/rpc-contract/skills/skill-papercut-params.ts
+  s_d3f039d4c59c30::t_8989f4e6c7a280 1-49
+src/main/runtime/rpc/methods/session-usage.ts
+  s_d3f039d4c59c30::t_8989f4e6c7a280 2-4,7-8,10-11,63-72
+  s_d3f039d4c59c30::t_a53da5710bc0b7 1
+  s_d3f039d4c59c30::t_a981fcc155474b 73
+src/main/usage/provider-turn-usage.ts
+  s_d3f039d4c59c30::t_90a4ab867b8de8 26,65,122,133-136
+src/renderer/src/components/skills/catalog/SkillCatalogDetail.tsx
+  s_d3f039d4c59c30::t_d42d7c63b68cb5 35,44,150-155
+  s_d3f039d4c59c30::t_258a00f57c8f67 1,12-19,23-25,34,43,140,149,156,162-205
+  s_07ff090dc49fb1::t_a05bc1c8f9d9d1 206-207
+src/renderer/src/components/skills/catalog/SkillPapercuts.tsx
+  s_d3f039d4c59c30::t_bfcc4769af0518 1-61
+src/shared/rpc-contract/skill-catalog-usage-params.ts
+  s_d3f039d4c59c30::t_90a4ab867b8de8 23-40,59-65,89-90
+src/cli/skills/skills.ts
+  s_d3f039d4c59c30::t_0a416a8440c783 7,24-30
+src/renderer/src/components/multica/issue-source-details.tsx
+  s_7815334ee3b486::t_993b99954475c2 15,24,28
+  s_7815334ee3b486::t_488964e86c62c6 3,20,25-27,29-34
+src/renderer/src/components/missions/mission-board-detail.tsx
+  s_7815334ee3b486::t_488964e86c62c6 7,22,34,82
+src/renderer/src/components/missions/use-native-cloud-board.ts
+  s_7815334ee3b486::t_488964e86c62c6 16,148-150
+  s_7815334ee3b486::t_c99fa9b7048244 17,146
+src/renderer/src/i18n/locales/en.json
+  s_d3f039d4c59c30::t_a5444f12444596 39953-39978
+src/renderer/src/i18n/locales/zh.json
+  s_d3f039d4c59c30::t_a5444f12444596 33608-33633
+src/renderer/src/components/skills/catalog/ToolCenterSkillOverview.test.tsx
+  s_d3f039d4c59c30::t_7a971c88665f08 39,49-57,113-118,121-122,128,142-143,155-158,162-164,205,211-212,222-243
+  s_d3f039d4c59c30::t_ce59c8087048a9 33-38,159-161,166,188-190,206-210
+  s_d3f039d4c59c30::t_d25175f28a8f68 244-245
+src/main/runtime/rpc/methods/skills/skill-papercut-methods.ts
+  s_d3f039d4c59c30::t_8989f4e6c7a280 1-27,33-55
+  s_d3f039d4c59c30::t_ce59c8087048a9 28-32
+src/main/runtime/group-chat/group-bot-command-approval.ts
+  s_7815334ee3b486::t_e50a4bf2fb7eac 87
+src/main/o2/cli-doctor-status.ts
+  s_07ff090dc49fb1::t_4bb2031c1e94ce 9-24
+src/main/opencli/opencli-bridge-readiness.ts
+  s_07ff090dc49fb1::t_73ecc0e0b44610 10-13
+src/main/runtime/group-chat/group-bot-command-approval.test.ts
+  s_7815334ee3b486::t_54b645fa5aa0cd 108,152
+src/renderer/src/components/settings/bots/BotGeneralSettings.tsx
+  s_7815334ee3b486::t_1a05b208a71109 183
+src/renderer/src/components/status-bar/jd-tools-health-model.ts
+  s_07ff090dc49fb1::t_79ea12e9ebbd68 7,105
+src/renderer/src/components/status-bar/jd-tools-health-panel.tsx
+  s_07ff090dc49fb1::t_c9ae5203fa943f 11-12,29,138,211-213
+src/shared/o2-auth-status.ts
+  s_07ff090dc49fb1::t_d58972069494ec 4-9
+src/shared/opencli/opencli-profile-contract.ts
+  s_07ff090dc49fb1::t_03eec7465815d8 3-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "68ca864a2672c8ca49bf39521d8691a29e1649f1",
+  "prompts": {},
+  "sessions": {
+    "s_07ff090dc49fb1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23cdb-1bc2-7921-820a-f2a5fc54eee5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_7815334ee3b486": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bdc-7c1c-7c71-b1fb-89df893badde",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_d3f039d4c59c30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ceb-ea49-7a51-96d6-a22990da703d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

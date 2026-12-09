@@ -1,0 +1,19 @@
+src/main/runtime/mobile-cloud-relay/account-relay-peers.test.ts
+  s_90abc954898b74::t_f936cb2187c98a 5,97,104,136-137,158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "880ce83e75b759baca876c2616f34530c01051d2",
+  "prompts": {},
+  "sessions": {
+    "s_90abc954898b74": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce72-a023-7021-8688-a56f5af3adfc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

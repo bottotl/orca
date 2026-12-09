@@ -1,0 +1,33 @@
+src/main/native-chat/agent-session-journal/database/journal-checkpoint-owner.ts
+  s_bcb3cf4fb0b238::t_82fb1db117ddfa 195,197-201
+src/main/runtime/mobile-desktop-relay/mobile-desktop-relay.ts
+  s_bcb3cf4fb0b238::t_4d43cdd749040c 26,186,210-216,223-225
+src/renderer/src/components/missions/mission-board-created-issue.test.tsx
+  s_bcb3cf4fb0b238::t_41d24c1cc97477 163-166,168,179
+src/renderer/src/components/multica/roles/role-collaboration-panel.test.tsx
+  s_bcb3cf4fb0b238::t_9bf9f55762233a 8-47
+src/renderer/src/components/multica/roles/role-manager.test.tsx
+  s_bcb3cf4fb0b238::t_9bbdec2740c3ab 5,10-19,43-45,94,150-151,153-155,495-497,504-518,523,543-554,558,561-562,573-590,597,604
+src/renderer/src/components/multica/use-native-cloud-issue.test.tsx
+  s_bcb3cf4fb0b238::t_c663c7257f259b 17,220
+src/renderer/src/components/native-chat/NativeChatStructuredSession.install-cards.test.tsx
+  s_bcb3cf4fb0b238::t_f5f8212a736f67 7,15-16,19-21,23,56-65,70,97-98,108-109
+src/renderer/src/runtime/rpc/calls/runtime-rpc-client.test.ts
+  s_bcb3cf4fb0b238::t_d9f4aa574bceb4 34-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b1dffeddbc8a5e2e3ac56ce254d191614ecc99d8",
+  "prompts": {},
+  "sessions": {
+    "s_bcb3cf4fb0b238": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8b2ab70d-25bb-4711-8759-2916b5227a57",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

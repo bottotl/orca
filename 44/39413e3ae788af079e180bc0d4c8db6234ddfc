@@ -1,0 +1,44 @@
+config/scripts/ci/unit-selection/check-test-file-runners.mjs
+  h_851b282587dcc2 59-65
+docs/skill-workshop-evals.md
+  h_851b282587dcc2 56-61
+src/cli/skills/skill-eval-command.ts
+  h_851b282587dcc2 12,35,156-157,160-161,165-166,172
+src/main/runtime/rpc/methods/session-usage.ts
+  h_851b282587dcc2 114-125
+src/main/skills/cloud/platform-skill-usage-reporter.test.ts
+  h_851b282587dcc2 1,6-10,16,146-224
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 40593-40600
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 34054-34061
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  h_851b282587dcc2 24,31,60
+src/renderer/src/web/CloudSkillWorkshopAuthoring.tsx
+  h_851b282587dcc2 13-14,18,117
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  h_851b282587dcc2 33,100,109
+src/renderer/src/web/WorkshopEvalPublication.tsx
+  h_851b282587dcc2 1-121
+src/renderer/src/web/WorkshopEvalSuite.test.tsx
+  h_851b282587dcc2 9,36-71
+src/renderer/src/web/WorkshopEvalSuite.tsx
+  h_851b282587dcc2 13,16-24,31,131,157-168
+src/renderer/src/web/WorkshopReview.tsx
+  h_851b282587dcc2 12-13,18,80
+src/shared/rpc-contract/skills/skill-eval-suite.ts
+  h_851b282587dcc2 183-210
+tests/web/skill-workshop.spec.ts
+  h_851b282587dcc2 4,14-15,19-53,69-74,105-115,121,127-132,136,140-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4439413e3ae788af079e180bc0d4c8db6234ddfc",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

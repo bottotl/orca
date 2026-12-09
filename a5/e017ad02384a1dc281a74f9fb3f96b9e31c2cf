@@ -1,0 +1,135 @@
+src/renderer/src/i18n/en-runtime-required.json
+  s_1b7a6bfabe132f::t_4ad0d02220a47c 6414-6556
+src/renderer/src/components/team-knowledge/team-doc-dialogs.tsx
+  s_4918bf5c234865::t_43312812ceb0b9 1-330
+src/renderer/src/components/team-knowledge/TeamDocTree.tsx
+  s_2572aa16862c55::t_be14176e66dc71 1-231
+src/renderer/src/components/team-knowledge/team-doc-author.ts
+  s_fdffec0a22dd0e::t_f6c0edb91f63fc 1-21
+config/localization-coverage-allowlist.json
+  s_2572aa16862c55::t_dcdd1bbce40551 1519-1548
+src/shared/ui-chrome/top-level-view.ts
+  s_476494c01c3abc::t_260d671079282f 16
+src/renderer/src/components/team-knowledge/team-doc-dialog-parts.tsx
+  s_1d6d95e001fb40::t_da8975d2ae0a49 1-121
+src/renderer/src/components/team/TeamPage.tsx
+  s_1b7a6bfabe132f::t_c2c45fcc2ffc2e 30-32,84-85,98-103,108,142-145,316,323-328,330,387
+src/renderer/src/components/team-knowledge/TeamDocHistoryPanel.tsx
+  s_1b7a6bfabe132f::t_21d6c047f42357 1-199
+src/renderer/src/components/team/use-team-view-redirects.ts
+  s_1b7a6bfabe132f::t_5e607f302740df 1-50
+src/renderer/src/components/team-knowledge/BmkbKnowledgePanel.tsx
+  s_1b7a6bfabe132f::t_cb2dd2c5273464 1-115
+src/renderer/src/components/team-knowledge/TeamKnowledgeContent.tsx
+  s_1b7a6bfabe132f::t_8749c7afc28f26 1-78
+src/renderer/src/app-shell/use-ticket-mode-view-redirect.ts
+  s_476494c01c3abc::t_573e60679eb989 13
+src/renderer/src/components/team-knowledge/TeamDocCommentsPanel.tsx
+  s_1b7a6bfabe132f::t_09049c811bc2fd 1-372
+src/renderer/src/components/right-sidebar/visibility/right-sidebar-visibility.ts
+  s_476494c01c3abc::t_16de69c2b2e4f9 27
+src/renderer/src/components/team-knowledge/TeamDocEditor.tsx
+  s_1d6d95e001fb40::t_a9accc9dce672b 1-281
+src/renderer/src/components/multica/issue-content-editor.tsx
+  s_1d6d95e001fb40::t_78a30740a4f45f 9,47
+src/renderer/src/i18n/locales/en.json
+  s_b44ce1db052c2a::t_0acccea0e524ea 40696-40838
+src/renderer/src/components/team-knowledge/team-doc-quote.ts
+  s_1b7a6bfabe132f::t_b95695af63510d 1-97
+src/shared/rpc-contract/client-ui/client-ui-params.ts
+  s_476494c01c3abc::t_71745d6edb5dd0 96
+src/renderer/src/components/team-knowledge/team-doc-mention-markdown.tsx
+  s_b44ce1db052c2a::t_47bf06ef9afa10 1-152
+src/renderer/src/components/team-knowledge/use-team-knowledge-polling.ts
+  s_4918bf5c234865::t_cbbdb12f696b39 1-24
+src/renderer/src/components/team-knowledge/team-knowledge-store.ts
+  s_4918bf5c234865::t_63e63f19923acf 1-99
+src/renderer/src/i18n/locales/zh.json
+  s_b44ce1db052c2a::t_6287ea09053880 34319-34461
+src/renderer/src/components/team-knowledge/team-doc-rebase.ts
+  s_2572aa16862c55::t_7c2f6cc1682220 1-31
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_476494c01c3abc::t_bb16b365c7530a 148
+src/shared/ui-chrome/ui-chrome-types.ts
+  s_476494c01c3abc::t_0cb5e30dc4c713 148
+src/renderer/src/components/team-knowledge/team-doc-rebase.test.ts
+  s_1d6d95e001fb40::t_1e02155ffba794 1-36
+src/renderer/src/components/team-knowledge/team-knowledge-change.ts
+  s_fdffec0a22dd0e::t_1483feb1032cc0 1-24
+src/renderer/src/components/team-knowledge/TeamKnowledgeDoc.tsx
+  s_b44ce1db052c2a::t_293a49ad8c50e9 1-334
+src/renderer/src/lib/text-search/text-search-highlight-styles.ts
+  s_b44ce1db052c2a::t_90fc9e65ffc145 22-25
+src/renderer/src/components/team-knowledge/use-team-doc.ts
+  s_1b7a6bfabe132f::t_b80abf5f272e55 1-113
+src/renderer/src/components/team-knowledge/TeamKnowledgeSidebar.tsx
+  s_1b7a6bfabe132f::t_9c8a8311e99651 1-270
+src/renderer/src/components/multica/comment-card.tsx
+  s_1d6d95e001fb40::t_679abf9dbc8888 9,214
+src/renderer/src/components/team/team-navigation-store.ts
+  s_476494c01c3abc::t_a3c4b0c0fb988e 20,34,178-184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a5e017ad02384a1dc281a74f9fb3f96b9e31c2cf",
+  "prompts": {},
+  "sessions": {
+    "s_1b7a6bfabe132f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2469a-0b48-7710-9fc8-dcb66fe276b5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1d6d95e001fb40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2466c-9eb4-7dd2-922d-671a98c55b18",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_2572aa16862c55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24591-4f0a-7132-b181-732918cf34d1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_476494c01c3abc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e3287d7f-ebcb-40fd-9880-0ebc228197a5",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_4918bf5c234865": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a246c8-cd27-78f2-b2d0-68b17d4c40f1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b44ce1db052c2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2463c-e1b5-7ed1-b910-69d15b819219",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_fdffec0a22dd0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2468e-a9e4-7fb1-93a2-e2e452c3ec35",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

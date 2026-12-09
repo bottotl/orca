@@ -1,0 +1,78 @@
+src/main/magpie/magpie-setup.ts
+  s_94f86ce3dd9a67::t_3cdfe12dec771c 6,88,92
+src/shared/xingyun/joytest-defect-source.ts
+  s_94f86ce3dd9a67::t_da0fe5ffa885c3 76-77
+src/renderer/src/components/multica/cloud-xingyun-import.tsx
+  s_94f86ce3dd9a67::t_da0fe5ffa885c3 22-25,60,65,74,96-99,157,168,198,209-221
+src/renderer/src/components/xingyun/use-xingyun-artifact-preview.ts
+  s_94f86ce3dd9a67::t_da0fe5ffa885c3 33,58-60
+src/renderer/src/components/settings/XingyunCliSetup.tsx
+  s_94f86ce3dd9a67::t_f258bfc277ea09 66-67
+src/shared/xingyun/xingyun-cli-process.ts
+  s_94f86ce3dd9a67::t_da0fe5ffa885c3 8-9
+src/main/xingyun/xingyun-host-tool.test.ts
+  s_94f86ce3dd9a67::t_2f68c3ad27625d 1-43,51-80,88-139
+  s_94f86ce3dd9a67::t_cb0d77900152a8 44-50,81-87
+src/main/runtime/rpc/methods/o2.test.ts
+  s_94f86ce3dd9a67::t_cb0d77900152a8 43,45-50
+src/shared/xingyun/tasks-page-xingyun-read.ts
+  s_94f86ce3dd9a67::t_3cdfe12dec771c 3,18-19,21
+src/shared/magpie-gateways.ts
+  s_94f86ce3dd9a67::t_3cdfe12dec771c 2,6,8-9
+src/renderer/src/components/xingyun/XingyunTaskContent.tsx
+  s_94f86ce3dd9a67::t_2f68c3ad27625d 165
+  s_94f86ce3dd9a67::t_f258bfc277ea09 107-114,144-146,171,179,184-190,265,272-277,319-322
+src/main/o2/prepare-tool-o2-sign-in.ts
+  s_94f86ce3dd9a67::t_3cdfe12dec771c 1-7,9-10,12-20,24-28
+  s_94f86ce3dd9a67::t_f258bfc277ea09 21-23
+src/main/xingyun/xingyun-host-tool.ts
+  s_94f86ce3dd9a67::t_3cdfe12dec771c 2-4,8-12,17-18,20-24,26-31
+  s_94f86ce3dd9a67::t_cb0d77900152a8 25
+  s_94f86ce3dd9a67::t_f258bfc277ea09 1,13-16,19
+src/shared/xingyun-contract.ts
+  s_94f86ce3dd9a67::t_3cdfe12dec771c 5,116
+src/shared/jd-tool-setup-status.ts
+  s_94f86ce3dd9a67::t_3cdfe12dec771c 1-8
+src/main/xingyun/xingyun-read-cache.ts
+  s_94f86ce3dd9a67::t_f258bfc277ea09 54-55
+src/main/runtime/rpc/methods/o2.ts
+  s_94f86ce3dd9a67::t_da0fe5ffa885c3 1,10-11,27-30
+src/shared/xingyun/external-xingyun-host.ts
+  s_94f86ce3dd9a67::t_f258bfc277ea09 81-82,128,216-220,223,227,229
+  s_94f86ce3dd9a67::t_cb0d77900152a8 149,170-172,178
+  s_94f86ce3dd9a67::t_3cdfe12dec771c 1,19-24,35-36,38-43,45-46,62,64,87,98,139-141,169,173-177,179-187,249-251
+  s_94f86ce3dd9a67::t_da0fe5ffa885c3 242-248
+src/main/daemon/daemon-xingyun-service.ts
+  s_94f86ce3dd9a67::t_3cdfe12dec771c 3-5,11,16-21
+src/renderer/src/components/xingyun/XingyunArtifactDetails.tsx
+  s_94f86ce3dd9a67::t_da0fe5ffa885c3 4-6,25,82-93
+src/main/daemon/daemon-xingyun-service.test.ts
+  s_94f86ce3dd9a67::t_eca2a3f43c77b6 28
+src/main/xingyun/local-xingyun-cli.test.ts
+  s_94f86ce3dd9a67::t_da0fe5ffa885c3 35,37-48
+  s_94f86ce3dd9a67::t_2f68c3ad27625d 11-13
+src/main/xingyun/local-xingyun-cli.ts
+  s_94f86ce3dd9a67::t_da0fe5ffa885c3 11-13
+src/renderer/src/hooks/useXingyunStatus.ts
+  s_94f86ce3dd9a67::t_f258bfc277ea09 6,39,60-67,85-91,111
+src/renderer/src/components/xingyun/XingyunConnectionSetup.tsx
+  s_94f86ce3dd9a67::t_f258bfc277ea09 11-12,18-19,24,31-32,52-54
+src/renderer/src/components/xingyun/XingyunTaskContent.test.tsx
+  s_94f86ce3dd9a67::t_eca2a3f43c77b6 43-45,475-532
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "ffed319c8688f352a460b0c0acc7de446391ba53",
+  "prompts": {},
+  "sessions": {
+    "s_94f86ce3dd9a67": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff28-4995-7f60-9e02-1c540c50c5fa",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

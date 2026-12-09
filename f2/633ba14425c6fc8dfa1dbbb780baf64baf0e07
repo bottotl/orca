@@ -1,0 +1,23 @@
+src/main/dots-memory/memory-core-codex-real-cli.test.ts
+  s_0851cb218bf1d7::t_2e54c1f2809621 194-200
+  s_0851cb218bf1d7::t_f4007200695bf2 18,142
+  s_0851cb218bf1d7::t_481c95b4bc0b4e 224
+src/main/dots-memory/memory-core-real-cli.test.ts
+  s_0851cb218bf1d7::t_2e54c1f2809621 236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f2633ba14425c6fc8dfa1dbbb780baf64baf0e07",
+  "prompts": {},
+  "sessions": {
+    "s_0851cb218bf1d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a05d-93a6-79f3-91ee-5a1f05b2072c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

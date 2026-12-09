@@ -1,0 +1,37 @@
+src/renderer/src/components/settings/JdChromeExtensionCard.tsx
+  s_8d72c15822336d::t_bdc7d25ed78468 28
+src/renderer/src/components/settings/KnowledgeSettingsSection.tsx
+  s_8d72c15822336d::t_04d65b8a54d830 88
+src/renderer/src/components/settings/MagpieGatewaySettings.tsx
+  s_8d72c15822336d::t_2686019f810896 135-140
+src/renderer/src/components/settings/PluginInstallDialog.tsx
+  s_8d72c15822336d::t_757d16dab7c863 96-97
+src/renderer/src/components/settings/ZeroDesignMcpCard.tsx
+  s_8d72c15822336d::t_bf1d2ae33ea766 104
+src/renderer/src/components/settings/jme-connection-reply-settings.tsx
+  s_8d72c15822336d::t_df9c13a5adffbb 74-76
+src/renderer/src/components/settings/jme-official-connection-form.tsx
+  s_8d72c15822336d::t_b90db11eefd8ab 68
+src/renderer/src/components/settings/jme-receiver-controls.tsx
+  s_8d72c15822336d::t_6865827140c9e5 65
+src/renderer/src/components/settings/use-jd-email-connection.ts
+  s_8d72c15822336d::t_3085e92982e3f2 30-32
+src/renderer/src/components/settings/use-oxygen-cli-install-status.ts
+  s_8d72c15822336d::t_6bfb7cac79a32c 43-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d5ef5ddcd8af432d5e4519b7ecc1cf9b08701296",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+src/renderer/src/components/multica/cloud-issue-jme-panel.tsx
+  s_36b59952aa5c56::t_1f47b81775c2f6 78-93,116,349-390,392
+src/renderer/src/components/multica/issue-jme-binding-control.test.tsx
+  s_36b59952aa5c56::t_f2e07125b129cf 9,156-157,175-177,187,194-197
+src/renderer/src/i18n/locales/en.json
+  s_36b59952aa5c56::t_fa1eae4727e63b 37544-37549
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_36b59952aa5c56::t_f9dc38a05ee162 28770-28775
+src/renderer/src/i18n/locales/zh.json
+  s_36b59952aa5c56::t_40e90090cc2e30 32349-32354
+src/shared/multica/issue-cloud-jme.ts
+  s_36b59952aa5c56::t_a137943673b240 3-4,28-29,69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c4e30423789868e94542cc9de12d5d93433d65d9",
+  "prompts": {},
+  "sessions": {
+    "s_36b59952aa5c56": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f85-8f15-7432-ab10-073d9d97ee66",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

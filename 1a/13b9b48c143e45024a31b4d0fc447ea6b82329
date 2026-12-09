@@ -1,0 +1,26 @@
+src/main/codex/structured/background-work/codex-background-task-tracker.ts
+  s_f863f67bb89c20::t_2fc87e76e686eb 55-56,58
+  s_f863f67bb89c20::t_88cd08ea4e8109 59-61
+src/main/codex/structured/background-work/codex-background-command-tracker.ts
+  s_f863f67bb89c20::t_2fc87e76e686eb 26,53-56,81,92-98,100,104,237,245,253
+src/main/codex/structured/session-lifecycle/codex-structured-session-start.ts
+  s_f863f67bb89c20::t_2fc87e76e686eb 243-245
+src/main/acp/joycode-app-server-working-status.test.ts
+  s_f863f67bb89c20::t_49aa3e8f9c4769 1-142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1a13b9b48c143e45024a31b4d0fc447ea6b82329",
+  "prompts": {},
+  "sessions": {
+    "s_f863f67bb89c20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bf8-cc97-7cf1-a48a-4c28c1c1a14c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

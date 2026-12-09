@@ -1,0 +1,67 @@
+src/renderer/src/components/expert-teams/ExpertTeamWorkerEditor.tsx
+  s_efd977ee097d73::t_4336b07b69676d 100,104
+src/main/runtime/rpc/methods/issue-agent-reply.test.ts
+  s_efd977ee097d73::t_f4bfeeb165e09f 374
+src/main/runtime/multica/issue-delivery-source.ts
+  s_efd977ee097d73::t_15ff7e85f6c388 1,8,10
+src/main/runtime/multica/issue-remote-delivery.test.ts
+  s_efd977ee097d73::t_57bf1f2b5ba3b9 112
+src/main/runtime/multica/issue-jme-comment-delivery.ts
+  s_efd977ee097d73::t_65748e470bfc48 61
+src/main/runtime/multica/issue-remote-review-attachments.test.ts
+  s_efd977ee097d73::t_bbad13b3c9e6ab 288,332
+src/main/runtime/rpc/methods/issue-comment-delivery.test.ts
+  s_efd977ee097d73::t_e1c3d436342637 188-213
+src/main/runtime/multica/issue-remote-comment-recovery.ts
+  s_efd977ee097d73::t_76c9a798a263ac 42,44-47,55,163,177
+  s_efd977ee097d73::t_15ff7e85f6c388 38-41,43
+src/main/runtime/multica/issue-comment-delivery-recovery.test.ts
+  s_efd977ee097d73::t_6ed979cc91a4bf 135-137
+  s_efd977ee097d73::t_d4023d3d81021c 133,138
+  s_efd977ee097d73::t_e1c3d436342637 116-132,141-143,145-151
+  s_efd977ee097d73::t_f89ab7fd0aad61 134,139-140
+  s_efd977ee097d73::t_8aada9798f0b03 144
+src/main/runtime/multica/issue-comment-delivery-recovery.ts
+  s_efd977ee097d73::t_7eade84c5ad090 21-23,45,51-53
+  s_efd977ee097d73::t_c81c9266e93eb4 101
+  s_efd977ee097d73::t_d4023d3d81021c 8,92-100
+  s_efd977ee097d73::t_75060370c62bb3 39-42
+  s_efd977ee097d73::t_04fc9519e667f3 15,87
+src/main/runtime/multica/issue-agent-delivery-retry.ts
+  s_efd977ee097d73::t_65748e470bfc48 101-105
+  s_efd977ee097d73::t_ea5b817d2a90e9 111,113-117,119
+  s_efd977ee097d73::t_f424cc21c80c14 10,112,118,120-122
+src/main/runtime/structured-agent-session-background-services.ts
+  s_efd977ee097d73::t_387b556e75ef9b 10,79-80,102
+  s_efd977ee097d73::t_2fb5ed04e7bed1 73-74,81-82,84-87,92-95,111-113
+  s_efd977ee097d73::t_0ebcbc900e125d 71-72,83
+  s_efd977ee097d73::t_15ff7e85f6c388 75-78,88-91
+src/main/runtime/rpc/methods/issue-comment-delivery.ts
+  s_efd977ee097d73::t_2adfa88871c4a4 46,120,183,212,249,255-261,274
+  s_efd977ee097d73::t_f424cc21c80c14 121-124,265
+src/main/runtime/multica/issue-comment-delivery-scope.ts
+  s_efd977ee097d73::t_f424cc21c80c14 11,15-20,22-23,25,34-35
+  s_efd977ee097d73::t_2adfa88871c4a4 36,38
+  s_efd977ee097d73::t_6ed979cc91a4bf 21
+  s_efd977ee097d73::t_e788a77b65aca3 3
+src/main/runtime/multica/issue-comment-store.ts
+  s_efd977ee097d73::t_15ff7e85f6c388 21
+config/tsconfig.node.json
+  s_efd977ee097d73::t_3a00f5b57a67bd 84-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0cc9a9fd11b64a70bc6dc7e6848d263e594a16e6",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

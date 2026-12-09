@@ -1,0 +1,21 @@
+src/renderer/src/components/bots/NewBotDialog.tsx
+  s_f5db261ec2e241::t_118cd987403f87 130,296
+src/renderer/src/components/bots/NewBotTemplateParts.tsx
+  s_f5db261ec2e241::t_d5772621986744 38-41,46,173-176,196,239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "23decbf0204a2d6afa42f3c6eaefdc3579ace64f",
+  "prompts": {},
+  "sessions": {
+    "s_f5db261ec2e241": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c0-e583-7e50-8b54-1ce060ab1311",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

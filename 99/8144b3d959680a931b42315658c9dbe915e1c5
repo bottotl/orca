@@ -1,0 +1,25 @@
+src/cli/handlers/core.ts
+  s_3e186bff080414::t_e25b96933a5ad3 17
+src/shared/remote-runtime/control/remote-runtime-shared-control-open.ts
+  s_3e186bff080414::t_88706767f56505 88,126
+src/shared/remote-runtime/requests/remote-runtime-request-connection-direct-upgrade.ts
+  s_3e186bff080414::t_35534684df8f6f 4,16-20
+src/shared/remote-runtime/requests/remote-runtime-request-websocket.ts
+  s_3e186bff080414::t_bbdc2dd26cca0b 53,58,60,128,162-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "998144b3d959680a931b42315658c9dbe915e1c5",
+  "prompts": {},
+  "sessions": {
+    "s_3e186bff080414": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "eb9037aa-02d7-4f69-99d4-3bfa96b0d570",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

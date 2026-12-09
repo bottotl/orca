@@ -1,0 +1,39 @@
+src/main/jd-sso/jd-sso-service.ts
+  s_0dbbb747af1761::t_e10ffc9d831303 9,226,229-231
+src/main/jd-sso/jd-sso-service.test.ts
+  s_0dbbb747af1761::t_b1700b60ddba17 116-134,139-142
+  s_0c55c1b41ae798::t_aff0a06c5dc8a9 135-138
+tests/e2e/jd-sso-auth-flow.spec.ts
+  s_0dbbb747af1761::t_b1700b60ddba17 105,109-113,157
+  s_0dbbb747af1761::t_a6f5b97a9ae0d9 100,117,129,132-137,153-155,158
+  s_0dbbb747af1761::t_fd0b5cf9ace1bb 124-126,160-162
+src/main/ipc/jd-sso-handlers.test.ts
+  s_0dbbb747af1761::t_b1700b60ddba17 7,23,25-26,33-36,46,63
+  s_0dbbb747af1761::t_f9635235209690 24
+src/main/ipc/jd-sso-handlers.ts
+  s_0dbbb747af1761::t_e10ffc9d831303 3,14-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ea4c4ba9520eceb90a5a0f66261684f6942333af",
+  "prompts": {},
+  "sessions": {
+    "s_0c55c1b41ae798": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1770d-60dc-7963-b574-6ec0d9c0c01c",
+        "model": "GPT-6-Luna-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "GPT-6-Luna-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

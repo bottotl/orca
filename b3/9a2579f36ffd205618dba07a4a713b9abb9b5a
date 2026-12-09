@@ -1,0 +1,19 @@
+docs/readme/group-threads-deployment-20261107.md
+  s_adf80fb507ab34::t_a21ec162cefb13 1-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b39a2579f36ffd205618dba07a4a713b9abb9b5a",
+  "prompts": {},
+  "sessions": {
+    "s_adf80fb507ab34": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b3c9-d11e-7a22-986f-b5605906873b",
+        "model": "unknown"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

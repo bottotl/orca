@@ -1,0 +1,16 @@
+baymax-release/jenkins/linux-git-sync-preflight.sh
+  h_851b282587dcc2 32-33,41
+baymax-release/jenkins/linux-work-area.sh
+  h_851b282587dcc2 74-76,80-83,86,88,170-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5fe9d5ee8a2320c6e384e6e893c04dc2b03340f2",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

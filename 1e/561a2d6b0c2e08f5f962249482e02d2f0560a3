@@ -1,0 +1,19 @@
+src/renderer/src/components/settings/PluginMarketplaceBrowser.tsx
+  s_06566f48b62093::t_365c94212101b9 246,403
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1e561a2d6b0c2e08f5f962249482e02d2f0560a3",
+  "prompts": {},
+  "sessions": {
+    "s_06566f48b62093": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1624b-1c0c-7292-ad2f-466e08049f28",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

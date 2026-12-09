@@ -1,0 +1,37 @@
+docs/audits/dots-memory-current-model-consolidation-validation-2026-10-21.md
+  s_a08a49d5cd10d0::t_1becfa59008bcf 1-24
+src/main/dots-memory/memory-consolidation-real-cli.test.ts
+  s_a08a49d5cd10d0::t_a8c0a88b81b820 188-189,195-196
+  s_a08a49d5cd10d0::t_0cf7a25e73e106 38,155-156,158-187,190-194,197-199,232,256-257,261-264,266-267,270-277
+  s_a08a49d5cd10d0::t_119a98f0c95cb3 201-219,222-225
+  s_a08a49d5cd10d0::t_0ea5b1f9eee1af 61-63,90-92,98-100,134
+  s_a08a49d5cd10d0::t_508af7b676b43d 119-121
+  s_a08a49d5cd10d0::t_727a594b949093 200,258-260,265,268-269
+  s_a08a49d5cd10d0::t_3420cb37bf223a 6,22-27,37,103-118,122-133,140-149,153-154,231
+  s_a08a49d5cd10d0::t_c2c08e76c6f29c 237-241,251
+  s_a08a49d5cd10d0::t_cbb60bb31f45b4 93-94
+  s_a08a49d5cd10d0::t_8ebcbcfd5bf91c 135-139
+  s_a08a49d5cd10d0::t_4372136946cc00 243
+  s_a08a49d5cd10d0::t_3f945839d14eae 1-5,11-21,33-36,39-40,47,58-60,64-70,74-86,95-97,101-102,150-152,157,278-281
+  s_a08a49d5cd10d0::t_1404bdbfac4a00 7-10,28-32,41-46,48-57,71-73,87-89,254
+  s_a08a49d5cd10d0::t_fff0e1c0c227f7 230
+  s_a08a49d5cd10d0::t_2484a0ca391186 220-221,236
+  s_a08a49d5cd10d0::t_403fe5a0b97605 226-229,233-234,242,244-250,252-253,255
+  s_a08a49d5cd10d0::t_2d935121ce7e44 235
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "687d7f8324e182d8b7443c957f64c12ccf509177",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

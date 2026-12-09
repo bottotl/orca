@@ -1,0 +1,298 @@
+config/main-blocking-sqlite-baseline.txt
+  h_3e97fd1e211a54 32-35
+config/scripts/test-runtime/sqlite-admission/vitest-node-runtime-files.mjs
+  h_3e97fd1e211a54 5
+src/main/dots-memory/memory-artifact-provenance.ts
+  h_3e97fd1e211a54 2,24,39,49,65-70,78-89,102-136,139,142-145
+src/main/dots-memory/memory-artifact-write-store.test.ts
+  h_3e97fd1e211a54 3-4,199-239
+src/main/dots-memory/memory-artifact-write-store.ts
+  h_3e97fd1e211a54 1-3,7,10-23,30-36,39-40,43,47,49-60,63-71,73-112,114
+src/main/dots-memory/memory-consolidation-apply.test-support.ts
+  h_3e97fd1e211a54 72-85
+src/main/dots-memory/memory-consolidation-apply.test.ts
+  h_3e97fd1e211a54 1,9,23,25-26,47,90,151,179-182,190,236-249,257,261-263,276-277,280,294-305,307-309,318,326
+src/main/dots-memory/memory-consolidation-apply.ts
+  h_3e97fd1e211a54 1-2,45,121,130-133,200-226
+src/main/dots-memory/memory-consolidation-history.test.ts
+  h_3e97fd1e211a54 11,26
+src/main/dots-memory/memory-consolidation-proposal.test.ts
+  h_3e97fd1e211a54 3,368
+src/main/dots-memory/memory-consolidation-proposal.ts
+  h_3e97fd1e211a54 8,73
+src/main/dots-memory/memory-consolidation-runner.test.ts
+  h_3e97fd1e211a54 6
+src/main/dots-memory/memory-consolidation-runner.ts
+  h_3e97fd1e211a54 23-26,109-113
+src/main/dots-memory/memory-core-receipt-worker.test.ts
+  h_3e97fd1e211a54 1-157
+src/main/dots-memory/memory-core-receipt.ts
+  h_3e97fd1e211a54 1-3,38,40-45,47,51-53,55-64,68
+src/main/dots-memory/memory-core-render.ts
+  h_3e97fd1e211a54 2,54
+src/main/dots-memory/memory-core-snapshot.test.ts
+  h_3e97fd1e211a54 225-263
+src/main/dots-memory/memory-core-snapshot.ts
+  h_3e97fd1e211a54 6-10,18,21-31,34-38,40-41,56
+src/main/dots-memory/memory-core-worker-protocol.ts
+  h_3e97fd1e211a54 1-45
+src/main/dots-memory/memory-core-worker-receipt.ts
+  h_3e97fd1e211a54 1-55
+src/main/dots-memory/memory-core-worker-result.ts
+  h_3e97fd1e211a54 1-78
+src/main/dots-memory/memory-daily-recall-read.ts
+  h_3e97fd1e211a54 6,23
+src/main/dots-memory/memory-daily-recall-source.ts
+  h_3e97fd1e211a54 3,5,19-22,28
+src/main/dots-memory/memory-daily-recall.test.ts
+  h_3e97fd1e211a54 1-7,298-402
+src/main/dots-memory/memory-database-owner.ts
+  h_3e97fd1e211a54 1-2,5,10-15
+src/main/dots-memory/memory-database-snapshot.ts
+  h_3e97fd1e211a54 1-6,8-15,17-28,30-42,44-67,69-73,75-77,79,81-229,231-298,301-304
+src/main/dots-memory/memory-database-worker-dispatch.ts
+  h_3e97fd1e211a54 1-103
+src/main/dots-memory/memory-database-worker-entry.ts
+  h_3e97fd1e211a54 1-35,37,50,52-57,62-75,77-96,102,110,121,133,137-139,185-186,193-199,201-202,207-308
+src/main/dots-memory/memory-database.ts
+  h_3e97fd1e211a54 5-10,15-28,69-113
+src/main/dots-memory/memory-effect-admission-unix.test.ts
+  h_3e97fd1e211a54 1-10,12-29,31-57,59-76,78-79,81-83,86
+src/main/dots-memory/memory-effect-admission.ts
+  h_3e97fd1e211a54 1-238
+src/main/dots-memory/memory-entry-exclusion-rpc.test.ts
+  h_3e97fd1e211a54 141-142
+src/main/dots-memory/memory-entry-lineage-database.ts
+  h_3e97fd1e211a54 4-8,15,48-79,81-84,86-89
+src/main/dots-memory/memory-entry-origin-database.ts
+  h_3e97fd1e211a54 4,22-25,27-41,44-62,64-71
+src/main/dots-memory/memory-entry-origins.test.ts
+  h_3e97fd1e211a54 5-6
+src/main/dots-memory/memory-entry-precise-edit-rpc.test.ts
+  h_3e97fd1e211a54 1-4,147-149,179-187,206-207,279-383
+src/main/dots-memory/memory-entry-source-exclusion.test.ts
+  h_3e97fd1e211a54 108,175,218-220,247-264,268,304,320-321,401-402,455-456,459,470,474-479,481-482,484,487-490,496-560,581,593
+src/main/dots-memory/memory-entry-source-exclusion.ts
+  h_3e97fd1e211a54 1-6,12,162-163,171,173,184-266,268-269,271-283
+src/main/dots-memory/memory-entry-source-lineage-database.ts
+  h_3e97fd1e211a54 3,26-29,51,69,95,135,156,160-171
+src/main/dots-memory/memory-entry-source-lineage.test.ts
+  h_3e97fd1e211a54 1-2,7,13-14,33-50,152-227
+src/main/dots-memory/memory-entry-source-lineage.ts
+  h_3e97fd1e211a54 5-19,37-38,45,66-71,79-92,96-127,138,171-173,176-186,189-195,199-209
+src/main/dots-memory/memory-exclusion-state.ts
+  h_3e97fd1e211a54 1-4,6-7,11-17
+src/main/dots-memory/memory-file-admission.ts
+  h_3e97fd1e211a54 2-7,47-48,109,124,159-181
+src/main/dots-memory/memory-file-commit.ts
+  h_3e97fd1e211a54 1-15,20,26-81
+src/main/dots-memory/memory-file-entry-exclusion-capture.ts
+  h_3e97fd1e211a54 1-6,18-19,80,83-84,90-94,110-123,127-179
+src/main/dots-memory/memory-file-entry-source-records.ts
+  h_3e97fd1e211a54 28,30,32-45,74-87
+src/main/dots-memory/memory-file-entry-source.ts
+  h_3e97fd1e211a54 1,3-9,18,34-44,57,63,66,70-75,108-109,113-119,122,188-195,197-198,200-214,216,224
+src/main/dots-memory/memory-file-excluded-source-carry.ts
+  h_3e97fd1e211a54 5,34,47,72,118-125
+src/main/dots-memory/memory-file-mutation.ts
+  h_3e97fd1e211a54 1-7,16,37,56,63,67-69,75,80-88,91,104-106,138,151-207,211,220-229,238,244,249,276,283-285,292
+src/main/dots-memory/memory-file-owned-exclusion.ts
+  h_3e97fd1e211a54 6-9
+src/main/dots-memory/memory-file-precise-edit-execution.ts
+  h_3e97fd1e211a54 1,83-84,88
+src/main/dots-memory/memory-file-publication-dispatch.ts
+  h_3e97fd1e211a54 1-9,11-19,21,23-28,30-48,50-52,54-80,83-114,116-119,121,123-133,135-148,150-161,163-169,172-175,177-179,181-206,208,210-213,217-218,221-270
+src/main/dots-memory/memory-file-publication-worker.ts
+  h_3e97fd1e211a54 1-7,10,12-23,25-28,30-63,65-73,75,78-82,84-100,102-112,114-121,123-124,126-127,129,131-145,147-149,151,153-160,163-188,193-195,197-200,202-208,211-214,216-228,230
+src/main/dots-memory/memory-file-read.ts
+  h_3e97fd1e211a54 1-7,16-42,57-68
+src/main/dots-memory/memory-file-session-scope.ts
+  h_3e97fd1e211a54 35-36
+src/main/dots-memory/memory-file-source-publication.ts
+  h_3e97fd1e211a54 1-4,7-13,16,18-36,38-39,41
+src/main/dots-memory/memory-file-store.ts
+  h_3e97fd1e211a54 1,8,14,114,130,134-135,137-142
+src/main/dots-memory/memory-file-write-admission.ts
+  h_3e97fd1e211a54 14-18,22,38
+src/main/dots-memory/memory-file-write-invocation.ts
+  h_3e97fd1e211a54 1-3,9,35,39-45,73-75,79-83,86,91-95,108,110,113-118,135-136,139-146,155,170-171
+src/main/dots-memory/memory-file-write-receipt.ts
+  h_3e97fd1e211a54 1-6,93-116,120-149
+src/main/dots-memory/memory-file-write-rpc.test.ts
+  h_3e97fd1e211a54 1-5,252-300,303-304,322-328,335,410,440-632
+src/main/dots-memory/memory-file-write-tool.test.ts
+  h_3e97fd1e211a54 1-2,186-229
+src/main/dots-memory/memory-forget-backend.test.ts
+  h_3e97fd1e211a54 6-7
+src/main/dots-memory/memory-forget-backend.ts
+  h_3e97fd1e211a54 2,26,31,37-42
+src/main/dots-memory/memory-forget-driver.test.ts
+  h_3e97fd1e211a54 13-14
+src/main/dots-memory/memory-forget-index-service.ts
+  h_3e97fd1e211a54 3-6,12,24-36,38,40-50
+src/main/dots-memory/memory-forget-index.test.ts
+  h_3e97fd1e211a54 2,4-9,46,49,59-60,62,92,109,147-170
+src/main/dots-memory/memory-forget-invocation.ts
+  h_3e97fd1e211a54 14-16,55,84-93,114-128
+src/main/dots-memory/memory-forget-rpc.test.ts
+  h_3e97fd1e211a54 23,203,205-216,218
+src/main/dots-memory/memory-forget-worker-command.ts
+  h_3e97fd1e211a54 3,5,10-11,35,41-52,63,65-70,72-75,77-81
+src/main/dots-memory/memory-forget-worker-entry.ts
+  h_3e97fd1e211a54 1-18,24,27,31-32,36-40,42,49-53,61,68,71-75,81-83,86-93,108-128,136,140-151,153,156,237-238,241-246,248-250,256-264,282
+src/main/dots-memory/memory-host-journal-page.ts
+  h_3e97fd1e211a54 33-34,37-46
+src/main/dots-memory/memory-index-publication-scope.test.ts
+  h_3e97fd1e211a54 23-24,26,28-34
+src/main/dots-memory/memory-index-publication.ts
+  h_3e97fd1e211a54 3-5,15,21-22,28,33
+src/main/dots-memory/memory-index-worker-entry.ts
+  h_3e97fd1e211a54 1,12-15,118-119,129-131,179-181
+src/main/dots-memory/memory-index-worker-protocol.ts
+  h_3e97fd1e211a54 52,95
+src/main/dots-memory/memory-index-worker.test-fixture.ts
+  h_3e97fd1e211a54 1,93-104
+src/main/dots-memory/memory-journal-candidate-source.ts
+  h_3e97fd1e211a54 10-11,73,75-82,84
+src/main/dots-memory/memory-journal-candidate.test-fixture.ts
+  h_3e97fd1e211a54 101
+src/main/dots-memory/memory-journal-observation-worker.ts
+  h_3e97fd1e211a54 1-62
+src/main/dots-memory/memory-journal-observer.ts
+  h_3e97fd1e211a54 1-2,4-5,7,9-14,17-26,30-31,36-37,40-43,45-49,52,56-85,87-104,106-112,114-123
+src/main/dots-memory/memory-journal-page.ts
+  h_3e97fd1e211a54 33,36-43,58
+src/main/dots-memory/memory-journal-recall-runtime.ts
+  h_3e97fd1e211a54 1-5,31-44,51-64
+src/main/dots-memory/memory-keyword-search.ts
+  h_3e97fd1e211a54 4,6,37,52,95
+src/main/dots-memory/memory-legacy-ledger.test-fixture.ts
+  h_3e97fd1e211a54 6,131
+src/main/dots-memory/memory-lineage-worker-commands.ts
+  h_3e97fd1e211a54 1-86
+src/main/dots-memory/memory-maintenance.ts
+  h_3e97fd1e211a54 168-177
+src/main/dots-memory/memory-mutation-context.ts
+  h_3e97fd1e211a54 1,15-16
+src/main/dots-memory/memory-native-forget.ts
+  h_3e97fd1e211a54 12-13,22,47-49,56,58,72,74-82,144
+src/main/dots-memory/memory-origin-read.ts
+  h_3e97fd1e211a54 1-23
+src/main/dots-memory/memory-owner-archive.test.ts
+  h_3e97fd1e211a54 3-4,63-90
+src/main/dots-memory/memory-owner-archive.ts
+  h_3e97fd1e211a54 1-5,7-8,13,18-70,72-79
+src/main/dots-memory/memory-public-workflow.test.ts
+  h_3e97fd1e211a54 1,159-184,186-190,192-219
+src/main/dots-memory/memory-qualified-core-files.ts
+  h_3e97fd1e211a54 31,34,36-38,64,99,107-108,136
+src/main/dots-memory/memory-read-schema.ts
+  h_3e97fd1e211a54 23-33
+src/main/dots-memory/memory-read-snapshot-protocol.ts
+  h_3e97fd1e211a54 2-4,6-10,12-25,28-39,41-45,47-57,59-68,70-74,76-91,93-108,110-123,125-128
+src/main/dots-memory/memory-read-snapshot-worker.ts
+  h_3e97fd1e211a54 1,3,5-10,12-15,17-21,24,26,28-34,37-39,41-52,54-57,59-63,66-73,75-81
+src/main/dots-memory/memory-read-snapshot.ts
+  h_3e97fd1e211a54 1-5,7-20,23-39,41-42
+src/main/dots-memory/memory-search-projection.ts
+  h_3e97fd1e211a54 3,9,22,30,34,157
+src/main/dots-memory/memory-search-schema.ts
+  h_3e97fd1e211a54 3,17-20,22,25,29-30
+src/main/dots-memory/memory-search-service.ts
+  h_3e97fd1e211a54 6-9,39,41-47,49-51,53
+src/main/dots-memory/memory-search-snapshot.ts
+  h_3e97fd1e211a54 2,5,21-31,33,35-44,46,54,61,75,86,104,106
+src/main/dots-memory/memory-search-tool-invocation.ts
+  h_3e97fd1e211a54 1-4,59,88,103-105,119-120,127,129,135,137-140
+src/main/dots-memory/memory-search.test.ts
+  h_3e97fd1e211a54 1-5,164-190
+src/main/dots-memory/memory-session-reconcile.ts
+  h_3e97fd1e211a54 1,17,29-33
+src/main/dots-memory/memory-session.test-fixture.ts
+  h_3e97fd1e211a54 21
+src/main/dots-memory/memory-snapshot-entries.ts
+  h_3e97fd1e211a54 2-6,9-10,14-21
+src/main/dots-memory/memory-source-evidence.ts
+  h_3e97fd1e211a54 27,32,49-52
+src/main/dots-memory/memory-source-exclusions.ts
+  h_3e97fd1e211a54 5
+src/main/dots-memory/memory-source-reservation-protocol.ts
+  h_3e97fd1e211a54 1-36
+src/main/dots-memory/memory-source-reservation-worker.ts
+  h_3e97fd1e211a54 1-115
+src/main/dots-memory/memory-source-sync-admission.test.ts
+  h_3e97fd1e211a54 72
+src/main/dots-memory/memory-state-transaction.ts
+  h_3e97fd1e211a54 3,13-27,31,35-36,41,50
+src/main/dots-memory/memory-state-worker-artifact.ts
+  h_3e97fd1e211a54 1-299
+src/main/dots-memory/memory-state-worker-entry.ts
+  h_3e97fd1e211a54 1-12,16,19,29-33,35-36,39-54,57-63,69-72,74,76,87-93,95-99,102,123,128-135,137-149,158-167,182-186,190,197,255,264,276-278
+src/main/dots-memory/memory-state-worker-error.ts
+  h_3e97fd1e211a54 13-18
+src/main/dots-memory/memory-state-worker-protocol.ts
+  h_3e97fd1e211a54 1-16,18-22,25,28-36,39-73,75-121,134,137-158,202
+src/main/dots-memory/memory-state-worker.test-fixture.ts
+  h_3e97fd1e211a54 2,12,14,30-42,56-59,77-79,81,99-106
+src/main/dots-memory/memory-state-worker.ts
+  h_3e97fd1e211a54 43,79-91,109-132
+src/main/dots-memory/memory-store.ts
+  h_3e97fd1e211a54 1-2,15-18,28-29,32,36-37,39-45,48-63,92-97
+src/main/dots-memory/memory-tombstone-batches.ts
+  h_3e97fd1e211a54 1-35
+src/main/dots-memory/memory-tool-derived-origin-stdio.test-support.ts
+  h_3e97fd1e211a54 1,6,34-43,98,133-134,148
+src/main/dots-memory/memory-tool-derived-origin-stdio.test.ts
+  h_3e97fd1e211a54 11,117-121,123-131,134
+src/main/dots-memory/memory-tool-invocation.ts
+  h_3e97fd1e211a54 1-3,35,58-59,66,69,80,82,85
+src/main/dots-memory/memory-tool-scope.ts
+  h_3e97fd1e211a54 1,39-51
+src/main/dots-memory/memory-tool-source-acceptance.test.ts
+  h_3e97fd1e211a54 121
+src/main/dots-memory/memory-tool-source-proof.ts
+  h_3e97fd1e211a54 1-32
+src/main/dots-memory/memory-tool-source-state.ts
+  h_3e97fd1e211a54 1,3-6,13,25-29,31,33-38,40,42,44,46,48,66-82,84
+src/main/dots-memory/memory-tool-turn-provenance.ts
+  h_3e97fd1e211a54 14,71-72,100,108,175-206,208-220,223-236,239-250,252-259
+src/main/dots-memory/memory-workspace-files.ts
+  h_3e97fd1e211a54 113-171,265,268
+src/main/dots-memory/memory-workspace-state.ts
+  h_3e97fd1e211a54 4,37,45,58,64,108-109,123-124
+src/main/dots-memory/memory-write-replay-worker.ts
+  h_3e97fd1e211a54 1-45
+src/main/dots-memory/memory-write-replay.ts
+  h_3e97fd1e211a54 1-107
+src/main/dots-memory/openclaw/memory-fts-triggers.ts
+  h_3e97fd1e211a54 63-67
+src/main/dots-memory/openclaw/memory-session-tombstones.ts
+  h_3e97fd1e211a54 9-25
+src/main/plugins/assistant-agent-switch-controller.test.ts
+  h_3e97fd1e211a54 1,5,292-314
+src/main/plugins/assistant-agent-switch-controller.ts
+  h_3e97fd1e211a54 1-2,70-79,81-91,93-100,102-106,230,242-272
+src/main/plugins/plugin-assistant-effect-pause.test.ts
+  h_3e97fd1e211a54 1-2,5-10,12,14,17-29,31-81,83-98,101-103,107-130,132-158
+src/main/plugins/plugin-assistant-profile.ts
+  h_3e97fd1e211a54 1-2,67-100,103-105
+src/main/runtime/agent-session/records/agent-session-store-effect-revocation.ts
+  h_3e97fd1e211a54 1-101
+src/main/runtime/agent-session/records/agent-session-store-transactions.ts
+  h_3e97fd1e211a54 1-4,146-153,155,207,233
+src/packages/dots-runtime/scripts/build.mjs
+  h_3e97fd1e211a54 4,182
+src/packages/dots-runtime/test/xingyun-daily-advance.test.mjs
+  h_3e97fd1e211a54 488-493,514
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8eb687e015f1195a9cdf04f832b3f255cf947a71",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+baymax-release/jenkins/mac_notary_journal.py
+  s_8bf1c3ddf1fe2b::t_cb829e97811d98 31-41
+baymax-release/jenkins/notarize-baymax-package.sh
+  s_8bf1c3ddf1fe2b::t_0ffc488ef5993e 14-16,18-24,79,134-135
+baymax-release/jenkins/package-baymax-linux.sh
+  s_8bf1c3ddf1fe2b::t_dc54d6886431b7 65-66,72
+baymax-release/jenkins/package-baymax-mac.sh
+  s_8bf1c3ddf1fe2b::t_1c83ab927ff099 10-69,71,84-85,94-97,114-116,151-152,154-155,160-163,172-173,176-186,189-195,197-205,230-237
+baymax-release/jenkins/package-baymax-mobile.sh
+  s_8bf1c3ddf1fe2b::t_7eac7296f58d74 52-60,62,73,76,97
+baymax-release/jenkins/package-baymax-server.sh
+  s_8bf1c3ddf1fe2b::t_b9c41732e38a64 15
+baymax-release/jenkins/rollout-baymax-docker.py
+  s_8bf1c3ddf1fe2b::t_6332a31dfd3765 12-149,217-218,232-239,279-295,297-300
+baymax-release/jenkins/verify-baymax-release.py
+  s_8bf1c3ddf1fe2b::t_e45a61d184c1b2 85,90-96,100-101
+chrome-extension/onex-task-import/ui.test.cjs
+  s_8bf1c3ddf1fe2b::t_e32f764b44a70b 3,11-16
+config/electron-builder.config.cjs
+  s_8bf1c3ddf1fe2b::t_b99b2dbdaf142c 34-36,522-523,526-635
+config/jenkins/baymax/Release.Jenkinsfile
+  s_8bf1c3ddf1fe2b::t_d34f6262d934a9 12
+config/jenkins/baymax/adapters.json
+  s_8bf1c3ddf1fe2b::t_52e1428d34dba0 7,9-11,18,20
+config/jenkins/baymax/deploy-personal-cloud.sh
+  s_8bf1c3ddf1fe2b::t_d94d73f15143d6 13-14,19,21-26,28,32-49,51-64,113-122,125,143,190-200
+config/scripts/build-chrome-extension.mjs
+  s_8bf1c3ddf1fe2b::t_99f71f577ac177 5,13-34,37,102,109,118,121
+config/scripts/build/mobile-web-app/verify-mobile-web-app-bundle.mjs
+  s_8bf1c3ddf1fe2b::t_754085c76f0efb 53-58,139-141,145-153
+config/scripts/desktop-distribution/asar-unpack-follow-deps.cjs
+  s_8bf1c3ddf1fe2b::t_a61f19b085ee48 1-304
+config/scripts/desktop-distribution/runtime-verification/code-start-mask.cjs
+  s_8bf1c3ddf1fe2b::t_eb77f6dead3477 1-126
+config/scripts/desktop-distribution/runtime-verification/verify-packaged-main-chunks.cjs
+  s_8bf1c3ddf1fe2b::t_3c650125f8f96b 14-15,73-201,264,266-268
+config/scripts/desktop-distribution/runtime-verification/verify-packaged-serve-payload.cjs
+  s_8bf1c3ddf1fe2b::t_3c5f970bf34322 4,92,95-100
+config/scripts/macos/terminal-host-bundle/macos-terminal-host-bundle.cjs
+  s_8bf1c3ddf1fe2b::t_7872eb0b1610fd 17-20,46-59,426-430,471
+config/scripts/orcad-distribution/jd-tools/package-jd-npm-bundle.mjs
+  s_8bf1c3ddf1fe2b::t_7abdaebc21d4fb 20-44
+config/scripts/orcad-distribution/template/packaged-orcad-template.cjs
+  s_8bf1c3ddf1fe2b::t_8cf39d19125db1 45-47
+config/scripts/orcad-distribution/template/verify-packaged-orcad-template.cjs
+  s_8bf1c3ddf1fe2b::t_17191c10119d9a 213-218
+mobile/src/mobile-web-shell/bridge/bridge-knowledge-recovery-verbs.ts
+  s_8bf1c3ddf1fe2b::t_68ad771ed3ed99 8-11,13
+mobile/src/mobile-web-shell/bridge/bridge-rpc-client.ts
+  s_8bf1c3ddf1fe2b::t_ba82b7b0a3ce52 50
+mobile/src/mobile-web-shell/bridge/bridge-sedimentation-recovery-verbs.ts
+  s_8bf1c3ddf1fe2b::t_61fa2335ef8212 14,16
+mobile/src/mobile-web-shell/bridge/native-capabilities/bridge-native-verb-boot.ts
+  s_8bf1c3ddf1fe2b::t_d9debb31d8dd76 1-66
+mobile/src/mobile-web-shell/bridge/native-capabilities/bridge-native-verbs.ts
+  s_8bf1c3ddf1fe2b::t_ed2cdd794ee323 41-56,62-77
+mobile/src/mobile-web-shell/bridge/native-capabilities/use-native-verbs.ts
+  s_8bf1c3ddf1fe2b::t_42b9ed66e74987 26-28
+mobile/src/mobile-web-shell/routing/page-route-policy.ts
+  s_8bf1c3ddf1fe2b::t_328840830d0c30 5
+mobile/web-entry/index.tsx
+  s_8bf1c3ddf1fe2b::t_9a9d9ce95bc565 24
+src/cli/browser-extension/extension-installation.ts
+  s_8bf1c3ddf1fe2b::t_a10b356ae1fd4d 2,80-82,84
+src/main/node-runtime/jdme-image-tool.test.ts
+  s_8bf1c3ddf1fe2b::t_313008d0e59e1a 1-57
+src/main/node-runtime/jdme-image-tool.ts
+  s_8bf1c3ddf1fe2b::t_b7a3d9dc12ed61 3,8-10,33-37,52-59
+src/main/node-runtime/managed-tool-install.ts
+  s_8bf1c3ddf1fe2b::t_d9fbfdc3fdf9e0 179-180
+src/main/node-runtime/managed-tool-resolution.test.ts
+  s_8bf1c3ddf1fe2b::t_b80dbdf0433800 1-68
+src/main/node-runtime/managed-tool-resolution.ts
+  s_8bf1c3ddf1fe2b::t_07840816c7056d 43-44,75-76
+src/main/node-runtime/shared-toolchain-entry.test.ts
+  s_8bf1c3ddf1fe2b::t_c188b79d36a407 1-106
+src/main/node-runtime/shared-toolchain-entry.ts
+  s_8bf1c3ddf1fe2b::t_171f8a342db41d 4,9-11,29-33,81-90,109-110,113
+src/shared/jd-npm-packages.ts
+  s_8bf1c3ddf1fe2b::t_93afd6f5d56806 53,55-63,68-69,88-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5a8e881da7fdfc4234cc75329bb98e64bddca7bb",
+  "prompts": {},
+  "sessions": {
+    "s_8bf1c3ddf1fe2b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2353f-3cef-7281-ad57-eb7f374b1ce0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

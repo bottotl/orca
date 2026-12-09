@@ -1,0 +1,70 @@
+src/renderer/src/web/WorkshopHostedEvaluations.tsx
+  s_81fcd790adfad8::t_b47999f19ed1a2 3,7-10,12,21-25,30,42,44,79,87,92-97,101-121,127-129
+  s_81fcd790adfad8::t_c3969fdb332200 26-29,31-41,98-100,122-126
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_81fcd790adfad8::t_928b47326ae4e0 63-76
+  s_81fcd790adfad8::t_c3969fdb332200 91-114
+  s_81fcd790adfad8::t_58db59d689589e 5,8,36-37
+src/renderer/src/i18n/locales/en.json
+  s_81fcd790adfad8::t_28fe85161e77d3 40499-40509
+src/renderer/src/web/WorkshopReview.tsx
+  s_81fcd790adfad8::t_58db59d689589e 2-3,80-84
+src/renderer/src/web/cloud-workbench-route.ts
+  s_81fcd790adfad8::t_58db59d689589e 8
+src/main/usage/skill-advanced-evaluation.test.ts
+  s_81fcd790adfad8::t_706a97b8b73eed 164-173,175-196,198-211,239-308
+  s_1bfed87f011730::t_62bf58a64a5571 28-31,36-37,41,129-132,134,137-146,148-160,163,212
+  s_992632a83af7b8::t_eaf8e9caf62afc 1,6-11,13-14,25-27,213-221,223-227,230,236-238,309-319
+config/scripts/ci/unit-selection/check-test-file-runners.mjs
+  s_1bfed87f011730::t_62bf58a64a5571 66-71
+  s_992632a83af7b8::t_921284ffa433b1 65
+src/renderer/src/i18n/locales/zh.json
+  s_81fcd790adfad8::t_28fe85161e77d3 33960-33970
+src/shared/rpc-contract/skills/skill-advanced-evaluation.ts
+  s_81fcd790adfad8::t_706a97b8b73eed 93-97,167-174
+  s_81fcd790adfad8::t_58db59d689589e 86-92,98-102,108
+  s_81fcd790adfad8::t_b47999f19ed1a2 165-166,175
+src/main/usage/skill-ablation-review.ts
+  s_81fcd790adfad8::t_58db59d689589e 6-7,17,136
+src/renderer/src/web/WorkshopBlindReview.tsx
+  s_81fcd790adfad8::t_68afa67fa0fd7e 1-44,50-57,62-74,78,83-106,119-127
+  s_81fcd790adfad8::t_c3969fdb332200 45-49,58-61,75-77,79-82,107-118
+src/renderer/src/web/WorkshopEvaluationReview.test.tsx
+  s_1bfed87f011730::t_62bf58a64a5571 152
+  s_81fcd790adfad8::t_c3969fdb332200 76-78,80-82,88-91,124-133,141-146,153-155,158-162
+  s_81fcd790adfad8::t_a35761066d156d 1-75,79,83-87,92-123,134-140,147-151,156-157,163-177
+docs/skill-workshop-evals.md
+  s_81fcd790adfad8::t_05033227e637c0 55-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "76be3f4777ff6f152655d3c1bb1891ca8ff2bcf7",
+  "prompts": {},
+  "sessions": {
+    "s_1bfed87f011730": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2499f-cfdd-7e30-a903-ac5216c70c38",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_81fcd790adfad8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24998-fedf-7213-9e7b-791be9afc782",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_992632a83af7b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2499a-77b3-7692-9a14-f109ebf6cba5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

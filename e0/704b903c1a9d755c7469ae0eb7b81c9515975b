@@ -1,0 +1,48 @@
+src/shared/from-issue/from-issue-turn-directive.ts
+  s_1c47a76a8d32ae::t_e080b798afac85 3,6-9,35,38
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_1c47a76a8d32ae::t_e080b798afac85 193-196,204-205
+  s_1c47a76a8d32ae::t_0f3ab5d0b32cee 197-203
+src/shared/from-issue/from-issue-turn-directive.test.ts
+  s_1c47a76a8d32ae::t_a00ba0800e5185 7,11,21-29
+  s_1c47a76a8d32ae::t_0f3ab5d0b32cee 2,15-17
+src/main/dots-local/dots-local-conversation.ts
+  s_1c47a76a8d32ae::t_0f3ab5d0b32cee 121-126
+src/main/runtime/rpc/methods/structured-sessions/conversation/structured-agent-session-send-compatibility.ts
+  s_1c47a76a8d32ae::t_e080b798afac85 44-50,52-53
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_1c47a76a8d32ae::t_e080b798afac85 89
+src/main/acp/turns/acp-from-issue-turn-directive.ts
+  s_1c47a76a8d32ae::t_e080b798afac85 4,16
+src/packages/dots-runtime/src/conversation-request.ts
+  s_1c47a76a8d32ae::t_e080b798afac85 65
+src/main/jdme-sandbox-slots/jdme-dots-conversation.test.ts
+  s_1c47a76a8d32ae::t_0f3ab5d0b32cee 355-379
+src/main/runtime/group-chat/group-conversation-delivery.test.ts
+  s_1c47a76a8d32ae::t_0f3ab5d0b32cee 57-62
+  s_1c47a76a8d32ae::t_a00ba0800e5185 68,147
+src/main/dots-local/dots-local-conversation.test.ts
+  s_1c47a76a8d32ae::t_d9a55c44f324d6 29-37
+  s_1c47a76a8d32ae::t_1b84059b0fbe3c 1-28,38-42
+src/packages/dots-runtime/src/from-issue-submission.ts
+  s_1c47a76a8d32ae::t_e080b798afac85 33,54,56
+src/main/acp/turns/acp-from-issue-turn-directive.test.ts
+  s_1c47a76a8d32ae::t_0f3ab5d0b32cee 11-12
+  s_1c47a76a8d32ae::t_a00ba0800e5185 3,5-6,10,13-14,17-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e0704b903c1a9d755c7469ae0eb7b81c9515975b",
+  "prompts": {},
+  "sessions": {
+    "s_1c47a76a8d32ae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf50-08ff-7380-a0d6-fc335ea4916d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+docs/dots-independent-runtime-progress.md
+  s_14ce6e44274e30::t_a936b493829dac 265-271,273-274
+  s_14ce6e44274e30::t_750cd633ded1da 105-112,179-206
+  s_14ce6e44274e30::t_22bebcf2a08d97 251-252
+  s_894b7350c0ac63::t_44de4fe976d9b6 87-92
+  s_14ce6e44274e30::t_8ae028c48834f8 253-254
+  s_14ce6e44274e30::t_ea4aa79f79089c 149-158
+  s_14ce6e44274e30::t_8ec118980a3f4a 225-236
+  s_14ce6e44274e30::t_4e4880608b914d 255-264
+  s_14ce6e44274e30::t_d50ec287ce4cb9 93-98
+  s_14ce6e44274e30::t_5618dbae74abee 81-86
+  s_14ce6e44274e30::t_79abbc346efc46 295-302
+  s_14ce6e44274e30::t_063a98f647d3ec 283-294
+  s_14ce6e44274e30::t_ae3bc154e53768 141-148
+  s_14ce6e44274e30::t_6c5bf73a7ab247 207-208
+  s_14ce6e44274e30::t_8d7859c692ea6a 239-250
+  s_14ce6e44274e30::t_6471cfe0606f90 219-224
+  s_14ce6e44274e30::t_ed39140556bd39 272,275-280
+  s_14ce6e44274e30::t_5fb2692225413f 99-104
+  s_14ce6e44274e30::t_44fadbd6142133 119-126
+  s_14ce6e44274e30::t_afc26b2f747fde 209-218
+  s_14ce6e44274e30::t_de81ada95ad85f 303-310
+  s_14ce6e44274e30::t_22d3bf4d15c49e 127-134
+  s_14ce6e44274e30::t_a275e9685cbd88 75-80
+  s_14ce6e44274e30::t_272fe6b9339357 3
+  s_14ce6e44274e30::t_e0c0d066ef0bc7 169-178
+  s_14ce6e44274e30::t_066a26b98165e3 113-118
+  s_14ce6e44274e30::t_70ec33cc1564d6 135-140
+  s_14ce6e44274e30::t_42da7b65ea0fbb 69-74
+  s_14ce6e44274e30::t_76e42437c597e2 159-168
+  s_14ce6e44274e30::t_adcc73d12824bc 237-238
+  s_14ce6e44274e30::t_4268c8389fb318 281-282
+docs/dots-independent-runtime-plan.md
+  s_14ce6e44274e30::t_272fe6b9339357 3
+docs/dots-independent-migration-map.md
+  s_14ce6e44274e30::t_513efb871a0292 101,106-111
+  s_14ce6e44274e30::t_a936b493829dac 112-119
+  s_14ce6e44274e30::t_58af69fd2e4880 90-99
+  s_14ce6e44274e30::t_ed39140556bd39 120-121
+  s_14ce6e44274e30::t_e0c0d066ef0bc7 100,102-105
+  s_14ce6e44274e30::t_063a98f647d3ec 122-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6f0d97ba34c5fa64d4a9d664518546492a7548a9",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_894b7350c0ac63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1af06-61d9-7982-b967-5b48b3ca7556",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

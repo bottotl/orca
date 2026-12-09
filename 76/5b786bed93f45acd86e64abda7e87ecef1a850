@@ -1,0 +1,19 @@
+vendor/jdme-robot
+  s_0519b26e2deb44::t_d302d5a1328e6d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "765b786bed93f45acd86e64abda7e87ecef1a850",
+  "prompts": {},
+  "sessions": {
+    "s_0519b26e2deb44": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23220-421f-7013-a397-01a274f7b62b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

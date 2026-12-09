@@ -1,0 +1,29 @@
+src/shared/agent-launch/picker/agent-launch-picker-rows.test.ts
+  s_49ce2a0a039a88::t_87496475dafbc4 1-71
+src/shared/agent-launch/catalog/agent-cli-installation-problem.test.ts
+  s_49ce2a0a039a88::t_9b66e12b4887fb 1-49
+src/renderer/src/lib/agent-session/launch/structured-agent-session-too-old-refusal.ts
+  s_49ce2a0a039a88::t_2c4cd43c58d992 1-26
+src/renderer/src/lib/agent-session/launch/structured-agent-session-too-old-refusal.test.ts
+  s_49ce2a0a039a88::t_9d42482a56e23a 1-26
+src/main/runtime/rpc/methods/structured-sessions/creation/structured-agent-session-create-handler.test.ts
+  s_49ce2a0a039a88::t_765771336a9090 5-18,26,65-82
+src/shared/bots/bot-agent-choices.test.ts
+  s_49ce2a0a039a88::t_721a034703444d 89-105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1666831cdaad45211d0181845e24648de3f63929",
+  "prompts": {},
+  "sessions": {
+    "s_49ce2a0a039a88": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1e8072ef-6d6f-4796-8b3d-25a4aeea1f54",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

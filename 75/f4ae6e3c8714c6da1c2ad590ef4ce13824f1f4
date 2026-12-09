@@ -1,0 +1,27 @@
+src/main/runtime/existing-folder-workspace.test.ts
+  s_8d72c15822336d::t_f4377fc72d39d1 71-73
+src/main/runtime/rpc/methods/orchestration/federation/federated-worker-start-remote-attach.ts
+  s_8d72c15822336d::t_af0d1207650665 1,34
+src/main/runtime/rpc/methods/orchestration/structured-workers/orchestration-structured-worker-session.ts
+  s_8d72c15822336d::t_f6caa616436a5c 260
+src/main/runtime/terminal/artifacts/terminal-artifacts.ts
+  s_8d72c15822336d::t_a48d0d9567bc59 82-83
+src/main/runtime/workspaces/removal/owned-session-teardown-policy.test.ts
+  s_8d72c15822336d::t_e7146a2a826e02 17-22,27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "75f4ae6e3c8714c6da1c2ad590ef4ce13824f1f4",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

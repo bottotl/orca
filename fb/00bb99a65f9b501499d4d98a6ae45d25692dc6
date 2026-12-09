@@ -1,0 +1,19 @@
+src/main/dots-memory/memory-entry-source-exclusion.test.ts
+  s_14ce6e44274e30::t_dffffe8ed75fc8 233,292,443,462,529,557,574
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fb00bb99a65f9b501499d4d98a6ae45d25692dc6",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

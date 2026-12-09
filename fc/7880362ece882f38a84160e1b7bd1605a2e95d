@@ -1,0 +1,23 @@
+src/cli/handlers/profile-state.ts
+  s_5cc4f9aee4bf45::t_09ea310012ac32 130
+src/main/persistence/profile-state/dev-preferences-import.test.ts
+  s_5cc4f9aee4bf45::t_4e84569c762707 12,87,100,106-108,127-129,134,137-143,147,150,154-156,160,166,171-173,176-186,188,192,195,199,202,205,208,213,216,219,227
+src/main/persistence/profile-state/dev-preferences-import.ts
+  s_5cc4f9aee4bf45::t_f619f62a7135f2 1,40,44-46,50-51,56-57,70-71,163,166,175,187-189,207,211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fc7880362ece882f38a84160e1b7bd1605a2e95d",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

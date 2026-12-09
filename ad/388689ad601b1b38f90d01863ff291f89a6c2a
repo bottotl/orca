@@ -1,0 +1,25 @@
+src/main/runtime/multica/issue-run-result-recovery.ts
+  s_a59bab2bb16bf1::t_ff844165eb0c2e 51-57
+src/main/runtime/multica/issue-run-terminal-followup.test.ts
+  s_a59bab2bb16bf1::t_95b0ba8737d85a 1-237
+src/main/runtime/multica/issue-run-terminal-followup.test-fixture.ts
+  s_a59bab2bb16bf1::t_76b15da89168b8 1-112
+src/main/runtime/multica/issue-run-terminal-proof.ts
+  s_a59bab2bb16bf1::t_4f60ef11ee23d5 5,7-10,16-18,24-74,76-81,84-85,89-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ad388689ad601b1b38f90d01863ff291f89a6c2a",
+  "prompts": {},
+  "sessions": {
+    "s_a59bab2bb16bf1": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "1e770a67-7238-4ac7-a121-c251143e88f9",
+        "model": "custom:gpt-6.1-sol-(jft0m)-0"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

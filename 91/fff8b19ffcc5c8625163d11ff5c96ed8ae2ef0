@@ -1,0 +1,19 @@
+AGENTS.md
+  s_fd528823e8d35d::t_af1e33938920fa 140-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "91fff8b19ffcc5c8625163d11ff5c96ed8ae2ef0",
+  "prompts": {},
+  "sessions": {
+    "s_fd528823e8d35d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

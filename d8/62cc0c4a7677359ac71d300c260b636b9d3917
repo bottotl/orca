@@ -1,0 +1,48 @@
+src/main/skills/tool-center/official-skill-maintenance-publish.ts
+  s_f4e4b9b31dd874::t_2d645ae73f5cce 83-89
+  s_f4e4b9b31dd874::t_ac461520bb77bd 1-82,90-97
+resources/licenses/vskill/LICENSE
+  s_f4e4b9b31dd874::t_5cec68df6eb022 1-21
+src/main/runtime/rpc/methods/skills/official-skill-maintenance.ts
+  s_f4e4b9b31dd874::t_f66199f51d554e 1-21
+src/main/runtime/rpc/methods/skills/skills.ts
+  s_f4e4b9b31dd874::t_ecb08124765087 6,93
+src/main/skills/tool-center/official-skill-maintenance-lint.ts
+  s_f4e4b9b31dd874::t_23e1e3e55387e8 1-39
+src/main/skills/tool-center/official-skill-maintenance.ts
+  s_f4e4b9b31dd874::t_d928cd178a41d4 1-92
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_f4e4b9b31dd874::t_d7afc8be5a1055 277
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_f4e4b9b31dd874::t_8aff3bcbe80dc2 20,35-36,45,328-343
+src/renderer/src/components/skills/maintenance/OfficialSkillMaintenance.tsx
+  s_f4e4b9b31dd874::t_5ee30f88f91789 1-262
+src/renderer/src/components/skills/maintenance/SkillMaintenanceCase.tsx
+  s_f4e4b9b31dd874::t_48d4a7cb765017 1-86
+src/renderer/src/components/skills/maintenance/vskill/EditorPanel.tsx
+  s_f4e4b9b31dd874::t_b74a41595348d7 1-72
+src/renderer/src/i18n/locales/en.json
+  s_f4e4b9b31dd874::t_e4ff971474f7a8 41395-41417
+src/renderer/src/i18n/locales/zh.json
+  s_f4e4b9b31dd874::t_f6d92a21eb07d4 34968-34990
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_f4e4b9b31dd874::t_2306c68994355d 1212,3046
+src/shared/rpc-contract/skills/official-skill-maintenance.ts
+  s_f4e4b9b31dd874::t_453eec406ed36a 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d862cc0c4a7677359ac71d300c260b636b9d3917",
+  "prompts": {},
+  "sessions": {
+    "s_f4e4b9b31dd874": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2500f-1c0f-7e73-9d67-b35c95026a3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

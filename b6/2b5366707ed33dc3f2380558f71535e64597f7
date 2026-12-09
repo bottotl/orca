@@ -1,0 +1,19 @@
+src/main/usage/official-skill-quality-job.ts
+  s_df65c399f712f1::t_f432a0b79b55a0 24-33,38-41,95-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b62b5366707ed33dc3f2380558f71535e64597f7",
+  "prompts": {},
+  "sessions": {
+    "s_df65c399f712f1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e9e-a528-77d2-b873-82385b972ff0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

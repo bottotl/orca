@@ -1,0 +1,29 @@
+src/main/orcad/orcad-managed-account.test.ts
+  s_b287b36cdcfda0::t_1a29427d8a8bfc 9,19-25,45-46,51,71-74,79,90,97-99,101-113
+src/main/orcad/orcad-managed-account.ts
+  s_b287b36cdcfda0::t_1a29427d8a8bfc 2-4,11-15,18,39-42
+src/renderer/src/i18n/locales/zh.json
+  s_b287b36cdcfda0::t_ab287a173551ae 23299
+src/main/orcad/orcad-entry.ts
+  s_b287b36cdcfda0::t_1a29427d8a8bfc 113
+src/renderer/src/components/automations/automation-templates.ts
+  s_b287b36cdcfda0::t_ab287a173551ae 104
+src/renderer/src/i18n/locales/en.json
+  s_b287b36cdcfda0::t_ab287a173551ae 28414
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "93394a95030850f41b051375f649e7ed03265827",
+  "prompts": {},
+  "sessions": {
+    "s_b287b36cdcfda0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf24-76c2-7533-bc3e-6759cc0a7d38",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

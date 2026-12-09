@@ -1,0 +1,57 @@
+src/main/runtime/rpc/methods/skills/skills.ts
+  s_5e49f5785517f2::t_b516362059cf4b 2-3,68-83
+src/main/skills/tool-center/plugin-tool-center-skill.test.ts
+  s_5e49f5785517f2::t_f0930f67b6c484 320
+  s_5e49f5785517f2::t_fcef0e79d9195a 16-22,56-62,101,103-114,284-319,321-344
+src/main/bots/bot-managed-skill-launch.ts
+  s_5e49f5785517f2::t_c25dbdfeb16b19 74,80-83,91,203-206
+  s_5e49f5785517f2::t_b516362059cf4b 75-79,84-89
+  s_5e49f5785517f2::t_1d5a5839fe5f0c 207-208
+src/cli/skills/skills.ts
+  s_5e49f5785517f2::t_b516362059cf4b 4,22
+src/main/usage/session-context-cost.ts
+  s_5e49f5785517f2::t_c25dbdfeb16b19 18,81-82
+  s_5e49f5785517f2::t_4a50530a3498a3 83-84
+src/cli/dispatch/handler-group-manifest.ts
+  s_5e49f5785517f2::t_b516362059cf4b 259
+src/cli/specs/skills.ts
+  s_5e49f5785517f2::t_b516362059cf4b 88-96
+  s_5e49f5785517f2::t_392324d8c39f8e 86-87
+skill-guides/baymax-cli.md
+  s_5e49f5785517f2::t_f0930f67b6c484 398-407
+src/cli/skills/bundled-skill-guides.ts
+  s_5e49f5785517f2::t_f0930f67b6c484 415-424
+src/main/skills/tool-center/project-host-bound-skill.ts
+  s_5e49f5785517f2::t_b516362059cf4b 75,77-84
+  s_5e49f5785517f2::t_c25dbdfeb16b19 76,85-93
+src/main/skills/tool-center/load-managed-skill.ts
+  s_5e49f5785517f2::t_b516362059cf4b 34-38,45-47
+  s_5e49f5785517f2::t_c25dbdfeb16b19 1-33,39-44,48-58
+src/shared/skills/discovery/skill-metadata.ts
+  s_5e49f5785517f2::t_c25dbdfeb16b19 118,132-138
+  s_5e49f5785517f2::t_b516362059cf4b 123-127
+src/shared/agent-session-caller-method.ts
+  s_5e49f5785517f2::t_b516362059cf4b 50
+src/cli/skills/load-managed-skill-command.ts
+  s_5e49f5785517f2::t_b516362059cf4b 1-49
+src/shared/rpc-contract/skills/skills-load-params.ts
+  s_5e49f5785517f2::t_b516362059cf4b 1-18
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_5e49f5785517f2::t_b3e5c18eeaf962 1144,2900
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "67189994eab1cbad45096e4e24301a5c2372494f",
+  "prompts": {},
+  "sessions": {
+    "s_5e49f5785517f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bca-3e2e-7d41-b560-8e64f68a303d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

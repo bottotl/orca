@@ -1,0 +1,32 @@
+skills/baymax-work-intent/SKILL.md
+  s_770eef56eee774::t_42cc84412c9aaf 1-30
+src/main/bots/bot-own-skills.ts
+  s_770eef56eee774::t_7eaaed9b063f50 15-16,103-121
+  s_770eef56eee774::t_eb7dabdc3bcb87 122-123
+src/main/bots/bot-structured-session-wiring.ts
+  s_770eef56eee774::t_7eaaed9b063f50 23,187-188
+src/main/bots/bot-structured-session-wiring.test.ts
+  s_770eef56eee774::t_d0a9f08b0c8b27 9,31-41
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_770eef56eee774::t_214fa1db8e8bc7 17
+resources/skills/current-manifest.json
+  s_770eef56eee774::t_b653abfa367ed0 52-67
+resources/skills/released-digests.json
+  s_770eef56eee774::t_cf624ebf447012 34-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "22aae0e445dfb2de7211a9f0f492c76799c36c66",
+  "prompts": {},
+  "sessions": {
+    "s_770eef56eee774": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212e0-e6ef-7383-a683-e389dca0f2e8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+src/cli/specs/bot-issue-routing.ts
+  s_b6ebb4aee7dd49::t_ffe0fb70ccba15 6
+src/main/runtime/rpc/methods/bots-connectors.test.ts
+  s_b6ebb4aee7dd49::t_a989570b6736a2 3,22-26
+  s_b6ebb4aee7dd49::t_be47263e2c9066 27-28,30-37,43,53-57,61,66-75
+mobile/src/i18n/en-runtime-required.json
+  s_b6ebb4aee7dd49::t_4a3da7d62c468a 1254
+mobile/src/i18n/locales/en.json
+  s_b6ebb4aee7dd49::t_c62fd632df585a 6907
+mobile/src/i18n/locales/zh.json
+  s_b6ebb4aee7dd49::t_989f4b1fb52dbe 7241
+resources/skills/current-manifest.json
+  s_b6ebb4aee7dd49::t_d1b8330ce54f8f 39,43,46-48,71,75,78-80
+resources/skills/released-digests.json
+  s_b6ebb4aee7dd49::t_6fe0b9b3aced6d 38,42-43,50-51
+skill-guides/baymax-cli.md
+  s_b6ebb4aee7dd49::t_0fd5c392fd8a84 116
+skill-guides/baymax-cli/references/issue-handoff.md
+  s_b6ebb4aee7dd49::t_9294c2386aa59d 3
+skill-guides/baymax-project-organization.md
+  s_b6ebb4aee7dd49::t_d78525d2d261b3 34
+skills/baymax-project-organization/SKILL.md
+  s_b6ebb4aee7dd49::t_b0edc8dbeab7d5 34
+src/cli/automations/automation-trigger-options.ts
+  s_b6ebb4aee7dd49::t_a96ef3349d4273 1,52-56
+src/cli/skills/bundled-skill-guides.ts
+  s_b6ebb4aee7dd49::t_10442ce972978c 133,2289,3130
+src/main/bots/bot-preamble.ts
+  s_b6ebb4aee7dd49::t_fcf23122272fd4 22,55
+src/main/bots/issue-routing/bot-issue-events.ts
+  s_b6ebb4aee7dd49::t_91ccdfa35f7644 1,49-51
+src/main/runtime/rpc/methods/bots-connectors.ts
+  s_b6ebb4aee7dd49::t_09e396b2c607b8 1,130-143
+src/main/runtime/rpc/methods/bots-issue-routing-rules.ts
+  s_b6ebb4aee7dd49::t_867dd0b7a0133c 1,33-38,161,177
+src/main/runtime/rpc/methods/bots-issue-routing.ts
+  s_b6ebb4aee7dd49::t_7cf68fb33a7dcd 1,67,82-85,104-109
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_b6ebb4aee7dd49::t_467eaf300d1015 16,18
+src/main/superagent/builtin-connectors.ts
+  s_b6ebb4aee7dd49::t_4b8f640c709f2e 16
+src/main/superagent/verify-builtin-connectors.ts
+  s_b6ebb4aee7dd49::t_485248cd6aafb2 26,33,89,100,123,127,142,158
+src/renderer/src/components/bots/apps/bot-business-apps.ts
+  s_b6ebb4aee7dd49::t_cdde2565a39d98 3-6,73
+src/renderer/src/components/settings/bots/BotConnectorsSection.tsx
+  s_b6ebb4aee7dd49::t_59e85815007458 95
+src/renderer/src/i18n/en-runtime-required.json
+  s_b6ebb4aee7dd49::t_0358ac09ef5b6f 3535
+src/shared/bot-event-sources.ts
+  s_b6ebb4aee7dd49::t_f2f729b1c0f84b 2,34,73
+src/shared/bots/bot-business-connector-settings.ts
+  s_b6ebb4aee7dd49::t_ed5aa9b3046446 30-33,48-55
+src/shared/bots/bot-template-catalog/main-dot.ts
+  s_b6ebb4aee7dd49::t_a160c892764943 79
+src/shared/bots/bot-xingyun-kickoff.ts
+  s_b6ebb4aee7dd49::t_8601f789676bfc 2
+src/shared/bundled-skill-install-projections.ts
+  s_b6ebb4aee7dd49::t_97877e1d64a61a 15
+skills/baymax-work-intent/SKILL.md
+  s_b6ebb4aee7dd49::t_3542217cd89d26 26,31-32
+src/renderer/src/i18n/locales/en.json
+  s_b6ebb4aee7dd49::t_03b189272aabb9 35122
+src/renderer/src/i18n/locales/zh.json
+  s_b6ebb4aee7dd49::t_a4cbfebe5f2fbe 28041
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "090bd880058097d3589d4c9a2946a52e836d9d1e",
+  "prompts": {},
+  "sessions": {
+    "s_b6ebb4aee7dd49": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fc3-3118-7eb1-86ce-e18604517f1b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

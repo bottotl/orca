@@ -1,0 +1,25 @@
+src/main/runtime/structured-agent-launch-context.ts
+  s_5cc4f9aee4bf45::t_fb26dd4f29a92a 80
+src/main/runtime/assistant-memory-consolidation.ts
+  s_5cc4f9aee4bf45::t_95c06816251c96 42
+src/main/runtime/plugin-assistant-launch-instructions.ts
+  s_5cc4f9aee4bf45::t_1682cd8bfbb5ce 64
+src/main/shared-context/service.ts
+  s_5cc4f9aee4bf45::t_48a7c66f046b3a 35,52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2abe988f52b4beb52cb22f8113d002d5f82b004b",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}

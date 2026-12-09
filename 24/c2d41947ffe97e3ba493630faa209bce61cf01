@@ -1,0 +1,21 @@
+src/main/runtime/group-chat/group-bot-chat-task-complete.test.ts
+  s_e9ba58edb4892b::t_4567cf1fb9ca21 1-50
+src/main/runtime/group-chat/group-conversation-squad-session.test.ts
+  s_e9ba58edb4892b::t_179987c9e234eb 1-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "24c2d41947ffe97e3ba493630faa209bce61cf01",
+  "prompts": {},
+  "sessions": {
+    "s_e9ba58edb4892b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250f2-1477-7480-97b3-d513acb36800",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

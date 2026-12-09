@@ -1,0 +1,20 @@
+baymax-release/jenkins/linux-work-area.sh
+  h_851b282587dcc2 2-4,19-76
+baymax-release/jenkins/package-baymax-linux.sh
+  h_851b282587dcc2 18,22-27,42-45,81
+baymax-release/jenkins/qualify-baymax-linux.sh
+  h_851b282587dcc2 13-22,43-46
+baymax-release/jenkins/reuse-baymax-linux-template.mjs
+  h_851b282587dcc2 33-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "595706b15256bbe2fd5df06b064078a825e97458",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+src/renderer/src/runtime/runtime-client-target.ts
+  s_a5990f2d8e28eb::t_b7b75da338da53 1-2
+config/scripts/development/electron-bundle-cache/dev-electron-bundle-identity.mjs
+  s_a5990f2d8e28eb::t_b9b8117da95d79 9
+src/shared/secure-path-windows-acl.ts
+  s_a5990f2d8e28eb::t_02b9ecd0e3278e 1-2
+src/main/ssh/connection/ssh-connection-store.ts
+  s_a5990f2d8e28eb::t_d29687d02331f7 1-2
+src/renderer/src/runtime/runtime-environment-revision.ts
+  s_a5990f2d8e28eb::t_83fb3344d15461 1-2
+src/main/daemon/daemon-process-inspection.ts
+  s_a5990f2d8e28eb::t_92c67867cc3b37 1-2
+src/renderer/src/components/multica/roles/role-manager.test.tsx
+  s_a5990f2d8e28eb::t_801778e1617f03 54-56
+  s_a5990f2d8e28eb::t_1f0938e95585d3 57-59
+  s_a5990f2d8e28eb::t_6bb44ce66bab36 60-62
+src/renderer/src/runtime/structured-agent-session-owner.ts
+  s_a5990f2d8e28eb::t_180928a05ad464 1-2
+src/renderer/src/runtime/local-runtime-capabilities.ts
+  s_a5990f2d8e28eb::t_2b08996e7efa5d 1-2
+src/shared/secure-file.ts
+  s_a5990f2d8e28eb::t_31c1ad3382e425 1-2
+src/main/browser/sessions/browser-session-registry.ts
+  s_a5990f2d8e28eb::t_1fdb71d6f71f5a 1-2
+src/shared/work-items/linear-integration-policy.ts
+  s_a5990f2d8e28eb::t_d8f772dcd39dd9 1-2
+src/main/skills/package-archive/skill-package-file-read.ts
+  s_a5990f2d8e28eb::t_21f1d7e2362a47 1-2
+src/shared/setup-runner-command.ts
+  s_a5990f2d8e28eb::t_ede8a93dda3559 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2a8bc938a6e29a51c11214a22d128138cb51692d",
+  "prompts": {},
+  "sessions": {
+    "s_a5990f2d8e28eb": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9d743394-f0e7-4d47-9a06-6e7c9ea46a87",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

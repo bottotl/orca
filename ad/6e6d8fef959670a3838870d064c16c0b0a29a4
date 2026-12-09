@@ -1,0 +1,35 @@
+src/renderer/src/components/multica/issue-jme-binding-control.test.tsx
+  s_dbe0d2645f43c4::t_c3f4947b5445a8 108
+src/main/runtime/group-chat/group-delivery-bot.ts
+  s_dbe0d2645f43c4::t_c3f4947b5445a8 7,38-39,67,71-73,79,82-83
+  s_dbe0d2645f43c4::t_21a54e965531ec 84
+src/shared/group-chat/group-jme-delivery-authorization.ts
+  s_dbe0d2645f43c4::t_c3f4947b5445a8 36,40
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_dbe0d2645f43c4::t_c3f4947b5445a8 112
+src/main/runtime/group-chat/group-conversation-delivery.test.ts
+  s_dbe0d2645f43c4::t_c3f4947b5445a8 665-667,682-683,689-690,697-701,705-707,709-710,712,717,722,725-727,744-745,783,786,801-802
+src/shared/multica/issue-cloud-jme.ts
+  s_dbe0d2645f43c4::t_c3f4947b5445a8 3
+src/main/runtime/group-chat/group-bot-chat-task-complete.ts
+  s_dbe0d2645f43c4::t_c3f4947b5445a8 3,31,74,78,110-134
+  s_dbe0d2645f43c4::t_179cc626205aa4 135-136
+src/renderer/src/components/multica/cloud-issue-page.test.tsx
+  s_dbe0d2645f43c4::t_c3f4947b5445a8 149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ad6e6d8fef959670a3838870d064c16c0b0a29a4",
+  "prompts": {},
+  "sessions": {
+    "s_dbe0d2645f43c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305f-d547-7263-94f8-883d8f5f93e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

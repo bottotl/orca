@@ -1,0 +1,23 @@
+src/renderer/src/components/bots/SidebarBotsSection.tsx
+  s_3bc79d264e3dfb::t_155936b8635fbc 82-84
+src/renderer/src/components/sidebar/chrome/SidebarNav.tsx
+  s_3bc79d264e3dfb::t_bbb61831d5cf55 142
+src/renderer/src/lib/bot-sidebar-catalog.ts
+  s_3bc79d264e3dfb::t_e38cf7cf5fa36d 14-17,49-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "365aee277760703e01a7af049bd920913725a7df",
+  "prompts": {},
+  "sessions": {
+    "s_3bc79d264e3dfb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "57c167f5-0cf3-4d43-ae27-9d5e59b2460f",
+        "model": "unknown"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

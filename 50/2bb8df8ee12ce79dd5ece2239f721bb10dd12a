@@ -1,0 +1,22 @@
+.gitignore
+  s_3696db0d86a39c::t_a27198b0521757 254-255
+baymax-release/README.md
+  s_3696db0d86a39c::t_0da54c096c69e6 26
+  s_3696db0d86a39c::t_279049cf02872d 16-25,27-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "502bb8df8ee12ce79dd5ece2239f721bb10dd12a",
+  "prompts": {},
+  "sessions": {
+    "s_3696db0d86a39c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2168d-1fc6-7923-99f2-359a830b610a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

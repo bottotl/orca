@@ -1,0 +1,1229 @@
+src/main/linear/client.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 53,63,66,80,235
+  s_5cc4f9aee4bf45::t_ca699cecda6d9a 49
+src/main/runtime/runtime-rpc-mobile-role-lark.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 50
+src/main/orca-profiles/profile-cloud-service.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 76,79,89,107,120,123,128,137,147,152,169,184,199,211,220,256,264
+  s_5cc4f9aee4bf45::t_4094ca3eefb1ef 213-216,229-232,242-245
+  s_5cc4f9aee4bf45::t_f4241ae30b6c81 32,34-39,253
+src/main/persistence/profile-state/profile-state-current-sqlite-command.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 82
+  s_5cc4f9aee4bf45::t_c4a1ad42b33c66 63
+src/main/browser-passwords/browser-password-import-merge.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 29-34,62,75,93
+  s_5cc4f9aee4bf45::t_1a8be7f525b0b4 25
+src/main/persistence/migrating-orcad-catalog/persistence-orcad-migration-shell-history.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 37,60,78,99,106,115
+  s_5cc4f9aee4bf45::t_74fea9a6e995d7 36
+src/main/ipc/repos/repo-ipc-wsl-move-fence.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 60
+  s_5cc4f9aee4bf45::t_20d156f097a8df 57
+src/main/persistence/migrating-orcad-catalog/persistence-orcad-migration-catalog.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 53,69,79,88,99,105,110-111,127-128,147,152,161,169,182,194-195
+  s_5cc4f9aee4bf45::t_60a619e0f516a2 33
+src/main/persistence/profile-state-cutover-fixture.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 44-47
+  s_5cc4f9aee4bf45::t_fe6a76df734231 41
+src/main/persistence/profile-state/profile-state-store-factory.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 46,79,84,93,95,99,101,115,118,122,125,128,132-134,138,140,143-145
+  s_5cc4f9aee4bf45::t_f7f540c69f3f16 41,43,45
+src/main/orca-profiles/profile-cloud-capability-refresh.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 18,20,23,25,29,36,52,62-67,69,73,83
+src/main/ipc/browser/browser-passwords-entry-ipc.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 51-52,74,92,102,106-110,113,128-130,142-149,161,165-171,173-180
+  s_5cc4f9aee4bf45::t_2b37f84c910776 120,133
+src/main/orcad/orcad-secret-store.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 56,61,63,67,71-76,83,90-92,105
+src/main/persistence/terminal-topology/persistence-layout-binding-recovery.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 144
+src/main/jme/jme-assistant-channel-sync.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 219,236,392
+src/main/runtime/rpc/methods/issue-jme.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 40
+  s_5cc4f9aee4bf45::t_c8d665e931d4d5 76
+src/main/ipc/issue-cloud-jme-handlers.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 20
+src/main/runtime/assistant-event-monitors.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 229
+  s_5cc4f9aee4bf45::t_0e50239bc2dcfc 15-16,20,29,60,63,110
+src/main/ipc/pty/pane/ssh-expired-lease-pane-readoption.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 32,74-75,82-83,116
+  s_5cc4f9aee4bf45::t_9fa11d5a2c5371 29
+  s_5cc4f9aee4bf45::t_d2962b7911e33a 31
+src/main/ipc/browser/browser-passwords-import-ipc.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 23,53,76,87
+src/main/persistence/persistence-loading-store-extraction.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 89,105,113,136,162,176,184,198,202,208,219
+  s_5cc4f9aee4bf45::t_9df2362f2f64d8 81,227-228
+src/main/managed-server/migration/cutover/orcad-unreachable-setup-release.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 44-46
+src/main/credentials/saved-credential-readability.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 24
+  s_5cc4f9aee4bf45::t_88a3f7f82921d5 20,33,35,69,74
+src/main/persistence/loading-store/automation-persistence.ts
+  s_5cc4f9aee4bf45::t_dec7a378182a4f 228,240,259,277
+src/main/persistence/__fixtures__/wsl-mover/wsl-move-round-trip-stores.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 15-18,23
+src/main/window/clipboard-macos-image-paste.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 94
+  s_5cc4f9aee4bf45::t_ef79c7703827d5 82
+src/main/runtime/dots-source-collection/dots-source-observations.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 242
+src/main/persistence/migrating-orcad-catalog/persistence-orcad-migration-shell-history-login-shell.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 60
+src/main/persistence/tracking-repos/persistence-duplicate-repo-id-host-scope.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 59,67
+src/main/antigravity/native-account-store.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 98-101,129-132,150-152,174-175,177,183-184,193,197,211-214,216,223,250,271,286
+src/main/persistence/loading-store/profile-state-delayed-authority-fixture.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 133,159
+src/main/runtime/rpc/methods/session-share.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 24
+src/main/runtime/runtime-native-issue-cloud.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 42
+  s_5cc4f9aee4bf45::t_c26ee7d69f2742 46-47,70,117
+src/main/jira/client.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 33-35,43-59
+  s_5cc4f9aee4bf45::t_a5a422fb1105e1 176
+src/main/managed-server/migration/cutover/orcad-migration-delta-move.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 93,279,636
+  s_5cc4f9aee4bf45::t_b2480a9de4d774 90
+src/main/persistence/tracking-repos/persistence-folder-scan-project-groups.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 48,81,99,102,162,189,191
+src/main/persistence/moving-wsl-projects/wsl-move-session-freeze.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 51
+  s_5cc4f9aee4bf45::t_8fd28e5f9ab104 49
+src/main/persistence/applying-settings/persistence-legacy-automation-twin-host.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 84,92
+  s_5cc4f9aee4bf45::t_d0ffdfa05e9b1f 64
+src/main/runtime/event-hook/event-hook-secrets.ts
+  s_5cc4f9aee4bf45::t_fb00f520f06ae3 76,78,99
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 56-59
+src/main/jd-sso/jdme-owned-account.ts
+  s_5cc4f9aee4bf45::t_4094ca3eefb1ef 20-26
+  s_14ce6e44274e30::t_0b2057acb4ff39 8,14-15,18-19,27-28,34-35,44
+src/main/orca-profiles/profile-cloud-auth-status.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 41
+  s_5cc4f9aee4bf45::t_e22208118dc3f4 1,17,20,90-98
+src/main/workspaces/catalog/repo-backfill-wsl-move.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 109
+src/main/rate-limits/service/service-configuration.ts
+  s_5cc4f9aee4bf45::t_4e4318e36b2e54 54
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 60-62,66-68
+src/main/managed-server/migration/cutover/orcad-migration-stuck-host-profiles.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 122,128,189,274,296,348,360,379,391,413,439,460,487,489,518,575,608
+  s_5cc4f9aee4bf45::t_faf7a95121c53c 117
+src/main/persistence/loading-store/loaded-ssh-pty-consumer-recoveries.ts
+  s_5cc4f9aee4bf45::t_4094ca3eefb1ef 1-45
+src/main/bitbucket/credential-store.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 127
+  s_5cc4f9aee4bf45::t_6d2c43563b68ac 113,115
+src/main/shared-context/unbound-account-boundary.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 178,189,200,215,226,233
+  s_5cc4f9aee4bf45::t_0b2297a4f813b5 64,79,243
+src/main/bitbucket/resolve-auth.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 39
+  s_5cc4f9aee4bf45::t_e1bd8006c1a374 33
+src/main/runtime/rpc/methods/issue-review-attachments.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 35
+src/main/jme/jme-native-event-flow.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 223
+  s_5cc4f9aee4bf45::t_0e50239bc2dcfc 33-34,38,76
+src/main/plugins/plugin-secrets-store.ts
+  s_5cc4f9aee4bf45::t_4094ca3eefb1ef 110-111,113-143,146-151,153-158
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 99-102
+  s_5cc4f9aee4bf45::t_e13a220c63cc06 1,19-20,86,108-109,159
+src/main/persistence-project-collapse-defaults.test.ts
+  s_f8d244c95fa735::t_e964a68654aa46 40,48,82,85,111
+  s_f8d244c95fa735::t_b3d6f9933404b7 75,80,109
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 57,68,77,86,104
+src/main/orcad/orcad-plaintext-credential-migration.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 75-76,91-92,104,108,115
+  s_5cc4f9aee4bf45::t_a39ac44b14c9c5 60
+src/main/runtime/terminal/adoption/runtime-terminal-orphan-adoption-rollback.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 162,176,191,212
+src/main/persistence/terminal-topology/persistence-closed-pane-binding-fence.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 106,121,138,148,164,186,211
+  s_5cc4f9aee4bf45::t_f11d8539ce4642 23
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  s_5cc4f9aee4bf45::t_2b37f84c910776 158-159,161
+  s_a8334d9bd3ac52::t_fe6b6d297138bc 162
+  s_5cc4f9aee4bf45::t_af796723f93585 156
+  s_5cc4f9aee4bf45::t_0aa113d34b0d75 1,12,25
+src/main/runtime/role-environment-launch.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 62
+src/main/antigravity/native-account-store.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 97,140
+  s_5cc4f9aee4bf45::t_40ea0ace08b5c0 26,76,146
+src/main/persistence/applying-settings/persistence-ui-state.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 58,65
+  s_5cc4f9aee4bf45::t_35c06306e936ad 128,163
+src/main/lark/lark-channel-receiver.ts
+  s_5cc4f9aee4bf45::t_982392e3a1e1b5 42,63-70,127-134,171,183-184
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 97,155
+  s_5cc4f9aee4bf45::t_371651ae2b4c74 95,135,137
+src/main/automations/assistant-event-batch.ts
+  s_5cc4f9aee4bf45::t_982392e3a1e1b5 41-42,53-54,75-76,78,117-118
+  s_5cc4f9aee4bf45::t_1ba965b654e39c 119
+tests/e2e/folder-upgrade-identity-persistence.unit.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 28,47,97-99
+src/main/persistence/preferences/active-view-persistence-boundary.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 46-47,61
+src/main/runtime/rpc/methods/structured-sessions/attachments/structured-agent-session-visual.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 91
+src/main/browser/sessions/profiles/browser-session-registry.ts
+  s_5cc4f9aee4bf45::t_2f8b397403add0 288-292
+src/main/linear/issue-context/includes.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 128,164,191
+src/main/providers/accounts/provider-account-services.ts
+  s_5cc4f9aee4bf45::t_2b37f84c910776 126
+  s_5cc4f9aee4bf45::t_cc71b65d0dbb30 124,128,135,137
+src/main/orcad/orcad-managed-account.test.ts
+  s_5cc4f9aee4bf45::t_0e50239bc2dcfc 4,11-15,17,37-40
+  s_5cc4f9aee4bf45::t_4ae2550dbc9901 41-43,45,61,70,83
+src/main/runtime/multica/issue-cloud-host-service.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 56
+src/main/managed-server/migration/cutover/orcad-migration-cutover-coordinator.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 51-53
+src/main/zcode/zcode-plan-credential-commands.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 27,31-32,39-40,53,56,61,63,66,68-69,71
+  s_5cc4f9aee4bf45::t_640a0a81ba6537 21
+src/main/workspaces/removal/worktree-removal-close-records.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 47,55
+src/main/runtime/multica/issue-published-attachment-sync.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 19,38,63
+src/main/jme/jme-inbound-contract-fixture.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 13
+  s_5cc4f9aee4bf45::t_f93caa6b1fad20 12
+src/main/browser-passwords/browser-password-vault-state-owner.ts
+  s_5cc4f9aee4bf45::t_2f8b397403add0 2-46,56
+  s_5cc4f9aee4bf45::t_ff75592a1cfeec 1,47-55,57
+src/main/runtime/multica/cloud-workspace-publish-service.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 207,215
+src/main/persistence/profile-state/profile-state-bootstrap-publication-race.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 37,73,117-126,128-129,131-133,135-166,168-181,183
+  s_5cc4f9aee4bf45::t_aa0e3b5f5fcc16 58
+src/main/orca-profiles/profile-cloud-service-sign-out-connect-race.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 127-129,132
+src/main/startup/browser-process-user-agent-ordering.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 302-304
+src/main/persistence/loading-store/profile-state-maintenance-fixture.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 84,105,111
+src/main/credentials/encrypted-api-key-file-store.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 86,117,128,132,147,168
+  s_5cc4f9aee4bf45::t_90aa91ec549ee9 23-25,79,180,182
+src/main/persistence/terminal-topology/terminal-leaf-move-concurrent-close.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 63,72-74,87,98,106
+  s_5cc4f9aee4bf45::t_d0b7a3a3cbfa3e 42
+src/main/host/local-secret-file.ts
+  s_5cc4f9aee4bf45::t_f650ebf2fb3d4d 2-3,5-6,11,30-31,36,43-44,48,59,63-64,71-72,76-77,80-82,84-120,122-130,132
+src/main/jira/jira-issue-search.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 153
+src/main/jira/favourite-filters.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 16
+src/main/managed-server/migration/cutover/orcad-migration-delta-snapshot.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 74
+  s_5cc4f9aee4bf45::t_9be9b57c4a78d8 71
+src/main/linear/linear-project-queries.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 79,145
+  s_5cc4f9aee4bf45::t_54a0e527c2b838 178
+src/main/jira/jira-issue-read.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 37,105
+src/main/persistence/loading-store/profile-state-maintenance.spec.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 42
+src/main/persistence/loading-store/state-serialization-secret-handling.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 40,45-46,53-54,63,79,82,128,133,138-139,152,155-156,196-197,199,203,205,208,242,246,251,253
+src/main/persistence/closed-terminal-tab-write-fence.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 35,55,58,99,121,137,155
+  s_5cc4f9aee4bf45::t_14ac5769d006e8 31
+src/main/orca-profiles/profile-active-transfer.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 56,64,130,138,144,153,160,172
+  s_5cc4f9aee4bf45::t_89bff05fefaae9 41,54
+src/main/ipc/minimax-credentials.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 12-15,20-26
+src/main/jme/jme-polling-owner.contract.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 27,36,45,69
+src/main/linear/issue-context/children.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 25
+src/main/runtime/multica/issue-cloud-account.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 6
+  s_5cc4f9aee4bf45::t_81488e169c285f 5,18
+src/main/persistence/profile-state/profile-state-live-store-factory.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 17,33
+src/main/persistence/migrating-orcad-catalog/orcad-migration-source-retention.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 42,83,142,202-204
+  s_5cc4f9aee4bf45::t_d291a0c4ae8d44 40
+src/main/managed-server/migration/linking/orcad-migration-repository-link.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 107,110
+  s_5cc4f9aee4bf45::t_d4d0144f899490 104
+src/main/automations/plugin-observation-receiver.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 52
+src/main/plugins/workers/plugin-host-service-bindings.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 153-157
+src/main/persistence/migrating-orcad-catalog/persistence-orcad-migration-lineage.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 115,129-130,141-142
+  s_5cc4f9aee4bf45::t_a109965b448c6d 92,108
+src/main/automations/native-assistant-scheduling.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 45,90,144
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-receiving-callers.test-support.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 41,67
+  s_5cc4f9aee4bf45::t_760ba033dc4615 40
+src/main/jd-sso/jdme-erp-silent-o2-refresh.ts
+  s_5cc4f9aee4bf45::t_2b37f84c910776 42
+src/main/persistence/loading-store/profile-state-checkpoints.test.ts
+  s_5cc4f9aee4bf45::t_4094ca3eefb1ef 84-86
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 43,45,78,95,112
+  s_5cc4f9aee4bf45::t_91dc851ab66cf0 34
+src/main/jdme-sandbox-slots/jdme-dots-owner-execution.ts
+  s_5cc4f9aee4bf45::t_dec7a378182a4f 11,19,33,50,66,73
+src/main/workspaces/removal/worktree-removal-session-partition-fencing.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 48,56
+src/main/linear/linear-issue-listing.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 252
+src/main/runtime/rpc/server/pairing/unreadable-secret-store-preservation.win32.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 157
+  s_5cc4f9aee4bf45::t_53756fbc6d5458 158
+src/main/automations/runtime-automation-consolidation.test-support.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 80
+src/main/persistence/loading-store/legacy-opencode-go-api-key-migration.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 60,65,69,79,88,93,98,102,106,113,118,127,131,142,147
+  s_5cc4f9aee4bf45::t_80c1dde61e8c80 56
+src/main/ipc/wsl/wsl-move-reloadable-window.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 27
+  s_5cc4f9aee4bf45::t_f639d6b51d71be 47
+src/main/runtime/orchestration/terminal-authority/structured-sessions/structured-chat-coordinator-mail-rig.test-fixture.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 247
+  s_5cc4f9aee4bf45::t_9bc9f409f623bf 47
+src/main/runtime/session-tabs/session-tab-close-force.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 34
+src/main/persistence/loading-store/profile-state-settings-writes.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 92-95,99,101,118,122-123,127-128,131,137,139,146-147,153,157,159-162,166
+  s_5cc4f9aee4bf45::t_69369707481af4 75,177
+src/main/linear/issue-context/client.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 34-36,38,87-88,90,115,118-119,126,129,132,134
+  s_5cc4f9aee4bf45::t_7e0f7bfce8bd2b 152,154,159
+src/main/runtime/rpc/methods/profile-cloud-auth.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 22
+src/main/runtime/workspaces/catalog/wsl-moved-project-chat-runtime.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 83
+  s_5cc4f9aee4bf45::t_759c8118a77abb 81
+src/main/runtime/lark-channel-source.ts
+  s_5cc4f9aee4bf45::t_4094ca3eefb1ef 45-55,61,79,100-130
+  s_5cc4f9aee4bf45::t_b1a2fa64dfcc79 10,39-40,42-44,131-132
+src/main/host/local-file-secret-store.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 33
+  s_5cc4f9aee4bf45::t_f650ebf2fb3d4d 20,24,26,35,38
+src/main/persistence/migrating-orcad-catalog/persistence-orcad-migration-shell-history-install-safety.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 42,46,70,84-85,97
+  s_5cc4f9aee4bf45::t_dbbfed4a41abbe 41
+src/main/automations/assistant-automation-engine.ts
+  s_5cc4f9aee4bf45::t_982392e3a1e1b5 72-73,86-87
+src/main/automations/assistant-once-wake.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 49,78,197,205,267
+src/main/orcad/orcad-multica-host-role-sync.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 28
+src/main/persistence/profile-state/profile-state-startup-snapshot.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 105,110,117,124,133,143,150,152,169,178,189,199,206,212,214,228,231,234,237-241
+  s_5cc4f9aee4bf45::t_f01254c19c6249 92,246-248
+src/main/persistence/loading-store/store-options.ts
+  s_5cc4f9aee4bf45::t_4094ca3eefb1ef 1-30
+src/main/ipc/repos/project-host-setup-wsl-move-fence.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 63
+  s_5cc4f9aee4bf45::t_034cd4cd728ffe 60
+src/main/runtime/multica/role-environment-store.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 81-85,92-93,97,103,115,121-124,133
+  s_5cc4f9aee4bf45::t_fe6a76df734231 107
+  s_5cc4f9aee4bf45::t_4094ca3eefb1ef 69-75,100-102,118-120,130-132
+  s_5cc4f9aee4bf45::t_3aada7f1b4da74 45,47,49,51,78-80,127-128,137,140,165-166
+src/main/speech/openai-api-key-store.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 87-89,113,119,141
+  s_5cc4f9aee4bf45::t_2bb918c8563ac1 100,139
+  s_5cc4f9aee4bf45::t_02615eb4f18eab 58,63,90
+src/main/plugins/workers/plugin-host-binding.ts
+  s_5a76b34ff46362::t_742cd2a3bed2ef 73
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 61-72
+src/main/credentials/integration-token-file-cache.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 37,39-40,44,48,50,52-54,57,65,72,76,82,87,90,97-99,103,107,110,112,115,118,122,124
+  s_5cc4f9aee4bf45::t_ab296553325d78 32
+src/main/runtime/cloud-dots-plan-preparation-fixture.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 143
+src/main/jira/jira-transition-queries.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 21,69
+src/main/automations/plugin-observation-consumer-recovery.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 207
+src/main/antigravity/native-account-service.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 84,119,143,177,241
+src/main/persistence/terminal-topology/terminal-topology-profile-fixture.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 40
+src/main/jme/jme-assistant-replies.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 344
+  s_5cc4f9aee4bf45::t_0e50239bc2dcfc 27-28,32,102
+src/main/persistence/loading-store/write-flush-barriers.ts
+  s_5cc4f9aee4bf45::t_dec7a378182a4f 55-58
+  s_5cc4f9aee4bf45::t_b90f987663a713 59,73
+src/main/remote-layout-snapshot/remote-layout-snapshot-persistence.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 63,96,98-99,112,119,124,131,134,136,145,155-158
+  s_5cc4f9aee4bf45::t_e60834cbd59f46 62
+src/main/linear/linear-custom-view-queries.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 78
+src/main/orca-profiles/profile-cloud-session-refresh.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 117,141,167,192
+src/main/persistence/tracking-repos/persistence-workspace-repin-automation-owner.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 140,147,175,183
+src/main/jme/jme-assistant-receiver.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 37,117,128,147,165,171,193,218,233,255,265,282,289,295,305,327,359,385,399,422
+  s_5cc4f9aee4bf45::t_d61fec97d3b3d4 36
+src/main/linear/issue-context/fanout.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 20
+  s_5cc4f9aee4bf45::t_f74a9cd3426212 14,17,27
+src/main/persistence/profile-state/profile-state-startup-secrets.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 95,125,135,155
+  s_5cc4f9aee4bf45::t_c3bfddcfb42c22 93
+src/main/persistence/profile-state/legacy-json/profile-state-legacy-import.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 12,21,34,36,41
+  s_5cc4f9aee4bf45::t_1182ffb16877d5 10
+src/main/runtime/group-chat/group-conversation-host-request.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 14
+src/main/automations/plugin-observation-receiver-restart.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 44,75
+src/main/persistence/loading-store/store-runtime-authored-session-writes.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 47,76,87-88,99-100,111-112,126-127,139-140,157-158,182-183
+  s_5cc4f9aee4bf45::t_ac4e7ae05991b9 34,45
+src/main/persistence/loading-store/loaded-state-parsing.ts
+  s_5cc4f9aee4bf45::t_4094ca3eefb1ef 1,13-14,150-152
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 60,63-64,67-70,73-76,113,119,121,144
+  s_5cc4f9aee4bf45::t_eb6ae1930af32d 59
+src/main/persistence/tracking-repos/persistence-invalid-workspace-layout-purge.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 92,100,110,113-114,124,134
+  s_5cc4f9aee4bf45::t_811eb2a26b7581 69,83
+src/main/runtime/session-tabs/terminal-create-closed-tab-durability.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 30,86
+src/main/ipc/zcode-plan-credentials.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 10-12,14-20
+src/main/jira/site-credential-store.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 173
+  s_5cc4f9aee4bf45::t_435426ea8ba05e 172
+src/main/persistence/loading-store/state-write-round-trip.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 45,51,56,58,61,68,72,76
+  s_5cc4f9aee4bf45::t_dec7a378182a4f 100
+  s_5cc4f9aee4bf45::t_7e554ad968bc86 35,44,80,87,93,97,101-102,104,107-109,112,114
+src/main/runtime/multica/channel-installation-store.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 130-132,227,232-240,244-246
+  s_5cc4f9aee4bf45::t_1fc0dc579a1066 250-251
+  s_5cc4f9aee4bf45::t_4308aeda274d53 115,125,272
+src/main/persistence-missing-local-project-cleanup.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 25,48,60
+src/main/minimax/minimax-cookie-store.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 81,84,87,134,145,148,160,177
+  s_5cc4f9aee4bf45::t_321abca57cc456 74,185,187
+src/main/persistence/applying-settings/persistence-chat-ui-launch-tip-audience.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 37,41,45,52,55,68,82,84,94,96
+  s_5cc4f9aee4bf45::t_d22d4607030ff2 36
+src/main/jme/jme-assistant-replies.ts
+  s_5cc4f9aee4bf45::t_6f74fc40b38bd2 49,77-82,86-87
+  s_5cc4f9aee4bf45::t_4094ca3eefb1ef 95,103,116,179,195,208,214-217
+  s_5cc4f9aee4bf45::t_8b3023b3226467 23,89,91-92
+src/main/automations/assistant-event-task-delivery.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 149
+src/main/jdme-sandbox-slots/owner-task-transport.ts
+  s_30429c100cec99::t_7afd1e3fd40b63 27,44
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 17-19
+src/main/persistence/terminal-topology/terminal-leaf-move-fixture.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 36
+  s_5cc4f9aee4bf45::t_b66a56380c9425 35
+src/main/persistence/tracking-repos/persistence-worktree-meta-and-folder-workspaces.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 552,563,565,570-571,606,608,627,633,635
+  s_5cc4f9aee4bf45::t_90b200858d8850 115,140,180,201,206
+src/main/automations/assistant-task-reference.test.ts
+  s_5cc4f9aee4bf45::t_0e50239bc2dcfc 26-27,31,77-80,124,236-239,247-248
+  s_5cc4f9aee4bf45::t_2ec709039442b0 249-250,259-262
+src/main/browser-passwords/browser-password-store.ts
+  s_5cc4f9aee4bf45::t_2f8b397403add0 75-84,87-91,94,96-102,105-109,112-116,123-135,139,143-183,187,190-191,194,197-205,207,210-213,216-226,229-240,243-248,251-256,280-283,286,288-301,305-310,321,325
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 51-52,61,70,119-122,268,275,311,313
+  s_5cc4f9aee4bf45::t_d2c68a8e2a7b00 1,19,24,38,42,48,50,74,260,263,279,312,314-315,317-320,322-324
+src/main/runtime/multica/role-loan-cloud.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 8,16
+src/main/automations/service-precheck.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 43,50
+src/main/persistence/loading-store/primary-state-writes.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 259-260
+  s_5cc4f9aee4bf45::t_1fc0dc579a1066 34,42
+  s_5cc4f9aee4bf45::t_2c2faf73e2c221 12,30,85,258
+src/main/runtime/role-channel-binding.ts
+  s_5cc4f9aee4bf45::t_dec7a378182a4f 12,40,43
+src/main/runtime/isolated-workspace-persistence.ts
+  s_5cc4f9aee4bf45::t_a9cf8fc59eb88b 52-53
+  s_5cc4f9aee4bf45::t_15bb794a572733 54
+src/main/runtime/rpc/methods/role-lending.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 44,129-131,158-160,187-189,230,244-246,261
+src/main/persistence/profile-state/profile-state-selected-profile-recovery.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 66
+  s_5cc4f9aee4bf45::t_21b4bf87f783ec 45
+src/main/runtime/multica/role-environment-store.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 42,64,66,100,102,104-123,125-130,132-144,146-158
+  s_5cc4f9aee4bf45::t_1fc0dc579a1066 67
+  s_5cc4f9aee4bf45::t_b7847e684a61bd 28,31,95,98-99
+tests/e2e/fixtures/daemon-generation-legacy-close-client.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 155
+src/main/runtime/multica/issue-workspace-material-manifest.ts
+  s_5cc4f9aee4bf45::t_a9cf8fc59eb88b 117-118
+  s_5cc4f9aee4bf45::t_04425496806b75 119
+src/main/persistence/loading-store/primary-state-write-worker.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 30,43,67,75,91
+src/main/persistence/loading-store/profile-state-store-backups.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 70
+  s_5cc4f9aee4bf45::t_acc23d87957e81 73,114,150
+src/main/github/project-account-operations.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 153,156-157
+  s_5cc4f9aee4bf45::t_3ba5c6911ba32a 76,151
+src/main/persistence/loading-store/store-workspace-session-host-removal.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 40,62,75
+  s_5cc4f9aee4bf45::t_453fda4c187f88 30,39
+src/main/ipc/session-window-view-save.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 91
+  s_5cc4f9aee4bf45::t_75847f73120d3e 88-89
+src/main/zcode/zcode-plan-api-key-store.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 58,120,134,137,164,181
+  s_5cc4f9aee4bf45::t_e521aa37ff1ac1 51,189,191
+src/main/orca-profiles/profile-cloud-session-async-owner.test.ts
+  s_5cc4f9aee4bf45::t_2f8b397403add0 8-66
+  s_5cc4f9aee4bf45::t_bcb5f676d2792f 1-7,67-73
+src/main/persistence/profile-state/profile-state-database-rollback-export.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 48,59,80,86
+src/main/linear/teams.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 23,55,81
+  s_5cc4f9aee4bf45::t_f682b9c6df31db 122,197
+src/main/persistence/terminal-topology/persistence-ssh-remote-cli-control-migration.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 57
+  s_5cc4f9aee4bf45::t_83d91e5c24f9c2 55,86,105
+src/main/persistence/loading-store/profile-state-sqlite-authority.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 121,123,131,180-182,185-186,318,326,330,336,339,353,359,364,366,371-372,377,383,399,403,405,410-411,464,476,483,487,489,494-495,507,515,522,526,528,533-534,541,543,555,562,591,598,602,604,607,611,621,628,640,647,651,653,657-658,665,667,702,707-708,710-712,715,718,725,730,732,734-736,739,742,750,762,769-770,778,798,800,822,826-829,833-835
+  s_5cc4f9aee4bf45::t_fe6a76df734231 166
+  s_5cc4f9aee4bf45::t_8244d0496cc7cb 836
+src/main/runtime/terminal/surface/orca-runtime-terminal-close-records.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 41,58,63,66,85,106,129
+  s_5cc4f9aee4bf45::t_b6c80a8024bcba 37
+src/main/persistence/loading-store/store-host-partition-before-unload.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 28,50-57,59,61-66,68-69,83-84
+  s_5cc4f9aee4bf45::t_41e55448f9090b 25
+src/main/persistence/profile-state/profile-state-store-factory.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 36,40,60,62-63
+  s_5cc4f9aee4bf45::t_744471c1115458 33,35
+src/main/persistence/loading-store/store.ts
+  s_5cc4f9aee4bf45::t_72c8eb0b836831 62-64,66-72,75,80-85,96-97,101,104,121
+  s_5cc4f9aee4bf45::t_4094ca3eefb1ef 1,12,42,44,73,231
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 78,132-134,174-175,185-186
+  s_5cc4f9aee4bf45::t_c95cb211e709f8 48,190,194,200,202,214,223,229
+src/main/runtime/multica/issue-remote-native-input.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 55
+src/main/automations/assistant-schedule-end.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 84
+src/shared/secret-storage-policy.ts
+  s_5cc4f9aee4bf45::t_f650ebf2fb3d4d 21,26
+src/main/persistence/persistence-single-serialize.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 61
+src/main/jdme-sandbox-slots/jdme-dots-conversation.ts
+  s_bc94baed5c408a::t_f159b8c598d636 153
+  s_14ce6e44274e30::t_2d9404ee6a2a7f 105
+  s_14ce6e44274e30::t_d5e3d53593e2d7 133
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 10
+  s_76ed623280475f::t_e35c7174beb043 42
+src/main/runtime/role-jme-channels.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 26,69,111,137
+  s_5cc4f9aee4bf45::t_0e50239bc2dcfc 15-16,20,112
+  s_5cc4f9aee4bf45::t_fd99b093f6b705 25
+src/main/runtime/session-tabs/acknowledged-terminal-tab-retirement.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 22,30,46,63,86
+  s_5cc4f9aee4bf45::t_6b2157cbc1da66 14,21
+src/main/orcad/orcad-plaintext-credential-migration.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 45,51,58,63,65,68,73,77,81,83,90,118
+  s_5cc4f9aee4bf45::t_a48b25be21e46d 40
+src/main/automations/assistant-once-wake-fixture.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 20
+src/main/credentials/protected-secret-persistence-concurrency.test.ts
+  s_5cc4f9aee4bf45::t_2bb918c8563ac1 12,16,45,51,53,56,59,81,87,90,95,99,105,109,113,116,122,127,131,135,141,149,157,160-161,164,170,173,176,179,181,184,188
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 17,47,63-71,73,75-79,83,85,100,103,112,124-125,137,139,144-146,151-154,167-168
+src/main/browser-passwords/browser-password-save-prompts.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 42,46,50-57,66,119,121,132,135,138-139
+  s_5cc4f9aee4bf45::t_70a06330298f59 34,39
+src/main/persistence/__fixtures__/wsl-mover/wsl-move-kill-rig.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 90,141
+  s_5cc4f9aee4bf45::t_d5e5f0b8d9f686 78
+src/main/bitbucket/pull-request-creation.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 133
+src/main/persistence/profile-state-cutover-soak.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 76,93-94,98-99,101-103,116,135
+  s_5cc4f9aee4bf45::t_2ad173d627df61 56
+src/main/jdme-sandbox-slots/jdme-dots-migration.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 12
+  s_14ce6e44274e30::t_2f24866e0b3770 41
+src/main/persistence/terminal-topology/terminal-window-pane-detach.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 65,127,141,176,203,233,254-255
+src/main/persistence/tracking-repos/persistence-worktree-meta-host-target-twins.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 60
+  s_5cc4f9aee4bf45::t_74e165a9b344c0 53
+src/main/orca-profiles/profile-cloud-session-store.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 138,176,230-232,272-275
+  s_5cc4f9aee4bf45::t_2f8b397403add0 178
+  s_5cc4f9aee4bf45::t_d89013c428cd04 92,96,103,107,130,135,150,160,166,173-175,182,185,187,281
+src/main/minimax/minimax-credential-commands.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 39,41,46-47,55-57,60-61,77,80,91,93,99,106,109,112,118,121,123,126
+  s_5cc4f9aee4bf45::t_fb8b2b408971d4 29
+src/main/linear/linear-issue-lookups.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 62,104,129-131,155,192
+src/main/persistence/terminal-topology/persistence-ssh-pending-pty-kill.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 38,59,61,75,83
+  s_5cc4f9aee4bf45::t_d0e08698846623 89
+src/main/runtime/session-share-transport.ts
+  s_8f7966db905c98::t_5cd31c25dd8ade 62
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 24
+src/main/ipc/public-feedback.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 28,41
+src/main/runtime/rpc/methods/issue-comment-delivery.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 65
+  s_5cc4f9aee4bf45::t_ea8d9578b55682 84,92
+src/main/runtime/workspaces/metadata/runtime-managed-worktree-metadata-sweep.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 68,83,100,116
+src/main/runtime/multica/issue-managed-ssh.test-fixture.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 70
+src/main/persistence/profile-state/profile-state-section-repair.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 89,119,137,159
+  s_5cc4f9aee4bf45::t_37f38e2760a3e7 87
+src/main/credentials/integration-token-file-cache.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 54
+  s_5cc4f9aee4bf45::t_031a9b3945a2f9 44
+src/main/jira/jira-issue-comments.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 104
+src/main/oxygense/oxygense-task-context.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 10-14,62
+  s_a8334d9bd3ac52::t_11730013f7c932 90
+  s_a8334d9bd3ac52::t_fe6b6d297138bc 42,72
+src/main/ssh/migration-source/orcad-migration-ssh-relay-source.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 33-35,58,64
+  s_5cc4f9aee4bf45::t_e2341c4d367290 30
+src/main/runtime/multica/channel-installation-store.test.ts
+  s_5cc4f9aee4bf45::t_0e50239bc2dcfc 24-25,37,132
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 64,69-70,76,80-82,89,91-93,95,100-102,114-121,125-127,197-199
+  s_5cc4f9aee4bf45::t_94e33ff6df6826 62
+src/main/runtime/group-chat/group-conversation-files.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 53-55
+src/main/speech/openai-transcription-client.ts
+  s_5cc4f9aee4bf45::t_4e4318e36b2e54 93,156
+src/main/runtime/agent-session/lifecycle/structured-agent-session-tab-authority.test-support.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 80,261,264
+  s_5cc4f9aee4bf45::t_14f5ba5b47b66f 78
+src/main/ipc/browser/browser-passwords-ipc.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 47,56-57,62-79,81
+src/main/persistence/terminal-topology/persistence-ssh-remote-pty-leases.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 58,118
+src/main/linear/linear-token-store.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 48-50,58
+src/main/runtime/role-lark-host-flow.test.ts
+  s_5cc4f9aee4bf45::t_4094ca3eefb1ef 147
+  s_5cc4f9aee4bf45::t_f7dd557eb262b3 28,47-50,148-153
+src/main/github/github-project-account.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 251
+  s_5cc4f9aee4bf45::t_1b7fd6d92a29ef 177,249
+src/main/persistence/loading-store/profile-state-direct-flush.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 56,61,71
+  s_5cc4f9aee4bf45::t_3b05bbbf284d4d 48
+src/main/persistence/terminal-topology/duplicate-pty-pane-repair.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 89
+src/main/persistence/profile-state/profile-state-current-json-command.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 117
+  s_5cc4f9aee4bf45::t_2b25146c5f078a 95
+src/main/persistence/persistence-test-harness.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 32,84-86,89,93,95,97
+  s_5cc4f9aee4bf45::t_2b37f84c910776 41
+  s_5cc4f9aee4bf45::t_428267ac38b231 29
+src/main/persistence/persistence-flush-and-save-scheduling.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 205,209,214-215
+  s_5cc4f9aee4bf45::t_3748ceec412d6f 247
+src/main/persistence/migrating-orcad-catalog/persistence-orcad-migration-received-blob-durability.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 108,118,132,144
+  s_5cc4f9aee4bf45::t_b9c831a828373b 35
+src/main/persistence/moving-wsl-projects/wsl-move-two-desktops.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 99
+  s_5cc4f9aee4bf45::t_9fa11d5a2c5371 96
+src/main/lark/lark-registration-sessions.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 167
+src/main/runtime/terminal/surface/orca-runtime-terminal-surface-close.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 83,92,97,100,128,140,168
+  s_5cc4f9aee4bf45::t_969ec30a1b5926 79
+src/main/persistence/migrating-orcad-catalog/persistence-orcad-migration-wsl-generation-reuse.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 61,80,96-97
+src/main/runtime/structured-agent-launch-sources.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 30-31,37
+  s_a8334d9bd3ac52::t_fe6b6d297138bc 36
+src/main/ipc/jd-sso-handlers.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 33
+src/main/lark/lark-ws-consumer.ts
+  s_5cc4f9aee4bf45::t_982392e3a1e1b5 18,27,59,68
+src/main/orca-profiles/profile-cloud-org-selection.ts
+  s_5cc4f9aee4bf45::t_54c36112e98e5a 65-119
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 29,59
+  s_5cc4f9aee4bf45::t_a08d736a7170e4 1-12,120
+src/main/linear/issue-context/relations.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 21
+src/main/runtime/session-tabs/terminal-retirement-async-durability.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 22,28,45,64,79,97,113
+  s_5cc4f9aee4bf45::t_31555c7f7d8ccb 15,21
+src/main/orca-profiles/profile-cloud-session-owner.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 304,308,313-314
+  s_5cc4f9aee4bf45::t_81488e169c285f 102,141,157,200,247,294,317-320
+  s_5cc4f9aee4bf45::t_93fa9f161612bc 162,179-197
+  s_5cc4f9aee4bf45::t_06d1c116371b0f 1,42-43,81,84,88-101,114,118,120-140,153-156,158-160,198-199,205,211-245,259,265-293,298,303
+src/main/persistence/loading-store/profile-state-temp-cleanup-lifetime.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 77
+  s_5cc4f9aee4bf45::t_5b3baefb6bd003 78
+src/main/runtime/rpc/methods/accounts/usage-credentials.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 30,39-40,49,58-59,77,87,96
+  s_5cc4f9aee4bf45::t_81488e169c285f 86
+src/main/runtime/runtime-issue-jme.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 20,22,27,43
+  s_5cc4f9aee4bf45::t_e178637a6cc953 48
+src/main/runtime/mission/mission-folder-instance.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 21,36,47,49,55,79
+  s_5cc4f9aee4bf45::t_25314621370196 20
+src/main/browser-passwords/browser-password-guest-service.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 74,76,91,93,122-124,127,132-136,145-146,152-153,159-160,166-167,173-174,177,180-181,194-195,206,210,215-216,274,281
+  s_5cc4f9aee4bf45::t_adf19b2835175b 1,73,288-289,292-294,314
+src/main/browser-passwords/browser-password-vaults.test.ts
+  s_5cc4f9aee4bf45::t_2f8b397403add0 56
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 40-43,61
+  s_5cc4f9aee4bf45::t_60d029eda39957 32,34,37-38,48-49
+src/main/automations/assistant-event-receipt.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 94
+  s_5cc4f9aee4bf45::t_0e50239bc2dcfc 26-27,31,38,60,81,98,151,154,159,168
+  s_5cc4f9aee4bf45::t_ab0929d1882782 169-171,182,195,229,254,271,278,284,286
+src/main/persistence/persistence-async-write-syscalls.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 160
+src/main/wsl/orcad/wsl-orcad-update-move-hold-driver.test.ts
+  s_5cc4f9aee4bf45::t_9fa11d5a2c5371 167
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 172
+src/main/persistence/tracking-repos/persistence-worktree-lineage-and-backups.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 195,208,210,219,234-235,240-246,258,265,278-279,287,293-295,300,311
+  s_5cc4f9aee4bf45::t_a9cf8fc59eb88b 197
+  s_5cc4f9aee4bf45::t_3ff535bb4152f1 124,180,207
+src/main/bitbucket/client.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 75,171
+src/main/runtime/mobile-cloud-relay/account-relay-peers.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 92
+  s_5cc4f9aee4bf45::t_dec7a378182a4f 138
+  s_1853101b390ec6::t_989736f1176003 152
+  s_5cc4f9aee4bf45::t_3792688976c793 94-95,117,119,187
+src/main/credentials/saved-credential-readability.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 36-38,40,48-49,56-57
+src/main/persistence/moving-wsl-projects/wsl-move-driver-fault-injection.test.ts
+  s_5cc4f9aee4bf45::t_9fa11d5a2c5371 74
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 75,80,84,107,131
+src/main/plugins/workers/plugin-host-method-bindings.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 87-98
+  s_5cc4f9aee4bf45::t_425c1236b17162 99,193,200,203
+src/main/persistence/migrating-orcad-catalog/persistence-orcad-migration-terminal-restore-hints.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 153,159,165-166,171,182,184,191,198,204
+  s_5cc4f9aee4bf45::t_e4b79c76a1d909 37
+src/main/runtime/multica/issue-attachment-conflict-read.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 38
+src/main/browser-passwords/browser-password-store.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 56,71,86-89,91,94-95,107-110,117-119,127-128,133,138-140,148,150-159,167-168
+  s_5cc4f9aee4bf45::t_bd2c52613fb088 62,90,111
+  s_5cc4f9aee4bf45::t_836848a0b9e7a6 45-55,115
+src/main/orca-profiles/profile-cloud-service-connect-overlap.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 131-133,148-150,205
+src/main/runtime/multica/issue-review-directory-routing.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 72,75-77
+src/main/linear/linear-integration-disabled.test.ts
+  s_75bd3633b678a3::t_01a2d6d048b69b 33
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 34-36
+src/main/automations/assistant-schedule-window.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 73
+src/main/jdme-sandbox-slots/owner-task-service.ts
+  s_30429c100cec99::t_7afd1e3fd40b63 32,45
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 16
+  s_26df9c168a2335::t_cdd4e69d9d3358 58
+  s_5cc4f9aee4bf45::t_3f404e45a0bca4 46
+src/main/orcad/orcad-profile-auth.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 49
+  s_5cc4f9aee4bf45::t_dafe7132c8bacd 47
+src/main/ssh/targets/ssh-target-orcad-preflight.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 37,67-68,75,77
+  s_5cc4f9aee4bf45::t_99c5365d3cc683 31,34
+src/main/persistence/loading-store/ssh-lease-recovery-operations.ts
+  s_5cc4f9aee4bf45::t_dec7a378182a4f 124
+src/main/joyspace/joyspace-project-space.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 94,149
+src/main/runtime/rpc/methods/chat-session.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 43
+src/main/persistence/persistence-protected-secret-write-race.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 65
+src/main/rate-limits/service/service-state.ts
+  s_5cc4f9aee4bf45::t_4e4318e36b2e54 117
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 118-123
+src/main/runtime/lark-channel-replies.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 20
+  s_5cc4f9aee4bf45::t_2fdcc97a1eb47d 10-11,27
+src/main/persistence/tracking-repos/persistence-workspace-session-scrollback.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 77,107
+src/main/persistence/tracking-repos/persistence-worktree-name-retirement.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 56,68
+  s_5cc4f9aee4bf45::t_460e12d9d7b36f 100
+src/main/plugins/plugin-package-service.ts
+  s_5cc4f9aee4bf45::t_f6d1ad34793923 11
+  s_5cc4f9aee4bf45::t_23440aca5ee455 10,27,43,67
+src/main/runtime/workspaces/session-hosts/runtime-workspace-session-flush.ts
+  s_5cc4f9aee4bf45::t_3c012adb6d23d5 11
+src/main/oxygense/oxygense-task-context.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 47-48,66-70,97-101
+  s_a8334d9bd3ac52::t_c235916461b4ff 45-46,60-63,71,75,88-89,102
+src/main/ipc/wsl/wsl-move-release-here-move-race.test.ts
+  s_5cc4f9aee4bf45::t_9fa11d5a2c5371 53
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 56
+src/main/persistence/terminal-topology/terminal-leaf-move.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 48,107,126,156,167,169,188,218,240-241
+src/main/persistence/profile-state/profile-state-authority-bootstrap.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 74,160,162,164-167
+  s_5cc4f9aee4bf45::t_81488e169c285f 55,57
+src/main/persistence/persistence-remote-session-startup.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 77,83-84,87,89
+  s_5cc4f9aee4bf45::t_02ced69d3b3168 75
+src/main/credentials/integration-credential-file.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 39-40,127,130,137
+src/main/ipc/profiles/orca-profiles.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 152-155
+src/main/runtime/multica/issue-initial-attachments.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 112
+src/main/persistence/loading-store/profile-state-selective-write.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 31,67,72,87
+  s_5cc4f9aee4bf45::t_5cd850f198109a 24,30
+src/main/runtime/session-tabs/host-terminal-close-persistence-durability.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 42
+src/main/runtime/rpc/methods/plugin-packages.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 41,47-48
+  s_5cc4f9aee4bf45::t_5a4ccfbbd436ae 40
+src/main/credentials/protected-secret-persistence.ts
+  s_5cc4f9aee4bf45::t_f650ebf2fb3d4d 71-72,82,91-93,96,136,154,157,161,202
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 129,149-153,174,193-197
+src/main/jme/cloud-dots-channel.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 39
+  s_5cc4f9aee4bf45::t_9612409197c692 46
+src/main/persistence/terminal-topology/persistence-empty-root-layout-load.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 45,60,83-90,98-100,102-104,109-110
+  s_5cc4f9aee4bf45::t_4e79fac4bea63b 39
+src/main/persistence/loading-store/legacy-opencode-go-api-key-migration.ts
+  s_5cc4f9aee4bf45::t_bf901e907e6826 14,77
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 45,65
+  s_5cc4f9aee4bf45::t_4e4318e36b2e54 13,63
+  s_5cc4f9aee4bf45::t_a7035a03a39246 27,30,53,56
+src/main/orcad/orcad-ssh.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 60
+  s_5cc4f9aee4bf45::t_a996d54f466318 51
+src/main/rate-limits/service/service-fetch-targets.ts
+  s_5cc4f9aee4bf45::t_4e4318e36b2e54 189,197,217,244
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 220,247
+src/main/runtime/runtime-rpc-mobile-role-jme.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 86
+src/main/runtime/multica/issue-remote-native-input.test-fixture.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 109
+src/main/jira/jira-issue-create-metadata.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 31,71,124,151,186
+src/main/persistence/moving-wsl-projects/wsl-move-retention.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 105
+  s_5cc4f9aee4bf45::t_c64f6701e02000 103,126,158,176,236,250,264,295,312
+src/main/persistence/preferences/persistence-onboarding-language-cohort.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 39,46,52,55,72-73,75
+src/main/ipc/repos/folder-workspace-attachment-handlers.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 52,68-69,83,101,118
+src/main/persistence/terminal-topology/persistence-tab-terminal-pane-binding-load.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 84
+  s_5cc4f9aee4bf45::t_8426125dfc4e03 53,60,74
+src/main/ipc/renderer-shutdown-checkpoint-sleep-records.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 91
+  s_5cc4f9aee4bf45::t_865ccc46555354 86,89
+tests/e2e/linear-cli-recovery.unit.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 305
+src/main/runtime/multica/role-archive-side-effects.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 24-26,30-32,60-62
+  s_0ad75cbb6b5674::t_3d2abd07155dd9 85
+tests/e2e/helpers/automation-chat-reuse-test-harness.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 56
+src/main/jme/jme-assistant-channels.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 28,87,114-115,125,143,153-154,184,201-202
+  s_5cc4f9aee4bf45::t_0e50239bc2dcfc 16-17,21,36,48,116,118,126,133,164,166,173,219
+  s_5cc4f9aee4bf45::t_8dcd5814aa8df4 27,86,124,142,183
+src/main/plugins/plugin-secrets-store.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 66-67
+src/main/runtime/session-tabs/acknowledged-terminal-tab-retirement-main-close.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 26,43,58,73,84
+  s_5cc4f9aee4bf45::t_658568aef34fa9 16,25
+src/main/orca-profiles/profile-cloud-session-refresh-rotation.test.ts
+  s_5cc4f9aee4bf45::t_81488e169c285f 136,139
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 151
+  s_5cc4f9aee4bf45::t_c47037f58a0467 97-98
+src/main/persistence/migrating-orcad-catalog/orcad-retained-source-changes.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 71
+  s_5cc4f9aee4bf45::t_6b9df6d34e6fd1 69
+src/main/runtime/terminal/stop/terminal-intentional-stop-exit.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 59,77,142,153,189-190,202,221,252
+  s_5cc4f9aee4bf45::t_a57d920a2fa2e8 56
+src/main/runtime/multica/issue-work-method-final-acceptance.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 172,235,276,598
+src/main/linear/linear-project-collection-read.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 26
+src/main/runtime/session-share-grants.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 29
+src/main/runtime/workspaces/metadata/runtime-managed-worktree-metadata-wsl-move.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 88
+  s_5cc4f9aee4bf45::t_1890d2fe31b952 86
+src/main/speech/model-manager.ts
+  s_5cc4f9aee4bf45::t_4e4318e36b2e54 41,107
+src/shared/secret-store.ts
+  s_5cc4f9aee4bf45::t_f650ebf2fb3d4d 16-17,19
+src/main/browser-passwords/browser-password-save-prompts.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 80
+  s_5cc4f9aee4bf45::t_9225a820fca154 43-44,74-75,77,79
+src/main/persistence/migrating-orcad-catalog/orcad-migration-automation-run-history.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 41,44
+src/main/runtime/rpc/methods/role-environment.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 28
+src/main/credentials/protected-secret-persistence.test.ts
+  s_5cc4f9aee4bf45::t_2bb918c8563ac1 42,52,60,68,74
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 24,29,37,45,55,69
+src/main/persistence/profile-state/profile-state-recovery-crash-boundaries.test.ts
+  s_5cc4f9aee4bf45::t_81488e169c285f 304,321,387,390,408-409,451-452,462,477,485
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 264-267,270-271,289
+  s_5cc4f9aee4bf45::t_5a47123f7a0ea7 294
+src/main/linear/mcp-issue-list.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 66,120,123,125,130
+src/main/runtime/session-tabs/acknowledged-terminal-tab-retirement-fixture.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 38
+  s_5cc4f9aee4bf45::t_f132bf1f9da10b 32
+src/main/persistence/migrating-orcad-catalog/persistence-local-only-worktree-meta.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 49,69-77,83
+  s_5cc4f9aee4bf45::t_0a5dc3c3f2f765 38
+src/main/magpie/joycode-credential.ts
+  s_57036027f2cbbd::t_a1beded9901889 52,96
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 49,65
+src/main/runtime/assistant-deletion-automations.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 124
+src/main/automations/runtime-automation-memory.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 132
+src/main/ssh/migration-source/orcad-migration-source-fence.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 44,73,93,109,126
+  s_5cc4f9aee4bf45::t_7507359548d51e 40
+src/main/persistence/migrating-orcad-catalog/orcad-source-export.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 70,86-87,96-97,125-126,143-144,156-157
+  s_5cc4f9aee4bf45::t_60b93547a00948 66
+src/main/browser-passwords/browser-password-vault-file.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 89,93,96,98,102,107,114,199,201,215
+  s_5cc4f9aee4bf45::t_7098dc97d9eddd 73,76,79,85,88,225,228,233,298-304
+src/main/persistence/profile-state/profile-state-authority-bootstrap.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 63,103,124,138,146,169-171,177,181,184,193,202,215,225,233,236,243,247,255,266,274,279,283,312
+  s_5cc4f9aee4bf45::t_51d20fb1ad1bc3 57,60,62,320,324
+src/main/host/local-file-business-consumers.test.ts
+  s_5cc4f9aee4bf45::t_2bb918c8563ac1 32,44,51,110,116,122,127,133,165,167
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 34,42,47,56-57,67,69,78-80,93,103,112,119,129,139,143-145,152,155-159
+  s_5cc4f9aee4bf45::t_7a99d324926a66 54,160
+tests/e2e/automation-save-fallback.unit.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 36,90
+src/main/runtime/terminal/surface/wsl-distro-loss-exit-retention.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 18
+  s_5cc4f9aee4bf45::t_2eceac18d2898a 10
+src/main/workspaces/catalog/worktree-identity-persistence.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 27,39-40,47,49,55-56,60,67,73,82-83,87,109,116,118,127-128,140,146-147,165,172-173,185,196-197,212,218,221,225,233,235,250,253,268,278,281,285,303
+  s_5cc4f9aee4bf45::t_a40db8750a6f44 26,305
+src/main/runtime/rpc/methods/role-discovery.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 25-28,40,59,70,80
+src/main/runtime/role-channel-conversations.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 89
+src/main/persistence/migrating-orcad-catalog/persistence-orcad-migration-blobs.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 56,62
+tests/e2e/fixtures/daemon-generation-profile-store.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 9-15
+  s_5cc4f9aee4bf45::t_c8e78e3e12f020 6
+src/main/jd-sso/jdme-orca-session-store.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 71-73
+  s_5cc4f9aee4bf45::t_276f9c172f2be8 137
+  s_0dbbb747af1761::t_7d987685692ab8 110,118
+src/main/automations/assistant-watchdog.test.ts
+  s_5cc4f9aee4bf45::t_0e50239bc2dcfc 4,16-17,21,46,49,75-78,113,130,155,167
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 67
+  s_4937023feae624::t_3acc15725b8d9e 80-81
+src/main/runtime/session-share-cloud.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 10,15
+src/main/host/local-file-secret-store.test.ts
+  s_5cc4f9aee4bf45::t_2bb918c8563ac1 44,57,62,76,85,102,104,122,131,138
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 46,50,59-60,63-66,71-73,78,80-82,87,91-93,98-100,116-118,126-128,140,143-145,151-153,158-161
+  s_5cc4f9aee4bf45::t_fe6a76df734231 68,157
+src/main/persistence/persistence-cohort-and-identity-migration.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 188
+  s_5cc4f9aee4bf45::t_396eed1441bd03 93,129,161,183
+src/main/jira/jira-project-queries.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 40
+src/main/host-repo-catalog-snapshot/host-repo-catalog-snapshot.test.ts
+  s_5cc4f9aee4bf45::t_40782af6fbc5b4 67,117,119,126,128,154,156,173,176,184,188,191
+  s_5cc4f9aee4bf45::t_15127d9526ac15 66
+src/main/antigravity/native-account-launch.ts
+  s_5cc4f9aee4bf45::t_91b8a5b43c1759 33
+src/main/artifacts/artifact-cloud-service.test.ts
+  s_5cc4f9aee4bf45::t_d65d32e02b7339 317
+src/main/automations/automation-skip-coalescing.test.ts
+  s_5cc4f9aee4bf45::t_40c1362bd45b89 85,215
+src/main/browser-passwords/browser-password-frame-authority.ts
+  s_5cc4f9aee4bf45::t_471af0e431c351 1-17
+src/main/browser-passwords/browser-password-picker-keyboard.ts
+  s_5cc4f9aee4bf45::t_5b553aa7af9a90 17,28
+src/main/browser-passwords/browser-password-vault-access.ts
+  s_5cc4f9aee4bf45::t_0433cbccde6dff 43,45,51
+src/main/browser-passwords/browser-password-vaults.ts
+  s_5cc4f9aee4bf45::t_efb0f64fec380e 37,39,45,53,56
+src/main/browser/sessions/profiles/browser-profile-owned-stores.ts
+  s_5cc4f9aee4bf45::t_5ec18f42961ab5 6,8
+src/main/jd-sso/jdme-account-fetch.test.ts
+  s_5cc4f9aee4bf45::t_23e12cbe5bf42d 90,109
+src/main/jd-sso/jdme-account-fetch.ts
+  s_5cc4f9aee4bf45::t_0d0038f944317e 19,22,41,60
+src/main/jira/attachments/image-read.ts
+  s_5cc4f9aee4bf45::t_b7f278c80e3218 14
+src/main/jira/client.test.ts
+  s_5cc4f9aee4bf45::t_ad317e66556c4c 341,364,420-423,429-430,443,451,454,468,478,484
+src/main/jira/jira-issue-mutations.ts
+  s_5cc4f9aee4bf45::t_707a39df30d006 33,86,160
+src/main/lark/lark-ws-connection.ts
+  s_5cc4f9aee4bf45::t_7e44d9a40a5fb6 11,17,50-53,61,78
+src/main/linear/client.test.ts
+  s_5cc4f9aee4bf45::t_079c0388b10c3a 168,364,383-385,391-392,401,409,412,424,434,437,440,452,461
+src/main/linear/issue-relation-write.ts
+  s_5cc4f9aee4bf45::t_a878193819c307 34
+src/main/linear/linear-issue-comments.ts
+  s_5cc4f9aee4bf45::t_83582ae94a361f 35,76,127,157,181,258
+src/main/linear/linear-issue-mutations.ts
+  s_5cc4f9aee4bf45::t_d25b6cdf5ab58c 40,109,173,238
+src/main/linear/linear-project-team-queries.ts
+  s_5cc4f9aee4bf45::t_944e77d6369fa5 25
+src/main/orca-profiles/new-profile-state.test.ts
+  s_5cc4f9aee4bf45::t_3bf5b19b6d62ac 52,97,101,104,108,111
+src/main/orca-profiles/profile-cloud-dev-service.ts
+  s_5cc4f9aee4bf45::t_24bd4a793d3f55 26,29,31,35,39-40,45,49,52,55,64,71,75,78,87
+src/main/orca-profiles/profile-cloud-session-store.test.ts
+  s_5cc4f9aee4bf45::t_f5c901bd9026a3 82-83,90,102-103,110,124-125,127,131,147-149,157,169
+src/main/orcad/orcad-managed-account.ts
+  s_5cc4f9aee4bf45::t_ee2c69f8a27494 28
+src/main/persistence/applying-settings/persistence-automation-extra-agent-args.test.ts
+  s_5cc4f9aee4bf45::t_b57c68b7ecf1f9 67,160
+src/main/persistence/applying-settings/persistence-native-chat-appearance.test.ts
+  s_5cc4f9aee4bf45::t_669c1bd258735d 26,44,48
+src/main/persistence/applying-settings/persistence-nested-worker-depth-default.test.ts
+  s_5cc4f9aee4bf45::t_ea40712bca5455 46
+src/main/persistence/applying-settings/persistence-settings-ui-defaults.test.ts
+  s_5cc4f9aee4bf45::t_14d087cd812e34 79,96,117,122,207,226,276,297,304
+src/main/persistence/applying-settings/persistence-source-control-ai-migration.test.ts
+  s_5cc4f9aee4bf45::t_c4e3eeffde2069 70,74,152,276,395,501
+src/main/persistence/loading-store/primary-state-write-local.ts
+  s_5cc4f9aee4bf45::t_8a2235c882d6fe 8,10-11,26-28,43-44,48,52,59,69,71,75
+src/main/persistence/loading-store/profile-state-worker-secret-retention.spec.ts
+  s_5cc4f9aee4bf45::t_66ccb29c04beec 94
+src/main/persistence/loading-store/ssh-reattach-pane-cardinality.test.ts
+  s_5cc4f9aee4bf45::t_1c5d020480fae2 46
+src/main/persistence/loading-store/store-runtime-state.ts
+  s_5cc4f9aee4bf45::t_86019295bfbd05 100
+src/main/persistence/migrating-orcad-catalog/persistence-orcad-migration-shell-history-fixture.ts
+  s_5cc4f9aee4bf45::t_49f40a831e38ee 15
+src/main/persistence/terminal-topology/persistence-cross-host-pane-identity.test.ts
+  s_5cc4f9aee4bf45::t_d718ef0fe6088c 94,117
+src/main/persistence/terminal-topology/persistence-pane-alias-selective-saves.test.ts
+  s_5cc4f9aee4bf45::t_d02a6e56f5eacd 97
+src/main/persistence/terminal-topology/persistence-split-pane-incarnation.test.ts
+  s_5cc4f9aee4bf45::t_d06def8fb5db16 204
+src/main/persistence/tracking-repos/persistence-deregistered-repo-residue.test.ts
+  s_5cc4f9aee4bf45::t_93ab406168a8f9 110,140,181,207
+src/main/persistence/tracking-repos/persistence-folder-workspace-notes.test.ts
+  s_5cc4f9aee4bf45::t_454797823af0bc 159,173,187,210,238,260,275,294
+src/main/persistence/tracking-repos/persistence-repo-lifecycle.test.ts
+  s_5cc4f9aee4bf45::t_5d113f52931f26 96,233,256
+src/main/persistence/tracking-repos/persistence-workspace-attachments.test.ts
+  s_5cc4f9aee4bf45::t_bd627a2f587e68 93,109,146,150,174
+src/main/persistence/tracking-repos/persistence-workspace-status-workflow.test.ts
+  s_5cc4f9aee4bf45::t_b5383b20db7f71 91
+src/main/persistence/tracking-repos/persistence-worktree-visibility.test.ts
+  s_5cc4f9aee4bf45::t_1fd86cc7e7e46d 96
+src/main/plugins/plugin-local-secrets-concurrency.test.ts
+  s_5cc4f9aee4bf45::t_0b4a0595cf9059 1-22
+src/main/rate-limits/service/service-full-cycle-preparation.ts
+  s_5cc4f9aee4bf45::t_868b931f6aea0f 99,105,136
+src/main/runtime/agent-session/launch/structured-agent-launch-sources-contract.ts
+  s_5cc4f9aee4bf45::t_ae860ce2fcbc68 1-56
+src/main/runtime/construction/runtime-store-contract.ts
+  s_5cc4f9aee4bf45::t_354d18195b1c37 68
+src/main/runtime/lark-installation-context.ts
+  s_5cc4f9aee4bf45::t_ecf584c0eaba70 5,11-12
+src/main/runtime/multica/cloud-workspace-publish.test-fixture.ts
+  s_5cc4f9aee4bf45::t_648a401b5383a7 7,17
+src/main/runtime/role-lark-channels.ts
+  s_5cc4f9aee4bf45::t_e8a470653f0ea0 68-69
+src/main/runtime/role-lark-dots-channel.ts
+  s_5cc4f9aee4bf45::t_8570b654a20015 45
+src/main/runtime/role-loan-authorization.ts
+  s_5cc4f9aee4bf45::t_3bdad5837ead23 53
+src/main/runtime/rpc/methods/group-chat.ts
+  s_5cc4f9aee4bf45::t_76f510495eacef 53,56
+src/main/runtime/rpc/methods/oxygense-execution.ts
+  s_5cc4f9aee4bf45::t_f3e48ea9413f6c 33,45
+src/main/runtime/rpc/methods/role-channels.ts
+  s_5cc4f9aee4bf45::t_2c7d6a3af149ba 89
+src/main/runtime/runtime-assistant-automations.ts
+  s_5cc4f9aee4bf45::t_c62312b861f5e8 19,93,95-98
+src/main/runtime/runtime-assistant-monitor-source.ts
+  s_5cc4f9aee4bf45::t_a23437da1806a1 20
+src/main/shared-context/account-session.ts
+  s_5cc4f9aee4bf45::t_0a12ea4669964b 56
+src/main/startup/main-process-account-services.ts
+  s_5cc4f9aee4bf45::t_ece0b54f11a820 32,73
+src/main/startup/main-process-quit.ts
+  s_5cc4f9aee4bf45::t_54d8d45b1b9e74 79,89
+src/main/startup/main-process-ready-runtime.ts
+  s_5cc4f9aee4bf45::t_eae9801eada307 65
+src/main/updater/updater.wsl-move-install-hold-driver.test.ts
+  s_5cc4f9aee4bf45::t_9d91df39f38cde 97
+src/main/window/createMainWindow.ts
+  s_5cc4f9aee4bf45::t_1bbbd55f94b588 170,178
+tests/e2e/session-handoff-acceptance-app.test-fixture.ts
+  s_5cc4f9aee4bf45::t_8169735e49cf2c 25,51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "852e21c81b0423ae3155769e1585159b9ea8ec65",
+  "prompts": {},
+  "sessions": {
+    "s_0ad75cbb6b5674": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6638d970-f63a-4e95-8561-c01fcd683441",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_0dbbb747af1761": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1762e-d6e5-7700-ba0b-b43134bff84c",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    },
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_1853101b390ec6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cbf3-23ef-7532-8d12-562523b0507f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_26df9c168a2335": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca41-6c5b-7cf1-b061-de2be1b3becd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_30429c100cec99": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca2c-ec70-79a2-a682-bd488b2911e1",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_57036027f2cbbd": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "79a59ece-93da-498f-bb34-071eed42eea3",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_5a76b34ff46362": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19130-879b-7c51-90d1-c9807796c9da",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
+    "s_75bd3633b678a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13428-f0b7-70b3-aec6-76e48dedf588",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_76ed623280475f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b34d-56b0-7151-8799-be2e2a711842",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_8f7966db905c98": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ab1d-f753-7f71-bc7e-5fc2e2141939",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a8334d9bd3ac52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa88-eb1a-78e3-87be-e65cf3c43e95",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_bc94baed5c408a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b1a6-09cc-7140-a939-17da26e248cd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_f8d244c95fa735": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a181a6-85da-7c83-a5a3-ff274497c1fe",
+        "model": "gpt-6"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

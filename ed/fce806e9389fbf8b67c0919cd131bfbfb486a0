@@ -1,0 +1,226 @@
+.gitattributes
+  h_851b282587dcc2 94-95
+.oxfmtrc.json
+  h_851b282587dcc2 26-28
+.oxlintrc.json
+  h_851b282587dcc2 502-503
+config/build-plugins/react-compiler.ts
+  h_851b282587dcc2 25-30
+config/oxlint-anti-slop.json
+  h_851b282587dcc2 21
+config/oxlint-code-quality-casting.json
+  h_851b282587dcc2 16-22
+config/oxlint-code-quality-native-plugins.json
+  h_851b282587dcc2 46-52
+config/oxlint-code-quality-type-aware.json
+  h_851b282587dcc2 35-41
+config/oxlint-dead-classes.json
+  h_851b282587dcc2 63,78,86,88
+config/oxlint-design-system.json
+  h_851b282587dcc2 53,63,65
+config/oxlint-js-plugins.json
+  h_851b282587dcc2 56
+config/oxlint-performance-audit-type-aware.json
+  h_851b282587dcc2 20
+config/oxlint-performance-audit.json
+  h_851b282587dcc2 48
+config/oxlint-react-doctor.json
+  h_851b282587dcc2 60-66
+config/oxlint-zod-prefer-lazy-ratchet.json
+  h_851b282587dcc2 24
+config/scripts/preflight/changed-checks/check-changed-code-quality.mjs
+  h_851b282587dcc2 19
+config/scripts/preflight/changed-checks/check-changed-selection.mjs
+  h_851b282587dcc2 229-238,262-269
+config/scripts/vskill-vendor/check.mjs
+  h_851b282587dcc2 1-124
+config/scripts/vskill-vendor/cli.mjs
+  h_851b282587dcc2 1-26
+config/scripts/vskill-vendor/closure.mjs
+  h_851b282587dcc2 1-50
+config/scripts/vskill-vendor/hash.mjs
+  h_851b282587dcc2 1-10
+config/scripts/vskill-vendor/policy.mjs
+  h_851b282587dcc2 1-142
+config/scripts/vskill-vendor/sync.mjs
+  h_851b282587dcc2 1-136
+config/scripts/vskill-vendor/theme.mjs
+  h_851b282587dcc2 1-83
+config/tsconfig.tc.web.json
+  h_851b282587dcc2 134-135
+config/vitest.config.ts
+  h_851b282587dcc2 133
+docs/reference/vskill-skill-studio-vendoring.md
+  h_851b282587dcc2 1-83
+package.json
+  h_851b282587dcc2 245
+resources/licenses/vskill/README.md
+  h_851b282587dcc2 1-43
+resources/licenses/vskill/vendored-source-manifest.json
+  h_851b282587dcc2 1-298
+src/cli/agents/baymax-session.ts
+  h_851b282587dcc2 30-31,111,118-122,126,131-132,134-135,162-163,174-176,182
+src/main/runtime/rpc/methods/skills/official-skill-maintenance.ts
+  h_851b282587dcc2 19-24
+src/main/skills/tool-center/official-skill-maintenance-publish.ts
+  h_851b282587dcc2 1-3,12-16,24-29,31,40-41,49-50,60-61,64,73,82-83,87-92,94,99-100,109,113-117,119
+src/main/skills/tool-center/official-skill-maintenance-worktree.ts
+  h_851b282587dcc2 2-3,10-11,13-17,22-26,33-35,38,40-48,60-61,64-94,97-119,121-122,133-134,143-178,180
+src/main/skills/tool-center/official-skill-maintenance.ts
+  h_851b282587dcc2 7-8,14-16,20-22,25-62,66-67,74,77-79,84-96,98-176,179,183
+src/main/skills/tool-center/official-skill-test-generation.ts
+  h_851b282587dcc2 1-116
+src/main/skills/tool-center/official-skill-test-judge.test.ts
+  h_851b282587dcc2 1-49
+src/main/skills/tool-center/official-skill-test-judge.ts
+  h_851b282587dcc2 1-87
+src/main/skills/tool-center/official-skill-test-model-reply.ts
+  h_851b282587dcc2 1-36
+src/main/skills/tool-center/official-skill-test-run-history.test.ts
+  h_851b282587dcc2 1-64
+src/main/skills/tool-center/official-skill-test-run-history.ts
+  h_851b282587dcc2 1-94
+src/main/skills/tool-center/official-skill-test-run.ts
+  h_851b282587dcc2 1-171
+src/renderer/src/assets/main.css
+  h_851b282587dcc2 27-28
+src/renderer/src/components/skills/maintenance/OfficialSkillMaintenance.tsx
+  h_851b282587dcc2 1,3,5-10,21-24,26-29
+src/renderer/src/components/skills/maintenance/SkillStudioBackButton.tsx
+  h_851b282587dcc2 1-2,4,6-9,11-12,15,17-35
+src/renderer/src/components/skills/maintenance/SkillStudioFeedback.tsx
+  h_851b282587dcc2 1-11,13,15-17,19-21,23-25,27-81,83-90,92,94-103,105-108
+src/renderer/src/components/skills/maintenance/SkillStudioHistory.tsx
+  h_851b282587dcc2 1-96
+src/renderer/src/components/skills/maintenance/SkillStudioRelease.tsx
+  h_851b282587dcc2 1-12,14,16,18-27,29-38,41-70,73-77,80-117,119-154
+src/renderer/src/components/skills/maintenance/SkillStudioShell.tsx
+  h_851b282587dcc2 1-215
+src/renderer/src/components/skills/maintenance/SkillStudioWorkspace.tsx
+  h_851b282587dcc2 1-286
+src/renderer/src/components/skills/maintenance/skill-studio-maintenance-rpc.ts
+  h_851b282587dcc2 1-28
+src/renderer/src/components/skills/maintenance/skill-studio-repro-case.ts
+  h_851b282587dcc2 1-38
+src/renderer/src/components/skills/maintenance/skill-studio-view.ts
+  h_851b282587dcc2 1-22
+src/renderer/src/components/skills/maintenance/vskill-adapter/ai-edit-bar.tsx
+  h_851b282587dcc2 1-8
+src/renderer/src/components/skills/maintenance/vskill-adapter/api.ts
+  h_851b282587dcc2 1-29
+src/renderer/src/components/skills/maintenance/vskill-adapter/bridge.ts
+  h_851b282587dcc2 1-58
+src/renderer/src/components/skills/maintenance/vskill-adapter/case-history.ts
+  h_851b282587dcc2 1-36
+src/renderer/src/components/skills/maintenance/vskill-adapter/config-context.tsx
+  h_851b282587dcc2 1-8
+src/renderer/src/components/skills/maintenance/vskill-adapter/parameter-store-panel.tsx
+  h_851b282587dcc2 1-8
+src/renderer/src/components/skills/maintenance/vskill-adapter/publish-button.tsx
+  h_851b282587dcc2 1-9
+src/renderer/src/components/skills/maintenance/vskill-adapter/render-markdown.ts
+  h_851b282587dcc2 1-177
+src/renderer/src/components/skills/maintenance/vskill-adapter/skill-improve-panel.tsx
+  h_851b282587dcc2 1-9
+src/renderer/src/components/skills/maintenance/vskill-adapter/studio-context.tsx
+  h_851b282587dcc2 1-16
+src/renderer/src/components/skills/maintenance/vskill-adapter/use-git-remote.ts
+  h_851b282587dcc2 1-11
+src/renderer/src/components/skills/maintenance/vskill-adapter/use-publish-tenant.ts
+  h_851b282587dcc2 1-7
+src/renderer/src/components/skills/maintenance/vskill-adapter/use-studio-bridge.ts
+  h_851b282587dcc2 1-13
+src/renderer/src/components/skills/maintenance/vskill-adapter/vskill-panels.css
+  h_851b282587dcc2 1-44
+src/renderer/src/components/skills/maintenance/vskill-adapter/vskill-theme.css
+  h_851b282587dcc2 1-568
+src/renderer/src/components/skills/maintenance/vskill-adapter/workspace-context.tsx
+  h_851b282587dcc2 1-422
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 41407-41458
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 34980-35031
+src/shared/rpc-contract/skills/official-skill-maintenance.ts
+  h_851b282587dcc2 8-21,24-27,30-32,34,36-49,64-90,94-102,104-105
+src/shared/skills/skill-tests-markdown.test.ts
+  h_851b282587dcc2 1-95
+src/shared/skills/skill-tests-markdown.ts
+  h_851b282587dcc2 1-234
+vendor/vskill/LICENSE
+  h_851b282587dcc2 1-21
+vendor/vskill/src/eval-ui/src/ConfigContext.tsx
+  h_851b282587dcc2 1-3
+vendor/vskill/src/eval-ui/src/StudioContext.tsx
+  h_851b282587dcc2 1-3
+vendor/vskill/src/eval-ui/src/api.ts
+  h_851b282587dcc2 1-3
+vendor/vskill/src/eval-ui/src/components/AiEditBar.tsx
+  h_851b282587dcc2 1-3
+vendor/vskill/src/eval-ui/src/components/ErrorCard.tsx
+  h_851b282587dcc2 1-114
+vendor/vskill/src/eval-ui/src/components/ProgressLog.tsx
+  h_851b282587dcc2 1-102
+vendor/vskill/src/eval-ui/src/components/PublishButton.tsx
+  h_851b282587dcc2 1-3
+vendor/vskill/src/eval-ui/src/components/SecondaryFileViewer.tsx
+  h_851b282587dcc2 1-499
+vendor/vskill/src/eval-ui/src/components/SkillContentViewer.tsx
+  h_851b282587dcc2 1-135
+vendor/vskill/src/eval-ui/src/components/SkillFileBrowser.tsx
+  h_851b282587dcc2 1-259
+vendor/vskill/src/eval-ui/src/components/SkillImprovePanel.tsx
+  h_851b282587dcc2 1-3
+vendor/vskill/src/eval-ui/src/hooks/useGitRemote.ts
+  h_851b282587dcc2 1-3
+vendor/vskill/src/eval-ui/src/hooks/usePublishTenant.ts
+  h_851b282587dcc2 1-3
+vendor/vskill/src/eval-ui/src/pages/workspace/EditorPanel.tsx
+  h_851b282587dcc2 1-1072
+vendor/vskill/src/eval-ui/src/pages/workspace/ParameterStorePanel.tsx
+  h_851b282587dcc2 1-3
+vendor/vskill/src/eval-ui/src/pages/workspace/TestsPanel.tsx
+  h_851b282587dcc2 1-1730
+vendor/vskill/src/eval-ui/src/pages/workspace/WorkspaceContext.tsx
+  h_851b282587dcc2 1-3
+vendor/vskill/src/eval-ui/src/pages/workspace/useSkillFiles.ts
+  h_851b282587dcc2 1-88
+vendor/vskill/src/eval-ui/src/pages/workspace/workspaceReducer.ts
+  h_851b282587dcc2 1-375
+vendor/vskill/src/eval-ui/src/pages/workspace/workspaceTypes.ts
+  h_851b282587dcc2 1-281
+vendor/vskill/src/eval-ui/src/shared/classifiedError.ts
+  h_851b282587dcc2 1-16
+vendor/vskill/src/eval-ui/src/styles/globals.css
+  h_851b282587dcc2 1-566
+vendor/vskill/src/eval-ui/src/types.ts
+  h_851b282587dcc2 1-893
+vendor/vskill/src/eval-ui/src/utils/bumpVersion.ts
+  h_851b282587dcc2 1-145
+vendor/vskill/src/eval-ui/src/utils/computeSavePayload.ts
+  h_851b282587dcc2 1-62
+vendor/vskill/src/eval-ui/src/utils/diff.ts
+  h_851b282587dcc2 1-57
+vendor/vskill/src/eval-ui/src/utils/historyUtils.tsx
+  h_851b282587dcc2 1-98
+vendor/vskill/src/eval-ui/src/utils/parseFrontmatter.ts
+  h_851b282587dcc2 1-95
+vendor/vskill/src/eval-ui/src/utils/renderMarkdown.ts
+  h_851b282587dcc2 1-3
+vendor/vskill/src/eval-ui/src/utils/setFrontmatterVersion.ts
+  h_851b282587dcc2 1-8
+vendor/vskill/src/eval/verdict.ts
+  h_851b282587dcc2 1-182
+vendor/vskill/src/utils/version.ts
+  h_851b282587dcc2 1-142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "edfce806e9389fbf8b67c0919cd131bfbfb486a0",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

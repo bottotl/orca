@@ -1,0 +1,21 @@
+src/main/xteam/group-chat-xteam-space-context.test.ts
+  s_b287b36cdcfda0::t_397190567849cb 15-20,29-44
+src/main/xteam/group-chat-xteam-space-context.ts
+  s_b287b36cdcfda0::t_1507733f0f51b0 14,20-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "376a884e2b3b420c48bab87cd81dfa93152be69c",
+  "prompts": {},
+  "sessions": {
+    "s_b287b36cdcfda0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf24-76c2-7533-bc3e-6759cc0a7d38",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

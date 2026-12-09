@@ -1,0 +1,41 @@
+baymax-release/jenkins/reuse-baymax-linux-template.test.mjs
+  s_c3afbf79ec8267::t_4387a07b7951db 56-57,110,161-202
+config/scripts/baymax-linux-runtime-qualification.mjs
+  s_c3afbf79ec8267::t_ed780d65106b3b 50-55,60-71,74-77,80-84,87-88,92-94,97,149-151,153,158-184,230-232,247,309-314
+config/scripts/baymax-linux-runtime-release.mjs
+  s_c3afbf79ec8267::t_7083f5f466b720 1,29-33,45-69,222-234,242,255-256,269-272,287-309
+baymax-release/jenkins/prepare-baymax-docker-handoff.sh
+  s_c3afbf79ec8267::t_f1072793593ebf 11,14,21,23-42,64,70-129,132-176,185
+baymax-release/jenkins/publish-baymax-release-lane.sh
+  s_c3afbf79ec8267::t_9e7d2f5287f1b1 14,20-64,84-91
+baymax-release/jenkins/qualify-baymax-linux.sh
+  s_c3afbf79ec8267::t_f8db0cec3ce6e5 9-10,12-27,60,65-76,79-82,100-103,106-113,122-124,130
+baymax-release/jenkins/reuse-baymax-linux-template.mjs
+  s_c3afbf79ec8267::t_ae9c2c39632a00 215,240-243,247-250,254,257-262,276,300-308,310,312
+baymax-release/jenkins/rollout-baymax-docker.py
+  s_c3afbf79ec8267::t_a0d70564ec9601 10-11,51-115,213-226,230
+baymax-release/jenkins/verify-baymax-release.py
+  s_c3afbf79ec8267::t_1900829b86e3dc 91-105,119,202,215,219-222
+config/scripts/orcad-distribution/template/prepare-linux-target-index.mjs
+  s_c3afbf79ec8267::t_e7ad0d2913af92 3,7-97,101-104
+config/scripts/publish-baymax-linux-runtime.mjs
+  s_c3afbf79ec8267::t_f7c869ef11fc10 55,63,69-74,83-85,97
+config/scripts/qualify-baymax-linux-runtime.mjs
+  s_c3afbf79ec8267::t_3296dd05b4310c 6-14,36-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b27398fb57d8afe05c63ed4bc417b50eb27ffd62",
+  "prompts": {},
+  "sessions": {
+    "s_c3afbf79ec8267": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23579-5b8f-78f0-a93e-04dc142cbd14",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

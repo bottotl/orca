@@ -1,0 +1,19 @@
+src/main/bots/bot-group-turn-body.ts
+  s_4ff293f964ef25::t_d02962e02e957d 6,21-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "73be5b6d91399adce9f8c0cff2abc98de9e527a6",
+  "prompts": {},
+  "sessions": {
+    "s_4ff293f964ef25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22bc2-dece-7ee0-8eb4-ce8d5f893448",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

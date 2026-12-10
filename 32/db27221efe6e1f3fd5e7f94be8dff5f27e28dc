@@ -1,0 +1,35 @@
+src/renderer/src/components/bots/AccountRelayBotSidebar.fixture.tsx
+  s_b39dfd14b2758d::t_541d0aa6d00c89 1-156
+src/renderer/src/components/bots/BotSearchResultRow.tsx
+  s_b39dfd14b2758d::t_ff6f0190e662fe 19-20,29,76-80,144,147-149
+src/renderer/src/components/bots/BotSidebarOptionsMenu.tsx
+  s_b39dfd14b2758d::t_772eec867d876c 72,76,89,93-95
+src/renderer/src/components/bots/SidebarBotsSection.tsx
+  s_b39dfd14b2758d::t_d419554630391b 1,36,82-83,133-137,181,254-259,279
+src/renderer/src/components/bots/use-bots-section-arrangement.ts
+  s_b39dfd14b2758d::t_27af5fe1886fd1 1-5,12,189-222
+src/renderer/src/lib/bot-host-kept-lists.ts
+  s_b39dfd14b2758d::t_5a6b582464437a 42
+src/renderer/src/lib/bot-own-work.ts
+  s_b39dfd14b2758d::t_2123aa7b97180b 58-59
+src/renderer/src/lib/bot-sidebar-account-discovery.ts
+  s_b39dfd14b2758d::t_12f2b70ecd53c3 1-98
+src/renderer/src/lib/bot-sidebar-catalog.ts
+  s_b39dfd14b2758d::t_e050111b122a73 22,76,91-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "32db27221efe6e1f3fd5e7f94be8dff5f27e28dc",
+  "prompts": {},
+  "sessions": {
+    "s_b39dfd14b2758d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25df8-a449-7573-932c-4114b92d3d0c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

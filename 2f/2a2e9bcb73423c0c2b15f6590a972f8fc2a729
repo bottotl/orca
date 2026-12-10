@@ -1,0 +1,31 @@
+src/main/ipc/jd-tools-window.ts
+  s_ddc7eeb1539f20::t_98def4451a43b6 12-13,39-43
+src/main/mac-shared-node/mac-shared-node-desktop.ts
+  s_ddc7eeb1539f20::t_4d7a7ed7e704d0 14-19,50-52,54-70,94
+src/renderer/src/components/status-bar/JdToolsHealthSegment.tsx
+  s_ddc7eeb1539f20::t_1ac5a7c69845ca 85
+src/renderer/src/components/status-bar/JdToolsHealthWindow.test.tsx
+  s_ddc7eeb1539f20::t_91e2e790edfddd 1-78
+src/renderer/src/components/status-bar/JdToolsHealthWindow.tsx
+  s_ddc7eeb1539f20::t_d27b8ca6614d55 119
+src/renderer/src/components/status-bar/jd-tools-health-details.tsx
+  s_ddc7eeb1539f20::t_d44f9e2e209243 143,155,174
+src/shared/jd-tools-health-window.ts
+  s_ddc7eeb1539f20::t_73e546dcae421a 64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2f2a2e9bcb73423c0c2b15f6590a972f8fc2a729",
+  "prompts": {},
+  "sessions": {
+    "s_ddc7eeb1539f20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ec1-a3a2-7473-90f0-c04e2d8c686b",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

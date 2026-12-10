@@ -1,0 +1,56 @@
+docs/dots-memory-worker-boundary.md
+  h_3e97fd1e211a54 73,81,226-255
+src/main/dots-memory/memory-artifact-write-store.ts
+  h_3e97fd1e211a54 1,10,28,41,55-60,90-91
+src/main/dots-memory/memory-daily-recall.test.ts
+  h_3e97fd1e211a54 1-7,298-402
+src/main/dots-memory/memory-database-snapshot.ts
+  h_3e97fd1e211a54 1-2,155-174
+src/main/dots-memory/memory-database-worker-dispatch.ts
+  h_3e97fd1e211a54 15,47-48
+src/main/dots-memory/memory-database-worker-entry.ts
+  h_3e97fd1e211a54 6,42,61-62,173
+src/main/dots-memory/memory-dsh-entry-source.ts
+  h_3e97fd1e211a54 277
+src/main/dots-memory/memory-entry-source-exclusion.test.ts
+  h_3e97fd1e211a54 1-2,460-506,509-556,558
+src/main/dots-memory/memory-entry-source-exclusion.ts
+  h_3e97fd1e211a54 6
+src/main/dots-memory/memory-exclusion-state.ts
+  h_3e97fd1e211a54 3-6
+src/main/dots-memory/memory-file-excluded-source-carry.ts
+  h_3e97fd1e211a54 133
+src/main/dots-memory/memory-file-mutation.ts
+  h_3e97fd1e211a54 199
+src/main/dots-memory/memory-file-source-publication.ts
+  h_3e97fd1e211a54 30
+src/main/dots-memory/memory-file-write-receipt.ts
+  h_3e97fd1e211a54 3-4,119,124,132,145-154
+src/main/dots-memory/memory-forget-worker-entry.ts
+  h_3e97fd1e211a54 1-3,29,38-41,73,76-79,87-90,105-119,128
+src/main/dots-memory/memory-journal-recall-runtime.ts
+  h_3e97fd1e211a54 1-5,31-44,51-64
+src/main/dots-memory/memory-legacy-ledger.test-fixture.ts
+  h_3e97fd1e211a54 6,131
+src/main/dots-memory/memory-state-transaction.ts
+  h_3e97fd1e211a54 15-23
+src/main/dots-memory/memory-state-worker-artifact.ts
+  h_3e97fd1e211a54 1,135-157
+src/main/dots-memory/memory-state-worker-entry.ts
+  h_3e97fd1e211a54 1-6,55,64,140-150
+src/main/dots-memory/memory-state-worker-protocol.ts
+  h_3e97fd1e211a54 1,12,37-44,74-75
+src/main/dots-memory/memory-state-worker.ts
+  h_3e97fd1e211a54 79-82,111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b505f4f4c5393205e4fa03a54e577bca07b2abae",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

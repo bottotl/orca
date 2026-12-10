@@ -1,0 +1,19 @@
+config/jenkins/baymax/deploy-personal-cloud.sh
+  s_254d2596823fd3::t_a3bf8532a36c4f 151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "37975ba9f46548205ca5edefc5f8283122d8e8e4",
+  "prompts": {},
+  "sessions": {
+    "s_254d2596823fd3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a17-7bb5-7ce1-ae5c-3d66e9d249ad",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

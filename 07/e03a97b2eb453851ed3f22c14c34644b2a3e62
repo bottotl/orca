@@ -1,0 +1,21 @@
+src/main/runtime/plugin-assistant-capability-instructions.ts
+  s_00bd00ce6c6e79::t_0e272326f1a366 19
+src/main/runtime/plugin-assistant-native.test.ts
+  s_00bd00ce6c6e79::t_edda87c42e620d 385,387-401
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "07e03a97b2eb453851ed3f22c14c34644b2a3e62",
+  "prompts": {},
+  "sessions": {
+    "s_00bd00ce6c6e79": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19c71-b6b6-7d80-94d6-ba3029fe1fa8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

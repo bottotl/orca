@@ -1,0 +1,89 @@
+src/renderer/src/components/dots/NativeAssistantComputerList.tsx
+  s_78182fade7649e::t_dab0c01665a26e 1-169
+src/main/runtime/mobile-cloud-relay/desktop-relay-service-guards.ts
+  s_78182fade7649e::t_28a67b615ac261 1-26
+evidence/stale-hosts-background-acceptance.json
+  s_78182fade7649e::t_dbec492a6dc801 1,3-5,7,9-10,12,19-21,23
+  s_81cbaea906ecb9::t_b5334bdd3e9036 2,6,8,11,13-18,22
+src/main/runtime/mobile-cloud-relay/desktop-relay-service.ts
+  s_deb99fef590571::t_a8ab947f89e8d8 114
+  s_deb99fef590571::t_7aba8d6d7f384f 148-151
+  s_78182fade7649e::t_c71e6850b0f4bf 18
+  s_78182fade7649e::t_90cc9ce978dc87 189-192
+  s_78182fade7649e::t_4ce99e90fe26bb 232-235
+  s_092ddbdda31a3a::t_3b1fb6963efea2 196,239
+  s_deb99fef590571::t_618d303dba501b 115-117
+  s_78182fade7649e::t_c9afdecf2f9b24 3,72-74
+evidence/REPORT.md
+  s_78182fade7649e::t_ad7ce0a46c23e6 16-19
+  s_78182fade7649e::t_cafb23270b1003 1-15,20-47
+config/scripts/stale-hosts-background-profile-acceptance.mjs
+  s_78182fade7649e::t_d510e0f3663d0e 11-13
+  s_78182fade7649e::t_63f214a5fde383 8-10
+  s_78182fade7649e::t_b2f275549c3535 14-16
+  s_78182fade7649e::t_73b5105a975dd2 1-7,17-66
+src/renderer/src/components/dots/NativeAssistantOverview.tsx
+  s_78182fade7649e::t_9c3cfa178d8037 226,234,240-277
+  s_78182fade7649e::t_64628f4de422b7 146-153
+  s_78182fade7649e::t_38ba6d3e79eec8 4-5,9-14,17
+  s_78182fade7649e::t_f4c3e33adfbbc9 223-225
+  s_78182fade7649e::t_1a9dbdf04a0655 227-229,231-233
+  s_78182fade7649e::t_14102b3758d31a 235-239
+  s_78182fade7649e::t_bcfc49b6b1dc4d 215-217,219,222,230,279-280
+evidence/HOSTS.md
+  s_78182fade7649e::t_9a80eb1f9af41b 1-44
+mobile/src/dots/MobileAssistantOverview.tsx
+  s_78182fade7649e::t_8aae05cc0bfdaa 2,19,42-46,137-181,183-184,370
+src/main/runtime/mobile-cloud-relay/account-relay-peer-policy.test.ts
+  s_78182fade7649e::t_18711364e69184 1-62
+src/main/runtime/mobile-cloud-relay/account-relay-peer-policy.ts
+  s_78182fade7649e::t_1fba89b6a91168 1-10
+src/main/runtime/mobile-cloud-relay/desktop-relay-account-advertise.test.ts
+  s_78182fade7649e::t_3241f3e9fa4419 1-80
+src/renderer/src/components/dots/NativeAssistantOverview.fixture.tsx
+  s_78182fade7649e::t_7890d009420031 39-62,131
+src/shared/assistant-server-host-projection.test.ts
+  s_78182fade7649e::t_b7b31d23567711 1-40
+src/shared/assistant-server-host-projection.ts
+  s_78182fade7649e::t_64a2fc924b6fa1 1-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ae48b77a53af017f89a778ac373ce5ba48311fad",
+  "prompts": {},
+  "sessions": {
+    "s_092ddbdda31a3a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "893f3aa9-d437-46ea-ad95-0f7a54b2fdf0",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_78182fade7649e": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2e34a32d-fbbd-4f03-8d5a-801e76c4ab30",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_81cbaea906ecb9": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "f37df75f-943c-4b28-b647-5d08eea599e6",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_deb99fef590571": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2f6a2289-0755-4661-9df1-f24a74de2d31",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

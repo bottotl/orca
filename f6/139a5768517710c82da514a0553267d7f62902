@@ -1,0 +1,21 @@
+src/main/runtime/orca-runtime-get-terminal-interactive-wait.ts
+  s_905883a10bc15a::t_d73d2429bd4baf 3
+src/main/runtime/orca-runtime-plugin-workspace-context.test.ts
+  s_905883a10bc15a::t_43ebaa9d9326bb 1-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f6139a5768517710c82da514a0553267d7f62902",
+  "prompts": {},
+  "sessions": {
+    "s_905883a10bc15a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a139f8-400a-71c1-840d-a3dd8be6993c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

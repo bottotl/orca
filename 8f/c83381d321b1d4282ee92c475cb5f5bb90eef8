@@ -1,0 +1,22 @@
+src/renderer/src/components/dictation/use-dictation-speech-events.ts
+  s_200008c709e478::t_c1391c9c2e2bdd 10-11,42-44,58-60
+  s_200008c709e478::t_ad4b1c9516d448 8
+src/renderer/src/components/dictation/DictationController.tsx
+  s_200008c709e478::t_c1391c9c2e2bdd 297-300,310
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8fc83381d321b1d4282ee92c475cb5f5bb90eef8",
+  "prompts": {},
+  "sessions": {
+    "s_200008c709e478": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250ef-e65f-7c01-9cec-1ec1207721e3",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

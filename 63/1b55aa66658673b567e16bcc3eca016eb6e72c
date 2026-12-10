@@ -1,0 +1,36 @@
+src/main/runtime/group-chat/group-session-context.test.ts
+  s_e9ba58edb4892b::t_02b85749f7637d 1-40
+src/main/runtime/group-chat/group-delivery-bot.ts
+  s_e9ba58edb4892b::t_f695fde2b41ac4 107
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_e9ba58edb4892b::t_e1dba4e904bf6c 134
+src/main/skills/session-config/baymax-workbench-skills.integration.test.ts
+  s_ab262769ad8268::t_33cea8167f0240 167-169,241-243
+  s_e9ba58edb4892b::t_de605ab8cd4841 8,157
+src/main/runtime/group-chat/group-session-context.ts
+  s_e9ba58edb4892b::t_d8eebedd098987 5,12,128,142-144,160,164-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "631b55aa66658673b567e16bcc3eca016eb6e72c",
+  "prompts": {},
+  "sessions": {
+    "s_ab262769ad8268": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24956-ad74-76b1-b859-f01e2b3ab420",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e9ba58edb4892b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250f2-1477-7480-97b3-d513acb36800",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

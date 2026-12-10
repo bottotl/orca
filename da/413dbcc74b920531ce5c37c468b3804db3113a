@@ -1,0 +1,39 @@
+src/main/acp/launch/acp-structured-launch-resolution.ts
+  s_8d72c15822336d::t_44aebc80dda500 125,204
+src/main/acp/joycode-custom-channel-home.ts
+  s_8d72c15822336d::t_44aebc80dda500 1,5,7,11-12,21,24-25,39-44,54,56
+  s_8d72c15822336d::t_ef1d3429666b87 28-32
+src/main/acp/joycode-app-server-launch.ts
+  s_8d72c15822336d::t_44aebc80dda500 88
+src/main/acp/joycode-acp-account-binding.ts
+  s_8d72c15822336d::t_44aebc80dda500 21,26,37,54
+src/main/runtime/agent-session/naming/structured-chat-naming-agent-launch.ts
+  s_8d72c15822336d::t_44aebc80dda500 23
+src/main/acp/session/testing/acp-structured-adapter.test-support.ts
+  s_8d72c15822336d::t_44aebc80dda500 121
+src/main/acp/acp-role-launch.test.ts
+  s_8d72c15822336d::t_ef1d3429666b87 137-139
+src/main/acp/launch/acp-account-binding.ts
+  s_8d72c15822336d::t_ef1d3429666b87 20-23
+src/main/acp/joycode-acp-account-binding.test.ts
+  s_8d72c15822336d::t_ef1d3429666b87 52-54
+  s_8d72c15822336d::t_bc508aad3cf4a0 42,45,47,108
+src/main/acp/joycode-custom-channel-home.test.ts
+  s_8d72c15822336d::t_ef1d3429666b87 30,40-44,47,52,55,60-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "da413dbcc74b920531ce5c37c468b3804db3113a",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+src/shared/skills/packages/package-mcp-policy.ts
+  s_720e1545557834::t_87f7d93e38a32c 5-7,16,19-20
+src/main/mcp-servers/agent-files/mcp-code-mode-gateway.ts
+  s_720e1545557834::t_87f7d93e38a32c 9-13,15-18,112-114,177-184,213
+  s_720e1545557834::t_b48931fa718c08 1-3,54,79-82,90-91,101-111,115-136,138
+src/cli/dispatch/handler-group-manifest.ts
+  s_720e1545557834::t_b48931fa718c08 200-203
+  s_720e1545557834::t_c4b293ce0c8e45 199
+src/cli/specs/mcp.ts
+  s_720e1545557834::t_b48931fa718c08 17-19,29-35
+  s_720e1545557834::t_87f7d93e38a32c 20-28
+  s_720e1545557834::t_1fec6b1949f9ce 16
+src/main/bots/tool-relay/bot-tool-relay-sign-in-answer.ts
+  s_720e1545557834::t_b48931fa718c08 8
+src/cli/mcp/mcp-runtime-connection.ts
+  s_720e1545557834::t_b48931fa718c08 1-43
+src/cli/mcp/mcp-call.ts
+  s_720e1545557834::t_b48931fa718c08 1-72
+src/main/plugins/artifacts/plugin-content-hash.ts
+  s_720e1545557834::t_87f7d93e38a32c 4-8,50-53
+src/cli/mcp/mcp-connect.ts
+  s_720e1545557834::t_b48931fa718c08 10,37,40-43
+docs/design/baymax-skill-landing-plan.md
+  s_720e1545557834::t_2002d9baa8a476 146-160
+src/cli/mcp/mcp-code-mode-gateway.test.ts
+  s_720e1545557834::t_df37e745c1c52b 1-2,25,27-29,67-76
+src/main/mcp-servers/mcp-server-connection.ts
+  s_720e1545557834::t_3d346b9430dc6e 27,104-113,116,122
+src/main/plugins/artifacts/plugin-content-safety.test.ts
+  s_720e1545557834::t_4f4aed6976e5d4 53,70-80
+src/main/runtime/rpc/methods/mcp-call.integration.test.ts
+  s_720e1545557834::t_a549020acf4a77 1-106
+src/main/skills/package-archive/skill-package-creation.test.ts
+  s_720e1545557834::t_25644c2ac9f9c1 84-103
+src/main/usage/skill-ops-replay.test.ts
+  s_720e1545557834::t_a77eb338867f31 243-250
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "925311d32ca1d05a3acae3403091670cd49f386c",
+  "prompts": {},
+  "sessions": {
+    "s_720e1545557834": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a245d9-84b8-7631-9134-e9cb1966a667",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

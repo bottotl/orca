@@ -1,0 +1,59 @@
+src/main/runtime/rpc/methods/issue.ts
+  s_9ae98232bd71d0::t_bc87d2fb3df0c6 31,52,64,71
+src/renderer/src/components/multica/create-issue-host-form-contract.ts
+  s_9ae98232bd71d0::t_e3f205b7404c67 15
+src/renderer/src/components/xingyun/XingyunIssueDialog.test.tsx
+  s_9ae98232bd71d0::t_003e6d72955ea4 7-8,80,82-84,106,161,167-169,176-186,188-195,226,239-243
+  s_9ae98232bd71d0::t_49aebdfe4526fd 81
+  s_9ae98232bd71d0::t_9815a2cf2aa3bc 170-172
+  s_9ae98232bd71d0::t_060ffc5c4a6981 246-247
+  s_9ae98232bd71d0::t_72df430e6eb65f 187
+  s_4d9ea8a4b8c02c::t_ba4d8693fcf94c 244
+src/main/runtime/runtime-rpc-mobile-xingyun-issue-source.test.ts
+  s_9ae98232bd71d0::t_060ffc5c4a6981 83
+  s_9ae98232bd71d0::t_003e6d72955ea4 81-82,84
+src/main/xingyun/xingyun-source-operation.test.ts
+  s_9ae98232bd71d0::t_b22d5c36ebeba1 80,92,98-99,103,116
+  s_9ae98232bd71d0::t_8c7e49d4d5add6 93-97,100-102
+  s_9ae98232bd71d0::t_72df430e6eb65f 81-91,104-115
+src/shared/multica/issue-rpc.ts
+  s_9ae98232bd71d0::t_a4f79aea30b2d8 23
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  s_9ae98232bd71d0::t_0327097b173a5d 189,198
+  s_9ae98232bd71d0::t_e3f205b7404c67 13-14,46,73-74,139-140,150-159,193-197,199-202,292,303,305,307
+  s_9ae98232bd71d0::t_9815a2cf2aa3bc 19-22
+src/renderer/src/components/multica/create-issue-dialog.tsx
+  s_9ae98232bd71d0::t_e3f205b7404c67 101
+src/main/xingyun/xingyun-source-operation.ts
+  s_9ae98232bd71d0::t_2188d745715a9d 13-18,85-89,93
+  s_9ae98232bd71d0::t_0327097b173a5d 19-36,43,90-92,96-104
+src/main/runtime/rpc/methods/issue-source.ts
+  s_9ae98232bd71d0::t_bc87d2fb3df0c6 7,18-40
+src/main/runtime/rpc/responses/dispatcher-error-response.ts
+  s_9ae98232bd71d0::t_a4f79aea30b2d8 2,42-47
+  s_9ae98232bd71d0::t_d881ddde263ec9 48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6411075db65ebbf990d27b2b8f5449453a1840bd",
+  "prompts": {},
+  "sessions": {
+    "s_4d9ea8a4b8c02c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23199-04d1-7c00-9ed0-6f46447deaeb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_9ae98232bd71d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2318a-3b53-7781-b339-156c26691ce2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

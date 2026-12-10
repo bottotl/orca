@@ -1,0 +1,187 @@
+src/renderer/src/components/group-chat/GroupConversationMessages.tsx
+  s_ed8f9f6ceb6dc6::t_2a6b61b515e4e7 106-115,124-128,151-158,181-201,222-223,237-238,249-268
+src/shared/group-chat/group-conversation-request.test.ts
+  s_ed8f9f6ceb6dc6::t_a5c26af7a71b7b 14-46
+resources/licenses/oh-my-hermes/LICENSE
+  s_ed8f9f6ceb6dc6::t_d4f0390a5f021a 1-21
+src/main/native-chat/conversation-files/native-chat-scratch-folder.ts
+  s_ed8f9f6ceb6dc6::t_6e760b27d957f9 3,27-35
+src/main/native-chat/conversation-files/native-chat-visuals-delivery.ts
+  s_ed8f9f6ceb6dc6::t_5e80b6170dab7b 4,46
+src/main/runtime/group-chat/group-conversation-squad-drain.ts
+  s_ed8f9f6ceb6dc6::t_da035561277b1d 138-139
+src/main/runtime/group-chat/group-delivery-role-start.ts
+  s_ed8f9f6ceb6dc6::t_56131790f39ba1 35-36
+src/main/runtime/multica/dots-system-role.ts
+  s_ed8f9f6ceb6dc6::t_27b01c00773800 1-3,84-113,120
+src/main/runtime/multica/role-lending-store.ts
+  s_ed8f9f6ceb6dc6::t_810b082d175037 49-56
+src/main/runtime/multica/role-schema.ts
+  s_ed8f9f6ceb6dc6::t_92cdf1d97b556b 12-15
+src/main/runtime/multica/role-store.ts
+  s_ed8f9f6ceb6dc6::t_398ea492bec1b5 286-310
+src/main/runtime/rpc/methods/role-lending.ts
+  s_ed8f9f6ceb6dc6::t_ad98f1526a7269 22-27,96
+src/main/runtime/rpc/methods/role-private-sessions.test.ts
+  s_ed8f9f6ceb6dc6::t_41e2eab2996e7b 1-16,84-215,217
+src/main/runtime/rpc/methods/role-status.ts
+  s_ed8f9f6ceb6dc6::t_0418b0a3c3a0b0 1-2,8,46,50-51,62-64,74-92,163
+src/main/runtime/rpc/methods/roles.ts
+  s_ed8f9f6ceb6dc6::t_ac88e4bcb5f3d4 1-7,132,216-220,259,262,295-303
+src/main/runtime/rpc/methods/structured-sessions/creation/structured-agent-session-create-handler.ts
+  s_ed8f9f6ceb6dc6::t_c01c2b01dca2d2 67-68,81,84,90-91,111
+src/renderer/src/assets/main.css
+  s_ed8f9f6ceb6dc6::t_3245f7501f3ca2 13-16
+src/renderer/src/components/dots/DotsConversationIdentity.tsx
+  s_ed8f9f6ceb6dc6::t_d9b67ee9d54668 1-35
+src/renderer/src/components/dots/DotsPage.tsx
+  s_ed8f9f6ceb6dc6::t_1a62f9720ad75a 22-25,84-85,90,93,97,120-122,124,176,179-190,195,198,247-250,252-257,259,261-264,266,268,271-273,275,277,280-381,386
+src/renderer/src/components/dots/DotsPrivateRoleConversation.tsx
+  s_ed8f9f6ceb6dc6::t_86fb90a9fd537b 1-8,10-11,13-19,30,47,54-72,79-81,85-86,89,102,108,110-111,123-132,145-151,160-180,183-222,229-233,256,259-273,283-284,289,292,294,296-339
+src/renderer/src/components/dots/DotsProductWorkPanel.tsx
+  s_ed8f9f6ceb6dc6::t_3e753f2af691ce 1-39
+src/renderer/src/components/dots/DotsRoleChats.tsx
+  s_ed8f9f6ceb6dc6::t_cd4e1725760334 2,7-10,13,15,19,25,45-48,50-61,63-75,77-82,84-97
+src/renderer/src/components/dots/DotsWorkbench.tsx
+  s_ed8f9f6ceb6dc6::t_1885559212fcbd 1-16
+src/renderer/src/components/dots/NativeAssistantOverview.fixture.tsx
+  s_ed8f9f6ceb6dc6::t_f907daf1f5e770 1-13,159-377
+src/renderer/src/components/dots/NativeAssistantWorkList.tsx
+  s_ed8f9f6ceb6dc6::t_80208523ee27f9 10-11,15,61-75,77-81,83-114
+src/renderer/src/components/dots/avatar/DotsAvatar.tsx
+  s_ed8f9f6ceb6dc6::t_6f397cd061d4fe 1-29
+src/renderer/src/components/dots/avatar/use-dots-avatar-motion.ts
+  s_ed8f9f6ceb6dc6::t_6ab53b626596c2 1-129
+src/renderer/src/components/dots/chat/DotsChatAppearance.tsx
+  s_ed8f9f6ceb6dc6::t_063fa19b1523e6 1-76
+src/renderer/src/components/dots/chat/DotsChatHeader.tsx
+  s_ed8f9f6ceb6dc6::t_c09d50095d9121 1-26
+src/renderer/src/components/dots/chat/dots-chat.css
+  s_ed8f9f6ceb6dc6::t_b28e10d20a6b7b 1-69
+src/renderer/src/components/dots/dabai-dots-window.css
+  s_ed8f9f6ceb6dc6::t_0d570118715c1d 1-161
+src/renderer/src/components/dots/dots-private-role-session.ts
+  s_ed8f9f6ceb6dc6::t_44edf79e4074b5 8,14,18-19,31,35,55
+src/renderer/src/components/dots/plans/DotsPlanPanel.tsx
+  s_ed8f9f6ceb6dc6::t_c930e2257f9391 1-196
+src/renderer/src/components/dots/plans/dots-plan.css
+  s_ed8f9f6ceb6dc6::t_78d8935cd24901 1-68
+src/renderer/src/components/dots/sidebar/DotsNeedsStrip.tsx
+  s_ed8f9f6ceb6dc6::t_e4dde853cfe726 1-17
+src/renderer/src/components/dots/sidebar/DotsRoleRow.tsx
+  s_ed8f9f6ceb6dc6::t_351026d88156f3 1-20
+src/renderer/src/components/dots/sidebar/DotsSessionRow.tsx
+  s_ed8f9f6ceb6dc6::t_bc9fffd213206d 1-20
+src/renderer/src/components/dots/sidebar/DotsSidebar.fixture.tsx
+  s_ed8f9f6ceb6dc6::t_7d82c9494e6d20 1-40
+src/renderer/src/components/dots/sidebar/DotsSidebar.tsx
+  s_ed8f9f6ceb6dc6::t_11286ef8626fab 1-88
+src/renderer/src/components/dots/sidebar/DotsSidebarMark.tsx
+  s_ed8f9f6ceb6dc6::t_4f9520e8afc2ee 1-20
+src/renderer/src/components/dots/sidebar/DotsSidebarRow.tsx
+  s_ed8f9f6ceb6dc6::t_782512c20f5269 1-45
+src/renderer/src/components/dots/sidebar/dots-sidebar.css
+  s_ed8f9f6ceb6dc6::t_1d45e18cff201d 1-231
+src/renderer/src/components/group-chat/GroupConversationCreateMenu.tsx
+  s_ed8f9f6ceb6dc6::t_2dc2193dfcf820 1-46
+src/renderer/src/components/group-chat/GroupConversationDialog.test.tsx
+  s_ed8f9f6ceb6dc6::t_0c3f5ede1e7e0a 2,81-85,87-88
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_ed8f9f6ceb6dc6::t_a1889d27e474c1 58,126,152,228-241
+src/renderer/src/components/group-chat/GroupConversationJme.tsx
+  s_ed8f9f6ceb6dc6::t_d882a4d575b168 5,14-21,40-44,79-118
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_ed8f9f6ceb6dc6::t_4f9ce3157a265c 2-3,5,69,235-240,275-286
+src/renderer/src/components/group-chat/GroupJmeMirrorDialog.test.tsx
+  s_ed8f9f6ceb6dc6::t_ed326b887a4ad2 1-30
+src/renderer/src/components/group-chat/GroupJmeMirrorDialog.tsx
+  s_ed8f9f6ceb6dc6::t_48e8cc90400412 1-110
+src/renderer/src/components/group-chat/GroupOwnedRolePanel.tsx
+  s_ed8f9f6ceb6dc6::t_ebd9b4e2f8b95c 1,38,82-86
+src/renderer/src/components/group-chat/GroupRoleField.tsx
+  s_ed8f9f6ceb6dc6::t_d5228b60688a9e 2-3,61-65,96-97,128,254-256,263,274
+src/renderer/src/components/group-chat/JmePrivateConversationsAction.test.tsx
+  s_ed8f9f6ceb6dc6::t_9dab964a0b9aec 1-44
+src/renderer/src/components/group-chat/JmePrivateConversationsAction.tsx
+  s_ed8f9f6ceb6dc6::t_71883fca9e4b2e 1-206
+src/renderer/src/components/group-chat/group-chat-display.ts
+  s_ed8f9f6ceb6dc6::t_bc99566f8971bc 24
+src/renderer/src/components/group-chat/group-conversation-jme-lender-proxy.test.ts
+  s_ed8f9f6ceb6dc6::t_3ff44ebb16dbff 2-6,99-105
+src/renderer/src/components/group-chat/group-conversation-messages-props.ts
+  s_ed8f9f6ceb6dc6::t_ab7f177c264fef 17,28
+src/renderer/src/components/group-chat/group-conversation-workspace-label.ts
+  s_ed8f9f6ceb6dc6::t_12bff408119acf 1-4,13-20
+src/renderer/src/components/group-chat/use-group-execution.ts
+  s_ed8f9f6ceb6dc6::t_58c3c9a1ad13cf 1,10,297
+src/renderer/src/components/native-chat/appearance/native-chat-presentation.tsx
+  s_ed8f9f6ceb6dc6::t_4e2ff0d24c163c 1-25
+src/renderer/src/components/native-chat/composer/controls/NativeChatComposerToolbar.tsx
+  s_ed8f9f6ceb6dc6::t_556419706c966d 239
+src/renderer/src/components/native-chat/composer/editor/NativeChatComposerField.tsx
+  s_ed8f9f6ceb6dc6::t_46282c7a8790d3 2,308-309,322,426
+src/renderer/src/components/native-chat/composer/editor/native-chat-composer-composition.test.tsx
+  s_ed8f9f6ceb6dc6::t_622fceba77be5d 25,86-99
+src/renderer/src/components/native-chat/links/actions/use-native-chat-file-link-context.ts
+  s_ed8f9f6ceb6dc6::t_914f96e4aaad77 1,4-9,16-18
+src/renderer/src/components/native-chat/messages/rows/NativeChatAssistantMessageRow.tsx
+  s_ed8f9f6ceb6dc6::t_51df64c6cb54ec 2,50,82-96,113-119
+src/renderer/src/components/native-chat/messages/rows/NativeChatUserMessageRow.tsx
+  s_ed8f9f6ceb6dc6::t_900bbd32037589 106
+src/renderer/src/components/team/TeamPage.tsx
+  s_ed8f9f6ceb6dc6::t_d7926c697533a0 1,329
+src/renderer/src/dabai-dots.tsx
+  s_ed8f9f6ceb6dc6::t_65a7af5c41710f 10-12,27-28,31-36,71,81-86,92-108,121,127-147
+src/renderer/src/i18n/locales/en.json
+  s_ed8f9f6ceb6dc6::t_d00c1960203ca3 27688-27690,31120-31130,31334,31371,31546-31549,31562-31564,31813-31822
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_ed8f9f6ceb6dc6::t_52a35e571dcd46 20594-20595,22472-22484,22558-22559,22566-22569,22726-22735
+src/renderer/src/i18n/locales/zh.json
+  s_ed8f9f6ceb6dc6::t_8aa8d0324443bc 20854-20855,23974-23984,24180,24217,24372-24373,24380-24383,24638-24647
+src/renderer/src/runtime/group-conversation-jme-client.ts
+  s_ed8f9f6ceb6dc6::t_72b55d4dcce174 1-2,8,16-28
+src/renderer/src/runtime/multica-role-client.ts
+  s_ed8f9f6ceb6dc6::t_32425a80cf14e1 16,60-64
+src/renderer/src/web/dots-product-sidebar.tsx
+  s_ed8f9f6ceb6dc6::t_640604a90bc66d 1-66
+src/shared/group-chat-jme.ts
+  s_ed8f9f6ceb6dc6::t_7357f0cdeff639 4-6,36-72
+src/shared/group-chat/group-conversation-request.ts
+  s_ed8f9f6ceb6dc6::t_a4f169d662315f 1,5,55-57,175,214-219
+src/shared/group-chat/group-conversation.ts
+  s_ed8f9f6ceb6dc6::t_2ef7009f81138b 1,8-9,17,79,142-143,158-159
+src/shared/group-chat/group-jme-binding-request.ts
+  s_ed8f9f6ceb6dc6::t_36cf4db57cc117 1-38
+src/shared/group-chat/group-space-id.ts
+  s_ed8f9f6ceb6dc6::t_9dbd5493791674 1-3
+src/shared/group-chat/jme-private-conversation-request.ts
+  s_ed8f9f6ceb6dc6::t_d95a3fba50e4e4 1-37
+src/shared/group-chat/jme-private-conversation.ts
+  s_ed8f9f6ceb6dc6::t_eea6139167d3ac 1-30
+src/shared/multica/role-status.ts
+  s_ed8f9f6ceb6dc6::t_dac97932f44244 4-6,10-13,57
+src/shared/plugins/languages/protected-copy-keys.json
+  s_ed8f9f6ceb6dc6::t_ce2d8281a0ddd0 1295
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_ed8f9f6ceb6dc6::t_256b5b801bf4a3 225-229,2100
+tools/joyme-bridge/scripts/joychat.py
+  s_ed8f9f6ceb6dc6::t_1fdebe37cdbf39 14,252
+vite.dots-sidebar.config.ts
+  s_ed8f9f6ceb6dc6::t_f36a76c66a5aa7 1-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4c927bec3d58bf6e48a7cb80f9e80d6088695237",
+  "prompts": {},
+  "sessions": {
+    "s_ed8f9f6ceb6dc6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fc7b-22f6-77b3-83a7-7ef9bbc44d18",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+config/secrets/README.md
+  h_ecac91bbf58fce 1-14
+config/secrets/bmkb-enroll-token.txt
+  h_ecac91bbf58fce 1
+electron.vite.config.ts
+  h_ecac91bbf58fce 3,47-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "04629e88e798ed7b363d90e271a0d78a8ef946c5",
+  "prompts": {},
+  "humans": {
+    "h_ecac91bbf58fce": {
+      "author": "test <test@example.com>"
+    }
+  }
+}

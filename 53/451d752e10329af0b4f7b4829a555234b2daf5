@@ -1,0 +1,89 @@
+src/main/usage/skill-replay.ts
+  s_1c7659f8a23fae::t_a95bc5c61d7d16 15,72-73,75-78
+  s_1c7659f8a23fae::t_5e5e166ec978fa 74
+  s_2fb81e439731f2::t_be38a9af1c5e8d 79
+src/main/usage/session-context-cost.test.ts
+  s_1c7659f8a23fae::t_fe286fbe223630 268-277
+  s_1c7659f8a23fae::t_583a0eb80e0a9e 5,46-50
+src/main/usage/managed-skill-resource-usage.ts
+  s_1c7659f8a23fae::t_a95bc5c61d7d16 8,20-21,27-36,40,43
+src/main/usage/session-context-journal-cost.ts
+  s_1c7659f8a23fae::t_5e5e166ec978fa 11,86-96,99,101-104,132
+  s_1c7659f8a23fae::t_fe286fbe223630 18-22
+  s_1c7659f8a23fae::t_914673261b6c0b 97-98,100
+src/main/usage/skill-papercuts.ts
+  s_1c7659f8a23fae::t_a95bc5c61d7d16 14,26,28-32
+  s_1c7659f8a23fae::t_9af011460789ae 27
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  s_1c7659f8a23fae::t_a177becb8bff33 1-10,21,38-84,93-96,101-112,118-136,140-166,170-172,177,186-189,193-206
+  s_1c7659f8a23fae::t_fe286fbe223630 11-20,22-37,85-92,97-100,113-117,137-139,167-169,173-176,178-185,190-192
+  s_7c818a49fafc2b::t_fbda3254c0fca2 207-208
+src/main/usage/session-context-cost.ts
+  s_1c7659f8a23fae::t_5e5e166ec978fa 13,248,250-258
+src/main/skills/cloud/skill-cloud-auth.ts
+  s_1c7659f8a23fae::t_a95bc5c61d7d16 60,66
+src/main/skills/cloud/platform-skill-usage-reporter.test.ts
+  s_1c7659f8a23fae::t_920bfe618dd560 60
+  s_1c7659f8a23fae::t_32d1ad153503fb 1-59,61-99
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_1c7659f8a23fae::t_fe286fbe223630 8-10,23-26,35-38,43-68,82-85
+  s_1c7659f8a23fae::t_32d1ad153503fb 1-7,11-22,27,29-34,39-42,69-81,86-98
+  s_1c7659f8a23fae::t_920bfe618dd560 28
+src/renderer/src/web/cloud-workbench-identity-recovery.ts
+  s_1c7659f8a23fae::t_78f1f82a4faf2f 33,36-38
+src/main/skills/cloud/platform-skill-usage-reporter.ts
+  s_1c7659f8a23fae::t_3d0f827b055b99 66-70
+  s_1c7659f8a23fae::t_fe286fbe223630 36-38,46-62,71-73,78-81
+  s_1c7659f8a23fae::t_a95bc5c61d7d16 1-35,39-45,82-90
+  s_1c7659f8a23fae::t_920bfe618dd560 63-65,74-77
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_1c7659f8a23fae::t_fe286fbe223630 37-40,54-58
+  s_1c7659f8a23fae::t_a177becb8bff33 1,6,14,19,25,28,31,41-48,50-53,59-62
+src/renderer/src/web/CloudWorkbench.tsx
+  s_1c7659f8a23fae::t_78f1f82a4faf2f 60,99-103,106-107,158,256,330-334,338-340
+  s_1c7659f8a23fae::t_920bfe618dd560 70-72,86,152-154
+src/renderer/src/web/cloud-workbench-client.ts
+  s_1c7659f8a23fae::t_920bfe618dd560 77
+  s_1c7659f8a23fae::t_78f1f82a4faf2f 76
+src/main/usage/skill-ops-replay.test.ts
+  s_1c7659f8a23fae::t_fe286fbe223630 96-105
+  s_1c7659f8a23fae::t_583a0eb80e0a9e 12,35-39
+src/renderer/src/i18n/locales/en.json
+  s_1c7659f8a23fae::t_c877508b89ed3a 40118-40138
+src/main/usage/skill-catalog-usage.ts
+  s_1c7659f8a23fae::t_5e5e166ec978fa 26,125,127-141
+src/renderer/src/i18n/locales/zh.json
+  s_1c7659f8a23fae::t_c877508b89ed3a 33799-33818
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "53451d752e10329af0b4f7b4829a555234b2daf5",
+  "prompts": {},
+  "sessions": {
+    "s_1c7659f8a23fae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2406f-6e6a-7373-8e8a-a9feb759356f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_2fb81e439731f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fc1-e0e9-7bb1-a6e3-4ff4e03ef98b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_7c818a49fafc2b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2403e-68d5-7c82-b83f-3f06fb210e4a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

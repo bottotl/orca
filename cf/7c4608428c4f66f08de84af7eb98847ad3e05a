@@ -1,0 +1,36 @@
+docs/skill-workshop-evals.md
+  h_851b282587dcc2 61-72
+src/main/usage/skill-ablation-review.ts
+  h_851b282587dcc2 6-7,17,136
+src/main/usage/skill-advanced-evaluation.test.ts
+  h_851b282587dcc2 1,6-11,13-14,25-31,36-37,41,129-132,134,137-146,148-160,163-173,175-196,198-221,223-227,230,236-319
+src/renderer/src/i18n/locales/en.json
+  h_851b282587dcc2 40499-40509
+src/renderer/src/i18n/locales/zh.json
+  h_851b282587dcc2 33960-33970
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  h_851b282587dcc2 7,10,60-61,87-100,115-143
+src/renderer/src/web/WorkshopBlindReview.tsx
+  h_851b282587dcc2 1-127
+src/renderer/src/web/WorkshopEvaluationReview.test.tsx
+  h_851b282587dcc2 1-177
+src/renderer/src/web/WorkshopHostedEvaluations.tsx
+  h_851b282587dcc2 3,7-10,12,21-42,44,79,87,92-129
+src/renderer/src/web/WorkshopReview.tsx
+  h_851b282587dcc2 4-5,93-97
+src/renderer/src/web/cloud-workbench-route.ts
+  h_851b282587dcc2 8
+src/shared/rpc-contract/skills/skill-advanced-evaluation.ts
+  h_851b282587dcc2 86-102,108,165-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cf7c4608428c4f66f08de84af7eb98847ad3e05a",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

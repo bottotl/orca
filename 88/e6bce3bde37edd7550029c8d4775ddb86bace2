@@ -1,0 +1,19 @@
+src/main/usage/skill-ops-replay.test.ts
+  s_9690d9b091d1ca::t_5ac7b1b7ad8b7e 334-335
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "88e6bce3bde37edd7550029c8d4775ddb86bace2",
+  "prompts": {},
+  "sessions": {
+    "s_9690d9b091d1ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b64-4ec9-75d1-bc39-579f204fb4d6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

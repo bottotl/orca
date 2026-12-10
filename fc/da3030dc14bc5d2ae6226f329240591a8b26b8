@@ -1,0 +1,19 @@
+docs-notes/BMKB-BRIDGE-TAKEOVER-REPORT.md
+  s_bb2a059d4a0a70::t_14a9bcf9c87c68 155-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fcda3030dc14bc5d2ae6226f329240591a8b26b8",
+  "prompts": {},
+  "sessions": {
+    "s_bb2a059d4a0a70": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3d2501b8-6fd6-4326-a126-f524bb69f63e",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

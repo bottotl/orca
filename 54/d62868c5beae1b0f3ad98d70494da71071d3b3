@@ -1,0 +1,50 @@
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-slot-action.ts
+  s_efd977ee097d73::t_2e346c47c98da0 2,15
+src/shared/jdme-sandbox-slots.ts
+  s_efd977ee097d73::t_2e346c47c98da0 272-276
+  s_efd977ee097d73::t_fae0887528d306 320-322
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBuildLogDialog.test.tsx
+  s_efd977ee097d73::t_941e338feddeee 4,153
+  s_efd977ee097d73::t_0d1b6aeb480bcc 9,31,124-152,154-192
+src/main/jdme-sandbox-slots/jdme-sandbox-base-image-service.ts
+  s_efd977ee097d73::t_956d6264a87ec8 62
+src/main/jdme-sandbox-slots/jdme-sandbox-base-image-client.ts
+  s_efd977ee097d73::t_956d6264a87ec8 56,169
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_efd977ee097d73::t_956d6264a87ec8 99
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotCard.tsx
+  s_efd977ee097d73::t_2e346c47c98da0 18,44
+src/shared/jdme-sandbox-actions.ts
+  s_efd977ee097d73::t_2e346c47c98da0 13-16
+  s_efd977ee097d73::t_8b003a907e1d1e 1-12
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxSlotsPage.tsx
+  s_efd977ee097d73::t_2e346c47c98da0 22,121
+src/shared/jdme-sandbox-build-log.ts
+  s_efd977ee097d73::t_e0b47d0661960f 4,15-23
+src/renderer/src/components/jdme-sandbox-slots/JdmeSandboxBuildLogDialog.tsx
+  s_efd977ee097d73::t_941e338feddeee 20
+  s_efd977ee097d73::t_d3f693a87ec254 73,279
+  s_efd977ee097d73::t_159914f26551ee 2,21-37,65-68,79,84-87,95,139-142,144-157,159,161-174,187-191,222-275,277-278,280-282,304,318
+  s_efd977ee097d73::t_4b7acbfbd44091 75,92
+  s_efd977ee097d73::t_fd5b206774ed4d 38-56,76,89-91,93-94,96-122,125,129
+  s_efd977ee097d73::t_763f0e2b72f967 175-186
+  s_efd977ee097d73::t_188604e13ada16 195-196,215-217,308-312
+src/renderer/src/components/jdme-sandbox-slots/jdme-sandbox-error-message.ts
+  s_efd977ee097d73::t_7190fe341db543 96-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "54d62868c5beae1b0f3ad98d70494da71071d3b3",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 159
+src/renderer/src/components/multica/roles/role-nav.tsx
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 8,25-27
+src/renderer/src/components/bots/BotCreationMenu.tsx
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 86-90,104-142
+  s_01baf7cddd81b3::t_8b4eba68cdae27 143-144
+src/renderer/src/app-shell/use-ticket-mode-view-redirect.ts
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 9
+src/renderer/src/i18n/locales/en.json
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 36428-36436
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 140
+src/renderer/src/store/slices/ui/ui-slice-hydration-sanitizers.ts
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 174
+src/renderer/src/components/team/TeamBotDirectory.test.tsx
+  s_01baf7cddd81b3::t_c18161d359e0c5 1-63
+src/renderer/src/components/multica/roles/role-nav.test.tsx
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 23-43,45
+src/renderer/src/components/team/TeamPage.tsx
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 3,29-30,47-49,79-80,104-109,114,120-127,277,352-354
+src/renderer/src/components/team/team-navigation-store.ts
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 18,32,92
+src/renderer/src/components/team/TeamBotDirectory.tsx
+  s_01baf7cddd81b3::t_c18161d359e0c5 1-160
+src/renderer/src/web/cloud-workbench-route.ts
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 59-64
+src/renderer/src/components/team/team-created-conversation.test.tsx
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 102-103,146-158
+  s_01baf7cddd81b3::t_39f06c42c62b00 159-160
+src/shared/ui-chrome/top-level-view.ts
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 12
+src/shared/ui-chrome/ui-chrome-types.ts
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 141
+src/renderer/src/components/team/TeamViewNavigation.tsx
+  s_01baf7cddd81b3::t_c18161d359e0c5 1-67
+src/renderer/src/i18n/locales/zh.json
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 31531-31539
+src/renderer/src/components/multica/roles/close-roles-view.ts
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 4
+src/renderer/src/components/multica/roles/open-roles-view.ts
+  s_01baf7cddd81b3::t_1ec49285ac6bb6 17,20
+src/renderer/src/components/right-sidebar/visibility/right-sidebar-visibility.ts
+  s_01baf7cddd81b3::t_9824f583c45029 23-25
+src/renderer/src/lib/right-sidebar-visibility.test.ts
+  s_01baf7cddd81b3::t_283b3a0aa26710 45-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d70f3fdc29c09c161b6bbaaeb65ba7729243d411",
+  "prompts": {},
+  "sessions": {
+    "s_01baf7cddd81b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d92-b980-7313-8606-3415135eeb16",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

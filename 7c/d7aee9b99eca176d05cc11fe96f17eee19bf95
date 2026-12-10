@@ -1,0 +1,34 @@
+src/main/runtime/rpc/methods/computer/computer.ts
+  s_8d72c15822336d::t_5a12d0d3db7e8a 57,67
+src/main/runtime/rpc/methods/terminal/terminal-daemon.ts
+  s_8d72c15822336d::t_5a12d0d3db7e8a 31
+src/main/ssh/file-transfer/ssh-connection-file-transfers.ts
+  s_8d72c15822336d::t_5a12d0d3db7e8a 48,89,121,228
+src/main/runtime/terminal/stop/terminal-update-admission.ts
+  s_8d72c15822336d::t_5a12d0d3db7e8a 24
+src/main/runtime/agent-session/structured-agent-session-runtime.ts
+  s_8d72c15822336d::t_5a12d0d3db7e8a 151
+  s_8d72c15822336d::t_84326eb5a5bb3e 152
+src/main/runtime/rpc/methods/orcad/orcad-terminal-census.ts
+  s_8d72c15822336d::t_5a12d0d3db7e8a 43
+src/main/browser/network/execution-routes/browser-network-execution-route-dispatch.ts
+  s_8d72c15822336d::t_5a12d0d3db7e8a 18-20
+src/cli/skills-install.test.ts
+  s_8d72c15822336d::t_64027b5eee828c 93-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7cd7aee9b99eca176d05cc11fe96f17eee19bf95",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

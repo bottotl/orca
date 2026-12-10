@@ -1,0 +1,37 @@
+docs/readme/team-knowledge.md
+  s_991f9aa86f352e::t_e81f93b7c1c95e 5-8,31,90
+src/renderer/src/components/app-rail/AppRail.tsx
+  s_991f9aa86f352e::t_7b283fcd11b174 262-263
+src/renderer/src/components/app-rail/app-rail-destinations.ts
+  s_991f9aa86f352e::t_82737fe68e9573 8,75
+src/renderer/src/components/settings/appearance/appearance-sidebar-search.ts
+  s_991f9aa86f352e::t_20a4501e789821 131
+src/renderer/src/components/team-knowledge/TeamKnowledgePage.tsx
+  s_991f9aa86f352e::t_f69ab3236d9af3 1-2,11,34-35,37-53,55-57,59,61-67,70-72,74
+src/renderer/src/components/team/TeamPage.tsx
+  s_991f9aa86f352e::t_2ae28a13d353ab 26,28-32,52-55,87-88,109-114,341,343,350-355,357,363-383,389,409-410
+src/renderer/src/components/team/TeamSessionsColumn.tsx
+  s_991f9aa86f352e::t_f1f6355d9ff41d 1-3,5-6,8-44,47-87
+src/renderer/src/components/team/TeamViewNavigation.tsx
+  s_991f9aa86f352e::t_945f2527912201 1,13,18,48-55
+src/renderer/src/components/team/team-navigation-store.ts
+  s_991f9aa86f352e::t_f81a29a210ca0f 19-27,29,43,187-195
+src/shared/settings/default-sidebar-entry-settings.ts
+  s_991f9aa86f352e::t_511532dcdfc071 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "24d3ba3ddb58d9b8b1ecc1d5e2bce48e80600035",
+  "prompts": {},
+  "sessions": {
+    "s_991f9aa86f352e": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "4d474085-f675-49c6-be22-bc226b40f82c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

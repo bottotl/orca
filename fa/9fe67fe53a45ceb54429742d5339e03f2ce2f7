@@ -1,0 +1,21 @@
+src/renderer/src/web/cloud-workbench-feedback-api.test.ts
+  s_b287b36cdcfda0::t_219cfd9c92f26a 48,51-52,55,57
+src/renderer/src/web/cloud-workbench-feedback-api.ts
+  s_b287b36cdcfda0::t_a17d96975b8de6 20,85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fa9fe67fe53a45ceb54429742d5339e03f2ce2f7",
+  "prompts": {},
+  "sessions": {
+    "s_b287b36cdcfda0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf24-76c2-7533-bc3e-6759cc0a7d38",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

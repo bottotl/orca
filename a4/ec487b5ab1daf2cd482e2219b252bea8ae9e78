@@ -1,0 +1,22 @@
+src/renderer/src/components/group-chat/GroupConversationCreateForm.tsx
+  h_3e97fd1e211a54 131
+src/renderer/src/components/group-chat/GroupConversationMessages.test.tsx
+  h_3e97fd1e211a54 107,112,133
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  h_3e97fd1e211a54 66,68-69,75
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 29451,29465
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 24166,24180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a4ec487b5ab1daf2cd482e2219b252bea8ae9e78",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

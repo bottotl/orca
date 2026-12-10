@@ -1,0 +1,36 @@
+tests/e2e/issue-ssh-attribution.spec.ts
+  s_bc81ea575c0e64::t_9fcca0505e0539 1
+tests/e2e/helpers/issue-attribution-recovery-history.ts
+  s_bc81ea575c0e64::t_9fcca0505e0539 2
+tests/e2e/helpers/issue-analytics-journal.ts
+  s_bc81ea575c0e64::t_9fcca0505e0539 2
+config/scripts/mobile-issue-list-relay-live-host.mjs
+  s_bc81ea575c0e64::t_9fcca0505e0539 8-10,22-24
+config/vitest.config.ts
+  s_bc81ea575c0e64::t_6a1c923561c8ea 166
+  s_bc81ea575c0e64::t_9fcca0505e0539 108,123,138
+tests/e2e/helpers/issue-attribution-recovery-journal.ts
+  s_bc81ea575c0e64::t_9fcca0505e0539 3
+tests/e2e/helpers/issue-run-usage-journal.ts
+  s_bc81ea575c0e64::t_9fcca0505e0539 3
+tests/e2e/helpers/issue-run-exploration-journal.ts
+  s_bc81ea575c0e64::t_9fcca0505e0539 2
+config/localization-coverage-allowlist.json
+  s_bc81ea575c0e64::t_9fcca0505e0539 1368,1375,1382,1389,1396
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3219cd7ac472f3eaaa417978dd0fabec96a762c3",
+  "prompts": {},
+  "sessions": {
+    "s_bc81ea575c0e64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca69-c2dc-7c51-8ff0-a8d56b5dbe30",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+docs/reference/magpie-existing-agent-acceptance.md
+  s_1b7a6bfabe132f::t_95088d09a5b579 5-23,62-63
+src/main/magpie/inference-client-launch.ts
+  s_1b7a6bfabe132f::t_9a685f1aaf7fa9 24-39
+src/shared/magpie-inference.ts
+  s_1b7a6bfabe132f::t_0472dbc015776c 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0655ae9b4fb3fbe9628292f56cddb599cc7ba89d",
+  "prompts": {},
+  "sessions": {
+    "s_1b7a6bfabe132f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2469a-0b48-7710-9fc8-dcb66fe276b5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+src/main/skills/session-config/baymax-workbench-skills.integration.test.ts
+  s_dc80d26413a5be::t_c8fbe19dfbfc43 1,29-30,73-109,149,220,222-227,257-266
+src/cli/skills/bundled-skill-guides.ts
+  s_ba05b02a91b283::t_004db17d14d365 417-423
+src/cli/skills/load-managed-skill-command.ts
+  s_ba05b02a91b283::t_731c5c81396e98 7-10,42,47,49-53
+src/main/bots/bot-managed-skill-launch.ts
+  s_ba05b02a91b283::t_a3ce95e3c5b6fc 22,40,51,56,68,86-87,89-99,228,246-248
+src/main/bots/bot-structured-session-wiring.ts
+  s_ba05b02a91b283::t_02371b152e7a6d 80-84,166,175,183,201,205
+src/main/bots/runtime-bot-managed-skill-launch.ts
+  s_ba05b02a91b283::t_30cb28010e0f5f 15,23-24,33,53-56
+src/main/native-chat/native-chat-skill-roots.ts
+  s_ba05b02a91b283::t_55bd3981cf314b 18,62-63
+src/main/runtime/agent-session/installation/structured-agent-session-runtime-contract.ts
+  s_ba05b02a91b283::t_3243c6e9622c2e 115-119
+src/main/runtime/agent-session/launch/compose-structured-agent-launch.ts
+  s_ba05b02a91b283::t_f116865b2e8554 4,130-141,190-192,249
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  s_ba05b02a91b283::t_5bf770e3a0ba86 88-92,103-106
+src/main/runtime/orca-runtime-bot-session-host.ts
+  s_ba05b02a91b283::t_53210ffc9f9ca8 64,67
+src/main/runtime/structured-agent-launch-sources.ts
+  s_ba05b02a91b283::t_b01b22c7eada4a 74,77-78
+src/main/skills/session-config/resolve-baymax-session-skills.ts
+  s_ba05b02a91b283::t_d3168267f4c1e9 1,13-19,24-25,29-31,34,46-53,78-89,98-103,118-126,137-166
+src/main/skills/tool-center/load-managed-skill.ts
+  s_ba05b02a91b283::t_503badc18f0ad9 4,30,35,42-45,56-57
+src/main/skills/tool-center/load-skill-prerequisite.test.ts
+  s_ba05b02a91b283::t_b6264a840f8b25 1-121
+src/main/skills/tool-center/load-skill-prerequisite.ts
+  s_ba05b02a91b283::t_9dd244c2dd1fb4 1-58
+src/main/skills/tool-center/plugin-tool-center-skill.test.ts
+  s_ba05b02a91b283::t_b17745c4734299 302-316,342-350
+src/main/skills/tool-center/run-managed-skill-script.ts
+  s_ba05b02a91b283::t_616dc3f18eebfb 1-61
+src/main/usage/session-context-cost.ts
+  s_ba05b02a91b283::t_6c2836d31ec775 21,29,77-83,259,289-294
+src/main/usage/session-skill-cost-samples.ts
+  s_ba05b02a91b283::t_6329597494f4cd 1-4,128-176
+src/renderer/src/i18n/locales/en.json
+  s_ba05b02a91b283::t_256a7bda65d67f 40625,40635
+src/renderer/src/i18n/locales/zh.json
+  s_ba05b02a91b283::t_4576e2f2e106d5 34086,34096
+src/renderer/src/web/CloudSkillWorkshopAuthoring.tsx
+  s_ba05b02a91b283::t_9e5f34365dba14 59,97-99
+src/renderer/src/web/CloudSkillWorkshopShell.test.tsx
+  s_ba05b02a91b283::t_63dde39f55662f 351,361-362
+src/renderer/src/web/skill-workshop-spec.ts
+  s_ba05b02a91b283::t_7be568c59f71f3 9-10,22,54-62,85,115-116,147-151,157
+src/shared/rpc-contract/skills/skills-load-params.ts
+  s_ba05b02a91b283::t_e5110049a400dd 30-31,34
+src/shared/session-usage/session-context-cost.ts
+  s_ba05b02a91b283::t_38acc3a28abe2e 59-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "36333d126674270df4ded5960128202cf94ffa15",
+  "prompts": {},
+  "sessions": {
+    "s_ba05b02a91b283": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4c-c734-7810-9751-d4038b11a762",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_dc80d26413a5be": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a74-59dd-7531-9430-453a58d840bc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

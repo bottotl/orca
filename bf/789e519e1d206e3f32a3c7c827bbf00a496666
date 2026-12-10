@@ -1,0 +1,20 @@
+src/shared/remote-runtime/requests/remote-runtime-dial-log.ts
+  h_851b282587dcc2 2,4,14-19
+src/shared/remote-runtime/requests/remote-runtime-dial-path-report.test.ts
+  h_851b282587dcc2 1-48
+src/shared/remote-runtime/requests/remote-runtime-dial-path-report.ts
+  h_851b282587dcc2 1-26
+src/shared/remote-runtime/requests/remote-runtime-request-websocket.ts
+  h_851b282587dcc2 9,20,60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bf789e519e1d206e3f32a3c7c827bbf00a496666",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

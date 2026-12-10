@@ -1,0 +1,23 @@
+config/scripts/electron-vite-output-contract.test.ts
+  s_fc5bf82f1a81e0::t_cd44e4094a3910 194-195,213-214
+config/electron-builder.config.cjs
+  s_fc5bf82f1a81e0::t_cd44e4094a3910 365-366
+config/build-plugins/plain-node-entry-guard.ts
+  s_fc5bf82f1a81e0::t_efe08a30832cb1 25-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2e0350e190c9585365ab21e9db7df78cd1160826",
+  "prompts": {},
+  "sessions": {
+    "s_fc5bf82f1a81e0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15350-5df2-7090-8001-c114a10b77ef",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

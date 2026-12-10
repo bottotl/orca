@@ -1,0 +1,28 @@
+src/renderer/src/components/multica/create-issue-host-form.tsx
+  s_bb4dce271b0f0d::t_3bb6edace0dc3f 11,57-58,226,238,245-250
+src/renderer/src/components/multica/create-issue-team-space-field.tsx
+  s_bb4dce271b0f0d::t_3bb6edace0dc3f 1-40,42-77
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_bb4dce271b0f0d::t_3bb6edace0dc3f 8,69,282-295,297,314-323,328-329
+  s_bb4dce271b0f0d::t_c9d984bd556d48 343
+src/renderer/src/components/multica/create-issue-bot-field.tsx
+  s_bb4dce271b0f0d::t_3bb6edace0dc3f 2-28,33-35,44,57,59-61,64-68,76,85-89
+src/renderer/src/components/xteam/XTeamSpacePicker.tsx
+  s_bb4dce271b0f0d::t_3bb6edace0dc3f 30,103-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "fd4180ca0bd3be83d91b56144d4625b0f1553c71",
+  "prompts": {},
+  "sessions": {
+    "s_bb4dce271b0f0d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20b89-90ba-7542-ab2a-35b4ee3cb6d0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

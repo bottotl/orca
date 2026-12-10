@@ -1,0 +1,45 @@
+src/main/usage/session-context-cost.ts
+  s_c4a04cea6ac928::t_b9c9c8023706a1 32,75,77-83,100,273
+src/main/skills/session-config/baymax-configured-chat-skills.test.ts
+  s_c4a04cea6ac928::t_7103f7122909e6 99-140
+  s_c4a04cea6ac928::t_903218f3dca880 1-2,58,92-95,144-146
+  s_c4a04cea6ac928::t_e36367533d5ee7 96-98
+  s_c4a04cea6ac928::t_54ca1cfb290626 141-143
+src/main/runtime/agent-session/launch/compose-structured-agent-launch.ts
+  s_c4a04cea6ac928::t_af936f278c77a4 141
+  s_c4a04cea6ac928::t_aff2925dd1de1a 132-136
+  s_c4a04cea6ac928::t_7103f7122909e6 140
+  s_c4a04cea6ac928::t_8e192e7d2af9ef 137-139
+src/main/usage/skill-ops-replay.test.ts
+  s_c4a04cea6ac928::t_5841c507b6d74e 54,93-99,271-272,408-412
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  s_c4a04cea6ac928::t_a765cd52d33982 27-28,107
+src/main/usage/skill-replay.ts
+  s_c4a04cea6ac928::t_cd40cfa982af45 47-48,63-65
+src/main/usage/skill-replay-version.test.ts
+  s_c4a04cea6ac928::t_ce13739494b806 55
+src/main/runtime/structured-agent-launch-sources.ts
+  s_c4a04cea6ac928::t_27dfed3f590e77 77
+src/main/skills/session-config/resolve-baymax-session-skills.ts
+  s_c4a04cea6ac928::t_19113a38b8b1d8 132-134
+  s_c4a04cea6ac928::t_68b26edd470701 30
+  s_c4a04cea6ac928::t_7103f7122909e6 31-32,39,65-72,77-79,110-121,125-131
+  s_c4a04cea6ac928::t_05222b07df29e5 9,22-24,135-164
+  s_c4a04cea6ac928::t_8142d8183d320b 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c67c5b7423bd96c73260c2a2bfd56d6dae441ea1",
+  "prompts": {},
+  "sessions": {
+    "s_c4a04cea6ac928": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f7c-43e1-7c12-b940-30acd41df59a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

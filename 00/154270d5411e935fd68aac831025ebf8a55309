@@ -1,0 +1,22 @@
+electron.vite.config.ts
+  s_df6a070de6e4dd::t_36d0b12ab4619f 256
+  s_df6a070de6e4dd::t_55dc7437382192 255
+config/scripts/desktop-build/execution/run-electron-vite-build.mjs
+  s_df6a070de6e4dd::t_7937f84fa90f66 25-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "00154270d5411e935fd68aac831025ebf8a55309",
+  "prompts": {},
+  "sessions": {
+    "s_df6a070de6e4dd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0da041cc-11b3-405b-ab70-4cc2c131a21c",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

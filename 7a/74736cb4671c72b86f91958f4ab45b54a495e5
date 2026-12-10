@@ -1,0 +1,26 @@
+src/main/usage/official-skill-quality.test.ts
+  h_851b282587dcc2 301,348-403
+src/main/usage/official-skill-quality.ts
+  h_851b282587dcc2 84-91
+src/main/usage/skill-advanced-evaluation.ts
+  h_851b282587dcc2 8-11,16,47-54,65
+src/main/usage/skill-replay-version.test.ts
+  h_851b282587dcc2 1-131
+src/main/usage/skill-replay.ts
+  h_851b282587dcc2 4,15,19-21,23-24,61-68,101,107,132,139-177,192-196,201
+src/shared/tool-center/platform-skill-policy.test.ts
+  h_851b282587dcc2 2-6,33-45
+src/shared/tool-center/platform-skill-policy.ts
+  h_851b282587dcc2 49-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7a74736cb4671c72b86f91958f4ab45b54a495e5",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

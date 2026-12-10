@@ -1,0 +1,21 @@
+config/scripts/locked-npm-release-archive.mjs
+  s_254d2596823fd3::t_cc3f2e8daf5443 4,41-54,64
+baymax-release/jenkins/qualify-baymax-linux.sh
+  s_254d2596823fd3::t_cc3f2e8daf5443 28-32,52,59,66,68,73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bfb08169062e23bd6b0292a8f5aee457c86b22c4",
+  "prompts": {},
+  "sessions": {
+    "s_254d2596823fd3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a17-7bb5-7ce1-ae5c-3d66e9d249ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

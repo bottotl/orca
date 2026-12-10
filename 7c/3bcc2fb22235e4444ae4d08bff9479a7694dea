@@ -1,0 +1,39 @@
+src/main/runtime/mobile-cloud-relay/authentication/relay-readiness.ts
+  s_3a03d5852c04a3::t_9c00f52852abdc 15,37-49,98-103,238-245
+src/main/runtime/mobile-cloud-relay/desktop-relay-service.ts
+  s_3a03d5852c04a3::t_a29ff0b7e12ce6 182-183,197-202
+src/main/runtime/mobile-cloud-relay/relay-host-install.ts
+  s_3a03d5852c04a3::t_2f5a0f39db4109 17,164-181,200-202,215-225,229-232
+src/main/runtime/mobile-cloud-relay/relay-host-public-routing.test-fixture.ts
+  s_3a03d5852c04a3::t_7b4c048b26167f 26-30,93-102,112-115,117-121,129,138-140,153,179
+src/main/runtime/mobile-cloud-relay/relay-session-broker.test.ts
+  s_3a03d5852c04a3::t_e788f4afee427a 244-271
+src/main/runtime/rpc/server/pairing/mobile-pairing-offer-mint.ts
+  s_58a7c6d5adeb9d::t_7cad4ff41ea12f 138-140
+src/main/runtime/rpc/server/runtime-rpc-pairing-types.ts
+  s_3a03d5852c04a3::t_5479e0b295707e 138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7c3bcc2fb22235e4444ae4d08bff9479a7694dea",
+  "prompts": {},
+  "sessions": {
+    "s_3a03d5852c04a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b19-1317-7ac2-b28c-d3f349946aea",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_58a7c6d5adeb9d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc8-f9a5-79c0-91de-763421b97f29",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

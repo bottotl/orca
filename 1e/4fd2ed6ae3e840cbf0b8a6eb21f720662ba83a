@@ -1,0 +1,23 @@
+src/main/dots-memory/memory-index-publication.ts
+  s_a08a49d5cd10d0::t_c7afe0a1bc0954 8-9,11
+src/main/dots-memory/memory-index-publication-scope.test.ts
+  s_a08a49d5cd10d0::t_abc73f1921f915 1-123
+src/main/dots-memory/memory-search-projection.ts
+  s_a08a49d5cd10d0::t_c7afe0a1bc0954 2,40-41,63-70,102-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1e4fd2ed6ae3e840cbf0b8a6eb21f720662ba83a",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

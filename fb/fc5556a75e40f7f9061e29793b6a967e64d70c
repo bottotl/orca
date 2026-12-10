@@ -1,0 +1,67 @@
+src/main/host-login/official-store-access.ts
+  s_101361da5e60b1::t_3f3a74ee7b0340 1-15,20-27
+  s_101361da5e60b1::t_eb811a08759219 16-19
+src/main/ipc/skills/skills.ts
+  s_101361da5e60b1::t_53f75d5d1211e5 8,100
+src/main/runtime/rpc/methods/mcp-servers.ts
+  s_101361da5e60b1::t_53f75d5d1211e5 47,108-111
+src/shared/host-login-copy.ts
+  s_101361da5e60b1::t_53f75d5d1211e5 1-2
+src/shared/mcp-servers/mcp-servers.ts
+  s_101361da5e60b1::t_53f75d5d1211e5 103
+src/main/plugins/installation/plugin-git-repository.ts
+  s_101361da5e60b1::t_3f3a74ee7b0340 19
+  s_101361da5e60b1::t_e0698b2285a4a2 188-197,200-201
+src/main/runtime/rpc/methods/skills/tool-center-catalog.ts
+  s_101361da5e60b1::t_53f75d5d1211e5 6,40-41
+src/renderer/src/components/skills/catalog/ToolCenterHostLogin.tsx
+  s_101361da5e60b1::t_3f3a74ee7b0340 1-14,16,24-25,32-36
+  s_101361da5e60b1::t_eb811a08759219 15,17-23,26-31
+src/renderer/src/components/skills/catalog/ToolCenterCatalogStatus.tsx
+  s_101361da5e60b1::t_e0698b2285a4a2 1-64
+src/main/runtime/rpc/methods/skills/tool-center-official-git-cli.integration.test.ts
+  s_101361da5e60b1::t_232c0f8183f660 124-143
+src/main/skills/tool-center/execution-host-tool-catalog.ts
+  s_101361da5e60b1::t_53f75d5d1211e5 1-6,9-16,19,27,35-42,60,81
+  s_101361da5e60b1::t_3f3a74ee7b0340 7-8,20-26,28-34,48,52-55,61-62,66,70-76,78-80
+  s_101361da5e60b1::t_232c0f8183f660 49-51
+  s_101361da5e60b1::t_eb811a08759219 17-18,43-47,56-59,63-65,67-69,77
+src/shared/tool-center/tool-center-contract.ts
+  s_101361da5e60b1::t_53f75d5d1211e5 100-105
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  s_101361da5e60b1::t_eb811a08759219 4,11-14,170,190-193,203-221,233-234
+  s_101361da5e60b1::t_e0698b2285a4a2 194-202
+src/main/bots/tool-relay/bot-tool-relay-sign-in-answer.ts
+  s_101361da5e60b1::t_53f75d5d1211e5 5,11,69
+src/main/runtime/rpc/methods/mcp-call.integration.test.ts
+  s_101361da5e60b1::t_232c0f8183f660 113-117
+  s_101361da5e60b1::t_eb811a08759219 3,24-33,68-81,94,96,98,107
+src/cli/mcp/mcp-list.ts
+  s_101361da5e60b1::t_53f75d5d1211e5 6,43-50
+src/main/host-login/execution-host-login.ts
+  s_101361da5e60b1::t_eb811a08759219 5,7-10
+  s_101361da5e60b1::t_53f75d5d1211e5 1-4,6,11-19
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_101361da5e60b1::t_e0698b2285a4a2 3,26,312-317
+  s_101361da5e60b1::t_3f3a74ee7b0340 16,23,45-46,89-90,112-113,119,311
+  s_101361da5e60b1::t_eb1a67b5855be7 111
+src/main/runtime/rpc/methods/skills/tool-center-same-turn.integration.test.ts
+  s_101361da5e60b1::t_eb811a08759219 11,33-36,41-42,48-49,55-64,67,150,286
+  s_101361da5e60b1::t_4371ee4caad2f3 50-54,142-149,151-152,155-157,220-224,227,253-285,287,325,333
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fbfc5556a75e40f7f9061e29793b6a967e64d70c",
+  "prompts": {},
+  "sessions": {
+    "s_101361da5e60b1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a249f2-5ac9-7d82-8343-70c6b286ff73",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+src/main/claude/claude-structured-launch-capabilities.ts
+  s_a08a49d5cd10d0::t_1be17a8f66d630 1-26,29-74
+  s_a08a49d5cd10d0::t_8059852e8085c1 27-28
+src/main/runtime/structured-agent-runtime-registrations.ts
+  s_a08a49d5cd10d0::t_43a99d7d6d7c2b 105-138,141
+  s_a08a49d5cd10d0::t_1be17a8f66d630 5
+  s_a08a49d5cd10d0::t_b1f3a918c42ab4 102
+src/main/runtime/structured-claude-runtime-adapter.ts
+  s_a08a49d5cd10d0::t_a802c806cedf7f 93-95
+  s_a08a49d5cd10d0::t_b1f3a918c42ab4 21,24
+src/main/runtime/structured-agent-launch-capabilities-wire.test-support.ts
+  s_a08a49d5cd10d0::t_6e328fa234111a 24-26,50-52,61-63
+  s_a08a49d5cd10d0::t_69ee2fb074b866 1-23,27-49,53-60,64-75
+src/main/claude/claude-structured-launch-capabilities.test.ts
+  s_a08a49d5cd10d0::t_93add3fbcbef8b 10,76-83
+  s_a08a49d5cd10d0::t_b1f3a918c42ab4 9,61,84-100
+  s_a08a49d5cd10d0::t_a8264e91eddc6f 1-8,11-19,27,29-40,45-47,49-50,58-59,73-75,101-114,127-142,146,154,159-165,175-180,186,205-208
+  s_a08a49d5cd10d0::t_43a99d7d6d7c2b 20-24,26,28,42-44,48,51-57,60,62-72,115-126,143-145,147-153,155-158,166-174,181,183-185,187-204
+  s_a08a49d5cd10d0::t_6e328fa234111a 182
+  s_a08a49d5cd10d0::t_8059852e8085c1 25
+  s_a08a49d5cd10d0::t_05d4bba8c948d0 41,209-217
+src/main/runtime/structured-agent-launch-composition.test-support.ts
+  s_a08a49d5cd10d0::t_a8264e91eddc6f 38
+  s_a08a49d5cd10d0::t_43a99d7d6d7c2b 60-62
+docs/dots-openclaw-memory-implementation.md
+  s_a08a49d5cd10d0::t_5bd78900ad2108 588-597
+src/main/claude/claude-at-rest-commands.ts
+  s_a08a49d5cd10d0::t_b1f3a918c42ab4 15,28,64-68
+src/main/runtime/structured-agent-mcp-launch.ts
+  s_a08a49d5cd10d0::t_1be17a8f66d630 5,29-32
+  s_a08a49d5cd10d0::t_43a99d7d6d7c2b 19-21
+src/main/claude/claude-structured-launch-resolution.ts
+  s_a08a49d5cd10d0::t_43a99d7d6d7c2b 202-205
+  s_a08a49d5cd10d0::t_1be17a8f66d630 52-58,210-212,216
+src/main/runtime/structured-agent-launch-capabilities-native.test.ts
+  s_a08a49d5cd10d0::t_6e328fa234111a 34-36,66-68,119-141,148-150,292-294
+  s_a08a49d5cd10d0::t_90c07618cd7d4c 162,178-190,192-193
+  s_a08a49d5cd10d0::t_69ee2fb074b866 1-33,37-65,69-118,142-145,151,161,166,176-177,194-291,295-325
+  s_a08a49d5cd10d0::t_c858c8a871beca 146-147,152-160,163-165,167-175,191
+src/main/runtime/structured-agent-launch-capabilities.ts
+  s_a08a49d5cd10d0::t_1be17a8f66d630 1,3-9,11-35
+  s_a08a49d5cd10d0::t_1f2324b27708af 2,10
+src/main/runtime/structured-agent-session-runtime.ts
+  s_a08a49d5cd10d0::t_1be17a8f66d630 70,76,308
+  s_a08a49d5cd10d0::t_93add3fbcbef8b 50
+  s_a08a49d5cd10d0::t_4970893994767a 71
+  s_a08a49d5cd10d0::t_d3f8a19c3a1a73 311-316
+docs/audits/dots-memory-restricted-launch-foundation-review-2026-10-21.md
+  s_a08a49d5cd10d0::t_8e0296e36a8231 1-17
+src/main/runtime/structured-agent-launch-context.ts
+  s_a08a49d5cd10d0::t_93add3fbcbef8b 3-4,29-38
+  s_a08a49d5cd10d0::t_c58c33a232545e 39-42
+src/main/runtime/structured-agent-host-launch-capabilities.ts
+  s_a08a49d5cd10d0::t_1f2324b27708af 3-7,9-12,25-27,35,52-53,80-81,89-93,95,100-102,112-118,124,130-136,139-141,144,148
+  s_a08a49d5cd10d0::t_90c07618cd7d4c 72-79
+  s_a08a49d5cd10d0::t_e4947a078f322e 32,34,36,43,46,105-106,120-121,123,125,145-147
+  s_a08a49d5cd10d0::t_8059852e8085c1 1-2,8,13-24,28-31,33,37-42,44-45,55-71,82-88,94,96,103-104,107-111,119,122,126-129,137-138,142-143,149
+  s_a08a49d5cd10d0::t_6e328fa234111a 47-51,54
+  s_a08a49d5cd10d0::t_6488c05a92e08d 97-99
+src/main/runtime/structured-agent-launch-composition.ts
+  s_a08a49d5cd10d0::t_4970893994767a 22,280-282
+  s_a08a49d5cd10d0::t_1be17a8f66d630 24-27,35,63,110,175-176,186-188,194,216,257
+  s_a08a49d5cd10d0::t_43a99d7d6d7c2b 168-173,217-221,230-233,241-247,263-269
+  s_a08a49d5cd10d0::t_6cc1ad58587d6f 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "90251182e5b5afd7d1c89490cfd1fd7a661e28e7",
+  "prompts": {},
+  "sessions": {
+    "s_a08a49d5cd10d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15741-8816-77d0-8073-66cf1c79b362",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

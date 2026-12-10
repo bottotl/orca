@@ -1,0 +1,27 @@
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_464e75afe97639::t_8dc24f8d07be62 117-118
+src/renderer/src/components/native-chat/PotetoWorkGuide.tsx
+  s_464e75afe97639::t_a19e507b73e779 1-7,24-29,32-33,37,40-41,45,102,143-166,174-275
+src/renderer/src/components/native-chat/composer/editor/use-native-chat-composer-handle.ts
+  s_464e75afe97639::t_11e2c20e0d6525 93-104,128-129
+src/renderer/src/components/native-chat/composer/native-chat-composer-types.ts
+  s_464e75afe97639::t_037475709fc583 116
+src/renderer/src/components/native-chat/poteto-work-modes.ts
+  s_464e75afe97639::t_d7f7b74c123b9c 6-12,38-44,70-75,101-106,132-137,162-168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ddda573834345663e31059e91dc840355ce1a1d8",
+  "prompts": {},
+  "sessions": {
+    "s_464e75afe97639": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2692d-36fd-72b1-84b7-1255056d9a42",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

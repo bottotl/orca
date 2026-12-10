@@ -1,0 +1,19 @@
+src/renderer/src/components/status-bar/O2AuthStatusSegment.tsx
+  s_58a8accfb9e0ea::t_dfdcc47460f4ff 99-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "30d03acc7fe45ca482ad9d8935407f2c20fa1b42",
+  "prompts": {},
+  "sessions": {
+    "s_58a8accfb9e0ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f19f-90ae-7913-91f2-322dac0f2d4b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

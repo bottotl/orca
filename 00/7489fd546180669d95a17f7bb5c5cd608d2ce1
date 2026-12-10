@@ -1,0 +1,35 @@
+src/main/runtime/dots-router-confirmed-apply.test.ts
+  s_ee04f76e4548e6::t_ab44c06673a913 1-101
+src/main/runtime/dots-router-confirmed-apply.ts
+  s_ee04f76e4548e6::t_4b60777b26d112 1-69
+src/shared/dots-router/new-demand-orchestration.ts
+  s_ee04f76e4548e6::t_1d0c422311c33c 109,127,137,172-178,252-253,263-265,299-314
+src/cli/handlers/from-issue-dots.ts
+  s_ee04f76e4548e6::t_97a7fdc0ea261a 49-58,66-69,99,160-164,172,192
+src/main/runtime/dots-router-host-assembly.ts
+  s_ee04f76e4548e6::t_f465756caf94db 49
+src/main/runtime/dots-router-host-ports.test.ts
+  s_ee04f76e4548e6::t_7f22f0bd30e50d 138-161
+src/main/runtime/dots-router-host-ports.ts
+  s_ee04f76e4548e6::t_29bff58ff3c1f3 49-54,70-83,87,129,132-133,148,154-155,159-161
+src/main/runtime/dots-router-pending-poll-host.ts
+  s_ee04f76e4548e6::t_20065bdb9b1748 1-2,161-163,205-221
+src/shared/dots-router/new-demand-orchestration.test.ts
+  s_ee04f76e4548e6::t_3752b1dcf9a495 90-94,154-156,169,301-336
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "007489fd546180669d95a17f7bb5c5cd608d2ce1",
+  "prompts": {},
+  "sessions": {
+    "s_ee04f76e4548e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3ba-c7bc-73b0-9e73-014152cc410d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

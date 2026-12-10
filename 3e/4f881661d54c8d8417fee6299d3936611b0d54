@@ -1,0 +1,37 @@
+src/renderer/src/components/dots/avatar/DabaiLauncherAvatar.tsx
+  s_1b2da61c0975a0::t_337fe8eb5c3056 12
+src/renderer/src/components/dots/avatar/dabai-launcher.test.tsx
+  s_1b2da61c0975a0::t_530b09aa4a484f 72-73
+src/renderer/src/components/ui/button.tsx
+  s_1b2da61c0975a0::t_97349056ce4897 53
+src/renderer/src/components/floating-terminal/trigger/FloatingTerminalToggleButton.tsx
+  s_7dd0ae8147e844::t_f93f1e0638a689 13-14,38,40,52-54,74,83,103-110,112-126,130,136-137,141,226
+src/renderer/src/components/floating-terminal/trigger/floating-terminal-trigger-position.test.ts
+  s_7dd0ae8147e844::t_59051cfdc01d2a 1-88
+src/renderer/src/components/floating-terminal/trigger/floating-terminal-trigger-position.ts
+  s_7dd0ae8147e844::t_fbea84aed82556 1-2,72-74,77-80,85-86,89-90,97-99,102-103,108-109,116-117,122-123,125,130,132,136-137,142-143,145,150-151,154,157-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3e4f881661d54c8d8417fee6299d3936611b0d54",
+  "prompts": {},
+  "sessions": {
+    "s_1b2da61c0975a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fe78-f82f-7c21-b9d4-655aeec821ec",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_7dd0ae8147e844": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fe79-396d-7700-bafe-9b9825cc1b4e",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

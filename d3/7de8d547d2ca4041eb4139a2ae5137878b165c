@@ -1,0 +1,31 @@
+src/main/bots/bot-cloud-container-rules.test.ts
+  s_1b7a6bfabe132f::t_6a0703d24ce6aa 2-3,29-84
+src/main/bots/bot-rule-entries.ts
+  s_1b7a6bfabe132f::t_c9e45f20350a83 1-49
+src/main/bots/bot-preamble.ts
+  s_1d6d95e001fb40::t_0d08c63988045f 16-25,27-29,32-34,37-48,51-55,59-68,70-94,96-101,104-109,112-114,117-119,129-201,267
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d37de8d547d2ca4041eb4139a2ae5137878b165c",
+  "prompts": {},
+  "sessions": {
+    "s_1b7a6bfabe132f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2469a-0b48-7710-9fc8-dcb66fe276b5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1d6d95e001fb40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2466c-9eb4-7dd2-922d-671a98c55b18",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

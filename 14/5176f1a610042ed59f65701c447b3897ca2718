@@ -1,0 +1,84 @@
+src/main/automations/plugin-observation-receiver.test.ts
+  s_5cc4f9aee4bf45::t_65f4ded24b963c 8-11,201-236
+src/main/runtime/runtime-assistant-monitor-source.ts
+  s_5cc4f9aee4bf45::t_0b47b312c1e93c 12,15,27
+src/main/runtime/dots-source-collection/dots-source-resource.test.ts
+  s_5cc4f9aee4bf45::t_864e01c1d71a74 51,57,64,82,89,94,101,133-134,141,144,151-152,155,158-160
+src/main/runtime/dots-source-collection/dots-source-observation-cursor.ts
+  s_5cc4f9aee4bf45::t_864e01c1d71a74 8
+  s_5cc4f9aee4bf45::t_4b3495a3f13196 15,37
+src/main/automations/plugin-observation-receiver.ts
+  s_5cc4f9aee4bf45::t_d2d0bacd53460f 34,84,86,131,133
+src/main/runtime/dots-source-collection/dots-source-observations.test.ts
+  s_5cc4f9aee4bf45::t_864e01c1d71a74 200,207,221-223
+  s_5cc4f9aee4bf45::t_8d3f41bcf04e37 181-182,251-252
+src/main/runtime/dots-source-collection/xingyun-item-source.ts
+  s_5cc4f9aee4bf45::t_864e01c1d71a74 68,212-213,222,224-225
+  s_5cc4f9aee4bf45::t_32fc9f97d244e8 195
+src/main/runtime/assistant-observation-monitors.ts
+  s_5cc4f9aee4bf45::t_679ff8b8f5a38c 32-40,43-44
+src/main/runtime/dots-source-collection/work-context-source.test.ts
+  s_5cc4f9aee4bf45::t_864e01c1d71a74 56,73,85,87,165,167-169
+src/main/runtime/dots-source-collection/dots-source-observations.ts
+  s_5cc4f9aee4bf45::t_864e01c1d71a74 63,69,78,89,98-104,144,149,179,185,187,201,207
+  s_5cc4f9aee4bf45::t_69ca22a726459f 6-7,54-55,61-62,64-68,167-168,174
+src/main/runtime/dots-source-collection/dots-source-collection.test.ts
+  s_5cc4f9aee4bf45::t_864e01c1d71a74 54,84,87,91-93,110,167,169-171
+  s_5cc4f9aee4bf45::t_c0c51b8a9806d4 204,212
+src/main/runtime/dots-source-collection/dots-source-adapter.ts
+  s_5cc4f9aee4bf45::t_d7b6d61dd3da5b 34-35
+src/main/plugins/assistant-source-session-read.ts
+  s_5cc4f9aee4bf45::t_87f7a74ebf9bda 19
+src/main/runtime/dots-source-collection/dots-source-collection-entry.ts
+  s_5cc4f9aee4bf45::t_473ef6b37eb890 72,106-114
+src/main/runtime/dots-source-collection/dots-source-state-store.ts
+  s_5cc4f9aee4bf45::t_864e01c1d71a74 1-2,105,109,111-117,145-147,152-165,168,173,184,189,191,203,208,219,224,226,238,242-243,252,254,263-266,268-269
+src/main/runtime/assistant-event-monitors.ts
+  s_5cc4f9aee4bf45::t_240afe71cff94a 24,140-145
+src/main/runtime/dots-source-collection/work-context-source.ts
+  s_5cc4f9aee4bf45::t_864e01c1d71a74 70,270-271,280,282-283
+  s_5cc4f9aee4bf45::t_98bf4c4804fbaa 82,253
+src/main/runtime/assistant-event-worker-input.ts
+  s_4937023feae624::t_d3343bb1038a71 143
+src/main/runtime/dots-source-collection/dots-source-resource.ts
+  s_5cc4f9aee4bf45::t_2c160ca1af4ee9 23,56,64,68,135
+  s_5cc4f9aee4bf45::t_864e01c1d71a74 1,16,22,49,65-67,69,115,122,130,140,151,167-169
+src/main/plugins/assistant-source-follow-up-session-invocation.ts
+  s_5cc4f9aee4bf45::t_0b033429641eab 71,124,162
+  s_5cc4f9aee4bf45::t_864e01c1d71a74 82,113,117,130,153,157,166
+src/main/runtime/dots-source-collection/native-task-source.ts
+  s_5cc4f9aee4bf45::t_864e01c1d71a74 32,163-164,173,175-176
+  s_5cc4f9aee4bf45::t_9ea89cdd05ffef 151
+src/main/runtime/dots-source-collection/dots-source-observation-content.ts
+  s_5cc4f9aee4bf45::t_5c008c28ea1c62 27,122
+  s_5cc4f9aee4bf45::t_864e01c1d71a74 17,26,114,119
+src/main/runtime/dots-source-collection/native-task-source.test.ts
+  s_5cc4f9aee4bf45::t_864e01c1d71a74 56,65,76,90,117,121,124,128-130,138,167,184,212,217-219
+src/main/runtime/dots-source-collection/dots-source-pending-report.ts
+  s_5cc4f9aee4bf45::t_998f57555199b2 16
+  s_5cc4f9aee4bf45::t_864e01c1d71a74 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "145176f1a610042ed59f65701c447b3897ca2718",
+  "prompts": {},
+  "sessions": {
+    "s_4937023feae624": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1abcd-b29a-7353-8e74-cb94a99aa399",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

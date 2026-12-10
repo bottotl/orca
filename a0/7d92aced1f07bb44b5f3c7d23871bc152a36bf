@@ -1,0 +1,21 @@
+config/scripts/test-runtime/module-cache/vitest-module-cache-resolution-key.ts
+  s_bc7ce21b83a41b::t_bee6eb7d705e61 62,64-66,76-88,94,112-120
+config/scripts/ci/unit-cache/ci-unit-module-cache.test.mjs
+  s_bc7ce21b83a41b::t_bee6eb7d705e61 7,39-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a07d92aced1f07bb44b5f3c7d23871bc152a36bf",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

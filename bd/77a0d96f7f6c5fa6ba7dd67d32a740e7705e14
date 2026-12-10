@@ -1,0 +1,23 @@
+skill-guides/baymax-cli.md
+  s_5e49f5785517f2::t_93f9f7ac752b6a 375-378
+src/main/bots/bot-managed-skill-launch.ts
+  s_5e49f5785517f2::t_53a92228cbc2da 184-192
+src/cli/skills/bundled-skill-guides.ts
+  s_5e49f5785517f2::t_b2bca625689c84 392-395
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bd77a0d96f7f6c5fa6ba7dd67d32a740e7705e14",
+  "prompts": {},
+  "sessions": {
+    "s_5e49f5785517f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bca-3e2e-7d41-b560-8e64f68a303d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+src/renderer/src/components/group-chat/group-message-live-status-settle.test.ts
+  s_bc7ce21b83a41b::t_0f712368fc3ba1 2-3,6-12,14,16-22,26,28-43,46-54,93-104
+src/renderer/src/components/group-chat/use-group-message-live-status.test.tsx
+  s_bc7ce21b83a41b::t_4869a9cf88be52 100,102-114
+src/renderer/src/components/multica/issue-sedimentation-workbench.test.tsx
+  s_bc7ce21b83a41b::t_5b6573b7e32819 341,353-355
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7734831a8b04e63db7260547873b32036ac1676a",
+  "prompts": {},
+  "sessions": {
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

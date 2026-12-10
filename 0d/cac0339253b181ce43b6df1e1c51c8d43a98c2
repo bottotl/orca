@@ -1,0 +1,26 @@
+src/main/claude/claude-context-usage-report.test.ts
+  s_092ddbdda31a3a::t_0225cf86488fd7 2-3,5,7,12-13,17
+src/shared/native-chat/native-chat-context-usage-summary.ts
+  s_092ddbdda31a3a::t_d53119abc4f8e1 20-40,65-67,81
+src/main/claude/claude-context-usage.ts
+  s_092ddbdda31a3a::t_cf43233e8d5437 9
+  s_092ddbdda31a3a::t_58f4aa48e2ccea 203
+src/shared/native-chat/native-chat-context-usage-summary.test.ts
+  s_092ddbdda31a3a::t_d4d3df272bfa09 35-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0dcac0339253b181ce43b6df1e1c51c8d43a98c2",
+  "prompts": {},
+  "sessions": {
+    "s_092ddbdda31a3a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "893f3aa9-d437-46ea-ad95-0f7a54b2fdf0",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

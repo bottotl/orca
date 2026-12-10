@@ -1,0 +1,36 @@
+src/renderer/src/components/settings/bots/BotConnectorsSection.tsx
+  s_bb4dce271b0f0d::t_3bbeee85627576 5-6,130,157,178-180,185-190
+src/renderer/src/components/bots/apps/bot-business-apps.ts
+  s_bb4dce271b0f0d::t_047153b4a943a6 3,62-78
+src/renderer/src/components/settings/bots/BotIssueRoutingConnectorRow.tsx
+  s_bb4dce271b0f0d::t_977b2b6efd018c 19
+src/renderer/src/components/settings/bots/BotWorkerConnectorRow.tsx
+  s_bb4dce271b0f0d::t_977b2b6efd018c 17,43
+src/renderer/src/components/settings/bots/BotBusinessReadConnectorRow.tsx
+  s_bb4dce271b0f0d::t_977b2b6efd018c 14,50
+src/renderer/src/components/bots/apps/BotAppsCatalog.tsx
+  s_bb4dce271b0f0d::t_40abce7167acaf 139,150,196,201,232,251,319,324
+  s_bb4dce271b0f0d::t_3170daa76df08d 34,109,112-113,258,314-315
+src/renderer/src/components/bots/apps/BotAppsRows.tsx
+  s_bb4dce271b0f0d::t_3170daa76df08d 14,315-316,327-328,343-345
+src/renderer/src/components/bots/apps/BotBusinessAppStep.tsx
+  s_bb4dce271b0f0d::t_047153b4a943a6 12,17,21,28,32-43,64,69-83
+src/renderer/src/components/settings/bots/BotAlertInboxConnectorRow.tsx
+  s_bb4dce271b0f0d::t_977b2b6efd018c 21,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "fbbbabf63eef7e290d0f72cc7d7a9ec521ca2c6c",
+  "prompts": {},
+  "sessions": {
+    "s_bb4dce271b0f0d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20b89-90ba-7542-ab2a-35b4ee3cb6d0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

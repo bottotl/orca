@@ -1,0 +1,23 @@
+src/renderer/src/i18n/locales/zh.json
+  s_fd528823e8d35d::t_f873d7f5418e5f 23825
+  s_fd528823e8d35d::t_d89e5f4f3ce8fb 23829
+docs/group-chat.md
+  s_fd528823e8d35d::t_25dc28c0ef0541 24,35
+  s_fd528823e8d35d::t_ebb58a35074453 36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0487fa0b85b8343c4ac4615276946206c0ad807d",
+  "prompts": {},
+  "sessions": {
+    "s_fd528823e8d35d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

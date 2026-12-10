@@ -1,0 +1,34 @@
+src/renderer/src/components/dots/CloudDotsChat.tsx
+  s_9d1092ba05b962::t_f93f1a8714e937 6
+  s_9d1092ba05b962::t_451bddb5ccaebc 157,180-181
+src/renderer/src/components/native-chat/composer/controls/NativeChatComposerWorkspace.tsx
+  s_9d1092ba05b962::t_ab9786163d3103 114-139,142-147
+  s_9d1092ba05b962::t_5b399683b3b974 32-33,40-45,48,55
+src/renderer/src/components/native-chat/composer/submit/native-chat-structured-composer-transport.ts
+  s_9d1092ba05b962::t_d30950f2c2d59c 67-72
+src/renderer/src/components/native-chat/composer/controls/native-chat-composer-workspace.ts
+  s_9d1092ba05b962::t_1f5b2a915c5502 72-83
+  s_9d1092ba05b962::t_aee4b6649ed0c2 44,69,90-91,95-97
+src/renderer/src/web/CloudWorkbenchDots.test.tsx
+  s_9d1092ba05b962::t_68d232ac60f4d3 204-208,210-211,214-217
+  s_9d1092ba05b962::t_a97752c4030149 209
+src/renderer/src/components/dots/CloudDotsChat.test.tsx
+  s_9d1092ba05b962::t_b418dda155c2bf 34-36,43-49
+  s_9d1092ba05b962::t_8eb3459c480857 108-109,113-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "43b8baa676cfc1fc1fbf1bfa1a9b7cc110c88184",
+  "prompts": {},
+  "sessions": {
+    "s_9d1092ba05b962": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "dcd6457f-3b89-40be-b91f-34a4d601de03",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

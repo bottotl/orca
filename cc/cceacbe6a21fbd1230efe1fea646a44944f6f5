@@ -1,0 +1,21 @@
+src/renderer/src/components/home/use-home-pa-cloud-source.ts
+  s_179f9251842bf0::t_d777372b044769 3-4,7-10,22-39
+src/renderer/src/components/home/use-home-personal-agent.ts
+  s_179f9251842bf0::t_36e6021b215e19 15,29-30,127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cccceacbe6a21fbd1230efe1fea646a44944f6f5",
+  "prompts": {},
+  "sessions": {
+    "s_179f9251842bf0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25484-1d89-7643-8647-569fd3b56eff",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

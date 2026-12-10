@@ -1,0 +1,16 @@
+config/jenkins/baymax/install_full_release.py
+  h_851b282587dcc2 43-46,57-58,132
+config/jenkins/baymax/run_full_release.py
+  h_851b282587dcc2 54-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8345f911dbe98200ad625481dada37b458d86276",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+src/shared/multica/team-role-fingerprint.ts
+  s_efd977ee097d73::t_60395d390937d7 1-10
+src/shared/jdme-sandbox-slots.ts
+  s_efd977ee097d73::t_91e27c07f17a55 154-156
+  s_efd977ee097d73::t_21cf6b01f3d1c7 157,293
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-transport.ts
+  s_efd977ee097d73::t_91e27c07f17a55 1-70
+src/renderer/src/components/expert-teams/expert-team-page-actions.ts
+  s_efd977ee097d73::t_60395d390937d7 1,3-14,25
+  s_efd977ee097d73::t_683b2ef786f407 2,15-24
+src/renderer/src/web/cloud-workbench-team-command.ts
+  s_efd977ee097d73::t_60395d390937d7 1-150
+docs/report-baymax-orca/shared-team-room-architecture.md
+  s_efd977ee097d73::t_5dc992747c2be1 1-13
+src/preload/api/jdme-sandbox-slots-api.ts
+  s_efd977ee097d73::t_60395d390937d7 2-5,77-96
+  s_efd977ee097d73::t_91fcf24ea202f2 1
+src/renderer/src/components/expert-teams/ExpertTeamsPageHeader.tsx
+  s_efd977ee097d73::t_91e27c07f17a55 8-10,15-16,32-66
+src/shared/multica/shared-team-commands.ts
+  s_efd977ee097d73::t_60395d390937d7 1-172
+src/shared/multica/shared-team.ts
+  s_efd977ee097d73::t_60395d390937d7 1-159
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-access-client.ts
+  s_efd977ee097d73::t_60395d390937d7 1-87
+docs/report-baymax-orca/multica-squad-vs-baymax-expert-team.md
+  s_efd977ee097d73::t_5dc992747c2be1 3-4,21-37
+  s_efd977ee097d73::t_000de20126c4bb 38
+src/renderer/src/components/expert-teams/SharedTeamParticipantsSection.tsx
+  s_efd977ee097d73::t_60395d390937d7 1-239
+src/shared/multica/issue-cloud-jdme-execution.ts
+  s_efd977ee097d73::t_60395d390937d7 22-26
+src/renderer/src/components/expert-teams/SharedTeamsPanel.tsx
+  s_efd977ee097d73::t_60395d390937d7 1-293
+src/main/ipc/jdme-sandbox-slot-handlers.ts
+  s_efd977ee097d73::t_91e27c07f17a55 5,80-96,131-135,246-276
+src/renderer/src/web/cloud-workbench-client.ts
+  s_efd977ee097d73::t_60395d390937d7 35
+src/renderer/src/components/expert-teams/SharedTeamMemberSelect.tsx
+  s_efd977ee097d73::t_60395d390937d7 1-33
+src/shared/multica/issue-cloud-browser.ts
+  s_efd977ee097d73::t_60395d390937d7 9,71
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-build-log.ts
+  s_efd977ee097d73::t_60395d390937d7 1-52
+src/shared/jdme-sandbox-slot-access.ts
+  s_efd977ee097d73::t_60395d390937d7 1-53
+src/main/jdme-sandbox-slots/jdme-sandbox-slot-client.ts
+  s_efd977ee097d73::t_91e27c07f17a55 19,32,227-235,238-243,251-252,260-261,266,270-278
+  s_efd977ee097d73::t_f29e565a179a86 18,20-26,130,159-160,225-226,236-237,244-250,253-259
+src/main/runtime/multica/issue-cloud-browser-command.ts
+  s_efd977ee097d73::t_60395d390937d7 1,22-33,38-160
+src/renderer/src/components/expert-teams/SharedTeamParticipantCard.tsx
+  s_efd977ee097d73::t_60395d390937d7 1-224
+src/renderer/src/components/expert-teams/SharedTeamSettingsSection.tsx
+  s_efd977ee097d73::t_60395d390937d7 1-104
+src/renderer/src/components/expert-teams/SharedTeamSlotAccessPanel.tsx
+  s_efd977ee097d73::t_60395d390937d7 1-288
+src/shared/jdme-sandbox-error-codes.ts
+  s_efd977ee097d73::t_91e27c07f17a55 1-46
+src/renderer/src/web/cloud-workbench-issue-api.ts
+  s_efd977ee097d73::t_60395d390937d7 31-32,48-51,187-188
+src/renderer/src/components/expert-teams/SharedTeamDetail.tsx
+  s_efd977ee097d73::t_60395d390937d7 1-355
+src/renderer/src/runtime/shared-team-client.ts
+  s_efd977ee097d73::t_60395d390937d7 1-249
+src/renderer/src/components/expert-teams/ExpertTeamsPage.tsx
+  s_efd977ee097d73::t_683b2ef786f407 29,39,83
+  s_efd977ee097d73::t_60395d390937d7 40,48,84-85,128-130,153-154
+  s_efd977ee097d73::t_98d5035ee94550 53
+src/preload/api/jdme-sandbox-slots-bridge.ts
+  s_efd977ee097d73::t_60395d390937d7 19-22
+src/renderer/src/components/expert-teams/SharedExpertTeamsPage.tsx
+  s_efd977ee097d73::t_cb5e3fb53832e8 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8ca55888f41ac85dccb193bd05d3f71053ab608a",
+  "prompts": {},
+  "sessions": {
+    "s_efd977ee097d73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-499a-7322-83a6-f2c334682c8f",
+        "model": "DeepSeek-V4.1-Flash-A-joybuilder"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

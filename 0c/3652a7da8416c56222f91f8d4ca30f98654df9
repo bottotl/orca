@@ -1,0 +1,79 @@
+mobile/src/components/sheets/PickerModal.tsx
+  s_1fd435b4ccb0ab::t_b3e95552ab5c16 126
+mobile/src/xteam/MobileIssueXTeamAction.tsx
+  s_1fd435b4ccb0ab::t_874f2ae12b4a01 14,106,313,319,350
+mobile/src/xteam/mobile-xteam-space-options.ts
+  s_1fd435b4ccb0ab::t_2692c6f35829b6 1-29
+mobile/src/xteam/use-mobile-xteam-destination.ts
+  s_1fd435b4ccb0ab::t_18583522bb27bd 2,9-14,30,79-90,92-97,143-148,170,173,185-187
+src/main/runtime/rpc/methods/issue-xteam.ts
+  s_1fd435b4ccb0ab::t_724a5293b9541c 126
+src/main/runtime/rpc/methods/xteam.ts
+  s_1fd435b4ccb0ab::t_efdaa5454be838 15,18,31-38,45,47,60,63-64
+src/main/xteam/xteam-client.test.ts
+  s_1fd435b4ccb0ab::t_c5b71fb29e6d28 110-129
+src/main/xteam/xteam-client.ts
+  s_db3ec54b6725e1::t_5bf7649e180329 7-8,11-29,98,118,123-141
+src/main/xteam/xteam-waker-client.ts
+  s_1fd435b4ccb0ab::t_0f6dec784b2b86 88
+src/renderer/src/components/group-chat/GroupSpacePicker.tsx
+  s_1fd435b4ccb0ab::t_51e708d2bfc5a0 13-14,45,48,59,87-92,95,116-131,156-158,169
+src/renderer/src/components/multica/use-issue-xteam.ts
+  s_1fd435b4ccb0ab::t_168a353f05fae8 100-105,136
+src/renderer/src/components/multica/use-xteam-destination.ts
+  s_1fd435b4ccb0ab::t_48e6f8933f3914 6-7,38-40,47-51,54-56,84
+src/renderer/src/components/multica/use-xteam-spaces.ts
+  s_1fd435b4ccb0ab::t_21fa1ee4b0ecc7 45
+src/renderer/src/components/multica/xteam-destination-picker.tsx
+  s_1fd435b4ccb0ab::t_aabb8595e601b7 2,5-7,18-19,21-24,31,36-39,76-83
+src/renderer/src/components/team-knowledge/TeamKnowledgePage.tsx
+  s_db3ec54b6725e1::t_c6989287010b23 9-10,53,57,59-64,66-71
+src/renderer/src/components/team-knowledge/team-knowledge.fixture.tsx
+  s_1fd435b4ccb0ab::t_736c2438245f04 309,321
+src/renderer/src/components/team/TeamSessionsColumn.tsx
+  s_1fd435b4ccb0ab::t_26ebbcaab3512a 69
+src/renderer/src/components/xteam/SpaceChoice.test.tsx
+  s_db3ec54b6725e1::t_3449f992a787ef 1-113
+src/renderer/src/components/xteam/SpaceChoice.tsx
+  s_1fd435b4ccb0ab::t_1a750b31682de1 1-54
+src/renderer/src/components/xteam/XTeamChoice.tsx
+  s_1fd435b4ccb0ab::t_9bc46e513f643a 1-145
+src/renderer/src/components/xteam/XTeamSpacePicker.tsx
+  s_1fd435b4ccb0ab::t_e6349301cad0c8 9-11,63-66,68,98-100,103-107,110-133,135-136,140-141,155
+src/renderer/src/components/xteam/xteam-space-history.ts
+  s_1fd435b4ccb0ab::t_5a33bf80c2d3c9 2-7,9,11-14,16-35,41-48,50-51,53
+src/renderer/src/runtime/group-conversation-spaces.ts
+  s_1fd435b4ccb0ab::t_19103838dc6334 4,12-18
+src/shared/group-chat/group-space-id.ts
+  s_1fd435b4ccb0ab::t_172b5680657e08 15
+src/shared/multica/issue-xteam.ts
+  s_1fd435b4ccb0ab::t_541f2ccd951822 34
+src/shared/xteam-contract.ts
+  s_1fd435b4ccb0ab::t_9106bb8095046b 13,15-16,18
+src/shared/xteam-space-picker.ts
+  s_1fd435b4ccb0ab::t_da2b950e500e66 1-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0c3652a7da8416c56222f91f8d4ca30f98654df9",
+  "prompts": {},
+  "sessions": {
+    "s_1fd435b4ccb0ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2505a-22b5-7422-96bc-27db4c6f2eb1",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_db3ec54b6725e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2504d-6094-7cc3-9a72-213a3752d026",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

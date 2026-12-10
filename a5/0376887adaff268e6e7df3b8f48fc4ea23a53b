@@ -1,0 +1,19 @@
+vendor/jft0m-plugin-jd
+  s_7d1d9e3e7574b4::t_1da3833bbb321e 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a50376887adaff268e6e7df3b8f48fc4ea23a53b",
+  "prompts": {},
+  "sessions": {
+    "s_7d1d9e3e7574b4": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "995016fd-4d16-4ae0-9ed3-248193f82b97",
+        "model": "default"
+      },
+      "human_author": "cuitengxiang1 <cuitengxiang1@jd.com>"
+    }
+  }
+}

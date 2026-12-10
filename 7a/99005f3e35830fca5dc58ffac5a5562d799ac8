@@ -1,0 +1,19 @@
+tests/web/skill-workshop.spec.ts
+  s_c8d3d54a25e783::t_58420691f445d8 5,18-19,72-76,107,116-117,142-146,152,164,182,186-189,192-195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7a99005f3e35830fca5dc58ffac5a5562d799ac8",
+  "prompts": {},
+  "sessions": {
+    "s_c8d3d54a25e783": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a267fd-05a6-7442-8bd0-02e789a72cc4",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

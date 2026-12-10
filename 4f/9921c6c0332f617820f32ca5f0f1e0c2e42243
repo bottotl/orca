@@ -1,0 +1,26 @@
+src/renderer/src/components/multica/my-issues/issue-scopes.ts
+  h_3e97fd1e211a54 1-28
+src/renderer/src/components/multica/my-issues/issue-surface.tsx
+  h_3e97fd1e211a54 23-24,34-35,47,49-50
+src/renderer/src/components/multica/my-issues/my-issues-header.tsx
+  h_3e97fd1e211a54 26-27,66-68,78-79,108-111,125-129,131-132,134-137,140,142-164,354
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackDialog.tsx
+  h_3e97fd1e211a54 1,158-159,249-280
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackList.test.tsx
+  h_3e97fd1e211a54 1-45
+src/renderer/src/components/sidebar/sidebar-feedback/PublicFeedbackList.tsx
+  h_3e97fd1e211a54 1-104
+src/renderer/src/components/sidebar/sidebar-feedback/SidebarFeedbackDialog.test.tsx
+  h_3e97fd1e211a54 84,120,125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4f9921c6c0332f617820f32ca5f0f1e0c2e42243",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

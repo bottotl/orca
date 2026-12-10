@@ -1,0 +1,102 @@
+src/cli/discovery/root-help-text-secondary.ts
+  s_a33bafd0153dd8::t_9f876c667c301a 103
+src/main/runtime/rpc/methods/skills/remember-tool-center-install.ts
+  s_a33bafd0153dd8::t_51b75bec43bfe6 1-11,15,24-25
+  s_a33bafd0153dd8::t_9912b70fba6b33 12-14,16-23
+src/main/skills/session-config/baymax-session-config.ts
+  s_a33bafd0153dd8::t_a74397ae3caf6d 1-13,15-17,19-57,67-85,89-90
+  s_a33bafd0153dd8::t_51b75bec43bfe6 58-66
+  s_a33bafd0153dd8::t_9912b70fba6b33 86-88
+  s_a33bafd0153dd8::t_96ad2fe21bea44 14,18
+src/cli/plugins/plugin-install.ts
+  s_a33bafd0153dd8::t_51b75bec43bfe6 44,227,231,236-240,243-248,253
+src/shared/skills/installation/skill-install-contract.ts
+  s_a33bafd0153dd8::t_2adbe500b96532 84
+src/main/skills/session-config/resolve-baymax-session-skills.ts
+  s_a33bafd0153dd8::t_9912b70fba6b33 8-11,22-29,31-34,44-56
+  s_a33bafd0153dd8::t_2adbe500b96532 1-7,12-21,30,35-43,57-75
+src/shared/rpc-contract/skills/tool-center-skill-operation.ts
+  s_a33bafd0153dd8::t_51b75bec43bfe6 37-38
+src/main/native-chat/native-chat-skill-roots.ts
+  s_a33bafd0153dd8::t_9f876c667c301a 58-65
+src/cli/specs/agent-launch.ts
+  s_a33bafd0153dd8::t_9912b70fba6b33 45-48
+  s_a33bafd0153dd8::t_9f876c667c301a 37-44,49
+  s_a33bafd0153dd8::t_de59e961283830 36
+src/shared/rpc-contract/plugins/plugins-params.ts
+  s_a33bafd0153dd8::t_51b75bec43bfe6 243-244
+src/main/runtime/structured-agent-launch-sources.ts
+  s_a33bafd0153dd8::t_9f876c667c301a 74-78
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  s_a33bafd0153dd8::t_9f876c667c301a 26,98
+src/cli/handlers/tool-center-skills.ts
+  s_a33bafd0153dd8::t_51b75bec43bfe6 17-18,27,31,40-43,185
+src/cli/discovery/root-help-text-primary.ts
+  s_a33bafd0153dd8::t_9f876c667c301a 162
+src/main/runtime/rpc/methods/skills/tool-center-skill-operations.ts
+  s_a33bafd0153dd8::t_51b75bec43bfe6 1,33,39,41-43,45,119
+  s_a33bafd0153dd8::t_9912b70fba6b33 35-37,46-88,91-118
+src/shared/rpc-contract/skills/baymax-session-skills.ts
+  s_a33bafd0153dd8::t_2adbe500b96532 1-23
+src/cli/specs/diagnostics.ts
+  s_a33bafd0153dd8::t_a9e06b1e1c2ce6 98,103
+src/cli/agents/agent-handler-groups.ts
+  s_a33bafd0153dd8::t_9f876c667c301a 15-18
+  s_a33bafd0153dd8::t_27cbe7196fdace 14
+src/main/skills/session-config/baymax-session-config.test.ts
+  s_a33bafd0153dd8::t_9912b70fba6b33 24-31
+  s_a33bafd0153dd8::t_a9e06b1e1c2ce6 1-20,23,32-52
+  s_a33bafd0153dd8::t_b94e40be7f49a4 21-22
+src/cli/agents/agent-run.ts
+  s_a33bafd0153dd8::t_9912b70fba6b33 13-24
+  s_a33bafd0153dd8::t_e8ac429f956f05 1-12,25-61
+src/main/runtime/mission/mission-installed-profiles.ts
+  s_a33bafd0153dd8::t_2adbe500b96532 19-20
+  s_a33bafd0153dd8::t_9912b70fba6b33 33-35
+src/cli/agents/baymax-session.ts
+  s_a33bafd0153dd8::t_9912b70fba6b33 19-102,109,112,115,157,160,165,168
+  s_a33bafd0153dd8::t_31237c4804f9c0 1-18,103-108,110-111,113-114,116-156,158-159,161-164,166-167,169-176
+src/main/runtime/agent-session/launch/compose-structured-agent-launch.ts
+  s_a33bafd0153dd8::t_9f876c667c301a 35,207-210
+  s_a33bafd0153dd8::t_9912b70fba6b33 211-219
+src/main/runtime/rpc/methods/skills/tool-center-official-git-cli.integration.test.ts
+  s_a33bafd0153dd8::t_a9e06b1e1c2ce6 70-71,76
+src/main/runtime/rpc/methods/skills/skills.ts
+  s_a33bafd0153dd8::t_9f876c667c301a 1,72-82
+src/main/runtime/rpc/methods/skills/baymax-agent-run.integration.test.ts
+  s_a33bafd0153dd8::t_a9e06b1e1c2ce6 1-17,22-42,56-70,82-83,91-102
+  s_a33bafd0153dd8::t_9912b70fba6b33 18-21,44,46-55,71-81,84-89
+  s_a33bafd0153dd8::t_ad3d11bbd9700a 43,45,90
+src/cli/specs/plugin-install.ts
+  s_a33bafd0153dd8::t_a9e06b1e1c2ce6 26
+src/main/skills/tool-center/plugin-tool-center-skill.ts
+  s_a33bafd0153dd8::t_2adbe500b96532 51-54,59,76
+src/cli/plugins/plugin-install-selectors.test.ts
+  s_a33bafd0153dd8::t_a9e06b1e1c2ce6 31,76,81,90
+src/main/runtime/rpc/methods/plugins/plugin-install-methods.ts
+  s_a33bafd0153dd8::t_51b75bec43bfe6 1,115-122
+docs/design/baymax-skill-landing-plan.md
+  s_a33bafd0153dd8::t_06f633f1846dd3 80-86,146-171
+src/main/plugins/plugin-marketplace-installer.test.ts
+  s_a33bafd0153dd8::t_d052f9028354d9 8-10,412-488
+src/main/skills/session-config/baymax-configured-chat-skills.test.ts
+  s_a33bafd0153dd8::t_43a49a35c50e4c 1-61
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_a33bafd0153dd8::t_5f19b577ae6fbc 1161,2931
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "72d9d8a778b99d36b02eee7f115c26ce147c6f9b",
+  "prompts": {},
+  "sessions": {
+    "s_a33bafd0153dd8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a245ad-ed5e-7b50-b187-328478b8ea20",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

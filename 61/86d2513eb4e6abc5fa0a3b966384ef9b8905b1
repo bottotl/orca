@@ -1,0 +1,23 @@
+src/main/daemon/provider-relay/provider-relay-directory.ts
+  s_45a91cf7c4f90c::t_16cb9ffd528234 3,11,33
+  s_45a91cf7c4f90c::t_090097c4cc5e87 34-36
+src/main/provider-process/managed-provider-process.ts
+  s_45a91cf7c4f90c::t_16cb9ffd528234 100-107,232
+  s_45a91cf7c4f90c::t_2c0e5645292420 99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6186d2513eb4e6abc5fa0a3b966384ef9b8905b1",
+  "prompts": {},
+  "sessions": {
+    "s_45a91cf7c4f90c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c58-6e28-79d0-b9aa-04cfeb36e337",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

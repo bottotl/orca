@@ -1,0 +1,19 @@
+src/main/runtime/agent-session/protection/joycode-role-tool-audit.ts
+  s_82190654fae5fe::t_4be4b382d092a4 34-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8a27f3aa3d0d40cdeb0839f8fbeaa235023dccac",
+  "prompts": {},
+  "sessions": {
+    "s_82190654fae5fe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d084-fe2b-7411-93f2-f78a42d77cdf",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

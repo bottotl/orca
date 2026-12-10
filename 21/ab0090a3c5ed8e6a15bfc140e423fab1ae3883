@@ -1,0 +1,19 @@
+src/main/usage/session-context-journal-cost.ts
+  s_5d4c83825e537e::t_9b3ad7e2b94f20 112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "21ab0090a3c5ed8e6a15bfc140e423fab1ae3883",
+  "prompts": {},
+  "sessions": {
+    "s_5d4c83825e537e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24224-7283-70e0-909b-ae8d3efa4a46",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

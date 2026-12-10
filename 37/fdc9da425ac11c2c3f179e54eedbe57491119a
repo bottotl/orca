@@ -1,0 +1,29 @@
+tests/e2e/desktop/electron-fixtures/electron-home-isolation.ts
+  s_4084707188be87::t_eb0a7867765c89 2
+vendor/jdme-robot
+  s_6b4668f4ba21ba::t_336c2431d9a6c2 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "37fdc9da425ac11c2c3f179e54eedbe57491119a",
+  "prompts": {},
+  "sessions": {
+    "s_4084707188be87": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a239a0-9ce9-71f3-baf7-f526ed241f5e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_6b4668f4ba21ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f8e-f87d-7971-9878-6ca4e7a6e042",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

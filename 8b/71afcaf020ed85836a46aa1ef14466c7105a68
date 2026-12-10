@@ -1,0 +1,23 @@
+src/main/ipc/pty/pty-daemon-spawn-session-identity.test.ts
+  s_dbe0d2645f43c4::t_ca4994f4ab1b7f 60
+tests/e2e/crew-recipient-parent-command.unit.test.ts
+  s_dbe0d2645f43c4::t_74eb2408aed549 9
+tests/e2e/crew-recipient-real-command.unit.test.ts
+  s_dbe0d2645f43c4::t_c65ac2a1abd245 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8b71afcaf020ed85836a46aa1ef14466c7105a68",
+  "prompts": {},
+  "sessions": {
+    "s_dbe0d2645f43c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305f-d547-7263-94f8-883d8f5f93e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

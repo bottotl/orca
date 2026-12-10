@@ -1,0 +1,24 @@
+src/renderer/src/components/dots/IndependentDotsConversation.tsx
+  s_f357b56c8ca2b8::t_ac6dacb4abd557 212,214-223
+src/renderer/src/components/dots/dabai-dots-window.css
+  s_f357b56c8ca2b8::t_ac6dacb4abd557 173-174,234,259,267
+src/renderer/src/components/dots/IndependentDotsConversation.product.test.tsx
+  s_f357b56c8ca2b8::t_cd6c80144447d8 43,52-55,57,59
+  s_f357b56c8ca2b8::t_ba679fe863bd3f 7,56,58,60-61,114-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d0ac5e26b63e4a252cd78750d393d4139553e4e5",
+  "prompts": {},
+  "sessions": {
+    "s_f357b56c8ca2b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a219b3-34bc-7092-b2e7-bede934edc7e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

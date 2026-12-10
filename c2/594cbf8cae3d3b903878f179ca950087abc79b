@@ -1,0 +1,33 @@
+baymax-release/AGENTS.md
+  s_d189604012d5ea::t_2738205857b2a7 93
+baymax-release/jenkins/release-mobile.py
+  s_d189604012d5ea::t_f092ff656430c5 18-22,64,136-146,148-150,154-178,189-198,215,240,246,261-264
+config/jenkins/baymax/Release.Jenkinsfile
+  s_d189604012d5ea::t_005e943e66dd2d 16-17,19-20
+config/jenkins/baymax/install_full_release.py
+  s_d189604012d5ea::t_43619bcd139bc3 35-36
+config/jenkins/baymax/run_full_release.py
+  s_d189604012d5ea::t_d134ddec353708 34,1313,1315-1318,1324-1331,1333-1334,1358,1365,1369,1372,1376,1379
+config/jenkins/baymax/test_mobile_release.py
+  s_d189604012d5ea::t_f4a42902d4e820 2-4,10,18-24,68,79-81,104-106,128-140,143-211
+config/jenkins/baymax/test_wait_release.py
+  s_d189604012d5ea::t_adc118d42a0f9f 101-108
+config/jenkins/baymax/wait_release.py
+  s_d189604012d5ea::t_116c965f3da7e5 15,39-47,55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c2594cbf8cae3d3b903878f179ca950087abc79b",
+  "prompts": {},
+  "sessions": {
+    "s_d189604012d5ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a251e2-4dc6-7572-999d-e5063842a119",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

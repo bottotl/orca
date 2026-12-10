@@ -1,0 +1,31 @@
+mobile/src/i18n/locales/en.json
+  s_f247ebc6b4bf02::t_64236cbefe4c9a 7488
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_f247ebc6b4bf02::t_8254f99c8c04f6 4,108-120,174-180,240
+src/renderer/src/components/native-chat/PotetoWorkGuide.tsx
+  s_f247ebc6b4bf02::t_f30c849e847905 1-232
+src/renderer/src/components/native-chat/poteto-work-modes.ts
+  s_f247ebc6b4bf02::t_1e22b9ae5588df 1-158
+src/renderer/src/i18n/en-runtime-required.json
+  s_f247ebc6b4bf02::t_b5ae013187797a 3642
+src/renderer/src/i18n/locales/en.json
+  s_f247ebc6b4bf02::t_df51a1b3a55572 37324
+src/shared/bots/bot-template-catalog/poteto.ts
+  s_f247ebc6b4bf02::t_736671ce783bf7 152,170-173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5bb5e6d0f2c84b0b45a71d5e177a615b0db21ed7",
+  "prompts": {},
+  "sessions": {
+    "s_f247ebc6b4bf02": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a268c5-2610-7983-9264-646a976a3a2f",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+src/renderer/src/components/bots/sharing/BotShareFlow.test.tsx
+  s_7c5f33025fc379::t_1e1293f78f0954 545-546
+  s_7c5f33025fc379::t_f0293d80b97519 520,527,532-544
+src/renderer/src/i18n/locales/en.json
+  s_7c5f33025fc379::t_2b1e2a33d3ef84 31578
+  s_7c5f33025fc379::t_99c7c7fb55954b 31579-31580
+src/renderer/src/web/PublicBotMarketplace.test.tsx
+  s_daf0998791101d::t_f142807f91a653 11,36-51,53-60,62
+src/renderer/src/components/bots/sharing/BotShareFooter.tsx
+  s_7c5f33025fc379::t_86f962d20642a6 80,96,262,264-268
+src/renderer/src/components/bots/templates/BotTemplatesDialog.test.tsx
+  s_daf0998791101d::t_ebe6e1b62092b1 158-167
+src/renderer/src/components/bots/settings-view/BotMarketplaceSettings.tsx
+  s_7c5f33025fc379::t_f0293d80b97519 13,28-29,33,85,98-112,161-166,169,174,182
+src/renderer/src/web/PublicBotMarketplace.tsx
+  s_7c5f33025fc379::t_99c7c7fb55954b 111
+  s_7c5f33025fc379::t_b23f2ee44058e9 102-108,110,114
+  s_7c5f33025fc379::t_2b1e2a33d3ef84 1-2,5-9,11-17,22-29,35-36,40,53,65-79,81-96,99-101,109,112-113,115-171,173-273,275-291,293-297,301-304,306-308,311-326
+src/renderer/src/components/bots/templates/BotTemplateRow.tsx
+  s_7c5f33025fc379::t_2b1e2a33d3ef84 15-16,21-22,27-29,36-46,64-90
+src/renderer/src/components/bots/sharing/BotShareFlow.tsx
+  s_7c5f33025fc379::t_bbf68083d80ceb 18
+  s_7c5f33025fc379::t_27cc24ef9e524d 19-24,39-40,127,292-296,394-410
+src/renderer/src/components/bots/templates/BotTemplateDetail.tsx
+  s_daf0998791101d::t_7b2a87f57613c1 105-107
+  s_daf0998791101d::t_924634566d92ca 103
+  s_7c5f33025fc379::t_2b1e2a33d3ef84 10,44-45,55-57,59,77-78,85,92,136,139,151-152,155,166,169,172,175
+src/renderer/src/i18n/locales/zh.json
+  s_7c5f33025fc379::t_99c7c7fb55954b 26900-26901
+  s_7c5f33025fc379::t_2b1e2a33d3ef84 26899
+src/renderer/src/components/bots/sharing/PublishReviewedBotTemplateDialog.tsx
+  s_7c5f33025fc379::t_99c7c7fb55954b 31-32
+  s_7c5f33025fc379::t_27cc24ef9e524d 1-30,33-45
+src/renderer/src/components/bots/templates/BotTemplatesDialog.tsx
+  s_daf0998791101d::t_ebe6e1b62092b1 104-105,209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9a05fc42c1dd1e7a54c4810f4592a2cfb8e43ad0",
+  "prompts": {},
+  "sessions": {
+    "s_7c5f33025fc379": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2129b-2c94-7961-9ace-cd7f58f184c6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_daf0998791101d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2129e-89cf-7271-bb66-fc0d8f832b89",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

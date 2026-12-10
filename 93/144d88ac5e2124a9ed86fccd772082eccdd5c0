@@ -1,0 +1,41 @@
+src/main/oxygense/oxygense-projection-reader.ts
+  s_985846921c96a3::t_dd4701dd1734bc 174-213
+src/renderer/src/components/native-chat/NativeChatOxygenSeWorkspaceCard.tsx
+  s_985846921c96a3::t_b5f4b172685005 1,16,21,29,54,56
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_985846921c96a3::t_ea085f728bee24 1,96-99,101-102,241-244
+src/renderer/src/components/native-chat/composer/pickers/use-native-chat-composer-catalog.ts
+  s_985846921c96a3::t_43f6847f0198a9 1,63-86
+src/renderer/src/components/native-chat/composer/pickers/use-native-chat-resume-command.ts
+  s_985846921c96a3::t_5760c73c1fac2b 1,216,226,229-230,249,254,261-272
+src/renderer/src/components/native-chat/composer/submit/native-chat-structured-composer-transport.ts
+  s_985846921c96a3::t_eaa34674ef3177 1,85
+src/renderer/src/components/oxygense/OxygenSeChatDispatchDialog.tsx
+  s_985846921c96a3::t_6af2517879bceb 1,19,24,30,49-58,124,126,128,198-209,219-248,259-264,266,280-284
+src/renderer/src/components/oxygense/OxygenSeChatIssueProgress.tsx
+  s_985846921c96a3::t_09c3398a16181d 1-108
+src/renderer/src/i18n/locales/en.json
+  s_985846921c96a3::t_8b516ca0a075f1 40678-40685
+src/renderer/src/i18n/locales/zh.json
+  s_985846921c96a3::t_fb5ca4e34920d0 33431-33438
+src/shared/native-chat/input/commands/native-chat-oxygen-se-command.ts
+  s_985846921c96a3::t_8428f05fed9970 1-29
+src/shared/oxygense-projection.ts
+  s_985846921c96a3::t_c4eac5931c6f16 73-76,210-220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "93144d88ac5e2124a9ed86fccd772082eccdd5c0",
+  "prompts": {},
+  "sessions": {
+    "s_985846921c96a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a265b5-21fe-7e03-9f1f-cc881fd687ca",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

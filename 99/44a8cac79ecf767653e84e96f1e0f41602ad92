@@ -1,0 +1,21 @@
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_1d6d95e001fb40::t_332778005ba8a3 1018-1020,1358
+src/main/ipc/runtime-environments/teammate-view/teammate-view-paired-parity.test.ts
+  s_1d6d95e001fb40::t_1c82f341ab60a6 143-144,147-151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9944a8cac79ecf767653e84e96f1e0f41602ad92",
+  "prompts": {},
+  "sessions": {
+    "s_1d6d95e001fb40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2466c-9eb4-7dd2-922d-671a98c55b18",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

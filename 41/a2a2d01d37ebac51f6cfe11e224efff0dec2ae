@@ -1,0 +1,41 @@
+src/main/daemon/provider-relay/provider-relay-directory.ts
+  s_3ddc83132a443b::t_e663546000bb1e 3,11,33-34,40-41,43-50
+src/main/provider-process/managed-provider-process.ts
+  s_3ddc83132a443b::t_e663546000bb1e 1-2,4-5,8-11
+vendor/jdme-robot
+  s_45a91cf7c4f90c::t_393acdb9a334e6 1
+vendor/jft0m-plugin-jd
+  s_3a00e1586fb7e5::t_3c006ca9aea6e0 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "41a2a2d01d37ebac51f6cfe11e224efff0dec2ae",
+  "prompts": {},
+  "sessions": {
+    "s_3a00e1586fb7e5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c5d-49b5-7590-8bd2-3495bc71a347",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_3ddc83132a443b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a13-9782-7d62-91c0-0d8324cfee68",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_45a91cf7c4f90c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c58-6e28-79d0-b9aa-04cfeb36e337",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

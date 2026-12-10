@@ -1,0 +1,30 @@
+src/main/runtime/multica/role-loan-create.ts
+  h_3e97fd1e211a54 1,33-36
+src/main/runtime/role-lending-permission.test.ts
+  h_3e97fd1e211a54 88-140
+src/main/runtime/rpc/methods/role-discovery.ts
+  h_3e97fd1e211a54 1,35-38
+src/main/runtime/rpc/methods/role-lending.ts
+  h_3e97fd1e211a54 1,106-109
+src/renderer/src/components/multica/roles/role-collaboration-status.ts
+  h_3e97fd1e211a54 141,150-158
+src/renderer/src/components/multica/roles/role-loan-confirmation.tsx
+  h_3e97fd1e211a54 3,37
+src/renderer/src/i18n/locales/en.json
+  h_3e97fd1e211a54 29270-29271
+src/renderer/src/i18n/locales/zh.json
+  h_3e97fd1e211a54 24108-24109
+src/shared/plugins/languages/protected-copy-keys.json
+  h_3e97fd1e211a54 1208,1446-1450,1452-1459
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "36675a7c12b0f6ccd868b2d52d31f1e935919362",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

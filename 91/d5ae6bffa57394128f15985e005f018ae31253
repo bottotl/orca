@@ -1,0 +1,19 @@
+native/macos-bot-widget/BotProgressWidget.swift
+  s_1d6d95e001fb40::t_fef4ba628469f6 172-179,182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "91d5ae6bffa57394128f15985e005f018ae31253",
+  "prompts": {},
+  "sessions": {
+    "s_1d6d95e001fb40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2466c-9eb4-7dd2-922d-671a98c55b18",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

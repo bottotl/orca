@@ -1,0 +1,21 @@
+chrome-extension/onex-task-import/popup.html
+  s_ee04f76e4548e6::t_1e552180c1746a 1
+chrome-extension/onex-task-import/options.html
+  s_ee04f76e4548e6::t_1e552180c1746a 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7ecdfb348d94ff7f9b700eff77e0c3604f119552",
+  "prompts": {},
+  "sessions": {
+    "s_ee04f76e4548e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3ba-c7bc-73b0-9e73-014152cc410d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

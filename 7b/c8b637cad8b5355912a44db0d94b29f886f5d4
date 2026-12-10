@@ -1,0 +1,62 @@
+src/renderer/src/lib/app-commands/app-command-handlers.rail-page.test.ts
+  s_11d19c8d8f9994::t_b6359850bc8455 19-21,72
+src/renderer/src/components/app-rail/app-rail-destinations.ts
+  s_11d19c8d8f9994::t_b6359850bc8455 1,69-70,74,76,78-79
+  s_11d19c8d8f9994::t_a46b682025076a 75,77
+  s_11d19c8d8f9994::t_e2c3ab7021781c 11-16,29-31,42-43,49-51,64-66,87,100
+src/renderer/src/components/sidebar/chrome/SidebarNav.test.tsx
+  s_11d19c8d8f9994::t_b6359850bc8455 1-2,4-9,30-38,45-52,55-57
+  s_11d19c8d8f9994::t_f7b8fb856ea3fe 10-29,39
+  s_11d19c8d8f9994::t_a46b682025076a 40-44
+  s_11d19c8d8f9994::t_662b5604e1fc41 3,53-54
+src/renderer/src/components/app-rail/app-rail-destinations.test.ts
+  s_11d19c8d8f9994::t_b6359850bc8455 1-16,18,21-25,29,32-41,44-45,47-58
+  s_11d19c8d8f9994::t_74f7b2e67ca61d 17,19-20,26-28,30-31,42-43,46
+src/renderer/src/components/app-rail/AppRailButton.tsx
+  s_11d19c8d8f9994::t_e2c3ab7021781c 2,13
+src/renderer/src/components/app-rail/AppRail.tsx
+  s_11d19c8d8f9994::t_a46b682025076a 13,65,249
+  s_11d19c8d8f9994::t_b6359850bc8455 42,248,250,332-334,338,343-344,346-364
+  s_11d19c8d8f9994::t_e2c3ab7021781c 2-11,49-50,214-217,238-241
+  s_11d19c8d8f9994::t_76572118724b01 345
+src/renderer/src/components/multica/roles/role-nav.tsx
+  s_11d19c8d8f9994::t_e2c3ab7021781c 6,10,18
+src/renderer/src/components/sidebar/chrome/SidebarNav.tsx
+  s_11d19c8d8f9994::t_e2c3ab7021781c 157,240
+src/renderer/src/components/app-rail/AppRailAccountMenu.tsx
+  s_11d19c8d8f9994::t_a778b474242d64 17,107-110,125-126,159,215-238
+  s_11d19c8d8f9994::t_a46b682025076a 64-65,111,211
+src/renderer/src/components/sidebar/JdSsoIdentityRow.tsx
+  s_11d19c8d8f9994::t_a778b474242d64 16,127-145,201,203
+  s_11d19c8d8f9994::t_b6359850bc8455 126
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  s_11d19c8d8f9994::t_b6359850bc8455 229
+  s_11d19c8d8f9994::t_a778b474242d64 1,39,197,230-233
+src/renderer/src/components/sidebar/index.tsx
+  s_11d19c8d8f9994::t_a778b474242d64 56,102,330
+src/renderer/src/components/app-rail/app-rail-overflow.test.ts
+  s_11d19c8d8f9994::t_b6359850bc8455 2,7
+src/renderer/src/components/app-rail/app-rail-layout.ts
+  s_11d19c8d8f9994::t_e2c3ab7021781c 2,27-29,33-38
+  s_11d19c8d8f9994::t_73b830350e1c2b 43
+src/renderer/src/components/team/team-navigation-store.ts
+  s_11d19c8d8f9994::t_e2c3ab7021781c 150-159,162-174
+src/renderer/src/components/app-rail/AppRailAccountMenu.test.tsx
+  s_11d19c8d8f9994::t_99751c555919b4 1-8,10,37-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7bc8b637cad8b5355912a44db0d94b29f886f5d4",
+  "prompts": {},
+  "sessions": {
+    "s_11d19c8d8f9994": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21840-4644-73e1-94de-9cb21be17fd2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

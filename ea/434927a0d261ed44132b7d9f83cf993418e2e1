@@ -1,0 +1,25 @@
+src/main/automations/automation-worker-durability.test.ts
+  s_5c3b1a324bc715::t_e0e9bdf92724ed 140-145,202-203,221
+src/main/ipc/pty/pty-spawn-cwd-fallback.test.ts
+  s_5c3b1a324bc715::t_49688312d4ae68 194,234,298,304,333-336
+src/main/runtime/rpc/server/orchestration-cli-subprocess.test.ts
+  s_5c3b1a324bc715::t_9c83a59af67c89 30-31,77,79-83,90-104,107-121,129-133
+tests/e2e/pty-folder-project-runtime-contract.unit.test.ts
+  s_5c3b1a324bc715::t_38dc32157b5226 275-276,434-435,555-556
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ea434927a0d261ed44132b7d9f83cf993418e2e1",
+  "prompts": {},
+  "sessions": {
+    "s_5c3b1a324bc715": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "fcfe1ac1-de3b-4d02-b62f-b8f273d20e52",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

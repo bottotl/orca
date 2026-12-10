@@ -1,0 +1,43 @@
+src/renderer/src/i18n/locales/en.json
+  s_dcf9d1c5bef40d::t_2442329249f7cc 40156,40185-40187
+src/renderer/src/web/use-workshop-cost-metrics.ts
+  s_dcf9d1c5bef40d::t_8439740c31f8b0 32-33
+src/renderer/src/i18n/locales/zh.json
+  s_dcf9d1c5bef40d::t_2442329249f7cc 33823,33851-33853
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  s_dcf9d1c5bef40d::t_2442329249f7cc 87-90,210-213,250-251,253-255,257-261
+  s_dcf9d1c5bef40d::t_8439740c31f8b0 3-4,65-66,68-86,91-92,95-103,167,169,172-173,181,183,186-188,196,226,234,238-249,262-267
+  s_dcf9d1c5bef40d::t_7f9625916fa861 67,93-94,182,189-195,198-203,208,214,252,256,269,273-274,305
+src/renderer/src/web/CloudSkillUsageDetail.tsx
+  s_dcf9d1c5bef40d::t_2442329249f7cc 3,59,67,81,85,87-89,94,116
+src/renderer/src/web/SkillOpsOverview.tsx
+  s_dcf9d1c5bef40d::t_2442329249f7cc 1-48,50-59,62-63,65-66,68-85,87-113
+  s_b2fb3090591c63::t_bfed1a9124220b 49,60-61,64,67,86
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_dcf9d1c5bef40d::t_8439740c31f8b0 62,73-75
+  s_dcf9d1c5bef40d::t_2442329249f7cc 49-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "294d01db6b22f459de8ef38fd4ad1c58550a77bc",
+  "prompts": {},
+  "sessions": {
+    "s_b2fb3090591c63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa8-f662-7841-913a-d7214421c2ce",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_dcf9d1c5bef40d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a243f5-f1e3-7b22-81ab-8619fda6862f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

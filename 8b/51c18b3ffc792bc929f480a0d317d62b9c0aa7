@@ -1,0 +1,16 @@
+config/scripts/component-fixtures/source-resolve-extensions.test.mjs
+  h_3e97fd1e211a54 5,7
+tests/component-fixtures/group-thread-menu.spec.ts
+  h_3e97fd1e211a54 1,3-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8b51c18b3ffc792bc929f480a0d317d62b9c0aa7",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

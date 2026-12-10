@@ -1,0 +1,19 @@
+src/main/usage/skill-catalog-usage.test.ts
+  s_d3f039d4c59c30::t_ad19f94bd70436 153,191,206,223,238-239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e3a6f8e7b2528328df498ec8f968c9528f35cf25",
+  "prompts": {},
+  "sessions": {
+    "s_d3f039d4c59c30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ceb-ea49-7a51-96d6-a22990da703d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

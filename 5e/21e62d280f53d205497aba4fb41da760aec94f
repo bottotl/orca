@@ -1,0 +1,19 @@
+config/electron-builder.config.cjs
+  s_4084707188be87::t_1856ae930a9834 1421
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5e21e62d280f53d205497aba4fb41da760aec94f",
+  "prompts": {},
+  "sessions": {
+    "s_4084707188be87": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a239a0-9ce9-71f3-baf7-f526ed241f5e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

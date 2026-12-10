@@ -1,0 +1,28 @@
+src/main/persistence/scheduling-automations/automation-definition-delete.ts
+  s_db872d3bcd308e::t_e1a3d8adfc11d4 7,17
+src/shared/automations/automation-runtime-capabilities.ts
+  s_db872d3bcd308e::t_50eb8e3a66f5b2 41-44
+src/shared/automations/legacy-cloud-dots-automation-delete.test.ts
+  s_db872d3bcd308e::t_417430519173fb 1-73
+src/main/runtime/rpc/server/runtime-rpc-request-admission.ts
+  s_db872d3bcd308e::t_0aa20e6078f276 12
+  s_db872d3bcd308e::t_9c307bb2337128 69-70
+src/shared/automations/legacy-cloud-dots-automation-delete.ts
+  s_db872d3bcd308e::t_727de66c0cc02d 1-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b13b8dc70b66d6764ea60c479c363d5c04447daf",
+  "prompts": {},
+  "sessions": {
+    "s_db872d3bcd308e": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "42926f68-6728-4279-a40d-e770f5ea0f8c",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

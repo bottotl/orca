@@ -1,0 +1,25 @@
+src/cli/specs/skills.ts
+  s_577ed99bb3a040::t_de2cf5cddbc956 102-103,105,117-118
+src/main/usage/skill-replay.ts
+  s_577ed99bb3a040::t_d232e7dd6144b6 104-105,114-115,157-159
+src/renderer/src/web/CloudSkillUsageDetail.tsx
+  s_577ed99bb3a040::t_c43ac5b1856539 12,17,22,187
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_577ed99bb3a040::t_b62ed2b95495ae 1177,2935
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f45b84921442ec3a8fc7c7c731b5ba5da6f0f802",
+  "prompts": {},
+  "sessions": {
+    "s_577ed99bb3a040": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24862-be2d-7900-a286-2c9bc2553d5a",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

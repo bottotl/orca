@@ -1,0 +1,28 @@
+src/main/bmkb-bridge/bmkb-bridge-wire.test.ts
+  s_df8029de08e4c5::t_be910430353ac5 1-163
+  s_df8029de08e4c5::t_5a9db1015e174f 164-168
+src/renderer/src/components/settings/BmkbSettingsCard.test.tsx
+  s_df8029de08e4c5::t_8f27219a7799de 205-236
+src/main/bmkb-bridge/bmkb-bridge-autowire.test.ts
+  s_df8029de08e4c5::t_4811da127db029 1-244
+src/main/bmkb-bridge/bmkb-bridge-summary-map.test.ts
+  s_df8029de08e4c5::t_d377c201bfc3ba 283-313
+src/shared/bmkb-bridge-summary.test.ts
+  s_df8029de08e4c5::t_1ee5b71015618b 103-114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "45547e2b054b4f4a0a00ad2a59d80402bd245eea",
+  "prompts": {},
+  "sessions": {
+    "s_df8029de08e4c5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4c4e3243-1d82-4c94-ae98-d781d3770f61",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

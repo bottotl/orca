@@ -1,0 +1,28 @@
+src/renderer/src/components/right-sidebar/PluginPanel.tsx
+  s_1defa6d3150b6a::t_642c408a9db66e 25,116-119,149,219
+src/renderer/src/components/right-sidebar/plugin-panel-skill-changes.ts
+  s_1defa6d3150b6a::t_642c408a9db66e 1-30
+src/shared/plugins/plugin-panel-bridge.ts
+  s_1defa6d3150b6a::t_642c408a9db66e 19
+src/renderer/src/components/right-sidebar/PluginPanel.test.tsx
+  s_1defa6d3150b6a::t_70e03442096274 43,114-134
+  s_1defa6d3150b6a::t_6a0fadc937cb4d 135-139
+src/renderer/src/components/right-sidebar/plugin-panel-skill-changes.test.ts
+  s_1defa6d3150b6a::t_b146748ff34cc0 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4bc5eca61fb2e46a5e4dea332f2dcd9e388ee5f9",
+  "prompts": {},
+  "sessions": {
+    "s_1defa6d3150b6a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a152c6-b3c2-7fb2-867f-524f03fd23a8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

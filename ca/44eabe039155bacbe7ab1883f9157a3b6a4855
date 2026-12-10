@@ -1,0 +1,19 @@
+package.json
+  s_3e186d98812748::t_3a8e0f5c2e0ef5 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ca44eabe039155bacbe7ab1883f9157a3b6a4855",
+  "prompts": {},
+  "sessions": {
+    "s_3e186d98812748": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4c-f857-7231-9d37-cc0a27f9a433",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

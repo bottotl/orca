@@ -1,0 +1,21 @@
+src/main/runtime/rpc/server/runtime-rpc-mobile-pairing.ts
+  s_8d72c15822336d::t_a2f57a0e5470dc 89,241
+src/main/runtime/rpc/server/runtime-rpc-state.ts
+  s_8d72c15822336d::t_a2f57a0e5470dc 105-106,112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8bd431c27ef24cd7b662035ffff9951d36fff58b",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

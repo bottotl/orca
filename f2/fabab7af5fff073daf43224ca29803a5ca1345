@@ -1,0 +1,19 @@
+docs/upstream-sync-prompt.md
+  s_c07f0457a7b509::t_87d39ec4ee919a 7,62,80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f2fabab7af5fff073daf43224ca29803a5ca1345",
+  "prompts": {},
+  "sessions": {
+    "s_c07f0457a7b509": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23a87-207d-7b53-8ef8-0ddb453e7959",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

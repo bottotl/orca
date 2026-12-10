@@ -1,0 +1,19 @@
+mobile/src/dots/MobileAssistantProfileEditor.tsx
+  s_bfee3bf85b8dc4::t_f6220bd6824722 2,23,27-62,64,66-67,70-72,75,78-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "486b9fb7601516f8a416ab65011be3bb30b21bfa",
+  "prompts": {},
+  "sessions": {
+    "s_bfee3bf85b8dc4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2067e-7d0a-7ef1-aac5-617523a173a8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

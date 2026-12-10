@@ -1,0 +1,19 @@
+src/main/runtime/repositories/runtime-project-group-controller.ts
+  s_1506f69eb88553::t_41f08b4e1ec786 7,146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "070f6af70be92ac422ee7f7f22115819cc4d474d",
+  "prompts": {},
+  "sessions": {
+    "s_1506f69eb88553": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cacb-c10c-7f30-9109-7d5a2ff75d98",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

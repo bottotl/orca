@@ -1,0 +1,20 @@
+docs/dots-native-plugin-delivery.md
+  h_3e97fd1e211a54 63-64
+src/packages/dots-runtime/src/jdme-summary-state.ts
+  h_3e97fd1e211a54 46-72,77,87-88,93-97,99-111,118,120-124,126-127
+src/packages/dots-runtime/src/jdme-summary-watch.ts
+  h_3e97fd1e211a54 154,205-215,218,225,236-238
+src/packages/dots-runtime/test/jdme-summary-state.test.mjs
+  h_3e97fd1e211a54 20,46-51,85-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5221949dd64a0738a888314866cf43eee1d5a9cc",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

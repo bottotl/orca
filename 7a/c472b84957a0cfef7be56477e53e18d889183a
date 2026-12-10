@@ -1,0 +1,21 @@
+src/main/plugins/workers/parent-process/plugin-host-process.test.ts
+  s_b39dfd14b2758d::t_9d1913fd671014 32-33
+src/main/plugins/workers/parent-process/plugin-worker-child-process.ts
+  s_b39dfd14b2758d::t_e7f98458e37e45 1,3-4,18,20-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7ac472b84957a0cfef7be56477e53e18d889183a",
+  "prompts": {},
+  "sessions": {
+    "s_b39dfd14b2758d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25df8-a449-7573-932c-4114b92d3d0c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

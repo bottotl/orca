@@ -1,0 +1,43 @@
+src/cli/specs/xingyun.ts
+  s_a3b9da51c36598::t_3a396388720012 1-23
+src/cli/discovery/root-help-text-primary.ts
+  s_a3b9da51c36598::t_3a396388720012 19
+src/cli/workspaces/from-issue-read.ts
+  s_a3b9da51c36598::t_3a396388720012 28-29,42-43,233
+  s_a3b9da51c36598::t_59d197dd54540a 235-236
+src/cli/specs/index.ts
+  s_a3b9da51c36598::t_3a396388720012 2,86
+src/cli/dispatch/handler-group-manifest.ts
+  s_a3b9da51c36598::t_3a396388720012 48-52
+src/main/runtime/rpc/methods/bots-xingyun.ts
+  s_a3b9da51c36598::t_3a396388720012 11,82
+src/cli/index.test.ts
+  s_a3b9da51c36598::t_59d197dd54540a 150-155
+  s_a3b9da51c36598::t_9ab9386ef18077 3-6,55-149,156-166,598,650-660
+src/cli/xingyun.ts
+  s_a3b9da51c36598::t_3a396388720012 1-58
+src/shared/xingyun/xingyun-work-item-request.ts
+  s_a3b9da51c36598::t_3a396388720012 1-19
+src/cli/bots/bot-connectors.ts
+  s_a3b9da51c36598::t_3a396388720012 15,88-93,110,113
+src/cli/specs/bot.ts
+  s_a3b9da51c36598::t_7b2c196ed21528 159
+src/main/startup/cli-launch/cli-command-names.ts
+  s_a3b9da51c36598::t_3a396388720012 124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "564a9fd6da3ac8b9e89ea7e5749f22e614b85c49",
+  "prompts": {},
+  "sessions": {
+    "s_a3b9da51c36598": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a218b8-f00b-7c01-94cf-a4104bfc6060",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

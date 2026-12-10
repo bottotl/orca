@@ -1,0 +1,33 @@
+src/renderer/src/components/feature-wall/ConnectIntegrationsList.tsx
+  s_69d8718831ac3d::t_6a626f444f2ee9 43,57,70
+src/renderer/src/components/feature-wall/feature-wall-setup-checklist-localized-copy.ts
+  s_69d8718831ac3d::t_016f833fe78888 69
+src/renderer/src/components/settings/JdToolInstallGuides.tsx
+  s_69d8718831ac3d::t_c7be09fed2715e 33,47
+src/renderer/src/components/settings/JdToolsAgentInstall.tsx
+  s_69d8718831ac3d::t_b87359c45d540c 189,198,207
+src/renderer/src/i18n/en-runtime-required.json
+  s_69d8718831ac3d::t_bff20369c62271 521
+src/renderer/src/i18n/locales/en.json
+  s_69d8718831ac3d::t_b9ef29c78dde48 58,15284,20147-20148,20161-20163
+src/renderer/src/i18n/locales/zh.json
+  s_69d8718831ac3d::t_31c6c14195ea76 49,14993,19898,19913,19916-19918
+src/shared/feature-wall-setup-steps.ts
+  s_69d8718831ac3d::t_5c663f3ec60485 63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d3a2e66e9360151783c93fe1927d930bf1e41796",
+  "prompts": {},
+  "sessions": {
+    "s_69d8718831ac3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1382b-0629-7450-8ae2-7a88c1203555",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

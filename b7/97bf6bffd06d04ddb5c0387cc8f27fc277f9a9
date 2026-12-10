@@ -1,0 +1,50 @@
+evidence/dots-artifact-preview/05-after.json
+  s_deb99fef590571::t_501899ed4ffe99 1-6
+evidence/dots-artifact-preview/re-14-dom-verify.json
+  s_ab8707bea22a18::t_0c71dc8f4bf23f 1-13
+evidence/dots-artifact-preview/08-success.json
+  s_deb99fef590571::t_6dae09a4c17903 1-6
+evidence/dots-artifact-preview/reaccept-port.txt
+  s_ab8707bea22a18::t_ff7ca3cf269722 1
+evidence/dots-artifact-preview/REPORT.md
+  s_ab8707bea22a18::t_774360b4d25763 5-12,16,23-24,28,35-36,38-46
+  s_deb99fef590571::t_45bfb2e8ad7fd5 1-2,17,29-33,37,47-48
+  s_eb495e00274dfa::t_aed8e89eb6eab7 3,13-14,18-22,25-26,50
+  s_ab8707bea22a18::t_9e79a49d0fa090 4,15,27,34,49
+evidence/dots-artifact-preview/re-final.json
+  s_ab8707bea22a18::t_9e55866d0ee484 1-15
+evidence/dots-artifact-preview/09-dom-probe.json
+  s_ab8707bea22a18::t_43f314ebd7a242 1-288
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b797bf6bffd06d04ddb5c0387cc8f27fc277f9a9",
+  "prompts": {},
+  "sessions": {
+    "s_ab8707bea22a18": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2431c2de-e723-4fc1-9534-c0c39e660652",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_deb99fef590571": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2f6a2289-0755-4661-9df1-f24a74de2d31",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    },
+    "s_eb495e00274dfa": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ce6b4d96-d030-43e2-9117-20b49dc52580",
+        "model": "default"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

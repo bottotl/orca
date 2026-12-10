@@ -1,0 +1,19 @@
+src/main/runtime/mobile-desktop-relay/mobile-desktop-relay-phone-forward.ts
+  s_5cc4f9aee4bf45::t_c46b3f84a5cc96 11,30-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4799f4a9e4b3e5740e2ef41ff1389723038084d0",
+  "prompts": {},
+  "sessions": {
+    "s_5cc4f9aee4bf45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cadf-b27d-7550-8418-23904a0e83dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

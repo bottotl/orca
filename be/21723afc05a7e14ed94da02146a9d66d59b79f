@@ -1,0 +1,41 @@
+src/renderer/src/components/multica/roles/role-host-role-list-view.tsx
+  s_8d72c15822336d::t_4ad81da05010c1 14
+src/renderer/src/components/native-chat/native-chat-composer-types.ts
+  s_8d72c15822336d::t_4ad81da05010c1 18
+src/renderer/src/runtime/runtime-remote-file-download.ts
+  s_8d72c15822336d::t_4ad81da05010c1 4
+src/renderer/src/lib/agent-background-session-test-state.ts
+  s_8d72c15822336d::t_4ad81da05010c1 6-7
+src/renderer/src/runtime/runtime-linear-disabled.test.ts
+  s_8d72c15822336d::t_4ad81da05010c1 2-3
+src/renderer/src/lib/workspace/creation/worktree-creation-activation-failure-recovery.ts
+  s_8d72c15822336d::t_4ad81da05010c1 6
+src/renderer/src/store/slices/worktrees/teardown/removed-worktree-target-adder.ts
+  s_8d72c15822336d::t_4ad81da05010c1 2
+src/renderer/src/components/native-chat/session/structured/delivery/structured-agent-session-message-sender.ts
+  s_8d72c15822336d::t_ab93febd74804d 1
+src/renderer/src/components/native-chat/session/structured/native-chat-structured-session-history-pane.tsx
+  s_8d72c15822336d::t_9dba84dc4cddc5 2,47
+src/renderer/src/components/sidebar/workspace-card/metadata/WorktreeMetaDialog.test.tsx
+  s_8d72c15822336d::t_8e6ec6bce88315 1-2
+src/renderer/src/components/sidebar/worktree-list/grouping/worktree-list-groups-project-host-setups.test.ts
+  s_8d72c15822336d::t_8a816873c829a4 17
+src/renderer/src/components/terminal-pane/provider-notices/codex-server-isolation/codex-shared-server-banner.test.tsx
+  s_8d72c15822336d::t_5fc6384d161d9e 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "be21723afc05a7e14ed94da02146a9d66d59b79f",
+  "prompts": {},
+  "sessions": {
+    "s_8d72c15822336d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce82-0eb3-73f2-9d0b-542b0a909bbd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

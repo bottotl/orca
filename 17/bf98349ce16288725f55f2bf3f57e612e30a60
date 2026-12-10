@@ -1,0 +1,64 @@
+src/shared/remote-runtime/requests/remote-runtime-request-socket.ts
+  s_1853101b390ec6::t_034711dc663a26 293,312,314
+  s_1853101b390ec6::t_0f2b007f50522c 277
+  s_1853101b390ec6::t_081a66e7e1acd2 1-2,294-311,313
+src/shared/remote-runtime/requests/remote-runtime-dial-url.ts
+  s_1853101b390ec6::t_0f2b007f50522c 23,29,55-69
+src/shared/remote-runtime/requests/remote-runtime-request-connection.ts
+  s_1853101b390ec6::t_081a66e7e1acd2 1,48,56-58,201,218,220,224
+  s_1853101b390ec6::t_860e3059be4cf9 156,164-169,219,221-223
+  s_1853101b390ec6::t_0f2b007f50522c 203-204
+  s_1853101b390ec6::t_b6044528fd939b 225
+src/main/runtime/mobile-cloud-relay/account-relay-peers.ts
+  s_1853101b390ec6::t_86901a404b66f3 8
+  s_1853101b390ec6::t_989736f1176003 6,151-153
+  s_1853101b390ec6::t_2786aacaa1f91c 5
+src/shared/remote-runtime/requests/remote-runtime-initial-relay-fallback.ts
+  s_1853101b390ec6::t_081a66e7e1acd2 1-13,17,21-36,38,42,44-45
+  s_1853101b390ec6::t_860e3059be4cf9 14-16,18-20,37,39,43
+  s_1853101b390ec6::t_8fe0786209c0c2 40-41
+src/main/runtime/mobile-cloud-relay/account-relay-peers.test.ts
+  s_1853101b390ec6::t_86901a404b66f3 10-12,18-26,78-135,137-142,144-148,150-155,158
+  s_1853101b390ec6::t_f8fe7c1e051bf3 9,136,143,149,156-157,159
+src/main/runtime/mobile-cloud-relay/account-peer-bootstrap.ts
+  s_1853101b390ec6::t_2786aacaa1f91c 1
+  s_1853101b390ec6::t_989736f1176003 2-6,8-32,34-49
+  s_1853101b390ec6::t_86901a404b66f3 7,33
+src/main/runtime/runtime-rpc-account-relay-transport.test.ts
+  s_1853101b390ec6::t_034711dc663a26 1,218,429-466
+src/shared/remote-runtime/requests/remote-runtime-subscription-transport.ts
+  s_1853101b390ec6::t_081a66e7e1acd2 1-2,292-300
+  s_1853101b390ec6::t_5e4384e009fb0f 50
+  s_1853101b390ec6::t_0f2b007f50522c 51
+  s_1853101b390ec6::t_860e3059be4cf9 10,118,236,244
+  s_1853101b390ec6::t_034711dc663a26 48,225-226,245
+src/shared/remote-runtime/control/remote-runtime-shared-control-connection.ts
+  s_1853101b390ec6::t_034711dc663a26 259-260
+  s_1853101b390ec6::t_081a66e7e1acd2 1,45,53-60,135,174,199,226,230,254-255,261-262,264-267,288,310
+  s_1853101b390ec6::t_860e3059be4cf9 143
+  s_1853101b390ec6::t_0f2b007f50522c 263,268
+src/shared/remote-runtime/requests/remote-runtime-dial-url.test.ts
+  s_1853101b390ec6::t_034711dc663a26 28,30-32
+  s_1853101b390ec6::t_359488e6cba908 8
+src/shared/remote-runtime/requests/remote-runtime-request-websocket.ts
+  s_1853101b390ec6::t_5e4384e009fb0f 68-74,152-155
+src/shared/remote-runtime/remote-runtime-client-framing.ts
+  s_1853101b390ec6::t_5e4384e009fb0f 51,83-84,86,128,146-147,151,159
+  s_1853101b390ec6::t_989736f1176003 70-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "17bf98349ce16288725f55f2bf3f57e612e30a60",
+  "prompts": {},
+  "sessions": {
+    "s_1853101b390ec6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cbf3-23ef-7532-8d12-562523b0507f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

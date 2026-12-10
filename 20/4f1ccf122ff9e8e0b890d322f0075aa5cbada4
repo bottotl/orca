@@ -1,0 +1,23 @@
+src/renderer/src/components/dots/container/dots-container-slot.test.ts
+  s_07ff090dc49fb1::t_e2d2f7232b2e09 68-79
+src/renderer/src/components/dots/container/dots-container-slot.ts
+  s_07ff090dc49fb1::t_6edd7a07448e54 18-21
+src/shared/jdme-sandbox-slots.ts
+  s_07ff090dc49fb1::t_705864628b0f4d 131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "204f1ccf122ff9e8e0b890d322f0075aa5cbada4",
+  "prompts": {},
+  "sessions": {
+    "s_07ff090dc49fb1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23cdb-1bc2-7921-820a-f2a5fc54eee5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

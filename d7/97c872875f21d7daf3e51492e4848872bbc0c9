@@ -1,0 +1,21 @@
+src/main/runtime/bot-lending-worker-integration.test.ts
+  s_231f68f5c42ee1::t_9349ba8f0761e8 73
+src/renderer/src/components/multica/issue-execution-progress.test.tsx
+  s_231f68f5c42ee1::t_9349ba8f0761e8 105,111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "d797c872875f21d7daf3e51492e4848872bbc0c9",
+  "prompts": {},
+  "sessions": {
+    "s_231f68f5c42ee1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21160-f34c-7240-9ae9-686dc51ab748",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

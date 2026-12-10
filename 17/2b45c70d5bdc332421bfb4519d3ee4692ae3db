@@ -1,0 +1,31 @@
+src/renderer/src/components/status-bar/JdToolsHealthWindow.tsx
+  s_0d58feaa7bfb64::t_6b2f5f36d6a997 59-64,163-167
+src/renderer/src/components/status-bar/jd-tools-health-build-sources.ts
+  s_0d58feaa7bfb64::t_f0027b741df458 143-145
+src/renderer/src/components/status-bar/jd-tools-health-build.ts
+  s_0d58feaa7bfb64::t_1d744d601c7b63 64-66
+src/renderer/src/components/status-bar/jd-tools-health-details.tsx
+  s_0d58feaa7bfb64::t_3e8d762d0c274a 108-113,195-201,207-224
+src/renderer/src/components/status-bar/jd-tools-health-doctor.ts
+  s_0d58feaa7bfb64::t_97d77a5cdd9916 64-88,90-104,110-133,135-142
+src/renderer/src/components/status-bar/use-jd-tool-install-phases.ts
+  s_0d58feaa7bfb64::t_577d14fd7bae46 7,109,126-134
+src/shared/jd-tools-health-window.ts
+  s_0d58feaa7bfb64::t_f2b636dc3caebf 41-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "172b45c70d5bdc332421bfb4519d3ee4692ae3db",
+  "prompts": {},
+  "sessions": {
+    "s_0d58feaa7bfb64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f71-3ae9-7770-bd7b-9d1e7905b9ba",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

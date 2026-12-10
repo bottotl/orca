@@ -1,0 +1,19 @@
+resources/tray/baymax-menu-bar.svg
+  s_3bbdfa844a2339::t_af3ec6c4b8a2bd 7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b1050a029b102468eff05473a4b955ac8f652fe4",
+  "prompts": {},
+  "sessions": {
+    "s_3bbdfa844a2339": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18ad4-ce0a-74d1-b3a4-a48ab55370bd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

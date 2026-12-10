@@ -1,0 +1,57 @@
+src/main/runtime/rpc/methods/skills/tool-center-catalog.ts
+  s_abfbbb6a8f2dbf::t_06a97d75c26f53 12,64
+src/main/skills/cloud/platform-skill-account.ts
+  s_abfbbb6a8f2dbf::t_924b76664b3a70 1-19
+src/main/skills/cloud/platform-skill-usage-payload.ts
+  s_abfbbb6a8f2dbf::t_b0a1dcd607c512 16-21,52-84,125-128,133,146-149,156-157,170-178
+src/main/skills/cloud/platform-skill-usage-reporter.test.ts
+  s_abfbbb6a8f2dbf::t_838f0b7f87c071 5,50-70,80-81,83,89,100,121,134,146,161,163-177,185,190,198,204,213,268,293,308-311,313,344,349,351,355,366,401,403-404,406-407,409-413,416-441,445,456,505-613,619,655
+src/main/skills/cloud/platform-skill-usage-reporter.ts
+  s_abfbbb6a8f2dbf::t_50a0c3fa838631 1,14,51,105-106,109-114,117,120,132-172,189,195-197,202,219,236-244,250-254,302-303,309-324,327-328,330-338
+src/main/skills/cloud/platform-skill-usage-retry-loop.ts
+  s_abfbbb6a8f2dbf::t_f69be4c64692ff 5,15-16,27,57-60,63,92,99-103
+src/main/skills/cloud/platform-skill-usage-retry-queue.ts
+  s_abfbbb6a8f2dbf::t_a08025f6042afc 16,75,77-78,80,93,106-109,153,157-161,167,170,174,177,181,200,204-205,236-242,248-250,254-276
+src/main/skills/cloud/skill-cloud-auth.ts
+  s_abfbbb6a8f2dbf::t_9e4e0cac4bac3c 16,113,120-123
+src/main/usage/managed-skill-resource-usage.ts
+  s_abfbbb6a8f2dbf::t_bf4b97357230ef 44
+src/main/usage/official-skill-quality-job.ts
+  s_abfbbb6a8f2dbf::t_737d27506925f5 159,223
+src/main/usage/official-skill-quality.test.ts
+  s_abfbbb6a8f2dbf::t_bbb5558d08287a 291,312,315
+src/main/usage/session-context-cost.test.ts
+  s_abfbbb6a8f2dbf::t_81526f1232e0e7 448,466
+src/main/usage/session-context-journal-cost.ts
+  s_abfbbb6a8f2dbf::t_0e67081d08e56a 52,163-165,168-169,234-255
+src/main/usage/skill-install-usage.ts
+  s_abfbbb6a8f2dbf::t_5a635514a6432f 2-5,7,20-30,39
+src/main/usage/skill-replay.ts
+  s_abfbbb6a8f2dbf::t_4eff334affdc7a 114
+src/main/usage/skill-usage-actor.ts
+  s_abfbbb6a8f2dbf::t_f05c24666d5e73 1,10-12,14
+src/main/usage/terminal-skill-hook-usage.ts
+  s_abfbbb6a8f2dbf::t_8ca571da50f8d1 213
+src/main/usage/tool-center-skill-discovery.ts
+  s_abfbbb6a8f2dbf::t_2f4fdcbb2b06fd 1-4,18-19,33-55,57,107-113
+src/shared/session-usage/official-skill-quality.ts
+  s_abfbbb6a8f2dbf::t_f7334dccc62521 8-20,31-32,34,36-37,48,60-65
+vendor/jdme-robot
+  s_abfbbb6a8f2dbf::t_faec3f639be23d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "97d2a615b367cafec8512c44ec98c5df6e2a47ad",
+  "prompts": {},
+  "sessions": {
+    "s_abfbbb6a8f2dbf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26837-eafc-71e1-8534-58e5cb315a0d",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

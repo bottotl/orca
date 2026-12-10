@@ -1,0 +1,19 @@
+src/renderer/src/web/workshop-source-caption.test.ts
+  s_4abfcf2fd2de7e::t_1aaf52ab03be4f 9,11-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2ed7cff2c1c1c88875f78e228e7129326870ef0d",
+  "prompts": {},
+  "sessions": {
+    "s_4abfcf2fd2de7e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f3a-5917-7750-b9bb-4507ae47b378",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

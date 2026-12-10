@@ -1,0 +1,25 @@
+src/main/core-desktop/desktop-core-composition.ts
+  s_dda0d36f74921a::t_28769003a2010f 1-2,245-246
+src/renderer/src/components/crash-report/CrashReportDialogSurface.tsx
+  s_dda0d36f74921a::t_2048385ef070a0 130
+src/renderer/src/components/native-chat/NativeChatMessageList.tsx
+  s_dda0d36f74921a::t_7c6eaf81373fa8 61-76
+src/renderer/src/components/tab-group/TabGroupPanel.tsx
+  s_dda0d36f74921a::t_91e0002deaa056 85,346
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "53b3dfb44e424ba7a21ea2eadeb91f8635f5964b",
+  "prompts": {},
+  "sessions": {
+    "s_dda0d36f74921a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20649-718b-7a43-9675-e52ae942f690",
+        "model": "unknown"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

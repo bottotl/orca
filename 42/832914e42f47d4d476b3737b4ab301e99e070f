@@ -1,0 +1,125 @@
+config/scripts/multica-vendor/policy.mjs
+  s_a176eb684dece1::t_7bd379bb065283 71,76-202
+resources/licenses/multica/vendored-source-manifest.json
+  s_a176eb684dece1::t_f024fa5329589f 9,135,146,158,1004,4085,4087,4325,4327,4445,4447,4477,4479,4493,4495,4597,4599
+resources/skills/current-manifest.json
+  s_a176eb684dece1::t_32237042c2e16f 23,27,30-32
+resources/skills/released-digests.json
+  s_a176eb684dece1::t_7464aca156e6f7 33
+skill-guides/baymax-knowledge.md
+  s_a176eb684dece1::t_56b54318f65f5c 26-27,118-120
+skills/baymax-knowledge/SKILL.md
+  s_a176eb684dece1::t_4c19afdd50c1fe 26-27,118-120
+src/cli/skills/bundled-skill-guides.ts
+  s_a176eb684dece1::t_33bd4cad4113e8 3263-3264,3355-3357
+src/main/bots/bot-session-instructions.ts
+  s_a176eb684dece1::t_7835924ebc379f 9,77
+src/main/runtime/group-chat/group-session-context.ts
+  s_a176eb684dece1::t_6e45e3f9333f62 1,105-107
+src/main/runtime/multica/issue-agent-instructions.ts
+  s_a176eb684dece1::t_cfbe47a873c3ab 3-4,37
+src/main/runtime/multica/team-doc-session-scope.ts
+  s_a176eb684dece1::t_023e42f2d7dd3d 13-14,72-74
+src/main/runtime/rpc/methods/team-knowledge-access.ts
+  s_a176eb684dece1::t_9587bdf8d4528c 4-10,14,53-113,131-140
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_a176eb684dece1::t_229dfb79378470 15
+src/renderer/src/components/bots/items/bot-item-comment-pickers.tsx
+  s_a176eb684dece1::t_7fc5abf4a81fa6 66,77
+src/renderer/src/components/group-chat/group-composer-mention-textarea.tsx
+  s_a176eb684dece1::t_11bd19fde6c7f6 1-39
+src/renderer/src/components/group-chat/group-conversation-composer.tsx
+  s_a176eb684dece1::t_5ca7ca63dc4f43 11,241
+src/renderer/src/components/group-chat/group-conversation-mentions.tsx
+  s_a176eb684dece1::t_0486ed3a68abef 10,56,63
+src/renderer/src/components/multica/create-issue-form.tsx
+  s_a176eb684dece1::t_7a407c6420cb22 1,150,170,245
+src/renderer/src/components/multica/create-issue-multica-shell.tsx
+  s_a176eb684dece1::t_aa5b13bbbdf64a 12,22-23,45,79,200-201
+src/renderer/src/components/multica/issue-content-editor.tsx
+  s_a176eb684dece1::t_3c2fa958a88561 7,111,115
+src/renderer/src/components/multica/issue-description-field.tsx
+  s_a176eb684dece1::t_09f7d565eeb4ed 1-66
+src/renderer/src/components/native-chat/NativeChatMentionOption.tsx
+  s_a176eb684dece1::t_7b94e51c0f5bdd 1-2,53,58,61-63,208-209,220-221
+src/renderer/src/components/native-chat/NativeChatPickerGroupHeading.tsx
+  s_a176eb684dece1::t_3e3a6816b61081 9
+src/renderer/src/components/native-chat/composer/editor/native-chat-prompt-document-text.ts
+  s_a176eb684dece1::t_5c5c82203394d8 8-11,24,41-43,56-64,97-98,134
+src/renderer/src/components/native-chat/composer/editor/native-chat-prompt-document.ts
+  s_a176eb684dece1::t_883989ac029e40 5,110
+src/renderer/src/components/native-chat/composer/editor/native-chat-prompt-team-doc-mention.test.ts
+  s_a176eb684dece1::t_efb11386514114 1-34
+src/renderer/src/components/native-chat/composer/editor/native-chat-team-doc-mention.tsx
+  s_a176eb684dece1::t_6d7fac15f6270f 1-46
+src/renderer/src/components/native-chat/composer/pickers/NativeChatAutocompleteMenus.tsx
+  s_a176eb684dece1::t_3bda8aee84ff15 237,302,305-306,309-310,315,318,330,337,385-387,389
+src/renderer/src/components/native-chat/composer/pickers/use-native-chat-mention-files.ts
+  s_a176eb684dece1::t_167d33d5f350b5 10-11,18
+src/renderer/src/components/native-chat/composer/pickers/use-native-chat-mention-team-docs.ts
+  s_a176eb684dece1::t_53f1bdc7e781a6 1-18
+src/renderer/src/components/native-chat/markdown/NativeChatMarkdown.tsx
+  s_a176eb684dece1::t_b7732ec4eaa7a8 1,121,141
+src/renderer/src/components/native-chat/markdown/native-chat-markdown-team-docs.tsx
+  s_a176eb684dece1::t_8f6eaed1f26ffa 1-34
+src/renderer/src/components/native-chat/native-chat-composer-room.ts
+  s_a176eb684dece1::t_7e649970cf102d 38-41,52-54,57-62,77,85,134,136-137,139-142,144-145,149-153,174
+src/renderer/src/components/pull-request-page/mentions/query.ts
+  s_a176eb684dece1::t_03705d59327078 1,6-10,13-14
+src/renderer/src/components/pull-request-page/mentions/textarea.tsx
+  s_a176eb684dece1::t_6a78ce5e6a833f 24,49,51,71-74,76,165,167,261,263-267
+src/renderer/src/components/pull-request-page/page-types.ts
+  s_a176eb684dece1::t_11fbb6370ef1ef 13
+src/renderer/src/components/team-knowledge/team-doc-mention-match.test.ts
+  s_a176eb684dece1::t_8c601b547f6d95 1-36
+src/renderer/src/components/team-knowledge/team-doc-mention-match.ts
+  s_a176eb684dece1::t_0aa9aa09ca1678 1-15
+src/renderer/src/components/team-knowledge/team-doc-mention-option.tsx
+  s_a176eb684dece1::t_1463219abf7785 1-28
+src/renderer/src/components/team-knowledge/use-team-doc-mentions.ts
+  s_a176eb684dece1::t_93ae361d621da8 1-93
+src/renderer/src/i18n/locales/en.json
+  s_a176eb684dece1::t_6a3e624099d820 27179-27180
+src/renderer/src/i18n/locales/zh.json
+  s_a176eb684dece1::t_010925366012ed 20958-20959
+src/shared/bundled-skill-install-projections.ts
+  s_a176eb684dece1::t_912b1f4eb9cfb2 11
+src/shared/multica/mention-boundary.test.ts
+  s_a176eb684dece1::t_acf539cd5415a7 1-33
+src/shared/multica/mention-boundary.ts
+  s_a176eb684dece1::t_492a8a4c4cff9b 1-64
+src/shared/multica/team-knowledge.ts
+  s_a176eb684dece1::t_44b0b3e78631e0 321-338
+src/shared/native-chat/input/composer/native-chat-composer-autocomplete.ts
+  s_a176eb684dece1::t_26573accda6945 1,246-250,252-253,258
+vendor/multica/packages/core/hooks.tsx
+  s_a176eb684dece1::t_96e0335252b190 1-2,4
+vendor/multica/packages/views/editor/content-editor.tsx
+  s_a176eb684dece1::t_3a9a6d2587d8d4 59,223,439,674
+vendor/multica/packages/views/editor/extensions/index.ts
+  s_a176eb684dece1::t_2dfb603702b6d2 52,131,229,233
+vendor/multica/packages/views/editor/extensions/mention-extension.ts
+  s_a176eb684dece1::t_64c898bdf751a0 1,8-12
+vendor/multica/packages/views/editor/extensions/mention-suggestion.tsx
+  s_a176eb684dece1::t_f0f3fc3b4c4789 14,831-836,838,970-972,979,1018,1023,1033-1035
+vendor/multica/packages/views/editor/extensions/mention-view.tsx
+  s_a176eb684dece1::t_8ef4ba057f37bd 26,28,58,65
+vendor/multica/packages/views/editor/extensions/suggestion-popup.tsx
+  s_a176eb684dece1::t_e568650f542a5f 27,44,240-243
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "42832914e42f47d4d476b3737b4ab301e99e070f",
+  "prompts": {},
+  "sessions": {
+    "s_a176eb684dece1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2546d-e677-79e3-ba79-a49f5deef65c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

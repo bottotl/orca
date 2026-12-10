@@ -1,0 +1,229 @@
+src/renderer/src/components/group-chat/GroupMessageLiveStatus.tsx
+  s_a2cb6f0fe375ec::t_4a20e45f29d09e 19-20,24,26,134,161-169
+  s_a2cb6f0fe375ec::t_58076b0fd1ff77 7-8,17,44,60,63,93,179
+  s_a2cb6f0fe375ec::t_a273dcda0aa16c 12
+  s_a2cb6f0fe375ec::t_80aae3d94636b0 74
+config/build-plugins/process-host-dev-rebuild.ts
+  s_a2cb6f0fe375ec::t_3fe07c1ec7f288 7,57
+src/shared/group-chat/group-conversation-request.ts
+  s_a2cb6f0fe375ec::t_b3c90341b96f81 214
+  s_a2cb6f0fe375ec::t_9b74b97d24130f 215
+  s_a2cb6f0fe375ec::t_a0f8887ba81778 2,216-218
+src/renderer/src/components/group-chat/GroupCloudProcessDialog.tsx
+  s_a2cb6f0fe375ec::t_d1acde53cdc835 1,9,23-26,29-54,60,62-63,81,83-96,98-99,108-122,147-160
+  s_a2cb6f0fe375ec::t_2ce09cb7ebbc3b 5,161
+  s_a2cb6f0fe375ec::t_3bc8d5112744a0 7-8,100-101,107,123-137
+  s_a2cb6f0fe375ec::t_b57a15d6f2337b 97
+  s_a2cb6f0fe375ec::t_4a20e45f29d09e 2,15,20,28,57-59,64-67,69,71,74-76,79
+  s_a2cb6f0fe375ec::t_8c7a91e5e9f7b9 104
+  s_a2cb6f0fe375ec::t_bdf5d75de1a57a 142
+  s_a2cb6f0fe375ec::t_03633aeecbb637 3-4,6,10-14,16-19,21-22,27,55-56,61,68,70,72-73,77-78,80,82,102-103,105-106,138-141,143-146,162
+src/main/runtime/group-chat/group-bot-progress-sync.ts
+  s_a2cb6f0fe375ec::t_b0a1c1d58e74fb 1-53
+src/main/runtime/group-chat/group-delivery-state.ts
+  s_a2cb6f0fe375ec::t_74592032c8fb47 14
+  s_a2cb6f0fe375ec::t_9b74b97d24130f 87-88
+  s_a2cb6f0fe375ec::t_3d1f35bc39d4b1 79,101-102
+  s_a2cb6f0fe375ec::t_6b38dcd64f39dc 52,72,75,77-78
+  s_a2cb6f0fe375ec::t_de7efde6eedc09 76,92-100
+src/main/runtime/group-chat/group-bot-process-backfill.test.ts
+  s_a2cb6f0fe375ec::t_74592032c8fb47 1-72
+src/renderer/src/components/group-chat/GroupConversationsPage.test.tsx
+  s_a2cb6f0fe375ec::t_18555bbd67bb30 474-476
+  s_a2cb6f0fe375ec::t_a8ce281b8831f1 478-480
+  s_a2cb6f0fe375ec::t_4205acb75bdcf6 482-486,522
+  s_a2cb6f0fe375ec::t_bd7674bea3d59f 490-512,519
+  s_a2cb6f0fe375ec::t_b5924bf185a679 515-517
+  s_a2cb6f0fe375ec::t_d22fe34b6c1edc 380-426,477,481,487-489,513-514,523
+  s_a2cb6f0fe375ec::t_9e1b900f20893a 427-429
+  s_a2cb6f0fe375ec::t_2024f8be0fe8ed 16,353,430-433,471-473,518,520-521
+src/shared/group-chat/group-conversation.ts
+  s_2c0349bebb6f95::t_8b03fe21f25458 63
+  s_a2cb6f0fe375ec::t_bdf5d75de1a57a 14-15,120,169
+  s_a2cb6f0fe375ec::t_9ec969c9908423 9,18
+src/main/runtime/group-chat/group-opened-bot-sync.ts
+  s_a2cb6f0fe375ec::t_7718dca68f7eb4 1,8-10
+  s_a2cb6f0fe375ec::t_89daa0c15d9d07 2-7,11-88
+src/renderer/src/components/multica/issue-person-avatar.tsx
+  s_a2cb6f0fe375ec::t_51544314666e23 7,12,21
+src/renderer/src/components/multica/issue-native-session-reveal.ts
+  s_a2cb6f0fe375ec::t_a8c9bd850cb02d 103
+  s_a2cb6f0fe375ec::t_09e85437bb8f2e 30-31,40-41,51,147-149
+  s_a2cb6f0fe375ec::t_40fc519c32e133 150
+src/renderer/src/components/group-chat/group-native-session-reveal.ts
+  s_a2cb6f0fe375ec::t_ac21314e0c765c 7-10,14-15,38-39
+src/shared/group-chat/group-bot-process.ts
+  s_a2cb6f0fe375ec::t_bdf5d75de1a57a 37
+  s_a2cb6f0fe375ec::t_58477965a52c95 8-9,40,49-50
+  s_a2cb6f0fe375ec::t_9b74b97d24130f 29,38-39,41-43
+  s_a2cb6f0fe375ec::t_03633aeecbb637 1,11,22
+  s_a2cb6f0fe375ec::t_1a0b2549e7c560 57-60,62-65
+  s_a2cb6f0fe375ec::t_a0f8887ba81778 2-7,44-48,51-56,61,66-67
+  s_a2cb6f0fe375ec::t_a7ac9ca0711260 12-21,23-28,30-36
+  s_a2cb6f0fe375ec::t_0f1854437ed24d 10
+src/renderer/src/components/group-chat/GroupMessageActions.tsx
+  s_a2cb6f0fe375ec::t_abace0b2c9a8e6 27-28
+  s_a2cb6f0fe375ec::t_4f839381aeb861 7,13
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_a2cb6f0fe375ec::t_5c5713d0cdd7ee 297
+  s_a2cb6f0fe375ec::t_89daa0c15d9d07 31,302
+src/renderer/src/web/CloudGroupChatShell.tsx
+  s_a2cb6f0fe375ec::t_24601be3e823f6 17,61-66
+src/renderer/src/components/group-chat/group-message-process-affordance.ts
+  s_a2cb6f0fe375ec::t_03633aeecbb637 5,7,19
+src/renderer/src/components/group-chat/group-chat-display.ts
+  s_a2cb6f0fe375ec::t_f798bee6af97f1 7-10
+src/renderer/src/components/group-chat/group-conversation-messages-props.ts
+  s_a2cb6f0fe375ec::t_03633aeecbb637 35,37
+src/shared/group-chat/group-space-id.ts
+  s_a2cb6f0fe375ec::t_a7ac9ca0711260 12-17
+  s_a2cb6f0fe375ec::t_0f1854437ed24d 2,11
+src/main/runtime/group-chat/group-delivery-bot.ts
+  s_a2cb6f0fe375ec::t_9b74b97d24130f 242-243
+  s_a2cb6f0fe375ec::t_1a0b2549e7c560 265
+  s_2c0349bebb6f95::t_8b03fe21f25458 26,100
+  s_a2cb6f0fe375ec::t_6b38dcd64f39dc 27,234-239,264,266
+  s_a2cb6f0fe375ec::t_80fc8eb28ced22 28,98-99,241
+src/main/runtime/group-chat/group-delivery-reply.ts
+  s_a2cb6f0fe375ec::t_5c5713d0cdd7ee 30-31
+src/renderer/src/components/bots/shared-group-bot-photo.ts
+  s_a2cb6f0fe375ec::t_bd1465f5db7679 1-52
+src/renderer/src/components/group-chat/group-message-live-status-terminal.ts
+  s_a2cb6f0fe375ec::t_769fd37e8f94fe 27
+src/renderer/src/components/group-chat/GroupNativeSessionDialog.tsx
+  s_a2cb6f0fe375ec::t_d00b236c6ea73d 15,20
+  s_a2cb6f0fe375ec::t_61f3cef80388de 11-14
+  s_a2cb6f0fe375ec::t_edb0546ee5d1c3 35-41
+  s_a2cb6f0fe375ec::t_a8c9bd850cb02d 1-10,16-19,21-34,42-61
+config/zod-prefer-lazy-baseline.txt
+  s_a2cb6f0fe375ec::t_a7ac9ca0711260 345
+src/renderer/src/components/group-chat/GroupAgentReply.tsx
+  s_a2cb6f0fe375ec::t_44fbf3856069d5 46-47
+src/main/runtime/group-chat/group-opened-bot-sync.test.ts
+  s_a2cb6f0fe375ec::t_7718dca68f7eb4 1-72
+src/renderer/src/components/group-chat/GroupMemberInspectSheet.tsx
+  s_a2cb6f0fe375ec::t_ecdc7a868c2582 2-3,88,90,92-93,158-161
+  s_a2cb6f0fe375ec::t_5fe1d41e80e28c 94-99,102,105,111,117-118,155-157
+src/renderer/src/components/group-chat/use-group-conversation-list-status.ts
+  s_a2cb6f0fe375ec::t_0e150dd7bb9016 2-5,18,25-32,34-38,41,44-47,58-63,65
+src/renderer/src/components/group-chat/GroupMessageRow.tsx
+  s_a2cb6f0fe375ec::t_03633aeecbb637 93,192,212,214
+src/renderer/src/components/multica/issue-native-session-reveal.test.ts
+  s_a2cb6f0fe375ec::t_5541ef11a0f259 1-9,11-24,29-70
+  s_a2cb6f0fe375ec::t_57cfdd50540c84 10
+  s_a2cb6f0fe375ec::t_61f3cef80388de 25-28
+src/shared/group-chat/group-delivery.ts
+  s_a2cb6f0fe375ec::t_9b74b97d24130f 16-17
+src/renderer/src/components/group-chat/use-group-message-live-status.ts
+  s_a2cb6f0fe375ec::t_4eadf8df44c507 73,82,139,246
+src/renderer/src/components/bots/StandaloneGroupSidebarRow.tsx
+  s_a2cb6f0fe375ec::t_d252d12488f8ce 57
+src/renderer/src/components/group-chat/group-delivery-status-label.ts
+  s_a2cb6f0fe375ec::t_edb0546ee5d1c3 18
+  s_a2cb6f0fe375ec::t_a273dcda0aa16c 1-17,19-44
+src/renderer/src/components/bots/BotAvatar.tsx
+  s_a2cb6f0fe375ec::t_dc80ebe88f4bf3 4,24-25
+src/renderer/src/hooks/ipc-events/runtime-events/runtime-client-ipc-subscriptions.ts
+  s_a2cb6f0fe375ec::t_c0e3d54e8f6304 188-189
+src/renderer/src/web/cloud-workbench-group-chat.test.ts
+  s_a2cb6f0fe375ec::t_11231757729253 139-146,152-179,184-185,190-199
+  s_a2cb6f0fe375ec::t_8167b9d090ee71 2-5
+  s_a2cb6f0fe375ec::t_61cd433516bd11 6-7,135-138,147-151,180-183,186-189
+  s_a2cb6f0fe375ec::t_dec094a0ed74b3 200-264
+src/shared/group-chat/group-bot-appearance.ts
+  s_a2cb6f0fe375ec::t_0f1854437ed24d 4
+  s_a2cb6f0fe375ec::t_a7ac9ca0711260 6-33
+  s_2c0349bebb6f95::t_8b03fe21f25458 1-3,5
+src/main/runtime/group-chat/group-bot-process-backfill.ts
+  s_a2cb6f0fe375ec::t_0f1854437ed24d 4,9-14
+  s_a2cb6f0fe375ec::t_f9685ca0530bc5 1-3,5-8,15,20,22-24,27-28,32-80
+  s_a2cb6f0fe375ec::t_74592032c8fb47 16-19,21,25
+  s_a2cb6f0fe375ec::t_5c5713d0cdd7ee 26,29-31
+src/renderer/src/components/group-chat/GroupConversationMember.tsx
+  s_a2cb6f0fe375ec::t_80aae3d94636b0 97-101
+  s_a2cb6f0fe375ec::t_2fa306fe7550f2 83
+src/renderer/src/components/group-chat/group-bot-for-member.ts
+  s_a2cb6f0fe375ec::t_2982286bade095 29-38
+src/main/runtime/group-chat/group-bot-appearance-sync.ts
+  s_2c0349bebb6f95::t_8b03fe21f25458 1-10,13-23,31-36,39-40,43-46
+  s_a2cb6f0fe375ec::t_dee55a50a1a4bb 11-12,24-30,37-38,41-42
+src/renderer/src/components/bots/bot-avatar-image.ts
+  s_a2cb6f0fe375ec::t_4d160619121bdf 2,114-115,129,131,140
+src/renderer/src/components/group-chat/group-message-live-status-settle.ts
+  s_a2cb6f0fe375ec::t_63a0a201b06ec0 84-85,104
+src/renderer/src/components/group-chat/group-conversation-list-status-label.ts
+  s_a2cb6f0fe375ec::t_a273dcda0aa16c 2
+  s_a2cb6f0fe375ec::t_80aae3d94636b0 12
+  s_a2cb6f0fe375ec::t_4243c09d992805 9-11
+  s_a2cb6f0fe375ec::t_52a533ef5c55e4 8
+src/main/runtime/group-chat/group-bot-process-sync.ts
+  s_a2cb6f0fe375ec::t_6b38dcd64f39dc 1-7,16,19,27,30,49,52,55
+  s_a2cb6f0fe375ec::t_de7efde6eedc09 10,31-33,50,53
+  s_a2cb6f0fe375ec::t_1070e3fd3bbc53 35,41-46
+  s_a2cb6f0fe375ec::t_1a0b2549e7c560 8-9,11-15,17-18,20-26,28-29,34,36-40,47-48,51,54
+src/shared/group-chat/group-conversation-list-status.ts
+  s_a2cb6f0fe375ec::t_7da9b8481b013a 1-2,15-17,22,28-29,31-33,39
+  s_a2cb6f0fe375ec::t_0f1854437ed24d 3
+  s_a2cb6f0fe375ec::t_a7ac9ca0711260 5-14
+config/build-plugins/main-locale-subset.ts
+  s_a2cb6f0fe375ec::t_1d82974cee7546 4,65
+src/renderer/src/lib/jdme-private-chat-open.ts
+  s_a2cb6f0fe375ec::t_5fe1d41e80e28c 26
+  s_179933d1a8c648::t_d35df6c95369e1 2,16-25,27-31
+  s_a2cb6f0fe375ec::t_0f1854437ed24d 12-15,34
+src/renderer/src/components/group-chat/GroupConversationLiveFeed.tsx
+  s_a2cb6f0fe375ec::t_bdf5d75de1a57a 109-112,236
+  s_a2cb6f0fe375ec::t_03633aeecbb637 5,14-15,113,115-212,216-230,232-235,238-241,243,245,248-250
+  s_a2cb6f0fe375ec::t_4a20e45f29d09e 106-108,213-215,231,242,244,246-247
+src/main/runtime/group-chat/group-delivery-state.test.ts
+  s_a2cb6f0fe375ec::t_be2eed36fb5a2f 1-3,6-54,65-68,70-72,74-78,82-92
+  s_a2cb6f0fe375ec::t_ae48903fb5f31a 4-5,55-64,69,73,79-81
+src/main/runtime/multica/issue-cloud-request.ts
+  s_a2cb6f0fe375ec::t_79247aec121622 48-56,58-59
+  s_a2cb6f0fe375ec::t_1a0b2549e7c560 162-168
+  s_a2cb6f0fe375ec::t_de7efde6eedc09 169-175
+src/renderer/src/components/group-chat/GroupConversationThreadChrome.tsx
+  s_a2cb6f0fe375ec::t_a273dcda0aa16c 29,311-316,318
+  s_a2cb6f0fe375ec::t_a8c9bd850cb02d 28,384-390
+src/renderer/src/components/group-chat/group-message-live-status-slots.ts
+  s_a2cb6f0fe375ec::t_9b74b97d24130f 40,145-149,151-152,221
+src/renderer/src/components/group-chat/use-group-execution.ts
+  s_a2cb6f0fe375ec::t_a8c9bd850cb02d 31,247-253,265-266
+  s_a2cb6f0fe375ec::t_d00b236c6ea73d 32,52
+src/renderer/src/i18n/locales/en.json
+  s_a2cb6f0fe375ec::t_a9ef96b3ef68b7 38648
+src/renderer/src/i18n/locales/zh.json
+  s_a2cb6f0fe375ec::t_ae469df0e8602a 32848
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ff4fd478909383c4a767b38de6bfd952bdc5c517",
+  "prompts": {},
+  "sessions": {
+    "s_179933d1a8c648": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2367e-d4e1-77f3-b5a2-2efa6b1964bb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_2c0349bebb6f95": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23630-b8ee-7202-ab12-95fcde6be56c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a2cb6f0fe375ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23624-cefa-7080-abc4-971394641620",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

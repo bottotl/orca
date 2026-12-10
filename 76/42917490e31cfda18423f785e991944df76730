@@ -1,0 +1,43 @@
+config/scripts/multica-vendor/check.mjs
+  s_41d17441c6d1b8::t_a545039c58e58f 1-117
+config/scripts/multica-vendor/cli.mjs
+  s_41d17441c6d1b8::t_7d4e4221fb4d84 1-28
+config/scripts/multica-vendor/closure-dry-run-summary.json
+  s_41d17441c6d1b8::t_2f2590531d3389 1-94
+config/scripts/multica-vendor/closure.mjs
+  s_41d17441c6d1b8::t_4f1a9c8d8f2a36 1-626
+config/scripts/multica-vendor/diff.mjs
+  s_41d17441c6d1b8::t_b3e7d04b649dd4 1-165
+config/scripts/multica-vendor/hash.mjs
+  s_41d17441c6d1b8::t_4753c17eaf6d73 1-12
+config/scripts/multica-vendor/policy.mjs
+  s_41d17441c6d1b8::t_5d1df7b4f67a19 1-63
+config/scripts/multica-vendor/resolve-exports.mjs
+  s_41d17441c6d1b8::t_7e897bfdf47b42 1-102
+config/scripts/multica-vendor/sync.mjs
+  s_41d17441c6d1b8::t_16f9589df9f0a4 1-235
+config/scripts/multica-vendor/theme.mjs
+  s_41d17441c6d1b8::t_ade14d9375b1a0 1-40
+config/scripts/multica-vendor/trim-barrel.mjs
+  s_41d17441c6d1b8::t_43ba2a62983d23 1-55
+package.json
+  s_41d17441c6d1b8::t_0ed40439afa072 30
+docs/multica-ui-vendoring.md
+  s_41d17441c6d1b8::t_9bbc38357bb0fb 1-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7642917490e31cfda18423f785e991944df76730",
+  "prompts": {},
+  "sessions": {
+    "s_41d17441c6d1b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b51-d231-7cb2-9911-d5fbfbeab15d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

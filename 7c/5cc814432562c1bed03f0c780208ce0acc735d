@@ -1,0 +1,81 @@
+baymax-release/AGENTS.md
+  s_581f98e18d7b57::t_9b8e462b7975f4 29
+baymax-release/README.md
+  s_581f98e18d7b57::t_f56c48d94947fa 14,18
+baymax-release/jenkins/host-config.example.json
+  s_581f98e18d7b57::t_f973d000de5cef 2-3,5-6
+baymax-release/jenkins/package-baymax-linux.sh
+  s_581f98e18d7b57::t_2a1d03729f2f70 14-16,47,61
+baymax-release/jenkins/qualify-baymax-linux.sh
+  s_581f98e18d7b57::t_b3afd731ba9a69 33-35,54
+config/jenkins/baymax/run_full_release.py
+  s_581f98e18d7b57::t_b837b3498bf9a8 11,61,65-82,86-88,259,363,378-379,389-391,488
+config/main-blocking-helper-baseline.txt
+  s_581f98e18d7b57::t_a0ab0ac674b2e5 1406
+config/scripts/mac-shared-node/baymax-shared-node-launchd.sh
+  s_581f98e18d7b57::t_1d353a0f31c894 1-59
+config/scripts/mac-shared-node/install-system-launchd-helper.sh
+  s_581f98e18d7b57::t_f3cee1eddf6087 1-33
+docs/mac-shared-nodes.md
+  s_581f98e18d7b57::t_e30773f5b64979 1-47
+mobile/modules/orca-gzip-utf8-codec/ios/OrcaGzipUtf8Codec.podspec
+  s_581f98e18d7b57::t_f1caca1116ec84 10
+mobile/modules/orca-mobile-web-shell/ios/OrcaMobileWebShell.podspec
+  s_581f98e18d7b57::t_05a4bf1e2c80c7 10
+mobile/modules/orca-notification-dismissal/ios/OrcaNotificationDismissal.podspec
+  s_581f98e18d7b57::t_9b8d93576f8c91 10
+mobile/modules/orca-reserved-regions/ios/OrcaReservedRegions.podspec
+  s_581f98e18d7b57::t_74c5bee1b4cb18 10
+mobile/modules/orca-window-controls-inset/ios/OrcaWindowControlsInset.podspec
+  s_581f98e18d7b57::t_92dcfe0e7b1c17 10
+package.json
+  s_581f98e18d7b57::t_ee7ec842b02e12 3
+src/main/mac-shared-node/mac-member-auth-onboarding.ts
+  s_581f98e18d7b57::t_11c20f39aa48a1 1-51
+src/main/mac-shared-node/mac-member-codex-onboarding.ts
+  s_581f98e18d7b57::t_796b9f0ae7cc89 1-238
+src/main/mac-shared-node/mac-member-instance-layout.ts
+  s_581f98e18d7b57::t_7867d2a9044f2e 1-223
+src/main/mac-shared-node/mac-member-launchd.ts
+  s_581f98e18d7b57::t_dc9ba6375b9f67 1-191
+src/main/mac-shared-node/mac-member-o2-onboarding.ts
+  s_581f98e18d7b57::t_e2198ae21dd13f 1-255
+src/main/mac-shared-node/mac-shared-node-agent.ts
+  s_581f98e18d7b57::t_786de14d255f73 1-262
+src/main/mac-shared-node/mac-shared-node-state.ts
+  s_581f98e18d7b57::t_42332d5dc8edf9 1-109
+src/main/mac-shared-node/mac-shared-node.test.ts
+  s_581f98e18d7b57::t_5f3c7a77b9dc16 1-318
+src/main/orcad/orcad-managed-account.test.ts
+  s_581f98e18d7b57::t_d06f0aee35ed90 1,117-131
+src/main/orcad/orcad-managed-account.ts
+  s_581f98e18d7b57::t_a23cdf724b4ab2 1,18-26,35-42,57-59
+src/main/runtime/mobile-cloud-relay/account-relay-peers.ts
+  s_581f98e18d7b57::t_d08d47bb33e3a1 105,110
+src/main/runtime/rpc/methods/mac-shared-node.ts
+  s_581f98e18d7b57::t_b8d59472842c40 1-83
+src/main/runtime/rpc/methods/registered-rpc-method.ts
+  s_581f98e18d7b57::t_36929615360e04 52,179
+src/main/runtime/rpc/methods/rpc-method-registry-dots-spreads.ts
+  s_581f98e18d7b57::t_cb5e56edd1efae 60,86
+src/shared/mac-shared-node/mac-shared-node-contract.ts
+  s_581f98e18d7b57::t_0c2063f879d11f 1-103
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_581f98e18d7b57::t_3fd686fbb76299 111-115,2418-2422
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7c5cc814432562c1bed03f0c780208ce0acc735d",
+  "prompts": {},
+  "sessions": {
+    "s_581f98e18d7b57": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22fa7-2ac9-71b2-a039-7fa04c53315b",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

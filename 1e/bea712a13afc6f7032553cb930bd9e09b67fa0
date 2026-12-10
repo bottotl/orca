@@ -1,0 +1,20 @@
+src/cli/workspaces/knowledge-doc-write.ts
+  h_851b282587dcc2 11,29-36,167-170
+src/main/runtime/rpc/methods/team-knowledge.test.ts
+  h_851b282587dcc2 1-42
+src/main/runtime/rpc/methods/team-knowledge.ts
+  h_851b282587dcc2 13,144-145,147
+src/renderer/src/runtime/multica-team-knowledge-client.ts
+  h_851b282587dcc2 9,70,72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1ebea712a13afc6f7032553cb930bd9e09b67fa0",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+src/cli/handlers/orchestration/older-runtime-run-binding.test.ts
+  s_ee8014e6882316::t_19b737d66f9bde 31-37
+src/cli/handlers/orchestration/worker-start-implicit-coordinator.test.ts
+  s_ee8014e6882316::t_372c19af6fbfc9 35-37
+src/cli/handlers/session.test.ts
+  s_ee8014e6882316::t_b81387d0cc7de4 120-128
+src/cli/handlers/tasks-issue-foundation.test.ts
+  s_ee8014e6882316::t_6f3658a14ea993 262-264
+src/cli/index-session-host-routing.test.ts
+  s_ee8014e6882316::t_cdc0580d295827 110-114
+src/main/automations/automation-launch-delivery.test.ts
+  s_ee8014e6882316::t_fd73bf0d664f63 6,50-60,64
+src/main/automations/runtime-automation-consolidation.test-support.ts
+  s_ee8014e6882316::t_c660752309b7db 24,26,36,38,44-47,51-52
+src/main/automations/service-precheck.test.ts
+  s_ee8014e6882316::t_d89256c3010710 248-254,259
+src/main/claude/claude-context-usage-restart.test.ts
+  s_ee8014e6882316::t_8434e285b23e16 170
+src/main/dots-memory/memory-file-edit-planning.test.ts
+  s_ee8014e6882316::t_4b9d5e43b6a388 15
+src/main/native-chat/agent-session-wire/structured-agent-session-context-refresh.test.ts
+  s_ee8014e6882316::t_83c95f9b56a94f 119
+src/main/runtime/plugin-assistant-federated-open.test.ts
+  s_ee8014e6882316::t_78658afc2f262f 53-58
+src/main/runtime/plugin-assistant-native.test.ts
+  s_ee8014e6882316::t_fe816bf7d9d6f4 384-385,387,517
+src/renderer/src/lib/agent-session/launch/structured-agent-session-launch.test.ts
+  s_ee8014e6882316::t_01877409b5e120 48,59
+src/renderer/src/store/slices/worktrees/create/worktrees-remote-runtime-create.test.ts
+  s_ee8014e6882316::t_4410ef4021c191 10,42-51,75
+src/shared/plugins/declarative/testing/testing-editor-frame-api.ts
+  s_ee8014e6882316::t_378a6eae150c9a 35
+src/shared/plugins/declarative/testing/testing-editor-host.ts
+  s_ee8014e6882316::t_299b0388e60a24 214-215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "04b7469a8d23714a8da635a2fe867e19627acfe5",
+  "prompts": {},
+  "sessions": {
+    "s_ee8014e6882316": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "dab5d6f4-cc5a-4978-85f2-7afcf57fc7d3",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

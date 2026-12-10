@@ -1,0 +1,71 @@
+mobile/src/session/native-chat/transcript/bot-cards/mobile-native-chat-bot-cards.tsx
+  s_2cf52bfccf86d7::t_2e9cd5ecc4d5cb 38
+src/cli/bots/bot-handler-groups.ts
+  s_2cf52bfccf86d7::t_1223a64a375d81 7
+src/cli/bots/bot.ts
+  s_2cf52bfccf86d7::t_a560399f986d9c 1-2,106-114
+src/cli/orchestration/identity/orchestration-compatibility-envelope.ts
+  s_2cf52bfccf86d7::t_73b00383d93a20 43
+src/cli/specs/bot.ts
+  s_2cf52bfccf86d7::t_491f4350bb4ace 18-26
+src/main/bots/bot-poteto-work-rules.ts
+  s_2cf52bfccf86d7::t_be707e020c38aa 9-11
+src/main/bots/bot-template-poteto-files.generated.ts
+  s_2cf52bfccf86d7::t_726c20fc3c0025 44
+src/main/bots/bot-template-skills/poteto/poteto-mode/references/baymax-tools.md
+  s_2cf52bfccf86d7::t_8c0006ee777c65 9-14
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-start-journal.ts
+  s_2cf52bfccf86d7::t_bdbfe47e591f7b 16-20,112-117
+src/main/native-chat/agent-session-wire/publication/history/agent-session-bounded-frame-item.ts
+  s_2cf52bfccf86d7::t_28353fe5b1618f 8,57
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_2cf52bfccf86d7::t_b16c90634f7ca2 901
+src/main/runtime/rpc/methods/bot-rpc-methods.ts
+  s_2cf52bfccf86d7::t_78c39a1b65dfd1 30,83
+src/main/runtime/rpc/methods/bots-proposal.ts
+  s_2cf52bfccf86d7::t_f12452e4f609d1 1-58
+src/main/runtime/rpc/orchestration/callers/orchestration-session-caller.ts
+  s_2cf52bfccf86d7::t_ad3a9bda5c1fe1 78
+src/renderer/src/components/native-chat/NativeChatBotCardSurface.tsx
+  s_2cf52bfccf86d7::t_ba0ba96cb81fda 7,34
+src/renderer/src/components/native-chat/NativeChatResultCard.tsx
+  s_2cf52bfccf86d7::t_805f7a45a543d9 1-158
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_2cf52bfccf86d7::t_1777164a0e391e 3-4,109-122,228-264
+src/renderer/src/components/native-chat/PotetoWorkGuide.tsx
+  s_2cf52bfccf86d7::t_4de1614b0c92e3 3-4,213
+src/renderer/src/components/native-chat/use-chat-skill.ts
+  s_2cf52bfccf86d7::t_bf3dcd688a121c 1-37
+src/shared/agent-session-caller-method.ts
+  s_2cf52bfccf86d7::t_be9d3f12956f8e 11
+src/shared/bots/bot-result.ts
+  s_2cf52bfccf86d7::t_885def8ad4a79c 1-52
+src/shared/native-chat/bot-cards/native-chat-bot-card-fields.ts
+  s_2cf52bfccf86d7::t_5d58c4be5a0040 1,13
+src/shared/native-chat/bot-cards/native-chat-bot-card-kind.ts
+  s_2cf52bfccf86d7::t_306b623d622535 4,40-50
+src/shared/native-chat/transcript/bot-chat/native-chat-bot-chat-rows.ts
+  s_2cf52bfccf86d7::t_faeed54909de92 28
+src/shared/native-chat/transcript/bot-chat/native-chat-bot-update-line.ts
+  s_2cf52bfccf86d7::t_0a94f8ab42c4a4 63
+src/shared/rpc-contract/bots-lifecycle-params.ts
+  s_2cf52bfccf86d7::t_24d3625ca989b8 34,115-121
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_2cf52bfccf86d7::t_dcd2c572565b3b 578,2004
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "335c63465bc159df6a2bc27ed8796bcc99d3ca06",
+  "prompts": {},
+  "sessions": {
+    "s_2cf52bfccf86d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2694a-660a-7370-b5e1-702d8c3a2351",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

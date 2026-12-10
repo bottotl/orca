@@ -1,0 +1,29 @@
+config/scripts/orcad-distribution/jd-tools/package-jd-npm-bundle.mjs
+  s_4059b722f3599a::t_d2cede12c33e14 16-18,97
+src/main/node-runtime/jd-npm-bundle.ts
+  s_4059b722f3599a::t_b3f42d2deec5de 9-12,74,96-97,112
+src/main/node-runtime/jd-npm-update.test.ts
+  s_4059b722f3599a::t_28cf111dd78c4a 1-58
+src/main/node-runtime/jd-npm-update.ts
+  s_4059b722f3599a::t_7bc56595ab098e 11,120-125
+src/main/node-runtime/managed-node-tool-install.ts
+  s_4059b722f3599a::t_ea15d18af86060 5,63-65
+src/shared/opencli/managed-opencli-transpile.ts
+  s_4059b722f3599a::t_4b3e63e36f0e61 1-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8e76ebd099ac39419b4ce4dc5d8fe2f00caf922f",
+  "prompts": {},
+  "sessions": {
+    "s_4059b722f3599a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e21-d114-7463-81e2-d5c6b18e9132",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

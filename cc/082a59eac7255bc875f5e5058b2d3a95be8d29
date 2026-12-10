@@ -1,0 +1,27 @@
+src/shared/remote-runtime/connection/race-direct-endpoint-upgrade.ts
+  s_bc81ea575c0e64::t_9ffa1a37d34bf4 1,132
+src/shared/remote-runtime/connection/runtime-path-diagnostics.ts
+  s_bc81ea575c0e64::t_c1afc653d0465e 29-37
+src/shared/remote-runtime/requests/remote-runtime-dial-log.ts
+  s_bc81ea575c0e64::t_2e686a405c1618 4-5,17
+src/shared/remote-runtime/requests/remote-runtime-path-connector.ts
+  s_bc81ea575c0e64::t_11cf1dcead17d9 12-13,185
+src/shared/remote-runtime/requests/remote-runtime-request-websocket.ts
+  s_bc81ea575c0e64::t_f4dacc9ef19640 9-10,58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cc082a59eac7255bc875f5e5058b2d3a95be8d29",
+  "prompts": {},
+  "sessions": {
+    "s_bc81ea575c0e64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca69-c2dc-7c51-8ff0-a8d56b5dbe30",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

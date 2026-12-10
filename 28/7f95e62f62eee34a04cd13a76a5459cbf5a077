@@ -1,0 +1,67 @@
+docs/multica-task-collaboration-architecture.md
+  s_557b9672519791::t_cf3489d0f7ee2e 215-226
+resources/skills/current-manifest.json
+  s_557b9672519791::t_f81e18fbb16293 23,27,30-32
+resources/skills/released-digests.json
+  s_557b9672519791::t_3ab39ea3e09694 29
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_557b9672519791::t_83f64febd3d5fa 15
+docs/readme/team-knowledge.md
+  s_557b9672519791::t_d8ed1f72506b56 37,78,97
+skill-guides/baymax-knowledge.md
+  s_557b9672519791::t_b9fcb00c8524da 105-110
+skills/baymax-knowledge/SKILL.md
+  s_557b9672519791::t_d7661d26203d44 105-110
+src/cli/skills/bundled-skill-guides.ts
+  s_557b9672519791::t_787a2fd329d3d2 3330-3335
+src/cli/workspaces/knowledge-doc-resolve.ts
+  s_557b9672519791::t_c05e53be7c2e4d 144
+src/renderer/src/components/team-knowledge/TeamDocTree.tsx
+  s_557b9672519791::t_bc86dfd24f916a 139
+src/renderer/src/components/team-knowledge/TeamKnowledgeContent.tsx
+  s_557b9672519791::t_6fab9a9ee2ccbe 35
+src/renderer/src/components/team-knowledge/TeamKnowledgeDoc.tsx
+  s_557b9672519791::t_a46267d27468db 20
+src/renderer/src/components/team-knowledge/team-doc-dialogs.tsx
+  s_557b9672519791::t_f6b6ba41c9879f 1-6
+src/renderer/src/components/team-knowledge/team-knowledge-errors.ts
+  s_557b9672519791::t_f6e71176c7627f 10,13-17
+src/renderer/src/components/team-knowledge/team-knowledge-store.ts
+  s_557b9672519791::t_0794ce044aa894 31
+src/renderer/src/i18n/en-runtime-required.json
+  s_557b9672519791::t_6625b389315e29 6498-6499,6538
+src/renderer/src/i18n/locales/en.json
+  s_557b9672519791::t_2a66782724d3c2 40916-40917,40956
+src/renderer/src/i18n/locales/zh.json
+  s_557b9672519791::t_a62d3975205b53 34539-34540,34579
+src/renderer/src/runtime/multica-team-knowledge-client.ts
+  s_557b9672519791::t_d74762e4509850 71-73
+src/shared/bundled-skill-install-projections.ts
+  s_557b9672519791::t_28756398f199f9 11
+src/shared/multica/team-doc-failure.test.ts
+  s_557b9672519791::t_342fd345075e55 11
+src/shared/multica/team-doc-failure.ts
+  s_557b9672519791::t_c9a88069f4894f 16-17,25
+src/shared/multica/team-doc-rules.test.ts
+  s_557b9672519791::t_7c667978d70691 96
+src/shared/multica/team-doc-rules.ts
+  s_557b9672519791::t_33d2914a7e6c32 93-96
+src/shared/plugins/languages/protected-copy-keys.json
+  s_557b9672519791::t_668ac9ab9afed0 1544,1846,2476-2480
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "287f95e62f62eee34a04cd13a76a5459cbf5a077",
+  "prompts": {},
+  "sessions": {
+    "s_557b9672519791": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24948-033c-7093-809c-677815d9b139",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

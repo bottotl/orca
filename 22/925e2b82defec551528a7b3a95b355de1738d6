@@ -1,0 +1,40 @@
+src/main/acp/openclaw-acp.test.ts
+  h_851b282587dcc2 9-12
+src/main/magpie/inference-session-launch.test.ts
+  h_851b282587dcc2 21
+src/main/native-chat/agent-session-wire/structured-agent-session-conditional-display-host.test.ts
+  h_851b282587dcc2 3-6
+src/main/orcad/orcad-ssh.test.ts
+  h_851b282587dcc2 26
+src/main/orcad/orcad-ssh.ts
+  h_851b282587dcc2 15,21
+src/main/runtime/device-registry-filename-migration.test.ts
+  h_851b282587dcc2 6
+src/main/runtime/multica/issue-agent-delivery.test.ts
+  h_851b282587dcc2 16
+src/main/runtime/multica/issue-remote-native-input-delegated.test.ts
+  h_851b282587dcc2 31
+src/main/runtime/runtime-owner-pairing.integration.test.ts
+  h_851b282587dcc2 9-11,18
+src/main/runtime/terminal-foreground-group-read.test.ts
+  h_851b282587dcc2 16-17
+src/main/runtime/terminal-share-integration.test.ts
+  h_851b282587dcc2 21-22,30,33
+src/main/ssh/orcad-initial-activation-admission.test.ts
+  h_851b282587dcc2 7
+src/renderer/src/components/machine-identity/use-published-machine-name.ts
+  h_851b282587dcc2 14
+src/renderer/src/store/slices/isolated-folder-workspace-deletion.test.ts
+  h_851b282587dcc2 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "22925e2b82defec551528a7b3a95b355de1738d6",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

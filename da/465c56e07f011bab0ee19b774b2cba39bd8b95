@@ -1,0 +1,22 @@
+src/main/persistence-forge-task-cache.test.ts
+  h_851b282587dcc2 4
+src/main/persistence/loading-store/github-cache-database.ts
+  h_851b282587dcc2 20-26,80,83
+src/main/persistence/scheduling-automations/automation-definition-update.ts
+  h_851b282587dcc2 38-39,179
+src/main/runtime/multica/issue-remote-native-input.test.ts
+  h_851b282587dcc2 37,52,65,558
+src/main/runtime/runtime-rpc-mobile-role-configuration.test-fixture.ts
+  h_851b282587dcc2 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "da465c56e07f011bab0ee19b774b2cba39bd8b95",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

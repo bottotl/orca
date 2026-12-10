@@ -1,0 +1,23 @@
+src/main/runtime/push/linked-push-anchor.test.ts
+  s_4059b722f3599a::t_832c2dd4465484 20,189-191,228-364
+src/main/runtime/push/push-live-activity-receipt.test.ts
+  s_4059b722f3599a::t_fbaa8a075eeeda 94-168
+src/shared/bots/bot-live-activity-state.test.ts
+  s_4059b722f3599a::t_fdf5d9a759973d 1-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "408d23e8c6001ef2915037622b1a3d47fd3545b1",
+  "prompts": {},
+  "sessions": {
+    "s_4059b722f3599a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e21-d114-7463-81e2-d5c6b18e9132",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

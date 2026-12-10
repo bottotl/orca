@@ -1,0 +1,45 @@
+src/cli/specs/oxygense.ts
+  s_db05a2a01a4554::t_fd9bfe2494d8b4 20,29
+src/cli/workspaces/oxygense.ts
+  s_db05a2a01a4554::t_3f499fc6e4fdd9 151
+src/main/bots/bot-template-skills/oxygense-dispatch.ts
+  s_db05a2a01a4554::t_2d0a11593e69d3 5-6,9
+src/main/runtime/rpc/methods/oxygense-chat-dispatch.ts
+  s_db05a2a01a4554::t_7e2af47579edb4 14
+src/main/runtime/rpc/methods/oxygense-chat-workspace.ts
+  s_db05a2a01a4554::t_ee3c22e75a9f96 29
+src/renderer/src/components/native-chat/composer/NativeChatComposerPane.tsx
+  s_db05a2a01a4554::t_1b8d32fc7e8720 108,378,404
+src/renderer/src/components/native-chat/composer/controls/NativeChatComposerActions.tsx
+  s_db05a2a01a4554::t_298e94f1f84f98 27,57,101,251-262
+src/renderer/src/components/native-chat/composer/controls/NativeChatOseButton.tsx
+  s_db05a2a01a4554::t_d324cc4f8c5061 1-40
+src/renderer/src/components/native-chat/composer/editor/NativeChatComposerField.tsx
+  s_db05a2a01a4554::t_c030eca4bdb440 69,344
+src/renderer/src/components/native-chat/composer/submit/native-chat-structured-composer-transport.ts
+  s_db05a2a01a4554::t_71f1209d514676 85
+src/renderer/src/components/native-chat/native-chat-composer-field-props.ts
+  s_db05a2a01a4554::t_3bbad011e264ac 79
+src/renderer/src/components/oxygense/OxygenSeChatDispatchDialog.tsx
+  s_db05a2a01a4554::t_54f0aa18fe5f50 19,27,33,65,116,125-133,147-154,165-173,226
+src/renderer/src/components/oxygense/OxygenSeChatIssueProgress.tsx
+  s_db05a2a01a4554::t_b1138f4297ff65 63,66-67,72,104-113
+src/shared/bots/bot-templates.ts
+  s_db05a2a01a4554::t_189845d8729aba 179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ca8774243dda4e7bacffe52f5e0264b2aca8751e",
+  "prompts": {},
+  "sessions": {
+    "s_db05a2a01a4554": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26951-db02-7f23-b370-8c4628d83b9b",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

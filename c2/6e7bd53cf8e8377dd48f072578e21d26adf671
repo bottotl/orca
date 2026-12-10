@@ -1,0 +1,41 @@
+src/renderer/src/components/group-chat/GroupConversationDetails.tsx
+  s_66e8ca4bf9ad8d::t_5bd7027657793c 338-342
+src/renderer/src/components/group-chat/GroupConversationDialog.tsx
+  s_66e8ca4bf9ad8d::t_0419336373befa 41-42,48-49,340-343
+src/renderer/src/components/group-chat/GroupConversationDissolveControls.tsx
+  s_66e8ca4bf9ad8d::t_42196f361b5a2f 26,103-104,142,152
+src/renderer/src/components/group-chat/GroupConversationDissolveList.fixture.tsx
+  s_66e8ca4bf9ad8d::t_16f76ac6956a70 1-101
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_66e8ca4bf9ad8d::t_90166f278543ed 20-21,23,71-72
+src/renderer/src/components/group-chat/group-conversation-dissolved-ids.test.ts
+  s_66e8ca4bf9ad8d::t_ee447371166328 1-22
+src/renderer/src/components/group-chat/group-conversation-dissolved-ids.ts
+  s_66e8ca4bf9ad8d::t_5b0b245b52a05d 1-73
+src/renderer/src/components/group-chat/group-conversation-nav-helpers.test.ts
+  s_66e8ca4bf9ad8d::t_c3f3795cfa41e4 5-6,10-11,32-33,35-44,48-78,81,84-86
+src/renderer/src/components/group-chat/group-conversation-nav-helpers.ts
+  s_66e8ca4bf9ad8d::t_69c6715bce883c 2-5,7-14,18-19,24-26,43-44,48-50
+src/shared/group-chat/group-conversation-list-visibility.test.ts
+  s_66e8ca4bf9ad8d::t_92e0d27135abee 1-54
+src/shared/group-chat/group-conversation-list-visibility.ts
+  s_66e8ca4bf9ad8d::t_1884c7e325c5d9 1-57
+src/shared/group-chat/group-conversation.ts
+  s_66e8ca4bf9ad8d::t_9961542bcbb2db 68-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c26e7bd53cf8e8377dd48f072578e21d26adf671",
+  "prompts": {},
+  "sessions": {
+    "s_66e8ca4bf9ad8d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9dec5d6d-f1f6-462d-bb85-fbefd8a8d4a9",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

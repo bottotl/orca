@@ -1,0 +1,28 @@
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  h_3e97fd1e211a54 262-264
+src/renderer/src/components/group-chat/GroupChatLayout.test.tsx
+  h_3e97fd1e211a54 1-54
+src/renderer/src/components/group-chat/GroupChatLayout.tsx
+  h_3e97fd1e211a54 2,6,44-45,48-56,63-64,73-76
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  h_3e97fd1e211a54 4,34-36,76
+src/renderer/src/components/group-chat/group-conversation-squad-toolbar.tsx
+  h_3e97fd1e211a54 28
+src/renderer/src/components/group-chat/group-conversation-thread-column.tsx
+  h_3e97fd1e211a54 22-38
+src/renderer/src/components/right-sidebar/visibility/right-sidebar-visibility.ts
+  h_3e97fd1e211a54 20-21
+src/renderer/src/lib/right-sidebar-visibility.test.ts
+  h_3e97fd1e211a54 42-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "909a9e6becc9389b22f8ba9efce5288667f290fe",
+  "prompts": {},
+  "humans": {
+    "h_3e97fd1e211a54": {
+      "author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

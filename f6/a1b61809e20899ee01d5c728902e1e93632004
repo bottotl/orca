@@ -1,0 +1,59 @@
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_3e186d98812748::t_7357c1cc379c34 1551,1562
+src/main/runtime/rpc/methods/skills/baymax-persona-methods.ts
+  s_3e186d98812748::t_7d0f2d828b3ed7 1-49
+src/main/runtime/rpc/methods/skills/skills.ts
+  s_3e186d98812748::t_655f48617a3ee3 45,93
+src/main/runtime/rpc/methods/skills/workbench-skill-context.ts
+  s_3e186d98812748::t_3bdc1911bb1ef2 6-7,16
+src/main/runtime/rpc/methods/skills/workbench-skill-directory.ts
+  s_3e186d98812748::t_6d220be3ef66a2 1-23
+src/main/skills/session-config/baymax-session-config.test.ts
+  s_3e186d98812748::t_ebc1cf5d1d90f1 41,53-142
+src/main/skills/session-config/baymax-session-config.ts
+  s_3e186d98812748::t_3567cf2b7d9d62 8-15,28-30,34-40,54,60,63-84,86-87,91-128,130,167
+src/main/skills/session-config/baymax-workbench-skills.integration.test.ts
+  s_0a18a2cf22c6b3::t_667dec8742ac86 26,33,115-155,227,259-261
+src/renderer/src/components/skills/SkillsPage.tsx
+  s_3e186d98812748::t_e4eb349982cfdf 358
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_3e186d98812748::t_35ea1d3d200998 28-29,34,39,147
+src/renderer/src/components/skills/catalog/ToolCenterEntryPoints.test.tsx
+  s_3e186d98812748::t_0c89faa7747675 12,89-95,168-208
+src/renderer/src/components/skills/catalog/ToolCenterPersonaEditor.tsx
+  s_3e186d98812748::t_c1dceb0deaee84 1-107
+src/renderer/src/components/skills/catalog/ToolCenterPersonas.tsx
+  s_3e186d98812748::t_0bab6d68222305 1-212
+src/renderer/src/components/skills/catalog/ToolCenterSessionSkills.tsx
+  s_3e186d98812748::t_ef6757372e05a0 9-10,18,53
+src/renderer/src/components/skills/catalog/use-tool-center-workbench-id.ts
+  s_3e186d98812748::t_5e747146947943 1-14
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_3e186d98812748::t_cdf1b28d3fac45 1195,3011,3022
+src/shared/rpc-contract/skills/baymax-personas.ts
+  s_3e186d98812748::t_3a9f62517cae64 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f6a1b61809e20899ee01d5c728902e1e93632004",
+  "prompts": {},
+  "sessions": {
+    "s_0a18a2cf22c6b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4e-ba88-73b0-9321-5060c0109c73",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_3e186d98812748": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a4c-f857-7231-9d37-cc0a27f9a433",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

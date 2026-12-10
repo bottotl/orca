@@ -1,0 +1,29 @@
+src/renderer/src/components/native-chat/pane/actions/NativeChatStructuredPaneMenuItems.tsx
+  s_0a6f84d100d2fc::t_d06cb8c47e09c7 55
+src/renderer/src/components/native-chat/pane/actions/use-native-chat-context-menu.tsx
+  s_0a6f84d100d2fc::t_a03622ac28f4e7 345
+src/renderer/src/components/sidebar/project-admission/dialog/AddRepoCloneStep.tsx
+  s_0a6f84d100d2fc::t_62af2b607d4a15 107
+src/renderer/src/components/skills/SkillManagedInstallRow.tsx
+  s_0a6f84d100d2fc::t_0e1f1bcc34b65e 151
+src/renderer/src/components/skills/SkillsPageHeader.tsx
+  s_0a6f84d100d2fc::t_69405cd3dc82f0 102
+src/renderer/src/components/terminal-pane/context-menu/TerminalContextMenu.tsx
+  s_0a6f84d100d2fc::t_8c5ce4ebf24e25 248,335
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1769afee9fd0e2f0f3bde742922d655fed1fea17",
+  "prompts": {},
+  "sessions": {
+    "s_0a6f84d100d2fc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d60d2dca-713e-4829-a6f6-317415062910",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,1980 @@
+src/main/startup/main-window/main-process-i18n-menu.ts
+  s_82e64456502801::t_11180245a71773 46-47
+src/main/updater/releases/remote-server-release-policy.performance.test.ts
+  s_82e64456502801::t_11180245a71773 69-73
+src/renderer/src/lib/agent-session/open/paired-bot-thread-recovery.ts
+  s_82e64456502801::t_11180245a71773 220
+src/main/rate-limits/service/service-disabled-provider-usage.test.ts
+  s_82e64456502801::t_11180245a71773 16,78-80,174-179,224-225,246,266,278
+src/shared/github/markdown/github-reference-links.test.ts
+  s_82e64456502801::t_11180245a71773 1-23
+src/main/agent-hooks/wsl-relay/lazy-wsl-hook-relay.ts
+  s_82e64456502801::t_11180245a71773 1,14-16
+src/renderer/src/components/task-page/linear/creation/use-task-page-linear-issue-creation.ts
+  s_82e64456502801::t_11180245a71773 11,114-117
+src/main/native-chat/transcript-discovery/session-file-id-layouts.ts
+  s_82e64456502801::t_11180245a71773 7-13,37-40
+  s_82e64456502801::t_c70e629922d98f 41
+src/renderer/src/i18n/locales/ru.json
+  s_82e64456502801::t_11180245a71773 22340-22348,29168-29171
+src/shared/agent-session/options/agent-session-option-catalog.ts
+  s_82e64456502801::t_11180245a71773 1-2,5,93-101
+src/main/acp/requests/acp-structured-permission-handler.ts
+  s_82e64456502801::t_11180245a71773 21-31,34
+src/main/agent-hooks/installation/agent-hook-consent-service.ts
+  s_82e64456502801::t_11180245a71773 8,11,16-17,33-40,74-79,82-86,90,147-148,150,154-189,194
+src/main/github/client/check/pr-check-workflow-run-fallback.test.ts
+  s_82e64456502801::t_11180245a71773 1-227
+src/main/workspaces/catalog/repo-worktree-catalog-owner.test.ts
+  s_82e64456502801::t_11180245a71773 3-9,174-300
+  s_82e64456502801::t_f36afc40a58b0b 301
+src/main/wsl/host-lifecycle/wsl-host-automation-wake.ts
+  s_82e64456502801::t_11180245a71773 11,48-49,63-81
+src/main/mcp-servers/session-mcp-launch.ts
+  s_82e64456502801::t_11180245a71773 91-92,101-107
+src/shared/agent-hook-listener/transcript-reader.ts
+  s_82e64456502801::t_11180245a71773 6-10,14,18-19,33-35,58-61
+src/shared/agent-launch/permissions/copilot-launch-option-names.ts
+  s_82e64456502801::t_11180245a71773 1-32
+src/shared/agent-session/requests/agent-session-queued-message-wire.ts
+  s_82e64456502801::t_11180245a71773 28-34,51-52
+src/main/github/client/check/pr-check-graphql-read.ts
+  s_82e64456502801::t_11180245a71773 1-118
+src/main/ipc/filesystem/access/automatic-load-path-text.ts
+  s_82e64456502801::t_11180245a71773 2
+src/main/droid/hook-service.test.ts
+  s_82e64456502801::t_11180245a71773 135,137-138,142,144,343,371
+src/renderer/src/components/browser-pane/annotate/drawing/useMarkupKeyboardShortcuts.ts
+  s_82e64456502801::t_11180245a71773 5,44
+src/renderer/src/components/browser-pane/stream-remote/remote-browser-guest-tools-transport.test.ts
+  s_82e64456502801::t_11180245a71773 7,34-38,152-194
+  s_82e64456502801::t_67d95b2e8a2ee4 195
+src/renderer/src/components/native-chat/markdown/native-chat-reply-reveals.ts
+  s_82e64456502801::t_11180245a71773 3,5,23,27-32
+src/main/menu/app-menu-reload-devtools-items.ts
+  s_82e64456502801::t_11180245a71773 9-13,42-44
+src/main/orcad/runtime-launch/orcad-profile-preflight.ts
+  s_82e64456502801::t_11180245a71773 7,21,32,54,79,144-176,181-184,191-193,199-202,211-219,221
+src/main/claude/hooks/hook-script.ts
+  s_82e64456502801::t_11180245a71773 21,52,57-59
+src/main/orcad/runtime-launch/orcad-startup-qualification.ts
+  s_82e64456502801::t_11180245a71773 5,8,11-14,16-17,32-34,36,40-48,65-66,73,83-84,89-92,121-134
+  s_82e64456502801::t_5417884337ec12 135-136
+src/main/plugins/catalog/plugin-catalog-fetch-round.ts
+  s_82e64456502801::t_11180245a71773 1-208
+src/main/runtime/orchestration/mailbox/structured-pointer/structured-mailbox-pointer-delivery.ts
+  s_82e64456502801::t_11180245a71773 4,13-17,49,76,91,100-102,112-115,120-124,129-138,145-154,158-166,169-171,175,186,200-209,260,264,280,287,289,306,316,320,328-340
+  s_82e64456502801::t_6af651819940df 341-342
+src/renderer/src/app-shell/root-surfaces/AppNotificationCards.tsx
+  s_82e64456502801::t_11180245a71773 7,83-87
+src/main/copilot/copilot-transcript-import.test.ts
+  s_82e64456502801::t_11180245a71773 1-213
+src/renderer/src/components/settings/general/GeneralWorkspaceSettingsSection.tsx
+  s_82e64456502801::t_11180245a71773 2,144-145
+src/renderer/src/components/task-page/linear/item-drawer/linear-item-drawer-comment-footer.tsx
+  s_82e64456502801::t_11180245a71773 45,65,77,91,113
+src/renderer/src/components/terminal-pane/pty-connection/agent-identity/windows-conpty-routing-policy.test.ts
+  s_82e64456502801::t_11180245a71773 1-351
+src/main/acp/shared-server/acp-shared-server-pool.ts
+  s_82e64456502801::t_11180245a71773 1-306
+src/main/agent-hooks/server/testing/server-held-ingress.test.ts
+  s_82e64456502801::t_11180245a71773 1-97
+src/main/automations/dispatch/automation-restart-catch-up.ts
+  s_82e64456502801::t_11180245a71773 41,50-51,65-66,71-72,74-77,166-170
+src/main/managed-server/lifecycle/orcad-incumbent.ts
+  s_82e64456502801::t_11180245a71773 23,33,35
+src/main/providers/accounts/provider-account-services.ts
+  s_82e64456502801::t_11180245a71773 3-6,44-47,113-116,216-220
+src/cli/agents/agent-launch-request.ts
+  s_82e64456502801::t_11180245a71773 99,102
+src/main/acp/transport/acp-json-rpc-peer.ts
+  s_82e64456502801::t_11180245a71773 127-128,133-134,138,164,177-178,180-181,183,312
+src/main/rate-limits/service/service-provider-refresh-races.test.ts
+  s_82e64456502801::t_11180245a71773 14,81-83,161-166
+src/main/runtime/orchestration/workers/approvals/antigravity-terminal-approval-holds.ts
+  s_82e64456502801::t_11180245a71773 13-15,17,25,30-34,39-40,64-65,110-111,183,194,202,206-207,253-260,266-268
+src/renderer/src/components/status-bar/usage/PrepaidBalanceDetails.tsx
+  s_82e64456502801::t_11180245a71773 1-127
+src/shared/agent-launch/permissions/grok-permission-argument-inventory.test.ts
+  s_82e64456502801::t_11180245a71773 1-73
+mobile/src/host-screen/workspace-list/use-host-list-sections.ts
+  s_82e64456502801::t_11180245a71773 6,117
+src/main/runtime/orchestration/workers/turn-stops/worker-turn-stop-report.ts
+  s_82e64456502801::t_11180245a71773 13,296,304
+src/main/managed-server/activation/orcad-transaction-incumbent.ts
+  s_82e64456502801::t_11180245a71773 3,13-16,60,68-71,76
+mobile/src/components/rich-markdown/serialization/markdown-inline-render.ts
+  s_82e64456502801::t_11180245a71773 53-57,63,81,87-93,101-103,105-106,108,117-120,127,130-132,147,149,153
+config/react-compiler-bailout-baseline.txt
+  s_82e64456502801::t_11180245a71773 353
+src/main/runtime/rpc/methods/client-state/client-ui.ts
+  s_82e64456502801::t_11180245a71773 15,113-120
+src/main/runtime/rpc/transports/websocket/ws-transport.ts
+  s_82e64456502801::t_11180245a71773 32,272-273
+src/main/agent-hooks/installation/local-provider-hook-footprint.ts
+  s_82e64456502801::t_11180245a71773 1-191
+src/main/managed-server/orcad-serve-update-runtime.ts
+  s_82e64456502801::t_11180245a71773 8-14,24,49
+src/main/orcad/host-runtime/orcad-managed-agent-hooks.ts
+  s_82e64456502801::t_11180245a71773 11,41,69-75,83
+src/main/plugins/runtime/plugin-agent-launch.test.ts
+  s_82e64456502801::t_11180245a71773 1,13,15,17-23,25,28,30-58,60-64,68,75,80,89-90,93-95,99-104,108-115,117,120-126,128,132-139
+src/main/rate-limits/service/rate-limit-service.ts
+  s_82e64456502801::t_11180245a71773 5,22,92-102,293-303,312,316
+src/main/gitlab/merge-requests/merge-request-review-mutations.test.ts
+  s_82e64456502801::t_11180245a71773 1-2,9-12,31-40
+src/main/runtime/rpc/server/runtime-rpc-websocket-dispatch.ts
+  s_82e64456502801::t_11180245a71773 110-114
+src/renderer/src/store/slices/settings/create-settings-slice.ts
+  s_82e64456502801::t_11180245a71773 36,40-43,59-60,260-262,285-286,292-296
+src/shared/agent-launch/permissions/agent-permission-args.ts
+  s_82e64456502801::t_11180245a71773 8-13,77-78,93-103,159-160,243-246
+src/main/ipc/runtime-environments/requests/runtime-environment-support-routing.ts
+  s_82e64456502801::t_11180245a71773 97,110
+src/main/orcad/updates/orcad-terminal-restart-safety.ts
+  s_82e64456502801::t_11180245a71773 1-51
+src/main/persistence/scheduling-automations/automation-schedule-operations.ts
+  s_82e64456502801::t_11180245a71773 17,150-161
+  s_82e64456502801::t_919a53022be5ac 162
+src/main/acp/process/acp-relay-work-markers.ts
+  s_82e64456502801::t_11180245a71773 17-20,25-29
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-queued-wiring.ts
+  s_82e64456502801::t_11180245a71773 19,47-55,65,180-183
+src/main/persistence/profile-state/offline-access/profile-state-offline-settings.ts
+  s_82e64456502801::t_11180245a71773 3-4,39-43,47-54,200-201,247-248
+src/renderer/src/components/github-project/slug-dialog/ProjectItemSlugDialog.tsx
+  s_82e64456502801::t_11180245a71773 31-39
+src/main/agent-cli-update/agent-cli-update-timeout.test.ts
+  s_82e64456502801::t_11180245a71773 44-51,58,67,83-85,117-133
+  s_82e64456502801::t_c5c8e6ad569dc4 134-136
+src/main/orcad/host-lifecycle/managed-stop/orcad-stop-request-listener.ts
+  s_82e64456502801::t_11180245a71773 14-18,136-147
+src/main/runtime/terminal/stop/hook-status-resume-records.test.ts
+  s_82e64456502801::t_11180245a71773 1-67
+src/shared/agent-launch/startup/agent-prompt-injection.ts
+  s_82e64456502801::t_11180245a71773 106-107,155-161
+src/renderer/src/i18n/locales/de.json
+  s_82e64456502801::t_11180245a71773 20626-20634,26466-26467
+src/shared/remote-runtime/orcad-distribution/local-build-compatibility-contract.json
+  s_82e64456502801::t_11180245a71773 6,10
+src/renderer/src/components/native-chat/session/options/structured/use-native-chat-harness-switch.ts
+  s_82e64456502801::t_11180245a71773 8,114
+src/main/runtime/terminal/output/terminal-orchestration-authority.ts
+  s_82e64456502801::t_11180245a71773 301,306-307
+src/cli/files/file-open-changed-format.ts
+  s_82e64456502801::t_11180245a71773 1-38
+native/orca-terminal-host/src/process_inspect.rs
+  s_82e64456502801::t_11180245a71773 169-215,229-230,233,264-275
+  s_82e64456502801::t_e3f393ee01b1ea 168,276
+src/main/git/worktrees/removal/windows-worktree-removal.ts
+  s_82e64456502801::t_11180245a71773 112-113,116-119
+src/renderer/src/components/sidebar/worktree-list/navigation/worktree-reveal-group-keys.ts
+  s_82e64456502801::t_11180245a71773 55-56
+src/cli/runtime/serve/updates/serve-orcad-activation.test.ts
+  s_82e64456502801::t_11180245a71773 4,10,22-29
+src/main/runtime/rpc/methods/agent-hooks/agent-hooks.ts
+  s_82e64456502801::t_11180245a71773 1,6,8,11-15,25-27,48-52,66-104,119-120
+src/renderer/src/components/browser-pane/annotate/grab/use-browser-page-grab-multi-selection.ts
+  s_82e64456502801::t_11180245a71773 55,188-193,216-220
+mobile/src/worktree/project-sections/projects-listed-elsewhere.ts
+  s_82e64456502801::t_11180245a71773 1-3,20-42
+  s_82e64456502801::t_c6ecfa9afe58cb 43
+src/renderer/src/components/sidebar/worktree-list/listing/rendered-sidebar-worktree-order.ts
+  s_82e64456502801::t_11180245a71773 97
+src/main/orcad/host-lifecycle/orcad-lifecycle.ts
+  s_82e64456502801::t_11180245a71773 24-25,35,269,273,283-284
+src/main/telemetry/burst-cap.ts
+  s_82e64456502801::t_11180245a71773 18,24,29-32,55-86,93,107,139
+src/renderer/src/components/pull-request-page/conversation/tab.test.tsx
+  s_82e64456502801::t_11180245a71773 1-95
+src/main/runtime/rpc/methods/orchestration/worker/follow-up/worker-earlier-work.ts
+  s_82e64456502801::t_11180245a71773 6
+src/renderer/src/components/task-page/github/issue-creation/use-task-page-github-issue-draft.ts
+  s_82e64456502801::t_11180245a71773 11,74,93-94,106
+src/cli/skills/bundled-skill-guides.ts
+  s_82e64456502801::t_11180245a71773 6065,6200-6201
+src/main/runtime/rpc/methods/accounts/usage-credentials.ts
+  s_82e64456502801::t_11180245a71773 20-25,104-131
+src/renderer/src/components/terminal-pane/pty-transport/ipc/local-pty-effective-shell.ts
+  s_82e64456502801::t_11180245a71773 1-52
+src/main/ai-vault-search/storage/session-search-schema.ts
+  s_82e64456502801::t_11180245a71773 38,117-123
+src/shared/agent-usage/rate-limits/rate-limit-types.ts
+  s_82e64456502801::t_11180245a71773 39-51,126,129,140-141,215-226,236,239,250-251,254-255
+src/shared/git/remotes/git-fork-sync.test.ts
+  s_82e64456502801::t_11180245a71773 1-107
+src/main/ai-vault-search/query/session-search-hit-ranking.test.ts
+  s_82e64456502801::t_11180245a71773 1-58
+src/renderer/src/components/bots/BotGroupReplyPicker.tsx
+  s_82e64456502801::t_11180245a71773 71,75-89
+src/cli/arguments/args.ts
+  s_82e64456502801::t_11180245a71773 67-73,100,270-272
+  s_82e64456502801::t_f939245ea08f1e 273
+src/main/antigravity/hook-entry-refresh.ts
+  s_82e64456502801::t_11180245a71773 4,11-14,31-42,45,49,60-180,183-184,211-215,218-226,230-237,242-250,253-257
+src/renderer/src/components/settings/terminal/appearance/TerminalWindowSection.test.tsx
+  s_82e64456502801::t_11180245a71773 1-61
+src/renderer/src/components/terminal-pane/pty-transport/ipc/ipc-pty-connect.ts
+  s_82e64456502801::t_11180245a71773 21,39,127-139
+  s_82e64456502801::t_6788bf38c7ddaa 140
+src/renderer/src/store/slices/agent-status/live-status/agent-status-live-entry-builder.ts
+  s_82e64456502801::t_11180245a71773 270
+src/main/runtime/agent-session/environment/shared-tool-process-callers.test.ts
+  s_82e64456502801::t_11180245a71773 3,16,30,74-94
+  s_82e64456502801::t_4c3f9d74e69dd7 95
+src/main/acp/shared-server/acp-shared-server-retirement-guard.ts
+  s_82e64456502801::t_11180245a71773 1-180
+src/main/provider-relay/provider-relay-front-pins.test.ts
+  s_82e64456502801::t_11180245a71773 1-27
+src/main/runtime/workspaces/archive/workspace-archive-checkout.ts
+  s_82e64456502801::t_11180245a71773 28,57-66
+src/main/rate-limits/providers/copilot/copilot-usage-mapping.ts
+  s_82e64456502801::t_11180245a71773 1-174
+src/main/runtime/rpc/methods/structured-sessions/conversation/structured-agent-session-prompt-response.ts
+  s_82e64456502801::t_11180245a71773 16-17,58-67
+src/renderer/src/runtime/provider-accounts/usage/runtime-usage-credentials-client.ts
+  s_82e64456502801::t_11180245a71773 3,116-143
+  s_82e64456502801::t_b3a0fd52a075a7 144
+src/main/runtime/orchestration/workers/launch/orchestration-cli-command.ts
+  s_82e64456502801::t_11180245a71773 9-15,50-83,91-116,125-126,131-133,136-137,160,169-170
+src/main/runtime/agent-conversations/agent-conversation-send-wait.test.ts
+  s_82e64456502801::t_11180245a71773 61,595,598-606,608-613,615-622,634-635,640,642-645,648,653
+src/main/runtime/agent-state-rules/copilot.json
+  s_82e64456502801::t_11180245a71773 1-58
+src/main/rate-limits/service/service-deepseek-usage-fetch.ts
+  s_82e64456502801::t_11180245a71773 1-164
+src/main/native-chat/agent-session-journal/journal-legacy-retirement-relay.ts
+  s_82e64456502801::t_11180245a71773 1-198
+src/main/ipc/settings/renderer-settings-update.ts
+  s_82e64456502801::t_11180245a71773 28-30
+src/main/runtime/terminal/output/terminal-visible-state.ts
+  s_82e64456502801::t_11180245a71773 15,272
+src/main/workspaces/catalog/repo-worktree-catalog-verification.ts
+  s_82e64456502801::t_11180245a71773 3,13-34,82-127
+src/main/runtime/rpc/methods/orchestration/worker/start/worker-retry-launch-defaults.ts
+  s_82e64456502801::t_11180245a71773 12,14-17
+src/main/runtime/agent-state-rules/agent-state-rules-catalog.ts
+  s_82e64456502801::t_11180245a71773 6,40
+src/main/telemetry/client.ts
+  s_82e64456502801::t_11180245a71773 30,43,91,136,143-145,248,286,318
+resources/plugins/types/orca-host.d.ts
+  s_82e64456502801::t_11180245a71773 2,103-104
+src/main/agent-hooks/installation/remote/hook-sftp-operations.ts
+  s_82e64456502801::t_11180245a71773 110-130,204-210,223-229
+src/main/codex/trust/hooks/codex-hook-trust-memo.ts
+  s_82e64456502801::t_11180245a71773 158-166
+src/renderer/src/components/github-project/slug-dialog/Comments.test.tsx
+  s_82e64456502801::t_11180245a71773 1-160
+src/main/claude-accounts/profiles/routing/claude-profile-router.ts
+  s_82e64456502801::t_11180245a71773 1,237-243
+mobile/src/i18n/locales/en.json
+  s_82e64456502801::t_11180245a71773 561-566,9304-9307
+  s_82e64456502801::t_cbb9c2aa07057c 9308
+src/main/orcad/updates/orcad-remote-updater-eligibility.ts
+  s_82e64456502801::t_11180245a71773 1-94
+src/main/grok/grok-hook-script.ts
+  s_82e64456502801::t_11180245a71773 1,49-61
+src/main/updater/releases/updater-release-feed-fetch.ts
+  s_82e64456502801::t_11180245a71773 1-106
+src/main/agent-hooks/installation/orca-root-trace.ts
+  s_82e64456502801::t_11180245a71773 1-58
+src/main/ai-vault-search/query/session-search-engine-types.ts
+  s_82e64456502801::t_11180245a71773 67
+src/main/runtime/workspaces/catalog/workspace-repo-scan-refresh.ts
+  s_82e64456502801::t_11180245a71773 74-77
+src/main/ai-vault/scanners/copilot/session-scanner-copilot-title.test.ts
+  s_82e64456502801::t_11180245a71773 1-86
+config/scripts/runtime-verification/daemon-lifecycle/git-baseline-sources.test.mjs
+  s_82e64456502801::t_11180245a71773 1-106
+src/main/acp/session/children/acp-structured-child-lifecycle.ts
+  s_82e64456502801::t_11180245a71773 67,316-317
+src/main/git/command-runner/process-capture/spawned-command-tree-kill.ts
+  s_82e64456502801::t_11180245a71773 8,88
+src/main/plugins/catalog/plugin-catalog-fetch-round.test.ts
+  s_82e64456502801::t_11180245a71773 1-57
+src/renderer/src/components/automations/details/automation-when-label.ts
+  s_82e64456502801::t_11180245a71773 6,16
+src/cli/files/file.ts
+  s_82e64456502801::t_11180245a71773 10-14
+src/main/agent-hooks/installation/agent-hook-consent-service-instance.ts
+  s_82e64456502801::t_11180245a71773 7-13,56-89
+src/main/runtime/orchestration/workers/approvals/terminal-worker-approvals.ts
+  s_82e64456502801::t_11180245a71773 13-16,38-41,52-55,58-62,87-92,96-123
+src/renderer/src/components/github-project/cells/ProjectCellIssueType.tsx
+  s_82e64456502801::t_11180245a71773 104-150,153,155,159,161-162
+src/renderer/src/components/native-chat/viewport/virtualization/NativeChatTranscriptItems.tsx
+  s_82e64456502801::t_11180245a71773 28,36-37,49
+mobile/src/transport/connection/host-logical-client.ts
+  s_82e64456502801::t_11180245a71773 20-24,30-34
+src/main/agent-hooks/installation/configuration/hooks-json-write-async.test.ts
+  s_82e64456502801::t_11180245a71773 5,18-22,27-34,52-53,165-323
+src/main/orcad/runtime-launch/testing/qualifiable-orcad-slot-fixture.ts
+  s_82e64456502801::t_11180245a71773 1-52
+src/renderer/src/components/status-bar/composition/status-bar-usage-sections.ts
+  s_82e64456502801::t_11180245a71773 7,53-56
+src/shared/agent-hook-listener/reverse-file-region-scan.ts
+  s_82e64456502801::t_11180245a71773 1,4-5,13-14,16-20,73-78
+src/shared/browser/navigation/http-default-local-host.ts
+  s_82e64456502801::t_11180245a71773 1-23
+src/main/codex/configuration/settings/config-settings-promotion-concurrent-save.test.ts
+  s_82e64456502801::t_11180245a71773 1-50
+src/main/orcad/host-lifecycle/orcad-candidate-profile-admission.ts
+  s_82e64456502801::t_11180245a71773 1-30
+src/main/managed-server/install/orcad-remote-gc.ts
+  s_82e64456502801::t_11180245a71773 11,40-43,73,88-90
+src/main/rate-limits/providers/copilot/copilot-usage.test.ts
+  s_82e64456502801::t_11180245a71773 1-262
+src/main/agent-hooks/installation/managed-agent-hook-controls.ts
+  s_82e64456502801::t_11180245a71773 9,32-37,129,133,136,151,154,181-183
+src/renderer/src/components/pull-request-page/comments/composer.tsx
+  s_82e64456502801::t_11180245a71773 52,66,82,101,119
+src/main/antigravity/hook-script.ts
+  s_82e64456502801::t_11180245a71773 1,4,29,71-86,99-101
+src/preload/api/terminal/pty-bridge-session-control.ts
+  s_82e64456502801::t_11180245a71773 102
+src/renderer/src/lib/agent-session/open/structured-session-open-races.test.ts
+  s_82e64456502801::t_11180245a71773 1-286
+src/renderer/src/lib/agent-session/open/structured-session-restore.ts
+  s_82e64456502801::t_11180245a71773 4,21,25-30,39-50,141-143,145-146,148,150-164
+src/main/acp/transport/acp-peer-reply.ts
+  s_82e64456502801::t_11180245a71773 23-26,30,38,40-42,45
+src/shared/agent-hook-listener/configuration/agent-hook-install-route.test.ts
+  s_82e64456502801::t_11180245a71773 1-82
+src/main/claude/hooks/statusline-script.ts
+  s_82e64456502801::t_11180245a71773 5-9,33,61,69-85,87,99,181-190
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-launch-env.ts
+  s_82e64456502801::t_11180245a71773 15,22,32
+src/main/providers/accounts/provider-usage-policy.ts
+  s_82e64456502801::t_11180245a71773 61-62,66
+src/main/runtime/workspaces/startup/startup-draft-custody.test.ts
+  s_82e64456502801::t_11180245a71773 1-280
+src/main/copilot/hook-service.ts
+  s_82e64456502801::t_11180245a71773 40-41
+mobile/src/components/rich-markdown/serialization/markdown-round-trip.test.ts
+  s_82e64456502801::t_11180245a71773 151-187,319-389
+  s_82e64456502801::t_92fd22182958ab 390
+src/main/managed-server/lifecycle/orcad-terminal-census-client.ts
+  s_82e64456502801::t_11180245a71773 2-6,27,82-83,94-106
+src/main/runtime/orchestration/workers/approvals/terminal-helper-approval-hold.ts
+  s_82e64456502801::t_11180245a71773 21,42-45,51,56-60
+src/renderer/src/components/settings/chat/chat-behavior-search.ts
+  s_82e64456502801::t_11180245a71773 36
+src/renderer/src/components/task-page/task-page-new-issue-draft.ts
+  s_82e64456502801::t_11180245a71773 27-28,32,34,40,44-45
+mobile/src/session/native-chat/status/use-mobile-native-chat-usage-limit.ts
+  s_82e64456502801::t_11180245a71773 47
+mobile/src/worktree/workspace-list/workspace-list-sections.ts
+  s_82e64456502801::t_11180245a71773 1-4,35-38,41,47,57,169-170,176-181
+src/main/codex/configuration/settings/codex-config-mirror.ts
+  s_82e64456502801::t_11180245a71773 136,146,149,151,242-243,248-251,263
+src/main/ai-vault-search/storage/session-search-content-hash.ts
+  s_82e64456502801::t_11180245a71773 4,35,37
+src/main/native-chat/agent-session-journal/queued-messages/queued-message-pause.ts
+  s_82e64456502801::t_11180245a71773 1-2,23-41,278-295
+  s_82e64456502801::t_8818b57a17273c 296
+src/main/updater/releases/updater-release-feed-fetch.test.ts
+  s_82e64456502801::t_11180245a71773 1-120
+src/renderer/src/components/terminal-pane/appearance/terminal-appearance.ts
+  s_82e64456502801::t_11180245a71773 188-199
+src/shared/agent-hook-listener/configuration/agent-hook-question.test.ts
+  s_82e64456502801::t_11180245a71773 1-11
+src/renderer/src/runtime/hosted-terminals/inspection/runtime-terminal-process-inspection.test.ts
+  s_82e64456502801::t_11180245a71773 1-250
+src/main/agent-hooks/installation/scripts/posix-hook-curl-config.ts
+  s_82e64456502801::t_11180245a71773 1-103
+src/main/runtime/terminal/input/held-copilot-paste-and-wait.test.ts
+  s_82e64456502801::t_11180245a71773 1-138
+src/shared/agent-launch/catalog/tui-agent-config.ts
+  s_82e64456502801::t_11180245a71773 292-294
+src/main/runtime/rpc/methods/orchestration/worker/start/launch/worker-recorded-launch-options.ts
+  s_82e64456502801::t_11180245a71773 1-52
+src/main/pi/rpc/pi-scripted-child.test-fixture.ts
+  s_82e64456502801::t_11180245a71773 18,31-34
+src/main/managed-server/lifecycle/orcad-managed-remote-stop.ts
+  s_82e64456502801::t_11180245a71773 41-57,59,99,119-120,122-128,130,147-148,152,157-159,175-190,199-200,225-227
+mobile/src/worktree/project-sections/projects-listed-elsewhere.test.ts
+  s_82e64456502801::t_11180245a71773 1-77
+src/main/orcad/host-lifecycle/managed-stop/orcad-stop-terminal-admission.ts
+  s_82e64456502801::t_11180245a71773 1-7,11,22-39
+src/main/rate-limits/service/service-full-cycle-application.ts
+  s_82e64456502801::t_11180245a71773 6-7,28-49,56-59,95,117,125,209,265-269,271,285-299
+src/main/managed-server/activation/orcad-recovery-slot.ts
+  s_82e64456502801::t_11180245a71773 207
+src/main/runtime/rpc/server/pairing/device-principal.ts
+  s_82e64456502801::t_11180245a71773 27-28,31-35
+src/main/native-chat/agent-session-journal/journal-legacy-retirement-outcome.ts
+  s_82e64456502801::t_11180245a71773 14-19,21,24-25,114,180,229-241,244,249,262-266,268-275
+src/renderer/src/components/right-sidebar/checks-panel/refresh/use-checks-panel-entry-refresh-and-title-actions.tsx
+  s_82e64456502801::t_11180245a71773 14,337-342,356,361-371,374-375,378-379,381-383,396-397
+src/main/ipc/pty/spawn/spawn-options-assembly.test.ts
+  s_82e64456502801::t_11180245a71773 54-55,58
+src/main/agent-hooks/installation/opencode-plugin-settings.ts
+  s_82e64456502801::t_11180245a71773 10
+src/cli/runtime/serve/updates/serve-orcad-cutover-recovery.test.ts
+  s_82e64456502801::t_11180245a71773 1-310
+src/main/browser/extensions/actions/browser-extension-commands.test.ts
+  s_82e64456502801::t_11180245a71773 87-115
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-queue-batch.performance.test.ts
+  s_82e64456502801::t_11180245a71773 1-57
+src/renderer/src/components/native-chat/session/options/controls/NativeChatModelCombobox.tsx
+  s_82e64456502801::t_11180245a71773 18-19,32,83,169,179-182
+src/renderer/src/components/github-item-dialog/discuss-item/conversation-tab.tsx
+  s_82e64456502801::t_11180245a71773 251
+src/main/runtime/terminal/input/agent-prompt-write-options.ts
+  s_82e64456502801::t_11180245a71773 6-9
+src/main/git/repositories/cloning/staged-clone-target.ts
+  s_82e64456502801::t_11180245a71773 1,3,48,53,59,70,104,110,132
+src/main/orcad/updates/orcad-remote-updater-staging.test.ts
+  s_82e64456502801::t_11180245a71773 1-671
+src/main/browser/extensions/actions/browser-extension-commands.ts
+  s_82e64456502801::t_11180245a71773 107-132
+src/main/runtime/terminal/wait/terminal-wait-permission.ts
+  s_82e64456502801::t_11180245a71773 83-84,111,131
+src/renderer/src/components/bots/slack/SlackWorkspacesSettings.tsx
+  s_82e64456502801::t_11180245a71773 11,134,137,141,145,168-171,174-194,206-207,209-210
+src/renderer/src/components/settings/appearance/appearance-status-bar-copilot-toggle-search.ts
+  s_82e64456502801::t_11180245a71773 1-46
+src/renderer/src/components/status-bar/usage/provider-usage-panel.tsx
+  s_82e64456502801::t_11180245a71773 19,33,111-116,304,398-406,409-420
+src/main/rate-limits/service/service-types.ts
+  s_82e64456502801::t_11180245a71773 69-78,137,140
+src/main/persistence/agent-hook-profile-admission.test.ts
+  s_82e64456502801::t_11180245a71773 1-79
+src/main/plugins/workers/host-api/plugin-host-workspace-method-bindings.ts
+  s_82e64456502801::t_11180245a71773 44,117,152-153,159-163,167-168,172,175,182
+src/main/codex/history/resume/codex-session-resume-launch-preparation.ts
+  s_82e64456502801::t_11180245a71773 1,39-43
+src/main/managed-server/install/orcad-local-host-transport.ts
+  s_82e64456502801::t_11180245a71773 183
+src/main/rate-limits/service/service-state.ts
+  s_82e64456502801::t_11180245a71773 22,43,45-46,51,66,68-69,81,83-84,96,99,132,139,160-161
+  s_82e64456502801::t_c902af51323aad 162
+src/main/ipc/pty/ipc/spawn-commit.ts
+  s_82e64456502801::t_11180245a71773 14-17,31-38,115-126,129
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-provider-switch.test.ts
+  s_82e64456502801::t_11180245a71773 1,22-25
+  s_82e64456502801::t_744356af27e342 26
+src/main/runtime/integrations/linear/runtime-linear-read-commands.test.ts
+  s_82e64456502801::t_11180245a71773 1-94
+src/main/runtime/terminal/output/terminal-model-query-authority.ts
+  s_82e64456502801::t_11180245a71773 58-59,80-89,94,100
+src/main/filesystem/windows-entry-name.ts
+  s_82e64456502801::t_11180245a71773 1-57
+src/main/updater/releases/updater-daemon-protocol-guard.test.ts
+  s_82e64456502801::t_11180245a71773 40
+src/renderer/src/components/github-project/slug-dialog/Comments.tsx
+  s_82e64456502801::t_11180245a71773 15,30,58,61-79,81-82,100,104,114,131,139,141-147,152
+src/renderer/src/components/native-chat/messages/notices/use-native-chat-availability-notice.ts
+  s_82e64456502801::t_11180245a71773 98-103
+src/renderer/src/components/settings/accounts/usage/DeepSeekAccountsSection.tsx
+  s_82e64456502801::t_11180245a71773 1-297
+src/renderer/src/components/terminal-pane/pty-transport/delivery/pty-exit-delivery.ts
+  s_82e64456502801::t_11180245a71773 2,49
+src/shared/agent-session/capabilities/agent-session-runtime-capabilities.ts
+  s_82e64456502801::t_11180245a71773 14,65,182,220
+src/main/copilot/copilot-acp-launch-spec.ts
+  s_82e64456502801::t_11180245a71773 14,60
+src/shared/agent-session/view/structured-agent-session-queued-cards.ts
+  s_82e64456502801::t_11180245a71773 125,188-197
+  s_82e64456502801::t_5dc9e28a3eb434 198-199
+src/main/acp/shared-server/acp-shared-server-process.ts
+  s_82e64456502801::t_11180245a71773 1-287
+src/renderer/src/components/terminal-pane/pty-connection/agent-identity/foreground-process/pane-foreground-agent-tracker.ts
+  s_82e64456502801::t_11180245a71773 3-9,13,20-22,33-34,37-40,44,97,116-117,122,126-128,132-133,135-161,163-169,174-185,187,190-199,214,237,272,278-283,319
+src/main/github/client/lookup/pull-request-sidebar-query.ts
+  s_82e64456502801::t_11180245a71773 12-16,18,24,29-31,33,99,108-117,120-122,159-164
+mobile/src/worktree/execution-hosts/server-workspaces.ts
+  s_82e64456502801::t_11180245a71773 23-24,230-240
+src/renderer/src/components/terminal/keyboard-shortcuts/terminal-workspace-keydown.ts
+  s_82e64456502801::t_11180245a71773 115-117
+src/shared/agent-status/presentation/background-tasks/background-task-roster.ts
+  s_82e64456502801::t_11180245a71773 17,227
+src/main/git/command-runner/process-capture/exec-file-capture.ts
+  s_82e64456502801::t_11180245a71773 75-81,247
+src/main/runtime/rpc/methods/orchestration/worker/start/launch/worker-launch-preferences.ts
+  s_82e64456502801::t_11180245a71773 1-8,110-138
+  s_82e64456502801::t_a8c107bf8bfb4f 139-140
+src/renderer/src/components/tab-group/drag/AiVaultSessionDropLayer.tsx
+  s_82e64456502801::t_11180245a71773 181-184
+src/main/ai-vault/discovery/session-scanner-roots.ts
+  s_82e64456502801::t_11180245a71773 18,58-60
+  s_82e64456502801::t_da70956e81cd5b 61-62
+src/main/browser/guest-lifecycle/manager/devtools/browser-manager-devtools.ts
+  s_82e64456502801::t_11180245a71773 4,74-78,84-88,91-99
+src/main/antigravity/hook-timeout-policy.ts
+  s_82e64456502801::t_11180245a71773 1-99
+src/main/git/command-runner/git-exec-file.ts
+  s_82e64456502801::t_11180245a71773 103-106
+src/main/managed-server/install/orcad-remote-runtime-control.ts
+  s_82e64456502801::t_11180245a71773 57-58,68,72,79
+src/main/runtime/agent-session/environment/shared-tool-process-callers.ts
+  s_82e64456502801::t_11180245a71773 12-15,138-139
+src/main/ipc/runtime-environments/requests/runtime-environment-subscription-routing.ts
+  s_82e64456502801::t_11180245a71773 21-23,25,59-94,105-106,109,217-229
+src/main/orcad/runtime-launch/orcad-startup-qualification.test.ts
+  s_82e64456502801::t_11180245a71773 1-125
+src/main/runtime/orchestration/workers/turn-stops/worker-turn-stop-wording.ts
+  s_82e64456502801::t_11180245a71773 2,59,134-135,158,270-273
+src/main/bots/tool-relay/bot-tool-relay-kept-grants.ts
+  s_82e64456502801::t_11180245a71773 101
+src/main/agent-hooks/installation/configuration/hooks-json-write-async.ts
+  s_82e64456502801::t_11180245a71773 1,4-17,23,27-39,41-42,47-84,90,93-95,101-149,153,155-163,165-167,172-175,186-190,199-209,220-234,236-240,243-244,246-257,259-269
+src/cli/slack/slack-read.test.ts
+  s_82e64456502801::t_11180245a71773 63-86
+src/main/agent-hooks/wsl-relay/wsl-hook-fs-adapter.ts
+  s_82e64456502801::t_11180245a71773 23,35,38,66
+src/main/ai-vault/parse-cache/session-parse-cache-database.ts
+  s_82e64456502801::t_11180245a71773 56-61,64-66,69-78
+src/main/runtime/orchestration/mailbox/notifications/restored-mail-redrive.ts
+  s_82e64456502801::t_11180245a71773 54,79-80,158,249,258,261,300,306-309
+src/main/runtime/repositories/runtime-repository-clone-cancellation.test.ts
+  s_82e64456502801::t_11180245a71773 111,253,457
+src/main/runtime/rpc/methods/orchestration/worker/start/readiness/deliver-worker-dispatch-preamble.ts
+  s_82e64456502801::t_11180245a71773 14,58-61,78
+src/main/runtime/rpc/methods/structured-sessions/conversation/structured-agent-session-queued-methods.ts
+  s_82e64456502801::t_11180245a71773 13,62-70
+  s_82e64456502801::t_ddccfa6f98725f 71
+src/main/worker-thread-child-process/worker-thread-child-process-server.ts
+  s_82e64456502801::t_11180245a71773 113
+src/shared/agent-accounts/usage-credentials/deepseek-credentials-status.ts
+  s_82e64456502801::t_11180245a71773 1-14
+src/main/runtime/orchestration/workers/launch/worker-dispatch-preamble.ts
+  s_82e64456502801::t_11180245a71773 6,23-24,61-74,77-79,136,141
+src/shared/agent-hook-listener/listener-state.ts
+  s_82e64456502801::t_11180245a71773 48,179,235,286
+src/renderer/src/i18n/locales/es.json
+  s_82e64456502801::t_11180245a71773 20281-20289,27115-27117
+src/main/codex/configuration/homes/codex-runtime-home-launch-preparation.ts
+  s_82e64456502801::t_11180245a71773 1,8-9,81-86,88-90
+src/main/updater/releases/updater-release-readiness.ts
+  s_82e64456502801::t_11180245a71773 10
+src/shared/agent-status/identity/agent-status-identity.ts
+  s_82e64456502801::t_11180245a71773 41-57,90-100
+src/shared/agent-usage/status-copy/usage-error-copy.ts
+  s_82e64456502801::t_11180245a71773 157-161,294-298
+  s_82e64456502801::t_2bff76e2966728 299
+src/main/wsl/orcad/wsl-orcad-host-relaunch.test.ts
+  s_82e64456502801::t_11180245a71773 21-36,60
+config/electron-builder.config.cjs
+  s_82e64456502801::t_11180245a71773 1100-1102
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-acquisition.ts
+  s_82e64456502801::t_11180245a71773 96,102,108
+src/main/agent-hooks/installation/scripts/hook-post-command.ts
+  s_82e64456502801::t_11180245a71773 4-9,11-15,21-22,27,42,47-52,56,61-68,71-77,89-90,97-98,103-106,109-199,201-234,236-254,258-264,266-268
+src/main/command-code/command-code-managed-script.ts
+  s_82e64456502801::t_11180245a71773 1,6,20,22-23,100,128,135,142-154
+src/main/github/client/check/pr-check-superseded-runs.ts
+  s_82e64456502801::t_11180245a71773 1-51
+src/main/kiro/hook-service.ts
+  s_82e64456502801::t_11180245a71773 22,59-60,72
+src/main/native-chat/agent-session-journal/journal-legacy-retirement-relay.test.ts
+  s_82e64456502801::t_11180245a71773 1-409
+src/main/providers/filesystem/local-provider.ts
+  s_82e64456502801::t_11180245a71773 28,162
+src/renderer/src/components/status-bar/composition/use-status-bar-controller.ts
+  s_82e64456502801::t_11180245a71773 89-102,111-113,122,125,142,149-150,170,172-173
+src/renderer/src/components/tab-bar/create-entry/tab-create-entry-url-classification.ts
+  s_82e64456502801::t_11180245a71773 5-8
+src/renderer/src/store/slices/agent-status/live-status/agent-status-live-reducer.ts
+  s_82e64456502801::t_11180245a71773 33,66-71
+src/renderer/src/web/web-preload-api.ts
+  s_82e64456502801::t_11180245a71773 7,9,144,147
+src/renderer/src/store/slices/settings/worktree-visibility-settings-write.ts
+  s_82e64456502801::t_11180245a71773 2,8-9,12-48,91
+src/renderer/src/lib/bot-group-catalog.ts
+  s_82e64456502801::t_11180245a71773 36-37,83-97,121,144,148
+src/main/host/native-chat-visual-guest-theme.test.ts
+  s_82e64456502801::t_11180245a71773 1-250
+src/main/ipc/lazy-rate-limits-handlers.ts
+  s_82e64456502801::t_11180245a71773 17,20
+src/shared/agent-usage/rate-limits/copilot-usage-buckets.ts
+  s_82e64456502801::t_11180245a71773 1-4
+src/main/agent-hooks/installation/remote-managed-agent-hook-install.test.ts
+  s_82e64456502801::t_11180245a71773 18,49,61,88,97,100-101,109,117-122,148-149
+src/renderer/src/components/github-project/cells/ProjectCellSelectionEditors.tsx
+  s_82e64456502801::t_11180245a71773 60-79,81,84-85,129-147
+src/main/devin/hook-service.ts
+  s_82e64456502801::t_11180245a71773 14,19,44-46,67-79
+src/main/bots/bot-preamble.ts
+  s_82e64456502801::t_11180245a71773 15,25-28
+src/preload/api-types.ts
+  s_82e64456502801::t_11180245a71773 7,9,206,209
+src/renderer/src/lib/bot-group-catalog-snapshot.ts
+  s_82e64456502801::t_11180245a71773 68-70
+native/orca-terminal-host/src/protocol.rs
+  s_82e64456502801::t_11180245a71773 5
+src/main/ipc/register-core-handlers/lazy-account-and-diagnostic-ipc-handlers.ts
+  s_82e64456502801::t_11180245a71773 46-51,56-57,97-101,111-114
+  s_82e64456502801::t_fbd69adc78a498 115
+src/main/automations/dispatch/dispatch-refusal.ts
+  s_82e64456502801::t_11180245a71773 153-154,157
+src/main/git/command-runner/process-capture/process-spec-worker-launch.ts
+  s_82e64456502801::t_11180245a71773 40,48,149,157-164,192
+src/main/managed-server/activation/orcad-activation-transaction.ts
+  s_82e64456502801::t_11180245a71773 20,24,73-74,94
+src/main/runtime/orchestration/workers/approvals/chat-worker-approval-prompt.ts
+  s_82e64456502801::t_11180245a71773 8-11,106-110
+  s_82e64456502801::t_a73c61357dcb10 7
+src/main/runtime/terminal/launch/terminal-create-reveal.test.ts
+  s_82e64456502801::t_11180245a71773 1,5-10,21-27,39-87
+  s_82e64456502801::t_ab5fbb2a642b54 88
+src/main/workspaces/removal/local-worktree-leftover-marker-proof.ts
+  s_82e64456502801::t_11180245a71773 61-62
+src/renderer/src/components/status-bar/usage/UsageRosterRowSummary.tsx
+  s_82e64456502801::t_11180245a71773 1-120
+src/main/runtime/rpc/methods/orchestration/messaging/send-params-checks.ts
+  s_82e64456502801::t_11180245a71773 18
+src/main/ipc/rate-limits.ts
+  s_82e64456502801::t_11180245a71773 42,45
+mobile/src/transport/rpc/rpc-client-delivery-ambiguity.test.ts
+  s_82e64456502801::t_11180245a71773 250-321
+src/renderer/src/i18n/locales/fr.json
+  s_82e64456502801::t_11180245a71773 21301-21309,28224-28226
+src/renderer/src/components/settings/terminal/appearance/TerminalWindowSection.tsx
+  s_82e64456502801::t_11180245a71773 2,6-8,10,31-35,45,226
+src/main/runtime/orchestration/terminal-authority/views/worker-terminal-redaction.ts
+  s_82e64456502801::t_11180245a71773 7-15,33-98
+  s_82e64456502801::t_f91004bd86dec8 99
+src/main/agent-cli-update/agent-cli-updater-process.ts
+  s_82e64456502801::t_11180245a71773 5,23-24,26,37-39,48-49
+src/main/acp/launch/acp-structured-launch-contract.ts
+  s_82e64456502801::t_11180245a71773 43
+mobile/src/home/tabs/MobileHomeUsageTab.tsx
+  s_82e64456502801::t_11180245a71773 5,347-349
+src/main/rate-limits/providers/copilot/copilot-fetcher.ts
+  s_82e64456502801::t_11180245a71773 1-317
+src/main/runtime/terminal/input/runtime-terminal-writer.ts
+  s_82e64456502801::t_11180245a71773 19-20,24,119,137,155
+src/main/acp/shared-server/acp-shared-server-types.ts
+  s_82e64456502801::t_11180245a71773 1-81
+src/main/managed-server/install/orcad-remote-decommission.ts
+  s_82e64456502801::t_11180245a71773 12,19-22,26-30,37,104-154,178-194
+  s_82e64456502801::t_31d32d3c9ca276 195
+src/main/workspaces/catalog/repo-worktree-catalog-observation.ts
+  s_82e64456502801::t_11180245a71773 54-56
+src/main/codex/hooks/reconciliation/codex-hook-legacy-cleanup.ts
+  s_82e64456502801::t_11180245a71773 38-39,118-119,123-126
+src/cli/runtime/serve/updates/serve-orcad-recovery-options.ts
+  s_82e64456502801::t_11180245a71773 1-114
+src/main/droid/hook-service.ts
+  s_82e64456502801::t_11180245a71773 25,30,42-43,67-68,87-99,168,172,280,299
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-attach-orchestration.ts
+  s_82e64456502801::t_11180245a71773 258-261
+src/main/antigravity/antigravity-session-tool-env.ts
+  s_82e64456502801::t_11180245a71773 1-90
+src/preload/api/agent-usage/rate-limits-bridge.ts
+  s_82e64456502801::t_11180245a71773 28,32
+src/renderer/src/components/automations/details/AutomationDetailHealth.tsx
+  s_82e64456502801::t_11180245a71773 6,120
+mobile/src/transport/connection/client-context.tsx
+  s_82e64456502801::t_11180245a71773 67-68,90-92,114,270-272
+src/cli/orchestration/messages/send-interrupt-options.ts
+  s_82e64456502801::t_11180245a71773 18
+src/main/github/client/check/pr-check-superseded-runs.test.ts
+  s_82e64456502801::t_11180245a71773 1-90
+src/renderer/src/components/settings/appearance/appearance-status-bar-search.ts
+  s_82e64456502801::t_11180245a71773 9,12,148,151
+src/renderer/src/lib/agent-session/open/open-bot-group-member-room.ts
+  s_82e64456502801::t_11180245a71773 1-46
+src/main/agent-hooks/installation/agent-hook-registration-footprint.ts
+  s_82e64456502801::t_11180245a71773 1-81
+src/cli/bots/bot-reply-format.test.ts
+  s_82e64456502801::t_11180245a71773 1-16
+src/shared/agent-launch/choices/agent-launch-model-preferences.ts
+  s_82e64456502801::t_11180245a71773 16,35-43,49,73,79-82,118-120
+src/renderer/src/components/native-chat/messages/rows/NativeChatUserMessageRow.tsx
+  s_82e64456502801::t_11180245a71773 62
+src/main/runtime/rpc/methods/client-state/artifact-sharing-settings.test.ts
+  s_82e64456502801::t_11180245a71773 1-200
+src/main/native-chat/agent-session-journal/journal-domain-submission-records.ts
+  s_82e64456502801::t_11180245a71773 40
+src/renderer/src/lib/agent-session/messaging/paste/agent-exited-shell-check.ts
+  s_82e64456502801::t_11180245a71773 3,20-45
+  s_82e64456502801::t_95c50e5c21b3cc 46
+src/renderer/src/components/bots/bot-automation-card.ts
+  s_82e64456502801::t_11180245a71773 8,37-42,71
+src/main/rate-limits/service/service-activation-refresh.test.ts
+  s_82e64456502801::t_11180245a71773 57-62
+src/cli/specs/agent-hooks.ts
+  s_82e64456502801::t_11180245a71773 41-62
+src/main/provider-relay/provider-relay-run-placements.ts
+  s_82e64456502801::t_11180245a71773 10-13,17
+src/main/agent-cli-update/agent-cli-update-service.ts
+  s_82e64456502801::t_11180245a71773 24-28,252-255
+src/main/runtime/workspaces/startup/workspace-activation.ts
+  s_82e64456502801::t_11180245a71773 237-242
+src/main/browser/extensions/requests/browser-extension-web-request-filter.test.ts
+  s_82e64456502801::t_11180245a71773 1-30
+src/main/native-chat/agent-session-journal/journal-domain-queue-reads.ts
+  s_82e64456502801::t_11180245a71773 18,23,84-85,90,92-95,132-133,135-137
+mobile/src/components/icons/MobileAgentIcon.tsx
+  s_82e64456502801::t_11180245a71773 128
+src/main/startup/runtime-startup/chat-journal-startup.ts
+  s_82e64456502801::t_11180245a71773 6,14-20,24
+src/renderer/src/components/terminal-pane/pty-connection/agent-identity/pane-agent-identity-reconfirmation.test.ts
+  s_82e64456502801::t_11180245a71773 1-266
+src/renderer/src/i18n/locales/ja.json
+  s_82e64456502801::t_11180245a71773 20731-20739,27666-27667
+src/renderer/src/i18n/locales/ko.json
+  s_82e64456502801::t_11180245a71773 21388-21396,29511-29512
+src/renderer/src/store/slices/agent-status/live-status/agent-status-live-resume-record.test.ts
+  s_82e64456502801::t_11180245a71773 1-54
+src/shared/agent-hook-listener/providers/dsh/dsh-events.ts
+  s_82e64456502801::t_11180245a71773 6-15,25-80,86,91-95,107-110,121,124-125,127-162,164-170,172,187,189-224,227-241,246-248,260-265,278-280,288-298,300,309-310
+src/main/agent-hooks/installation/scripts/hook-token-argv-isolation.test.ts
+  s_82e64456502801::t_11180245a71773 1-394
+src/main/host/native-chat-visual-guest-theme.ts
+  s_82e64456502801::t_11180245a71773 16-46,49-53,55-56,58-59,72,74-76,82,89,92-94,96-120,123
+src/main/git/command-runner/process-capture/windows-abandoned-root-retirement.ts
+  s_82e64456502801::t_11180245a71773 8-12,15,17-18,20-49
+src/main/managed-server/install/orcad-remote-rollback.ts
+  s_82e64456502801::t_11180245a71773 31,33
+src/main/managed-server/activation/orcad-activation-recovery.ts
+  s_82e64456502801::t_11180245a71773 17-22,24,106-110,115-138,151-167,208-210
+src/main/runtime/orchestration/workers/approvals/worker-approval.ts
+  s_82e64456502801::t_11180245a71773 15-109,172,174-184,191-192,194,196-198,200
+src/renderer/src/components/agent-hook-consent/AgentHookHelpPopover.tsx
+  s_82e64456502801::t_11180245a71773 45-49
+src/main/native-chat/agent-session-journal/journal-domain-dispatch.ts
+  s_82e64456502801::t_11180245a71773 4-7,141-157,164
+src/main/runtime/orchestration/mailbox/notifications/mailbox-notification-coordinator.ts
+  s_82e64456502801::t_11180245a71773 9-12,50,59,65,229
+src/renderer/src/components/native-chat/session/options/controls/NativeChatSessionOptionPickers.tsx
+  s_82e64456502801::t_11180245a71773 34,99,104-105,140,187
+src/main/runtime/agent-session/launch/structured-agent-launch-composition.ts
+  s_82e64456502801::t_11180245a71773 93-94,197-199
+src/renderer/src/components/status-bar/usage/owner-usage-rate-limits.ts
+  s_82e64456502801::t_11180245a71773 52,54-55,107,109,145-151,165-167
+mobile/src/transport/rpc/direct-rpc-client.ts
+  s_82e64456502801::t_11180245a71773 31-32,35,57,60-61,86,134,141,145,147,152,154,157,184,187-188,195-198,208,212,227,277-278,316,318-319
+src/cli/agents/agent-hook-question.ts
+  s_82e64456502801::t_11180245a71773 1-170
+src/renderer/src/components/settings/general/GeneralPane.tsx
+  s_82e64456502801::t_11180245a71773 35,106,143-156
+src/main/managed-server/lifecycle/orcad-runtime-decommission.ts
+  s_82e64456502801::t_11180245a71773 181-187
+src/main/ipc/accounts/deepseek-credentials.ts
+  s_82e64456502801::t_11180245a71773 1-19
+src/renderer/src/components/github-project/table/ProjectViewList.tsx
+  s_82e64456502801::t_11180245a71773 358-385
+src/main/managed-server/install/orcad-remote-preflight.ts
+  s_82e64456502801::t_11180245a71773 8,45-46,58,78-79,92-93
+src/main/acp/launch/acp-launch-contract.ts
+  s_82e64456502801::t_11180245a71773 210-212
+src/main/workspaces/removal/worktree-removal-listing.ts
+  s_82e64456502801::t_11180245a71773 11,27-43,57-67,69-70
+src/renderer/src/components/pull-request-page/mentions/query.ts
+  s_82e64456502801::t_11180245a71773 5
+src/main/runtime/terminal/input/terminal-plugin-hooked-input.ts
+  s_82e64456502801::t_11180245a71773 33,35
+mobile/src/session/native-chat/transcript/tool-results/mobile-native-chat-reply-reveals.ts
+  s_82e64456502801::t_11180245a71773 5-6,23,29-33
+src/main/runtime/orchestration/mailbox/structured-mail/structured-mail-coalesce.ts
+  s_82e64456502801::t_11180245a71773 60,67,95,114-115
+src/cli/runtime/serve/updates/serve-orcad-cutover-settlement.ts
+  s_82e64456502801::t_11180245a71773 1-108
+src/renderer/src/components/status-bar/composition/status-bar-provider-visibility.ts
+  s_82e64456502801::t_11180245a71773 18-19,31,34,69-71,103-105,109-111,122,160,165-166,180,182-183,197,199-200
+src/main/deepseek/deepseek-credential-commands.ts
+  s_82e64456502801::t_11180245a71773 1-68
+src/main/runtime/orchestration/workers/turn-stops/worker-approval-text.ts
+  s_82e64456502801::t_11180245a71773 4,63-64,66-67,69-70
+src/renderer/src/components/task-page/github/issue-creation/use-task-page-github-issue-creation.ts
+  s_82e64456502801::t_11180245a71773 9,79-80,98,107-110
+src/renderer/src/i18n/locales/tr.json
+  s_82e64456502801::t_11180245a71773 20813-20821
+src/cli/workspaces/worktree-unread-flag.ts
+  s_82e64456502801::t_11180245a71773 9-11
+src/main/runtime/terminal/input/terminal-send-plugin-hook.ts
+  s_82e64456502801::t_11180245a71773 14-18,21
+src/cli/runtime/serve/updates/serve-orcad-slot-selection.ts
+  s_82e64456502801::t_11180245a71773 31-35,132,165,226
+src/preload/index.ts
+  s_82e64456502801::t_11180245a71773 98,101,222,225
+src/renderer/src/components/terminal-pane/pty-connection/agent-identity/windows-conpty-routing-policy.ts
+  s_82e64456502801::t_11180245a71773 1-204
+src/renderer/src/lib/agent-session/open/chat-open-intent.ts
+  s_82e64456502801::t_11180245a71773 1-90
+src/renderer/src/store/slices/agent-status/live-status/agent-status-live-entry-contract.ts
+  s_82e64456502801::t_11180245a71773 20
+src/main/codex/trust/grants/codex-managed-trust-reconciliation.ts
+  s_82e64456502801::t_11180245a71773 97,99-100
+src/main/pty/shell-startup/git-bash.ts
+  s_82e64456502801::t_11180245a71773 79-83,103-105,269-277,279,295
+src/main/runtime/rpc/methods/structured-sessions/subscriptions/structured-agent-session-subscribe-method.ts
+  s_82e64456502801::t_11180245a71773 60-65,67-69
+src/renderer/src/components/terminal-pane/pty-transport/ipc/pty-transport.ts
+  s_82e64456502801::t_11180245a71773 4,29-33,78,90,152,178,208,302
+src/main/managed-server/lifecycle/orcad-idle-restart-stop.ts
+  s_82e64456502801::t_11180245a71773 15-18,58-67,70,76-82,86-92,110,113,116,120
+src/renderer/src/lib/agent-session/open/open-existing-structured-session.ts
+  s_82e64456502801::t_11180245a71773 25,27,33-34,43-47,67-70,94,101-108,133,140-143,167-170,172-174,177-178,181-186,188,197-200,211-212,217,241,270-275,278-281
+src/main/copilot/copilot-transcript-import.ts
+  s_82e64456502801::t_11180245a71773 1-33
+src/main/provider-relay/provider-relay-front-pins.ts
+  s_82e64456502801::t_11180245a71773 3,17,23-41,43-45,48-70,72-74,78-83,87,89,92-107,109,115,119,124,127,144-145,148-153,155-157,159,164-176,227,229
+src/preload/api/agent-accounts/copilot-accounts-bridge.ts
+  s_82e64456502801::t_11180245a71773 1-7
+src/renderer/src/components/task-page/github/issue-creation/IssueDialog.tsx
+  s_82e64456502801::t_11180245a71773 17,140-144
+src/main/agent-cli-update/agent-cli-update-agents.ts
+  s_82e64456502801::t_11180245a71773 71-75
+src/main/managed-server/install/remote-node-runtime-store-gc.test.ts
+  s_82e64456502801::t_11180245a71773 31-34,187-293
+  s_82e64456502801::t_3be168903d0911 294
+src/main/cursor/hook-script.ts
+  s_82e64456502801::t_11180245a71773 17,19,160-161,189-201
+src/main/native-chat/agent-session-journal/history-import/adopted-source-folder.ts
+  s_82e64456502801::t_11180245a71773 1-42
+src/main/runtime/workspaces/catalog/repo-worktree-admin-fingerprint.ts
+  s_82e64456502801::t_11180245a71773 71-75,80-105
+  s_82e64456502801::t_e51d81f591581d 106
+src/shared/agent-session/lifecycle/resume/agent-resume-record-from-status.ts
+  s_82e64456502801::t_11180245a71773 13,37,162-165,186-198
+src/renderer/src/store/slices/settings/worktree-visibility-owner-settings.ts
+  s_82e64456502801::t_11180245a71773 3,14-16,38,41-45,57-88,98
+src/main/native-chat/agent-session-journal/journal-writer-command.ts
+  s_82e64456502801::t_11180245a71773 5-8,94
+src/main/runtime/terminal/stop/hook-status-resume-records.ts
+  s_82e64456502801::t_11180245a71773 84,136
+src/main/ipc/runtime-environments/subscriptions/runtime-environment-subscription-events.ts
+  s_82e64456502801::t_11180245a71773 3,8-9,19-27
+src/preload/browser/extensions/api/browser-extension-event-filters.ts
+  s_82e64456502801::t_11180245a71773 141,144-148
+src/shared/agent-launch/startup/automation-extra-agent-args.ts
+  s_82e64456502801::t_11180245a71773 6,52-56,81
+src/main/managed-server/lifecycle/orcad-rollback-admission.ts
+  s_82e64456502801::t_11180245a71773 4-31
+src/main/codex/configuration/toml/config-toml-atomic-write.ts
+  s_82e64456502801::t_11180245a71773 12,17-18,88-107,109,111
+src/shared/agent-session/options/catalog-providers/agent-session-option-catalog-dsh.ts
+  s_82e64456502801::t_11180245a71773 1-34
+src/renderer/src/web/preload-api/agents/web-rate-limits-api.ts
+  s_82e64456502801::t_11180245a71773 186,189
+mobile/src/host-screen/workspace-list/use-host-project-catalog.ts
+  s_82e64456502801::t_11180245a71773 1-31
+src/renderer/src/web/preload-api/agents/web-agent-accounts-api.ts
+  s_82e64456502801::t_11180245a71773 52-71,91-104,107-108
+  s_82e64456502801::t_88170717ef925f 105-106,109
+src/shared/jira/jira-issue-url.ts
+  s_82e64456502801::t_11180245a71773 25
+src/main/managed-server/activation/orcad-installed-activation.ts
+  s_82e64456502801::t_11180245a71773 6,24,26-27,218-220,232-233
+src/main/runtime/workspaces/removal/runtime-interrupted-local-worktree-removal.ts
+  s_82e64456502801::t_11180245a71773 30,41-42,189-190,211-212,221,226,303-304,311
+src/main/ai-vault-search/query/session-search-engine.ts
+  s_82e64456502801::t_11180245a71773 222
+src/main/browser/extensions/tabs-and-windows/browser-extension-tab-query.ts
+  s_82e64456502801::t_11180245a71773 93,95,107
+src/main/plugins/catalog/plugin-marketplace-fetch.ts
+  s_82e64456502801::t_11180245a71773 14,22-39,46,66-70,72-73,83-84,86-88,91-92,95-96,99-100,107-110,122-125,151,185-186,246-247,262
+src/main/filesystem/nearest-existing-realpath.ts
+  s_82e64456502801::t_11180245a71773 1-14
+src/main/runtime/orchestration/mailbox/structured-mail/structured-mailbox-parking.ts
+  s_82e64456502801::t_11180245a71773 24,29
+src/main/runtime/terminal/stop/terminal-update-admission.ts
+  s_82e64456502801::t_11180245a71773 30,41-49,54-57,59-64
+src/main/worker-thread-child-process/worker-thread-child-process-entry.ts
+  s_82e64456502801::t_11180245a71773 2,5-7,10
+src/main/runtime/rpc/methods/orchestration/worker/start/local-worker-start.ts
+  s_82e64456502801::t_11180245a71773 15,29,72,83,103-113,139
+src/main/native-chat/agent-session-journal/journal-sql-receipt-row.ts
+  s_82e64456502801::t_11180245a71773 29
+src/renderer/src/components/settings/host-scope/use-host-setting.ts
+  s_82e64456502801::t_11180245a71773 67-71,83,88-96,102,122,129,131,134-136,144-148,173-177
+src/main/acp/session/acp-structured-session-adapter-deps.ts
+  s_82e64456502801::t_11180245a71773 21,65-66
+src/shared/agent-session/options/view/effort-level-order.test.ts
+  s_82e64456502801::t_11180245a71773 1-30
+src/main/runtime/orchestration/workers/approvals/terminal-worker-approval-hold.ts
+  s_82e64456502801::t_11180245a71773 17-18,52-53,78-92,94-97,148,153
+mobile/src/components/rich-markdown/serialization/html-inline-markdown.ts
+  s_82e64456502801::t_11180245a71773 69-86,105-109,111-113,115-116,118-119,225-230,237-239,289-297
+src/main/acp/shared-server/acp-shared-server-session-router.ts
+  s_82e64456502801::t_11180245a71773 1-131
+src/main/runtime/workspaces/removal/workspace-removal-modules.ts
+  s_82e64456502801::t_11180245a71773 19
+src/shared/agent-session/options/catalog-providers/agent-session-option-catalog-copilot.ts
+  s_82e64456502801::t_11180245a71773 1-65
+src/main/runtime/rpc/methods/orchestration/messaging/finished-worker-mail.ts
+  s_82e64456502801::t_11180245a71773 8-11,101-102,107
+src/main/provider-relay/app-provider-relays.ts
+  s_82e64456502801::t_11180245a71773 29,35-41,93-97,262,291-342
+src/renderer/src/components/settings/accounts/accounts-pane-usage-sections.tsx
+  s_82e64456502801::t_11180245a71773 1-78
+mobile/src/transport/rpc/rpc-client-socket-close-controller.ts
+  s_82e64456502801::t_11180245a71773 37,40,42,45-49,92,95,100-102
+src/main/codex/app-server/codex-app-server-connection.ts
+  s_82e64456502801::t_11180245a71773 20-23,52,57-59
+src/main/grok/hook-service.ts
+  s_82e64456502801::t_11180245a71773 47-48
+src/cli/runtime/serve/updates/serve-orcad-activation.ts
+  s_82e64456502801::t_11180245a71773 1-323
+src/renderer/src/components/terminal/keyboard-shortcuts/terminal-workspace-keydown.test.ts
+  s_82e64456502801::t_11180245a71773 1-72
+src/shared/browser/navigation/browser-url-internal-hosts.test.ts
+  s_82e64456502801::t_11180245a71773 42-66
+src/main/managed-server/lifecycle/orcad-managed-rollback.ts
+  s_82e64456502801::t_11180245a71773 19,59-62,77
+src/shared/agent-session/view/structured-agent-cli-conversation-adoption.ts
+  s_82e64456502801::t_11180245a71773 8
+src/main/runtime/client/settings/runtime-client-hook-reconcile.ts
+  s_82e64456502801::t_11180245a71773 20
+src/main/native-chat/agent-session-journal/journal-sql-queued-messages.ts
+  s_82e64456502801::t_11180245a71773 130
+src/renderer/src/components/native-chat/session/options/controls/NativeChatSessionOptionPickerTrigger.tsx
+  s_82e64456502801::t_11180245a71773 14,28,63-68
+src/main/native-chat/agent-session-journal/journal-sql-command-dispatch.ts
+  s_82e64456502801::t_11180245a71773 18,93,98-101,106,108-109
+src/cli/diagnostics/memory-snapshot-format.ts
+  s_82e64456502801::t_11180245a71773 44-45
+src/main/runtime/terminal/input/terminal-agent-prompt-resubmit.ts
+  s_82e64456502801::t_11180245a71773 14,118,141,154,166,172-179,184,213,220-225
+mobile/src/worktree/use-workspace-sections.ts
+  s_82e64456502801::t_11180245a71773 10-11
+src/renderer/src/components/pull-request-page/mentions/query.test.ts
+  s_82e64456502801::t_11180245a71773 23-28
+src/main/managed-server/activation/orcad-activation-transaction-transitions.ts
+  s_82e64456502801::t_11180245a71773 3,57-64,104
+src/main/native-chat/agent-session-journal/history-import/adopted-transcript-source.ts
+  s_82e64456502801::t_11180245a71773 14,19,99-101,128-131
+config/main-blocking-ipc-baseline.txt
+  s_82e64456502801::t_11180245a71773 3
+src/main/filesystem/windows-entry-name.test.ts
+  s_82e64456502801::t_11180245a71773 1-158
+src/main/orcad/host-lifecycle/orcad-uncommitted-candidate-lock.test.ts
+  s_82e64456502801::t_11180245a71773 1-75
+src/shared/agent-session/options/view/effort-level-order.ts
+  s_82e64456502801::t_11180245a71773 15-18,20-21,25-28
+src/shared/jira/jira-issue-url.test.ts
+  s_82e64456502801::t_11180245a71773 1-12
+src/renderer/src/components/sidebar/worktree-list/rows/SectionHeader.tsx
+  s_82e64456502801::t_11180245a71773 45-46,164-172,342,352-354,356-366,368-376,378,381,386-388,396-398
+src/main/managed-server/install/remote-node-runtime-store-lock.ts
+  s_82e64456502801::t_11180245a71773 96,98-101,103,106,112,115,122-124
+  s_82e64456502801::t_db9218dadbd264 125
+src/main/rate-limits/service/service-polling.ts
+  s_82e64456502801::t_11180245a71773 2,83,85-86,236-245
+  s_82e64456502801::t_35c89182a23a63 246
+src/main/agent-hooks/installation/remote/hook-text-files-remote.ts
+  s_82e64456502801::t_11180245a71773 8,15,74,78-87
+  s_82e64456502801::t_bc9484183fc14e 88
+src/shared/agent-session/lifecycle/launch/agent-session-caller-env.ts
+  s_82e64456502801::t_11180245a71773 23-25,31,36-46
+src/cli/arguments/args.test.ts
+  s_82e64456502801::t_11180245a71773 50-64
+native/orca-terminal-host/src/server.rs
+  s_82e64456502801::t_11180245a71773 28-29,55,59-62,85-88,207-225,238-242,248-251,281-297,325-328,815-817,1199-1201,1496,1708-1971
+  s_82e64456502801::t_8e28c7937cc1ca 1972
+src/main/runtime/client/settings/runtime-client-settings.ts
+  s_82e64456502801::t_11180245a71773 6-8,32,130-135,170-177,180,182,191
+src/main/plugins/installation/plugin-git-blobless-read.test.ts
+  s_82e64456502801::t_11180245a71773 1-192
+mobile/src/transport/connection/host-entry-opener.ts
+  s_82e64456502801::t_11180245a71773 31,112-114,151-153,185-187
+src/main/git/worktrees/removal/worktree-removal.ts
+  s_82e64456502801::t_11180245a71773 4-7,31,34-40,42,79-84,124-133,137-141,154,157-173
+src/main/managed-server/activation/orcad-incumbent-recovery.ts
+  s_82e64456502801::t_11180245a71773 8-11,21,38-43,72,75-110,112-115,130-131,149-153
+src/main/git/worktrees/checkout/commit-actions-real-git.test.ts
+  s_82e64456502801::t_11180245a71773 1-75
+src/cli/files/file-open-changed-format.test.ts
+  s_82e64456502801::t_11180245a71773 1-16
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-queued-publication.ts
+  s_82e64456502801::t_11180245a71773 13,15,155-157,189
+src/main/rate-limits/service/provider-usage-gate.ts
+  s_82e64456502801::t_11180245a71773 26,28-29,183,185-186
+src/main/runtime/agent-session/launch/compose-structured-agent-launch.ts
+  s_82e64456502801::t_11180245a71773 120,199-204
+src/main/native-chat/agent-session-journal/history-import/journal-legacy-transcript-stream.ts
+  s_82e64456502801::t_11180245a71773 3,43
+mobile/src/transport/rpc/direct-rpc-connect.ts
+  s_82e64456502801::t_11180245a71773 11-12
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-queue-batch.ts
+  s_82e64456502801::t_11180245a71773 1-63
+src/main/native-chat/transcript-decoding/transcript-line-decoder-for-agent.ts
+  s_82e64456502801::t_11180245a71773 1-30
+src/main/workspaces/removal/worktree-removal-leftover.ts
+  s_82e64456502801::t_11180245a71773 9,166-178,188-191
+src/main/runtime/terminal/wait/screen-input-veto.ts
+  s_82e64456502801::t_11180245a71773 2,7-11
+src/preload/api/terminal/pty-api.ts
+  s_82e64456502801::t_11180245a71773 121
+mobile/src/accounts/accounts-snapshot.ts
+  s_82e64456502801::t_11180245a71773 53-68,77
+src/renderer/src/components/agent-hook-consent/AgentHookConsentCard.test.tsx
+  s_82e64456502801::t_11180245a71773 44-59
+src/cli/runtime/serve/updates/serve-orcad-cutover.test.ts
+  s_82e64456502801::t_11180245a71773 1-498
+src/main/orcad/updates/orcad-remote-updater-eligibility.test.ts
+  s_82e64456502801::t_11180245a71773 1-59
+src/renderer/src/components/status-bar/composition/StatusBarVisibilityMenu.tsx
+  s_82e64456502801::t_11180245a71773 169-188
+src/main/cursor/hook-service.ts
+  s_82e64456502801::t_11180245a71773 45-46
+mobile/src/worktree/project-sections/project-group-tree-sections.ts
+  s_82e64456502801::t_11180245a71773 9
+src/main/codex/configuration/settings/config-settings-promotion.ts
+  s_82e64456502801::t_11180245a71773 204,210,214,226,263-267,270-271
+src/main/menu/register-app-menu.ts
+  s_82e64456502801::t_11180245a71773 44-47
+src/main/orcad/host-lifecycle/managed-stop/orcad-managed-stop-decision.ts
+  s_82e64456502801::t_11180245a71773 25-35,50-59,61,63,68-72
+src/main/runtime/agent-session/environment/host-account-launch-env-state.ts
+  s_82e64456502801::t_11180245a71773 108,110-111
+src/main/ipc/filesystem/access/local-file-access-resolution.ts
+  s_82e64456502801::t_11180245a71773 12-13
+src/preload/browser/passkeys/browser-passkey-request-watch.ts
+  s_82e64456502801::t_11180245a71773 8-9,11-34
+src/renderer/src/components/right-sidebar/checks-panel/presentation/active-content-props.ts
+  s_82e64456502801::t_11180245a71773 6,75
+src/main/pty/shell-startup/git-bash.test.ts
+  s_82e64456502801::t_11180245a71773 1-42
+src/renderer/src/components/sidebar/worktree-list/listing/use-section-rows.ts
+  s_82e64456502801::t_11180245a71773 155,269-270,287
+src/main/git/command-runner/git-stream-child-spawn.ts
+  s_82e64456502801::t_11180245a71773 36,39-44
+src/main/git/worktrees/removal/windows-worktree-authorization.test.ts
+  s_82e64456502801::t_11180245a71773 56-59,290-300
+  s_82e64456502801::t_89dad6d27898c5 301
+src/main/native-chat/session-file-resolver.ts
+  s_82e64456502801::t_11180245a71773 12,24,26-29,69,179-186,244
+src/main/git/command-runner/process-capture/process-spec-worker-launch.test.ts
+  s_82e64456502801::t_11180245a71773 46-52,54,56-61,63-83,85
+src/main/agent-hooks/wsl-relay/wsl-agent-plugin-readiness.ts
+  s_82e64456502801::t_11180245a71773 3,38
+src/main/github/client/check/pr-check-rollup.ts
+  s_82e64456502801::t_11180245a71773 5-6,27-31,40,85-91,215,253-265,268,270-275,277
+src/main/runtime/session-tabs/chat/structured-session-create-support.ts
+  s_82e64456502801::t_11180245a71773 120,167
+src/cli/slack/slack-action-format.ts
+  s_82e64456502801::t_11180245a71773 3,78
+src/main/acp/launch/acp-structured-launch-resolution.ts
+  s_82e64456502801::t_11180245a71773 46-50,222,269
+mobile/src/worktree/execution-hosts/server-workspaces.test.ts
+  s_82e64456502801::t_11180245a71773 66-74
+src/renderer/src/components/native-chat/session/options/controls/NativeChatModelCombobox.fixture.tsx
+  s_82e64456502801::t_11180245a71773 48
+src/main/acp/launch/acp-instructions.ts
+  s_82e64456502801::t_11180245a71773 8,30-31,64-65,114-127
+src/main/claude/agent-view/agent-view-service.ts
+  s_82e64456502801::t_11180245a71773 5
+src/main/copilot/copilot-session-identity.ts
+  s_82e64456502801::t_11180245a71773 1-31
+src/main/codex/trust/project-trust/codex-project-trust-worker-entry.ts
+  s_82e64456502801::t_11180245a71773 46-57
+src/main/ipc/worktrees/removal/registered-local-worktree-preflight.ts
+  s_82e64456502801::t_11180245a71773 4-5,10,20,23,45,96-108,123-132,169-185
+  s_82e64456502801::t_0b9cdd93486c2a 186
+src/main/acp/shared-server/acp-shared-server-lease-session-open.ts
+  s_82e64456502801::t_11180245a71773 1-277
+src/main/rate-limits/service/service-fetch-control.ts
+  s_82e64456502801::t_11180245a71773 12,14-15,33,35-36,115,118
+src/main/runtime/orchestration/mailbox/structured-pointer/structured-mailbox-pointer-host-contract.ts
+  s_82e64456502801::t_11180245a71773 43-44
+src/main/updater/updater-generic-feed-options.ts
+  s_82e64456502801::t_11180245a71773 4-9,13-19
+src/main/orcad/host-lifecycle/managed-stop/orcad-managed-stop-cancellation.ts
+  s_82e64456502801::t_11180245a71773 14-15,17
+mobile/src/transport/rpc/rpc-client-reconnect-schedule.test.ts
+  s_82e64456502801::t_11180245a71773 34-83
+src/main/rate-limits/service/service-copilot-usage-fetch.ts
+  s_82e64456502801::t_11180245a71773 1-126
+src/renderer/src/components/settings/accounts/providers/CopilotAccountsSection.tsx
+  s_82e64456502801::t_11180245a71773 1-304
+mobile/src/accounts/ProviderUsageWindows.tsx
+  s_82e64456502801::t_11180245a71773 2,27-29
+src/main/ai-vault-search/query/session-search-hit-ranking.ts
+  s_82e64456502801::t_11180245a71773 39,45,66-67
+src/main/daemon/protocol/daemon-hello-protocol.ts
+  s_82e64456502801::t_11180245a71773 32-33
+src/main/ipc/worktrees/removal/remove-unregistered-worktree.ts
+  s_82e64456502801::t_11180245a71773 2,24,27,67-70,107,138-185
+src/main/runtime/terminal/wait/antigravity-permission-prompt.ts
+  s_82e64456502801::t_11180245a71773 3-9,147-148,150,185,188-189,211,227
+src/main/native-chat/agent-session-journal/journal-domain-rejected-card.ts
+  s_82e64456502801::t_11180245a71773 7,20-43
+  s_82e64456502801::t_a72fa33ca30c1f 44
+src/main/plugins/installation/plugin-git-repository.ts
+  s_82e64456502801::t_11180245a71773 11-15,18,132-169,171-178,184,187-207,212-220,227,229-232,248-250,256-310
+  s_82e64456502801::t_266d38fe103114 311
+src/main/updater/releases/updater-prerelease-feed.ts
+  s_82e64456502801::t_11180245a71773 2-3
+src/renderer/src/components/settings/accounts/usage/use-deepseek-credentials.ts
+  s_82e64456502801::t_11180245a71773 1-134
+src/renderer/src/components/settings/runtime-environments/updates/RemoteServerUpdateDialog.test.tsx
+  s_82e64456502801::t_a2388460a78f69 139-142
+  s_82e64456502801::t_11180245a71773 4-5,8-11,13-14,20-21,102-138,143-185
+  s_82e64456502801::t_0e5fa3a77946e9 186
+src/main/runtime/rpc/methods/orchestration/worker/start/launch/worker-agent-host-preflight.ts
+  s_82e64456502801::t_11180245a71773 10-20,25-63
+  s_82e64456502801::t_9b75a2ce63f935 64
+src/main/filesystem/atomic-file-publication.ts
+  s_82e64456502801::t_11180245a71773 321-333,335-339
+src/main/pi/rpc/rpc-managed-stop-admission.test.ts
+  s_82e64456502801::t_11180245a71773 1-96
+src/renderer/src/components/sidebar/worktree-list/grouping/build-rows.test-fixture.ts
+  s_82e64456502801::t_11180245a71773 62
+src/renderer/src/components/terminal-pane/pty-connection/agent-identity/foreground-process/pane-foreground-agent-tracker-contract.ts
+  s_82e64456502801::t_11180245a71773 2,31-32,38-49
+  s_82e64456502801::t_c6aa13f63abf50 50
+src/renderer/src/components/native-chat/session/options/controls/native-chat-model-description.ts
+  s_82e64456502801::t_11180245a71773 1-44
+src/main/acp/session/acp-structured-session-adapter.ts
+  s_82e64456502801::t_11180245a71773 1,54,62,94-95,348-353
+config/patches/tar@8.0.2.patch
+  s_82e64456502801::t_11180245a71773 1-248
+src/main/managed-server/install/remote-install-gc.ts
+  s_82e64456502801::t_11180245a71773 52-55,87-89,114-117,151,156-157,159,170-174,180,209,220,230,258-272
+src/main/gitlab/merge-requests/merge-request-review-mutations.ts
+  s_82e64456502801::t_11180245a71773 259-260
+src/main/codex/hooks/installation/windows-hook-command.test.ts
+  s_82e64456502801::t_11180245a71773 39-41,58-61,67-70
+src/main/ipc/pty/pane/complete-pane-adoption.ts
+  s_82e64456502801::t_11180245a71773 3,146-159
+src/main/rate-limits/service/service-antigravity-lane.test.ts
+  s_82e64456502801::t_11180245a71773 53-58
+src/main/antigravity/hooks-json-status.ts
+  s_82e64456502801::t_11180245a71773 1-113
+src/main/git/command-runner/process-capture/spawned-command-tree-kill.test.ts
+  s_82e64456502801::t_11180245a71773 594-604,607-608,610,616,628-629,632,699,720-780
+src/packages/process-host/src/run-process.ts
+  s_82e64456502801::t_11180245a71773 287
+src/renderer/src/components/settings/runtime-environments/updates/RemoteServerUpdateDialog.tsx
+  s_82e64456502801::t_11180245a71773 186-188,193-199,201,208,210,216,223-229
+src/renderer/src/i18n/relative-time-format.ts
+  s_82e64456502801::t_11180245a71773 36-38
+src/main/agent-launch/agent-launch-executor.ts
+  s_82e64456502801::t_11180245a71773 303,306,314
+src/shared/agent-launch/permissions/grok-launch-option-names.ts
+  s_82e64456502801::t_11180245a71773 1-68
+src/renderer/src/components/task-page/task-page-new-issue-draft.test.ts
+  s_82e64456502801::t_11180245a71773 1-44
+src/shared/agent-session/lifecycle/provider-switch/agent-session-provider-switch-release.ts
+  s_82e64456502801::t_11180245a71773 1-6
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-queue-batch.test.ts
+  s_82e64456502801::t_11180245a71773 1-322
+src/main/kimi/hook-service.ts
+  s_82e64456502801::t_11180245a71773 34,39,52-53,85-87,106-118
+pnpm-workspace.yaml
+  s_82e64456502801::t_11180245a71773 141-143,174
+src/main/agent-hooks/installation/remote/local-disk-sftp.test-fixture.ts
+  s_82e64456502801::t_11180245a71773 6-12,24,28-47,52-59,63,65-71
+src/main/ipc/pty/runtime/spawn-commit.ts
+  s_82e64456502801::t_11180245a71773 3-6,22-28
+src/main/native-chat/agent-session-journal/journal-sql-appends.ts
+  s_82e64456502801::t_11180245a71773 46-47,188-200
+  s_82e64456502801::t_136c0cbe065818 201-202
+src/main/native-chat/agent-session-journal/journal-sql-command-result.ts
+  s_82e64456502801::t_11180245a71773 191
+src/main/pi/managed-extensions/agent-status/agent-status-wsl-curl-source.ts
+  s_82e64456502801::t_11180245a71773 42-103,112-146,148-150
+src/renderer/src/components/terminal-pane/pty-transport/ipc/ipc-pty-attach.ts
+  s_82e64456502801::t_11180245a71773 11,21,35-38
+src/shared/agent-session/lifecycle/resume/agent-resume-record-from-status.test.ts
+  s_82e64456502801::t_11180245a71773 18-19,23,32,39,48-72
+src/main/daemon/emulation/terminal-screen-projection.ts
+  s_82e64456502801::t_11180245a71773 12
+src/main/daemon/provider-relay/relay-delivery-window.ts
+  s_82e64456502801::t_11180245a71773 1-215
+config/main-sync-fs-baseline.txt
+  s_82e64456502801::t_11180245a71773 8,15,191,224
+src/main/ipc/worktrees/removal/execute-worktree-removal.ts
+  s_82e64456502801::t_11180245a71773 21-22,97-98,156,177-178
+src/main/native-chat/agent-session-wire/journal-ingress/structured-agent-session-event-sink.ts
+  s_82e64456502801::t_11180245a71773 10-14,22,177,181-182
+src/main/pi/rpc/rpc-startup-open.ts
+  s_82e64456502801::t_11180245a71773 13-34
+skill-guides/orca-plugin-authoring/references/host-api.md
+  s_82e64456502801::t_11180245a71773 5,140-141
+src/renderer/src/components/settings/general/use-worktree-visibility-defaults.ts
+  s_82e64456502801::t_11180245a71773 1-62
+src/renderer/src/i18n/locales/en.json
+  s_82e64456502801::t_11180245a71773 958-960,2233-2235,6542-6544,6774-6778,7001-7010,11726-11745,12029-12042,15957-16011,21717-21719,27965-27973,29078-29079
+src/cli/runtime/session-tool-caller.test.ts
+  s_82e64456502801::t_11180245a71773 1,131-229
+  s_82e64456502801::t_a2ddaf03a934b5 230-231
+src/main/acp/launch/acp-visuals-instructions.ts
+  s_82e64456502801::t_11180245a71773 4-7,16-50,56,58-65,71-78
+src/renderer/src/components/native-chat/session/options/controls/native-chat-option-picker-labels.ts
+  s_82e64456502801::t_11180245a71773 52,94
+src/shared/agent-hook-listener/pane-provider-session.ts
+  s_82e64456502801::t_11180245a71773 16,157-160
+  s_82e64456502801::t_079f89376f1be4 161-162
+src/main/acp/shared-server/acp-shared-server-key.ts
+  s_82e64456502801::t_11180245a71773 1-154
+src/main/runtime/rpc/methods/orchestration/runs/dispatch-methods.ts
+  s_82e64456502801::t_11180245a71773 5,30,146,148-152,190
+src/renderer/src/components/status-bar/usage/DeepSeekBalance.fixture.tsx
+  s_82e64456502801::t_11180245a71773 1-130
+src/main/acp/session/acp-structured-acquire.ts
+  s_82e64456502801::t_11180245a71773 39,45,112-113,143-144,148
+src/renderer/src/components/settings/accounts/usage/usage-credential-host.ts
+  s_82e64456502801::t_11180245a71773 111-126
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-provider-switch-recovery.test.ts
+  s_82e64456502801::t_11180245a71773 16-21,24,451-505
+  s_82e64456502801::t_ed944ea4933a55 506
+src/renderer/src/components/settings/general/GlobalWorktreeVisibilitySourcesSetting.tsx
+  s_82e64456502801::t_11180245a71773 6-9,28,33,35-39,61,76,148-159
+  s_82e64456502801::t_9d3ee02a7044e2 160
+src/main/core-desktop/desktop-core-composition.ts
+  s_82e64456502801::t_11180245a71773 26-28,293,295,307-312
+src/main/workspaces/removal/worktree-removal-table.ts
+  s_82e64456502801::t_11180245a71773 107-112
+config/scripts/runtime-verification/daemon-lifecycle/git-baseline-sources.mjs
+  s_82e64456502801::t_11180245a71773 4-20,31,36
+src/main/managed-server/lifecycle/orcad-rollback-transition.ts
+  s_82e64456502801::t_11180245a71773 35-40,84-87,148,152-166,168,175-177
+src/main/acp/shared-server/acp-shared-server-lifecycle.test.ts
+  s_82e64456502801::t_11180245a71773 1-773
+src/renderer/src/components/native-chat/session/options/controls/NativeChatSessionOptionChoiceBody.tsx
+  s_82e64456502801::t_11180245a71773 1-15
+src/renderer/src/components/status-bar/usage/StatusBarProviderSegment.tsx
+  s_82e64456502801::t_11180245a71773 20-21,116,152-153,158-159,290,293,330,355,379-382
+src/main/agent-launch/trust/agent-trust-presets.ts
+  s_82e64456502801::t_11180245a71773 3-5,38-42,44-45,47,50-65,76-92,97
+src/main/automations/automation-due-runs.ts
+  s_82e64456502801::t_11180245a71773 24-29,48-58
+  s_82e64456502801::t_a826cea02a475e 59-60
+src/main/acp/acp-dialects/antigravity-dialect.ts
+  s_82e64456502801::t_11180245a71773 18,251-252,257,260
+src/main/ai-vault/scanners/copilot/session-scanner-copilot-parser.ts
+  s_82e64456502801::t_11180245a71773 71-75,78
+src/main/runtime/rpc/methods/agent-launch/agent-launch-surfaces.ts
+  s_82e64456502801::t_11180245a71773 22-34,37-39,41-43,79-89,120
+src/preload/api/agent-usage/agent-usage-api.ts
+  s_82e64456502801::t_11180245a71773 80,83
+src/cli/runtime/session-tool-caller.ts
+  s_82e64456502801::t_11180245a71773 7,17-18,27-44,46-54,57,66,71,74-127,131-135,164-171,179-188,190-191,199-204,206
+src/renderer/src/components/status-bar/resources/session-actions/resource-session-navigation.ts
+  s_82e64456502801::t_11180245a71773 6,68-71
+src/renderer/src/components/task-page/linear/item-drawer/linear-item-drawer-comment-footer.test.tsx
+  s_82e64456502801::t_11180245a71773 1-60
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_82e64456502801::t_11180245a71773 21190-21198,27806-27807
+src/main/agent-hooks/installation/agent-hook-birth-proof.test.ts
+  s_82e64456502801::t_11180245a71773 1-134
+src/main/muse/hook-service.ts
+  s_82e64456502801::t_11180245a71773 4,19,51-52
+src/main/runtime/rpc/methods/orcad/orcad-terminal-census.ts
+  s_82e64456502801::t_11180245a71773 29-32
+src/shared/agent-hook-listener/transport/endpoint-publication.ts
+  s_82e64456502801::t_11180245a71773 7-8,61-62,77-105,107-123,126-128
+src/main/agent-hooks/server/server-types.ts
+  s_82e64456502801::t_11180245a71773 19-20
+src/main/workspaces/catalog/repo-worktree-catalog-owner.ts
+  s_82e64456502801::t_11180245a71773 27,244-252
+src/main/startup/main-process-observers.ts
+  s_82e64456502801::t_11180245a71773 86-94
+src/renderer/src/components/right-sidebar/ai-vault/session-actions/ai-vault-session-resume-in-chat-workspace.ts
+  s_82e64456502801::t_11180245a71773 49-52
+src/renderer/src/components/settings/page/settings-setup-workflow-section-renderers.tsx
+  s_82e64456502801::t_11180245a71773 220-224
+src/main/ipc/worktrees/removal/remove-registered-local-worktree.ts
+  s_82e64456502801::t_11180245a71773 40-43,85,131,150
+src/main/git/worktrees/removal/prunable-worktree-registration-removal.ts
+  s_82e64456502801::t_11180245a71773 1-228
+src/main/agent-hooks/installation/scripts/hook-stdin-contract.ts
+  s_82e64456502801::t_11180245a71773 120,122,151-155,172
+src/renderer/src/components/right-sidebar/ai-vault/session-actions/ai-vault-session-launch-target.ts
+  s_82e64456502801::t_11180245a71773 1-2,24-25,29-35
+src/renderer/src/store/slices/settings/settings-owner-hydration-publication.test.ts
+  s_82e64456502801::t_11180245a71773 1-63
+src/main/managed-server/activation/orcad-fenced-stop.ts
+  s_82e64456502801::t_11180245a71773 14-15,21-24,30-31,33-34,38,42,53-59,64-73,75,84
+src/renderer/src/components/bots/sharing/BotShareReviewPages.tsx
+  s_82e64456502801::t_11180245a71773 65-68,76,83,268-271
+config/main-blocking-helper-baseline.txt
+  s_82e64456502801::t_11180245a71773 13,21,60,411,586,675,845,1055,1060,1644,1658
+src/main/codex/trust/grants/codex-trust-grant-ledger.ts
+  s_82e64456502801::t_11180245a71773 43,45-49,87-100
+src/main/antigravity/antigravity-chat-naming-home.ts
+  s_82e64456502801::t_11180245a71773 34-35
+src/main/agent-hooks/server/server-lifecycle.ts
+  s_82e64456502801::t_11180245a71773 20,59,71,74-75,201-231,233-240,244
+src/main/git/worktrees/checkout/commit-actions.ts
+  s_82e64456502801::t_11180245a71773 33,140
+src/main/runtime/client/runtime-client-state.ts
+  s_82e64456502801::t_11180245a71773 36-37,71-83
+  s_82e64456502801::t_c29eaad65935c2 84-85
+src/main/runtime/workspaces/startup/startup-draft-custody.ts
+  s_82e64456502801::t_11180245a71773 1,3,6-9,16-17,24-57,93-109,114-145
+src/main/git/command-runner/git-exec-file-buffer.ts
+  s_82e64456502801::t_11180245a71773 54-57
+src/main/managed-server/install/remote-node-runtime-store-gc.ts
+  s_82e64456502801::t_11180245a71773 156-157,160,162,164,173-187,213-215,231-235,237-240,249-252,259,264,294-295,305,314
+src/renderer/src/lib/bot-group-list.ts
+  s_82e64456502801::t_11180245a71773 4-5,12,17-25,28-45,47-54,59-62,65-71,73-88,96
+src/main/runtime/orchestration/mailbox/structured-pointer/structured-mailbox-pointer-host.ts
+  s_82e64456502801::t_11180245a71773 2,286-287,289-291
+src/main/rate-limits/service/service-result-policy.ts
+  s_82e64456502801::t_11180245a71773 12,27-28,168-182
+  s_82e64456502801::t_4bc9dce5ec0df3 183
+src/main/runtime/rpc/methods/structured-sessions/conversation/structured-agent-session-provider-switch-release.test.ts
+  s_82e64456502801::t_11180245a71773 1-75
+src/main/runtime/rpc/methods/orchestration/runs/dispatch-antigravity-sandbox-preamble.test.ts
+  s_82e64456502801::t_11180245a71773 1-162,164-400,402-438,440-441
+  s_82e64456502801::t_a2388460a78f69 163,401,439
+src/main/startup/configure-process.ts
+  s_82e64456502801::t_11180245a71773 6,241-246
+src/renderer/src/components/terminal-pane/pty-connection/agent-identity/foreground-process/pane-foreground-read-settlement.ts
+  s_82e64456502801::t_11180245a71773 1-261
+src/shared/agent-usage/display/prepaid-balance-format.ts
+  s_82e64456502801::t_11180245a71773 1-15
+src/shared/agent-usage/rate-limits/rate-limit-state-factory.ts
+  s_82e64456502801::t_11180245a71773 14,17,23,25
+src/shared/browser/navigation/browser-url.ts
+  s_82e64456502801::t_11180245a71773 5,72,84-87
+src/renderer/src/components/status-bar/usage/usage-provider-settings-target.ts
+  s_82e64456502801::t_11180245a71773 22-23,30-31
+src/main/worker-thread-child-process/worker-thread-child-process.ts
+  s_82e64456502801::t_11180245a71773 1,57,111,250-251,254,262-266,268,272-273,276,279,283-284,299-300
+src/renderer/src/components/github/IssueSourceSelector.tsx
+  s_82e64456502801::t_11180245a71773 46-52,73
+src/main/native-chat/transcript-reader.ts
+  s_82e64456502801::t_11180245a71773 13,56-57,59
+src/main/zcode/hook-service.ts
+  s_82e64456502801::t_11180245a71773 13,47,49,156,160
+src/main/runtime/rpc/orchestration/compatibility/orchestration-legacy-lifecycle.ts
+  s_82e64456502801::t_11180245a71773 37
+src/renderer/src/components/settings/artifacts/ArtifactsSettingsPane.test.tsx
+  s_82e64456502801::t_11180245a71773 1-72
+src/main/ipc/accounts/copilot-accounts.ts
+  s_82e64456502801::t_11180245a71773 1-7
+src/renderer/src/components/automations/listing/AutomationListLocalRow.tsx
+  s_82e64456502801::t_11180245a71773 52,195-197,296-303
+src/cli/agents/agent-hook-question.test.ts
+  s_82e64456502801::t_11180245a71773 1-32
+src/cli/agents/agent-hooks.ts
+  s_82e64456502801::t_11180245a71773 75,93,120,129,131-132,161,181,187
+src/main/antigravity/hook-entry-refresh.test.ts
+  s_82e64456502801::t_11180245a71773 29-32,187-728
+src/shared/automations/automation-run-row-words.ts
+  s_82e64456502801::t_11180245a71773 4,128-129
+src/shared/github/markdown/github-reference-links.ts
+  s_82e64456502801::t_11180245a71773 85-90
+src/shared/agent-launch/catalog/tui-agent-config-types.ts
+  s_82e64456502801::t_11180245a71773 70
+src/main/managed-server/activation/orcad-activation-transaction-schema.ts
+  s_82e64456502801::t_11180245a71773 57-65,80-81,119-130
+  s_82e64456502801::t_e840d934814a0c 131
+src/preload/browser/extensions/api/browser-extension-event-filters.test.ts
+  s_82e64456502801::t_11180245a71773 90-111
+src/main/agent-hooks/installation/managed-agent-hook-startup.ts
+  s_82e64456502801::t_11180245a71773 10,14,18-19,23
+src/preload/api/agent-accounts/agent-account-api.ts
+  s_82e64456502801::t_11180245a71773 11,17,103-106,123-128
+  s_82e64456502801::t_ff0e1bd7ca9dd5 129
+src/main/managed-server/lifecycle/orcad-decommission-recovery.ts
+  s_82e64456502801::t_11180245a71773 4,33-35
+src/main/deepseek/deepseek-api-key-store.ts
+  s_82e64456502801::t_11180245a71773 1-68
+src/renderer/src/store/slices/task-creation/new-issue-draft.ts
+  s_82e64456502801::t_11180245a71773 12-13,25
+src/renderer/src/components/bots/bot-session-open.ts
+  s_82e64456502801::t_11180245a71773 1,8-12,43,71,73,85,107,151
+src/main/acp/session/start/acp-structured-spawn.ts
+  s_82e64456502801::t_11180245a71773 1-2,9-18,20-22,26,31,40-49,73,92-96,98-124,126-139,152,161,168,184-246,261
+src/main/native-chat/transcript-tail-reader.ts
+  s_82e64456502801::t_11180245a71773 10-13,33
+src/main/runtime/orchestration/workers/reports/worker-failure-escalation.ts
+  s_82e64456502801::t_11180245a71773 4-7,59-60,63
+src/cli/agents/agent-handler-groups.ts
+  s_82e64456502801::t_11180245a71773 10-13
+  s_82e64456502801::t_2c97bac7709bae 9
+src/main/agent-hooks/wsl-relay/wsl-hook-relay-guest-install.ts
+  s_82e64456502801::t_11180245a71773 97
+src/main/git/worktrees/removal/worktree-removal-real-git.test.ts
+  s_82e64456502801::t_11180245a71773 4-13,32-36,545-769
+src/main/ipc/filesystem/mutations/filesystem-mutations.ts
+  s_82e64456502801::t_11180245a71773 22,83
+src/main/runtime/rpc/methods/accounts/accounts.ts
+  s_82e64456502801::t_11180245a71773 70-72,78-80
+src/main/runtime/terminal/wait/antigravity-permission-prompt-context.ts
+  s_82e64456502801::t_11180245a71773 1-151
+src/main/managed-server/activation/orcad-foreground-candidate-process.ts
+  s_82e64456502801::t_11180245a71773 1-140
+src/renderer/src/components/native-chat/markdown/native-chat-reply-reveals.test.tsx
+  s_82e64456502801::t_11180245a71773 1-25
+src/cli/bots/bot-reply-format.ts
+  s_82e64456502801::t_11180245a71773 4,27,69
+src/main/backend/core-runtime-activation.ts
+  s_82e64456502801::t_11180245a71773 8,14,31-32,144-146,157-158,219,298
+src/renderer/src/components/settings/accounts/accounts-search.ts
+  s_82e64456502801::t_11180245a71773 15-18,200-223,244-246,254-256
+src/main/runtime/rpc/methods/client-events/client-events.ts
+  s_82e64456502801::t_11180245a71773 8,20-34,89,98,128-134,138-157
+  s_82e64456502801::t_de765ae2c62053 158-159
+src/main/jcode/hook-service.ts
+  s_82e64456502801::t_11180245a71773 19,44,47-50,55-56,59,62-63,131
+src/renderer/src/components/settings/accounts/accounts-copilot-search.ts
+  s_82e64456502801::t_11180245a71773 1-42
+src/renderer/src/components/sidebar/worktree-list/rows/SectionHeader.test.tsx
+  s_82e64456502801::t_11180245a71773 1-212
+src/renderer/src/components/browser-pane/stream-remote/remote-browser-guest-tools-transport.ts
+  s_82e64456502801::t_11180245a71773 37-40,77-79,153-161,210-212,214-216,218-223,235-238
+src/renderer/src/components/status-bar/usage/usage-headline-sections.ts
+  s_82e64456502801::t_11180245a71773 7,130-134
+  s_82e64456502801::t_bded2ec18bf4dd 135-137
+src/renderer/src/components/terminal-pane/pty-connection/startup/sleeping-record-access.ts
+  s_82e64456502801::t_11180245a71773 163-165,169,172-173
+src/shared/agent-hook-listener/configuration/agent-hook-question.ts
+  s_82e64456502801::t_11180245a71773 1-55
+src/main/copilot/copilot-managed-script.ts
+  s_82e64456502801::t_11180245a71773 1,5,23,28-29,52-65
+src/renderer/src/components/terminal-pane/pty-transport/pty-transport-types.ts
+  s_82e64456502801::t_11180245a71773 336-337
+src/main/daemon/launch/daemon-generation-liveness.ts
+  s_82e64456502801::t_11180245a71773 1-2,8-11,28,30,58-64,67,69-72,75,77,91,93-96,99-108,117,124-166,168
+src/renderer/src/components/sidebar/worktree-list/rows/SectionHeaderCollapseAffordance.tsx
+  s_82e64456502801::t_11180245a71773 1-39
+src/main/daemon/provider-relay/testing/relay-delivery-window-primitives.test.ts
+  s_82e64456502801::t_11180245a71773 1-27
+src/main/orcad/diagnostics/orcad-health.ts
+  s_82e64456502801::t_11180245a71773 170
+src/main/pi/rpc/rpc-session-adapter.ts
+  s_82e64456502801::t_11180245a71773 3,6,21-26,30,65,79,85-88,97-100,106,123
+src/shared/agent-status/presentation/agent-tab-title.test.ts
+  s_82e64456502801::t_11180245a71773 14-26
+src/main/antigravity/hook-raw-json-fields.ts
+  s_82e64456502801::t_11180245a71773 1-233
+src/main/runtime/orchestration/workers/lifecycle/lifecycle-reconciliation.ts
+  s_82e64456502801::t_11180245a71773 6,208-210,213,218
+src/renderer/src/components/settings/agents/AgentsPane.tsx
+  s_82e64456502801::t_11180245a71773 37,85-87,153-155
+src/main/runtime/agent-session/installation/structured-agent-session-runtime.ts
+  s_82e64456502801::t_11180245a71773 65-68
+src/renderer/src/components/right-sidebar/ai-vault/session-actions/ai-vault-session-resume-in-chat-workspace.test.ts
+  s_82e64456502801::t_11180245a71773 1-104
+src/renderer/src/components/task-page/github/listing/Filters.tsx
+  s_82e64456502801::t_11180245a71773 30-33,283-287
+src/shared/automations/scheduling/automation-schedule-spread.ts
+  s_82e64456502801::t_11180245a71773 1-53
+src/renderer/src/components/settings/accounts/providers/CopilotAccountsSection.fixture.tsx
+  s_82e64456502801::t_11180245a71773 1-70
+src/main/browser/extensions/installation/browser-extension-manifest.test.ts
+  s_82e64456502801::t_11180245a71773 1-36
+src/main/daemon/protocol/daemon-protocol-version.ts
+  s_82e64456502801::t_11180245a71773 2,29,69
+src/shared/agent-usage/display/usage-provider-windows.ts
+  s_82e64456502801::t_11180245a71773 1-5,17,38-40,56-57,89-91
+src/main/rate-limits/providers/copilot/copilot-cli-config.ts
+  s_82e64456502801::t_11180245a71773 1-219
+src/main/acp/session/start/acp-structured-handshake.ts
+  s_82e64456502801::t_11180245a71773 161-165
+src/main/automations/automation-trigger-runs.ts
+  s_82e64456502801::t_11180245a71773 24-30,63-71
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-attach-context.ts
+  s_82e64456502801::t_11180245a71773 31
+src/main/acp/shared-server/acp-shared-server.test.ts
+  s_82e64456502801::t_11180245a71773 1-825
+src/main/agent-hooks/installation/local-agent-hook-footprint.ts
+  s_82e64456502801::t_11180245a71773 1-136
+src/main/acp/shared-server/acp-shared-server.ts
+  s_82e64456502801::t_11180245a71773 1-316
+src/main/ipc/pty/host-env/inherited-orca-identity-env.ts
+  s_82e64456502801::t_11180245a71773 11,33-36
+src/main/native-chat/transcript-decoding/transcript-line-decoders-copilot.ts
+  s_82e64456502801::t_11180245a71773 1-137
+src/main/ai-vault/scanners/cursor/session-scanner-cursor-parser.ts
+  s_82e64456502801::t_11180245a71773 23-24,69-70,72,74-93,95-110
+src/main/native-chat/transcript-discovery/session-file-host-lookup.ts
+  s_82e64456502801::t_11180245a71773 1-80
+src/main/orcad/runtime-launch/orcad-startup-qualification.performance.test.ts
+  s_82e64456502801::t_11180245a71773 1-117
+src/main/runtime/orchestration/mailbox/structured-pointer/structured-mail-card-batch.ts
+  s_82e64456502801::t_11180245a71773 36,41
+src/cli/diagnostics/memory-snapshot-format.test.ts
+  s_82e64456502801::t_11180245a71773 62-75
+src/main/rate-limits/providers/deepseek/deepseek-fetcher.test.ts
+  s_82e64456502801::t_11180245a71773 1-141
+src/main/agent-launch/trust/execution-host-workspace-trust.ts
+  s_82e64456502801::t_11180245a71773 118
+src/main/runtime/orchestration/workers/lifecycle/worker-done-resend.ts
+  s_82e64456502801::t_11180245a71773 1-37
+src/main/claude/child-process/claude-agent-sdk-process-spawn.ts
+  s_82e64456502801::t_11180245a71773 18-21,122-123,138-149,151-153
+src/main/runtime/rpc/callers/rpc-caller-scope.ts
+  s_82e64456502801::t_11180245a71773 9
+src/preload/browser-system-dialogs.ts
+  s_82e64456502801::t_11180245a71773 41-42
+src/main/runtime/agent-session/environment/runtime-account-controller.ts
+  s_82e64456502801::t_11180245a71773 85-86
+src/main/runtime/orchestration/workers/approvals/antigravity-terminal-approval-security.test.ts
+  s_82e64456502801::t_11180245a71773 1-745
+src/renderer/src/components/terminal-pane/pty-connection/lifecycle/active-pane-pty-binding.ts
+  s_82e64456502801::t_11180245a71773 123
+src/renderer/src/components/github-project/slug-dialog/SlugDialogBody.tsx
+  s_82e64456502801::t_11180245a71773 20,108-109,112-113,116,118-119,122-132,134-135,140,143-144,147-155,162,185-186,196-198,309,315,321-326,380-382
+src/shared/agent-hook-listener/configuration/agent-status-hooks-setting.ts
+  s_82e64456502801::t_11180245a71773 4,8-15,37-38,45
+src/renderer/src/components/pull-request-page/conversation/tab.tsx
+  s_82e64456502801::t_11180245a71773 231
+src/renderer/src/components/terminal-pane/pty-connection/agent-identity/pane-agent-identity.ts
+  s_82e64456502801::t_11180245a71773 13,29-32,133-134,138-139,141,144,147-159,179-180,184-208,248,251,257-263,277,294
+src/main/managed-server/activation/orcad-activation-snapshot-capture.ts
+  s_82e64456502801::t_11180245a71773 1-55
+src/main/orcad/updates/orcad-remote-updater-staging.ts
+  s_82e64456502801::t_11180245a71773 1-315
+src/renderer/src/components/pull-request-page/comments/composer.test.tsx
+  s_82e64456502801::t_11180245a71773 1-92
+src/main/filesystem/local-file-io/filesystem-create-path.ts
+  s_82e64456502801::t_11180245a71773 9,12
+src/renderer/src/components/settings/accounts/AccountsPane.tsx
+  s_82e64456502801::t_11180245a71773 25,41,86,259,331-332,334-339,352,357,366,370,378-391
+src/shared/agent-status/presentation/agent-tab-title.ts
+  s_82e64456502801::t_11180245a71773 102-104
+src/shared/cli/windows-sandbox-cli-escalation.ts
+  s_82e64456502801::t_11180245a71773 1-5
+src/main/provider-relay/provider-relay-route.ts
+  s_82e64456502801::t_11180245a71773 2-5,19-20,32-78
+src/main/ipc/runtime-environments/subscriptions/remote-legacy-journal-retirement.ts
+  s_82e64456502801::t_11180245a71773 1-161
+src/main/acp/shared-server/acp-shared-server-lease-rpc.ts
+  s_82e64456502801::t_11180245a71773 1-143
+src/main/git/command-runner/process-capture/worker-exec-file.ts
+  s_82e64456502801::t_11180245a71773 34,37,68,71-78
+src/main/runtime/construction/runtime-service-state.ts
+  s_82e64456502801::t_11180245a71773 41-42,325-330,335-336,338-339,341
+src/renderer/src/components/settings/artifacts/ArtifactsSettingsPane.tsx
+  s_82e64456502801::t_11180245a71773 13-21,25-36,38,42,51-67,71-103,105,159,161-170,183,208
+mobile/src/worktree/project-sections/project-section-catalog.ts
+  s_82e64456502801::t_11180245a71773 11,14-34
+  s_82e64456502801::t_efb710561add57 35
+src/cli/runtime/serve/updates/testing/supervised-orcad-profile-fixture.ts
+  s_82e64456502801::t_11180245a71773 1-219
+src/main/managed-server/activation/orcad-activation-record.ts
+  s_82e64456502801::t_11180245a71773 172-174,177,192-193
+src/main/runtime/orchestration/mailbox/structured-pointer/restored-mail-admission.ts
+  s_82e64456502801::t_11180245a71773 1-15
+src/main/providers/foreground/windows/agent-process-headless.test.ts
+  s_82e64456502801::t_11180245a71773 1-67
+src/main/agent-hooks/server/server-status-hook-lifecycle.ts
+  s_82e64456502801::t_11180245a71773 160-162,164-167,183-186
+src/renderer/src/components/terminal-pane/pty-connection/agent-identity/foreground-process/pane-foreground-agent-routing-confirmation.test.ts
+  s_82e64456502801::t_11180245a71773 1-535
+src/main/startup/pty-startup/main-process-pty-startup.ts
+  s_82e64456502801::t_11180245a71773 36,157
+src/renderer/src/lib/agent-session/accounts/claude/claude-session-account-move.test.ts
+  s_82e64456502801::t_11180245a71773 34-38
+src/main/antigravity/antigravity-acp-permission-boundary.test.ts
+  s_82e64456502801::t_11180245a71773 83-105
+src/main/bots/tool-relay/bot-tool-relay-fronts.ts
+  s_82e64456502801::t_11180245a71773 33-35
+src/main/backend/core-runtime-startup-sidecars.ts
+  s_82e64456502801::t_11180245a71773 3,21-29
+  s_82e64456502801::t_d4d8395a9f3690 30
+src/shared/agent-session/options/catalog-providers/agent-session-option-catalog-copilot.test.ts
+  s_82e64456502801::t_11180245a71773 1-121
+src/main/github/client/check/get-pr-checks.test.ts
+  s_82e64456502801::t_11180245a71773 108-148
+src/renderer/src/components/bots/bot-session-open.test.ts
+  s_82e64456502801::t_11180245a71773 38,75,84,105,164,171-182
+  s_82e64456502801::t_f41cd300a80550 183
+src/shared/agent-launch/choices/agent-launch-dsh-overrides.test.ts
+  s_82e64456502801::t_a2388460a78f69 7
+  s_82e64456502801::t_11180245a71773 1-6,8-53
+src/main/workspaces/removal/local-worktree-removal-recovery.ts
+  s_82e64456502801::t_11180245a71773 21,180-184,187-192,194-198,200-213
+src/main/native-chat/conversation-files/native-chat-visuals-delivery.ts
+  s_82e64456502801::t_11180245a71773 15,89-93,95-98,103-104
+src/main/antigravity/hook-service.ts
+  s_82e64456502801::t_11180245a71773 10,12-15,18,36,39,43-45,81-97,147-151,161,163,171,175-176,184-185,211,235-246,248-263,265-269,271-283,286,289-293,295-319,321-322
+src/main/claude/hooks/claude-async-permission-request.ts
+  s_82e64456502801::t_11180245a71773 9-12
+src/main/runtime/orchestration/workers/approvals/terminal-worker-approval-holds.ts
+  s_82e64456502801::t_11180245a71773 23,38,78,92-93,344
+mobile/src/transport/rpc/rpc-session-liveness-watchdog.ts
+  s_82e64456502801::t_11180245a71773 54,89,92-93,98-99,103-109,113-114,119-120,123-133,152,162-163,165,219-223,230,265,285-286,294,296
+src/renderer/src/lib/agent-session/open/activate-ai-vault-structured-session.ts
+  s_82e64456502801::t_11180245a71773 26,28-31,33-38,42-43,79,81-84,86-90,96-97,99-109,111-132,147,150-164,172,187-188,195-199
+src/main/persistence/loading-store/store.ts
+  s_82e64456502801::t_11180245a71773 70,140-141
+src/main/rate-limits/service/service-explicit-provider-cycles.ts
+  s_82e64456502801::t_11180245a71773 4,6-7,88-94,261-301
+src/main/rate-limits/service/service-fetch-queue.ts
+  s_82e64456502801::t_11180245a71773 91-103,130-142,248-251,260-263
+src/main/command-code/hook-service.ts
+  s_82e64456502801::t_11180245a71773 45-46
+mobile/src/accounts/usage/ProviderBalanceRows.tsx
+  s_82e64456502801::t_11180245a71773 1-90
+src/main/native-chat/agent-session-wire/host/structured-agent-session-host.ts
+  s_82e64456502801::t_11180245a71773 33,250,351
+src/main/codex/hooks/reconciliation/codex-hook-reconcile.ts
+  s_82e64456502801::t_11180245a71773 1,75-79,99-102
+src/main/runtime/construction/orca-runtime-agent-transitions.ts
+  s_82e64456502801::t_11180245a71773 87
+src/main/rate-limits/service/service-fetch-targets.ts
+  s_82e64456502801::t_11180245a71773 7,271-279
+  s_82e64456502801::t_f6847be000f4e5 280-281
+src/main/agent-hooks/installation/managed-hook-script-footprint.ts
+  s_82e64456502801::t_11180245a71773 1-48
+src/main/grok/windows-grok-hook-script.ts
+  s_82e64456502801::t_11180245a71773 2-5,20
+src/main/agent-hooks/installation/local-agent-hook-account-footprint.test.ts
+  s_82e64456502801::t_11180245a71773 1-158
+native/orca-terminal-host/src/session.rs
+  s_82e64456502801::t_11180245a71773 25-37,692,731-740,946,1310,1314-1315,1323-1373,1744-1748,1795-1807,1895-1896,2065-2098
+  s_82e64456502801::t_f1b7457b1b8d2f 2099
+docs/assets/readme-downloads.svg
+  s_82e64456502801::t_11180245a71773 1-2,18-19
+src/main/runtime/terminal/launch/terminal-create-reveal.ts
+  s_82e64456502801::t_11180245a71773 62-64,87,93
+src/main/codex/trust/project-trust/codex-project-trust-worker-client.ts
+  s_82e64456502801::t_11180245a71773 19-20,148-157
+  s_82e64456502801::t_7239d5e85066b5 158-159
+src/renderer/src/components/browser-pane/annotate/browser-annotate-selection-overlays.tsx
+  s_82e64456502801::t_11180245a71773 1,58-80,99-100
+src/renderer/src/components/browser-pane/annotate/use-browser-grab-shortcuts.ts
+  s_82e64456502801::t_11180245a71773 183-186
+src/preload/api/agent-accounts/deepseek-credentials-bridge.ts
+  s_82e64456502801::t_11180245a71773 1-12
+src/renderer/src/components/settings/appearance/AppearanceStatusBarToggles.tsx
+  s_82e64456502801::t_11180245a71773 34-36
+src/renderer/src/components/status-bar/usage/UsageErrorAlert.tsx
+  s_82e64456502801::t_11180245a71773 6-8,19
+  s_82e64456502801::t_65a4e4cbbc752b 5
+src/main/filesystem/destination-serialized-local-rename.ts
+  s_82e64456502801::t_11180245a71773 2,4,10-13,34-62,70,83
+src/main/daemon/protocol/daemon-protocol-bump.test.ts
+  s_82e64456502801::t_11180245a71773 22-23
+src/main/managed-server/lifecycle/orcad-decommission-stop.ts
+  s_82e64456502801::t_11180245a71773 5-6,24-25,30,38-40,72-81
+  s_82e64456502801::t_c979aec8054aef 82
+src/main/rate-limits/providers/deepseek/deepseek-fetcher.ts
+  s_82e64456502801::t_11180245a71773 1-193
+src/main/native-chat/agent-session-journal/journal-domain-submission-admission.ts
+  s_82e64456502801::t_11180245a71773 23-24,26,52-53,82-88,93,222-223,247-250,252,259,261-270
+src/main/automations/automation-run-hang-recovery.test.ts
+  s_82e64456502801::t_11180245a71773 406-430,432-442
+src/main/bots/bot-structured-session-wiring.ts
+  s_82e64456502801::t_11180245a71773 220,227
+src/main/providers/foreground/windows/agent-process.ts
+  s_82e64456502801::t_11180245a71773 147,169,281-293
+src/renderer/src/components/status-bar/usage/usage-chip-title.ts
+  s_82e64456502801::t_11180245a71773 4,21-23
+src/renderer/src/components/status-bar/usage/usage-format-template.ts
+  s_82e64456502801::t_11180245a71773 11,95
+src/renderer/src/components/terminal-pane/host-state/terminal-pane-local-windows-conpty.ts
+  s_82e64456502801::t_11180245a71773 7-10,19,83-86
+src/main/native-chat/agent-session-journal/journal-sql-queue-read.ts
+  s_82e64456502801::t_11180245a71773 24,60
+src/main/runtime/workspaces/removal/workspace-removal.ts
+  s_82e64456502801::t_11180245a71773 145-146,203
+src/renderer/src/store/slices/usage/rate-limits.ts
+  s_82e64456502801::t_11180245a71773 16,19,67-75,94-101
+  s_82e64456502801::t_391ae162e1cfeb 102
+src/main/codex/trust/project-trust/codex-project-trust-worker-protocol.ts
+  s_82e64456502801::t_11180245a71773 6-7,27,39
+src/main/native-chat/agent-session-wire/operations/structured-agent-session-provider-switch-commit.ts
+  s_82e64456502801::t_11180245a71773 3,206-217
+src/main/acp/shared-server/acp-shared-server-lease.ts
+  s_82e64456502801::t_11180245a71773 1-314
+src/main/orcad/host-lifecycle/managed-stop/orcad-managed-stop-release-safety.test.ts
+  s_82e64456502801::t_11180245a71773 14,26-35,80,90-305
+  s_82e64456502801::t_03ef32b42b6a3d 306
+src/shared/file-search/search-match-line-parts.test.ts
+  s_82e64456502801::t_11180245a71773 1-20
+src/main/runtime/terminal/lifecycle/pty-registration.ts
+  s_82e64456502801::t_11180245a71773 171,176,178
+src/shared/file-search/search-match-line-parts.ts
+  s_82e64456502801::t_11180245a71773 2,21
+src/main/daemon/shell-readiness/terminal-shell-lifecycle-scanner.ts
+  s_82e64456502801::t_11180245a71773 2-5,118,131-134,225-230
+src/shared/agent-hook-listener/configuration/agent-hook-consent.ts
+  s_82e64456502801::t_11180245a71773 12-24,26-27,34-73,145-159
+src/shared/agent-hook-listener/transport/agent-hook-token-check.ts
+  s_82e64456502801::t_11180245a71773 1-13
+src/main/browser/extensions/requests/browser-extension-web-request-filter.ts
+  s_82e64456502801::t_11180245a71773 29-30
+src/main/agent-launch/trust/copilot-trust-jsonc.test.ts
+  s_82e64456502801::t_11180245a71773 1-101
+src/main/git/worktrees/removal/missing-worktree-registration-removal.ts
+  s_82e64456502801::t_11180245a71773 1-2,4-7,17,28-68,86-89,91-92,94-97,100,102-143,145-151,156-161,163-173,182-214
+src/main/rate-limits/service/service-antigravity-accounts.test.ts
+  s_82e64456502801::t_11180245a71773 27
+src/main/runtime/rpc/server/runtime-rpc-mobile-agent-session-methods.ts
+  s_82e64456502801::t_11180245a71773 19
+src/main/runtime/terminal/query/runtime-terminal-agent-presence.ts
+  s_82e64456502801::t_11180245a71773 2,7,49-50,124-125,190-191,209-210,220-226,237-243
+src/main/daemon/protocol/daemon-provider-relay-protocol.ts
+  s_82e64456502801::t_11180245a71773 6-13,20,33-34,92-95,147-152,162-163,387,400,407
+src/main/managed-server/install/orcad-host-transport.ts
+  s_82e64456502801::t_11180245a71773 42-43
+src/main/managed-server/install/orcad-remote-decommission.test.ts
+  s_82e64456502801::t_11180245a71773 1-294
+src/renderer/src/components/native-chat/NativeChatMessageList.tsx
+  s_82e64456502801::t_11180245a71773 354
+native/orca-terminal-host/tests/daemon_integration.rs
+  s_82e64456502801::t_11180245a71773 128,148,551,557,564,571,594,691,900,938,961-1344,1404,1413,1437,1446,1522-1550
+  s_82e64456502801::t_d219500b12df84 1551
+src/main/runtime/client/settings/runtime-client-settings-shape.ts
+  s_82e64456502801::t_11180245a71773 66-67,136
+src/main/automations/automation-tick-evaluation.ts
+  s_82e64456502801::t_11180245a71773 100-101
+src/main/codex/hooks/reconciliation/codex-hook-footprint.ts
+  s_82e64456502801::t_11180245a71773 1-131
+src/cli/specs/orchestration-worker-specs.ts
+  s_82e64456502801::t_11180245a71773 55-56,68
+src/main/codex/configuration/toml/config-toml-atomic-create-race.test.ts
+  s_82e64456502801::t_11180245a71773 1-66
+src/main/acp/transport/acp-pending-calls.ts
+  s_82e64456502801::t_11180245a71773 9,48-82,84
+src/main/codex/configuration/settings/codex-config-mirror-superseded.test.ts
+  s_82e64456502801::t_11180245a71773 1-56
+src/main/runtime/workspaces/removal/runtime-registered-local-worktree-removal.ts
+  s_82e64456502801::t_11180245a71773 4-5,91-92,107,146,152-155,163,167
+src/main/native-chat/agent-session-journal/journal-domain-queue-batch.ts
+  s_82e64456502801::t_11180245a71773 1-258
+src/main/runtime/rpc/methods/orchestration/worker/worker-approval-answer.ts
+  s_82e64456502801::t_11180245a71773 28,235
+src/main/workspaces/removal/worktree-removal-gitdir-identity.ts
+  s_82e64456502801::t_11180245a71773 242-243,246-279
+src/main/agent-hooks/installation/agent-hook-birth-proof.ts
+  s_82e64456502801::t_11180245a71773 1-113
+src/main/agent-hooks/installation/commands/windows-agent-hook-post-command.ts
+  s_82e64456502801::t_11180245a71773 5,11,13-27,30-36,42-57,59-66
+src/main/runtime/orchestration/mailbox/structured-pointer/structured-mail-card-admission.ts
+  s_82e64456502801::t_11180245a71773 30,58,71-73,150,214
+src/renderer/src/components/settings/appearance/appearance-status-bar-deepseek-toggle-search.ts
+  s_82e64456502801::t_11180245a71773 1-36
+src/main/acp/session/start/acp-structured-start.ts
+  s_82e64456502801::t_11180245a71773 29,37-38,54
+src/main/agent-launch/agent-launch-surface-factories.ts
+  s_82e64456502801::t_11180245a71773 19-23,143-153,158-167
+src/renderer/src/i18n/locales/pt.json
+  s_82e64456502801::t_11180245a71773 22184-22192,27486-27488
+src/main/agent-hooks/installation/agent-hook-birth-proof-pending.ts
+  s_82e64456502801::t_11180245a71773 1-19
+src/main/rate-limits/service/service-account-refresh.ts
+  s_82e64456502801::t_11180245a71773 114-115,119-130
+src/renderer/src/store/slices/settings/settings-owner-hydration-publication.ts
+  s_82e64456502801::t_11180245a71773 5-9,32-47,141-142,152-156
+src/shared/agent-hook-listener/listener-cache-types.ts
+  s_82e64456502801::t_11180245a71773 17,24-25
+src/main/runtime/rpc/methods/orchestration/worker/start/placement/explicit-worker-terminal-validation.ts
+  s_82e64456502801::t_11180245a71773 62-85
+src/main/antigravity/antigravity-acp-launch-spec.ts
+  s_82e64456502801::t_11180245a71773 67,220-224
+src/main/acp/shared-server/acp-shared-server-lease-state.ts
+  s_82e64456502801::t_11180245a71773 1-303
+docs/site/content/docs/browser/profiles.mdx
+  s_82e64456502801::t_11180245a71773 27
+src/main/claude/hook-service.ts
+  s_82e64456502801::t_11180245a71773 291-292,295-305,311
+src/main/acp/acp-dialects/antigravity-executor-error.test.ts
+  s_82e64456502801::t_11180245a71773 163-173
+src/main/mcp-servers/session-mcp-tools.ts
+  s_82e64456502801::t_11180245a71773 206-215,225
+src/main/persistence/loading-store/automation-state/automation-persistence.ts
+  s_82e64456502801::t_11180245a71773 56-57,263-269
+src/main/browser/extensions/installation/browser-extension-manifest.ts
+  s_82e64456502801::t_11180245a71773 98-99,101-110
+src/shared/automations/scheduling/automation-schedule-spread.test.ts
+  s_82e64456502801::t_11180245a71773 1-102
+src/renderer/src/components/native-chat/session/structured/delivery/use-structured-agent-session-delivery-notices.ts
+  s_82e64456502801::t_11180245a71773 8,35
+mobile/src/session/native-chat/input/session-options/MobileNativeChatModelSearchList.tsx
+  s_82e64456502801::t_11180245a71773 67-69
+src/main/runtime/terminal/launch/terminal-launch-result.ts
+  s_82e64456502801::t_11180245a71773 94
+src/main/runtime/workspaces/removal/runtime-unregistered-worktree-removal.ts
+  s_82e64456502801::t_11180245a71773 2,17,20,64-67,95,103-133,157
+src/main/ipc/worktrees/removal/dead-worktree-removal.test.ts
+  s_82e64456502801::t_11180245a71773 1-537
+src/main/native-chat/agent-session-journal/journal-sql-maintenance-owner.ts
+  s_82e64456502801::t_11180245a71773 3,30-33
+src/renderer/src/components/terminal-pane/pty-transport/ipc/ipc-pty-spawn-request.ts
+  s_82e64456502801::t_11180245a71773 17-18
+src/main/antigravity/remote-hook-install.ts
+  s_82e64456502801::t_11180245a71773 1-79
+src/main/browser/extensions/tabs-and-windows/browser-extension-tab-query.test.ts
+  s_82e64456502801::t_11180245a71773 5-20,22,25,30-33
+  s_82e64456502801::t_631fc2ffbb52ce 34
+src/cli/runtime/serve/updates/serve-orcad-pending-intent.ts
+  s_82e64456502801::t_11180245a71773 1-125
+src/main/automations/automation-scheduled-run-spread.test.ts
+  s_82e64456502801::t_11180245a71773 1-153
+src/main/acp/launch/acp-structured-launch-preparation.ts
+  s_82e64456502801::t_11180245a71773 12,162,187-196,198-202,204,206
+src/main/antigravity/hooks-json-bundle.ts
+  s_82e64456502801::t_11180245a71773 7,10,18-27,29-37,41,51-63,66-100,102-108,110-121,124-135,137-150,153-163,168-170,172,177-179,182,185,191-193,195-197,200-208,212-215,220-228,231-232,234
+src/main/runtime/integrations/linear/runtime-linear-read-commands.ts
+  s_82e64456502801::t_11180245a71773 11,34-36,138-140,181-183
+src/renderer/src/components/editor/blame/git-blame-presentation.test.ts
+  s_82e64456502801::t_11180245a71773 1-33
+src/renderer/src/components/status-bar/usage/UsageRosterPanel.tsx
+  s_82e64456502801::t_11180245a71773 13-14,20-23,25-26,51,107,115,130-131,243
+src/renderer/src/components/terminal-pane/pty-connection/pane-transport-options.ts
+  s_82e64456502801::t_11180245a71773 2,96-102,146
+src/main/acp/process/acp-structured-connection.ts
+  s_82e64456502801::t_11180245a71773 36-39
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-create-founding.ts
+  s_82e64456502801::t_11180245a71773 122-123,168-169
+src/main/acp/shared-server/acp-shared-server-lease-calls.ts
+  s_82e64456502801::t_11180245a71773 1-255
+src/main/agent-hooks/installation/agent-hook-footprint-file.ts
+  s_82e64456502801::t_11180245a71773 1-83
+src/main/managed-server/lifecycle/orcad-rollback-terminal-barrier.ts
+  s_82e64456502801::t_11180245a71773 8,36-37,39,49
+src/main/orcad/credentials/orcad-plaintext-credential-migration.ts
+  s_82e64456502801::t_11180245a71773 26,65
+mobile/src/transport/rpc/rpc-client-reconnect-schedule.ts
+  s_82e64456502801::t_11180245a71773 15,23,25,28,32-34,43-44,46,54-55,103,105-107,115-130,139-143,158-165,187,192-194
+  s_82e64456502801::t_a1f742dfab74f9 195
+src/main/codex/hooks/definitions/codex-hook-script.ts
+  s_82e64456502801::t_11180245a71773 5-8,11,23,25,41,80-82
+src/main/acp/acp-dialects/antigravity-executor-error.ts
+  s_82e64456502801::t_11180245a71773 15-16,35-36
+  s_82e64456502801::t_670a06d78b3a8e 37
+src/renderer/src/components/browser-pane/annotate/grab/browser-multi-select-flow.test.tsx
+  s_82e64456502801::t_11180245a71773 2-3,8,12-17,24-32,35-45,355-601
+src/main/provider-relay/provider-relay-durability.ts
+  s_82e64456502801::t_11180245a71773 1-11
+docs/reference/plugin-catalog.md
+  s_82e64456502801::t_79d375eaddaee8 118
+docs/reference/plugin-host-api.md
+  s_82e64456502801::t_3c5c4b1ce7a21c 5,15,32,38-39,51-53,104-107,111,247,295,303,330,375,378,399,407,415,823,831,839,847,861,877-880
+docs/reference/plugin-manifest.md
+  s_82e64456502801::t_5595a5cc5d11bc 5,84,163
+docs/reference/plugin-theme-tokens.md
+  s_82e64456502801::t_ad75ef76ddba26 47,62,68,71-72
+docs/schemas/plugins/orca-plugin.v2.schema.json
+  s_82e64456502801::t_6c9c4599a0840c 5,1146
+pnpm-lock.yaml
+  s_82e64456502801::t_8c13e04ef18583 199-200,233,736,12157,14768,16003
+src/main/jme/jme-connection-reply-update.test.ts
+  s_82e64456502801::t_b9a09aeee8e0c0 19
+src/renderer/src/i18n/locales/zh.json
+  s_82e64456502801::t_0d8d2a9305ae73 21421-21429,29265
+src/shared/git/remotes/git-fork-sync.ts
+  s_82e64456502801::t_92a883f3053979 144,146-147,149,151,240-251
+src/shared/git/worktrees/git-worktree-admin.ts
+  s_82e64456502801::t_29f309670fb7bd 100-101,108
+src/shared/native-chat/input/session-options/native-chat-model-search.ts
+  s_82e64456502801::t_486da4bf9ce509 12,30,33-34,41-46
+src/shared/native-chat/input/session-options/native-chat-session-option-labels.ts
+  s_82e64456502801::t_2d19c1630d6ebf 202,222
+src/shared/native-chat/native-chat-agent-support.ts
+  s_82e64456502801::t_419255a692a270 3,29-34,65
+src/shared/native-chat/settings/native-chat-usage-limit-auto-continue.ts
+  s_82e64456502801::t_5fe4d0a3930d33 2-3
+src/shared/native-chat/tools/native-chat-diff.test.ts
+  s_82e64456502801::t_b7b54c7724bdd0 1-40
+src/shared/native-chat/tools/native-chat-diff.ts
+  s_82e64456502801::t_ae4518cc06fa31 1,40,46-50,92-103,105,108,114,116,132-136,143-145,147,159,161,183-184,190
+src/shared/native-chat/transcript/continuation/native-chat-usage-limit-cut.ts
+  s_82e64456502801::t_5e39650dc002a3 12-15
+src/shared/native-chat/transcript/row-content/native-chat-reply-reveals.ts
+  s_82e64456502801::t_d8980e2a51939e 29-52
+src/shared/native-chat/transcript/turns/native-chat-background-task-run.ts
+  s_82e64456502801::t_3f9d56ffc443dd 15,64
+src/shared/orca-profiles/persisted-ui-state-types.ts
+  s_82e64456502801::t_3108b8405972fa 176,181-182
+src/shared/plugins/installation/plugin-git-arguments.ts
+  s_82e64456502801::t_1d0defa555357b 28-36,45,62-115
+src/shared/plugins/languages/protected-copy-keys.json
+  s_82e64456502801::t_d1ca4785cadafe 1241
+src/shared/plugins/workers/plugin-host-api-releases.ts
+  s_82e64456502801::t_7d6b4c7b96094f 29
+src/shared/plugins/workers/plugin-host-api-workspace-methods.ts
+  s_82e64456502801::t_6854ff6bdd488e 212,216-219,318
+src/shared/program-status/agent-status-projector.ts
+  s_82e64456502801::t_b5c57d86cfe4ea 30
+src/shared/remote-runtime/orcad-distribution/local-build-compatibility-contract.ts
+  s_82e64456502801::t_ed28152b6c96ac 6,10
+src/shared/remote-runtime/orcad-distribution/orcad-health-types.ts
+  s_82e64456502801::t_a04eda05f0a772 64
+src/shared/remote-runtime/orcad-distribution/orcad-profile-preflight.ts
+  s_82e64456502801::t_51eba9f10bdc7c 6-7,29-42
+src/shared/remote-runtime/orcad-lifecycle/orcad-stop-request.ts
+  s_82e64456502801::t_4f8dcb5d27e265 29,31-45,60
+src/shared/remote-runtime/orcad-lifecycle/orcad-terminal-census.ts
+  s_82e64456502801::t_bb375819b29870 62-63
+src/shared/remote-runtime/protocol/electron-remote-runtime-client-capabilities.ts
+  s_82e64456502801::t_f51dc298ed2b79 108,204
+src/shared/remote-runtime/protocol/legacy-journal-retirement-relay.ts
+  s_82e64456502801::t_6e5559d5c12275 1-9
+src/shared/remote-runtime/protocol/orcad-runtime-capabilities.ts
+  s_82e64456502801::t_84eb0cdef76809 3,53
+src/shared/remote-runtime/serve-supervisor/orcad-supervised-update-handoff.ts
+  s_82e64456502801::t_126c75c5b06198 7,37-45,50-53,142-154
+src/shared/rpc-contract/accounts/accounts-params.ts
+  s_82e64456502801::t_7c78c50322b1ea 131
+src/shared/rpc-contract/accounts/agent-hooks-params.ts
+  s_82e64456502801::t_2909796eb01696 27-39
+src/shared/rpc-contract/client-ui/client-events-params.ts
+  s_82e64456502801::t_41bd6293822de3 19-26
+src/shared/rpc-contract/client-ui/client-settings-params.ts
+  s_82e64456502801::t_a40c34b78e2f4e 154
+src/shared/rpc-contract/client-ui/client-ui-status-bar-params.ts
+  s_82e64456502801::t_172c36acfe4979 14,17,47,49-50,68,71
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_82e64456502801::t_ebcc82be2bcbd8 354-359,655,1252-1265,1506-1508,1551,1554,1590,2848
+src/shared/rpc-contract/structured-agent-session/structured-agent-session-core-params.ts
+  s_82e64456502801::t_eaa7e0ae19507c 194-207
+src/shared/sidebar-list/feed/sidebar-feed-rows.ts
+  s_82e64456502801::t_40b6bee61c3cef 221,287-288,304-305
+src/shared/sidebar-list/hosts/host-section-group-placement.test.ts
+  s_82e64456502801::t_cbbf931b6a1a19 1-188
+src/shared/sidebar-list/hosts/host-section-header-path.ts
+  s_82e64456502801::t_f9944cfa974f75 1-101
+src/shared/sidebar-list/hosts/host-section-rows.ts
+  s_82e64456502801::t_f304a40a093b9b 19-24,106-107,129-130,135-139,147-176,185,200-203,205,210,271-272,277-287,317-322
+src/shared/sidebar-list/hosts/project-group-host-ids.ts
+  s_82e64456502801::t_b59c2d78d42187 1-49
+src/shared/sidebar-list/row-types.ts
+  s_82e64456502801::t_84a9de04d7c0c3 179-180
+src/shared/sidebar-list/sidebar-row-plan.ts
+  s_82e64456502801::t_be19ffac38f560 16,53,293-295
+src/shared/source-control/checks/gitlab/gitlab-job-log-excerpt.test.ts
+  s_82e64456502801::t_6bae2145d711fa 1-37
+src/shared/source-control/checks/gitlab/gitlab-job-log-excerpt.ts
+  s_82e64456502801::t_b81628ad411906 5-7,27-41,48-51
+src/shared/status-bar/status-bar-defaults.ts
+  s_82e64456502801::t_4757e29bdc2a83 13,16,31,34
+src/shared/status-bar/status-bar-usage-format.ts
+  s_82e64456502801::t_a258c1c6a1a6ce 14,16-17
+src/shared/terminal-themes/terminal-theme-selection.ts
+  s_82e64456502801::t_395199fc43d063 104-124,138
+src/shared/terminal/input/copilot-composer-draft.ts
+  s_82e64456502801::t_b5166987c83f5a 1-19
+src/shared/terminal/links/terminal-http-url-extraction.test.ts
+  s_82e64456502801::t_d6ed94cf05ba64 1-44
+src/shared/terminal/links/terminal-http-url-extraction.ts
+  s_82e64456502801::t_a28be457dfac9a 78,80-90,93,98-120
+src/shared/terminal/output/terminal-osc133-app-zone.test.ts
+  s_82e64456502801::t_3721ce29cc33c1 1-34
+src/shared/terminal/output/terminal-osc133-command-finished.ts
+  s_82e64456502801::t_90f72395711aea 50-55,61-74,92-93,128,133,149
+src/shared/text/format-bytes.ts
+  s_82e64456502801::t_739ed18d3a3bcd 39-53
+src/shared/text/prose-url-boundary.ts
+  s_82e64456502801::t_6c988cfb57ab84 8-9,12-18,20,22-30,32-33
+src/shared/ui-chrome/ui-chrome-types.ts
+  s_82e64456502801::t_e8ee0ce0b99500 74,77
+src/shared/workspace-setup/setup-script-import-parsers.ts
+  s_82e64456502801::t_2adb4ae2db6502 15-20,26,39
+src/shared/workspace-setup/setup-script-package-manager-suggestion.ts
+  s_82e64456502801::t_6f3b384cae2b1e 6,26
+src/shared/wsl-move/wsl-move-ui-dispositions.ts
+  s_82e64456502801::t_2bb786f4c56d7f 209-210
+src/wsl-guest/agent-hooks/server/agent-hook-request.ts
+  s_82e64456502801::t_548a1ee7c59105 8,57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5b47d68040ea7db458d537ee8ce4dcb9ae07979f",
+  "prompts": {},
+  "sessions": {
+    "s_82e64456502801": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23c3b-263d-7131-9440-6c66df8dfed8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

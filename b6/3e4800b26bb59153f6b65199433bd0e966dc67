@@ -1,0 +1,60 @@
+src/main/ipc/runtime-environments/runtime-environment-support-send.ts
+  s_9f87ee339ae146::t_dc0334aa48cbb1 11-14,29,38-50
+src/main/runtime/runtime-rpc-account-relay-transport.test.ts
+  s_9f87ee339ae146::t_5c760983f19302 9,19-22,57-59,65-72,77-84,97-98,130-131,298,305,314-315,318-319,331-332,339-345,428-430
+  s_9f87ee339ae146::t_a09ed0f2b3181d 317
+  s_9f87ee339ae146::t_df30b402acaf44 316,325,333
+  s_9f87ee339ae146::t_6276cd9a6c0522 73-76,85-96,105-109,299-304,306-313,320-324,326-330,334-338
+src/main/ipc/runtime-environments/runtime-environment-call-policy.ts
+  s_9f87ee339ae146::t_dc0334aa48cbb1 3,12
+src/main/ipc/runtime-environments/runtime-environment-request-connections.test.ts
+  s_9f87ee339ae146::t_df7787d0848a36 42-45,48-55,58-63,65-67,70-73,78-80,96-103,122-129,135-146,156-181
+  s_9f87ee339ae146::t_ce8e35b77f8786 17,23,40-41,46-47,56-57,64,68-69,74-77,81-95,104-121,130-134,147-155,182-185
+src/main/ipc/runtime-environments/runtime-environment-shared-control-policy.ts
+  s_9f87ee339ae146::t_bf88de21239cc6 18-32,36,60
+  s_9f87ee339ae146::t_a4b40c485e212c 48-54,61-62,64-65
+  s_9f87ee339ae146::t_6676711c9f3d51 6-17,33-35,37-47,55-59,63,66-75
+src/main/ipc/runtime-environments/runtime-environment-runtime-pinned-send.ts
+  s_9f87ee339ae146::t_dc0334aa48cbb1 10-12,29,83-84
+  s_14ce6e44274e30::t_e33682a81ec269 9
+src/main/runtime/runtime-rpc/runtime-rpc-lifecycle.ts
+  s_9f87ee339ae146::t_f1f9e1c1455e6f 277-282
+  s_9f87ee339ae146::t_dc0334aa48cbb1 41,304
+src/main/runtime/rpc/methods/runtime-environment-gateway.ts
+  s_9f87ee339ae146::t_f6b188cae92f23 42
+  s_9f87ee339ae146::t_dc0334aa48cbb1 40-41,43-49
+src/main/ipc/runtime-environments/runtime-environment-transport-routing.ts
+  s_9f87ee339ae146::t_dc0334aa48cbb1 123,141,158,167,169-170
+src/main/ipc/runtime-environments/runtime-environment-request-connections.ts
+  s_9f87ee339ae146::t_939681fc8b4543 232
+  s_9f87ee339ae146::t_bf88de21239cc6 23-25,28,314
+  s_9f87ee339ae146::t_025b5c48f491ea 90-93,147-148,150,168-169,171,221-226,228-231,233-240,276-277,280-307
+  s_9f87ee339ae146::t_816be58c374dc1 216-217
+  s_9f87ee339ae146::t_df30b402acaf44 22,26-27,311-313,316-317
+src/main/ipc/runtime-environments/runtime-environment-support-routing.ts
+  s_9f87ee339ae146::t_dc0334aa48cbb1 36,94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b63e4800b26bb59153f6b65199433bd0e966dc67",
+  "prompts": {},
+  "sessions": {
+    "s_14ce6e44274e30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b063-6279-7f70-b61d-0f250fa0003f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    },
+    "s_9f87ee339ae146": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1af05-9f1b-7dc3-bc07-d051b9d0f0a4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Orca Test <test@orca.invalid>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+src/renderer/src/components/multica/roles/role-configuration-panel.tsx
+  s_744e0d3e45e672::t_04d765119dd89f 58,106,113,199
+  s_744e0d3e45e672::t_f03213c45e6379 41
+src/renderer/src/components/multica/roles/role-advanced-settings.tsx
+  s_744e0d3e45e672::t_acda2e0eb26857 226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2ca3fc344e9b1cc16a34ce2bce6a37a957df7651",
+  "prompts": {},
+  "sessions": {
+    "s_744e0d3e45e672": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "54eda524-f342-4b6a-876d-81d7bf415d36",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

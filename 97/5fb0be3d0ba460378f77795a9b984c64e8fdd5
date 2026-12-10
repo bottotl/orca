@@ -1,0 +1,59 @@
+config/main-blocking-worker-entries.json
+  s_b39dfd14b2758d::t_27516b808acd94 2
+config/scripts/orcad-distribution/jd-tools/package-jd-npm-bundle.mjs
+  s_b39dfd14b2758d::t_a218b71e95551c 12,80-87,108,116-120
+src/main/mac-shared-node/mac-member-agent-policy.ts
+  s_b39dfd14b2758d::t_164461bd8f8f2a 8
+src/main/mac-shared-node/mac-member-agent-tools.ts
+  s_b39dfd14b2758d::t_c3e7147ecd652c 1-60
+src/main/mac-shared-node/mac-member-instance-layout.ts
+  s_b39dfd14b2758d::t_d38dc38e5021cd 3,112,118-119,121-123,129
+src/main/mac-shared-node/mac-member-launchd.ts
+  s_b39dfd14b2758d::t_1eb0961206c387 66,89,205-208,215,219-228
+src/main/mac-shared-node/mac-member-launcher.ts
+  s_b39dfd14b2758d::t_da4a5dcf041e17 2,11-19,23-25,29,81-82,104-110,112-131,134,136,140,142-185
+src/main/mac-shared-node/mac-member-runtime.test.ts
+  s_b39dfd14b2758d::t_f1d9a358abba67 125-126,129-141
+src/main/mac-shared-node/mac-member-runtime.ts
+  s_b39dfd14b2758d::t_2db932e3b1b7c9 8,10,12,24-51,83-95,101,103
+src/main/mac-shared-node/mac-shared-node-agent.ts
+  s_b39dfd14b2758d::t_4869e2183c4745 60,193-194,226
+src/main/mac-shared-node/mac-shared-node-desktop.ts
+  s_b39dfd14b2758d::t_98ea0533fb473a 1-2,20-22,36-37,53,76-81
+src/main/orcad/orcad-local-serve-selection-entry.ts
+  s_b39dfd14b2758d::t_942079c4197197 6,25-36
+src/main/persistence/loading-store/profile-preferences/profile-preferences.ts
+  s_b39dfd14b2758d::t_1eb9d5a23102f5 6,78-81,84
+src/main/runtime/agent-session/protection/host-joycode-credential.ts
+  s_b39dfd14b2758d::t_9a7621e0d3b2c9 1-8
+src/main/runtime/agent-session/protection/joycode-runtime-models.ts
+  s_b39dfd14b2758d::t_f4a80fbfde7484 8-9,12
+src/main/runtime/agent-session/protection/joycode-runtime-protection.ts
+  s_b39dfd14b2758d::t_6a04baafa4b4a8 5,71
+src/main/runtime/terminal/launch/runtime-agent-terminal-joycode-channel.ts
+  s_b39dfd14b2758d::t_efaa1ddfc47114 7,12
+src/shared/joycode-runtime-client.test.ts
+  s_b39dfd14b2758d::t_af84508cc7853d 3-5,7-10,22-50
+src/shared/joycode-runtime-client.ts
+  s_b39dfd14b2758d::t_f95af3226d9080 25-33,40-42,61-63
+src/shared/mac-shared-node/mac-member-codex-package.ts
+  s_b39dfd14b2758d::t_8cd1fde1651475 1-2
+src/shared/remote-runtime/serve-supervisor/orcad-local-serve-selection.ts
+  s_b39dfd14b2758d::t_afe54c18a4fbb0 9-11,13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "975fb0be3d0ba460378f77795a9b984c64e8fdd5",
+  "prompts": {},
+  "sessions": {
+    "s_b39dfd14b2758d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25df8-a449-7573-932c-4114b92d3d0c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

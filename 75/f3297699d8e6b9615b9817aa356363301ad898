@@ -1,0 +1,18 @@
+resources/skills/current-manifest.json
+  h_584706edc6ca75 92,96,99-101,108,112,115-117,124,128,131-133,140,144,147-149
+resources/skills/released-digests.json
+  h_584706edc6ca75 75-76,79-80,83,87
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  h_584706edc6ca75 19-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "75f3297699d8e6b9615b9817aa356363301ad898",
+  "prompts": {},
+  "humans": {
+    "h_584706edc6ca75": {
+      "author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

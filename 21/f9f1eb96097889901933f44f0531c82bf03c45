@@ -1,0 +1,44 @@
+src/shared/bots/bot-template-view.ts
+  s_0f45175276ceee::t_7765e0c9cc2470 3,38
+src/main/bots/bot-template-skill-text.ts
+  s_0f45175276ceee::t_7dfacbb212dfa9 8-9,25
+src/renderer/src/i18n/en-runtime-required.json
+  h_3e97fd1e211a54 3780
+  s_0f45175276ceee::t_563fc0a30d9c4c 3781
+src/shared/bots/bot-templates.ts
+  s_0f45175276ceee::t_6d3cda30168bb6 11-14,57
+src/renderer/src/components/group-chat/GroupOxygenSeInviteDialog.tsx
+  s_0f45175276ceee::t_e2c9d00c8dc606 58,60-61
+src/shared/bots/bot-template-catalog/ose-expert-bridge.ts
+  s_0f45175276ceee::t_2eaf754867e476 5,11,18-22,31,33
+src/main/bots/bot-template-skills/oxygense-dispatch.ts
+  s_0f45175276ceee::t_a57c3fe929fc30 1-43
+src/main/bots/sharing/bot-share-create.test.ts
+  s_0f45175276ceee::t_8abcefafc55a55 1,15,20-21,381-398
+src/main/bots/bot-preamble.ts
+  s_0f45175276ceee::t_34e9f5597ecf26 17,41
+mobile/src/i18n/locales/en.json
+  s_0f45175276ceee::t_d456cddaf14b2a 7789
+mobile/src/i18n/locales/zh.json
+  s_0f45175276ceee::t_d42992ec924508 7829
+src/renderer/src/i18n/locales/en.json
+  s_0f45175276ceee::t_ec6a1c5381ec80 38020
+src/renderer/src/i18n/locales/zh.json
+  s_0f45175276ceee::t_9eca2c1433a4c0 29404
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "21f9f1eb96097889901933f44f0531c82bf03c45",
+  "prompts": {},
+  "sessions": {
+    "s_0f45175276ceee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2626e-0832-7433-8361-d5ab508d9526",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

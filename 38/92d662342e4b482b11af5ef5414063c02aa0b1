@@ -1,0 +1,19 @@
+electron.vite.config.ts
+  s_3a03d5852c04a3::t_d9d258557c6961 255-256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3892d662342e4b482b11af5ef5414063c02aa0b1",
+  "prompts": {},
+  "sessions": {
+    "s_3a03d5852c04a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b19-1317-7ac2-b28c-d3f349946aea",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

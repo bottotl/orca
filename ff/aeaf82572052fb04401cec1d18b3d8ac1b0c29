@@ -1,0 +1,40 @@
+src/main/mac-shared-node/mac-member-launchd.ts
+  s_068a48c2c0244d::t_85e1d60d54a48c 62-63,91-92
+  s_068a48c2c0244d::t_25b25afa3ebc98 62-63,91-92
+src/main/mac-shared-node/mac-member-launcher.ts
+  s_068a48c2c0244d::t_4904b9e7733172 2,18,91
+  s_068a48c2c0244d::t_3f9652943232b4 2,18,91
+src/main/mac-shared-node/mac-member-runtime.test.ts
+  s_068a48c2c0244d::t_0c00476a77bd83 1-183
+src/main/mac-shared-node/mac-member-runtime.ts
+  s_068a48c2c0244d::t_0ddd78f731b61c 1-78
+  s_068a48c2c0244d::t_c193ec52ecf246 1-78
+src/main/mac-shared-node/mac-shared-node-desktop.ts
+  s_068a48c2c0244d::t_904a1daa5b3c5b 2-3
+  s_068a48c2c0244d::t_a48bdd8a27f55e 2-3
+src/main/mac-shared-node/mac-shared-node.test.ts
+  s_068a48c2c0244d::t_18319960ed3c2a 94-95,134-135
+  s_068a48c2c0244d::t_2831602e5a21bb 94-95,134-135
+src/renderer/src/components/settings/accounts/orca/MacSharedNodeSettings.fixture.tsx
+  s_068a48c2c0244d::t_d8bcb8d0891161 1-58
+src/renderer/src/components/settings/accounts/orca/MacSharedNodeSettings.tsx
+  s_068a48c2c0244d::t_de5baace983aab 14,33,80,84,86,92-93,165-173,175,179,191,195,201-203
+tests/tools/mac-shared-node-rendered/run.mjs
+  s_068a48c2c0244d::t_da2a3f3961311d 1-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ffaeaf82572052fb04401cec1d18b3d8ac1b0c29",
+  "prompts": {},
+  "sessions": {
+    "s_068a48c2c0244d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25513-fb84-7842-a68a-e53fe184cf6e",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

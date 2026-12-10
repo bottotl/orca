@@ -1,0 +1,23 @@
+src/main/bots/bot-first-run-rules.ts
+  s_0f45175276ceee::t_3661b406bda0cd 2,12
+src/shared/bots/bot-template-catalog/ose-expert-bridge.ts
+  s_0f45175276ceee::t_ff6e39df9b65cd 6
+src/shared/bots/bot-templates.ts
+  s_0f45175276ceee::t_d3e763097a1a1f 13-15,170-172,174-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0bfb44e30e92c0510516536e85ebd0e9bc481725",
+  "prompts": {},
+  "sessions": {
+    "s_0f45175276ceee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2626e-0832-7433-8361-d5ab508d9526",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

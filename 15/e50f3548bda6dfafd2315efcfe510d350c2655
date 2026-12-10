@@ -1,0 +1,2319 @@
+.github/actions/build-bun-aot-runtime-asset/action.yml
+  s_9d4d07d405defd::t_af2271bdea4347 1-48
+config/electron-builder.config.cjs
+  s_9d4d07d405defd::t_2853481054d049 139-146,192-199,395-400,683,690-692
+config/jenkins/baymax/verify-desktop-start.mjs
+  s_9d4d07d405defd::t_144a2ac5360969 1-2,5-6,14,37,69-71,95-101,103-129,145-227
+config/main-blocking-helper-baseline.txt
+  s_9d4d07d405defd::t_2014f7fb25add5 720,1748
+config/main-blocking-worker-entries.json
+  s_9d4d07d405defd::t_f62a18e1ddae49 2
+config/packaged-runtime-node-modules.cjs
+  s_9d4d07d405defd::t_d50e3749ddfaa7 134,654
+config/scripts/assets/gitlab-emoji-names/generate-gitlab-emoji-names.mjs
+  s_9d4d07d405defd::t_8619fc9d4077f9 1-73
+config/scripts/desktop-build/build-desktop-bun-aot-runtime.mjs
+  s_9d4d07d405defd::t_6cb34ffc33d71f 39,41-44,91-92,94-96
+config/scripts/desktop-distribution/nsis/replace-cached-nsis-elevate.mjs
+  s_9d4d07d405defd::t_e0d82f635e0db5 5,193-261,263-268,271-288,290
+config/scripts/desktop-distribution/windows/preflight-windows-signing.mjs
+  s_9d4d07d405defd::t_621e20dabdb128 1-302
+config/scripts/desktop-distribution/windows/preflight-windows-signing.test.mjs
+  s_9d4d07d405defd::t_011c0d993b10c0 1-185
+config/scripts/desktop-distribution/windows/verify-windows-installer-archive.cjs
+  s_9d4d07d405defd::t_7e9c7820418760 1-199
+config/scripts/desktop-distribution/windows/verify-windows-installer-archive.test.mjs
+  s_9d4d07d405defd::t_a28d2ffe3a9e94 1-133
+config/scripts/desktop-distribution/windows/windows-inner-signing-batch.mjs
+  s_9d4d07d405defd::t_564ab0546ceb41 131-162,185,187,236-241,264-265,272-301,304-310,355,364
+config/scripts/desktop-distribution/windows/windows-inner-signing-batch.test.mjs
+  s_9d4d07d405defd::t_4181d76cf84b0d 3,8,14-20,55-115,140,161-165,192-202,211-215,217-218,224-225,229-237,249-250,254,256-257,261-313,328,333,336,339,345,356-361,377,380-403,405-406,409-421,424,431-439,441-450,455-457,459-486
+config/scripts/desktop-distribution/windows/windows-pe-short-version.cjs
+  s_9d4d07d405defd::t_38a06f0de32032 1-53
+config/scripts/desktop-distribution/windows/windows-signed-pe-r2-cache.mjs
+  s_9d4d07d405defd::t_f573e9654f597c 1-395
+config/scripts/desktop-distribution/windows/windows-signed-pe-r2-cache.test.mjs
+  s_9d4d07d405defd::t_dd33f0a877bf51 1-357
+config/scripts/desktop-distribution/windows/windows-signed-pe-r2-http.mjs
+  s_9d4d07d405defd::t_3ef58e56dbf132 1-443
+config/scripts/orcad-distribution/jd-tools/package-jd-npm-bundle.mjs
+  s_9d4d07d405defd::t_1cc51376403b44 12,80-87,108,116-120
+config/scripts/orcad-distribution/template/verify-packaged-orcad-template.cjs
+  s_9d4d07d405defd::t_cccf06928d8606 114-139,158-230,264,296,350,353-360,362,466
+config/scripts/runtime-verification/packaged-main/packaged-runtime-prune.test.mjs
+  s_9d4d07d405defd::t_4da14b2a2aafac 162-178
+config/scripts/telemetry/create-bun-aot-posthog-dashboard.mjs
+  s_9d4d07d405defd::t_75214d4b17669c 1-151
+config/scripts/upstream-sync/list-retired-conflict-candidates.mjs
+  s_9d4d07d405defd::t_1148c7159b5664 1-117
+config/scripts/upstream-sync/merge-locale-catalogs.mjs
+  s_9d4d07d405defd::t_94352d372ebc2f 22-23,29,46-137,171-174,178-181,213-217
+config/scripts/windows-package-architecture.test.mjs
+  s_9d4d07d405defd::t_60e994196b94f9 26,33-37
+config/windows-package-architecture.cjs
+  s_9d4d07d405defd::t_62ef85f42256ee 29,31
+docs/assets/readme-downloads.svg
+  s_9d4d07d405defd::t_7b93a7ce481621 1-2,18-19
+docs/connectors/telegram.md
+  s_9d4d07d405defd::t_7366f797442afc 1-36
+docs/site/content/docs/cli/reference.mdx
+  s_9d4d07d405defd::t_6617ab8e70179f 501-516
+docs/site/content/docs/settings.mdx
+  s_9d4d07d405defd::t_2b0bae3acd7232 210
+docs/site/content/docs/terminal.mdx
+  s_9d4d07d405defd::t_bc8ae7dded93f3 186-187
+docs/site/src/components/layout/site-chrome.json
+  s_9d4d07d405defd::t_c812bfd6eef400 21
+docs/site/src/lib/docs-jsonld.ts
+  s_9d4d07d405defd::t_533145c97e79d0 7,14-21
+docs/telemetry/bun-aot-rollout-dashboard.md
+  s_9d4d07d405defd::t_fe2d4af3db24b9 1-35
+docs/upstream-sync-prompt.md
+  s_9d4d07d405defd::t_bfab63718b7503 61,70-74,79-84
+mobile/src/bots/MobileBotHomeRow.tsx
+  s_9d4d07d405defd::t_5104594755c6fd 9,99-101,127,130,422
+mobile/src/bots/MobileBotsSectionHeader.tsx
+  s_9d4d07d405defd::t_8d428bfba8fe9d 3,5-9,15,19,142-203,235-252
+mobile/src/bots/MobileConnectorSourceIcon.tsx
+  s_9d4d07d405defd::t_97334990588ae6 35-37,46-47,130-136
+mobile/src/bots/connectors/MobileBotGitHubSetup.tsx
+  s_9d4d07d405defd::t_d00ad17ea3de71 239,241-242,244-252,254
+mobile/src/bots/connectors/phone-connector-needs.ts
+  s_9d4d07d405defd::t_6cf2875ae35518 50
+mobile/src/bots/host-bot-entries.ts
+  s_9d4d07d405defd::t_e4a4241429c14d 62-63,274
+mobile/src/bots/host-bot-list-opens-store.ts
+  s_9d4d07d405defd::t_740b8e5752defd 1,3-4,6-10,12-14,17-20,22-23,26-28
+mobile/src/bots/host-bot-row-facts.ts
+  s_9d4d07d405defd::t_011ec0a1418d56 36-37
+mobile/src/bots/host-bot-sections.ts
+  s_9d4d07d405defd::t_7fa98d85c0483e 16,192-205,207-208,219,227-261
+mobile/src/bots/mobile-bot-row-line.ts
+  s_9d4d07d405defd::t_2b0891a12b359e 103-116
+mobile/src/bots/use-host-bot-chat-trees.ts
+  s_9d4d07d405defd::t_3f6fdc43e5e82d 34,46,53,55,79,90
+mobile/src/bots/use-host-bot-sections.ts
+  s_9d4d07d405defd::t_f4ee6bd8123d07 20-21,41-47,53,58,71,75,85,89,100-122
+mobile/src/bots/use-mobile-bots-list-parts.tsx
+  s_9d4d07d405defd::t_9b6c70ba0a4676 1,6,12,16,32-33,41-49,113-120,136
+mobile/src/components/composer-input/MessageBox.tsx
+  s_9d4d07d405defd::t_ae58cc512ed5cb 12,103-104
+mobile/src/components/markdown/parsing/mobile-markdown-callouts.test.ts
+  s_9d4d07d405defd::t_04b0502d4e0932 1-58
+mobile/src/components/markdown/parsing/mobile-markdown-tree.ts
+  s_9d4d07d405defd::t_f17aa26667abf1 236-240
+mobile/src/host-screen/use-host-screen-controller.ts
+  s_9d4d07d405defd::t_7560bf578dcc7c 186,192,208
+mobile/src/host-screen/workspace-list/host-workspace-list.tsx
+  s_9d4d07d405defd::t_10c9aff1cc8d55 238-245
+mobile/src/host-screen/workspace-options/workspace-options-sheet.tsx
+  s_9d4d07d405defd::t_59e263c27eb8f1 30,98-104,183-197,267-278
+mobile/src/i18n/en-runtime-required.json
+  s_9d4d07d405defd::t_69b9a775d188a3 875-876,1875-1876
+mobile/src/i18n/locales/de.json
+  s_9d4d07d405defd::t_c0d8e087ed88a6 25-29,64,79-80,95-96,124-126,133,145-153,167,203-208,252-264,282-283,369,378,384-387,417-418,493-494,500,505-507,518,529-530,533,553-554,614,618,625-626,630,632,759,779,790-791,798,802,805,825-833,1216-1217,1231,1245,1251-1254,1269-1270,1329-1333,1375-1379,1392,1397,1411,1444-1448,1458,1469-1470,1485-1486,1498,1506,1527-1528,1571-1572,1579-1580,1607,1611-1612,1631,1635,1643-1644,1649,1692-1699,1708,1727,1734,1801-1803,1825,1833,1867-1879,1893,1915-1921,1946,1955-1960,2028,2038,2046-2048,2053,2062,2069,2099-2126,2217-2227,2237-2247,2256-2258,2263,2377,2385-2386,2393,2430-2431,2447,2449-2450,2476-2477,2483,2515-2517,2575-2580,2594-2596,2606,2624-2629,2669-2673,2679,2698-2699,2705,2844-2858,2904,2911,2917-2918,2921,3011-3022,3045,3048,3064-3065,3144-3145,3164,3170,3196,3252-3253,3259,3280,3282,3285,3352,3401-3405,3430-3432,3439,3465,3471,3494-3500,3649,3696,3707,3720,3725,3753-3756,3794-3805,3811-3812,3815,3860,3862,3882-3884,3890,3894-3895,3902-3912,3943,4012-4022,4036-4037,4148-4149,4155,4178-4179,4181,4184,4322-4323,4523,4533,4684-4719,4823-4828,4840,4896,4901,4950,4956,5073-5074,5090,5115,5120,5261-5270,5305-5306,5349-5353,5393,5398-5401,5450,5577-5619,5673-5674,5935-5938,5944,5948,5951-5952,5954,5956,5959,5964-5969,5973-5979,5981,6027-6028,6030,6032-6033,6043,6053-6068,6077-6078,6080-6081,6083-6086,6102-6104,6106-6121,6123,6152-6165,6174-6175,6187,6224,6229,6232-6233,6235-6240,6248-6252,6309-6312,6320-6328,6391-6397,6442-6446,6460-6475,6483-6489,6773,6775,6881,6904,6908-6911,6919,6968,6971,7027,7033,7036-7080,7142,7235,7487-7488,7578,7605-7606,7620,8014-8016,8020,8025,8067-8084,8138
+mobile/src/i18n/locales/en.json
+  s_9d4d07d405defd::t_1a7ed493b3e002 206,214,296,324,332,370,391,418-419,423,644-645,647,1007-1009,1014,1061-1062,1069-1071,1118,1120,1134-1135,1226,1228,1239-1242,1245,1253,1295-1296,1301-1307,1327,1330,1386-1387,1403,1462,1467-1474,1509-1513,1570-1571,1684,1693,1783-1785,1806,1812-1813,1818,2122,2170-2175,2445-2453,2477,2673,2676,2689,2699-2702,2729-2730,2751-2760,2834-2835,2837-2855,2909-2910,2913,2930-2932,2939,3043-3045,3053,3079,3224-3225,3526,3569,3594-3595,3613,3617,3628,3698,3714-3718,3984-3985,3997-3998,4055,4175,4185,4196-4200,4270-4271,4274,4361-4362,4369,4398-4399,4417,4420,4423-4433,4515-4523,4632-4635,4648,4651-4652,4988,5004,5010-5011,5041-5050,5262,5265,5433-5434,5522,5524,5859-5861,6273,6282-6298,6354,6358,6361-6362,6364,6366,6369,6465,6467,6555-6556,6675,6678-6680,6683-6684,6687-6691,6693-6697,7080-7090,7223-7224,7226-7231,7242-7244,7257-7258,7262-7266,7317-7318,7426-7433,7435,7448,7500-7501,7595,7603,7607-7623,7644-7652,7789,7893-7894,7913-7915,7919,7957,8016-8017,8096-8097,8126,8209-8221,8237,8291-8293,8299,8315,8319,8332-8333,8349,8373-8374,8376,8402,8405,8458,8461,8498-8501,8522,8556,8594,8658-8659,8728-8729,8794-8797,8815-8816,8823,8856,8858,8864-8866,8872,8918-8919,8933-8936,8941,8962-8963,9042,9135,9139-9140,9154-9167,9228,9330-9331,9376,9431-9433,9467,9472,9574-9579,9646-9648,9659-9662,9681-9683,9707,10473,10476,10642,10649,10687
+mobile/src/i18n/locales/es.json
+  s_9d4d07d405defd::t_894af3fec98578 95-97,113-114,181-183,190,201-209,223,241-246,284-296,312-313,364,373,379-382,413-414,491-492,498,503-505,517,528-529,532,552-553,620,630,640,645-647,804,825,836-837,844,848,851,1266-1267,1282,1296,1302-1305,1322-1323,1336-1337,1355,1494-1498,1542-1546,1558,1563,1577,1629-1633,1644,1681-1682,1695,1703,1724-1725,1771-1772,1779-1780,1808,1812-1813,1832,1836,1908-1915,1924,1943,1950,2126-2128,2150,2158,2192-2204,2218,2240-2246,2271,2281-2286,2354,2364,2389,2397,2427-2457,2542-2550,2569-2579,2588-2590,2595,2705,2713-2714,2721,2758-2759,2778-2779,2805-2806,2810,2827-2829,2887-2892,2904-2906,2916,2924-2929,2977-2981,2987,3006-3007,3013,3388,3398,3404-3405,3408,3515-3528,3555-3556,3580-3581,3660-3661,3680,3686,3720,3780-3781,3787,3808,3810,3813,3881,3954-3956,3959-3963,3973,3999,4005,4028-4034,4185,4232,4244,4257,4262,4290-4293,4355-4358,4409-4420,4467,4469,4483-4485,4491,4495-4496,4503-4513,4591-4601,4615-4616,4723-4724,4730,4753-4754,4756,4759,4903-4904,5125-5132,5134-5175,5257-5262,5275,5331,5336,5385,5391,5511-5512,5528,5554,5559,5701-5710,5745-5746,5837,5839-5841,5846,5900,6018-6060,6114-6115,6391-6394,6400,6404,6407-6408,6410,6412,6415,6420-6425,6429-6435,6437,6484-6485,6487,6489-6490,6501,6511-6514,6516-6527,6535-6536,6538-6539,6541-6544,6560-6562,6564-6579,6581,6612-6625,6636-6638,6652,6678-6681,6689,6694,6700,6709-6721,6778-6782,6790-6798,6861-6867,6914-6918,6932-6947,6955-6961,7248,7250,7356,7379,7383-7386,7394,7443,7446,7503,7509,7512-7556,7621,7714,7966-7967,8084-8085,8099,8497-8499,8503,8508,8557-8558,8560
+mobile/src/i18n/locales/fr.json
+  s_9d4d07d405defd::t_7e90a87b5a288d 25-29,68,84-85,101-102,169-171,178,189-197,211,229-234,272-284,300-301,352,361,367-370,401-402,479-480,486,492-494,505,516-517,520,546-547,631,635,645-646,650,652,809,830,841-842,849,853,856,1320-1321,1336,1350,1356-1359,1376-1377,1381-1382,1409,1468-1472,1515-1519,1532,1537,1551,1584-1588,1599,1610-1611,1626-1627,1640,1648,1669-1670,1713-1714,1721-1722,1749,1753-1754,1773,1777,1785-1786,1791,1834-1841,1850,1869,1876,1944-1946,1968,1976,2010-2022,2036,2058-2064,2089,2099-2104,2172,2182,2190-2192,2197,2206,2213,2243-2273,2356-2364,2383-2393,2402-2404,2409,2462,2515,2523-2524,2531,2557,2568-2569,2589-2590,2593,2616-2617,2621,2638-2640,2698-2703,2715-2717,2727,2735-2740,2781-2785,2791,2810-2811,2817,2967-2982,3033,3040,3046-3047,3050,3157-3170,3195,3198,3228-3229,3311-3312,3331,3337,3362,3422-3423,3429,3450,3452,3455,3523,3574-3578,3606-3608,3615,3641,3647,3670-3676,3827,3875,3886,3899,3904,3932-3935,3946,3950,4039-4050,4058-4061,4069,4109,4111,4125-4127,4133,4137-4138,4145-4155,4164,4233-4243,4257-4258,4365-4366,4372,4395-4396,4398,4401,4545-4546,4767-4802,4899-4904,4917,4973,4978,5027,5033,5153-5154,5170,5196,5201,5334,5343-5352,5387-5388,5431-5435,5478,5483-5486,5536,5655-5697,5750-5751,5937-5940,5946,5949,5951-5952,5956,5958,5961,5963,5966-5971,5975-5981,5983,6030-6031,6033,6035-6036,6047,6057-6072,6081-6082,6084-6085,6087-6090,6106-6108,6110-6125,6127,6158-6171,6182-6184,6198,6223-6227,6235,6240,6246,6255-6267,6324-6328,6336-6344,6407-6413,6460-6464,6478-6493,6501-6507,6794,6796,6902,6925,6929-6932,6940,6989,6992,7049,7055,7058-7102,7167,7260,7512-7513,7603,7630-7631,7636,7645,7855,7935,8008,8043-8045,8049,8054,8096-8097,8099
+mobile/src/i18n/locales/ja.json
+  s_9d4d07d405defd::t_a84a45b1b2f6ee 25-29,64,79-80,95-96,124-126,133,145-153,167,203-208,252-264,282-283,369,378,384-387,417-418,493-494,500,505-507,518,529-530,533,550,553-554,613,617,624-625,629,631,754,766,777-778,785,789,792,812-820,888-889,1203-1204,1217,1231,1237-1240,1254-1255,1314-1318,1360-1364,1377,1382,1396,1429-1433,1443,1454-1455,1470-1471,1483,1491,1512-1513,1556-1557,1564-1565,1592,1596-1597,1616,1620,1628-1629,1634,1677-1684,1693,1712,1719,1786-1788,1810,1818,1852-1864,1878,1900-1906,1931,1939-1944,2012,2022,2030-2032,2037,2046,2053,2083-2137,2193-2201,2221-2231,2240-2242,2247,2357,2365-2366,2373,2410-2411,2428-2429,2455-2456,2462,2494-2496,2554-2559,2573-2575,2585,2603-2608,2648-2652,2658,2677-2678,2684,2823-2837,2883,2890,2896-2897,2900,2990-2999,3022,3025,3041-3042,3121-3122,3141,3147,3173,3229-3230,3236,3257,3259,3262,3329,3378-3382,3407-3409,3416,3442,3448,3471-3477,3672,3683,3696,3701,3729-3732,3769-3782,3786,3789,3834,3836,3856-3858,3864,3868-3869,3876-3886,3986-3996,4010-4011,4121-4122,4128,4151-4152,4154,4157,4289-4290,4466,4476,4599-4604,4616,4672,4677,4726,4732-4768,4885-4886,4902,4927,4932,5073-5082,5117-5118,5161-5165,5205,5210-5213,5263,5338-5377,5420,5474-5475,5630,5674-5676,5687-5690,5709-5711,5736,5748-5751,5757,5761,5764-5765,5767,5769,5772,5776-5781,5785-5791,5793,5838-5839,5841,5843-5844,5854,5864-5867,5869-5880,5888-5889,5891-5892,5894-5897,5913-5915,5917-5932,5934,5977-5990,5993,6030,6035,6038,6040-6042,6050-6054,6111-6113,6121-6129,6192-6198,6241-6245,6259-6274,6282-6288,6571,6573,6679,6702,6706-6709,6717,6766,6769,6825,6831,6834-6878,6937,7030,7282-7283,7400-7401,7415,7805-7807,7811,7816,7858-7870,7924
+mobile/src/i18n/locales/ko.json
+  s_9d4d07d405defd::t_d0dd1d0a115681 25-29,64,79-80,95-96,124-126,133,145-153,167,195-203,213,257-269,287-288,708,717,723-726,756-757,832-833,839,844-846,857,868-869,872,892-893,953,957,964-965,969,971,1094,1114,1125-1126,1133,1137,1140,1160-1168,1229-1230,1243,1257,1263-1266,1280-1281,1382-1386,1398,1450-1454,1464,1475-1476,1491-1492,1504,1512,1533-1534,1577-1578,1585-1586,1616-1618,1637,1641,1698-1705,1714,1733,1740,1814-1819,1836,1844,1878-1890,1904,1926-1932,1957,1966-1971,2057-2059,2064,2073,2080,2110-2137,2228-2238,2265-2267,2271-2285,2295-2297,2302,2391,2399-2400,2407,2444-2445,2465,2492-2493,2498,2530-2532,2590-2595,2609-2611,2621,2639-2644,2684-2688,2694,2713-2714,2720,2900-2907,2934-2935,2938,3056,3059,3075-3076,3155-3156,3175,3181,3207,3262-3263,3269,3290,3292,3295,3362,3412-3416,3441-3443,3450,3476,3482,3505-3511,3660,3718,3731,3736,3764-3767,3805-3816,3868,3870,3890-3892,3898,3902-3903,3910-3920,4020-4030,4044-4045,4113-4114,4156-4157,4163,4186-4187,4189,4192,4236-4238,4260-4261,4330-4331,4390-4392,4399,4531,4541,4562-4563,4630-4631,4638,4681-4691,4709-4745,4797-4799,4849-4854,4870,4926,4931,4980,4986,5103-5104,5120,5145,5150,5292-5308,5343-5344,5377-5379,5431,5436-5439,5490,5573-5614,5658,5712-5713,5903-5906,5924-5925,5933-5934,5970-5978,6093-6096,6102,6106,6109-6110,6112,6114,6117,6122-6127,6152-6153,6167,6475-6481,6483,6520-6521,6523,6525-6526,6536,6570-6571,6573-6574,6576-6578,6585-6599,6605,6622,6624-6637,6652-6654,6657,6661-6663,6672,6674,7039,7049,7054,7057,7059-7061,7069-7071,7129-7131,7139-7147,7172-7176,7185,7188-7194,7260-7264,7277-7288,7296,7493,7495,7589,7612,7616-7619,7627,7653,7656,7708,7714,7717-7761,7806,7820,7910,7919-7921,8036-8039,8081-8094,8113,8148,8158
+mobile/src/i18n/locales/pt.json
+  s_9d4d07d405defd::t_611c5e7f55df22 83-85,101,105,133-135,142,153-161,175,193-198,236-248,264-265,314,323,329-332,362-363,438-439,445,450-452,463,474-475,478,498-499,560,564,576-578,735,756,767-768,775,779,782,803-804,813,1206-1207,1222,1236,1242-1245,1261-1262,1335-1339,1382-1386,1399,1404,1418,1470-1474,1483,1510-1511,1524,1532,1553-1554,1605-1606,1633,1637-1638,1657,1661,1718-1725,1734,1753,1760,1838-1840,1862,1870,1904-1916,1930,1952-1958,1983,1993-1998,2066,2076,2088-2090,2092,2095,2104,2111,2141-2171,2254-2262,2281-2291,2300-2302,2307,2413,2418,2429,2466-2467,2486-2487,2513-2514,2518,2534-2536,2594-2599,2615-2617,2625,2695-2700,2719-2720,2726,2918-2925,2937,2944,2950-2951,2954,3060-3073,3098-3099,3115-3116,3195-3196,3215,3221,3247,3304-3305,3311,3332,3334,3337,3405,3454-3458,3483-3485,3492,3518,3524,3547-3553,3703,3750,3761,3774,3779,3807-3810,3883-3894,3902-3905,3953,3955,3969-3971,3977,3981-3982,3989-3999,4080-4087,4101-4102,4209-4210,4216,4239-4240,4242,4245,4390-4391,4686-4687,4696,4804-4809,4821,4877,4882,4931,4937,5057-5058,5074,5100,5105,5262-5273,5291-5298,5300-5302,5311-5318,5320-5325,5344-5356,5391-5392,5435-5439,5482,5487-5490,5541,5667-5709,5763-5764,6026-6029,6035,6039,6042-6043,6045,6047,6050,6055-6060,6064-6070,6072,6119-6120,6122,6124-6125,6136,6146-6161,6170-6171,6173-6174,6176-6179,6195-6197,6199-6214,6216,6247-6260,6271-6273,6287,6312-6316,6324,6329,6335,6344-6356,6413-6417,6425-6433,6496-6502,6549-6553,6567-6582,6590-6596,6883,6885,6991,7014,7018-7021,7029,7078,7081,7138,7144,7147-7191,7256,7349,7601-7602,7719-7720,7734,8132-8134,8138,8143,8186-8187,8189
+mobile/src/i18n/locales/ru.json
+  s_9d4d07d405defd::t_250ccebc35a1b6 2729-2730
+mobile/src/i18n/locales/tr.json
+  s_9d4d07d405defd::t_403798f5da8783 25-29,78-80,129,133,421-422,432-434,445,456-457,460,477,480-481,541,547,688,708,719-720,727,731,734,823-824,838,858-861,877-878,937-941,1005,1019,1093-1094,1135-1136,1187-1188,1215,1219-1220,1409,1417,1612,1622,1635,1637,1646,1653,1683-1710,1793-1801,1839-1841,1846,1912-1914,1941,1952,1989-1990,2008-2009,2015,2115-2120,2144,2414-2421,2433,2440,2564-2565,2581-2582,2661-2662,2681,2687,2713,2868,2941-2943,2955,3022-3028,3177,3224,3235,3294,3514,3521,3646,3649,3781-3782,4169,4174,4570-4579,4655-4662,4702,4710,4761,4875-4876,4919,4971-4972,5110-5239,5335-5337,5368-5370,5452-5460,5625,5627,5721,5744,5748-5751,5759,5786,5789,5841,5847,5858,5951,6037-6040,6077-6094,6148
+mobile/src/i18n/locales/zh-Hant.json
+  s_9d4d07d405defd::t_665eb7d56d98b4 71,86-87,102-103,131-133,140,152-160,174,210-215,259-271,289-290,376,385,391-394,424-425,487-489,503-504,510,515-517,528,539-540,543,563-564,623,627,634-635,639,645,768,780,791-792,799,803,806,826-834,869,872,895-896,909,923,929-932,946-947,1020-1024,1067-1071,1083,1088,1102,1151-1155,1165,1201-1202,1214,1222,1243-1244,1290-1291,1298-1299,1327,1331-1332,1351,1355,1427-1434,1443,1462,1469,1536,1538,1602-1604,1623,1626,1634,1668-1680,1694,1716-1722,1747,1755-1760,1828,1838,1863,1871,1901-1928,2013-2021,2041-2051,2060-2062,2067,2158,2166-2167,2174,2211-2212,2230-2231,2257-2258,2263,2292-2296,2354-2359,2373-2375,2385,2403-2436,2483-2487,2493,2512-2513,2519,2871-2873,2880,2886-2887,2890,2980-2989,3012,3015,3031-3032,3111-3112,3131,3137,3163,3218-3219,3225,3246,3248,3251,3318,3367-3371,3396-3398,3405,3431,3437,3460-3466,3615,3662,3673,3686,3691,3719-3722,3764-3769,3775,3778,3823,3825,3845-3847,3853,3857-3858,3865-3875,3906,3975-3985,3999-4000,4077-4078,4084,4107-4108,4110,4113,4245-4246,4422,4432,4467-4502,4596-4601,4613,4669,4674,4723,4729,4846-4847,4863,4888,4893,5034-5043,5078-5079,5167,5169-5171,5176,5230,5304-5343,5386,5439-5440,5566,5676-5679,5685,5689,5692-5693,5695,5697,5700,5705-5710,5714-5727,5759-5760,5762,5764-5765,5775,5785-5800,5809-5810,5812-5813,5815-5817,5824-5838,5844,5858,5861,5863-5878,5893-5895,5898,5935,5940,5943,5945-5947,5955-5957,5960-6004,6006-6008,6016-6024,6049-6053,6062,6065-6071,6127-6131,6145-6155,6163-6178,6187,6242,6244,6291,6350-6351,6445,6468,6472-6475,6483,6509,6512,6568,6574,6607-6608,6622,6683-6727,6733,6770,6783,6873,6882-6884,7350,7387-7399,7453
+mobile/src/i18n/locales/zh.json
+  s_9d4d07d405defd::t_4b949d7a4f70ef 26-27,80,95-96,171,181,188,250-258,268,294,312-324,342-343,435,444,448-450,455,486-487,490-491,497,551-553,567-568,580-582,593,602-603,605-608,615,625,712,716,726-727,731,738,861,873,884-885,892,949-957,995-996,998,1032-1033,1036,1043,1049-1052,1067-1068,1512-1516,1580,1594,1696-1697,1709,1717,1732,1738-1739,1793-1795,1823,1827-1828,1847,1851,1862-1863,1876,1923-1930,1939,1958,1965,2160,2168,2202-2214,2228,2247,2250-2256,2259,2261,2265,2274,2281,2290-2295,2361,2363,2365,2370,2373,2384,2389,2392,2402,2409,2439-2466,2529-2531,2552-2560,2601-2602,2607,2687-2689,2721,2726,2738,2793-2794,2820-2821,2827,2841-2842,2860-2862,2920-2925,2939-2941,2951,2969-3002,3049-3053,3060,3327-3335,3359,3604,3607,3627,3629-3630,3697,3700-3703,3706,3717,3731,3736-3737,3762,3769-3770,3829-3830,3836,3857,3859,3862,3929,3980-3984,4012-4014,4022,4077-4083,4120,4129,4184,4234,4256-4257,4267-4268,4274-4275,4284-4287,4293-4297,4365,4513,4515,4535-4537,4543,4557-4566,4600,4607-4608,4618,4622,4665-4675,4689-4690,4834,4837,4975-4976,5011,5019,5164,5176,5186,5201,5368,5402-5407,5423,5479,5484,5623-5629,5671,5682,5933-5949,6073,6075-6077,6083,6196,6246-6260,6303,6348,6352,6358-6359,6529,6565-6567,6578-6581,6600-6602,6627,6650,6654,6657-6658,6660,6662,6664-6665,6926,6936,6940,7323-7332,7361,7363-7365,7376,7390,7393-7394,7623,7626,7648-7664,7682-7685,7692,7829,7992,7994,8100,8123,8128-8131,8138,8181,8187,8203,8259,8265,8281,8285,8343,8455,8489,8494,8503,8507,8521-8523,8539,8558,8739-8740,8857,8861,9139-9140,9353,9368
+mobile/src/platform/text-input/text-input-fit-height.ts
+  s_9d4d07d405defd::t_d616612a941f30 1-9
+mobile/src/session/native-chat/composer/field/MobileNativeChatComposerField.web.tsx
+  s_9d4d07d405defd::t_70d5c36d0cffc8 13,107,109
+mobile/src/session/native-chat/input/prompts/MobileNativeChatPermissionDeclineWords.tsx
+  s_9d4d07d405defd::t_90800ac64d079b 17,103-104
+mobile/src/session/native-chat/transcript/notices/native-chat-host-detail-text.ts
+  s_9d4d07d405defd::t_e7d21715536e60 17-23
+mobile/src/tasks/project-board/use-mobile-tasks-project-projection.test.tsx
+  s_9d4d07d405defd::t_354e915ac6aab2 1-75
+mobile/src/tasks/project-board/use-mobile-tasks-project-projection.tsx
+  s_9d4d07d405defd::t_36ed0bc6c9e2de 76
+mobile/src/tasks/project-board/use-mobile-tasks-workspace-create-projection.tsx
+  s_9d4d07d405defd::t_1e3a6566ba5e38 108-110
+mobile/src/tasks/workspace-creation/mobile-tasks-workspace-create-drawer.test.tsx
+  s_9d4d07d405defd::t_80b91f3caaa512 1-139
+mobile/src/tasks/workspace-creation/mobile-tasks-workspace-create-drawer.tsx
+  s_9d4d07d405defd::t_790e0d9460c2ff 140-171,225,242-244
+mobile/src/tasks/workspace-creation/use-mobile-tasks-workspace-source-effects.tsx
+  s_9d4d07d405defd::t_ad2b3bb6838aae 25,48,57,109
+mobile/src/test-support/rpc-recording/adapters/tasks/task-workspace-hook-mount-adapters.ts
+  s_9d4d07d405defd::t_9fbdc46932daa5 92
+mobile/src/worktree/workspace-list/workspace-list-types.ts
+  s_9d4d07d405defd::t_9bdba9e51e5e69 10,74-81
+resources/licenses/gitlab-emoji-names/LICENSE
+  s_9d4d07d405defd::t_d55c34a6f4cf18 1-50
+resources/plugins/declarative/orca-runtime.mjs
+  s_9d4d07d405defd::t_bb11dcd51a8125 592-606,676-678,707
+resources/skills/current-manifest.json
+  s_9d4d07d405defd::t_06ea5bcb0ef3be 42,46,49-51,59,63,66-68
+resources/skills/released-digests.json
+  s_9d4d07d405defd::t_f42f4434ad4aa2 43,59
+skill-guides/baymax-project-organization.md
+  s_9d4d07d405defd::t_f2a7ffafda2867 20-21
+skills/baymax-project-organization/SKILL.md
+  s_9d4d07d405defd::t_c0c668449af290 20-21
+skills/baymax-upstream-sync/SKILL.md
+  s_9d4d07d405defd::t_25129dcb6ef37e 92-93,115-116,287-289
+src/cli/arguments/flags.test.ts
+  s_9d4d07d405defd::t_e17cf7d59ce1c3 14-19
+src/cli/arguments/flags.ts
+  s_9d4d07d405defd::t_4a4f0754ffd669 38-39
+src/cli/automations/automation-bot-create.test.ts
+  s_9d4d07d405defd::t_f71f5984810ab6 1-3,22-78
+src/cli/automations/automation-bot-create.ts
+  s_9d4d07d405defd::t_1e0ca400315799 20,202-205,207
+src/cli/browser/browser-interact-flags.test.ts
+  s_9d4d07d405defd::t_1157166e7d0fa2 1-10
+src/cli/browser/browser-interact-flags.ts
+  s_9d4d07d405defd::t_2b588befec9eef 3-7,82
+src/cli/browser/browser-profile.test.ts
+  s_9d4d07d405defd::t_13a61876fce5b9 1-22
+src/cli/browser/browser-profile.ts
+  s_9d4d07d405defd::t_64d4385be84400 10,21
+src/cli/computer/computer-action-flags.test.ts
+  s_9d4d07d405defd::t_578a5eca82cbd6 15-25
+src/cli/computer/computer-action-flags.ts
+  s_9d4d07d405defd::t_cdcffe93b40c17 95
+src/cli/discovery/command-scoped-flag-help.ts
+  s_9d4d07d405defd::t_e1a71f80274d76 12-14,100-102,105-106,199-206
+src/cli/linear/linear-format.ts
+  s_9d4d07d405defd::t_bf402785aad887 106-113
+src/cli/linear/linear-request-builders.test.ts
+  s_9d4d07d405defd::t_2c4d2529d27fa4 2,11-22
+src/cli/linear/linear-request-builders.ts
+  s_9d4d07d405defd::t_57d68b1ab80300 22,52-53
+src/cli/linear/linear-save-issue-request.test.ts
+  s_9d4d07d405defd::t_39dc2fc8a964eb 2-4,28-57
+src/cli/linear/linear-save-issue-request.ts
+  s_9d4d07d405defd::t_b0815093fab0f5 5,25-26
+src/cli/server/pair-mobile-ui.test.ts
+  s_9d4d07d405defd::t_fd37f5ec506b27 1-54
+src/cli/server/pair-offer-format.test.ts
+  s_9d4d07d405defd::t_f9099b9b841e75 1-19
+src/cli/server/pair.ts
+  s_9d4d07d405defd::t_ee8bf47ebb0d47 37-38,113-133
+src/cli/server/serve-pairing-handler-groups.ts
+  s_9d4d07d405defd::t_c57a33beed8f0d 12
+src/cli/skills/bundled-skill-guides.ts
+  s_9d4d07d405defd::t_f0990263671734 3419-3420
+src/cli/specs/pair.ts
+  s_9d4d07d405defd::t_005286a0709bcb 38-50
+src/cli/workspaces/worktree-gitlab-link.ts
+  s_9d4d07d405defd::t_c0333e1a3f2b3b 48
+src/main/acp/acp-dialects/kimi-dialect.ts
+  s_9d4d07d405defd::t_0896c852c7da02 11-21,92-96
+src/main/acp/joycode-custom-channel-home.ts
+  s_9d4d07d405defd::t_f5318d8ad6d3a4 3,30-33,39-40
+src/main/acp/launch/acp-kept-temp-folders.ts
+  s_9d4d07d405defd::t_ec77129130c511 2,104-124,138
+src/main/acp/session/acp-structured-session-prompt-steering.test.ts
+  s_9d4d07d405defd::t_1310859e86764e 19,243,410-461
+src/main/acp/timeline/acp-anonymous-text-channels.test.ts
+  s_9d4d07d405defd::t_6ed8aabf446144 2-3,14,21,108-131
+src/main/agent-hooks/runtime/agent-hook-runtime-deps.ts
+  s_9d4d07d405defd::t_0a1a0c7f72d8ff 98-100
+src/main/agent-hooks/server/agent-exit-evidence.ts
+  s_9d4d07d405defd::t_5d8f21aa1e8915 17-18,26,29,48-49,124-125,158-159
+src/main/agent-hooks/server/pane-agent-identity.ts
+  s_9d4d07d405defd::t_a6c4887487daa0 10-11,28-29,55-58,73,94-112
+src/main/agent-hooks/server/server-cleanup.ts
+  s_9d4d07d405defd::t_79706d25497d54 153-155,163
+src/main/agent-hooks/server/server-marked-exit-proof.ts
+  s_9d4d07d405defd::t_e29020f2cb8d58 11-13,56-74
+src/main/agent-hooks/server/server-pane-exit.ts
+  s_9d4d07d405defd::t_b198bff84794e6 1-116
+src/main/agent-hooks/server/server-remote-envelope-normalization.ts
+  s_9d4d07d405defd::t_bd5be23ea3819d 44,90,140,207-209
+src/main/agent-hooks/server/server-state.ts
+  s_9d4d07d405defd::t_42d030fb64e893 45,109-110
+src/main/agent-hooks/server/server-status-queries.ts
+  s_9d4d07d405defd::t_74c078794641df 6,8
+src/main/agent-hooks/server/server-status-row-mutation.ts
+  s_9d4d07d405defd::t_9ca403bf7d8614 25
+src/main/agent-hooks/server/server-status-update.ts
+  s_9d4d07d405defd::t_50ddb28e75a83e 70
+src/main/agent-hooks/server/testing/presence/server-relayed-quit-hook.test.ts
+  s_9d4d07d405defd::t_572f212302c07f 1-77
+src/main/agent-hooks/server/testing/presence/server-signal-exit-keeps-resume.test.ts
+  s_9d4d07d405defd::t_2677f926afc62c 1-272
+src/main/agent-hooks/server/testing/presence/server-user-quit-frame-mark.test.ts
+  s_9d4d07d405defd::t_9efa01039665dd 1-141
+src/main/agent-hooks/server/testing/providers/antigravity/server-antigravity-async-transcript.test.ts
+  s_9d4d07d405defd::t_775cb4d0c46bc9 52-57,605-691
+src/main/agent-hooks/server/user-ended-agents.ts
+  s_9d4d07d405defd::t_c3e4af96b66a6c 1-49
+src/main/ai-vault-search/storage/session-search-codex-request-context-repair.test.ts
+  s_9d4d07d405defd::t_132e8121379a2d 1-49
+src/main/ai-vault-search/storage/session-search-schema.ts
+  s_9d4d07d405defd::t_c8ca606253157d 132-136
+src/main/ai-vault/parse-cache/session-parse-cache-codex-request-repair.test.ts
+  s_9d4d07d405defd::t_17d0d3424059ac 1-107
+src/main/ai-vault/parse-cache/session-parse-cache-database.ts
+  s_9d4d07d405defd::t_1b53a32e75c28f 79-84
+src/main/ai-vault/parsing/session-scanner-messages.ts
+  s_9d4d07d405defd::t_073cc8815d700c 28-31,33-42,59-60,62
+src/main/ai-vault/parsing/session-scanner-text-normalization.ts
+  s_9d4d07d405defd::t_d9a0691fcb92c8 181-184,188,190-194,196-198,200-204,206-209,212-218,256,258-260,264-268
+src/main/ai-vault/scanners/codex/session-scanner-codex-message-records.ts
+  s_9d4d07d405defd::t_6cc25e013c8955 13,28,30,32,53,55,60,63-65,77,79,84,87-89
+src/main/ai-vault/scanners/codex/session-scanner-codex-request-text.test.ts
+  s_9d4d07d405defd::t_b591a56c3072ab 1-115
+src/main/ai-vault/scanners/codex/session-scanner-codex-request-text.ts
+  s_9d4d07d405defd::t_3ae74f38b64d61 1-60
+src/main/antigravity/antigravity-transcript-prompt-digests.ts
+  s_9d4d07d405defd::t_bfd0ac0cecebf8 9,54
+src/main/antigravity/antigravity-transcript-reconcile-context-blocks.test.ts
+  s_9d4d07d405defd::t_c84a81eb11a57d 12-13,485-653
+src/main/antigravity/antigravity-transcript-reconcile-plan.ts
+  s_9d4d07d405defd::t_cf9f84262e4581 24,54-58,79-84,97-99,204-206,255-256,258-261,275
+src/main/antigravity/antigravity-transcript-turn-matching.ts
+  s_9d4d07d405defd::t_8868cd62b5943e 167-203
+src/main/automations/runtime-automation-service.ts
+  s_9d4d07d405defd::t_55bd396e74f345 1,186-190,201,246,259
+src/main/backend/backend-core-ipc-host.ts
+  s_9d4d07d405defd::t_6c2284f12eb8ab 16,85-88,148,220
+src/main/backend/backend-integration-ipc-registration.ts
+  s_9d4d07d405defd::t_212f5bd17c1865 1-183
+src/main/backend/backend-runtime-host.ts
+  s_9d4d07d405defd::t_747e4e1ec1d33e 28,42,140-142,144,149,151,157-165
+src/main/backend/shared-runtime-construction.test.ts
+  s_9d4d07d405defd::t_fc3c2d027ffa4c 1-3,5-6,13,24-29,101-152
+src/main/backend/shared-runtime-construction.ts
+  s_9d4d07d405defd::t_767fb6d5c37072 11,153
+src/main/bots/bot-chat-queued-carry.test.ts
+  s_9d4d07d405defd::t_d949b2fe08824e 106-107
+src/main/bots/bot-chat-session.test.ts
+  s_9d4d07d405defd::t_20d0ca9b61fbc0 8,98-110,127,154,158-161,165,194,205-207,217,590-651
+src/main/bots/bot-chat-tree-base.ts
+  s_9d4d07d405defd::t_a77b7b0c035098 242-244
+src/main/bots/bot-controller-store.ts
+  s_9d4d07d405defd::t_3e27157d49dfe2 3-8,101,112,120-124
+src/main/bots/bot-controller.ts
+  s_9d4d07d405defd::t_f2fde28668566e 34,144,159-165,258,260,263
+src/main/bots/bot-group-runtime.ts
+  s_9d4d07d405defd::t_8d562e2936a56d 40,135,137,144
+src/main/bots/bot-home-lifecycle.ts
+  s_9d4d07d405defd::t_97405c9adcf33b 1-2,11,56,180-185,204,208-223
+src/main/bots/bot-home-tab-publication.performance.test.ts
+  s_9d4d07d405defd::t_d0d30d7a6fd25b 34-35
+src/main/bots/bot-home-tab-publication.test.ts
+  s_9d4d07d405defd::t_1abfda96647817 31-32
+src/main/bots/bot-items-reassign.test.ts
+  s_9d4d07d405defd::t_331416c2ae61c1 26-27,35-36
+src/main/bots/bot-mail-chat.performance.test.ts
+  s_9d4d07d405defd::t_0cca854495eb94 25-26,118
+src/main/bots/bot-new-record.ts
+  s_9d4d07d405defd::t_a8ae16969c4300 27,30,45
+src/main/bots/bot-run-result-note.ts
+  s_9d4d07d405defd::t_6a56bb21b6cd63 16,18-22,92-122
+src/main/bots/bot-session-tab-show.ts
+  s_9d4d07d405defd::t_0776b9d283932e 6-7,27-30,36-41,72
+src/main/bots/bot-side-chat-handover.test.ts
+  s_9d4d07d405defd::t_396f8dc32be715 485-487
+src/main/bots/bot-tools-file.test.ts
+  s_9d4d07d405defd::t_e65b201dbc6276 3,297-314
+src/main/bots/bot-tools-file.ts
+  s_9d4d07d405defd::t_74446f7886a6d9 57-58,61-62,64,121,170,246-252
+src/main/bots/sharing/bot-share-receive.ts
+  s_9d4d07d405defd::t_5a64e32e4c293d 9,63-64
+src/main/claude/transcripts/claude-reused-message-ids.test.ts
+  s_9d4d07d405defd::t_6aa68a6c45c3a1 14,125-128
+src/main/claude/transcripts/claude-transcript-compaction-catch-up.test.ts
+  s_9d4d07d405defd::t_24d0bca2d5287c 11,70-71
+src/main/claude/transcripts/claude-transcript-usage-limit-catch-up.test.ts
+  s_9d4d07d405defd::t_d1dc3b7882e8c9 5,69-72
+src/main/codex-usage/codex-model-pricing.test.ts
+  s_9d4d07d405defd::t_30d9f0aa974040 1-12
+src/main/codex-usage/codex-model-pricing.ts
+  s_9d4d07d405defd::t_9e8a5bc5f6c4c0 110,148
+src/main/codex/app-server/codex-app-server-connection.test.ts
+  s_9d4d07d405defd::t_c4b4c72bf78066 1-23
+src/main/codex/app-server/codex-app-server-connection.ts
+  s_9d4d07d405defd::t_aadb432c4e6674 72,289,293-294
+src/main/codex/app-server/shared-servers/codex-shared-server-quit-hand-off.test.ts
+  s_9d4d07d405defd::t_e9393736ccf397 53-54
+src/main/codex/app-server/shared-servers/codex-shared-server-relayed.test-fixture.ts
+  s_9d4d07d405defd::t_67947ba593c54c 242-243,275-277
+src/main/codex/app-server/shared-servers/codex-shared-server-unproven-exit.test.ts
+  s_9d4d07d405defd::t_e07491be8d70ae 73-75
+src/main/codex/configuration/settings/codex-config-settings-upsert.test.ts
+  s_9d4d07d405defd::t_84d1f5eedf19c0 1-101
+src/main/codex/configuration/settings/codex-config-settings-upsert.ts
+  s_9d4d07d405defd::t_d81fb353392fa7 174,220,247-249,252-254
+src/main/codex/history/cleanup/codex-rollout-permanent-delete.ts
+  s_9d4d07d405defd::t_d848ecefe79aab 13,96-98
+src/main/codex/history/cleanup/codex-rollout-workspace-references.ts
+  s_9d4d07d405defd::t_a6877763b40b71 19,38
+src/main/codex/history/cleanup/codex-rollout-writer-lock.ts
+  s_9d4d07d405defd::t_d5de086cf2d43d 17-18,31-36,179-221,230-231,261-273
+src/main/connector-cloud/connector-host-install.ts
+  s_9d4d07d405defd::t_1d7c52ae4f55a8 18-19,95,194-210
+src/main/connector-cloud/connector-thread-mute-saves.ts
+  s_9d4d07d405defd::t_0eba78e80a985d 25-26,30-33
+src/main/daemon/history/restoration/cold-restore-replay-writer.performance.test.ts
+  s_9d4d07d405defd::t_0e9f069770728b 1-45
+src/main/daemon/history/restoration/cold-restore-replay-writer.test.ts
+  s_9d4d07d405defd::t_3122396373e55d 1-33
+src/main/daemon/history/restoration/cold-restore-replay-writer.ts
+  s_9d4d07d405defd::t_6d436977576213 5-7,12-17,42-45,58,60-61,69,71-90,92,96-100,107
+src/main/daemon/history/restoration/history-reader.ts
+  s_9d4d07d405defd::t_fc823ac010f698 118,234,276
+src/main/daemon/history/restoration/terminal-history-cold-restore-info.ts
+  s_9d4d07d405defd::t_f4404b9143608d 107,176
+src/main/daemon/providers/adapter/daemon-pty-session-spawn.ts
+  s_9d4d07d405defd::t_7699c82b68ce79 16,238,240,253
+src/main/daemon/providers/adapter/daemon-pty-startup-barrier-request.ts
+  s_9d4d07d405defd::t_7676b35d5e99eb 1-35
+src/main/daemon/providers/adapter/daemon-pty-wsl-startup-barrier.test.ts
+  s_9d4d07d405defd::t_68a83b6f8cf5ad 1-2,5-6,9,11-34,37,40-41,44-53,55-58,61-62,65-70,72-75
+src/main/daemon/providers/checkpointing/daemon-durable-history-fold.test.ts
+  s_9d4d07d405defd::t_e88e0acf72b0d1 108
+src/main/daemon/providers/checkpointing/daemon-durable-history-snapshot.ts
+  s_9d4d07d405defd::t_abd81f7f2cd18f 86,101,155
+src/main/daemon/providers/routing/daemon-legacy-exit-proof.ts
+  s_9d4d07d405defd::t_aab81b06e76f43 4-8,31-33
+src/main/daemon/providers/routing/daemon-router-drained-legacy.performance.test.ts
+  s_9d4d07d405defd::t_9a27e8fdfe9e4c 4,10,94-95,127,131-172
+src/main/daemon/providers/routing/daemon-router-drained-legacy.ts
+  s_9d4d07d405defd::t_6d5484688977bb 5,101
+src/main/daemon/providers/routing/daemon-router-retired-legacy-attach.test.ts
+  s_9d4d07d405defd::t_5af8ebd623c95e 1,42-46,50,54-60,71
+src/main/daemon/providers/routing/daemon-router-retirement-receipts.test.ts
+  s_9d4d07d405defd::t_a675042ff8d05f 20,22,59-89
+src/main/daemon/pty-subprocess/shell-launch-plan-wsl-ready.test.ts
+  s_9d4d07d405defd::t_fce6e6e5d04f8b 1-65
+src/main/daemon/pty-subprocess/shell-launch-plan.ts
+  s_9d4d07d405defd::t_d0bcc462e93ac6 39-43,180
+src/main/daemon/shell-readiness/shell-ready.ts
+  s_9d4d07d405defd::t_3a5746c129643a 29-30,112-144
+src/main/daemon/terminal-host/terminal-host-session-publish.ts
+  s_9d4d07d405defd::t_fcb9d4a754fb73 20-23,107-110,235
+src/main/daemon/terminal-host/testing/terminal-host-wsl-startup-barrier.test.ts
+  s_9d4d07d405defd::t_653df73c1f5ec2 1-148
+src/main/emulator/backends/emulator-backend.ts
+  s_9d4d07d405defd::t_3ed11ed58c99a9 45-47,68
+src/main/emulator/backends/ios-emulator-backend.ts
+  s_9d4d07d405defd::t_d5d1becf23591d 10,36-37,53,207,247,286-287
+src/main/emulator/emulator-bridge.ts
+  s_9d4d07d405defd::t_03cc349d2a99cb 286-288
+src/main/emulator/emulator-start-lease-registry.ts
+  s_9d4d07d405defd::t_2c8629164efb52 91
+src/main/emulator/simctl-simulator-devices.ts
+  s_9d4d07d405defd::t_935b33c7cd8f61 134-135,148,176,182
+src/main/emulator/simulator-boot-ownership.ts
+  s_9d4d07d405defd::t_4155717ed7fb26 1-2,4-13,15-18,20-26
+src/main/external-conversations/external-conversations-install.ts
+  s_9d4d07d405defd::t_d4a5ee318f1aec 84,238,244-245,289-291,300
+src/main/git/command-runner/git-environment/git-process-env-worker.test.ts
+  s_9d4d07d405defd::t_bc716f4ddc7881 13,75,77,80
+src/main/git/command-runner/git-environment/git-process-env.ts
+  s_9d4d07d405defd::t_2664f41c151b86 21,56-66,73
+src/main/git/command-runner/git-exec-file-buffer.ts
+  s_9d4d07d405defd::t_bc2e87b9e4f627 10,19,62-63,76
+src/main/git/command-runner/git-exec-file-pathspec-env.test.ts
+  s_9d4d07d405defd::t_5665c3880a537b 1-48
+src/main/git/command-runner/git-exec-file-sync.ts
+  s_9d4d07d405defd::t_71fae6feeeb6b1 4,39
+src/main/git/command-runner/git-exec-file.ts
+  s_9d4d07d405defd::t_4681075e4acb62 46,147
+src/main/git/command-runner/git-exec-wsl-stop-tripwire.test.ts
+  s_9d4d07d405defd::t_f626784c0cc5f5 1-149
+src/main/git/command-runner/git-spawn.ts
+  s_9d4d07d405defd::t_09d33f29c51ddc 8,21,102-103,175
+src/main/git/command-runner/git-stream-child-spawn.ts
+  s_9d4d07d405defd::t_0dacedfe1dae51 8,41
+src/main/git/command-runner/git-stream-stdout.ts
+  s_9d4d07d405defd::t_93d9ca847fcb1e 36,129-134
+src/main/git/command-runner/host-routing/local-git-runtime-route.ts
+  s_9d4d07d405defd::t_212bc5198b6b4e 8,133,135-143
+src/main/git/command-runner/host-routing/wsl-command-resolution.ts
+  s_9d4d07d405defd::t_6cf7276c98d9af 25,29-30
+src/main/git/refs/resolution/repo-base-ref-search-wsl-stop.test.ts
+  s_9d4d07d405defd::t_f85b6156c48dfd 1-25
+src/main/git/refs/resolution/repo-base-ref-search.ts
+  s_9d4d07d405defd::t_c46c05cd12edd4 11,41-44
+src/main/git/refs/snapshot/branch-ref-snapshot-identity-wsl-stop.test.ts
+  s_9d4d07d405defd::t_465b97bf81ee07 1-92
+src/main/git/refs/snapshot/branch-ref-snapshot-identity.ts
+  s_9d4d07d405defd::t_e955dbac8f19f7 9-12,33-40,44-47,54,56-63,65-66
+src/main/git/refs/snapshot/branch-ref-snapshot-wsl-stop.test.ts
+  s_9d4d07d405defd::t_1226ce59cf75e7 1-165
+src/main/git/refs/snapshot/branch-ref-snapshot.ts
+  s_9d4d07d405defd::t_be911e0fb9c6d4 13-21,28,41,43-63,66-67,88-91,94-102,104-115
+src/main/git/remotes/hosted-remote-url.ts
+  s_9d4d07d405defd::t_d7bb9567129f79 110-111,133-134
+src/main/git/remotes/repo-remote-file-target-real-git.test.ts
+  s_9d4d07d405defd::t_5d5ff8b38403f3 1-91
+src/main/git/remotes/repo-remote-file-target.ts
+  s_9d4d07d405defd::t_031c07d28558a7 10-20,24,28,74-75,77-86,105,123,128-129,131,143-147,152,159,188
+src/main/git/remotes/repo-remote-queries.ts
+  s_9d4d07d405defd::t_11f4a578f0f7e7 166-173
+src/main/git/source-control/upstream/effective-upstream-status-cache.test.ts
+  s_9d4d07d405defd::t_e8e758b529febb 8,10-13,84,160-223
+src/main/git/source-control/upstream/effective-upstream-status-cache.ts
+  s_9d4d07d405defd::t_a286d774568cdd 2,25-37,41-49,51-70,114,127-128,148,151-153
+src/main/git/worktrees/catalog/worktree-list-fallback-wsl-stop.test.ts
+  s_9d4d07d405defd::t_0574b2d7f1e821 1-163
+src/main/git/worktrees/catalog/worktree-list-reader.ts
+  s_9d4d07d405defd::t_e59561a1f844b7 12,15,17,225,227-230
+src/main/git/worktrees/catalog/worktree-prunable-probe.ts
+  s_9d4d07d405defd::t_e8662a5572b768 1-54
+src/main/git/worktrees/creation/local-base-branch-sync-commands.test.ts
+  s_9d4d07d405defd::t_ffaee2d137f722 9,301-329
+src/main/git/worktrees/creation/local-base-branch-sync-commands.ts
+  s_9d4d07d405defd::t_618747a5817c0c 1,13,76-83,85-88,94-95,106-108,123,138,180,220
+src/main/git/worktrees/creation/worktree-base-refresh.ts
+  s_9d4d07d405defd::t_a03d202ea7cc06 129-143,177
+src/main/github/api/github-release-fetch.test.ts
+  s_9d4d07d405defd::t_e714c52856ef7c 136-207
+src/main/github/api/github-release-fetch.ts
+  s_9d4d07d405defd::t_abb16631437a1e 42-50,128-134
+src/main/github/work-items/github-work-item-mutation-port.ts
+  s_9d4d07d405defd::t_2c08a97436871e 1,3-6,8,10,12-15,18-22
+src/main/index-open-url.ts
+  s_9d4d07d405defd::t_efc29ad0689a53 1-28
+src/main/index.ts
+  s_9d4d07d405defd::t_ef0d60159a55ee 2,6,72-77,98-103,206
+src/main/ipc/app.relaunch.test.ts
+  s_9d4d07d405defd::t_02f612c1795267 1-102
+src/main/ipc/app.ts
+  s_9d4d07d405defd::t_10cb19f91aa3c4 244-245,268,271-272,278,281
+src/main/ipc/bun-aot-runtime.ts
+  s_9d4d07d405defd::t_8897977d6c2821 1-59
+src/main/ipc/export.ts
+  s_9d4d07d405defd::t_062e1e396535f3 6,37-38
+src/main/ipc/filesystem/access/filesystem-allowed-roots.ts
+  s_9d4d07d405defd::t_16439a7a830e63 21,153
+src/main/ipc/filesystem/access/local-task-folder-roots.ts
+  s_9d4d07d405defd::t_9341407bc7419d 1,3,5-19
+src/main/ipc/filesystem/git-remote/compare-handlers-wsl-refusal.test.ts
+  s_9d4d07d405defd::t_55f73d1711bc61 1-66
+src/main/ipc/filesystem/git-remote/compare-handlers.ts
+  s_9d4d07d405defd::t_b11c38ce36530f 17-18,38-53
+src/main/ipc/filesystem/search/file-listing-wsl-distro-gate.test.ts
+  s_9d4d07d405defd::t_f05234ea4a2aa5 1-119
+src/main/ipc/filesystem/search/filesystem-content-search-handler.ts
+  s_9d4d07d405defd::t_67d0c613c105f2 14,42
+src/main/ipc/filesystem/search/filesystem-list-files.ts
+  s_9d4d07d405defd::t_32285cf3b3faea 6,12,19-24,59,68-72,274-282,284-288
+src/main/ipc/filesystem/search/filesystem-search-file-paths.ts
+  s_9d4d07d405defd::t_401ce91ca95d9f 38,61-63
+src/main/ipc/filesystem/search/quick-open-listing-plan.ts
+  s_9d4d07d405defd::t_d9e7ddae2b5b8e 1-62
+src/main/ipc/filesystem/source-control/filesystem-git-model-discovery-handlers.ts
+  s_9d4d07d405defd::t_bca1b066df5170 9,42-46,78-93
+src/main/ipc/filesystem/source-control/model-discovery-handler-wsl-gate.test.ts
+  s_9d4d07d405defd::t_87b80cc67c45ef 1-49
+src/main/ipc/linear/custom-view-handlers.ts
+  s_9d4d07d405defd::t_e6a7a0d6e91bda 17
+src/main/ipc/linear/issue-handlers.ts
+  s_9d4d07d405defd::t_fa3e8aff1fcc5d 14
+src/main/ipc/linear/project-handlers.ts
+  s_9d4d07d405defd::t_298bd93a8f0ef0 18
+src/main/ipc/linear/register-handlers.ts
+  s_9d4d07d405defd::t_a9d1634dc1c417 16
+src/main/ipc/linear/team-handlers.ts
+  s_9d4d07d405defd::t_be5572ca45c9d3 11
+src/main/ipc/link-preview.ts
+  s_9d4d07d405defd::t_bb3c4fc4cf8e1a 5
+src/main/ipc/pa/home-pa-ipc.ts
+  s_9d4d07d405defd::t_e6b507f1ee0935 10,12
+src/main/ipc/preflight/preflight.ts
+  s_9d4d07d405defd::t_9d662aec04380d 24,66
+src/main/ipc/profiles/orca-profile-action-handlers.relaunch.test.ts
+  s_9d4d07d405defd::t_75246096336c7d 1-54
+src/main/ipc/profiles/orca-profile-action-handlers.ts
+  s_9d4d07d405defd::t_025bb9996d2fd5 119-122
+src/main/ipc/pty/spawn/spawn-execute.ts
+  s_9d4d07d405defd::t_e1f4f3fad0d99b 29,262-270
+src/main/ipc/pty/spawn/spawn-wsl-distro-notes.test.ts
+  s_9d4d07d405defd::t_bacdbb545079d4 1-46
+src/main/ipc/pty/spawn/spawn-wsl-distro-notes.ts
+  s_9d4d07d405defd::t_463d8a148a5f8c 1-40
+src/main/ipc/register-core-handlers/register-core-handlers.ts
+  s_9d4d07d405defd::t_dabf5de132eec5 3,29,120,185,225
+src/main/ipc/register-core-handlers/register-core-handlers.wsl-distro-unregistered.test.ts
+  s_9d4d07d405defd::t_d4bdaf1d29af60 15,96-98
+src/main/ipc/repos/sparse-checkout-directories.test.ts
+  s_9d4d07d405defd::t_ef23b427083dd3 1-47
+src/main/ipc/repos/sparse-checkout-directories.ts
+  s_9d4d07d405defd::t_b38d074f1d605d 1,11-20,23-24,26-39
+src/main/ipc/runtime-client/backend-core-ipc-forwarding.test.ts
+  s_9d4d07d405defd::t_664317e1d00e8a 1,3-5,8-35,41-44,46-51,81-87,89-91,168-171,174,216-219,329,391-533
+src/main/ipc/runtime-client/backend-core-ipc-forwarding.ts
+  s_9d4d07d405defd::t_e8180b8774a7b9 8,39,52-54,60,63-76,111,120-122
+src/main/ipc/runtime-client/backend-runtime-forwarding.ts
+  s_9d4d07d405defd::t_72f939510b0ccc 14-18,21-42,57,79-80,227-250,301-304
+src/main/ipc/source-control/bitbucket.ts
+  s_9d4d07d405defd::t_5bcaf4bf42d326 37
+src/main/ipc/source-control/github-account-handlers.ts
+  s_9d4d07d405defd::t_ffb8fefe005538 17
+src/main/ipc/source-control/github-issue-mutation-handlers.ts
+  s_9d4d07d405defd::t_e784629a83e0f3 17,19
+src/main/ipc/source-control/github-pr-mutation-handlers.ts
+  s_9d4d07d405defd::t_a5724e8670100b 19,33
+src/main/ipc/source-control/github-pr-read-handlers.ts
+  s_9d4d07d405defd::t_a46a3328e64aed 19
+src/main/ipc/source-control/github-pr-refresh-handlers.ts
+  s_9d4d07d405defd::t_65bb11476da2ec 16-19,21,42-44,47,56,133,154,173
+src/main/ipc/source-control/github-pr-review-handlers.ts
+  s_9d4d07d405defd::t_53c60ca347f3ef 17,19
+src/main/ipc/source-control/github-project-view-handlers.ts
+  s_9d4d07d405defd::t_f17c1708cb7d6e 51
+src/main/ipc/source-control/github-work-item-handlers.ts
+  s_9d4d07d405defd::t_5bf430c8fc879b 24,29
+src/main/ipc/source-control/github.ts
+  s_9d4d07d405defd::t_e42c4345427f06 2-3,9,46-47
+src/main/ipc/source-control/gitlab-ci-job-handlers.ts
+  s_9d4d07d405defd::t_934fc90f0da311 14
+src/main/ipc/source-control/gitlab-issue-handlers.ts
+  s_9d4d07d405defd::t_9c8ad8ed5961cd 29
+src/main/ipc/source-control/gitlab-merge-request-mutation-handlers.ts
+  s_9d4d07d405defd::t_acb4d33e5a420f 36
+src/main/ipc/source-control/gitlab-merge-request-query-handlers.ts
+  s_9d4d07d405defd::t_68577775f8edb8 27
+src/main/ipc/source-control/gitlab-work-item-handlers.ts
+  s_9d4d07d405defd::t_f45bdeb643c762 22
+src/main/ipc/source-control/gitlab.ts
+  s_9d4d07d405defd::t_ca980c7a4f1b24 24
+src/main/ipc/source-control/hosted-review.test.ts
+  s_9d4d07d405defd::t_8ac679abcc4a25 1-128
+src/main/ipc/source-control/hosted-review.ts
+  s_9d4d07d405defd::t_5eefa96285d0fb 81-83,102,112-118,137,191-196,211-216,258-263
+src/main/ipc/telemetry.ts
+  s_9d4d07d405defd::t_22bb7ad5dab311 36
+src/main/ipc/ui.ts
+  s_9d4d07d405defd::t_6cf4ba3fd7b2c8 11,100-104,106-107,112
+src/main/ipc/worktrees/removal/registered-worktree-root-match.ts
+  s_9d4d07d405defd::t_47da52241ab9fd 3-5,42-55
+src/main/ipc/worktrees/removal/registered-worktree-root-store.ts
+  s_9d4d07d405defd::t_8684c5c941b421 5
+src/main/ipc/worktrees/removal/registered-worktree-root-task-folder.test.ts
+  s_9d4d07d405defd::t_61bd9393aa7fe3 1-8,10-38,40-48,50-58,60-66,69-108
+src/main/ipc/worktrees/removal/registered-worktree-roots-cache.ts
+  s_9d4d07d405defd::t_df7f1f90c0a600 5,243
+src/main/ipc/wsl/wsl-drive-unc-conversion-handlers.ts
+  s_9d4d07d405defd::t_abfbc083d0e250 12,84
+src/main/ipc/wsl/wsl-move-orchestrator-wiring.ts
+  s_9d4d07d405defd::t_9907ca482388d8 124
+src/main/mac-shared-node/mac-member-agent-policy.ts
+  s_9d4d07d405defd::t_21eef0e5652a64 8
+src/main/mac-shared-node/mac-member-agent-tools.ts
+  s_9d4d07d405defd::t_353a2bff3a9593 1-60
+src/main/mac-shared-node/mac-member-instance-layout.ts
+  s_9d4d07d405defd::t_04275c812d7657 3,112,118-119,121-123,129
+src/main/mac-shared-node/mac-member-launchd.ts
+  s_9d4d07d405defd::t_635d2511ff683c 66,89,205-208,215,219-228
+src/main/mac-shared-node/mac-member-launcher.ts
+  s_9d4d07d405defd::t_02b8b7fc72b892 2,11-19,23-25,29,81-82,104-110,112-131,134,136,140,142-185
+src/main/mac-shared-node/mac-member-runtime.test.ts
+  s_9d4d07d405defd::t_5eca512fa61cc2 125-126,129-141
+src/main/mac-shared-node/mac-member-runtime.ts
+  s_9d4d07d405defd::t_dee1a3692e5964 8,10,12,24-51,83-95,101,103
+src/main/mac-shared-node/mac-shared-node-agent.ts
+  s_9d4d07d405defd::t_e5146f63a97853 60,184-185,217
+src/main/mac-shared-node/mac-shared-node-desktop.ts
+  s_9d4d07d405defd::t_5190ccb48d96a5 4-5,23-25,55-56,72,95-101
+src/main/magpie/inference-client-launch.ts
+  s_9d4d07d405defd::t_b3095167110b8d 16
+src/main/magpie/inference-launch.ts
+  s_9d4d07d405defd::t_8ce689db1de96e 25-30,47-48,98,105-110,113-115,118-135,145,168,190,195,219,225,227-229
+src/main/magpie/inference-options.ts
+  s_9d4d07d405defd::t_721fb62e7daafe 21,38-39
+src/main/mcp-servers/mcp-host-list-health-checks.ts
+  s_9d4d07d405defd::t_ee20b7df2ced44 1
+src/main/menu/register-app-menu.ts
+  s_9d4d07d405defd::t_91ea2db1d0f476 12,189
+src/main/native-chat/agent-session-journal/journal-domain-history-groups.ts
+  s_9d4d07d405defd::t_2eb1b9ddccd849 23,27,69,72-83,118,166-184
+src/main/native-chat/agent-session-journal/journal-domain-history-window.ts
+  s_9d4d07d405defd::t_e9a03b902fc68a 8-14,27-28,30-31,78-84,86-87,92-96,110-112,116-139,151-152,159,191-200,204,224
+src/main/native-chat/agent-session-journal/journal-history-items.test.ts
+  s_9d4d07d405defd::t_69b6cc038bf6f0 2,12,19-22,55,373-855
+src/main/native-chat/agent-session-journal/journal-preview-item-projection.ts
+  s_9d4d07d405defd::t_d66691e8529241 62,66-67,78
+src/main/native-chat/agent-session-journal/journal-sql-command-result.ts
+  s_9d4d07d405defd::t_1c8faee7823a22 6,55-61,122-130
+src/main/native-chat/agent-session-journal/journal-sql-steps.ts
+  s_9d4d07d405defd::t_f4418ee79c18ad 7-12,146-149,167,169,177
+src/main/native-chat/agent-session-journal/journal-writer-changes.ts
+  s_9d4d07d405defd::t_2c07a5569c9161 25
+src/main/native-chat/agent-session-journal/writing/journal-writer-step.ts
+  s_9d4d07d405defd::t_4e425325fd6a93 21-22,27-54
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-attach-context.ts
+  s_9d4d07d405defd::t_2aca568b50bec8 33
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-attach-publish.ts
+  s_9d4d07d405defd::t_73d064e2f1eddf 125
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-history-catch-up-batch.test.ts
+  s_9d4d07d405defd::t_680cda7fc86e84 1-51
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-history-catch-up-batch.ts
+  s_9d4d07d405defd::t_cd843ac16d88b6 5,21-22,36,78,80,85,92-93,99,123,133-148,151,155-161
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-history-catch-up-paged-reads.test.ts
+  s_9d4d07d405defd::t_3baa1e5fa59d3d 309,318-319,510-511,534,542-543,555-576
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-history-catch-up.ts
+  s_9d4d07d405defd::t_15287fbef4b1a0 148,224
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-kept-at-open.test.ts
+  s_9d4d07d405defd::t_108e39c1570055 343-346,351-368
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-queued-message-rig-provider.test-fixture.ts
+  s_9d4d07d405defd::t_46d141b4190765 28,151-155
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-quiet-limit-switch.test.ts
+  s_9d4d07d405defd::t_a3ffbbe939919c 385-499
+src/main/native-chat/agent-session-wire/options/structured-agent-session-message-options.ts
+  s_9d4d07d405defd::t_c3ee8fbb9d8a0f 41,44,46-56,67,94,97
+src/main/native-chat/agent-session-wire/options/structured-agent-session-option-intent.ts
+  s_9d4d07d405defd::t_2c82ac2d603eda 67,117-118
+src/main/native-chat/agent-session-wire/options/structured-agent-session-ran-options.ts
+  s_9d4d07d405defd::t_131b3a5ad132bf 6,221-223,229
+src/main/native-chat/agent-session-wire/publication/subscribers/agent-session-subscriber-frame-publication.ts
+  s_9d4d07d405defd::t_d8b71ecc6d07d5 10,104,109-114
+src/main/native-chat/agent-session-wire/publication/subscribers/structured-agent-session-client-delivery.ts
+  s_9d4d07d405defd::t_50e4f415edf70d 243
+src/main/native-chat/agent-session-wire/publication/subscribers/structured-agent-session-subscribers.ts
+  s_9d4d07d405defd::t_c238ef70b9e056 214,216
+src/main/native-chat/agent-session-wire/publication/subscribers/testing/agent-session-subscriber-fence-rebase.test.ts
+  s_9d4d07d405defd::t_bdcabc8e41b10d 1-189
+src/main/native-chat/agent-session-wire/recovery/structured-agent-session-switch-verdicts.ts
+  s_9d4d07d405defd::t_61cd0be7e6e8d6 34-35,61,153,156-157,161,163-172,252,259,271,299-300,309,313,315-322
+src/main/native-chat/agent-session-wire/recovery/structured-agent-session-usage-limit-send.ts
+  s_9d4d07d405defd::t_6a04a722e3c4af 12-15,26,32-33,38,40-41,63-65,109-111,120-122
+src/main/native-chat/agent-session-wire/recovery/structured-agent-session-usage-limit-sweep.ts
+  s_9d4d07d405defd::t_7b8dd96060bb2b 58,86-87,89
+src/main/native-chat/agent-session-wire/structured-agent-session-inference-switch.test.ts
+  s_9d4d07d405defd::t_594ce3af33a87b 3-4,8,18,23-24,31,33-34,40,97,99-110,114-131,133-178
+src/main/native-chat/checkpoints/git-checkpoint-env.ts
+  s_9d4d07d405defd::t_ac7b76e9e2dd1e 2,129
+src/main/native-chat/checkpoints/git-checkpoint-lfs-filters.ts
+  s_9d4d07d405defd::t_88b4fed4f93177 278
+src/main/native-chat/checkpoints/git-checkpoint-restore-preflight.test.ts
+  s_9d4d07d405defd::t_aef296d4d875ae 2,6,8-9,12-19,59-74
+src/main/native-chat/checkpoints/git-checkpoint-restore-preflight.ts
+  s_9d4d07d405defd::t_ce07781ad860cc 75,93,140-152
+src/main/network/public-ip-address.test.ts
+  s_9d4d07d405defd::t_40fea15b50bcf5 17
+src/main/network/public-ip-address.ts
+  s_9d4d07d405defd::t_5244506e6ab0fa 28
+src/main/opencode/model-launch/opencode-model-startup-plan.test.ts
+  s_9d4d07d405defd::t_080b1f6ab39cbc 7-8,137-146
+src/main/opencode/model-launch/opencode-model-startup-plan.ts
+  s_9d4d07d405defd::t_4ecee2a575f9cc 33-34,86-91
+src/main/orca-profiles/cloud-auth/profile-cloud-index.ts
+  s_9d4d07d405defd::t_bd70602f8c6241 8
+src/main/orca-profiles/profile-index-schema.test.ts
+  s_9d4d07d405defd::t_d50434ffb31154 1-16
+src/main/orca-profiles/profile-index-schema.ts
+  s_9d4d07d405defd::t_235705ac2a499c 6,56,58
+src/main/orcad/diagnostics/orcad-event-loop-watchdog.test.ts
+  s_9d4d07d405defd::t_a11e4f0128d318 1-33
+src/main/orcad/diagnostics/orcad-event-loop-watchdog.ts
+  s_9d4d07d405defd::t_eb5b814a409e13 33-34
+src/main/orcad/orcad-local-serve-selection-entry.ts
+  s_9d4d07d405defd::t_f5fe3c251eed99 6,25-36
+src/main/oxygense/oxygense-connection.test.ts
+  s_9d4d07d405defd::t_67753427ddcd4d 168-196
+src/main/oxygense/oxygense-connection.ts
+  s_9d4d07d405defd::t_9eaed493b1840b 248-261,272-275
+src/main/oxygense/oxygense-workspace-registration.ts
+  s_9d4d07d405defd::t_114489a3d59c8b 22-28
+src/main/persistence/applying-settings/onboarding-normalization.ts
+  s_9d4d07d405defd::t_61861904477da2 1,163
+src/main/persistence/bots-skip-setting-load.test.ts
+  s_9d4d07d405defd::t_09421c02ca193a 1-3,67-105
+src/main/persistence/loading-store/bot-state/bot-persistence.ts
+  s_9d4d07d405defd::t_1f471e6c68126c 1,75,122-141,248,260
+src/main/persistence/loading-store/profile-preferences/profile-preferences.ts
+  s_9d4d07d405defd::t_250d11c298d5a2 6,78-81,84
+src/main/persistence/moving-wsl-projects/quiescence/wsl-move-host-readiness.test.ts
+  s_9d4d07d405defd::t_8e6b2789aea8b4 1-4,6,8-18,20-22,24-27,29-33,35-38,40-54,56-78
+src/main/persistence/moving-wsl-projects/quiescence/wsl-move-host-readiness.ts
+  s_9d4d07d405defd::t_53aa1664a0267d 6-9,15-16,21-22,36-39,59-60
+src/main/persistence/onboarding-agent-surface-cohort.test.ts
+  s_9d4d07d405defd::t_0d7d79cfa1cdd7 19,159,190-212
+src/main/persistence/profile-state/startup/profile-state-live-store-factory.ts
+  s_9d4d07d405defd::t_b99c1b47796362 75-77
+src/main/pi/rpc/history/rpc-history-catch-up.ts
+  s_9d4d07d405defd::t_72318424d41c3e 72,114-115
+src/main/pi/rpc/history/rpc-history-import.test.ts
+  s_9d4d07d405defd::t_56a8574d2dd1ad 1-49
+src/main/pi/rpc/history/rpc-history-import.ts
+  s_9d4d07d405defd::t_046d7569eb3a1c 94-95,105,123,125-129
+src/main/preflight/hosted-cli-auth-probe.test.ts
+  s_9d4d07d405defd::t_3b585a245b4996 17,75-99,102-104,109-120,123-125
+src/main/preflight/hosted-cli-auth-probe.ts
+  s_9d4d07d405defd::t_aecda8aad53a4c 30-38,46,102-133,150
+src/main/provider-relay/provider-relay-exit-probes.ts
+  s_9d4d07d405defd::t_fe51b41cafe92d 14-48
+src/main/provider-relay/provider-relay-pooled-servers.ts
+  s_9d4d07d405defd::t_d27d3454a38b66 72-75,86-92
+src/main/provider-relay/provider-relay-run-liveness.test.ts
+  s_9d4d07d405defd::t_3e6b741a5768a8 1-2,17-22,434-819
+src/main/provider-relay/provider-relay-run-liveness.ts
+  s_9d4d07d405defd::t_f17c0ea9eac3af 34,283-295,298-309,320-322,326-327
+src/main/providers/filesystem/local-provider.ts
+  s_9d4d07d405defd::t_2bb3f4e8bcea48 25,173,194-197,199,201
+src/main/providers/local-pty/local-pty-shell-ready-bash-rcfile.test.ts
+  s_9d4d07d405defd::t_7bb1736884ecca 1-176
+src/main/providers/local-pty/local-pty-shell-ready-bash-rcfile.ts
+  s_9d4d07d405defd::t_6ccadc05eb0384 26-109,118-124,213,215-216
+src/main/rate-limits/providers/claude/claude-active-usage-fetch.ts
+  s_9d4d07d405defd::t_3a8cbfc5d4d550 17-21,26,80-86,88
+src/main/rate-limits/providers/claude/claude-non-subscription-auth.test.ts
+  s_9d4d07d405defd::t_1aecd94d364d3a 1-126
+src/main/rate-limits/providers/claude/claude-non-subscription-auth.ts
+  s_9d4d07d405defd::t_bde56d9d1ac239 1-74
+src/main/rate-limits/providers/claude/claude-reset-grants.test.ts
+  s_9d4d07d405defd::t_cd2c8d5bddfd62 22,39-40
+src/main/rate-limits/providers/claude/claude-settings-proxy.ts
+  s_9d4d07d405defd::t_206b7c8a079935 14-19,26-29,31,33-35,39,41,77-79,81
+src/main/rate-limits/providers/claude/claude-usage-result.ts
+  s_9d4d07d405defd::t_fb5e9e18ac15f6 6-7,50-58
+src/main/rate-limits/service/service-fetch-policy.ts
+  s_9d4d07d405defd::t_f415bfbe3096fb 20-23,181
+src/main/rate-limits/service/service-live-merge.ts
+  s_9d4d07d405defd::t_c4de84325896f3 4,50
+src/main/rate-limits/service/service-provider-refresh-races.test.ts
+  s_9d4d07d405defd::t_faa43a9e738d76 26,174-206
+src/main/rate-limits/service/service-result-policy.ts
+  s_9d4d07d405defd::t_cb278954d2674b 16,119,124-125
+src/main/ripgrep/bundled-ripgrep-wsl-distro-gate.ts
+  s_9d4d07d405defd::t_b736543914003a 1-36
+src/main/runtime/__fixtures__/claude-2-1-316-default-unlabelled-empty.txt
+  s_9d4d07d405defd::t_8664175bdc7ea3 1-14
+src/main/runtime/__fixtures__/claude-2-1-316-default-unlabelled-middle.txt
+  s_9d4d07d405defd::t_c49727aee82ec1 1-22
+src/main/runtime/agent-session/model-catalog/structured-agent-model-catalog-discovery.ts
+  s_9d4d07d405defd::t_37826dd668e891 5-6,88-97
+src/main/runtime/agent-session/protection/host-joycode-credential.ts
+  s_9d4d07d405defd::t_64640985ebfff6 1-8
+src/main/runtime/agent-session/protection/joycode-custom-models.test.ts
+  s_9d4d07d405defd::t_727bedbe6d563e 1-77
+src/main/runtime/agent-session/protection/joycode-custom-models.ts
+  s_9d4d07d405defd::t_2f5d7d6d6b1b63 1-120
+src/main/runtime/agent-session/protection/joycode-runtime-models.ts
+  s_9d4d07d405defd::t_3968b9d167c7a3 8-9,12
+src/main/runtime/agent-session/protection/joycode-runtime-protection.ts
+  s_9d4d07d405defd::t_cfcc01b93f7e7c 4,6,72,167-175,180-181,199,215,236-242
+src/main/runtime/agent-session/records/agent-session-record-options.ts
+  s_9d4d07d405defd::t_a422cf5462b653 65,72,74-77,80
+src/main/runtime/bun-aot-runtime-download.ts
+  s_9d4d07d405defd::t_35ea13653d25cb 1-110
+src/main/runtime/bun-aot-runtime-manager.ts
+  s_9d4d07d405defd::t_201176637ec3e0 1-307
+src/main/runtime/construction/runtime-construction-dependencies.ts
+  s_9d4d07d405defd::t_3a79b55db5efee 75-77,80
+src/main/runtime/construction/runtime-store-contract.ts
+  s_9d4d07d405defd::t_afa8d6ce91c101 140
+src/main/runtime/emulator/runtime-emulator-attach.test.ts
+  s_9d4d07d405defd::t_dc4a9a1f116c5a 1-2,4-5,9-56,64-71,100,132-247
+src/main/runtime/group-chat/group-conversation-binding.ts
+  s_9d4d07d405defd::t_3241ac0acb54ee 11-16,39-44,46-74,111,113,115-116,118,122,128
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_9d4d07d405defd::t_e797d76e61466b 59-60,63,302-303
+src/main/runtime/group-chat/group-conversation-files.ts
+  s_9d4d07d405defd::t_91f5367bc3bff4 9,16-19,33,52,131
+src/main/runtime/group-chat/group-conversation-host-request.ts
+  s_9d4d07d405defd::t_c4cb9f9cb34dc2 22
+src/main/runtime/group-chat/group-delivery-bot.ts
+  s_9d4d07d405defd::t_cc07f99887c86c 198-202
+src/main/runtime/group-chat/group-opened-bot-sync.ts
+  s_9d4d07d405defd::t_b3cfe1cce18973 7-8,20,23,28
+src/main/runtime/group-chat/group-worker-mail.ts
+  s_9d4d07d405defd::t_44ca2a72fb81c2 1-47
+src/main/runtime/group-chat/group-worker-reply.test.ts
+  s_9d4d07d405defd::t_1c8c62f050b588 1-242
+src/main/runtime/group-chat/group-worker-reply.ts
+  s_9d4d07d405defd::t_e71eb81ba2d478 1-159
+src/main/runtime/integrations/linear/runtime-linear-read-commands.ts
+  s_9d4d07d405defd::t_284953e736f990 65
+src/main/runtime/mobile-cloud-relay/authentication/relay-auth-coordinator.test.ts
+  s_9d4d07d405defd::t_aed75045d24883 1,4,81-183
+src/main/runtime/mobile-cloud-relay/authentication/relay-auth-coordinator.ts
+  s_9d4d07d405defd::t_f7617bde605e45 15,20,127-128,130,133-134,189-198
+src/main/runtime/mobile-cloud-relay/authentication/relay-coordinated-broker.ts
+  s_9d4d07d405defd::t_08d2a1167daa88 1-28
+src/main/runtime/mobile-cloud-relay/authentication/relay-readiness.ts
+  s_9d4d07d405defd::t_a9e349011c2906 4-8,167-169,171-181,185-208,243-246,253-254,267-302,322-336
+src/main/runtime/mobile-cloud-relay/authentication/relay-retry-schedule.ts
+  s_9d4d07d405defd::t_b32450acdf8993 9-10,43-61,82
+src/main/runtime/mobile-cloud-relay/desktop-relay-service-guards.ts
+  s_9d4d07d405defd::t_d34b21744cc6a3 23
+src/main/runtime/mobile-cloud-relay/desktop-relay-service-reconnect.test.ts
+  s_9d4d07d405defd::t_c10d81d5d017cd 1-143
+src/main/runtime/mobile-cloud-relay/desktop-relay-service.ts
+  s_9d4d07d405defd::t_354bbaa95d6d5e 205
+src/main/runtime/mobile-cloud-relay/origin-lifecycle/relay-origin-pool-recovery.test.ts
+  s_9d4d07d405defd::t_f84fa7ed30a914 1-169
+src/main/runtime/mobile-cloud-relay/origin-lifecycle/relay-origin-pool.ts
+  s_9d4d07d405defd::t_d770d9c1af9716 83-100,147,154,176,178,219
+src/main/runtime/mobile-cloud-relay/origin-lifecycle/relay-recovery-episode.ts
+  s_9d4d07d405defd::t_e5ba2554b5e3aa 2-5,14-15,21-24,27-31,37,43-66
+src/main/runtime/mobile-cloud-relay/session-lifecycle/relay-session-broker.ts
+  s_9d4d07d405defd::t_ee16fd7d92b087 21,104-112,133
+src/main/runtime/mobile-cloud-relay/testing/reconnecting-relay-broker.test-fixture.ts
+  s_9d4d07d405defd::t_35db9dcff5a8fa 1-99
+src/main/runtime/mobile-desktop-relay/relayed-runtime-clients.ts
+  s_9d4d07d405defd::t_9fc51dc71cc0c3 5,64-67
+src/main/runtime/orca-runtime-bots.ts
+  s_9d4d07d405defd::t_4025615897f689 6,58-61,95-103
+src/main/runtime/orchestration/coordinator/coordinator.ts
+  s_9d4d07d405defd::t_8b32851c35ca8b 17,258
+src/main/runtime/orchestration/db/worker-dispatch/worker-terminal-claim.ts
+  s_9d4d07d405defd::t_b9d62403ead01b 1,141-142
+src/main/runtime/orchestration/mailbox/notifications/mailbox-notification-coordinator.ts
+  s_9d4d07d405defd::t_4e53785ef56cbf 60-62
+src/main/runtime/orchestration/mailbox/notifications/restored-mail-redrive.performance.test.ts
+  s_9d4d07d405defd::t_db536ba92ddae9 5-13,22-24,30-37,311-466
+src/main/runtime/orchestration/mailbox/notifications/restored-mail-redrive.ts
+  s_9d4d07d405defd::t_52e3d6a9be0466 6,300-303
+src/main/runtime/orchestration/mailbox/structured-pointer/restored-mail-admission.ts
+  s_9d4d07d405defd::t_29acc68e1962c4 5,21-22,27,35-37,45,55,68
+src/main/runtime/orchestration/mailbox/structured-pointer/structured-mail-passes.ts
+  s_9d4d07d405defd::t_c7d4df59631ad7 22-34,40
+src/main/runtime/orchestration/mailbox/structured-pointer/structured-mailbox-pointer-delivery.ts
+  s_9d4d07d405defd::t_6068815ca126c2 105-111,135-136
+src/main/runtime/orchestration/mailbox/structured-pointer/structured-mailbox-pointer-host-contract.ts
+  s_9d4d07d405defd::t_4df4b013766faa 74-76
+src/main/runtime/orchestration/mailbox/structured-pointer/structured-mailbox-pointer-host.ts
+  s_9d4d07d405defd::t_9a6572a29ebd6c 4,266,276,292,300
+src/main/runtime/orchestration/terminal-authority/structured-sessions/structured-chat-coordinator-fake-codex-fixture.ts
+  s_9d4d07d405defd::t_60542498e5c986 204-234
+src/main/runtime/orchestration/terminal-authority/structured-sessions/structured-chat-coordinator-mail-rig.test-fixture.ts
+  s_9d4d07d405defd::t_4ec08f6bb77d60 1,35,45,91-95,116-121,165-168,171,259-264,282,322-325
+src/main/runtime/orchestration/workers/turn-stops/chat-worker-idle-eviction.test.ts
+  s_9d4d07d405defd::t_f4f82d5a665d33 1,226,231-236,255,420-493,522-527,529,538,540,548,550,556,569,578,586,602,604,610,661-670
+src/main/runtime/rpc/methods/bot-rpc-methods.ts
+  s_9d4d07d405defd::t_987f03f7c1c6ec 20,71
+src/main/runtime/rpc/methods/bots-chats.ts
+  s_9d4d07d405defd::t_5cce7131aeccaa 4,135
+src/main/runtime/rpc/methods/bots-items-answer-attachments.test.ts
+  s_9d4d07d405defd::t_18c70006a8bd4e 155,434
+src/main/runtime/rpc/methods/bots-remote-offers.test.ts
+  s_9d4d07d405defd::t_c24f4322f0d4c2 152-154,192-195
+src/main/runtime/rpc/methods/bots-superagent.ts
+  s_9d4d07d405defd::t_ea6dea0809228f 58
+src/main/runtime/rpc/methods/bots-telegram.test.ts
+  s_9d4d07d405defd::t_d03e9d793642fd 1-348
+src/main/runtime/rpc/methods/bots-telegram.ts
+  s_9d4d07d405defd::t_87f592d7112d5f 1-177
+src/main/runtime/rpc/methods/bots-tools-problems.test.ts
+  s_9d4d07d405defd::t_8f180b6a9757de 1-135
+src/main/runtime/rpc/methods/bots-tools.ts
+  s_9d4d07d405defd::t_e8b6e58bb1e021 2,47-49,59,179-184,200-201
+src/main/runtime/rpc/methods/bots-update.ts
+  s_9d4d07d405defd::t_e44ac32eac51c1 22-23,29-31,33-35
+src/main/runtime/rpc/methods/host-management/desktop-window.ts
+  s_9d4d07d405defd::t_c693b4a83e3f3f 1-4,6-9,19-34
+src/main/runtime/rpc/methods/lazy-host-rpc-method-groups.ts
+  s_9d4d07d405defd::t_14ac27c50f12aa 7
+src/main/runtime/rpc/methods/mcp-servers-problems.test.ts
+  s_9d4d07d405defd::t_5b3f96ab1d6c24 1-99
+src/main/runtime/rpc/methods/mcp-servers.ts
+  s_9d4d07d405defd::t_976488e7920a84 42
+src/main/runtime/rpc/methods/orchestration/messaging/bot-group-request-chat.test.ts
+  s_9d4d07d405defd::t_53e9bbd5911d70 106-113
+src/main/runtime/rpc/methods/orchestration/messaging/bot-request-send.ts
+  s_9d4d07d405defd::t_ac388b109d572b 68,75,86-87,92-96,195
+src/main/runtime/rpc/methods/problems-client.ts
+  s_9d4d07d405defd::t_0f515be7315feb 1-11
+src/main/runtime/rpc/methods/session-tabs/session-tab-activate-older-host-params.test.ts
+  s_9d4d07d405defd::t_96c71b52c83e3d 1-27
+src/main/runtime/rpc/methods/session-tabs/session-tab-activate-resume-hint.test.ts
+  s_9d4d07d405defd::t_c5b9a4ce898f1d 1-84
+src/main/runtime/rpc/methods/session-tabs/session-tab-mutation-methods.ts
+  s_9d4d07d405defd::t_5680bc572832ae 69-80
+src/main/runtime/rpc/methods/source-control/git/git-local-base-branch-sync-methods.ts
+  s_9d4d07d405defd::t_f322ba5405d4ef 26-29,33-34
+src/main/runtime/rpc/runtime-passthrough-codes.ts
+  s_9d4d07d405defd::t_6e958f697df7b0 9,45
+src/main/runtime/rpc/server/pairing/mobile-relay-pairing-persistence.test.ts
+  s_9d4d07d405defd::t_fad29e08e4cbfb 9,60,65,109-127
+src/main/runtime/rpc/server/pairing/pairing-offer-requests.ts
+  s_9d4d07d405defd::t_fdc424baaa8731 224-226
+src/main/runtime/rpc/server/relayed-device-roster.ts
+  s_9d4d07d405defd::t_44db166c73b9d8 5,30-33
+src/main/runtime/session-lifecycle/projection/agent-session-resume-ownership.ts
+  s_9d4d07d405defd::t_b8b38845321717 4,6-9,79-80,83-85,88-90,93,99-113,140
+src/main/runtime/session-lifecycle/projection/client-resume-hint-activation.test.ts
+  s_9d4d07d405defd::t_86705b97db5f61 1-4,6-11,13-16,18-24,27-73,75-92,95-97,100-103,106-109,112-117,119-154
+src/main/runtime/session-lifecycle/projection/frame-agent-status.test.ts
+  s_9d4d07d405defd::t_d4d19039aae7b8 1-25
+src/main/runtime/session-lifecycle/projection/frame-agent-status.ts
+  s_9d4d07d405defd::t_40a3046f1174ca 6,10-12,20-24
+src/main/runtime/session-lifecycle/projection/kept-resume-restore-veto.test.ts
+  s_9d4d07d405defd::t_49cba384db16a3 1-81
+src/main/runtime/session-lifecycle/projection/mobile-session-tab-activation-options.ts
+  s_9d4d07d405defd::t_d5b356c23e44e6 3,15-16
+src/main/runtime/session-lifecycle/projection/perform-mobile-session-pty-records-refresh.ts
+  s_9d4d07d405defd::t_dcb5e3b7defd90 204-206
+src/main/runtime/session-lifecycle/projection/prune-mobile-session-tab-group-layout.ts
+  s_9d4d07d405defd::t_ad249d6120c0e5 30,172
+src/main/runtime/session-lifecycle/projection/restored-pane-materialize.ts
+  s_9d4d07d405defd::t_bbe1bd9ba242b7 219,221
+src/main/runtime/session-lifecycle/projection/runtime-mobile-session-projection-contract.ts
+  s_9d4d07d405defd::t_8b5433d69f94ee 66-67
+src/main/runtime/session-lifecycle/projection/runtime-mobile-session-projection.ts
+  s_9d4d07d405defd::t_76f22a0c0dfae4 271-272
+src/main/runtime/session-tabs/person/person-chat-tab-index.ts
+  s_9d4d07d405defd::t_15506858949cef 1-150
+src/main/runtime/session-tabs/person/person-chat-tabs.performance.test.ts
+  s_9d4d07d405defd::t_8d2df625ec5870 1-87
+src/main/runtime/session-tabs/person/person-chat-tabs.ts
+  s_9d4d07d405defd::t_03ed929d35fc9d 27,74,101-103,134,154,180,252-256
+src/main/runtime/terminal/input/claude-hidden-caret-render-gate.test.ts
+  s_9d4d07d405defd::t_a833f8113c84f1 1-121
+src/main/runtime/terminal/input/terminal-agent-prompt-render.ts
+  s_9d4d07d405defd::t_79cfaccf2aa1fb 21,24-27,51-52,122-125,127-131,141-144,162-165,179,191-193,196-198
+src/main/runtime/terminal/launch/runtime-agent-terminal-joycode-channel.ts
+  s_9d4d07d405defd::t_c8fcbf03b65ace 7,12
+src/main/runtime/terminal/output/command-start-forget.test.ts
+  s_9d4d07d405defd::t_f13d899bdefe8f 1-17
+src/main/runtime/terminal/output/terminal-title-observation.ts
+  s_9d4d07d405defd::t_293160a62ab77d 279
+src/main/runtime/terminal/output/terminal-transient-facts.ts
+  s_9d4d07d405defd::t_f3c16544454ace 3,36,74-75,78-80,91-100
+src/main/runtime/terminal/recovery/restored-pane-start.ts
+  s_9d4d07d405defd::t_abd7c2f6d20750 6,28-29
+src/main/runtime/workspaces/startup/runtime-worktree-model-startup.ts
+  s_9d4d07d405defd::t_67a0080e49151d 6-7,26-27
+src/main/runtime/workspaces/task-folder/project-worktree-companion-actions.test.ts
+  s_9d4d07d405defd::t_8379330e039203 1-88
+src/main/runtime/workspaces/task-folder/project-worktree-companion-actions.ts
+  s_9d4d07d405defd::t_a7759a992f2c52 3,307,309-310
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_9d4d07d405defd::t_fc18de903e6eca 16-17
+src/main/skills/package-download/skill-package-download.ts
+  s_9d4d07d405defd::t_f6b9132955fc7d 37,211-213,241
+src/main/skills/skill-download-origins.ts
+  s_9d4d07d405defd::t_0c07f054cd6a2e 6-10,12-13
+src/main/startup/gpu-recovery/gpu-lifecycle.ts
+  s_9d4d07d405defd::t_780c7d4b918c31 2,183,285
+src/main/startup/main-process-ready-backend.ts
+  s_9d4d07d405defd::t_9e3e559aa5928a 2,19,116,136-138
+src/main/startup/quit/app-relaunch.test.ts
+  s_9d4d07d405defd::t_9f161aced6aa74 7,9-13,16,19,24-73
+src/main/startup/quit/app-relaunch.ts
+  s_9d4d07d405defd::t_318f27ded8e56b 29-41,44-56
+src/main/superagent/attachment-registry.ts
+  s_9d4d07d405defd::t_3a3bb7119bad95 1,15-17,38,41,44-46
+src/main/superagent/runtime.ts
+  s_9d4d07d405defd::t_9dffd69f487a8a 83-84
+src/main/superagent/verify-attachment.ts
+  s_9d4d07d405defd::t_2b87102e15e475 8,19-22,48
+src/main/superagent/verify-lite.ts
+  s_9d4d07d405defd::t_0fa36930f7a06d 101-104
+src/main/superagent/wiring.ts
+  s_9d4d07d405defd::t_157a5e48774398 27
+src/main/telegram/__tests__/fake-telegram-pairing.ts
+  s_9d4d07d405defd::t_293103ed46f6b2 1-106
+src/main/telegram/__tests__/fake-telegram-server.ts
+  s_9d4d07d405defd::t_6c8f849071d6b5 1-315
+src/main/telegram/telegram-addressing.test.ts
+  s_9d4d07d405defd::t_88150aec6c2ce6 1-15
+src/main/telegram/telegram-addressing.ts
+  s_9d4d07d405defd::t_a464eb0c534108 1-167
+src/main/telegram/telegram-api-types.ts
+  s_9d4d07d405defd::t_3266b6a834a4d3 1-193
+src/main/telegram/telegram-bot-api.test.ts
+  s_9d4d07d405defd::t_6508ec171ce418 1-272
+src/main/telegram/telegram-bot-api.ts
+  s_9d4d07d405defd::t_62901106d5579c 1-267
+src/main/telegram/telegram-bridge-delivery.ts
+  s_9d4d07d405defd::t_936af2ebf70911 1-302
+src/main/telegram/telegram-bridge-slots.ts
+  s_9d4d07d405defd::t_b8892a0bc19522 1-135
+src/main/telegram/telegram-bridge.test.ts
+  s_9d4d07d405defd::t_9b83de64747405 1-724
+src/main/telegram/telegram-bridge.ts
+  s_9d4d07d405defd::t_5dfce99b9c3bc6 1-292
+src/main/telegram/telegram-credential-store.test.ts
+  s_9d4d07d405defd::t_e41ca679f41c73 1-164
+src/main/telegram/telegram-credential-store.ts
+  s_9d4d07d405defd::t_0c0dc4347b1a45 1-212
+src/main/telegram/telegram-diagnostics.test.ts
+  s_9d4d07d405defd::t_3f1360a2c5a4b6 1-58
+src/main/telegram/telegram-diagnostics.ts
+  s_9d4d07d405defd::t_33c048e7175585 1-82
+src/main/telegram/telegram-e2e.test.ts
+  s_9d4d07d405defd::t_f954503eb6c705 1-592
+src/main/telegram/telegram-format.test.ts
+  s_9d4d07d405defd::t_055e7c12fafcae 1-178
+src/main/telegram/telegram-format.ts
+  s_9d4d07d405defd::t_5f2cad86849c22 1-289
+src/main/telegram/telegram-host-install.test.ts
+  s_9d4d07d405defd::t_961170e3107eea 1-102
+src/main/telegram/telegram-host-install.ts
+  s_9d4d07d405defd::t_ec5fbab6423ef9 1-76
+src/main/telegram/telegram-host-service.ts
+  s_9d4d07d405defd::t_1d8a774450d898 1-250
+src/main/telegram/telegram-http-transport.ts
+  s_9d4d07d405defd::t_c743e988b94d68 1-237
+src/main/telegram/telegram-markdown-code.ts
+  s_9d4d07d405defd::t_403804c199c239 1-81
+src/main/telegram/telegram-media.test.ts
+  s_9d4d07d405defd::t_059e166e94a5b0 1-56
+src/main/telegram/telegram-media.ts
+  s_9d4d07d405defd::t_aaae80c72f4774 1-174
+src/main/telegram/telegram-pairing-client.ts
+  s_9d4d07d405defd::t_3d1f6bb5cca182 1-81
+src/main/telegram/telegram-poller.test.ts
+  s_9d4d07d405defd::t_bc1f37b7ee2d92 1-299
+src/main/telegram/telegram-poller.ts
+  s_9d4d07d405defd::t_e1ed5ca5132bfe 1-308
+src/main/telegram/telegram-recent-context.ts
+  s_9d4d07d405defd::t_4bd69363d60e85 1-122
+src/main/telegram/telegram-router.test.ts
+  s_9d4d07d405defd::t_eeddef71322ae0 1-317
+src/main/telegram/telegram-router.ts
+  s_9d4d07d405defd::t_57125a4aa08e63 1-281
+src/main/telegram/telegram-setup-service.ts
+  s_9d4d07d405defd::t_34f8fe3ba5c49e 1-305
+src/main/telegram/telegram-state-codec.ts
+  s_9d4d07d405defd::t_6de96c7c604a59 1-162
+src/main/telegram/telegram-state-store.test.ts
+  s_9d4d07d405defd::t_e5f3c89900c404 1-168
+src/main/telegram/telegram-state-store.ts
+  s_9d4d07d405defd::t_0f71cc2fdcc8f1 1-325
+src/main/telegram/telegram-switch.ts
+  s_9d4d07d405defd::t_ab67adc1648402 1-13
+src/main/telemetry/client.ts
+  s_9d4d07d405defd::t_aea32a55c9eb9a 207-210
+src/main/telemetry/consent.ts
+  s_9d4d07d405defd::t_a9171ea4466c80 77
+src/main/telemetry/deleted-chats-telemetry.ts
+  s_9d4d07d405defd::t_a5392f905ab4d8 5-36,79-83,85,88,91-120
+src/main/text-generation/commit-message-text-generation.ts
+  s_9d4d07d405defd::t_01831e7e652d97 23,70-76,88-99
+src/main/text-generation/models/model-discovery-wsl-gate.test.ts
+  s_9d4d07d405defd::t_8e3317a6517187 1-68
+src/main/window/activation/background-window-open.ts
+  s_9d4d07d405defd::t_b8b7af7baeb9f2 3-4,10-50,59-63
+src/main/window/capture/lazy-native-chat-frame-capture.ts
+  s_9d4d07d405defd::t_84145f6d6c6d53 1-14
+src/main/window/capture/native-chat-frame-capture.test.ts
+  s_9d4d07d405defd::t_ededc6d6939d8a 1-290
+src/main/window/capture/native-chat-frame-capture.ts
+  s_9d4d07d405defd::t_55f64f9782c463 1-231
+src/main/window/capture/native-chat-media-admission.ts
+  s_9d4d07d405defd::t_00c4091d517d56 1-14
+src/main/window/clipboard/clipboard-ipc-handlers.ts
+  s_9d4d07d405defd::t_fa819533f56393 84-87,94-95,104-105,112-113
+src/main/window/clipboard/clipboard-runtime-image-upload.ts
+  s_9d4d07d405defd::t_f0dd77ec69a55d 35-36,42,121-123,130-131
+src/main/window/clipboard/generated-note-image-admission.ts
+  s_9d4d07d405defd::t_9844313be6add2 4,36-38,40
+src/main/window/dashboard-popout-window.ts
+  s_9d4d07d405defd::t_1b20b6a18402a5 17,173
+src/main/window/editing/app-menu-paste-request.test.ts
+  s_9d4d07d405defd::t_6713da0866ad06 2,8-22,25-33,36-51
+src/main/window/editing/app-menu-paste-request.ts
+  s_9d4d07d405defd::t_004dfddabd29a1 1-45
+src/main/window/main-window/main-window-shortcut-routing.ts
+  s_9d4d07d405defd::t_cc0887217bdb22 24,151
+src/main/worker-thread-child-process/worker-thread-git-env.ts
+  s_9d4d07d405defd::t_83e63544452f08 66-69
+src/main/workspaces/cleanup/chat-history/chat-history-cleanup-telemetry-builder.ts
+  s_9d4d07d405defd::t_34f39e68326c69 1-297
+src/main/workspaces/cleanup/chat-history/chat-history-cleanup-telemetry.test.ts
+  s_9d4d07d405defd::t_a75b9cd1aabd68 1-510
+src/main/workspaces/cleanup/chat-history/chat-history-sweep-schedule.ts
+  s_9d4d07d405defd::t_7cd83cf9d38d86 10,103-104,108,116,118,121,140-148,266,268-269,271,274,282-294
+src/main/workspaces/cleanup/chat-history/chat-history-sweep-summary.ts
+  s_9d4d07d405defd::t_d878238a6738fd 12,46,86
+src/main/workspaces/cleanup/chat-history/deleted-workspace-chat-history-host.ts
+  s_9d4d07d405defd::t_cb238cf9148571 1-83
+src/main/workspaces/cleanup/chat-history/deleted-workspace-chat-history-sweep.ts
+  s_9d4d07d405defd::t_a96dde706b38be 1-224
+src/main/workspaces/cleanup/chat-history/deleted-workspace-chat-history.ts
+  s_9d4d07d405defd::t_f9f8e3b99592df 1-2
+src/main/workspaces/cleanup/chat-history/deleted-workspace-native-chats.ts
+  s_9d4d07d405defd::t_36cca6a07d76aa 13-14,16-21,23-30,34,38,40,42,44-58,60-61,63-76,151-233
+src/main/workspaces/cleanup/chat-history/gone-workspace-folder-groups.ts
+  s_9d4d07d405defd::t_27f1c2384adbc5 3,23-24,40,50,61,89,96,104,185-187
+src/main/workspaces/cleanup/chat-history/swept-transcript-eligibility.ts
+  s_9d4d07d405defd::t_80f7d491792e72 22,25-27,29-32
+src/main/wsl/discovery/wsl-background-distro-gate.ts
+  s_9d4d07d405defd::t_b0c6b48c53801f 18,128-132
+src/main/wsl/discovery/wsl-distro-stop-window.ts
+  s_9d4d07d405defd::t_5584c0f67144c9 34-38
+src/main/wsl/discovery/wsl-home-unless-stopped.ts
+  s_9d4d07d405defd::t_0d046395b4ef20 2,20,28
+src/main/wsl/discovery/wsl-settled-running-distros.test.ts
+  s_9d4d07d405defd::t_a00329d83f14ed 1-84
+src/main/wsl/discovery/wsl-settled-running-distros.ts
+  s_9d4d07d405defd::t_91f2c173650d87 1-30
+src/main/wsl/filesystem/wsl-mapped-drive-cleanup-sweeps.test.ts
+  s_9d4d07d405defd::t_fdf41ac412c2f9 151
+src/main/wsl/filesystem/wsl-running-path-filter.ts
+  s_9d4d07d405defd::t_0619012acff2cc 1,3,23-35
+src/main/wsl/filesystem/wsl-stop-tripwire-scope.test.ts
+  s_9d4d07d405defd::t_cbb02d92a7aa4d 1-2,4,6-8,10-31,34-41,44-51
+src/main/wsl/filesystem/wsl-stop-tripwire-scope.ts
+  s_9d4d07d405defd::t_a0344305dd1d89 1,3-12,14,16-36,41-45
+src/main/wsl/filesystem/wsl-unc-access-gate.ts
+  s_9d4d07d405defd::t_efcef8e0c4c102 6-14,126-148
+src/preload/api/app-api.ts
+  s_9d4d07d405defd::t_d7475e846808d2 19,44-51
+src/preload/api/app-bridge.ts
+  s_9d4d07d405defd::t_29e91ed44d74b6 12-15,63-75
+src/preload/api/github/gh-bridge-pull-requests-and-work-items.ts
+  s_9d4d07d405defd::t_99fe3e176a6663 4-9,20-40,68-90
+src/preload/api/github/github-pull-request-api.ts
+  s_9d4d07d405defd::t_743357b8d612f5 66
+src/preload/api/native-chat/native-chat-api.ts
+  s_9d4d07d405defd::t_789e8081e618ad 70-78
+src/preload/api/native-chat/native-chat-bridge.ts
+  s_9d4d07d405defd::t_7fdb9ac39ce9cc 58-64
+src/preload/api/window-ui/ui-bridge-clipboard-and-window-controls.ts
+  s_9d4d07d405defd::t_bc3eb5524aec9d 124-125
+src/preload/api/window-ui/ui-bridge-state-and-menu-commands.ts
+  s_9d4d07d405defd::t_fe4b00f1cff89f 33-40
+src/preload/api/window-ui/ui-sleeping-mail-api.ts
+  s_9d4d07d405defd::t_e61d7419ee3865 6-7
+src/preload/api/window-ui/ui-window-api.ts
+  s_9d4d07d405defd::t_c9179ccdd970bf 32-33
+src/renderer/src/app-shell/AppWorkspaceShell.tsx
+  s_9d4d07d405defd::t_6117d2d1fdfa9c 3
+src/renderer/src/app-shell/appearance/document-theme.ts
+  s_9d4d07d405defd::t_82ae057d972717 172-178
+src/renderer/src/app-shell/appearance/floating-surface-tokens.test.ts
+  s_9d4d07d405defd::t_c2baa7cef8a7de 1-38
+src/renderer/src/app-shell/startup/home-default-view.test.ts
+  s_9d4d07d405defd::t_4132071fa86846 1-2,4-5,13-14,17,37
+src/renderer/src/app-shell/startup/home-default-view.ts
+  s_9d4d07d405defd::t_8a1d6a882ee162 3,10-18
+src/renderer/src/assets/connector-brands/telegram.svg
+  s_9d4d07d405defd::t_25a2197592df73 1-4
+src/renderer/src/assets/main.css
+  s_9d4d07d405defd::t_c2f50a6ab38617 165,169-170,420-421,424,618,620,2553-2579
+src/renderer/src/component-fixtures/fixture-runtime-subscribe.ts
+  s_9d4d07d405defd::t_e35428194e4355 1-9
+src/renderer/src/components/activity/inbox/ActivityInbox.tsx
+  s_9d4d07d405defd::t_3261a22c70eb0e 44,187-189,226-231,381-382,390,438
+src/renderer/src/components/activity/inbox/ActivityInboxBotItemPopover.fixture.tsx
+  s_9d4d07d405defd::t_f037d50bcd4acd 158
+src/renderer/src/components/activity/inbox/ActivityInboxBotItemPopover.tsx
+  s_9d4d07d405defd::t_7a1374f18f54fa 181
+src/renderer/src/components/activity/inbox/ActivityInboxToolbar.tsx
+  s_9d4d07d405defd::t_6fabee6cc5779f 93-96,193-216,227-228,238-243
+src/renderer/src/components/activity/inbox/activity-inbox-filters.ts
+  s_9d4d07d405defd::t_9adb867b267877 3,9
+src/renderer/src/components/agent-session-continuation/AgentSessionContinuationDialog.tsx
+  s_9d4d07d405defd::t_a82bc4bc3ae279 114
+src/renderer/src/components/agent/launch-menu/agent-menu-observation-options.ts
+  s_9d4d07d405defd::t_8ed39ba51a8d2e 5-6
+src/renderer/src/components/agent/launch-menu/use-agent-menu-detection.ts
+  s_9d4d07d405defd::t_54e8f78771109b 1,4-9,12-15,17-28,30-38,42-44,46-85
+src/renderer/src/components/agent/launch-menu/use-agent-menu-settings-subscription.ts
+  s_9d4d07d405defd::t_e27272111a8cc4 1-21
+src/renderer/src/components/agent/launch-menu/use-new-tab-agent-menu-rows.ts
+  s_9d4d07d405defd::t_9ef14f4334c53a 28,64,90-96
+src/renderer/src/components/app-rail/use-app-rail-auto-hide.ts
+  s_9d4d07d405defd::t_18dd3b65bacc83 2,13,86-91,110-127,173
+src/renderer/src/components/bots/AccountRelayBotSidebar.fixture.tsx
+  s_9d4d07d405defd::t_169009fc28b508 1-12,14,17,20-29,32-47,49,52-78,81-107,109-120,123-156
+src/renderer/src/components/bots/BotAccessReach.tsx
+  s_9d4d07d405defd::t_6cc5ed6a3ecdb0 150-151
+src/renderer/src/components/bots/BotChatRowControls.tsx
+  s_9d4d07d405defd::t_f5842d110c1b63 2,11-12,14
+src/renderer/src/components/bots/BotHowToAsk.tsx
+  s_9d4d07d405defd::t_e50e3145208615 18-19
+src/renderer/src/components/bots/BotSearchResultRow.tsx
+  s_9d4d07d405defd::t_919529d6d1f611 19-20,29,76-80,144,147-149
+src/renderer/src/components/bots/BotSidebarChats.front-tab.performance.test.tsx
+  s_9d4d07d405defd::t_f91daeb39b6cb4 1-170
+src/renderer/src/components/bots/BotSidebarChats.tsx
+  s_9d4d07d405defd::t_29e26601dc2550 209-210,289,300-301,312
+src/renderer/src/components/bots/BotSidebarOptionsMenu.tsx
+  s_9d4d07d405defd::t_ce23e7f56c4e04 87,91
+src/renderer/src/components/bots/ConnectorSetupDialogs.tsx
+  s_9d4d07d405defd::t_f3b5a5d1261278 18-22,76-82
+src/renderer/src/components/bots/NewBotDialog.test.tsx
+  s_9d4d07d405defd::t_0a26d35e17cbdf 16,33,73,387-403
+src/renderer/src/components/bots/NewBotDialog.tsx
+  s_9d4d07d405defd::t_37b3e9499ef37b 109,321,356
+src/renderer/src/components/bots/SidebarBotsSection.tsx
+  s_9d4d07d405defd::t_2e7de528750c9c 1,36,78,173
+src/renderer/src/components/bots/apps/BotAppBrandLogo.tsx
+  s_9d4d07d405defd::t_d78fc0cba8230f 27,36,56
+src/renderer/src/components/bots/apps/bot-app-catalog.ts
+  s_9d4d07d405defd::t_9c88749046eeae 65,94-95
+src/renderer/src/components/bots/bot-access-confirm.fixture.tsx
+  s_9d4d07d405defd::t_502c43015ee2da 29-30
+src/renderer/src/components/bots/bot-access-confirm.tsx
+  s_9d4d07d405defd::t_95a93428db3ac4 113-117
+src/renderer/src/components/bots/bot-connector-descriptions.ts
+  s_9d4d07d405defd::t_bf2f2e30962649 27-31
+src/renderer/src/components/bots/bot-connector-entries.ts
+  s_9d4d07d405defd::t_3a6fc241b4ff68 10,26,40,74,96-100,103,109-117,134-137
+src/renderer/src/components/bots/bot-connectors-host-fixture.tsx
+  s_9d4d07d405defd::t_7656dd819cd4de 3,338
+src/renderer/src/components/bots/bot-connectors.ts
+  s_9d4d07d405defd::t_5dee60f1aa6e84 13,18,25,29,42-50,74,78-79,84-87,97,103-111,127-131
+src/renderer/src/components/bots/bot-home-tab-nav-order.test.ts
+  s_9d4d07d405defd::t_c8427ebbeca07a 1-102
+src/renderer/src/components/bots/bot-home-tab-order.ts
+  s_9d4d07d405defd::t_ecda6d21dcf20f 9-17,67-94
+src/renderer/src/components/bots/bot-tool-checks-release.test.ts
+  s_9d4d07d405defd::t_d7f3e4724e070c 2,4-34,36,40-51,54-57,59-61
+src/renderer/src/components/bots/bot-tool-checks.ts
+  s_9d4d07d405defd::t_6bb043db62a070 25-31,169,179,181-187,190-191
+src/renderer/src/components/bots/connector-connect-parts.tsx
+  s_9d4d07d405defd::t_819ae0481af8f1 7,190,203,221,232-247
+src/renderer/src/components/bots/connector-setup-surface.tsx
+  s_9d4d07d405defd::t_7ce3c30ec2149a 125,139,168-171
+src/renderer/src/components/bots/github/BotGitHubSetupDialog.tsx
+  s_9d4d07d405defd::t_0497f54e5cf02c 41,293
+src/renderer/src/components/bots/github/bot-github-card-face.ts
+  s_9d4d07d405defd::t_167a058cf07e89 7-11,95-101
+src/renderer/src/components/bots/github/bot-github-copy.ts
+  s_9d4d07d405defd::t_4c7dafc63df9a0 95-121
+src/renderer/src/components/bots/github/github-setup-step.test.ts
+  s_9d4d07d405defd::t_cbc4129a5f5c0d 1-21
+src/renderer/src/components/bots/github/github-setup-step.ts
+  s_9d4d07d405defd::t_857f31ff3178da 13-19,58-64
+src/renderer/src/components/bots/items/BotItemAssigneeMenu.fixture.tsx
+  s_9d4d07d405defd::t_10400fe06b7fb3 31
+src/renderer/src/components/bots/items/BotItemClampedText.tsx
+  s_9d4d07d405defd::t_8fff5ab4ad63a7 89-92
+src/renderer/src/components/bots/items/BotItemDates.fixture.tsx
+  s_9d4d07d405defd::t_8f6ffbb3790e04 65
+src/renderer/src/components/bots/items/BotItemHeader.tsx
+  s_9d4d07d405defd::t_27ecbda808b14c 42,51-52,59
+src/renderer/src/components/bots/items/BotItemPane.fixture.tsx
+  s_9d4d07d405defd::t_d2d34c293b0d79 71
+src/renderer/src/components/bots/items/BotItemPaneEventLines.fixture.tsx
+  s_9d4d07d405defd::t_37fd2738533a45 81
+src/renderer/src/components/bots/items/BotItemReplyingBox.fixture.tsx
+  s_9d4d07d405defd::t_5bd0eee532a2e9 141
+src/renderer/src/components/bots/items/BotItemSectionWalk.fixture.tsx
+  s_9d4d07d405defd::t_9b679652d3d9f0 236
+src/renderer/src/components/bots/items/BotItemView.fixture.tsx
+  s_9d4d07d405defd::t_055c926b03bf61 15-24,55,104,128
+src/renderer/src/components/bots/items/BotItemView.tsx
+  s_9d4d07d405defd::t_584009919e6ae0 290,337
+src/renderer/src/components/bots/items/BotItemViewSeveralQuestions.fixture.tsx
+  s_9d4d07d405defd::t_4bb0173df18873 64
+src/renderer/src/components/bots/items/BotItemViewWorking.fixture.tsx
+  s_9d4d07d405defd::t_47b47c4773e88e 54,78
+src/renderer/src/components/bots/items/bot-item-comment-reveal.ts
+  s_9d4d07d405defd::t_40d46bf4964592 5,84-87,94-97,107-131,133-142,146-149,156-157,161-168,172,179
+src/renderer/src/components/bots/items/use-bot-item-scroll-padding.ts
+  s_9d4d07d405defd::t_3a9f3a1dc1244b 1-44
+src/renderer/src/components/bots/items/use-bot-item-view-refresh.test.tsx
+  s_9d4d07d405defd::t_6cfa9fae084fdb 1-35
+src/renderer/src/components/bots/items/use-bot-item-view.ts
+  s_9d4d07d405defd::t_312566c257a213 17-18,71,123-126,193
+src/renderer/src/components/bots/settings-view/BotSettingsView.fixture.tsx
+  s_9d4d07d405defd::t_732cb69ce74b93 12,143
+src/renderer/src/components/bots/telegram/BotTelegramCard.fixture.tsx
+  s_9d4d07d405defd::t_289d6f2b532f79 1-5,7-14,16-25,27-62,66-68,71-72,78-80,83-84,90-92,95-96
+src/renderer/src/components/bots/telegram/BotTelegramCard.tsx
+  s_9d4d07d405defd::t_524f27e38f4e10 1-348
+src/renderer/src/components/bots/telegram/BotTelegramQrFrame.tsx
+  s_9d4d07d405defd::t_62248e05afd442 1-60
+src/renderer/src/components/bots/telegram/BotTelegramSetupDialog.fixture.tsx
+  s_9d4d07d405defd::t_ff55cd041988e9 1-106
+src/renderer/src/components/bots/telegram/BotTelegramSetupDialog.tsx
+  s_9d4d07d405defd::t_c02b838fe0c448 1-2,5-8,10-14,16-21,23-24,26-35,38-48,51-53,55-59,61-67,69,71-78,81-82,85-94,96-97,99-110,112-119,122-126,128-132,134-166,169-170,172-173,176-186,188-189,191-192,195-205,207-216,218-220,223-227,229-242,244-272
+src/renderer/src/components/bots/telegram/BotTelegramSetupSteps.tsx
+  s_9d4d07d405defd::t_2b6f5599f5dd1c 1-5,7,9-17,19-28,31-32,34-106,111-112,114-115,117-121,123-137,139-162,166-172,175-217
+src/renderer/src/components/bots/telegram/bot-telegram-card-face.test.ts
+  s_9d4d07d405defd::t_51f94ffc57929b 1-58
+src/renderer/src/components/bots/telegram/bot-telegram-card-face.ts
+  s_9d4d07d405defd::t_def08447bd46b4 1-7,9-15,17-22,25-30,32-33,37-126,128
+src/renderer/src/components/bots/telegram/telegram-setup-step.test.ts
+  s_9d4d07d405defd::t_960f71fb379273 1-128
+src/renderer/src/components/bots/telegram/telegram-setup-step.ts
+  s_9d4d07d405defd::t_5addf5e8553ca4 1-138
+src/renderer/src/components/bots/use-bot-avatar-intake.ts
+  s_9d4d07d405defd::t_840bcb20c4db8f 4-5,197
+src/renderer/src/components/bots/use-bot-sidebar-older-chats.performance.test.ts
+  s_9d4d07d405defd::t_df9b1c32eb69cc 4-7,9-10,16-34,63-64,73-106,112-114,117,130-178
+src/renderer/src/components/bots/use-bot-sidebar-older-chats.ts
+  s_9d4d07d405defd::t_93dc240e6dc664 45-46
+src/renderer/src/components/bots/use-bot-transcript-follow.ts
+  s_9d4d07d405defd::t_aeaaa735bad6c7 55,65-70,72
+src/renderer/src/components/bots/use-bots-section-arrangement.ts
+  s_9d4d07d405defd::t_24869be654750a 1-5,12,189-222
+src/renderer/src/components/browser-pane/annotate/MarkupOverlay.tsx
+  s_9d4d07d405defd::t_7181d1b8b88dad 33,88,134
+src/renderer/src/components/browser-pane/annotate/drawing/useMarkupEditor.ts
+  s_9d4d07d405defd::t_0300e89cdf73a9 36
+src/renderer/src/components/browser-pane/annotate/drawing/useMarkupKeyboardShortcuts.test.tsx
+  s_9d4d07d405defd::t_f1966d69db486c 1-121
+src/renderer/src/components/browser-pane/annotate/drawing/useMarkupKeyboardShortcuts.ts
+  s_9d4d07d405defd::t_498e176fe3923e 4-7,26,42
+src/renderer/src/components/browser-pane/annotate/markup-tools/MarkupToolbar.tsx
+  s_9d4d07d405defd::t_a0dea202e2de79 88-89,105-106,147-153,168,214-220
+src/renderer/src/components/browser-pane/annotate/palette/BrowserAnnotateToolPalette.tsx
+  s_9d4d07d405defd::t_39ca8afdd7e847 30,153,162-163,168-176
+src/renderer/src/components/browser-pane/annotate/palette/MarkupPaletteTools.tsx
+  s_9d4d07d405defd::t_669d7458d48bfa 89-90,147-152,194-200,255-261
+src/renderer/src/components/browser-pane/annotate/palette/annotate-esc-ownership.ts
+  s_9d4d07d405defd::t_715e22b8ad4505 5-6,10-14,113-117,125-132
+src/renderer/src/components/browser-pane/annotate/palette/palette-drag-geometry.ts
+  s_9d4d07d405defd::t_5af9670a0125ef 41-51
+src/renderer/src/components/browser-pane/annotate/palette/palette-pointer-drag.ts
+  s_9d4d07d405defd::t_bb232848f253dd 27,40-41,148-154
+src/renderer/src/components/browser-pane/annotate/palette/use-palette-drag-release.test.tsx
+  s_9d4d07d405defd::t_270d0f9485e25c 9,28-29,40,82,164-183
+src/renderer/src/components/browser-pane/annotate/palette/use-palette-drag.ts
+  s_9d4d07d405defd::t_59f9d031ead7db 26,31,43-44,69-70,73,210-217
+src/renderer/src/components/browser-pane/annotate/palette/use-palette-top-offset.ts
+  s_9d4d07d405defd::t_1da123f8a9d2d4 10-14,21-22,33,37-41,44-46,48-49,56,65,169-188,202-204,212,219-236
+src/renderer/src/components/browser-pane/assemble-chrome/find/BrowserFind.tsx
+  s_9d4d07d405defd::t_2c58f770265027 193-204,206,210,226
+src/renderer/src/components/browser-pane/devtools-dock/BrowserDevToolsDock.tsx
+  s_9d4d07d405defd::t_d40bceb4a660d8 77
+src/renderer/src/components/browser-pane/stream-remote/remote-browser-initial-open.test.ts
+  s_9d4d07d405defd::t_7a3257ea43f646 298-300
+src/renderer/src/components/browser-pane/stream-remote/remote-browser-page-navigation-command.ts
+  s_9d4d07d405defd::t_4e269fdbf5a3a8 10-11,35-41,58-60,87-91,157-166,190-192
+src/renderer/src/components/browser-pane/stream-remote/use-remote-browser-page-navigation.test.ts
+  s_9d4d07d405defd::t_1031118095d34d 10-14,19-22,43-46,53,55-57,107-153
+src/renderer/src/components/browser-pane/stream-remote/use-remote-browser-page-navigation.ts
+  s_9d4d07d405defd::t_95bdaf54acd257 5,76-113,120-124,142,149,252-254,267,270
+src/renderer/src/components/browser-pane/workspace-doc/HtmlDocPreview.tsx
+  s_9d4d07d405defd::t_0241f63eb6e0b5 338
+src/renderer/src/components/clipboard/CopyTextButton.tsx
+  s_9d4d07d405defd::t_e5344484af9d80 12-14,19-20,45-46
+src/renderer/src/components/dashboard/terminal-preview/AgentTerminalPreview.tsx
+  s_9d4d07d405defd::t_253b91cb7a333b 9,102,105-106,118-129,237-241,377,385-388,391-398
+src/renderer/src/components/editor/markdown-preview/render-tree/MarkdownPreviewBody.performance.test.tsx
+  s_9d4d07d405defd::t_9f8d9299f646ee 1-125
+src/renderer/src/components/editor/markdown-preview/render-tree/MarkdownPreviewBody.tsx
+  s_9d4d07d405defd::t_0dce123632702e 12,14-17,27,29-31
+src/renderer/src/components/editor/notebook/document/ipynb-cell-mutations.test.ts
+  s_9d4d07d405defd::t_48b3cad51058cf 1-24
+src/renderer/src/components/editor/notebook/document/ipynb-cell-mutations.ts
+  s_9d4d07d405defd::t_76749ffbfcf9c5 89-97,108,127,220
+src/renderer/src/components/editor/panel/header/EditorPanelHeader.tsx
+  s_9d4d07d405defd::t_baa53da0562da8 110-112,244,250
+src/renderer/src/components/editor/pdf/PdfFind.tsx
+  s_9d4d07d405defd::t_38e14a6feeefc8 105-116,118,122,143
+src/renderer/src/components/editor/rich-markdown/schema/rich-markdown-extensions.ts
+  s_9d4d07d405defd::t_14347f9a271c44 135-136
+src/renderer/src/components/file-actions/quick-open/quick-open-file-list-error.test.ts
+  s_9d4d07d405defd::t_453d6fb4daf2a0 1-11
+src/renderer/src/components/file-actions/quick-open/quick-open-file-list.ts
+  s_9d4d07d405defd::t_eb8a6df36736cd 25,59-60
+src/renderer/src/components/github/use-github-textarea-images.ts
+  s_9d4d07d405defd::t_50469c6713a8cf 3,197-202
+src/renderer/src/components/gitlab-item-dialog/gitlab-description-tab.tsx
+  s_9d4d07d405defd::t_daa9f711567261 16,322
+src/renderer/src/components/gitlab-item-dialog/gitlab-emoji-names.json
+  s_9d4d07d405defd::t_ea5f746c45f3a4 1-2311
+src/renderer/src/components/gitlab-item-dialog/gitlab-emoji-names.ts
+  s_9d4d07d405defd::t_aa3b11312ad76b 1-41
+src/renderer/src/components/gitlab-item-dialog/gitlab-emoji-shortcodes.test.ts
+  s_9d4d07d405defd::t_b5d4fd59c3bce0 1-3,5,7-14,17-21,23-29,32-37,40-43,46-49,52-56,59-62,64-68,70-72
+src/renderer/src/components/gitlab-item-dialog/gitlab-emoji-shortcodes.ts
+  s_9d4d07d405defd::t_42aa5e52ad5419 1-65
+src/renderer/src/components/gitlab-item-dialog/gitlab-item-dialog-parts.tsx
+  s_9d4d07d405defd::t_b1a7dfedb2f429 16,188
+src/renderer/src/components/icons/TelegramIcon.tsx
+  s_9d4d07d405defd::t_52ae55e17076c0 1-9
+src/renderer/src/components/mobile/pairing/mobile-network-interface-selection.test.ts
+  s_9d4d07d405defd::t_5a95a251f1b1db 2-5,23-43
+src/renderer/src/components/mobile/pairing/mobile-network-interface-selection.ts
+  s_9d4d07d405defd::t_20be4987f54d16 6-33
+src/renderer/src/components/mobile/use-mobile-pairing-address-preference.test.ts
+  s_9d4d07d405defd::t_4723ff79223721 1-87
+src/renderer/src/components/mobile/use-mobile-pairing-address-preference.ts
+  s_9d4d07d405defd::t_9c65207e4f9685 3-7,43,50,57-75,77-79,83-86,89,92,96
+src/renderer/src/components/native-chat/NativeChatMessageList.tsx
+  s_9d4d07d405defd::t_d0f8e41cee99f2 246
+src/renderer/src/components/native-chat/NativeChatSurface.tsx
+  s_9d4d07d405defd::t_4b48384934dc97 17,75
+src/renderer/src/components/native-chat/composer/editor/NativeChatComposerField.tsx
+  s_9d4d07d405defd::t_f94e6b8f721bbe 225-229,292-298
+src/renderer/src/components/native-chat/composer/editor/NativeChatFileReferencePill.tsx
+  s_9d4d07d405defd::t_344f2377ea3b22 25-28,66-68,116,121-134
+src/renderer/src/components/native-chat/composer/editor/markdown/native-chat-composer-markdown-syntax.test.ts
+  s_9d4d07d405defd::t_7cbb048478fb95 49-55
+src/renderer/src/components/native-chat/composer/editor/markdown/native-chat-composer-markdown-syntax.ts
+  s_9d4d07d405defd::t_d093299ce287bd 19,41-46
+src/renderer/src/components/native-chat/composer/native-chat-composer-types.ts
+  s_9d4d07d405defd::t_7ec5b2f1d4d928 144-147,149-151
+src/renderer/src/components/native-chat/links/actions/use-native-chat-file-link-click.ts
+  s_9d4d07d405defd::t_02dc25ebef1f3f 5-8,28-33,145-147,149-179,182,194
+src/renderer/src/components/native-chat/mcp/use-orca-mcp-problems.ts
+  s_9d4d07d405defd::t_4626ecd9e646b2 4,30,32,50
+src/renderer/src/components/native-chat/media/notes/NativeChatMediaNotesPanel.fixture.tsx
+  s_9d4d07d405defd::t_c7e372cae8e1aa 20,25,32
+src/renderer/src/components/native-chat/media/notes/NativeChatMediaNotesPanel.tsx
+  s_9d4d07d405defd::t_9d5a623d727c74 15-16,26,28,34-35,37-38,51,61-64,131,135,152-170
+src/renderer/src/components/native-chat/media/notes/NativeChatMediaViewer.tsx
+  s_9d4d07d405defd::t_b60124edc8e2fe 6-7,17-23,40,66-69,140-141,157-159,166-175,178-181,185-186,195,212,215,221-223,252,258,300-301,306,308-309,321-323,325,332-333,352,362-387,400,406-409,415
+src/renderer/src/components/native-chat/media/notes/NativeChatMediaViewerChrome.tsx
+  s_9d4d07d405defd::t_204596d9eebc75 2,10-11,13,84-88,109-117,161-164,166,176,180-194,197-201,258-259,261-262,308-313,322,328-329,334-335,342-344,349,351
+src/renderer/src/components/native-chat/media/notes/NativeChatMediaViewerFileActions.tsx
+  s_9d4d07d405defd::t_473c3f81cf2d02 1-3,5-10,12-19,22-35,37-38,40-46,48-49,52-65,67-73,75-103
+src/renderer/src/components/native-chat/media/notes/NativeChatMediaViewerPicture.tsx
+  s_9d4d07d405defd::t_1b352add4efe5a 2-8,10-18,21-70,72-82,84-139,141,143,145
+src/renderer/src/components/native-chat/media/notes/native-chat-media-ledger.ts
+  s_9d4d07d405defd::t_4757931e37ab0b 1-48
+src/renderer/src/components/native-chat/media/notes/native-chat-media-notes.ts
+  s_9d4d07d405defd::t_37550edbe5e4dd 5,73-86,88-99,105,112-113,116-124,127-133,136-150,153-159,163,165-184,187-192,195-197,200-201,203,206-209,211,218-225,229-291
+src/renderer/src/components/native-chat/media/notes/native-chat-media-viewer-dock.test.tsx
+  s_9d4d07d405defd::t_e6ea37e11b0063 1-52
+src/renderer/src/components/native-chat/media/notes/native-chat-media-viewer-insets.ts
+  s_9d4d07d405defd::t_c536277c3eb4ee 1-32
+src/renderer/src/components/native-chat/media/notes/native-chat-media-viewer-video-place.test.tsx
+  s_9d4d07d405defd::t_a0c502ce9f7693 1-99
+src/renderer/src/components/native-chat/media/notes/native-chat-media-viewport-keys.ts
+  s_9d4d07d405defd::t_5653b4a81c76ff 161-162,171-172,177-191,250-265
+src/renderer/src/components/native-chat/media/notes/native-chat-notes-copy.ts
+  s_9d4d07d405defd::t_c0af41cb10162c 1-48
+src/renderer/src/components/native-chat/media/notes/native-chat-notes-delivery-lifecycle.test.tsx
+  s_9d4d07d405defd::t_9e7545c4c052ae 53-57,631-766
+src/renderer/src/components/native-chat/media/notes/native-chat-notes-delivery-scope.test.tsx
+  s_9d4d07d405defd::t_86a56d5db65d48 51-55
+src/renderer/src/components/native-chat/media/notes/native-chat-notes-handoff-errors.ts
+  s_9d4d07d405defd::t_9fb5227b9d47d8 16-23,37-42
+src/renderer/src/components/native-chat/media/notes/native-chat-notes-handoff.ts
+  s_9d4d07d405defd::t_8530edf1fa2d5e 18-21,24,33-35,37-41,51-56,111-121,127-131,135-143,149,152-165,167-168,178-184,186-192,195-225,245-249,252,274-302
+src/renderer/src/components/native-chat/media/notes/native-chat-notes-review-fixes.test.ts
+  s_9d4d07d405defd::t_b756ff805bf3ac 5-6,29-49
+src/renderer/src/components/native-chat/media/notes/native-chat-notes-rollback.test.tsx
+  s_9d4d07d405defd::t_92311a3e6963bd 47-51,249,291
+src/renderer/src/components/native-chat/media/notes/native-chat-notes-status-line.test.tsx
+  s_9d4d07d405defd::t_b72144e0bd1d0d 1-48
+src/renderer/src/components/native-chat/media/notes/use-native-chat-media-viewer-narrow.ts
+  s_9d4d07d405defd::t_7b11176cbf0ae8 5-7,9-23,25-27,30-31
+src/renderer/src/components/native-chat/media/notes/use-native-chat-notes-close-prompt.ts
+  s_9d4d07d405defd::t_c554c06737cf88 1-2,4-17,19-20,23-27,29
+src/renderer/src/components/native-chat/media/notes/use-native-chat-notes-delivery.ts
+  s_9d4d07d405defd::t_27bb4356db8a69 7-8,10-13,20,59,80-81,85-87,116,119-120,126-127,179-190,211-212,230-249,278,283,315-316
+src/renderer/src/components/native-chat/media/notes/use-native-chat-notes-editor.ts
+  s_9d4d07d405defd::t_21f99943c23160 5,17-19,81,241-251,255,281
+src/renderer/src/components/native-chat/media/notes/video/NativeChatVideoNotesHost.tsx
+  s_9d4d07d405defd::t_6c1492a2dc1b97 1-72
+src/renderer/src/components/native-chat/media/notes/video/NativeChatVideoTransport.tsx
+  s_9d4d07d405defd::t_40afb80a9bc722 1-130
+src/renderer/src/components/native-chat/media/notes/video/native-chat-video-fit-only.test.ts
+  s_9d4d07d405defd::t_bb16a1d641a460 1-56
+src/renderer/src/components/native-chat/media/notes/video/native-chat-video-frames.test.ts
+  s_9d4d07d405defd::t_0501dafb804f22 1-244
+src/renderer/src/components/native-chat/media/notes/video/native-chat-video-frames.ts
+  s_9d4d07d405defd::t_c50de1ac57c231 1-330
+src/renderer/src/components/native-chat/media/notes/video/native-chat-video-link.test.ts
+  s_9d4d07d405defd::t_6d2d863c325eab 1-160
+src/renderer/src/components/native-chat/media/notes/video/native-chat-video-link.ts
+  s_9d4d07d405defd::t_1429ac548be4ed 1-140
+src/renderer/src/components/native-chat/media/notes/video/native-chat-video-notes-handoff.test.tsx
+  s_9d4d07d405defd::t_95718bc8b8285f 1-406
+src/renderer/src/components/native-chat/media/notes/video/native-chat-video-notes-host.test.tsx
+  s_9d4d07d405defd::t_3eed57347d272b 1-111
+src/renderer/src/components/native-chat/media/notes/video/native-chat-video-notes-request.ts
+  s_9d4d07d405defd::t_857a9cd1082d39 1-75
+src/renderer/src/components/native-chat/media/notes/video/native-chat-video-picture.ts
+  s_9d4d07d405defd::t_5d5615d832c3bb 1-250
+src/renderer/src/components/native-chat/media/notes/video/native-chat-video-placement.ts
+  s_9d4d07d405defd::t_016246a3a98ab7 1-66
+src/renderer/src/components/native-chat/media/notes/video/native-chat-video-seek.ts
+  s_9d4d07d405defd::t_ebed4bc9f838df 1-72
+src/renderer/src/components/native-chat/media/notes/video/native-chat-video-transport.test.ts
+  s_9d4d07d405defd::t_ba9ed2ea1e081e 1-70
+src/renderer/src/components/native-chat/media/notes/video/use-native-chat-video-frames.test.ts
+  s_9d4d07d405defd::t_7abcc12bca78dc 1-682
+src/renderer/src/components/native-chat/media/notes/video/use-native-chat-video-frames.ts
+  s_9d4d07d405defd::t_a321400a1cb8d9 1-258
+src/renderer/src/components/native-chat/media/notes/video/use-native-chat-video-notes.ts
+  s_9d4d07d405defd::t_78a31fcc130191 1-347
+src/renderer/src/components/native-chat/media/notes/video/use-native-chat-video-player.ts
+  s_9d4d07d405defd::t_6d54efa9881c41 3-6,8-12,14,16-27,29-38,40-72,74,76-82,85-87,89-125,128-129,132-135,137-143,145-149,151-159,161,163-164
+src/renderer/src/components/native-chat/media/notes/video/use-native-chat-video-src.ts
+  s_9d4d07d405defd::t_1923900d9387f1 1-2,4-22,24-27,30-59,61-64
+src/renderer/src/components/native-chat/native-chat-timeline-fixture-data.ts
+  s_9d4d07d405defd::t_9c924a08cd65d6 3,55
+src/renderer/src/components/native-chat/pane/dock/native-chat-dock-fit.ts
+  s_9d4d07d405defd::t_57d24dfdbc2007 26-28,213-214,216-218
+src/renderer/src/components/native-chat/paste/native-chat-clipboard-image-save.ts
+  s_9d4d07d405defd::t_308499121f04fe 82-83,101-105,160,166-168
+src/renderer/src/components/native-chat/paste/use-native-chat-clipboard-image-paste.ts
+  s_9d4d07d405defd::t_ecc10a8ddeab6e 123-125,137
+src/renderer/src/components/native-chat/paste/use-native-chat-generated-image-attach.ts
+  s_9d4d07d405defd::t_f1c747a21ae381 7,26,28,39-40,55-63
+src/renderer/src/components/native-chat/session/options/controls/use-harness-switcher-entries.ts
+  s_9d4d07d405defd::t_1d99eafc13d11d 33
+src/renderer/src/components/native-chat/tools/tasks/NativeChatTaskList.tsx
+  s_9d4d07d405defd::t_af29ad01c84705 204
+src/renderer/src/components/native-chat/viewport/history/use-native-chat-older-history-autoload.test.tsx
+  s_9d4d07d405defd::t_a178018175fbab 1-316
+src/renderer/src/components/native-chat/viewport/history/use-native-chat-older-history-autoload.ts
+  s_9d4d07d405defd::t_2e4b51a00bda8d 4,8-9,25,35,49,53,67-68,91-118,120,125,137,140-160,163-165,172
+src/renderer/src/components/new-workspace/composer/NewWorkspaceComposerModal.tsx
+  s_9d4d07d405defd::t_e2979d0edae45d 165
+src/renderer/src/components/onboarding/AgentSurfaceTreatment.tsx
+  s_9d4d07d405defd::t_ac8b6b0fc8bfab 3-4,42-50,55-69,71-88,90-91,93
+src/renderer/src/components/onboarding/OnboardingFlow.bot.test.tsx
+  s_9d4d07d405defd::t_4dd16b0cd41219 1-117
+src/renderer/src/components/onboarding/OnboardingFlow.tsx
+  s_9d4d07d405defd::t_dd100ec17149cc 1-2,12,30-31,44-45,47,56-74,81-83,95,101,113,125,129,133,141,150-153,212-218,249,257-258,290-296,329-330,334-345
+src/renderer/src/components/onboarding/OnboardingFooter.tsx
+  s_9d4d07d405defd::t_919db39d46c802 1,16,29-30,60
+src/renderer/src/components/onboarding/OnboardingStepper.tsx
+  s_9d4d07d405defd::t_a814abedb8f4b6 1-2,4-6,8-15,18-25,27-28,30-42,44-81
+src/renderer/src/components/onboarding/agent-surface-treatment.css
+  s_9d4d07d405defd::t_36731a1c48f204 17,27,109
+src/renderer/src/components/onboarding/landing/landing-preflight-runtime.ts
+  s_9d4d07d405defd::t_a8c63f65d8d269 60-61
+src/renderer/src/components/onboarding/onboarding-flow-state.ts
+  s_9d4d07d405defd::t_3272da4c0f1213 4,90
+src/renderer/src/components/onboarding/onboarding-step-copy.ts
+  s_9d4d07d405defd::t_ced1f026668885 46-56,123-127
+src/renderer/src/components/onboarding/use-onboarding-flow-persistence.ts
+  s_9d4d07d405defd::t_fad1fa1284faae 237-240,243,248,253
+src/renderer/src/components/onboarding/use-onboarding-flow-telemetry.ts
+  s_9d4d07d405defd::t_0f1c404ae9001d 24-25,36-37,57-58,60-64,70
+src/renderer/src/components/onboarding/use-onboarding-flow-types.ts
+  s_9d4d07d405defd::t_abfc07f403abab 1,5,17,21-25
+src/renderer/src/components/onboarding/use-onboarding-flow.ts
+  s_9d4d07d405defd::t_95df831472d5be 223-224
+src/renderer/src/components/pane-resize/PaneSplitResizeHandle.tab-rows.performance.test.tsx
+  s_9d4d07d405defd::t_5c5029c3174fd9 102
+src/renderer/src/components/pane-resize/PaneSplitResizeHandle.tsx
+  s_9d4d07d405defd::t_eab87e266b61bb 3,6-7,23-25,103-142,150,160-161,174,195-198,242,244-246,347-401,407-408,418-430,432
+src/renderer/src/components/pane-resize/pane-split-drag-ratio.ts
+  s_9d4d07d405defd::t_11d7652b60cc9e 62-66
+src/renderer/src/components/right-sidebar/RightSidebar.tsx
+  s_9d4d07d405defd::t_3214f29cba6e3a 33,172-173,181-182,369-376
+src/renderer/src/components/right-sidebar/ai-vault/scanning/ai-vault-applied-scan.ts
+  s_9d4d07d405defd::t_3c02c3863114d3 5-11,22-40,59-60
+src/renderer/src/components/right-sidebar/ai-vault/scanning/ai-vault-session-refresh-host-recovery.test.ts
+  s_9d4d07d405defd::t_0adce86c4c25ed 1-198
+src/renderer/src/components/right-sidebar/ai-vault/scanning/ai-vault-session-refresh.ts
+  s_9d4d07d405defd::t_28d48d0b9f0cde 13,138-139,141-147,149,312-313
+src/renderer/src/components/right-sidebar/ai-vault/scope/ai-vault-host-scope-options.ts
+  s_9d4d07d405defd::t_ad15af1202aeae 1-69
+src/renderer/src/components/right-sidebar/ai-vault/scope/ai-vault-host-scope.ts
+  s_9d4d07d405defd::t_559ac4b0d64d82 5-10,19,21-23,30-34,173-184,187-202,205-206,208-213,215-216,218-222,224-225,227-255,260-261,275-276
+src/renderer/src/components/right-sidebar/file-explorer/mutations/useFileExplorerInlineInput.test.ts
+  s_9d4d07d405defd::t_d90885c25e073a 5,28,119-135
+src/renderer/src/components/right-sidebar/file-explorer/mutations/useFileExplorerInlineInput.ts
+  s_9d4d07d405defd::t_2f1c96a6b50cd0 22,87-94
+src/renderer/src/components/right-sidebar/layout/right-sidebar-resize-handle.tsx
+  s_9d4d07d405defd::t_406048c1ce5ae0 1-3,5-7,9-30,33-42,44-61,63-64,66-68,70-98,100-101
+src/renderer/src/components/right-sidebar/source-control/ai/use-source-control-action-agent-choice.ts
+  s_9d4d07d405defd::t_5b9e24956f9105 55
+src/renderer/src/components/right-sidebar/source-control/branches/branch-picker-read-error.ts
+  s_9d4d07d405defd::t_c965b08050d6df 1-14
+src/renderer/src/components/right-sidebar/source-control/branches/use-branch-picker.ts
+  s_9d4d07d405defd::t_219db20f742ea2 23,82,85-90,112,115-120
+src/renderer/src/components/right-sidebar/source-control/branches/use-branch-picker.wsl-refusal.test.ts
+  s_9d4d07d405defd::t_8b5ca6b0baf6da 1-74
+src/renderer/src/components/right-sidebar/source-control/sync/git-status-refresh.wsl-refusal.test.ts
+  s_9d4d07d405defd::t_c96a0738a7371a 12,34,72
+src/renderer/src/components/right-sidebar/source-control/sync/use-branch-compare.ts
+  s_9d4d07d405defd::t_38988a6bfa7678 4-7,9-13,21,79,97-101,229-235
+src/renderer/src/components/right-sidebar/source-control/sync/use-branch-compare.wsl-refusal.test.ts
+  s_9d4d07d405defd::t_317871fe527dee 1-158
+src/renderer/src/components/right-sidebar/source-control/sync/use-refresh-on-host-contact.ts
+  s_9d4d07d405defd::t_57aa1bca6d9b07 1,6,36-53,58-59,61,65,70
+src/renderer/src/components/right-sidebar/source-control/sync/use-refresh-on-host-contact.wsl-running.test.ts
+  s_9d4d07d405defd::t_9ed73198c6a7e6 5,26,39-41,47-56,138,142,144
+src/renderer/src/components/right-sidebar/source-control/sync/wsl-status-refusals.ts
+  s_9d4d07d405defd::t_f5e4f9160f8dcf 4,6,18-27,33-58,61-111,115-120,127-129,133-142
+src/renderer/src/components/settings/advanced/BunAotRuntimeExperimentalSetting.tsx
+  s_9d4d07d405defd::t_6c88fcbdd0e7aa 1-333
+src/renderer/src/components/settings/advanced/ExperimentalPane.tsx
+  s_9d4d07d405defd::t_13c837a09a315a 18,234-235
+src/renderer/src/components/settings/advanced/experimental-search.ts
+  s_9d4d07d405defd::t_f6a949978479c6 170-192
+src/renderer/src/components/settings/bots/BotConnectorsSection.tsx
+  s_9d4d07d405defd::t_21efb625272ea2 23,70-71
+src/renderer/src/components/settings/bots/BotSettingsGroups.tsx
+  s_9d4d07d405defd::t_15e4b8dd7f6fe6 8,30,130-131,170
+src/renderer/src/components/settings/bots/BotSkillsSection.fixture.tsx
+  s_9d4d07d405defd::t_add1943c866041 2,148
+src/renderer/src/components/settings/bots/BotToolsSignInPicker.fixture.tsx
+  s_9d4d07d405defd::t_71df75cd9f1700 108-116
+src/renderer/src/components/settings/general/GeneralPane.tsx
+  s_9d4d07d405defd::t_90ecdb0e6e366a 93-96
+src/renderer/src/components/settings/general/general-search.ts
+  s_9d4d07d405defd::t_883bc9354127b8 278-279,286,291-300
+src/renderer/src/components/settings/mcp-servers/use-mcp-servers.ts
+  s_9d4d07d405defd::t_281ade48ee3096 81,88-89,94-95,139-140,144,147,173
+src/renderer/src/components/settings/mobile/MobilePane.tsx
+  s_9d4d07d405defd::t_d221aff1238dc5 33,338-340
+src/renderer/src/components/settings/mobile/pairing/RemoteMobilePairingPane.tsx
+  s_9d4d07d405defd::t_b416522a0b6fde 21,60
+src/renderer/src/components/settings/mobile/pairing/mobile-qr-auto-generate.ts
+  s_9d4d07d405defd::t_c5dc21c69917fd 1-192
+src/renderer/src/components/settings/navigation/settings-navigation-bots-sections.ts
+  s_9d4d07d405defd::t_13e535282f3c08 61-62
+src/renderer/src/components/settings/runtime-environments/catalog/RuntimeEnvironmentsPane.tsx
+  s_9d4d07d405defd::t_dd19a5be3b5f11 226-229,231
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-row-meta.ts
+  s_9d4d07d405defd::t_d9d12c7901525d 46,59-60,108-113
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-row-presentation.ts
+  s_9d4d07d405defd::t_398e2be6eb9e10 40-41,65-71
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-row.tsx
+  s_9d4d07d405defd::t_aef1df7c08b594 67,139-140,158
+src/renderer/src/components/settings/runtime-environments/updates/RemoteServerUpdateDialog.test.tsx
+  s_9d4d07d405defd::t_04c90442c15323 16-17,188-213
+src/renderer/src/components/settings/runtime-environments/updates/RemoteServerUpdateDialog.tsx
+  s_9d4d07d405defd::t_a1e8fd5d5c0922 17,26-27,29-32,37-40,216-218
+src/renderer/src/components/settings/shortcuts/ShortcutsPane.tsx
+  s_9d4d07d405defd::t_32e1ed06a7a13e 23-29,80,87,102
+src/renderer/src/components/settings/shortcuts/shortcut-row-visibility.ts
+  s_9d4d07d405defd::t_5467eb66e4ce94 2,8,25,69-74,119-137
+src/renderer/src/components/settings/updates/AutomaticUpdatesSetting.tsx
+  s_9d4d07d405defd::t_e0264efe599f04 23-25,61
+src/renderer/src/components/settings/updates/GeneralRemoteServerUpdates.tsx
+  s_9d4d07d405defd::t_8c241976a13dcd 57-59,354
+src/renderer/src/components/settings/updates/GeneralUpdateSettingsSection.tsx
+  s_9d4d07d405defd::t_f8ae8d68012aa6 22-23,30-32,154,165-168,170
+src/renderer/src/components/settings/updates/UpdateDelaySetting.tsx
+  s_9d4d07d405defd::t_986a999e3c675f 44-46,89
+src/renderer/src/components/sidebar/AttachedWorktreeCards.tsx
+  s_9d4d07d405defd::t_e702d48752322c 22,161,289-291
+src/renderer/src/components/sidebar/WorktreeCardExperimental.fixture.tsx
+  s_9d4d07d405defd::t_49dbbdfd3794b8 292
+src/renderer/src/components/sidebar/sidebar-activity-body.filters.test.tsx
+  s_9d4d07d405defd::t_de7851ebf712a8 1-150
+src/renderer/src/components/sidebar/sidebar-feedback/feedback-image-attachments.ts
+  s_9d4d07d405defd::t_a566ce53f83b06 81,85,91
+src/renderer/src/components/sidebar/workspace-actions/deletion/workspace-delete-quick-action.ts
+  s_9d4d07d405defd::t_d2d4e247bb0ddd 97,99,104
+src/renderer/src/components/sidebar/workspace-card/activity/use-worktree-activity-statuses.test.tsx
+  s_9d4d07d405defd::t_c1c5991cf075ed 1-52
+src/renderer/src/components/sidebar/workspace-card/activity/use-worktree-activity-statuses.ts
+  s_9d4d07d405defd::t_194d54579119c6 5-6,16-25,29-32,36,44-54,56-59,62-63,71-84
+src/renderer/src/components/sidebar/workspace-card/controller/use-worktree-card-controller.ts
+  s_9d4d07d405defd::t_91d9b92bec15c4 140
+src/renderer/src/components/sidebar/workspace-card/controller/use-worktree-card-foundation.ts
+  s_9d4d07d405defd::t_1a035895cd8a2b 16-17,19-20,38-41,236-240,286
+src/renderer/src/components/sidebar/workspace-card/controller/worktree-card-model.ts
+  s_9d4d07d405defd::t_3014bedd63aa51 3,48
+src/renderer/src/components/sidebar/workspace-card/identity/WorktreeLineageToggle.fixture.tsx
+  s_9d4d07d405defd::t_3b226246991f79 10,87
+src/renderer/src/components/sidebar/workspace-card/identity/WorktreeLineageToggle.tsx
+  s_9d4d07d405defd::t_e0ecb660fd4f9b 8,12,18,29,39,51
+src/renderer/src/components/sidebar/workspace-card/metadata/worktree-attachment-editing.test.ts
+  s_9d4d07d405defd::t_5ba01dfda990f0 1-20
+src/renderer/src/components/sidebar/workspace-card/metadata/worktree-attachment-editing.ts
+  s_9d4d07d405defd::t_69bbee822a64d5 101,104-107,214-215
+src/renderer/src/components/sidebar/workspace-card/surface/WorktreeCard.tsx
+  s_9d4d07d405defd::t_5e59deea925149 41,83
+src/renderer/src/components/sidebar/workspace-card/surface/WorktreeCardTrailingIcons.fixture.tsx
+  s_9d4d07d405defd::t_8969b5689fbc4d 6,326-328
+src/renderer/src/components/sidebar/workspace-card/surface/worktree-card-title-status.tsx
+  s_9d4d07d405defd::t_83e1ac297073c4 23,58,62,286-287
+src/renderer/src/components/sidebar/workspace-card/template/card-activity-parts.tsx
+  s_9d4d07d405defd::t_799be7129253df 110
+src/renderer/src/components/sidebar/workspace-creation/base-ref-update/local-base-ref-suggestion-toast.test.tsx
+  s_9d4d07d405defd::t_21743e64976d9a 8-11,38,65-76
+src/renderer/src/components/sidebar/workspace-creation/base-ref-update/local-base-ref-suggestion-toast.tsx
+  s_9d4d07d405defd::t_ce69456f08f7b1 27-30,36-43,228-229,250
+src/renderer/src/components/sidebar/worktree-list/controls/use-workspace-options-filter-badge.ts
+  s_9d4d07d405defd::t_8fa983276c49be 36-41
+src/renderer/src/components/sidebar/worktree-list/rows/LineageGuides.fixture.tsx
+  s_9d4d07d405defd::t_aff86dccec7822 5,78
+src/renderer/src/components/sidebar/worktree-list/rows/folder-row.tsx
+  s_9d4d07d405defd::t_28173efb563b61 176-177
+src/renderer/src/components/sidebar/worktree-list/rows/item-row.tsx
+  s_9d4d07d405defd::t_c1ec6bca56014d 217
+src/renderer/src/components/standalone-terminal/rendering/preview-terminal-options.ts
+  s_9d4d07d405defd::t_0b34f91197b6a1 60-77,106,109-110,115
+src/renderer/src/components/status-bar/CliDoctorStatusRow.tsx
+  s_9d4d07d405defd::t_44822d57764588 73
+src/renderer/src/components/status-bar/JdToolsHealthSegment.tsx
+  s_9d4d07d405defd::t_1bec7f08a155cc 39,98-101,104
+src/renderer/src/components/status-bar/JdToolsHealthWindow.test.tsx
+  s_9d4d07d405defd::t_2ec19c279527ba 2,7,9-10,82-131
+src/renderer/src/components/status-bar/JdToolsHealthWindow.tsx
+  s_9d4d07d405defd::t_ee213b93e72d96 58-65,104,106-107,136,147,157,164-169,172-184
+src/renderer/src/components/status-bar/OpenCliBusinessHealth.fixture.tsx
+  s_9d4d07d405defd::t_96e62fc2ddd82a 1-204
+src/renderer/src/components/status-bar/OpenCliProfilePicker.tsx
+  s_9d4d07d405defd::t_e1267631f91f90 34,36,64-83
+src/renderer/src/components/status-bar/accounts/claude-account-card-sign-in.tsx
+  s_9d4d07d405defd::t_e2a56d20f00f94 133
+src/renderer/src/components/status-bar/cli-doctor-auto-repair.ts
+  s_9d4d07d405defd::t_54d458f6cbcdf8 3-22
+src/renderer/src/components/status-bar/jd-tools-health-build-sources.ts
+  s_9d4d07d405defd::t_8791e04fc55073 143-145
+src/renderer/src/components/status-bar/jd-tools-health-build.ts
+  s_9d4d07d405defd::t_1e3859343f122d 64-66
+src/renderer/src/components/status-bar/jd-tools-health-copy.ts
+  s_9d4d07d405defd::t_490ea559a5fee5 112
+src/renderer/src/components/status-bar/jd-tools-health-details.tsx
+  s_9d4d07d405defd::t_0ae59d52bb8c3c 108-113,195-201,207-224
+src/renderer/src/components/status-bar/jd-tools-health-doctor.test.ts
+  s_9d4d07d405defd::t_079f1a9c3e0a0d 7-14,16-21
+src/renderer/src/components/status-bar/jd-tools-health-doctor.ts
+  s_9d4d07d405defd::t_cf941ea939470a 14,31-33,35-36,38-39,64-68,70-103,105-109,111-147,153-176,178-185
+src/renderer/src/components/status-bar/jd-tools-health-panel.tsx
+  s_9d4d07d405defd::t_85674138424658 11,28-31,36-38,40,45,52,122-123,126,156,181,184-198,210,216,235-236,267,288,298,325
+src/renderer/src/components/status-bar/jd-tools-health.fixture.tsx
+  s_9d4d07d405defd::t_afee68fe3c6eb9 228,242,299,312
+src/renderer/src/components/status-bar/usage/InlineProviderUsage.tsx
+  s_9d4d07d405defd::t_a692fdb74f8fce 162-163,171-172,187
+src/renderer/src/components/status-bar/usage/StatusBarProviderSegment.tsx
+  s_9d4d07d405defd::t_b52366f2d2b8e7 34-35,343-344,347,366,368
+src/renderer/src/components/status-bar/usage/format-compact-extra-usage.test.ts
+  s_9d4d07d405defd::t_8720aaed4cc56d 1-53
+src/renderer/src/components/status-bar/usage/format-compact-extra-usage.ts
+  s_9d4d07d405defd::t_e58a9e9daf1fb0 1-34
+src/renderer/src/components/status-bar/usage/owner-usage-rate-limits.ts
+  s_9d4d07d405defd::t_1660334372c922 185
+src/renderer/src/components/status-bar/usage/usage-chip-title.ts
+  s_9d4d07d405defd::t_aa16c7e66b419e 7,21-22
+src/renderer/src/components/status-bar/use-jd-tool-install-phases.test.tsx
+  s_9d4d07d405defd::t_274a6496769a05 1-62
+src/renderer/src/components/status-bar/use-jd-tool-install-phases.ts
+  s_9d4d07d405defd::t_6fa96519355818 1,5,9-10,17,28,62-68,106,111-132,134,141-164,167,169-175,210
+src/renderer/src/components/status-bar/use-jd-tools-health.ts
+  s_9d4d07d405defd::t_a8d4c674db64ae 14-18,49-50,66,72,80,111,129
+src/renderer/src/components/tab-bar/browser-tabs/BrowserTab.tsx
+  s_9d4d07d405defd::t_5d5446075be3be 25,129-133,146
+src/renderer/src/components/tab-bar/create-menu/new-tab-menu-stopped-wsl-distro.test.tsx
+  s_9d4d07d405defd::t_ac22ad91c75bde 2-3,5-11,13-15,17-24,26-33,36-38,41-45,47-49,52-75,78,80-84,86-100,103-116,119-129
+src/renderer/src/components/tab-bar/editor-tabs/EditorFileTab.tsx
+  s_9d4d07d405defd::t_de66a6f343f47b 29,203,220
+src/renderer/src/components/tab-bar/quick-commands/TabBarQuickCommandsButton.tsx
+  s_9d4d07d405defd::t_d7353add94e084 2,47-48,57,136-137
+src/renderer/src/components/tab-bar/quick-commands/TabBarQuickCommandsMenu.tsx
+  s_9d4d07d405defd::t_b9af7d6dcec07e 122
+src/renderer/src/components/tab-bar/quick-commands/tab-bar-quick-commands-empty-shortcut.test.tsx
+  s_9d4d07d405defd::t_59d410fedc378b 20
+src/renderer/src/components/tab-bar/quick-commands/tab-bar-quick-commands-shortcut.ts
+  s_9d4d07d405defd::t_30789b4cb63b47 17-18,39-40,63-65,141,148-150,157
+src/renderer/src/components/tab-bar/recent-switcher/recent-tab-switching.ts
+  s_9d4d07d405defd::t_3b088febf885c7 18-19,189
+src/renderer/src/components/tab-bar/session-actions/cli-chat-resume-close-terminal.ts
+  s_9d4d07d405defd::t_9e8fda216adebc 5
+src/renderer/src/components/tab-bar/strip/tab-strip-activation.test.tsx
+  s_9d4d07d405defd::t_49ed515947fea5 4,8-11,13-15,17-20,23-30
+src/renderer/src/components/tab-bar/strip/tab-strip-activation.ts
+  s_9d4d07d405defd::t_2720909193ae76 5,12,24,105-116
+src/renderer/src/components/tab-bar/terminal-tabs/SortableTab.tsx
+  s_9d4d07d405defd::t_5900c985ba2047 24,184-185,216
+src/renderer/src/components/tab-group/TabGroupSplitNodeTree.tsx
+  s_9d4d07d405defd::t_7eee12d093ebd8 110
+src/renderer/src/components/tab-group/panel/TabGroupPaneActionsMenu.tsx
+  s_9d4d07d405defd::t_5f7fbf014ab819 46-48,72-76,78-79,88-89,92,94,96-97,99-101,103
+src/renderer/src/components/tab-group/panel/TabGroupStripActions.tsx
+  s_9d4d07d405defd::t_3df62353a55323 1,32,34-37,63,68-71
+src/renderer/src/components/task-page/gitlab/ItemList.tsx
+  s_9d4d07d405defd::t_3dfa1c33929bc3 29-42
+src/renderer/src/components/task-page/gitlab/TodoList.tsx
+  s_9d4d07d405defd::t_846fbadcf62ea5 18-31
+src/renderer/src/components/task-page/linear/issues/IssueBoard.tsx
+  s_9d4d07d405defd::t_fdfaeeadc64ec2 1-2,17,32-34,51-89
+src/renderer/src/components/task-page/linear/issues/IssueList.tsx
+  s_9d4d07d405defd::t_5686b9eab071b5 27
+src/renderer/src/components/task-page/linear/projects/ProjectList.tsx
+  s_9d4d07d405defd::t_b1237e2a1340d1 1-3,27-44
+src/renderer/src/components/task-page/linear/views/CustomViewList.tsx
+  s_9d4d07d405defd::t_70796dce7020e5 1-3,26-41
+src/renderer/src/components/terminal-pane/context-menu/terminal-pane-context-menu-types.ts
+  s_9d4d07d405defd::t_780ceff58d68ca 18
+src/renderer/src/components/terminal-pane/context-menu/use-terminal-pane-context-menu.ts
+  s_9d4d07d405defd::t_b5de21ddb67c56 64,125-127
+src/renderer/src/components/terminal-pane/controller/use-terminal-pane-context-actions.ts
+  s_9d4d07d405defd::t_a3b573b08c6a9c 15,79
+src/renderer/src/components/terminal-pane/controller/use-terminal-pane-mobile-actions.ts
+  s_9d4d07d405defd::t_3e2c325b6de4b1 9,18,46-48
+src/renderer/src/components/terminal-pane/layout/close/CloseTerminalDialog.tsx
+  s_9d4d07d405defd::t_bc7e833ce3e933 1,12,26-27,37-38,84-85,97,113-114,118,125-126,130,138-156,204,207-231,239
+src/renderer/src/components/terminal-pane/layout/close/RunningTerminalCloseDialogSurface.tsx
+  s_9d4d07d405defd::t_61cdc1562f2014 1,10,12-24,27-58,62,64-66,79-94,108-110,113-130
+src/renderer/src/components/terminal-pane/layout/close/use-terminal-pane-close-actions.ts
+  s_9d4d07d405defd::t_b913269e778876 12
+src/renderer/src/components/terminal-pane/layout/expand/expanded-pane-layout.test.ts
+  s_9d4d07d405defd::t_90eb4d06268dd2 5-6,8-25,28-30,40-57,69-87
+src/renderer/src/components/terminal-pane/layout/expand/expanded-pane-layout.ts
+  s_9d4d07d405defd::t_3ed9ac7d76ec5d 5,40-43,84-86
+src/renderer/src/components/terminal-pane/layout/split/use-terminal-pane-split-actions.ts
+  s_9d4d07d405defd::t_1c8bdbde8b86e2 22-23,39-41,53-57,71-81
+src/renderer/src/components/terminal-pane/pty-connection/pane-transport-options.ts
+  s_9d4d07d405defd::t_cbfa8dad8a4b0f 7,104-122
+src/renderer/src/components/terminal-pane/pty-connection/pane-transport-resume-hint.test.ts
+  s_9d4d07d405defd::t_f0f66fd6fc739a 1-67
+src/renderer/src/components/terminal-pane/pty-connection/startup/mirrored-pane-resume-hint.test.ts
+  s_9d4d07d405defd::t_3666f0d15dc951 1-104
+src/renderer/src/components/terminal-pane/pty-connection/startup/mirrored-pane-resume-hint.ts
+  s_9d4d07d405defd::t_e9dbe1aa9f444a 1-69
+src/renderer/src/components/terminal-pane/pty-transport/pty-transport-types.ts
+  s_9d4d07d405defd::t_eb54ee8bd5107b 1,319-320
+src/renderer/src/components/terminal-pane/pty-transport/remote-runtime/attachment/host-activation-resume-hint.test.ts
+  s_9d4d07d405defd::t_febcdb49e9994e 1-25
+src/renderer/src/components/terminal-pane/pty-transport/remote-runtime/attachment/host-activation-resume-hint.ts
+  s_9d4d07d405defd::t_1ced1284fec290 1-21
+src/renderer/src/components/terminal-pane/pty-transport/remote-runtime/remote-runtime-pty-transport-resume-hint.test.ts
+  s_9d4d07d405defd::t_a479b81777dcbc 1-2,4-8,10-61,63-68,71-88
+src/renderer/src/components/terminal-pane/pty-transport/remote-runtime/remote-runtime-pty-transport.ts
+  s_9d4d07d405defd::t_3b056238fb2e92 58,914,920,929-930
+src/renderer/src/components/terminal-pane/search/TerminalSearch.tsx
+  s_9d4d07d405defd::t_e6e97f49dd3ddb 118-129,131,135,159
+src/renderer/src/components/terminal-pane/titles/use-terminal-pane-header-actions.ts
+  s_9d4d07d405defd::t_cba719dc905960 12-14,17-24,38-42,56-65
+src/renderer/src/components/terminal/tab-lifecycle/running-terminal-close-guard.test.ts
+  s_9d4d07d405defd::t_f45b92000da814 1-235
+src/renderer/src/components/terminal/tab-lifecycle/running-terminal-close-guard.ts
+  s_9d4d07d405defd::t_3c2f1ca3d1e6ea 10-11,22-44,70,76-84,87-101,110,113-117,128-130,132,136-186
+src/renderer/src/components/terminal/tab-lifecycle/terminal-close-ptys.ts
+  s_9d4d07d405defd::t_703b223723ed36 1-24
+src/renderer/src/components/terminal/tab-lifecycle/terminal-close-sleep.ts
+  s_9d4d07d405defd::t_17b76099f722cf 3,41-45,48-49,74
+src/renderer/src/components/terminal/tab-lifecycle/window-close-running-work.ts
+  s_9d4d07d405defd::t_72ddf42dfe0dbd 9
+src/renderer/src/components/ui/button.tsx
+  s_9d4d07d405defd::t_a4768749349f29 103-106
+src/renderer/src/components/ui/popover.tsx
+  s_9d4d07d405defd::t_c5a13b9ea4e4a2 36,38
+src/renderer/src/hooks/app-commands/settings-sidebar-ipc-bridge.ts
+  s_9d4d07d405defd::t_c1abbd978594de 16,34
+src/renderer/src/hooks/ipc-events/workspace-catalog/project-catalog-ipc-bridge.ts
+  s_9d4d07d405defd::t_1802b03c36b4c5 133-138
+src/renderer/src/i18n/locales/de.json
+  s_9d4d07d405defd::t_4b3b557913c07c 4840-4841,12972,20995,21022,21028,21031,21035-21036,21049-21072,21991-21994
+src/renderer/src/i18n/locales/en.json
+  s_9d4d07d405defd::t_ebea0cbc94ac9a 26680-26684,41896-41912,41955-41956,41995
+src/renderer/src/i18n/locales/fr.json
+  s_9d4d07d405defd::t_0725de46721ca4 5271-5272,13612,21698,21725,21732,21736,21740-21741,21754-21777,23143-23146
+src/renderer/src/i18n/locales/ja.json
+  s_9d4d07d405defd::t_35bd990b89ecfc 4658-4659,4738,12917,21145,21172,21177,21179,21183-21184,21197-21220,22296-22299
+src/renderer/src/i18n/locales/ko.json
+  s_9d4d07d405defd::t_f435b88a7de0f4 4845-4846,13246,22173,22200,22205,22207,22211-22212,22225-22248,23600-23603
+src/renderer/src/i18n/locales/pt.json
+  s_9d4d07d405defd::t_cfef7d111c6384 9657,18169-18170,22603,22630,22637,22641,22645-22646,22659-22682,23672-23675
+src/renderer/src/i18n/locales/ru.json
+  s_9d4d07d405defd::t_f9e8ce17e35614 6082-6083,14621,23526,23553,23561,23566,23570-23571,23584-23607,25026-25029
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_9d4d07d405defd::t_f67f64a14f9acc 5239-5240,13374,20148-20152,21536,21563,21568,21570,21574-21575,21588-21611,22606-22609,28919-28941
+src/renderer/src/i18n/locales/zh.json
+  s_9d4d07d405defd::t_355430c37fa653 5019-5020,5110,13446,22520,22547,22552,22554,22558-22559,22572-22595,22958-22962,24058-24061,34292-34308,34350,34353-34354
+src/renderer/src/lib/agent-session/history/session-names/terminal-session-names.ts
+  s_9d4d07d405defd::t_7746ca42642554 6,40-41
+src/renderer/src/lib/agent-session/launch/continuation/launch-agent-session-continuation.test.ts
+  s_9d4d07d405defd::t_c534620d878d2e 1-72
+src/renderer/src/lib/agent-session/launch/continuation/launch-agent-session-continuation.ts
+  s_9d4d07d405defd::t_8f3e4ad42cca9c 23,101-108,133-134,174,177-180
+src/renderer/src/lib/bot-catalog-host-entry.ts
+  s_9d4d07d405defd::t_75515a65df35d3 1,106-109
+src/renderer/src/lib/bot-catalog-snapshot.known-no-bot.test.ts
+  s_9d4d07d405defd::t_dfc986b01bfda8 5-6,13,19-21,27-34,70-90
+src/renderer/src/lib/bot-catalog-snapshot.ts
+  s_9d4d07d405defd::t_140e48da0819d3 1,112-118,222-225
+src/renderer/src/lib/bot-connector-host-calls.ts
+  s_9d4d07d405defd::t_7a971021076e83 33-41,192-219
+src/renderer/src/lib/bot-host-kept-lists.ts
+  s_9d4d07d405defd::t_841d766b7778c0 42
+src/renderer/src/lib/bot-own-work.ts
+  s_9d4d07d405defd::t_7c69cfd0fe5e99 58-59
+src/renderer/src/lib/bot-sidebar-catalog.ts
+  s_9d4d07d405defd::t_fe86f585a0d82e 18,55
+src/renderer/src/lib/bot-telegram-state.ts
+  s_9d4d07d405defd::t_065b4c7f379a77 1-51
+src/renderer/src/lib/clipboard/clipboard-real-text.test.ts
+  s_9d4d07d405defd::t_ef9f616007613f 1-62
+src/renderer/src/lib/clipboard/clipboard-real-text.ts
+  s_9d4d07d405defd::t_de13db3d9b1822 1-124
+src/renderer/src/lib/clipboard/menu/app-menu-paste.ts
+  s_9d4d07d405defd::t_629347fa4955df 8-11,15-16,19,92,133-136
+src/renderer/src/lib/editor/appearance/use-monaco-theme.test.tsx
+  s_9d4d07d405defd::t_46034625394504 1-57
+src/renderer/src/lib/editor/appearance/use-monaco-theme.ts
+  s_9d4d07d405defd::t_2e989741143fe4 40-42
+src/renderer/src/lib/keyboard/tab-number-shortcuts.test.ts
+  s_9d4d07d405defd::t_ba910ec5c3f93b 1,3-10,79-112
+src/renderer/src/lib/keyboard/tab-number-shortcuts.ts
+  s_9d4d07d405defd::t_29a8abf7804f39 12,142-146
+src/renderer/src/lib/monaco-languages/markdown-heading-outline.test.ts
+  s_9d4d07d405defd::t_626bec8f905853 1-120
+src/renderer/src/lib/monaco-languages/markdown-heading-outline.ts
+  s_9d4d07d405defd::t_520dfd83193b41 17-18,20,53,64-68
+src/renderer/src/lib/orchestration-session-workers.test.ts
+  s_9d4d07d405defd::t_44de64be109640 1-59
+src/renderer/src/lib/orchestration-session-workers.ts
+  s_9d4d07d405defd::t_919c81e21923d4 66-83,90
+src/renderer/src/lib/pane-manager/pane-layout/pane-split-ratio.ts
+  s_9d4d07d405defd::t_09ca2bd3a63cec 4-11,14-15
+src/renderer/src/lib/workspace/tabs/ipc-tab-switch.ts
+  s_9d4d07d405defd::t_5fe94c4d191c89 2,32-33,282
+src/renderer/src/lib/workspace/tabs/workspace-tab-commands.ts
+  s_9d4d07d405defd::t_bae33301f061a5 31,156-162,165
+src/renderer/src/runtime/errors/ipc-error.ts
+  s_9d4d07d405defd::t_216ed2e1868ef7 7-8,34-35
+src/renderer/src/runtime/hosts/connections/runtime-host-contact-regained.ts
+  s_9d4d07d405defd::t_e6f706d1e9b92d 9-11,15,38-45,47-73,136
+src/renderer/src/runtime/mcp-servers/mcp-servers-client.test.ts
+  s_9d4d07d405defd::t_dea8e2c0d827ac 1-80
+src/renderer/src/runtime/mcp-servers/mcp-servers-client.ts
+  s_9d4d07d405defd::t_55439dc252d37b 182-183,187-188,192,194,197,199-207
+src/renderer/src/runtime/web-session-tabs-sync/agent-status/agent-status-patch.ts
+  s_9d4d07d405defd::t_9ae6bf562956af 38,157,166-167,277-282,293-294
+src/renderer/src/runtime/web-session-tabs-sync/agent-status/mirrored-done-resume-record.test.ts
+  s_9d4d07d405defd::t_7208daa47b2a26 1-229
+src/renderer/src/runtime/web-session-tabs-sync/agent-status/retired-resume-records.ts
+  s_9d4d07d405defd::t_48a12b977f17e4 1-29
+src/renderer/src/runtime/web-session-tabs-sync/snapshots/state-equality-core.ts
+  s_9d4d07d405defd::t_a0bc8fbbdc3a2f 72
+src/renderer/src/startup/startup-degraded-recovery.ts
+  s_9d4d07d405defd::t_c925f814a74457 16,53
+src/renderer/src/startup/startup-relaunch.ts
+  s_9d4d07d405defd::t_487a075c8d3ffe 1-6
+src/renderer/src/startup/startup-web-host-unreachable.ts
+  s_9d4d07d405defd::t_e6e090294ac45b 9,57,67
+src/renderer/src/startup/startup-web-pairing-refused.ts
+  s_9d4d07d405defd::t_9be97727df2977 5,20
+src/renderer/src/store/slices/agent-inventory/local-agent-inventory-invalidation.ts
+  s_9d4d07d405defd::t_019d865d58c621 36
+src/renderer/src/store/slices/agent-inventory/local-agent-inventory-refresh.ts
+  s_9d4d07d405defd::t_677e00f92f87c1 12-15,23,26-27,238,240,249-253
+src/renderer/src/store/slices/agent-inventory/local-detected-agent-state.ts
+  s_9d4d07d405defd::t_aa0738aba500da 41,43,72-80,84,94,129,151,153,245,260
+src/renderer/src/store/slices/agent-inventory/local-detected-agent-store-state.ts
+  s_9d4d07d405defd::t_419fe3ac98a213 33-34
+src/renderer/src/store/slices/agent-status/sleep-recovery/agent-status-recovery-actions.ts
+  s_9d4d07d405defd::t_3028fa9b94035d 10-11,73-77,175-180
+src/renderer/src/store/slices/browser/history/browser-history-actions.test.ts
+  s_9d4d07d405defd::t_c5b73340a8485c 49-74
+src/renderer/src/store/slices/browser/history/browser-history-actions.ts
+  s_9d4d07d405defd::t_8ade3857115eca 41-51,107-109,112-114,240,249-251,287-289
+src/renderer/src/store/slices/preflight/preflight.ts
+  s_9d4d07d405defd::t_ac32bedfd47c1b 26
+src/renderer/src/store/slices/tabs/closing/running-terminal-close-confirm.test.ts
+  s_9d4d07d405defd::t_a2d6321e78db55 1-145
+src/renderer/src/store/slices/tabs/closing/running-terminal-close-confirm.ts
+  s_9d4d07d405defd::t_d72b2dbfe13cd0 14-15,20-24,26,32,37,39,58-59,64-85,89-90,99-101,117,120,123,142
+src/renderer/src/store/slices/ui/activity-inbox-status-filter-persistence.test.ts
+  s_9d4d07d405defd::t_e2dfe1b8e37784 1-35
+src/renderer/src/store/slices/ui/ui-slice-agents-view-preference-actions.ts
+  s_9d4d07d405defd::t_026a38649411aa 3,62-66
+src/renderer/src/store/slices/ui/ui-slice-contract-preferences.ts
+  s_9d4d07d405defd::t_65732b8701c390 7,125-127
+src/renderer/src/store/slices/ui/ui-slice-hydration-actions.ts
+  s_9d4d07d405defd::t_ac4b42cbca6031 237
+src/renderer/src/store/slices/ui/ui-slice-hydration-sanitizers.test.ts
+  s_9d4d07d405defd::t_44acd66983367a 10-11,14-15
+src/renderer/src/store/slices/ui/ui-slice-hydration-sanitizers.ts
+  s_9d4d07d405defd::t_62af9b5d5383b9 165,175-176
+src/renderer/src/store/slices/ui/ui-slice-hydration-workspace-filters.ts
+  s_9d4d07d405defd::t_b343b7037114bc 13,84-85
+src/renderer/src/store/slices/ui/ui-slice-task-actions.ts
+  s_9d4d07d405defd::t_ceed1a0dbca18f 40
+src/renderer/src/store/slices/worktrees/create/local-base-ref-local-only-toast.tsx
+  s_9d4d07d405defd::t_18638fe7a30411 204-207
+src/renderer/src/web/preload-api/clipboard/web-clipboard-api.ts
+  s_9d4d07d405defd::t_b02841f76e7f5f 152-157,165-169,238-239,255-257,264,278-286,297
+src/renderer/src/web/preload-api/github/web-github-api.ts
+  s_9d4d07d405defd::t_7a267b764afef4 18-20
+src/renderer/src/web/preload-api/preferences/web-ui-api.ts
+  s_9d4d07d405defd::t_075bd8393e0cf2 202-203
+src/renderer/src/web/preload-api/preferences/web-ui-state.ts
+  s_9d4d07d405defd::t_6a13ac3b9b94eb 94
+src/shared/agent-hook-listener/hook-envelope.ts
+  s_9d4d07d405defd::t_aedfb430bbc0e9 13-14,21-22,38-50
+src/shared/agent-hook-listener/listener-event.ts
+  s_9d4d07d405defd::t_cf3d122fb6f7e2 42-43
+src/shared/agent-hook-listener/normalization/normalize-hook-payload.ts
+  s_9d4d07d405defd::t_58f4cd4c9c9a43 13,229
+src/shared/agent-hook-listener/providers/antigravity/antigravity-event-rules.ts
+  s_9d4d07d405defd::t_31273dd791ee81 4,27-38
+src/shared/agent-hook-listener/providers/antigravity/antigravity-events.test.ts
+  s_9d4d07d405defd::t_7a90caa1be3e88 2,4,11-12,466-611
+src/shared/agent-hook-listener/providers/antigravity/antigravity-events.ts
+  s_9d4d07d405defd::t_2c6dce4ad37d51 17,27-28,106-115
+src/shared/agent-hook-listener/providers/antigravity/antigravity-hook-transcript-prefetch.ts
+  s_9d4d07d405defd::t_f150fa179dff5b 14-15,29,93,97-113,116,120,132-153
+src/shared/agent-hook-listener/providers/antigravity/antigravity-presence-lock.test.ts
+  s_9d4d07d405defd::t_5a3adff5622ff3 1-81
+src/shared/agent-hook-listener/providers/antigravity/antigravity-presence-lock.ts
+  s_9d4d07d405defd::t_ca86b7d9ea9028 1-134
+src/shared/agent-hook-listener/providers/antigravity/antigravity-transcript-prefetch-scope.ts
+  s_9d4d07d405defd::t_b26369714293ad 137,197-200
+src/shared/agent-hook-listener/transport/agent-hook-relay.ts
+  s_9d4d07d405defd::t_f5191e49197867 62-63
+src/shared/agent-launch/choices/agent-launch-model-preferences.ts
+  s_9d4d07d405defd::t_01a26f08f788cb 21-22
+src/shared/agent-launch/startup/agent-prompt-injection.ts
+  s_9d4d07d405defd::t_b5a6d8616fa6ee 2,132-134,137-138,140-142,144-175
+src/shared/agent-launch/startup/agent-resume-argv.ts
+  s_9d4d07d405defd::t_398bb8d5378d94 5,9-28
+src/shared/agent-launch/startup/tui-agent-launch-command.ts
+  s_9d4d07d405defd::t_d5b737c122dd4c 2,185-189
+src/shared/agent-launch/startup/tui-agent-resume-startup.test.ts
+  s_9d4d07d405defd::t_faf1f8a9cdb16d 2-4,53-93
+src/shared/agent-session/journal/journal-connector-reply.ts
+  s_9d4d07d405defd::t_e5ae513e74086b 40,42
+src/shared/agent-session/lifecycle/resume/agent-resume-record-from-status.ts
+  s_9d4d07d405defd::t_f16fd453628348 38,64,212-213,218-223,225-226,230-238
+src/shared/agent-session/lifecycle/resume/pane-resume-hint.test.ts
+  s_9d4d07d405defd::t_e3b12d250f44fa 1-64
+src/shared/agent-session/lifecycle/resume/pane-resume-hint.ts
+  s_9d4d07d405defd::t_506be8b4c49d00 1-88
+src/shared/agent-session/options/model-catalog/legacy-agent-models.test.ts
+  s_9d4d07d405defd::t_7df24b4e14b1c2 67-93,142,146-147,158,194,206,226,247,267
+src/shared/agent-session/options/model-catalog/legacy-agent-models.ts
+  s_9d4d07d405defd::t_c110ca38dfbd74 28-30,48-57,61-62
+src/shared/agent-session/options/reconciliation/structured-agent-session-options-read-owner.test.ts
+  s_9d4d07d405defd::t_4c3b714e053271 2,13-14,18-57
+src/shared/agent-session/options/selection/structured-agent-session-selection-operations.ts
+  s_9d4d07d405defd::t_bbb170783712fc 8,213-222,224-234
+src/shared/agent-session/options/view/structured-agent-session-option-view.ts
+  s_9d4d07d405defd::t_4807493f95c2b3 18,136-143
+src/shared/agent-session/view/messages/antigravity-orca-context-prefix.ts
+  s_9d4d07d405defd::t_d658a4aff8f865 133,142-146,154-166
+src/shared/agent-status/contracts/agent-status-types.ts
+  s_9d4d07d405defd::t_9d48b12f880060 131-138
+src/shared/agent-status/presentation/agents-view-thread-filters.ts
+  s_9d4d07d405defd::t_74bacdb3821be3 4,8,12,22-27
+src/shared/agent-status/process/agent-process-presence.ts
+  s_9d4d07d405defd::t_40772141555521 18-19,100-105
+src/shared/agent-usage/rate-limits/rate-limit-types.ts
+  s_9d4d07d405defd::t_86380118e94d67 88
+src/shared/app-lifecycle/identity/app-version.test.ts
+  s_9d4d07d405defd::t_049c3ba33c1ad0 2,11-40
+src/shared/app-lifecycle/identity/app-version.ts
+  s_9d4d07d405defd::t_9c16d997130bb7 9,29
+src/shared/backend/backend-integration-ipc-channels.ts
+  s_9d4d07d405defd::t_af5612095517c9 1-124
+src/shared/backend/backend-runtime-contract.ts
+  s_9d4d07d405defd::t_c770f3a49798e8 9,86-87,95-97
+src/shared/bot-link-owners.ts
+  s_9d4d07d405defd::t_e421bfff3e7b9e 5,9-10,37-42,50,61
+src/shared/bot-types.ts
+  s_9d4d07d405defd::t_4840c43620ff8d 9-10,28,43,47-48,103-107
+src/shared/bots/bot-access-copy.ts
+  s_9d4d07d405defd::t_e9136cac93dd90 75
+src/shared/bots/bot-access-reach.ts
+  s_9d4d07d405defd::t_b1dca8a0991632 66,138-139
+src/shared/bots/bot-agents.ts
+  s_9d4d07d405defd::t_a8b521bcbaaec6 1-35
+src/shared/bots/bot-connector-entries.ts
+  s_9d4d07d405defd::t_fd0a87e1f2c622 9,12-13,58,86,110-117,211-221
+src/shared/bots/bot-group-journal.test.ts
+  s_9d4d07d405defd::t_57fc303d2034fe 110-165
+src/shared/bots/bot-group-journal.ts
+  s_9d4d07d405defd::t_8ee974f0eedc7c 81-82,84,86
+src/shared/bots/bot-home-of.ts
+  s_9d4d07d405defd::t_85c9541c071181 4,16-18,50-62,93-94,98-99,101,109-111,134
+src/shared/bots/bot-record-schemas.ts
+  s_9d4d07d405defd::t_6f35a0910f1842 27-28,30,94-105,119,177-184,208-209,271,276
+src/shared/bots/bot-team-shares.test.ts
+  s_9d4d07d405defd::t_e6d88468b8fff6 17,126-129,135-149,153-155,161-169
+src/shared/bots/bot-team-shares.ts
+  s_9d4d07d405defd::t_4d0519adde5bc4 5,40-46
+src/shared/bundled-skill-install-projections.ts
+  s_9d4d07d405defd::t_9b14b16d2c6846 15
+src/shared/connector-bot-github-contract.ts
+  s_9d4d07d405defd::t_3f3ee6592b768f 66-67
+src/shared/connector-bot-telegram-contract.test.ts
+  s_9d4d07d405defd::t_a0d407fdd6168e 1-111
+src/shared/connector-bot-telegram-contract.ts
+  s_9d4d07d405defd::t_060821c191765a 1-136
+src/shared/connectors/external-conversation-link.ts
+  s_9d4d07d405defd::t_0bee9ea9fd5f41 4-11,20-21,30
+src/shared/crash-reporting/crash-report-redaction.test.ts
+  s_9d4d07d405defd::t_0843192d56b0c9 2-6,27-45
+src/shared/crash-reporting/crash-report-redaction.ts
+  s_9d4d07d405defd::t_e329175ccb7cd7 6,81-83,132,136-139
+src/shared/crash-reporting/crash-reporting.test.ts
+  s_9d4d07d405defd::t_108a468f9d71cc 1-25
+src/shared/crash-reporting/crash-reporting.ts
+  s_9d4d07d405defd::t_bfc191ad531672 10,176-179,274
+src/shared/file-preview/raster-image-dimensions.test.ts
+  s_9d4d07d405defd::t_05422e4fec1a6d 14-21,23-31,93-116
+src/shared/file-preview/raster-image-dimensions.ts
+  s_9d4d07d405defd::t_0d584552020a1a 213-218,238
+src/shared/file-search/text-search-glob-patterns.ts
+  s_9d4d07d405defd::t_d99d57114d8022 79-90,92
+src/shared/file-search/text-search.test.ts
+  s_9d4d07d405defd::t_2a4f98a296671b 21-27,40-43
+src/shared/file-search/text-search.ts
+  s_9d4d07d405defd::t_aa81959202bbad 14,71-72
+src/shared/git/metadata/git-common-directory-touch-hook.test.ts
+  s_9d4d07d405defd::t_2b967cdbd34ad0 1-48
+src/shared/git/metadata/git-common-directory.ts
+  s_9d4d07d405defd::t_0d0f31458f48a9 7-11,51-58
+src/shared/git/worktrees/git-worktree-admin.ts
+  s_9d4d07d405defd::t_dc59c04e592cbb 12-15,57,63,78-80,85,180-181,185
+src/shared/github/markdown/github-callouts.test.ts
+  s_9d4d07d405defd::t_577225bd935398 1-55
+src/shared/github/markdown/github-callouts.ts
+  s_9d4d07d405defd::t_bf05a15072e6be 13-15,23-26,41,44-45,47,56,61-66
+src/shared/github/pull-requests/refresh/pull-request-refresh-types.ts
+  s_9d4d07d405defd::t_4a4d6ebe54e9e5 52-54
+src/shared/jd-tools-health-window.ts
+  s_9d4d07d405defd::t_101dd091bf9cbf 41-43
+src/shared/joycode-runtime-client.test.ts
+  s_9d4d07d405defd::t_9e95fe24c2eeeb 3-5,7-10,22-50
+src/shared/joycode-runtime-client.ts
+  s_9d4d07d405defd::t_fe250a67c40206 25-33,40-42,61-63
+src/shared/joycode-runtime-gateway.ts
+  s_9d4d07d405defd::t_1a452c421d8bd1 12-15,19-22,24-27,47-48,86
+src/shared/linear/agent-result-types.ts
+  s_9d4d07d405defd::t_fbf96b7811f702 11,198
+src/shared/linear/links.test.ts
+  s_9d4d07d405defd::t_6fe97c9c963d41 1-51
+src/shared/linear/links.ts
+  s_9d4d07d405defd::t_99937c52a5e5b3 43,86,93-95,98
+src/shared/mac-shared-node/mac-member-codex-package.ts
+  s_9d4d07d405defd::t_e09d388b2a25ac 1-2
+src/shared/magpie-inference.ts
+  s_9d4d07d405defd::t_99700b1c7cf5cb 7,82-85,89-112
+src/shared/magpie-reasoning-effort.ts
+  s_9d4d07d405defd::t_3f0eb70fc4a510 1-19
+src/shared/native-chat/input/composer/native-chat-clipboard-event.ts
+  s_9d4d07d405defd::t_99c1adc22dce86 2,4,49
+src/shared/new-workspace/gitlab-links.ts
+  s_9d4d07d405defd::t_a02b18b6458b25 1,76-79,86,88,95
+src/shared/new-workspace/workspace-source.test.ts
+  s_9d4d07d405defd::t_ae818f7743215a 1-14
+src/shared/new-workspace/workspace-source.ts
+  s_9d4d07d405defd::t_d5efff5b9dcbb9 1,73
+src/shared/onboarding/onboarding-defaults.ts
+  s_9d4d07d405defd::t_8dc43c5de03579 4-5
+src/shared/onboarding/onboarding-progress.ts
+  s_9d4d07d405defd::t_72b318bfcd32ff 1-29
+src/shared/orca-profiles/constants.ts
+  s_9d4d07d405defd::t_4b5cce2e9841fe 23,183
+src/shared/orca-profiles/persisted-ui-state-types.ts
+  s_9d4d07d405defd::t_01241c4d8ca163 33,148-149
+src/shared/palette-match/match-field.test.ts
+  s_9d4d07d405defd::t_125585e2003200 1-39
+src/shared/palette-match/match-field.ts
+  s_9d4d07d405defd::t_355e0b874035ad 55-69,130-136
+src/shared/plugins/authoring/plugin-script-comment-stripping.ts
+  s_9d4d07d405defd::t_86669ad705136d 1-2
+src/shared/plugins/declarative/plugin-declarative-data-props.ts
+  s_9d4d07d405defd::t_ef86525b9a711c 4,142
+src/shared/plugins/declarative/plugin-declarative-tree.ts
+  s_9d4d07d405defd::t_f25ec58997e091 2,83,167-170,197,206-209
+src/shared/plugins/declarative/runtime/declarative-evaluate.ts
+  s_9d4d07d405defd::t_dd8fcd863a64dc 6,96-98,147
+src/shared/remote-runtime/pairing/paired-desktop-mobile-offer-contract.ts
+  s_9d4d07d405defd::t_f79dafa84487d2 11,17-20
+src/shared/remote-runtime/pairing/pairing-create-offer-contract.ts
+  s_9d4d07d405defd::t_4410639cf35b2e 4,43-49
+src/shared/remote-runtime/pairing/pairing-interface-settings.ts
+  s_9d4d07d405defd::t_ab577f35c02230 5
+src/shared/remote-runtime/pairing/pairing-local-ui-fields.ts
+  s_9d4d07d405defd::t_f72f2910b8859e 41
+src/shared/remote-runtime/protocol/session-tabs-resume-hint-capability.test.ts
+  s_9d4d07d405defd::t_8eaec077873712 1-9
+src/shared/remote-runtime/protocol/session-tabs-runtime-capabilities.ts
+  s_9d4d07d405defd::t_64e26a3a98cb88 66-70,86-87
+src/shared/remote-runtime/serve-supervisor/orcad-local-serve-selection.ts
+  s_9d4d07d405defd::t_cc5f2c50f87383 9-11,13
+src/shared/remote-runtime/wsl-hosts/wsl-distro-not-running-refusal.ts
+  s_9d4d07d405defd::t_eaf2ef8838f0b5 34-39
+src/shared/rpc-contract/bots-connector-setup-params.ts
+  s_9d4d07d405defd::t_6f7da2cc2d2447 11,111-121
+src/shared/rpc-contract/bots-lifecycle-params.ts
+  s_9d4d07d405defd::t_33e9650d2cadc3 25,188,204-205
+src/shared/rpc-contract/bots-params.ts
+  s_9d4d07d405defd::t_111168e42ac21e 304-313
+src/shared/rpc-contract/client-ui/client-ui-params.ts
+  s_9d4d07d405defd::t_a3c6332221dc34 24,161
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_9d4d07d405defd::t_1efa657f10485c 370,527-531,1993-2002,2203
+src/shared/rpc-contract/session-tabs/session-tab-resume-hint-params.test.ts
+  s_9d4d07d405defd::t_4afac32925013e 2,4-8,11-13,16-20,23-27,30-38,41,43-52,54
+src/shared/rpc-contract/session-tabs/session-tab-resume-hint-params.ts
+  s_9d4d07d405defd::t_7aa928ab506742 1-31
+src/shared/rpc-contract/session-tabs/session-tabs-schemas-params.ts
+  s_9d4d07d405defd::t_98d540ee780694 11,54-57
+src/shared/rpc-contract/source-control/git-params.ts
+  s_9d4d07d405defd::t_11430e19bc44eb 169-177,183-184
+src/shared/runtime/bun-aot-runtime-contract.ts
+  s_9d4d07d405defd::t_c77e0892152141 1-22
+src/shared/runtime/desktop-bun-aot-runtime.ts
+  s_9d4d07d405defd::t_49499369e214a7 5-23,26-28,33-39
+src/shared/secure-storage/integration-credential-errors.ts
+  s_9d4d07d405defd::t_e81d98d4c06ca1 1,14-15
+src/shared/settings/default-experimental-settings.ts
+  s_9d4d07d405defd::t_b751efd83e6013 17
+src/shared/settings/global-settings-base.ts
+  s_9d4d07d405defd::t_1add1d74ff4df6 132-135
+src/shared/shell/wsl/wsl-login-shell-command.test.ts
+  s_9d4d07d405defd::t_43d1af9c76a7cc 174-279
+src/shared/shell/wsl/wsl-login-shell-command.ts
+  s_9d4d07d405defd::t_7171b473ecc6ce 56-64,82-85,100-107,113,132-135
+src/shared/sidebar-list/row-types.ts
+  s_9d4d07d405defd::t_0c72365a471c1e 22-24,100,162
+src/shared/sidebar-list/sections/row-builders.ts
+  s_9d4d07d405defd::t_72edf042afb16f 4,19,75-79,100,104-105,108,110,144,171,190,206,227
+src/shared/source-control/ai/generation/commit-message-agent-output.test.ts
+  s_9d4d07d405defd::t_093f2284532bc7 3-4,11-37
+src/shared/source-control/ai/generation/commit-message-agent-output.ts
+  s_9d4d07d405defd::t_731cc8b788d9fb 20,27,34-36,124-130,134,142-150,154-158
+src/shared/superagent/builtin-bot.ts
+  s_9d4d07d405defd::t_1af2a7fe547192 1,43
+src/shared/telemetry/schemas/telemetry-app-event-schemas.ts
+  s_9d4d07d405defd::t_885f8ae41df24c 34
+src/shared/telemetry/schemas/telemetry-bun-aot-event-schemas.ts
+  s_9d4d07d405defd::t_d86c61ee1f2706 1-38
+src/shared/telemetry/schemas/telemetry-deleted-chats-event-schemas.ts
+  s_9d4d07d405defd::t_a270fc59c4b3e8 24-32,42-76,78,81-82,86,89-107
+src/shared/telemetry/schemas/telemetry-onboarding-foundation-schemas.ts
+  s_9d4d07d405defd::t_fe26b33be7c7e1 19
+src/shared/telemetry/telemetry-event-registry.ts
+  s_9d4d07d405defd::t_4009561f084d35 13-14,56-59,193-194,299
+src/shared/terminal/shell/user-quit-exit-status.ts
+  s_9d4d07d405defd::t_d52e890d3b7b54 1-5
+src/shared/text/html-comments.ts
+  s_9d4d07d405defd::t_52bc9fefbd7c67 1-18
+src/shared/workspace-attachments/gitlab-work-item-reference.test.ts
+  s_9d4d07d405defd::t_b5fc95675bab56 76-86
+src/shared/workspace-view/workspace-row-filters.ts
+  s_9d4d07d405defd::t_b9468a5703d488 198-204,217-219
+src/shared/worktree/base-refs/base-ref-drift-types.ts
+  s_9d4d07d405defd::t_523b888a398f6f 16-17
+src/shared/worktree/base-refs/local-base-branch-fast-forward.ts
+  s_9d4d07d405defd::t_d7121cf6015629 148
+src/shared/worktree/base-refs/local-base-branch-sync-checks.ts
+  s_9d4d07d405defd::t_34a3278d05eb9e 30,34-41,95-147
+src/shared/worktree/base-refs/local-base-branch-sync-real-git.test.ts
+  s_9d4d07d405defd::t_017e6837ea97c8 171-176,248-272,315-331
+src/shared/worktree/base-refs/local-base-branch-sync.ts
+  s_9d4d07d405defd::t_4fb6883ca55945 8,11-12,20-21,72,74-75,109,130-136
+src/shared/wsl-move/wsl-move-ui-dispositions.ts
+  s_9d4d07d405defd::t_465aef1d6e0a84 133
+src/wsl-guest/agent-hooks/publication/agent-hook-envelope-build.ts
+  s_9d4d07d405defd::t_ca075412834097 33
+src/wsl-guest/agent-hooks/status/agent-hook-provider-normalization.ts
+  s_9d4d07d405defd::t_8835e5fadea070 57
+tests/e2e/golden-journeys/golden-fresh-profile-terminal.spec.ts
+  s_9d4d07d405defd::t_44be59f44ae4df 34,36-49,105,164-165,186-187,261-262,269-270,272-281,291-298
+tests/tools/benchmarks/analyze-main-cpuprofile.mjs
+  s_9d4d07d405defd::t_b438eafa9b85be 87
+tests/tools/win-update-e2e/installer-steps.mjs
+  s_9d4d07d405defd::t_43da14269d3f2e 3,92,99,115,148-170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "15e50f3548bda6dfafd2315efcfe510d350c2655",
+  "prompts": {},
+  "sessions": {
+    "s_9d4d07d405defd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26005-01b2-7ea3-9cbe-06a4b2c82aa0",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+resources/skills/current-manifest.json
+  s_dd4e07b3b0f907::t_73fe34a8043656 89-152
+resources/skills/released-digests.json
+  s_dd4e07b3b0f907::t_e85aa2c7a988e1 74-85
+skills/bmkb-arbitrate/SKILL.md
+  s_dd4e07b3b0f907::t_dbc9c7b80d5ebb 1-146
+skills/bmkb-audit/SKILL.md
+  s_dd4e07b3b0f907::t_00bd90454b87c0 1-129
+skills/bmkb-bootstrap/SKILL.md
+  s_dd4e07b3b0f907::t_ccbc1163a8f844 1-71
+skills/bmkb-initial-audit/SKILL.md
+  s_dd4e07b3b0f907::t_45e893522411ca 1-95
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_dd4e07b3b0f907::t_4b84b665a0df77 19-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "157450d9bd431d6350db6843ddea6a9071071928",
+  "prompts": {},
+  "sessions": {
+    "s_dd4e07b3b0f907": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8303ed9c-124a-4497-bccb-50661ed3ec39",
+        "model": "deepseek-v4-1-flash-261017"
+      },
+      "human_author": "chenji36 <chenji36@jd.com>"
+    }
+  }
+}

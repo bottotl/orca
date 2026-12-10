@@ -1,0 +1,29 @@
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant-storage.ts
+  s_3a03d5852c04a3::t_f2761d9b299dd7 1-59
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant-trace.ts
+  s_3a03d5852c04a3::t_f17d2f4f859895 3-4,7-13,17-18,21-22,25-27,36-40,45-53
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant.test.ts
+  s_3a03d5852c04a3::t_864e690c767ef4 1,8,139-142,154-212
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant.ts
+  s_3a03d5852c04a3::t_b99d14f1206d53 1-2,25,171-175,196,213-219,231-235,239,248-252,256-257,272-277
+src/main/runtime/mobile-cloud-relay/desktop-relay-service-installer.ts
+  s_3a03d5852c04a3::t_ddc99511d52058 3,46-50,52-54,72-74
+src/main/runtime/mobile-cloud-relay/relay-host-install.ts
+  s_3a03d5852c04a3::t_1a5ca99818d191 16-19,70,75-84,105,113,134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a6bb603a985fce0021e860d7e7ecae5f8ccd2ad4",
+  "prompts": {},
+  "sessions": {
+    "s_3a03d5852c04a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b19-1317-7ac2-b28c-d3f349946aea",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

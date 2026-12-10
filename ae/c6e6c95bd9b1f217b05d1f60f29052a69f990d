@@ -1,0 +1,19 @@
+vendor/jft0m-plugin-jd
+  s_58a7c6d5adeb9d::t_24b4d2915de366 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "aec6e6c95bd9b1f217b05d1f60f29052a69f990d",
+  "prompts": {},
+  "sessions": {
+    "s_58a7c6d5adeb9d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc8-f9a5-79c0-91de-763421b97f29",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

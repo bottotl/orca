@@ -1,0 +1,23 @@
+src/main/oxygense/oxygense-connection.test.ts
+  s_f80292d994ddba::t_ac497072eb7729 168-196
+src/main/oxygense/oxygense-connection.ts
+  s_f80292d994ddba::t_bad8c7c1f9b77e 248-261,272-275
+src/main/oxygense/oxygense-workspace-registration.ts
+  s_f80292d994ddba::t_1a19d45b9b9acd 22-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "97196dd057fe7e0432b1ca2a559ba7363660231e",
+  "prompts": {},
+  "sessions": {
+    "s_f80292d994ddba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f71-3add-7c03-9351-ee8edc4d0784",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

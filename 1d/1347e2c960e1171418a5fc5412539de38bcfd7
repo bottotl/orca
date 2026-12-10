@@ -1,0 +1,67 @@
+cloud/apps/push/src/http/live-activity-send.test.ts
+  s_f022c8a198ea8f::t_1c03c506d8cdb6 88-109,146
+cloud/apps/push/src/http/live-activity-send.ts
+  s_f022c8a198ea8f::t_adac8dc26a9254 13-20
+cloud/apps/push/src/providers/apns/apns-client.ts
+  s_f022c8a198ea8f::t_8362d9ad7741d8 98
+config/scripts/localization/catalog-validation/localization-surfaces.mjs
+  s_f022c8a198ea8f::t_40148de81d135b 35,83
+mobile/modules/orca-bot-live-activity/ios/BotLiveActivityAttributes.swift
+  s_f022c8a198ea8f::t_8c42068eae56c2 8-12
+mobile/modules/orca-bot-live-activity/ios/OrcaBotLiveActivityModule.swift
+  s_f022c8a198ea8f::t_5db9acf1bd93f5 19-23,27-38,41-47
+mobile/modules/orca-bot-live-activity/widget/BotLiveActivityWidget.swift
+  s_f022c8a198ea8f::t_4c91e1063567a9 5-475,480-484,486-487,489-519,522-525,527-531,534,537,539-553,555,557
+mobile/src/bots/items/live-activity/bot-live-activity-state.ts
+  s_f022c8a198ea8f::t_10160b87771796 3-5
+mobile/src/bots/items/live-activity/serve-bot-live-activity.ts
+  s_f022c8a198ea8f::t_c6040b87be125e 83
+mobile/src/i18n/en-runtime-required.json
+  s_f022c8a198ea8f::t_ffe599c23d53aa 820-828
+mobile/src/i18n/locales/en.json
+  s_f022c8a198ea8f::t_337175e96de9a7 7341-7350
+mobile/src/i18n/locales/zh-Hant.json
+  s_f022c8a198ea8f::t_1ce267c82dae7b 5932-5942
+mobile/src/i18n/locales/zh.json
+  s_f022c8a198ea8f::t_187e72d3e69f68 7400-7410
+src/main/runtime/push/bot-live-activity-push-service.ts
+  s_f022c8a198ea8f::t_6ad1a5d7dcd92a 1,235-249
+src/main/runtime/push/bot-live-activity-push-starts.ts
+  s_f022c8a198ea8f::t_0e72b5c3039491 1,53-57,61-67
+src/main/runtime/push/linked-push-anchor.test.ts
+  s_f022c8a198ea8f::t_63758f7586d3e4 20,189-191,228-364
+src/main/runtime/push/push-gateway-client.ts
+  s_f022c8a198ea8f::t_4ad98c66ba9e4f 22-25,77-100,104,106,111,116,171-173,175,178-190
+src/main/runtime/push/push-live-activity-receipt.test.ts
+  s_f022c8a198ea8f::t_b220b11df84ffb 94-168
+src/renderer/src/i18n/locales/en.json
+  s_f022c8a198ea8f::t_049aee8f2a4630 37732-37744
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_f022c8a198ea8f::t_8ab7b0b83fa474 26803-26815
+src/renderer/src/i18n/locales/zh.json
+  s_f022c8a198ea8f::t_0471821b0e3ec0 29245-29259
+src/shared/bots/bot-live-activity-state.test.ts
+  s_f022c8a198ea8f::t_2dec983593722b 1-158
+src/shared/bots/bot-live-activity-state.ts
+  s_f022c8a198ea8f::t_a1c1c5aa135b83 9,12-13,20-24,27-33,43-92,95-132,140-145
+src/shared/notifications/bot-live-activity-push.ts
+  s_f022c8a198ea8f::t_f03e05a8a73021 2,47-61,65
+vendor/jft0m-plugin-jd
+  s_f022c8a198ea8f::t_d80b6d6099f17d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1d1347e2c960e1171418a5fc5412539de38bcfd7",
+  "prompts": {},
+  "sessions": {
+    "s_f022c8a198ea8f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e58-b11d-7173-8c4a-5e768ad86a20",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+src/renderer/src/components/bots/BotRow.tsx
+  s_b39dfd14b2758d::t_b2eea30edeb498 185
+src/renderer/src/components/bots/BotRowContextMenu.tsx
+  s_b39dfd14b2758d::t_78e18c8c609f3a 9,26-30,122-123,127,131-142
+src/renderer/src/components/bots/DisconnectedBotSidebar.fixture.tsx
+  s_b39dfd14b2758d::t_b61756c7528a4b 1-116
+src/renderer/src/components/bots/ServerBotRows.fixture.tsx
+  s_b39dfd14b2758d::t_206cfea2594ce0 405
+src/renderer/src/i18n/locales/en.json
+  s_b39dfd14b2758d::t_6931999e874aa5 34349-34350
+src/renderer/src/i18n/locales/zh.json
+  s_b39dfd14b2758d::t_a55e5191d1db37 28950
+src/renderer/src/lib/bot-catalog-snapshot.ts
+  s_b39dfd14b2758d::t_997ec77481dcde 8,35,49-80,140-145,155-156,344-347
+src/renderer/src/lib/bot-host-kept-lists.ts
+  s_b39dfd14b2758d::t_1652d5476bc248 41-42
+src/renderer/src/lib/bot-sidebar-catalog.ts
+  s_b39dfd14b2758d::t_bc293dbd8dbad4 13-17,28-32,54,64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5cf7ce7585ce2db29b1dd66c9786995f853d4be7",
+  "prompts": {},
+  "sessions": {
+    "s_b39dfd14b2758d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25df8-a449-7573-932c-4114b92d3d0c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

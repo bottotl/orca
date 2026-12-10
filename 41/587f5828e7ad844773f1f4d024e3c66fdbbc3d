@@ -1,0 +1,31 @@
+resources/skills/current-manifest.json
+  s_06843909b391a1::t_1ba582dacde169 42,46,49-51
+resources/skills/released-digests.json
+  s_06843909b391a1::t_16100a059900ab 43
+skill-guides/baymax-project-organization.md
+  s_06843909b391a1::t_c3840fc1170f53 20-21
+skills/baymax-project-organization/SKILL.md
+  s_06843909b391a1::t_dc9394bc8b119d 20-21
+src/cli/skills/bundled-skill-guides.ts
+  s_06843909b391a1::t_fa0fcd641967d3 3419-3420
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_06843909b391a1::t_cd02a59a5858e3 16
+src/shared/bundled-skill-install-projections.ts
+  s_06843909b391a1::t_93f10a314b60a4 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "41587f5828e7ad844773f1f4d024e3c66fdbbc3d",
+  "prompts": {},
+  "sessions": {
+    "s_06843909b391a1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f1f-c771-7ed3-babb-14b22204c472",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

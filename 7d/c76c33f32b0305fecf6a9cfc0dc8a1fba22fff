@@ -1,0 +1,32 @@
+src/main/core-desktop/desktop-core-composition.ts
+  h_851b282587dcc2 39,278
+src/main/orcad/host-runtime/orcad-usage-service.ts
+  h_851b282587dcc2 2,32,67
+src/main/skills/cloud/platform-skill-usage-payload.ts
+  h_851b282587dcc2 1-149
+src/main/skills/cloud/platform-skill-usage-reporter.test.ts
+  h_851b282587dcc2 2,6-11,18-30,271-490
+src/main/skills/cloud/platform-skill-usage-reporter.ts
+  h_851b282587dcc2 3-14,19-33,36-43,46-48,50-70,73,75-76,85,89-90,92-95,103-252,256-275
+src/main/skills/cloud/platform-skill-usage-retry-loop.ts
+  h_851b282587dcc2 1-111
+src/main/skills/cloud/platform-skill-usage-retry-queue.ts
+  h_851b282587dcc2 1-323
+src/main/usage/session-context-cost.test.ts
+  h_851b282587dcc2 419,426,430-435,460-467,469-475
+src/main/usage/session-context-journal-cost.test.ts
+  h_851b282587dcc2 1-9,13-16,33-176
+src/main/usage/session-context-journal-cost.ts
+  h_851b282587dcc2 155-158,164-166,174,176-178,192-195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7dc76c33f32b0305fecf6a9cfc0dc8a1fba22fff",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

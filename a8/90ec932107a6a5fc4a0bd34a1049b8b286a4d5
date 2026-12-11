@@ -1,0 +1,53 @@
+src/main/orca-profiles/cloud-session/profile-cloud-session-codec.ts
+  s_d8149533c04de0::t_e689daaac743c0 2-5,11-14,17-19,95-99,106-110,113,128-132
+src/main/orca-profiles/cloud-session/profile-cloud-session-store.ts
+  s_d8149533c04de0::t_13bf249f7654b4 17,27
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant-storage.ts
+  s_d8149533c04de0::t_9febccad0d40a6 1-59
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant-trace.ts
+  s_d8149533c04de0::t_4e50485162fe41 1-53
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant.test.ts
+  s_d8149533c04de0::t_1c1d24c8f202ca 1,5,8-10,12,15-17,26-103,105-130,132-134,136-172,174-186,188-214,216-234
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant.ts
+  s_d8149533c04de0::t_b2789f305d4f67 1-2,7-8,16-19,24-25,30-34,73-74,110-117,142-143,160-168,172-176,179-187,189-191,193-207,209-211,213-221,224-241,249-253,257-271,273-278,281-288
+src/main/runtime/mobile-cloud-relay/authentication/relay-readiness.ts
+  s_d8149533c04de0::t_91ad16f110e177 21,43-55,98-103,316-320
+src/main/runtime/mobile-cloud-relay/desktop-relay-service-installer.ts
+  s_d8149533c04de0::t_96847ba63fc3f5 3,46-50,52-54,72-74
+src/main/runtime/mobile-cloud-relay/desktop-relay-service.ts
+  s_d8149533c04de0::t_f1a5f20ba52892 25-28,182-183,188-189,197-202,207,238-239,256
+src/main/runtime/mobile-cloud-relay/pairing/relay-pairing-authorization.ts
+  s_d8149533c04de0::t_e4369a5f00e999 5-10
+src/main/runtime/mobile-cloud-relay/relay-host-install.ts
+  s_d8149533c04de0::t_64edf5364038b1 15,17-21,28-29,73,99-100,102-108,110-115,120-122,125-126,128-130,141,150-155
+src/main/runtime/mobile-cloud-relay/relay-host-pairing-provider.ts
+  s_d8149533c04de0::t_324b24af407fa7 1-134
+src/main/runtime/mobile-cloud-relay/relay-host-public-routing.test-fixture.ts
+  s_d8149533c04de0::t_4a1f84574d99db 1-240
+src/main/runtime/mobile-cloud-relay/relay-session-broker.test.ts
+  s_d8149533c04de0::t_2c6096ac755bed 5,51-54,66-75,87-88,110,244-272
+src/main/runtime/rpc/server/pairing/mobile-pairing-offer-mint.ts
+  s_d8149533c04de0::t_54e57d517533e0 138-140
+src/main/runtime/rpc/server/runtime-rpc-pairing-types.ts
+  s_d8149533c04de0::t_852e3bf3f3215d 138
+src/main/startup/cloud-startup/main-process-connector-startup.test.ts
+  s_d8149533c04de0::t_95820fb8d0ba7f 27,215-216,233,288-306
+src/main/startup/cloud-startup/main-process-relay-startup.ts
+  s_d8149533c04de0::t_45f4b6ab61842c 2-3,7,19,26-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a890ec932107a6a5fc4a0bd34a1049b8b286a4d5",
+  "prompts": {},
+  "sessions": {
+    "s_d8149533c04de0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263b8-204b-7ec1-a192-fadc2016a383",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

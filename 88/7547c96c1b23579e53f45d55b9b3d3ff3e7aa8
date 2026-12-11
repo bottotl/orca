@@ -1,0 +1,21 @@
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant.test.ts
+  s_3a03d5852c04a3::t_201f653650b87e 13,61,125-126,137-146
+src/main/runtime/mobile-cloud-relay/relay-host-pairing-provider.ts
+  s_3a03d5852c04a3::t_343d5bac2132c5 1,153-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "887547c96c1b23579e53f45d55b9b3d3ff3e7aa8",
+  "prompts": {},
+  "sessions": {
+    "s_3a03d5852c04a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b19-1317-7ac2-b28c-d3f349946aea",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

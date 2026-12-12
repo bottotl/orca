@@ -1,0 +1,76 @@
+src/main/usage/terminal-skill-hook-usage.ts
+  s_abfbbb6a8f2dbf::t_8ca571da50f8d1 213
+src/main/orca-profiles/cloud-session/profile-cloud-session-refresh.test.ts
+  s_ac80e00696a6ae::t_bb2bd223d91462 251,271-273
+  h_851b282587dcc2 1-4,7,13,36,39,113,117
+src/main/usage/managed-skill-resource-usage.ts
+  s_abfbbb6a8f2dbf::t_bf4b97357230ef 44
+src/main/skills/cloud/platform-skill-usage-reporter.ts
+  h_851b282587dcc2 300
+  s_abfbbb6a8f2dbf::t_50a0c3fa838631 1,3,10,47,76-77,80-85,88,91,103-143,160,166-168,173,190,207-215,221-225,273-274,280-295,298-299,301-302,304-309
+src/main/usage/official-skill-quality.test.ts
+  s_abfbbb6a8f2dbf::t_bbb5558d08287a 291,312,315
+src/main/usage/official-skill-quality-job.ts
+  s_abfbbb6a8f2dbf::t_737d27506925f5 159,223
+src/main/usage/session-context-cost.test.ts
+  s_abfbbb6a8f2dbf::t_81526f1232e0e7 448,466
+src/main/skills/cloud/skill-cloud-auth.ts
+  s_abfbbb6a8f2dbf::t_9e4e0cac4bac3c 16,113,120-123
+src/main/runtime/rpc/methods/skills/tool-center-catalog.ts
+  s_abfbbb6a8f2dbf::t_06a97d75c26f53 12,64
+src/main/usage/skill-usage-actor.ts
+  s_abfbbb6a8f2dbf::t_f05c24666d5e73 1,10-12,14
+src/main/skills/cloud/platform-skill-usage-retry-queue.ts
+  s_abfbbb6a8f2dbf::t_a08025f6042afc 16,75,77-78,80,93,106-109,153,157-161,167,170,174,177,181,200,204-205,236-242,248-250,254-276
+src/main/skills/cloud/platform-skill-account.ts
+  s_abfbbb6a8f2dbf::t_924b76664b3a70 1-19
+src/main/usage/tool-center-skill-discovery.ts
+  s_abfbbb6a8f2dbf::t_2f4fdcbb2b06fd 1-4,18-19,33-55,57,107-113
+src/main/usage/session-context-journal-cost.ts
+  s_abfbbb6a8f2dbf::t_0e67081d08e56a 52,163-165,168-169,234-255
+src/main/skills/cloud/platform-skill-usage-payload.ts
+  s_abfbbb6a8f2dbf::t_b0a1dcd607c512 16-21,52-84,125-128,133,146-149,156-157,170-178
+src/shared/session-usage/official-skill-quality.ts
+  s_abfbbb6a8f2dbf::t_f7334dccc62521 8-20,31-32,34,36-37,48,60-65
+src/main/skills/cloud/platform-skill-usage-reporter.test.ts
+  s_abfbbb6a8f2dbf::t_838f0b7f87c071 5,50-70,80-81,83,89,100,121,134,146,161,163-177,185,190,198,204,213,268,293,308-311,313,344,349,351,355,366,401,403-404,406-407,409-413,416-441,445,456,505-613,619,655
+src/main/skills/cloud/platform-skill-usage-retry-loop.ts
+  s_abfbbb6a8f2dbf::t_f69be4c64692ff 5,15-16,27,57-60,63,92,99-103
+src/main/usage/skill-replay.ts
+  s_abfbbb6a8f2dbf::t_4eff334affdc7a 114
+src/main/usage/skill-install-usage.ts
+  s_abfbbb6a8f2dbf::t_5a635514a6432f 2-5,7,20-30,39
+vendor/jdme-robot
+  s_abfbbb6a8f2dbf::t_d1d56a4bdfad49 1
+src/main/skills/cloud/platform-skill-usage-device.ts
+  h_851b282587dcc2 1-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "abad538128a36f66da3e8f49815fc33f3966fb11",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  },
+  "sessions": {
+    "s_abfbbb6a8f2dbf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26837-eafc-71e1-8534-58e5cb315a0d",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_ac80e00696a6ae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24116-fd84-7eb2-a738-929d05ceb0f0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

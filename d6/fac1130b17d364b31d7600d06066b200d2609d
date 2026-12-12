@@ -1,0 +1,39 @@
+mobile/src/i18n/locales/en.json
+  s_c8d3d54a25e783::t_003dee1a6ec90b 7433-7434,7436,7439-7440,7454-7455,7457,7460-7461
+src/main/bots/bot-poteto-work-rules.ts
+  s_c8d3d54a25e783::t_5d34be2285b52b 1-26
+src/main/bots/bot-preamble.ts
+  s_c8d3d54a25e783::t_bd2ff105a0628d 19,230,239-240,269-270,272,291,297-302,307,328
+src/main/bots/bot-session-instructions.ts
+  s_c8d3d54a25e783::t_032fe6379e47b5 38,66
+src/main/bots/bot-session-resume.test.ts
+  s_c8d3d54a25e783::t_39415bdad93c8f 4,32-34,59-60,62,65,68,76,87-88,105-134
+src/main/bots/bot-template-poteto-files.generated.ts
+  s_c8d3d54a25e783::t_60572e574c8cc6 44
+src/main/bots/bot-template-skills/poteto/poteto-mode/references/baymax-tools.md
+  s_c8d3d54a25e783::t_6f4fb90d63b6f1 11-19,25-39
+src/main/bots/sharing/bot-share-create.test.ts
+  s_c8d3d54a25e783::t_dd1ebdac3538ea 221-223,315-318
+src/renderer/src/i18n/en-runtime-required.json
+  s_c8d3d54a25e783::t_ad630ea66b17c3 3855-3859,3866-3870
+src/renderer/src/i18n/locales/en.json
+  s_c8d3d54a25e783::t_76160eb1719cbc 37235-37236,37238,37241-37242,37256-37257,37259,37262-37263
+src/shared/bots/bot-template-catalog/poteto.ts
+  s_c8d3d54a25e783::t_1d2212de6ff483 92,94,107,112,114,118-120,126-128,133,142,150-152,162,170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d6fac1130b17d364b31d7600d06066b200d2609d",
+  "prompts": {},
+  "sessions": {
+    "s_c8d3d54a25e783": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a267fd-05a6-7442-8bd0-02e789a72cc4",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

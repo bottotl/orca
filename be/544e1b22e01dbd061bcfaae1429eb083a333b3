@@ -1,0 +1,25 @@
+src/main/acp/joycode-app-server-working-status.test.ts
+  s_37469801bd2aeb::t_7092180e4d5a4d 1-168
+src/main/codex/structured/background-work/codex-background-command-tracker.ts
+  s_37469801bd2aeb::t_2d0d97c0a7dad7 29,59-62,87,98-104,109,113,292,298,307
+src/main/codex/structured/background-work/codex-background-task-tracker.ts
+  s_37469801bd2aeb::t_48b8fcfc74e739 54-55,57-60
+src/main/codex/structured/session-lifecycle/codex-structured-session-start.ts
+  s_37469801bd2aeb::t_072767485c5c90 245-247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "be544e1b22e01dbd061bcfaae1429eb083a333b3",
+  "prompts": {},
+  "sessions": {
+    "s_37469801bd2aeb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a269d4-4dbe-7c83-822d-9b8f80f975e3",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

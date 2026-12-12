@@ -1,0 +1,19 @@
+src/shared/bots/bot-result.ts
+  s_2cf52bfccf86d7::t_4aed383258f623 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "036d7f8720e30be26a84f30b60f10ccf2c6f37b6",
+  "prompts": {},
+  "sessions": {
+    "s_2cf52bfccf86d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2694a-660a-7370-b5e1-702d8c3a2351",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

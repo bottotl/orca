@@ -1,0 +1,21 @@
+config/build-plugins/main-chunk-entry-groups.ts
+  s_abfbbb6a8f2dbf::t_c38072a91c54b2 139,143,147,162
+config/build-plugins/main-chunk-groups.ts
+  s_abfbbb6a8f2dbf::t_2cd26ddd20406f 150-156,216-223,231-234,236-237,247-248,283,285-286,298-302
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8fd486b6694138455944f83b13397ee4c6fa78bc",
+  "prompts": {},
+  "sessions": {
+    "s_abfbbb6a8f2dbf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26837-eafc-71e1-8534-58e5cb315a0d",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

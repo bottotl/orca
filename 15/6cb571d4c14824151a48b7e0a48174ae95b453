@@ -1,0 +1,21 @@
+src/renderer/src/components/native-chat/NativeChatResultCard.tsx
+  s_2cf52bfccf86d7::t_b7c3a00defcbbf 134
+src/shared/native-chat/bot-cards/native-chat-bot-card-kind.ts
+  s_2cf52bfccf86d7::t_029eafd3d092c4 4,19-21,84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "156cb571d4c14824151a48b7e0a48174ae95b453",
+  "prompts": {},
+  "sessions": {
+    "s_2cf52bfccf86d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2694a-660a-7370-b5e1-702d8c3a2351",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

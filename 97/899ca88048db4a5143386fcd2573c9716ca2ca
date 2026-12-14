@@ -1,0 +1,22 @@
+src/packages/dots-light-home/image/Dockerfile
+  h_851b282587dcc2 24-25,31-32,36
+src/packages/dots-light-home/image/README.md
+  h_851b282587dcc2 47,87
+src/packages/dots-light-home/image/rehearsal-real-model.sh
+  h_851b282587dcc2 8,178-200
+src/packages/dots-light-home/src/toolbox-skills.test.ts
+  h_851b282587dcc2 1,32-64
+src/packages/dots-light-home/src/toolbox-skills.ts
+  h_851b282587dcc2 3-11,14-39,41-42,53-63,67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "97899ca88048db4a5143386fcd2573c9716ca2ca",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

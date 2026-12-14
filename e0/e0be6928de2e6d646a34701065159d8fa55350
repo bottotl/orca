@@ -1,0 +1,27 @@
+src/renderer/src/components/native-chat/OnexWorkGuide.tsx
+  s_8a90af6fef5b1b::t_acf70fded6b068 3,5,18-27,40-41,48,80,90,179,192-196,199-204,207-224
+src/renderer/src/components/native-chat/onex-work-modes.ts
+  s_8a90af6fef5b1b::t_ce89ce75007de2 24-73,126,142,178,197-224,226-229,231,234,243
+src/main/bots/bot-onex-work-rules.ts
+  s_8a90af6fef5b1b::t_0f66024cabf2ca 6
+src/renderer/src/components/native-chat/onex-work-modes.test.ts
+  s_8a90af6fef5b1b::t_c0aaf88682f4e9 1-62
+src/renderer/src/components/native-chat/OnexProjectSource.tsx
+  s_8a90af6fef5b1b::t_3f68395df4c788 1-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e0e0be6928de2e6d646a34701065159d8fa55350",
+  "prompts": {},
+  "sessions": {
+    "s_8a90af6fef5b1b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2744d-1fdb-72f0-a85e-140edfc8f919",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+src/cli/hosts/environment.ts
+  h_851b282587dcc2 20,38-39,87-91,134
+src/cli/hosts/host-copy-endpoint.ts
+  h_851b282587dcc2 11,21,101-103
+src/cli/hosts/host-copy-transfer.ts
+  h_851b282587dcc2 11,31-32,179-191
+src/cli/hosts/host-direct-access-guard.ts
+  h_851b282587dcc2 8,36-40
+src/cli/hosts/host-format.ts
+  h_851b282587dcc2 5,24,62
+src/cli/hosts/host-live-list.ts
+  h_851b282587dcc2 1-35
+src/cli/hosts/host-live-probe.ts
+  h_851b282587dcc2 16-21,80-86,107-110,150-161
+src/cli/hosts/paired-computer-host.test.ts
+  h_851b282587dcc2 1-197
+src/cli/hosts/paired-computer-host.ts
+  h_851b282587dcc2 1-50
+src/cli/hosts/relayed-wsl-host-list.test.ts
+  h_851b282587dcc2 64-65
+src/cli/specs/host-direct-access.ts
+  h_851b282587dcc2 116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b1012def4876241cf342313e5d52ccf9f220c759",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

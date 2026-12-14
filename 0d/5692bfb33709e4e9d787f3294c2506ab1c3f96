@@ -1,0 +1,44 @@
+src/cli/specs/assistant-memory.ts
+  h_851b282587dcc2 30
+src/cli/specs/bot.ts
+  h_851b282587dcc2 58
+src/cli/specs/diagnostics.ts
+  h_851b282587dcc2 83
+src/cli/specs/domain-org.ts
+  h_851b282587dcc2 37
+src/cli/specs/from-issue.ts
+  h_851b282587dcc2 44,81
+src/cli/specs/isolated-workspace.ts
+  h_851b282587dcc2 11
+src/cli/specs/knowledge-doc.ts
+  h_851b282587dcc2 47-48,65
+src/cli/specs/profile-state.ts
+  h_851b282587dcc2 12
+src/cli/specs/role-lending.ts
+  h_851b282587dcc2 154
+src/cli/specs/session.ts
+  h_851b282587dcc2 10
+src/cli/specs/skillhub.ts
+  h_851b282587dcc2 23
+src/cli/specs/ssh-credentials.ts
+  h_851b282587dcc2 18
+src/cli/specs/tasks-comments.ts
+  h_851b282587dcc2 1-71
+src/cli/specs/tasks.ts
+  h_851b282587dcc2 1,14,64,189
+src/cli/specs/terminal-share.ts
+  h_851b282587dcc2 10
+src/cli/specs/xteam.ts
+  h_851b282587dcc2 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0d5692bfb33709e4e9d787f3294c2506ab1c3f96",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

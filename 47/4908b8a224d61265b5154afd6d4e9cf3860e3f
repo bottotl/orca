@@ -1,0 +1,26 @@
+docs/cloud-bot-joycode-runtime-design.md
+  h_851b282587dcc2 201,234,239,250,270
+src/main/provider-process/managed-provider-launch.test.ts
+  h_851b282587dcc2 1-34
+src/main/provider-process/managed-provider-launch.ts
+  h_851b282587dcc2 130-131
+src/main/provider-process/provider-process-launch.ts
+  h_851b282587dcc2 13-17
+src/packages/dots-light-home/src/conversation/home-conversation-engine.test.ts
+  h_851b282587dcc2 244,335
+src/packages/dots-light-home/src/joycode/turn-launch.test.ts
+  h_851b282587dcc2 44-45
+src/packages/dots-light-home/src/joycode/turn-launch.ts
+  h_851b282587dcc2 84-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "474908b8a224d61265b5154afd6d4e9cf3860e3f",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

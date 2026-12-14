@@ -1,0 +1,172 @@
+config/scripts/preflight/changed-checks/check-changed-selection.mjs
+  h_851b282587dcc2 261
+config/scripts/test-runtime/sqlite-admission/vitest-node-runtime-files.mjs
+  h_851b282587dcc2 204-206
+config/tsconfig.node.json
+  h_851b282587dcc2 70-72
+docs/cloud-bot-joycode-runtime-design.md
+  h_851b282587dcc2 3-31,75-100,103,105-111,113,119,124,128-245,250-251,254,256,262
+pnpm-lock.yaml
+  h_851b282587dcc2 1001-1009
+src/cli/discovery/command-spec.ts
+  h_851b282587dcc2 22-24
+src/cli/discovery/help.ts
+  h_851b282587dcc2 40-42,53,74-78,81,83,97
+src/packages/dots-light-home/.gitignore
+  h_851b282587dcc2 1
+src/packages/dots-light-home/image/Dockerfile
+  h_851b282587dcc2 1-38
+src/packages/dots-light-home/image/README.md
+  h_851b282587dcc2 1-77
+src/packages/dots-light-home/image/baymax
+  h_851b282587dcc2 1-4
+src/packages/dots-light-home/image/build.sh
+  h_851b282587dcc2 1-33
+src/packages/dots-light-home/image/entrypoint.sh
+  h_851b282587dcc2 1-10
+src/packages/dots-light-home/image/rehearsal.sh
+  h_851b282587dcc2 1-248
+src/packages/dots-light-home/package.json
+  h_851b282587dcc2 1-18
+src/packages/dots-light-home/scripts/build-stand-in-computer.mjs
+  h_851b282587dcc2 1-62
+src/packages/dots-light-home/scripts/build.mjs
+  h_851b282587dcc2 1-72
+src/packages/dots-light-home/src/bots/bot-catalog.test.ts
+  h_851b282587dcc2 1-81
+src/packages/dots-light-home/src/bots/bot-catalog.ts
+  h_851b282587dcc2 1-135
+src/packages/dots-light-home/src/bots/bot-instructions.ts
+  h_851b282587dcc2 1-62
+src/packages/dots-light-home/src/call-home.ts
+  h_851b282587dcc2 1-75
+src/packages/dots-light-home/src/computer-channel.test.ts
+  h_851b282587dcc2 1-540
+src/packages/dots-light-home/src/computer-channel.ts
+  h_851b282587dcc2 1-17
+src/packages/dots-light-home/src/conversation/conversation-events.ts
+  h_851b282587dcc2 1-70
+src/packages/dots-light-home/src/conversation/conversation-history-page.ts
+  h_851b282587dcc2 1-86
+src/packages/dots-light-home/src/conversation/conversation-notices.ts
+  h_851b282587dcc2 1-22
+src/packages/dots-light-home/src/conversation/conversation-session.test.ts
+  h_851b282587dcc2 1-196
+src/packages/dots-light-home/src/conversation/conversation-session.ts
+  h_851b282587dcc2 1-302
+src/packages/dots-light-home/src/conversation/conversation-store.ts
+  h_851b282587dcc2 1-78
+src/packages/dots-light-home/src/conversation/conversation-submissions.ts
+  h_851b282587dcc2 1-87
+src/packages/dots-light-home/src/conversation/home-conversation-engine.test.ts
+  h_851b282587dcc2 1-351
+src/packages/dots-light-home/src/conversation/home-conversation-engine.ts
+  h_851b282587dcc2 1-253
+src/packages/dots-light-home/src/conversation/turn-queue.test.ts
+  h_851b282587dcc2 1-76
+src/packages/dots-light-home/src/conversation/turn-queue.ts
+  h_851b282587dcc2 1-130
+src/packages/dots-light-home/src/dots-light-cli.test.ts
+  h_851b282587dcc2 1-225
+src/packages/dots-light-home/src/dots-light-cli.ts
+  h_851b282587dcc2 1-259
+src/packages/dots-light-home/src/dots-light-command-specs.ts
+  h_851b282587dcc2 1-92
+src/packages/dots-light-home/src/dots-light-refusal.ts
+  h_851b282587dcc2 1-11
+src/packages/dots-light-home/src/home-app-environment.ts
+  h_851b282587dcc2 1-43
+src/packages/dots-light-home/src/home-identity.ts
+  h_851b282587dcc2 1-30
+src/packages/dots-light-home/src/joycode/fake-joycode-app-server.test-support.mjs
+  h_851b282587dcc2 1-190
+src/packages/dots-light-home/src/joycode/fake-joycode-launch.test-support.ts
+  h_851b282587dcc2 1-97
+src/packages/dots-light-home/src/joycode/joycode-slot-model.test.ts
+  h_851b282587dcc2 1-147
+src/packages/dots-light-home/src/joycode/joycode-slot-model.ts
+  h_851b282587dcc2 1-125
+src/packages/dots-light-home/src/joycode/joycode-turn-driver.test.ts
+  h_851b282587dcc2 1-324
+src/packages/dots-light-home/src/joycode/joycode-turn-driver.ts
+  h_851b282587dcc2 1-300
+src/packages/dots-light-home/src/joycode/joycode-turn-items.ts
+  h_851b282587dcc2 1-57
+src/packages/dots-light-home/src/joycode/notification-inbox.ts
+  h_851b282587dcc2 1-44
+src/packages/dots-light-home/src/joycode/sandbox-decision.ts
+  h_851b282587dcc2 1-101
+src/packages/dots-light-home/src/joycode/turn-failure.ts
+  h_851b282587dcc2 1-57
+src/packages/dots-light-home/src/joycode/turn-launch.test.ts
+  h_851b282587dcc2 1-143
+src/packages/dots-light-home/src/joycode/turn-launch.ts
+  h_851b282587dcc2 1-98
+src/packages/dots-light-home/src/joycode/unattended-requests.ts
+  h_851b282587dcc2 1-56
+src/packages/dots-light-home/src/jsonl-journal.test.ts
+  h_851b282587dcc2 1-58
+src/packages/dots-light-home/src/jsonl-journal.ts
+  h_851b282587dcc2 1-85
+src/packages/dots-light-home/src/light-home-launch.test-support.ts
+  h_851b282587dcc2 1-238
+src/packages/dots-light-home/src/light-home-settings.ts
+  h_851b282587dcc2 1-90
+src/packages/dots-light-home/src/light-home.test.ts
+  h_851b282587dcc2 1-405
+src/packages/dots-light-home/src/light-home.ts
+  h_851b282587dcc2 1-270
+src/packages/dots-light-home/src/main.ts
+  h_851b282587dcc2 1-67
+src/packages/dots-light-home/src/read-json-file.ts
+  h_851b282587dcc2 1-14
+src/packages/dots-light-home/src/refusal-of.test-support.ts
+  h_851b282587dcc2 1-14
+src/packages/dots-light-home/src/schedules/prompt-schedules.test.ts
+  h_851b282587dcc2 1-108
+src/packages/dots-light-home/src/schedules/prompt-schedules.ts
+  h_851b282587dcc2 1-142
+src/packages/dots-light-home/src/selftest/computer-channel-selftest.ts
+  h_851b282587dcc2 1-85
+src/packages/dots-light-home/src/selftest/joycode-selftest-live.test.ts
+  h_851b282587dcc2 1-30
+src/packages/dots-light-home/src/selftest/joycode-selftest.ts
+  h_851b282587dcc2 1-191
+src/packages/dots-light-home/src/selftest/selftest-main.ts
+  h_851b282587dcc2 1-67
+src/packages/dots-light-home/src/selftest/stand-in-model-gateway.ts
+  h_851b282587dcc2 1-242
+src/packages/dots-light-home/src/service/control-socket.ts
+  h_851b282587dcc2 1-90
+src/packages/dots-light-home/src/service/dots-light-request.ts
+  h_851b282587dcc2 1-81
+src/packages/dots-light-home/src/service/dots-light-service.ts
+  h_851b282587dcc2 1-264
+src/packages/dots-light-home/src/service/home-only-actions.ts
+  h_851b282587dcc2 1-83
+src/packages/dots-light-home/src/stand-in-computer-main.test-support.ts
+  h_851b282587dcc2 1-24
+src/packages/dots-light-home/src/stand-in-computer.test-support.ts
+  h_851b282587dcc2 1-81
+src/packages/dots-light-home/src/temporary-folder.test-support.ts
+  h_851b282587dcc2 1-18
+src/packages/dots-light-home/src/toolbox-skills.test.ts
+  h_851b282587dcc2 1-36
+src/packages/dots-light-home/src/toolbox-skills.ts
+  h_851b282587dcc2 1-33
+src/shared/dots-timeline.ts
+  h_851b282587dcc2 2-15,26-29
+src/shared/joycode-custom-model-toml.ts
+  h_851b282587dcc2 3-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "84810387fa59f36e82e00b9517232b2e3f89f02b",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

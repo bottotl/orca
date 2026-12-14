@@ -1,0 +1,64 @@
+docs/cloud-bot-joycode-runtime-design.md
+  h_851b282587dcc2 22-31,181,184-186,197-198,218-219,244,246-247
+src/cli/runtime/client.ts
+  h_851b282587dcc2 264-267
+src/cli/runtime/status/status.ts
+  h_851b282587dcc2 146-149
+src/packages/dots-light-home/image/README.md
+  h_851b282587dcc2 44,58-60
+src/packages/dots-light-home/image/rehearsal.sh
+  h_851b282587dcc2 201-208
+src/packages/dots-light-home/src/computer-channel.test.ts
+  h_851b282587dcc2 21-24,273-274,276,328-348,362-363,369,378-380,389-483,566,579-582,601-604,606,618,625-628,641-642,645,651-660,662-668,671-681
+src/packages/dots-light-home/src/computer-wake-watch.test.ts
+  h_851b282587dcc2 1-157
+src/packages/dots-light-home/src/computer-wake-watch.ts
+  h_851b282587dcc2 1-125
+src/packages/dots-light-home/src/conversation/computer-wake.ts
+  h_851b282587dcc2 1-75
+src/packages/dots-light-home/src/conversation/conversation-events.ts
+  h_851b282587dcc2 21-23,28,64-70
+src/packages/dots-light-home/src/conversation/conversation-notices.ts
+  h_851b282587dcc2 9-10
+src/packages/dots-light-home/src/conversation/conversation-session.test.ts
+  h_851b282587dcc2 103,125,141,192
+src/packages/dots-light-home/src/conversation/conversation-session.ts
+  h_851b282587dcc2 17,29,85-88,90-91,142-145,154,169-178,201
+src/packages/dots-light-home/src/conversation/conversation-submissions.ts
+  h_851b282587dcc2 19
+src/packages/dots-light-home/src/conversation/home-conversation-engine.test.ts
+  h_851b282587dcc2 21,130-193,356-357,402
+src/packages/dots-light-home/src/conversation/home-conversation-engine.ts
+  h_851b282587dcc2 19-26,50-54,68-72,109,128-132,178-181,215-218,239,275-276
+src/packages/dots-light-home/src/joycode/computer-probe.ts
+  h_851b282587dcc2 1-72
+src/packages/dots-light-home/src/joycode/turn-launch.ts
+  h_851b282587dcc2 47-48,60,67,69-77,82-109
+src/packages/dots-light-home/src/light-home.ts
+  h_851b282587dcc2 9-10,47-51,185-187,191,194,225-240,255,285,288
+src/packages/dots-light-home/src/selftest/computer-channel-selftest.ts
+  h_851b282587dcc2 13,22-23,52-53,84-87
+src/packages/dots-light-home/src/selftest/joycode-selftest.ts
+  h_851b282587dcc2 173-175
+src/packages/dots-light-home/src/service/dots-light-service.ts
+  h_851b282587dcc2 40-41,62-66
+src/renderer/src/lib/agent-session/launch/inventory/use-relayed-wsl-host-unavailable.test.tsx
+  h_851b282587dcc2 83
+src/renderer/src/runtime/hosted-terminals/creation/web-runtime-terminal-creation.test.ts
+  h_851b282587dcc2 72,75,86
+src/renderer/src/runtime/hosts/platform/execution-host-facts.test.ts
+  h_851b282587dcc2 105-106,111,202
+src/shared/remote-runtime/session-graph/runtime-session-contracts.ts
+  h_851b282587dcc2 144-145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cc8d1f96cc318a1b0780bf996050eab07d7efab5",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

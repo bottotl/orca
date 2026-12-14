@@ -1,0 +1,30 @@
+docs/cloud-bot-joycode-runtime-design.md
+  h_851b282587dcc2 185,194,225
+src/packages/dots-light-home/image/README.md
+  h_851b282587dcc2 76
+src/packages/dots-light-home/src/conversation/bot-handoff.ts
+  h_851b282587dcc2 6-7,90-94,102-116,120-121,125,133,135-141,143,158,164,178-210
+src/packages/dots-light-home/src/conversation/conversation-events.ts
+  h_851b282587dcc2 18-19,26-27
+src/packages/dots-light-home/src/conversation/conversation-session.test.ts
+  h_851b282587dcc2 206,215-216
+src/packages/dots-light-home/src/conversation/conversation-session.ts
+  h_851b282587dcc2 30,153,173-177,215-217,219,226
+src/packages/dots-light-home/src/conversation/home-conversation-engine.test.ts
+  h_851b282587dcc2 305-370
+src/packages/dots-light-home/src/conversation/home-conversation-engine.ts
+  h_851b282587dcc2 7-8,153-156,230,246,261
+src/packages/dots-light-home/src/service/accept-bot-send.ts
+  h_851b282587dcc2 42-44,47,53-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e85570da2d72b824b9990116eb8faab39b25df49",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

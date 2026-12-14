@@ -1,0 +1,41 @@
+src/cli/specs/bot.ts
+  s_8a90af6fef5b1b::t_91985ec634738a 24
+src/main/bots/bot-onex-work-rules.ts
+  s_8a90af6fef5b1b::t_d331d1f82df898 1-8
+src/main/bots/bot-preamble.ts
+  s_8a90af6fef5b1b::t_ebfe9575587d5c 19,240,272
+src/main/bots/bot-template-work-rules.ts
+  s_8a90af6fef5b1b::t_8d5d2046171704 1,17,25-27
+src/renderer/src/components/native-chat/NativeChatResultCard.tsx
+  s_8a90af6fef5b1b::t_b1843f83d14a8e 19,65-100,144-146,172-175
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_8a90af6fef5b1b::t_19f6e0c4015889 6,122,130-139,141-142,152,209,211,275
+src/renderer/src/components/native-chat/OnexGroupDialog.tsx
+  s_8a90af6fef5b1b::t_38456fa1ed327d 1-237
+src/renderer/src/components/native-chat/OnexWorkGuide.tsx
+  s_8a90af6fef5b1b::t_a8221a86d7b5e7 1-289
+src/renderer/src/components/native-chat/PotetoWorkGuide.tsx
+  s_8a90af6fef5b1b::t_4efffecc746309 20,24-26,36-40,193-194,202-207,223-226,228,268
+src/renderer/src/components/native-chat/onex-work-modes.ts
+  s_8a90af6fef5b1b::t_168d2202d5a607 1-186
+src/shared/bots/bot-result.ts
+  s_8a90af6fef5b1b::t_91e3a751e6ad55 11-15
+src/shared/bots/bot-template-catalog/baymax.ts
+  s_8a90af6fef5b1b::t_b871e4e28597b2 158-159,164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3d62890b0f24a3d675a38c2d3f26da5d846baed4",
+  "prompts": {},
+  "sessions": {
+    "s_8a90af6fef5b1b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2744d-1fdb-72f0-a85e-140edfc8f919",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

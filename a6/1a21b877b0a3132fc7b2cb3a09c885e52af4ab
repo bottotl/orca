@@ -1,0 +1,52 @@
+docs/cloud-bot-joycode-runtime-design.md
+  h_851b282587dcc2 27,170,182,189-191,220-221,239,255
+src/packages/dots-light-home/image/README.md
+  h_851b282587dcc2 45,67-77
+src/packages/dots-light-home/image/rehearsal.sh
+  h_851b282587dcc2 112-115,250-251,255-276
+src/packages/dots-light-home/src/bots/bot-instructions.ts
+  h_851b282587dcc2 16
+src/packages/dots-light-home/src/conversation/bot-handoff.ts
+  h_851b282587dcc2 1-132
+src/packages/dots-light-home/src/conversation/computer-wake.ts
+  h_851b282587dcc2 43-44,55-56
+src/packages/dots-light-home/src/conversation/conversation-events.ts
+  h_851b282587dcc2 15-26,32-34,39,41-43,46-47
+src/packages/dots-light-home/src/conversation/conversation-notices.ts
+  h_851b282587dcc2 4,14-40
+src/packages/dots-light-home/src/conversation/conversation-session.test.ts
+  h_851b282587dcc2 182-244
+src/packages/dots-light-home/src/conversation/conversation-session.ts
+  h_851b282587dcc2 17-18,84,90-91,97-100,195,215-216,222-226
+src/packages/dots-light-home/src/conversation/conversation-submissions.ts
+  h_851b282587dcc2 3,20-22,27-37,80
+src/packages/dots-light-home/src/conversation/home-conversation-engine.test.ts
+  h_851b282587dcc2 4-6,11-12,16,199-302,449-457
+src/packages/dots-light-home/src/conversation/home-conversation-engine.ts
+  h_851b282587dcc2 5-11,20-21,32-33,47-49,117,125-129,191-192,194-195,207-211,223-226,230,237-238,242-248,251-254,259,262,290
+src/packages/dots-light-home/src/dots-light-cli.test.ts
+  h_851b282587dcc2 1,5,49-118,285,287-295,298-306,313-319
+src/packages/dots-light-home/src/dots-light-cli.ts
+  h_851b282587dcc2 27,42-45,49-50,53,63-67,97,100-104,120-132,135
+src/packages/dots-light-home/src/dots-light-command-specs.ts
+  h_851b282587dcc2 22
+src/packages/dots-light-home/src/light-home.test.ts
+  h_851b282587dcc2 272-273,310,317,319-331,333-360,362-380
+src/packages/dots-light-home/src/service/accept-bot-send.ts
+  h_851b282587dcc2 1-62
+src/packages/dots-light-home/src/service/dots-light-service.ts
+  h_851b282587dcc2 19,148-150
+src/packages/dots-light-home/src/service/home-only-actions.ts
+  h_851b282587dcc2 30-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a61a21b877b0a3132fc7b2cb3a09c885e52af4ab",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

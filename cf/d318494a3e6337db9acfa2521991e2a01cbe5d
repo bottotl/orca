@@ -1,0 +1,21 @@
+src/cli/orchestration/identity/orchestration-compatibility-envelope.test.ts
+  s_30795f2205785b::t_17670281557a9a 22-33
+src/cli/orchestration/identity/orchestration-compatibility-envelope.ts
+  s_30795f2205785b::t_4c36cc96c0311a 2,53-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cfd318494a3e6337db9acfa2521991e2a01cbe5d",
+  "prompts": {},
+  "sessions": {
+    "s_30795f2205785b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27879-e132-75b1-98aa-1c5cfd8d3b16",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

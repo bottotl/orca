@@ -1,0 +1,59 @@
+config/scripts/jdme-sandbox-runtime-rollout.mjs
+  s_2934a5b98f74e2::t_69c0aa0bfe8fc8 49
+docs/bot-multi-host-access-design.md
+  s_2934a5b98f74e2::t_c198575ee82ca1 77-78,80
+docs/cloud-bot-joycode-runtime-design.md
+  s_2934a5b98f74e2::t_0af34a9dea4ffc 3-9,36,43,47,49,72,76,78,100,110-116,122,129,178,304,309,311
+docs/cloud-dots-jme-defaults.md
+  s_2934a5b98f74e2::t_435e16ebaf5cbf 3-4,39
+docs/dots-general-architecture.md
+  s_2934a5b98f74e2::t_75772ac94441c3 3,15
+docs/dots-general-implementation.md
+  s_2934a5b98f74e2::t_2e65a53925862d 3-4
+docs/dots-independent-runtime-plan.md
+  s_2934a5b98f74e2::t_8f1c0015b5fb4d 3
+docs/dots-independent-runtime-progress.md
+  s_2934a5b98f74e2::t_e4076c6192d158 3-4
+docs/dots-server-runtime-research.md
+  s_2934a5b98f74e2::t_635f49c45c2315 3-4
+docs/dots-v4-cloud-release.md
+  s_2934a5b98f74e2::t_13b63c4db4c5ae 3-4
+docs/dots-v5-cloud-release.md
+  s_2934a5b98f74e2::t_46d73e0592d572 3-4
+docs/jdme-sandbox-base-images.md
+  s_2934a5b98f74e2::t_b5aeecce29676f 3-5
+docs/jdme-sandbox-slots.md
+  s_2934a5b98f74e2::t_eec01ba41a8095 3
+docs/manuals/README.md
+  s_2934a5b98f74e2::t_48c72812b2f5b7 24
+docs/manuals/docker-sandbox.html
+  s_2934a5b98f74e2::t_24dc69fd57f275 452
+docs/manuals/dots.html
+  s_2934a5b98f74e2::t_fa023629559eed 518-519,1046-1052
+docs/personal-cloud.md
+  s_2934a5b98f74e2::t_6702a150f0424e 3
+src/cli/skills/bundled-skill-guides.ts
+  s_2934a5b98f74e2::t_419319d5cc686d 1702-1712
+src/cli/skills/guides/baymax-cli/references/cross-host-execution.md
+  s_2934a5b98f74e2::t_0da3d8b616f764 154-164
+src/packages/dots-light-home/image/Dockerfile
+  s_2934a5b98f74e2::t_09211a58799fc3 22,26-27
+src/packages/dots-light-home/image/README.md
+  s_2934a5b98f74e2::t_6f7673cadf57b3 3,85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "79d08e5f22674cb57f6dd7d95df2fdd3f43335ab",
+  "prompts": {},
+  "sessions": {
+    "s_2934a5b98f74e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27816-466c-7131-9b25-88eda3396d3b",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

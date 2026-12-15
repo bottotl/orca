@@ -1,0 +1,30 @@
+src/renderer/src/components/dots/DotsPage.tsx
+  s_ee7214d3fa3065::t_2eb85009fabf3c 8,218,225
+src/renderer/src/components/native-chat/NativeChatView.tsx
+  s_ee7214d3fa3065::t_2c3e6f1066e4e8 7,14,19-35,37,55
+src/renderer/src/components/native-chat/appearance/native-chat-appearance.css
+  s_ee7214d3fa3065::t_2c3e6f1066e4e8 316-317,319-324
+  s_ee7214d3fa3065::t_2eb85009fabf3c 318
+docs/multica-session-client-migration.md
+  s_ee7214d3fa3065::t_2cb64c3802415b 14,23,34,54,58
+src/renderer/src/components/native-chat/pane/actions/NativeChatPaneHeader.tsx
+  s_ee7214d3fa3065::t_4065094a1a8388 102-106
+src/renderer/src/components/native-chat/worker-lifetime/NativeChatWorkerAutoCloseBanner.tsx
+  s_ee7214d3fa3065::t_0daec692a405a9 35-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9295c271c53df69d66e9ad56da213d8ef9b9af47",
+  "prompts": {},
+  "sessions": {
+    "s_ee7214d3fa3065": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27985-0af2-7f00-871b-bd6679fac2d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

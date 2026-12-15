@@ -1,0 +1,35 @@
+src/main/runtime/group-chat/group-worker-reply.test.ts
+  s_a3b7d64c513c6c::t_5995b57c8d1aaf 24,191-195,264-282
+src/main/runtime/construction/runtime-store-contract.ts
+  s_a3b7d64c513c6c::t_4e59eabf8092a6 138
+src/main/runtime/rpc/methods/bots-delete-cleanup.ts
+  s_a3b7d64c513c6c::t_a9781276dea880 144-147
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_a3b7d64c513c6c::t_cd2eacf794bcaa 67
+src/main/runtime/group-chat/group-delivery-bot.ts
+  s_a3b7d64c513c6c::t_abc32f5d1731b1 94-97
+src/main/runtime/group-chat/group-conversation-pending-deliveries.ts
+  s_a3b7d64c513c6c::t_e3ab9f5c9b3182 1-2,9-10,12-14
+src/main/persistence/loading-store/bot-state/bot-persistence.ts
+  s_a3b7d64c513c6c::t_de12f692810faf 137-151
+src/main/runtime/group-chat/group-bot-inventory.ts
+  s_a3b7d64c513c6c::t_fb9daf801415cb 1-45
+src/main/runtime/multica/issue-cloud-request.ts
+  s_a3b7d64c513c6c::t_e70e415573a860 104-106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fcc2eba9969d26319c0a1b015e6790221c9f1361",
+  "prompts": {},
+  "sessions": {
+    "s_a3b7d64c513c6c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277c2-72fa-72b2-96ee-d85551de1643",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

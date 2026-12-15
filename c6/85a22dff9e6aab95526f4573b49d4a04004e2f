@@ -1,0 +1,22 @@
+src/cli/oxygense/managed-daemon.ts
+  s_7b90686396eb7c::t_e05050054d5d59 34,42-51,53,59,67,69-71,75,173
+src/cli/oxygense/managed-daemon.test.ts
+  s_7b90686396eb7c::t_e05050054d5d59 5,10,132-152
+  s_7b90686396eb7c::t_a739e76ec3d601 153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c685a22dff9e6aab95526f4573b49d4a04004e2f",
+  "prompts": {},
+  "sessions": {
+    "s_7b90686396eb7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2793e-f208-7500-bce0-cd166600ecdf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

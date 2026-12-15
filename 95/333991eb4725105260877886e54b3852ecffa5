@@ -1,0 +1,33 @@
+src/main/usage/structured-host-skill-usage.test.ts
+  s_0806f76f09194f::t_f4a06eb387bbfa 87-88
+  s_0806f76f09194f::t_58462b8b7c9648 89-90,95,99-104,117,123,125-127
+src/main/usage/session-skill-shell-read.ts
+  s_0806f76f09194f::t_58462b8b7c9648 121-125,149,168,191-195,206-209
+  s_0806f76f09194f::t_f4a06eb387bbfa 61,150-151
+src/main/usage/session-context-journal-cost.ts
+  s_0806f76f09194f::t_f4a06eb387bbfa 99-101,117
+  s_0806f76f09194f::t_58462b8b7c9648 102
+src/main/usage/terminal-skill-hook-usage.test.ts
+  s_0806f76f09194f::t_f4a06eb387bbfa 76-79,89-92
+src/main/usage/shell-read-command-parser.ts
+  s_0806f76f09194f::t_f4a06eb387bbfa 117-118,122
+src/main/usage/terminal-skill-hook-usage.ts
+  s_0806f76f09194f::t_f4a06eb387bbfa 140
+  s_0806f76f09194f::t_58462b8b7c9648 137-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "95333991eb4725105260877886e54b3852ecffa5",
+  "prompts": {},
+  "sessions": {
+    "s_0806f76f09194f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27969-0d86-7300-ac30-7767697a5ee0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

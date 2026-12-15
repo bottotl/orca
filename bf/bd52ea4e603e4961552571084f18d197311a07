@@ -1,0 +1,29 @@
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  s_0806f76f09194f::t_f1f6a42bdc329c 71-72
+  s_0806f76f09194f::t_cf1f374df3fafa 1-2,15,17,65-70,74,76-77,233-236,249
+src/renderer/src/components/skills/workshop/DesktopSkillWorkshop.tsx
+  s_0806f76f09194f::t_cf1f374df3fafa 1,15,17,29-31,85
+src/renderer/src/web/use-workshop-usage.ts
+  s_0806f76f09194f::t_f1f6a42bdc329c 44-46
+  s_0806f76f09194f::t_cf1f374df3fafa 1-43,47-78
+docs/design/baymax-skill-landing-plan.md
+  s_0806f76f09194f::t_9217e2ef289dd1 218
+vendor/jdme-robot
+  s_0806f76f09194f::t_87723bebec0006 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bfbd52ea4e603e4961552571084f18d197311a07",
+  "prompts": {},
+  "sessions": {
+    "s_0806f76f09194f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27969-0d86-7300-ac30-7767697a5ee0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

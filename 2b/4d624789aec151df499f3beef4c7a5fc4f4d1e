@@ -1,0 +1,40 @@
+src/cli/oxygense/executor-setup.ts
+  s_7b90686396eb7c::t_f868d933d0b868 6-8,90-93,99-106,114
+  s_7b90686396eb7c::t_8fcd9c04f735c2 94-98
+src/main/runtime/rpc/methods/oxygense-task-workspace.ts
+  s_7b90686396eb7c::t_8fcd9c04f735c2 20,24-28,31-33,38-39,42,45,48-49,56,60
+  s_7b90686396eb7c::t_f868d933d0b868 1-19,21-23,29-30,34-37,40-41,43-44,46-47,50-55,57-59,61-62
+src/shared/oxygense-execution.ts
+  s_7b90686396eb7c::t_a66e0c14669bed 24-40
+  s_7b90686396eb7c::t_f868d933d0b868 2,47,62
+docs/reference/oxygense-managed-providers.md
+  s_7b90686396eb7c::t_aba46691c3e2f3 23-24
+src/main/runtime/rpc/methods/oxygense-execution.test.ts
+  s_7b90686396eb7c::t_8fcd9c04f735c2 1,64-73,77-78,88-91,95-104,106-118,120-127
+  s_7b90686396eb7c::t_aba46691c3e2f3 18,74-76,79-85,87,92-94,105
+  s_7b90686396eb7c::t_a66e0c14669bed 5,44,86,119
+  s_7b90686396eb7c::t_7b2982f53cf340 128
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_7b90686396eb7c::t_f868d933d0b868 1444
+src/main/runtime/rpc/methods/oxygense.ts
+  s_7b90686396eb7c::t_aba46691c3e2f3 31
+  s_7b90686396eb7c::t_f868d933d0b868 47
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_7b90686396eb7c::t_a0d758fe1010e3 333-338,2945
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2b4d624789aec151df499f3beef4c7a5fc4f4d1e",
+  "prompts": {},
+  "sessions": {
+    "s_7b90686396eb7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2793e-f208-7500-bce0-cd166600ecdf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+src/cli/oxygense/managed-expert.ts
+  s_7b90686396eb7c::t_0a0ecfd1d452a7 1-71
+src/cli/oxygense/codex-protocol.ts
+  s_7b90686396eb7c::t_f5df1604ddf12e 38-44,85,95,100,132,191,196-202,209-210,213-215,218,221-229,237,240-244,249
+src/cli/oxygense/native-task.ts
+  s_7b90686396eb7c::t_f5df1604ddf12e 43-44,83-84
+src/cli/oxygense/managed-daemon.ts
+  s_7b90686396eb7c::t_0a0ecfd1d452a7 1
+  s_0806f76f09194f::t_79d4c83d80053d 156-157
+  s_7b90686396eb7c::t_f5df1604ddf12e 17,139-142,145-151,153-155,158,160-186,188-230,232-234,236,241-253
+src/cli/oxygense/task-environment.ts
+  s_7b90686396eb7c::t_f5df1604ddf12e 1-22,24-25,27-33
+  s_0806f76f09194f::t_79d4c83d80053d 23,26
+src/cli/oxygense/managed-daemon.test.ts
+  s_7b90686396eb7c::t_0a0ecfd1d452a7 9-10,77-101,103,105-108,110-114
+  s_0806f76f09194f::t_79d4c83d80053d 102,104,109,115-130
+docs/reference/oxygense-managed-providers.md
+  s_7b90686396eb7c::t_ba8e4d476fabba 23-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4108308b70d68c40055f43d656edf0751e632b87",
+  "prompts": {},
+  "sessions": {
+    "s_0806f76f09194f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27969-0d86-7300-ac30-7767697a5ee0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_7b90686396eb7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2793e-f208-7500-bce0-cd166600ecdf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

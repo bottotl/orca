@@ -1,0 +1,25 @@
+src/cli/oxygense/managed-daemon.ts
+  s_1d24fedeb5df0c::t_0bd37443b8d551 6,44
+src/main/oxygense/oxygense-cli-command.ts
+  s_1d24fedeb5df0c::t_8e2dd2c10085d7 1,58-60,76
+src/main/oxygense/oxygense-managed-runtime.test.ts
+  s_1d24fedeb5df0c::t_4a0c41c09b3eed 48-49
+src/shared/oxygense-managed-account.ts
+  s_1d24fedeb5df0c::t_b2690793b2fa78 2-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "44f5ebde6c55ce52ca6acf7bb6dc75b45b5adebb",
+  "prompts": {},
+  "sessions": {
+    "s_1d24fedeb5df0c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2792c-653f-7f51-9dec-cec75ccfea8b",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

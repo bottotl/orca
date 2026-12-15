@@ -1,0 +1,31 @@
+src/main/runtime/agent-session/installation/structured-agent-session-host-assembly.ts
+  s_eb08d1a54440c1::t_0e2d09041e394f 1,213-228
+src/main/usage/shell-read-command-parser.ts
+  s_eb08d1a54440c1::t_101557ed06fe12 94,117,120-121,126-129
+src/main/usage/structured-host-skill-usage.test.ts
+  s_a3b7d64c513c6c::t_e676156ccdc75e 1-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "64f58302ae9ff4b49328b01d7be6083777d94bed",
+  "prompts": {},
+  "sessions": {
+    "s_a3b7d64c513c6c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277c2-72fa-72b2-96ee-d85551de1643",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_eb08d1a54440c1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277c3-44ed-74e2-89f1-2e1d5fd29846",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

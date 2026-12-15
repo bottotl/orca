@@ -1,0 +1,57 @@
+src/renderer/src/web/WorkshopAblationForestPlot.tsx
+  s_0806f76f09194f::t_cb88747a7574d1 106-107
+src/renderer/src/components/skills/workshop/DesktopSkillWorkbench.tsx
+  s_0806f76f09194f::t_cb88747a7574d1 42,251
+  s_0806f76f09194f::t_d5c7e565b5b5a8 22,48,54
+src/renderer/src/components/skills/workshop/DesktopWorkshopSpec.tsx
+  s_0806f76f09194f::t_cb88747a7574d1 36
+src/renderer/src/web/WorkshopLifecycleRibbon.tsx
+  s_0806f76f09194f::t_cb88747a7574d1 2-9,21-23,141-146,149-151,156-161
+  s_0806f76f09194f::t_07be18cd3e2a26 13-14
+  s_0806f76f09194f::t_c672f8afd29421 1,16-20,24,27-29,31-33,35-36,97-98,105,111,113-128,137,140,147-148,152-155,162-170
+src/renderer/src/web/CloudSkillUsageDetail.tsx
+  s_0806f76f09194f::t_cb88747a7574d1 30,71-73,81,318
+  s_0806f76f09194f::t_d5c7e565b5b5a8 17,44,61-70
+src/renderer/src/web/CloudSkillOpsBoard.tsx
+  s_0806f76f09194f::t_b1f18fa04815f7 24
+  s_0806f76f09194f::t_cb88747a7574d1 55,62,146,156
+  s_0806f76f09194f::t_07be18cd3e2a26 144
+  s_0806f76f09194f::t_d5c7e565b5b5a8 61
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_0806f76f09194f::t_d5c7e565b5b5a8 11,33,41
+  s_0806f76f09194f::t_cb88747a7574d1 34-38,40,120-126
+src/renderer/src/web/SkillOpsOverview.tsx
+  s_0806f76f09194f::t_c672f8afd29421 17,28,39
+  s_0806f76f09194f::t_cb88747a7574d1 116-126,128-129
+src/renderer/src/web/WorkshopSkillWorkflowCanvas.tsx
+  s_0806f76f09194f::t_cb88747a7574d1 22,300-301
+  s_0806f76f09194f::t_07be18cd3e2a26 294-297
+  s_0806f76f09194f::t_d5c7e565b5b5a8 29,37
+tests/web/skill-workshop.spec.ts
+  s_0806f76f09194f::t_07be18cd3e2a26 117-138
+src/renderer/src/components/skills/workshop/DesktopSkillWorkshop.tsx
+  s_0806f76f09194f::t_cb88747a7574d1 252,270,403
+  s_0806f76f09194f::t_07be18cd3e2a26 212,216,218
+  s_0806f76f09194f::t_d5c7e565b5b5a8 10,89-90,100,220
+src/renderer/src/web/WorkshopAgentTrendChart.tsx
+  s_0806f76f09194f::t_cb88747a7574d1 52
+src/renderer/src/web/WorkshopPapercutLoopPanel.tsx
+  s_0806f76f09194f::t_cb88747a7574d1 139-140
+  s_0806f76f09194f::t_07be18cd3e2a26 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b220145a4c5a6ad8b3581c9c1425dfe8c03d542e",
+  "prompts": {},
+  "sessions": {
+    "s_0806f76f09194f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27969-0d86-7300-ac30-7767697a5ee0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

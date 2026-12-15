@@ -1,0 +1,21 @@
+src/cli/oxygense/codex-protocol.ts
+  s_7b90686396eb7c::t_11a134bd3730d6 27,35-39
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_7b90686396eb7c::t_0bb5d4bf41a0e1 333,2937
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5279ed38ae5859712d0c8b0de0ab5e14b0239283",
+  "prompts": {},
+  "sessions": {
+    "s_7b90686396eb7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2793e-f208-7500-bce0-cd166600ecdf",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+src/main/skills/bundled-skill-install/bmkb-wire-copy.test.ts
+  s_e1c14c0f969421::t_d5b3d5426ef0db 1-62
+src/main/skills/bundled-skill-install/bundled-skill-auto-update-eligibility.test.ts
+  s_e1c14c0f969421::t_6d956f5723c835 5-9,65-90,110,124,198
+src/main/skills/bundled-skill-install/bundled-skill-auto-update-marker.test.ts
+  s_e1c14c0f969421::t_703c9f7c86f261 12,57-72
+src/main/skills/bundled-skill-install/bundled-skill-plan-execution.test.ts
+  s_6d7e6d843d5486::t_da209514cb962f 302,353,410
+src/main/skills/bundled-skill-install/bundled-skill-plan.ts
+  s_6d7e6d843d5486::t_561eacc55bb6c9 1,66-74
+src/renderer/src/components/skills/freshness/SkillFreshnessNudge.tsx
+  s_a3b7d64c513c6c::t_f6041e60a2b31a 66,69,101,112,116,119,125
+src/renderer/src/i18n/locales/en.json
+  s_a3b7d64c513c6c::t_1b3b891be58271 8292-8293,8296-8297
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_a3b7d64c513c6c::t_d173877cce8c1e 7735,7739-7740
+src/renderer/src/i18n/locales/zh.json
+  s_a3b7d64c513c6c::t_c608a462ad6f3d 7247,7251-7252
+src/shared/skills/bundled/bundled-skill-summary.ts
+  s_e1c14c0f969421::t_184b29670fe752 188,193-194
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5e32399f9510325b7bdff49cccef42ecaea50d1c",
+  "prompts": {},
+  "sessions": {
+    "s_6d7e6d843d5486": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2782d-6dd1-7d73-bde5-3928b20bd0bd",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a3b7d64c513c6c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277c2-72fa-72b2-96ee-d85551de1643",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e1c14c0f969421": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277ef-4336-72a0-813e-534c132f40eb",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

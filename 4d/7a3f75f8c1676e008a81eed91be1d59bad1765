@@ -1,0 +1,77 @@
+src/renderer/src/components/oxygense/OseDraftActions.tsx
+  s_09e1f66643a3a2::t_08be3c3447e770 3,42
+src/renderer/src/components/oxygense/OxygenSeChatDispatchDialog.test.tsx
+  s_09e1f66643a3a2::t_08be3c3447e770 352,383
+src/main/oxygense/oxygense-projection-reader.ts
+  s_09e1f66643a3a2::t_08be3c3447e770 35,125
+  s_09e1f66643a3a2::t_c9b51e20ec0d4e 1
+src/shared/oxygense-projection.ts
+  s_09e1f66643a3a2::t_08be3c3447e770 191-197,202
+src/main/oxygense/oxygense-experts.ts
+  s_09e1f66643a3a2::t_6a47f54fed5bc9 114-116
+  s_09e1f66643a3a2::t_6234d1b5fb5900 1,11-34
+  s_09e1f66643a3a2::t_08be3c3447e770 36-56,58-68,71-76,81-88,91,95-97,101-108
+  s_09e1f66643a3a2::t_a00df71299b4a5 2,57,69-70,77-80,109-113,117-131
+  s_09e1f66643a3a2::t_2b32a03d1e0967 92-94,98-100
+  s_09e1f66643a3a2::t_c9b51e20ec0d4e 3-10,35,89-90,132
+src/renderer/src/components/team/TeamOxygenSeDirectory.tsx
+  s_09e1f66643a3a2::t_08be3c3447e770 2-3,65,78,84,95,100-104,114-144,149-184
+  s_09e1f66643a3a2::t_a00df71299b4a5 145-148
+src/main/oxygense/oxygense-runtime-setup.ts
+  s_09e1f66643a3a2::t_c9b51e20ec0d4e 1
+  s_09e1f66643a3a2::t_08be3c3447e770 24-26
+src/main/oxygense/oxygense-assignment-targets.ts
+  s_09e1f66643a3a2::t_08be3c3447e770 17-21,23-24
+  s_09e1f66643a3a2::t_c9b51e20ec0d4e 1,25,28
+src/renderer/src/components/status-bar/OxygenSeRegistrationRow.tsx
+  s_09e1f66643a3a2::t_08be3c3447e770 11,16,36,55,65-71,91-93
+src/renderer/src/components/oxygense/OxygenSeChatAssigneePicker.tsx
+  s_09e1f66643a3a2::t_08be3c3447e770 1,16,26,72,105-119,121-123,125-144,148-160
+src/renderer/src/components/oxygense/OseExpertDetails.tsx
+  s_09e1f66643a3a2::t_409e077980e24e 79,81-101
+  s_09e1f66643a3a2::t_08be3c3447e770 1-12,14-17,20-53,56-78,102-120
+  s_09e1f66643a3a2::t_88536a44839eb6 13,18-19,54-55,121
+  s_09e1f66643a3a2::t_e42a2b75f582e7 80
+src/renderer/src/components/oxygense/OxygenSeChatDispatchDialog.tsx
+  s_09e1f66643a3a2::t_a00df71299b4a5 266
+  s_09e1f66643a3a2::t_08be3c3447e770 65,243-265,267-271,304
+  s_09e1f66643a3a2::t_4c861ebbf2066c 129,272,349
+src/renderer/src/components/oxygense/OseBotRegistration.tsx
+  s_09e1f66643a3a2::t_6234d1b5fb5900 172,178-183
+  s_09e1f66643a3a2::t_4c861ebbf2066c 32,68,121
+  s_09e1f66643a3a2::t_08be3c3447e770 1-4,11-17,25-31,40,70-78,80-84,86-95,98-114,116-117,122,124-129,131-142,146-148,155-171,173-177
+  s_09e1f66643a3a2::t_a00df71299b4a5 79,85,115,123,130,143-145,149-154
+src/renderer/src/components/oxygense/dispatch-ose-draft.ts
+  s_09e1f66643a3a2::t_4c861ebbf2066c 1,3-4,27
+  s_09e1f66643a3a2::t_08be3c3447e770 2,5-26
+src/renderer/src/i18n/locales/en.json
+  s_09e1f66643a3a2::t_984ae841cbc487 44910-44911
+  s_09e1f66643a3a2::t_08be3c3447e770 44878-44909
+src/renderer/src/components/team/TeamBotDirectory.tsx
+  s_09e1f66643a3a2::t_08be3c3447e770 41-43
+  s_09e1f66643a3a2::t_88536a44839eb6 66-67
+src/renderer/src/components/team/OseDirectoryAssignment.tsx
+  s_09e1f66643a3a2::t_08be3c3447e770 1-9,11-27,33-35,40-42,45-54,60-69,71-97
+  s_09e1f66643a3a2::t_4c861ebbf2066c 10,98
+  s_09e1f66643a3a2::t_2b32a03d1e0967 28-32,36-39,43-44,55-59
+  s_09e1f66643a3a2::t_e42a2b75f582e7 70
+src/renderer/src/i18n/locales/zh.json
+  s_09e1f66643a3a2::t_a00df71299b4a5 35626
+  s_09e1f66643a3a2::t_2b32a03d1e0967 35625,35627-35658
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4d7a3f75f8c1676e008a81eed91be1d59bad1765",
+  "prompts": {},
+  "sessions": {
+    "s_09e1f66643a3a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a2c-10d8-7b30-bed0-153ebeada65d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

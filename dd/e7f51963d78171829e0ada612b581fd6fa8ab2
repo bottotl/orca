@@ -1,0 +1,37 @@
+src/renderer/src/components/status-bar/jd-tools-health-copy.ts
+  s_1dca4a67bc27d9::t_f9fe8afd753c98 14-16
+src/renderer/src/components/sidebar/JdSsoIdentityRow.test.tsx
+  s_1dca4a67bc27d9::t_a63ab43c9b8e2b 3-4,13,25,69-87
+src/renderer/src/components/settings/accounts/orca/OrcaAccountSettingsPane.tsx
+  s_1dca4a67bc27d9::t_ee40610fabb23d 5-9,103-104,163-171,182-184,195
+src/renderer/src/components/status-bar/JdToolsHealthSegment.tsx
+  s_1dca4a67bc27d9::t_c2a9ca672eee74 2-7,61,76-79
+src/renderer/src/components/status-bar/jd-tools-account-copy.ts
+  s_1dca4a67bc27d9::t_fd82b160192767 1,5-7
+src/renderer/src/components/app-rail/AppRailAccountMenuContent.tsx
+  s_1dca4a67bc27d9::t_d622812df9916c 8,23,54-55,57-58,131
+src/renderer/src/components/status-bar/jd-account-consistency.test.tsx
+  s_1dca4a67bc27d9::t_7de489ae6aac07 1-76
+src/renderer/src/components/status-bar/jd-tools-health-build.test.ts
+  s_1dca4a67bc27d9::t_803fea358703f2 54-73
+src/renderer/src/components/status-bar/jd-tools-health-build.ts
+  s_1dca4a67bc27d9::t_8a3f211de26eb1 64-67
+src/renderer/src/components/sidebar/JdSsoIdentityRow.tsx
+  s_1dca4a67bc27d9::t_a0a5ec6e6eedd6 4-10,13,75-80,135-144,146-156,161-162,164,194-198,227
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dde7f51963d78171829e0ada612b581fd6fa8ab2",
+  "prompts": {},
+  "sessions": {
+    "s_1dca4a67bc27d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2779d-468c-7883-9e47-bbbafc02cb47",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

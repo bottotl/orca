@@ -1,0 +1,29 @@
+docs/reference/oxygense-managed-providers.md
+  s_09e1f66643a3a2::t_d2cd0b70468734 31
+src/main/oxygense/oxygense-bot-recovery.ts
+  s_09e1f66643a3a2::t_0371f051780e9c 1-105
+src/main/oxygense/oxygense-task-context.ts
+  s_09e1f66643a3a2::t_fad2c28c8c4851 144,150-159
+src/main/runtime/rpc/methods/oxygense-bot-execution.ts
+  s_09e1f66643a3a2::t_2d97ddccbf18df 1-4,84,142
+src/main/runtime/rpc/methods/oxygense-execution.test.ts
+  s_09e1f66643a3a2::t_7c0a0bb6dadb79 1,7,21,138,173,180,208-253
+src/main/runtime/session-tabs/chat/structured-session-tab-restoration.ts
+  s_09e1f66643a3a2::t_67123f5edcacd4 1,68-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "de91ff75461a5dd2e7f9838f4e22abd0ddc4b4c9",
+  "prompts": {},
+  "sessions": {
+    "s_09e1f66643a3a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a2c-10d8-7b30-bed0-153ebeada65d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

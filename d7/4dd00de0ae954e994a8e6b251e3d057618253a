@@ -1,0 +1,38 @@
+src/main/jd-sso/jdme-o2-login.ts
+  s_63456d1368384a::t_80dcc3c732dd7c 141-148
+  s_63456d1368384a::t_182a8ffb01df22 111-115,140
+src/main/ipc/jd-sso-handlers.ts
+  s_1dca4a67bc27d9::t_085b745b4e9d52 142-145
+src/main/jd-sso/jd-tool-sso-regression.test.ts
+  s_63456d1368384a::t_e6f302f2761b6b 689-706
+src/main/orca-profiles/cloud-auth/profile-cloud-connect-flow.ts
+  s_1dca4a67bc27d9::t_56000ff3a05bb6 41,79
+src/main/orca-profiles/orca-account-service.ts
+  s_1dca4a67bc27d9::t_8f9e420b1e3ac2 121,126
+src/main/orca-profiles/profile-cloud-login-ticket.ts
+  s_1dca4a67bc27d9::t_293879b578aa6a 19,31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d74dd00de0ae954e994a8e6b251e3d057618253a",
+  "prompts": {},
+  "sessions": {
+    "s_1dca4a67bc27d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2779d-468c-7883-9e47-bbbafc02cb47",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_63456d1368384a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0c-0f06-7293-88a6-88096ce3a5a2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+src/main/telemetry/monitoring-facts.test.ts
+  s_2a34c6a1bb82ce::t_56ff213a78cc6d 94-151
+src/main/telemetry/monitoring-facts.ts
+  s_2a34c6a1bb82ce::t_78782f5b0f1c2e 57-134,140-141,145-153,173-175,178,190,197
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8dbb2c346a8e83547ca10485f43009bf8ea6d9e8",
+  "prompts": {},
+  "sessions": {
+    "s_2a34c6a1bb82ce": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f25-631f-7b63-b256-e680c96f6976",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

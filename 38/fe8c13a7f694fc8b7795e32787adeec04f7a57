@@ -1,0 +1,21 @@
+src/renderer/src/components/native-chat/OnexWorkGuide.test.tsx
+  s_1dca4a67bc27d9::t_09dce061265607 1-48
+src/renderer/src/components/native-chat/OnexWorkGuide.tsx
+  s_1dca4a67bc27d9::t_788863609e97ac 55-58,62-65,68,156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "38fe8c13a7f694fc8b7795e32787adeec04f7a57",
+  "prompts": {},
+  "sessions": {
+    "s_1dca4a67bc27d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2779d-468c-7883-9e47-bbbafc02cb47",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

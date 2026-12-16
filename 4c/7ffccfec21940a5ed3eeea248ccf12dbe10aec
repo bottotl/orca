@@ -1,0 +1,58 @@
+src/main/runtime/rpc/methods/oxygense-task-workspace.ts
+  s_09e1f66643a3a2::t_6fa3e275c04a3c 15,21-24,34
+  s_09e1f66643a3a2::t_cc718d16a8d0fa 16-20
+src/cli/oxygense/executor-setup.ts
+  s_09e1f66643a3a2::t_6fa3e275c04a3c 89
+src/main/oxygense/oxygense-bot-chats.ts
+  s_09e1f66643a3a2::t_cc718d16a8d0fa 78-80
+src/main/runtime/agent-session/records/agent-session-workspace-rekey.ts
+  s_09e1f66643a3a2::t_6fa3e275c04a3c 16,31,35
+src/main/runtime/rpc/methods/oxygense-execution.test.ts
+  s_09e1f66643a3a2::t_af622949cc4aeb 3-5,135
+  s_09e1f66643a3a2::t_cc718d16a8d0fa 136-141,145-167,169-181,190-191,196-207,212-223,225
+  s_09e1f66643a3a2::t_528a9138b2dc9b 142-144
+  s_09e1f66643a3a2::t_001fcda08b9878 224
+  s_09e1f66643a3a2::t_44812e3dbf9d0d 1,168,182-189,192-195,208-211
+  s_09e1f66643a3a2::t_8b65ad9108645b 17
+  s_09e1f66643a3a2::t_16fd08d2d87932 2
+src/cli/oxygense/host-readiness.ts
+  s_09e1f66643a3a2::t_16fd08d2d87932 18-24
+src/main/oxygense/oxygense-task-context.ts
+  s_09e1f66643a3a2::t_44812e3dbf9d0d 143-147
+src/cli/oxygense/managed-daemon.test.ts
+  s_09e1f66643a3a2::t_313dfb6a82afa0 79
+  s_09e1f66643a3a2::t_cc718d16a8d0fa 72-78
+src/cli/oxygense/native-task.ts
+  s_09e1f66643a3a2::t_cc718d16a8d0fa 91-94
+  s_09e1f66643a3a2::t_6fa3e275c04a3c 29,90,102,120-122
+src/main/runtime/rpc/methods/oxygense-bot-execution.ts
+  s_09e1f66643a3a2::t_44812e3dbf9d0d 21,88
+  s_09e1f66643a3a2::t_8a2ae6ea3fc2c7 156-158,160,168
+  s_09e1f66643a3a2::t_16fd08d2d87932 159
+  s_09e1f66643a3a2::t_6fa3e275c04a3c 1-6,44,57-62,67,86,96-97,99,145-146,170-175
+  s_09e1f66643a3a2::t_cc718d16a8d0fa 48-56,63-66,82-85,87,89-95,147-155,161-167
+  s_09e1f66643a3a2::t_ea36d4053ac5ae 169
+src/shared/oxygense-execution.ts
+  s_09e1f66643a3a2::t_6fa3e275c04a3c 64
+docs/reference/oxygense-managed-providers.md
+  s_09e1f66643a3a2::t_16fd08d2d87932 31-35,39
+src/main/runtime/agent-session/lifecycle/structured-agent-session-tab-authority.test-support.ts
+  s_09e1f66643a3a2::t_528a9138b2dc9b 195-196,217-219
+  s_09e1f66643a3a2::t_2f337f1e0cb9f9 175,227-228,231,236-242
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4c7ffccfec21940a5ed3eeea248ccf12dbe10aec",
+  "prompts": {},
+  "sessions": {
+    "s_09e1f66643a3a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a2c-10d8-7b30-bed0-153ebeada65d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

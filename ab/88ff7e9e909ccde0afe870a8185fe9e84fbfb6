@@ -1,0 +1,41 @@
+src/renderer/src/components/oxygense/OseBotRegistration.tsx
+  s_09e1f66643a3a2::t_43e02fd0b998d0 2-4,12-13,21,23-29,31-78,80-81,84-100,102-103,108-125,127,131-159,161-170,172-190,192-195,200-222,224,232,256-259
+  s_09e1f66643a3a2::t_9c20f14dec22ed 104
+  s_09e1f66643a3a2::t_5849e66f75714d 260
+docs/reference/oxygense-managed-providers.md
+  s_09e1f66643a3a2::t_6417a1ed9a71f2 9,13-14
+src/main/oxygense/oxygense-connection-agents.ts
+  s_09e1f66643a3a2::t_fa8f83da9deb4a 194-196
+src/main/oxygense/oxygense-executor-selection.ts
+  s_09e1f66643a3a2::t_7ca37b364d8acf 42-49
+src/main/oxygense/oxygense-managed-runtime.test.ts
+  s_09e1f66643a3a2::t_8dcb46add8056d 1,4,15-21,26,79,95-100,116
+src/main/oxygense/oxygense-managed-runtime.ts
+  s_09e1f66643a3a2::t_284fd845c128ab 1-4,8,40-44,97-119
+src/renderer/src/components/oxygense/OxygenSeChatDispatchDialog.test.tsx
+  s_09e1f66643a3a2::t_ce2662749baa4a 379-383,385-386,388-397
+src/renderer/src/components/oxygense/OxygenSeChatDispatchDialog.tsx
+  s_09e1f66643a3a2::t_603e1bd262df83 130,154-173,191,200,208,213,254-257
+src/renderer/src/i18n/locales/en.json
+  s_09e1f66643a3a2::t_223190debe1adc 40502-40513
+src/renderer/src/i18n/locales/zh.json
+  s_09e1f66643a3a2::t_a90c41b62fe24d 35701-35711
+src/shared/oxygense-connection.ts
+  s_09e1f66643a3a2::t_43c87d69bba523 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ab88ff7e9e909ccde0afe870a8185fe9e84fbfb6",
+  "prompts": {},
+  "sessions": {
+    "s_09e1f66643a3a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a2c-10d8-7b30-bed0-153ebeada65d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

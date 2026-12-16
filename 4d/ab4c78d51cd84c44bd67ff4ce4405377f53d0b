@@ -1,0 +1,64 @@
+src/shared/remote-runtime/host-store/runtime-environment-store-worker-protocol.ts
+  s_e7ea0686d9d556::t_6dabf3a0d4c804 13,112-115
+src/shared/remote-runtime/host-store/runtime-environment-preferences-operations.ts
+  s_e7ea0686d9d556::t_b3bc075285ee5d 1-4,95-135,148,153
+src/main/runtime/mobile-cloud-relay/account-relay-offer.ts
+  s_e7ea0686d9d556::t_f852fcdcb65499 1-94
+src/shared/remote-runtime/host-store/runtime-environment-store.ts
+  s_e7ea0686d9d556::t_105d7b3f3dbe49 146-154
+src/shared/remote-runtime/requests/remote-runtime-shared-control-requests.ts
+  s_e7ea0686d9d556::t_58ba73c64d3992 5,26,166-169
+src/shared/remote-runtime/requests/remote-runtime-dial-url.test.ts
+  s_e7ea0686d9d556::t_71b477407ae83e 107-126
+src/main/runtime/mobile-cloud-relay/account-relay-direct.test.ts
+  s_e7ea0686d9d556::t_b3bc075285ee5d 162
+  s_e7ea0686d9d556::t_f42dba128b935d 1-161
+src/shared/remote-runtime/requests/remote-runtime-prepared-request-admission.ts
+  s_e7ea0686d9d556::t_cf5f878a83c4a9 1-2,5,63-78,83-85
+src/shared/remote-runtime/requests/remote-runtime-request-connection.ts
+  s_e7ea0686d9d556::t_142bb2fc506125 34,59,242,279-282
+src/main/runtime/mobile-cloud-relay/account-relay-known-hosts.ts
+  s_e7ea0686d9d556::t_9cf457e26c7772 3-7,23-29
+src/shared/remote-runtime/host-catalog/runtime-environments.ts
+  s_e7ea0686d9d556::t_9f549f61730511 25,57-63
+src/shared/remote-runtime/requests/public-recovery-dial.ts
+  s_e7ea0686d9d556::t_dba6bd7c43cbcc 45-47
+src/main/runtime/mobile-cloud-relay/account-relay-peers.ts
+  s_e7ea0686d9d556::t_68b0a4c88c5ba2 1,12,15-19,215,230,270-281
+src/shared/remote-runtime/control/remote-runtime-shared-control-requests.ts
+  s_e7ea0686d9d556::t_08cb4370a5eb66 57
+src/cli/runtime/pairing/runtime-remote-pairing.ts
+  s_e7ea0686d9d556::t_d64f08f715b8f2 6-7,40-41
+src/shared/remote-runtime/pairing/paired-runtime-connection.ts
+  s_e7ea0686d9d556::t_43bf8b31fbee5a 17-21
+src/shared/remote-runtime/requests/remote-runtime-dial-url.ts
+  s_e7ea0686d9d556::t_d74725ef53bf23 63-74
+src/main/runtime/rpc/testing/relay-runtime-host.test-fixtures.ts
+  s_e7ea0686d9d556::t_9189954d91719d 278
+src/shared/remote-runtime/control/remote-runtime-shared-control-path.ts
+  s_e7ea0686d9d556::t_94f0d0ec63ce11 189
+src/shared/remote-runtime/host-store/runtime-environment-store-command.ts
+  s_e7ea0686d9d556::t_dafa7659883d48 17-18
+src/shared/remote-runtime/host-catalog/runtime-environment-preferred-connection.ts
+  s_e7ea0686d9d556::t_81d08f72cc15a8 20-21,57-62,107-119
+src/shared/remote-runtime/host-catalog/runtime-access-endpoint.ts
+  s_e7ea0686d9d556::t_cf9abe3f54a066 21-28,37
+src/shared/remote-runtime/control/remote-runtime-shared-control-connection.ts
+  s_e7ea0686d9d556::t_010091a983d671 51,206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4dab4c78d51cd84c44bd67ff4ce4405377f53d0b",
+  "prompts": {},
+  "sessions": {
+    "s_e7ea0686d9d556": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27daf-1033-7fd3-b411-8920f4d96966",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}

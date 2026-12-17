@@ -1,0 +1,21 @@
+src/main/runtime/mobile-cloud-relay/public-relay-recovery.test.ts
+  s_e7ea0686d9d556::t_3572eb3862473f 82-98
+src/shared/remote-runtime/requests/remote-runtime-dial-url.ts
+  s_e7ea0686d9d556::t_72cbdef7fadd79 72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "82e669ba68c48fba4cdb3970d5e4bac5cb72bd66",
+  "prompts": {},
+  "sessions": {
+    "s_e7ea0686d9d556": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27daf-1033-7fd3-b411-8920f4d96966",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

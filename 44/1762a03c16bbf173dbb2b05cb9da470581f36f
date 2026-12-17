@@ -1,0 +1,28 @@
+src/main/telemetry/monitoring-facts-diagnostics.ts
+  h_851b282587dcc2 1-278
+src/main/telemetry/monitoring-facts.test.ts
+  h_851b282587dcc2 3-9,158-228
+src/main/telemetry/monitoring-facts.ts
+  h_851b282587dcc2 1,7-16,18-31,34,60-62,64-65,67,77-79,81-82,94,99,108,111-112,114,117,119,124-133,135-136,140,143,153-155,162,164,166-184,187-230,233-234,242,247
+src/main/usage/baymax-cli-failure.ts
+  h_851b282587dcc2 8,13-14,18,41,72,75,78,84-92
+src/main/usage/session-context-cost.ts
+  h_851b282587dcc2 249-251
+src/main/usage/session-context-journal-cost.test.ts
+  h_851b282587dcc2 303-332,344-362,375,381-390
+src/main/usage/session-context-journal-cost.ts
+  h_851b282587dcc2 13-17,26,105-112,115
+vendor/jdme-robot
+  h_851b282587dcc2 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "441762a03c16bbf173dbb2b05cb9da470581f36f",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

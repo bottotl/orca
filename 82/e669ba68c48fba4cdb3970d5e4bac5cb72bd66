@@ -2,6 +2,30 @@ src/main/runtime/mobile-cloud-relay/public-relay-recovery.test.ts
   s_e7ea0686d9d556::t_3572eb3862473f 82-98
 src/shared/remote-runtime/requests/remote-runtime-dial-url.ts
   s_e7ea0686d9d556::t_72cbdef7fadd79 72
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant.test.ts
+  s_e7ea0686d9d556::t_2247804d7efc81 236-285
+src/main/runtime/mobile-cloud-relay/public-account-relay-peers.test.ts
+  s_e7ea0686d9d556::t_2247804d7efc81 1-125
+src/main/runtime/mobile-cloud-relay/account-relay-discovery-contract.ts
+  s_e7ea0686d9d556::t_2247804d7efc81 22-24
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant-request.ts
+  s_e7ea0686d9d556::t_2247804d7efc81 1-42
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant.ts
+  s_e7ea0686d9d556::t_2247804d7efc81 1-2,63,120,157,173-179,184-186,195-260,271,296
+src/main/runtime/mobile-cloud-relay/account-relay-offer.ts
+  s_e7ea0686d9d556::t_2247804d7efc81 54
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-proof.ts
+  s_e7ea0686d9d556::t_2247804d7efc81 1-81
+src/main/runtime/mobile-cloud-relay/desktop-relay-service-options.ts
+  s_e7ea0686d9d556::t_2247804d7efc81 1,13-14
+src/main/runtime/mobile-cloud-relay/desktop-relay-service.ts
+  s_e7ea0686d9d556::t_2247804d7efc81 54-56,61,63-64,66-67,77-79,81
+src/main/runtime/mobile-cloud-relay/relay-host-install.ts
+  s_e7ea0686d9d556::t_2247804d7efc81 1,101-111,141-142,149-164
+src/main/runtime/mobile-cloud-relay/account-relay-peers.ts
+  s_e7ea0686d9d556::t_2247804d7efc81 5-9,53-54,106,113,132-144,166-168,220-225
+src/main/runtime/mobile-cloud-relay/public-account-relay-peers.ts
+  s_e7ea0686d9d556::t_2247804d7efc81 1-201
 ---
 {
   "schema_version": "authorship/3.0.0",

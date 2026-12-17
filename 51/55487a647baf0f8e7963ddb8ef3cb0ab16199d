@@ -1,0 +1,90 @@
+mobile/src/components/host-connection/ConnectionLog.tsx
+  h_851b282587dcc2 11,88,93
+mobile/src/diagnostics/connection-diagnostics-analysis.test.ts
+  h_851b282587dcc2 5-6,8-10,113-162
+mobile/src/diagnostics/connection-log-redaction.ts
+  h_851b282587dcc2 2,18-45
+mobile/src/diagnostics/connection/mobile-relay-diagnostic-log.ts
+  h_851b282587dcc2 5,69-70
+mobile/src/diagnostics/connection/pairing-relay-log.ts
+  h_851b282587dcc2 2,28-29
+mobile/src/diagnostics/connection/socket-event-debug.ts
+  h_851b282587dcc2 1-5,17-28,30-33,42
+mobile/src/diagnostics/host-reachability.ts
+  h_851b282587dcc2 2,55,59-62
+mobile/src/transport/hosts/host-endpoint.ts
+  h_851b282587dcc2 2-5,35-41,50
+src/cli/hosts/environment-format.ts
+  h_851b282587dcc2 2,13,26-27
+src/cli/hosts/host-live-probe.ts
+  h_851b282587dcc2 12,68,71,74
+src/cli/server/pair-offer-format.test.ts
+  h_851b282587dcc2 3,20-61
+src/cli/server/pair.ts
+  h_851b282587dcc2 20,57
+src/main/orca-profiles/cloud-auth/profile-cloud-auth-status.ts
+  h_851b282587dcc2 11,37-39
+src/main/runtime/mobile-cloud-relay/control-channel/relay-control-liveness.ts
+  h_851b282587dcc2 2,152,181,266,298-300
+src/main/runtime/mobile-cloud-relay/origin-lifecycle/relay-control-failover.ts
+  h_851b282587dcc2 3-6,94,103,126-128,138-143
+src/main/runtime/mobile-cloud-relay/origin-lifecycle/relay-control-race.ts
+  h_851b282587dcc2 2,68,92,98-100
+src/main/runtime/mobile-cloud-relay/origin-lifecycle/relay-data-attach-health.ts
+  h_851b282587dcc2 2,40-42
+src/main/runtime/mobile-cloud-relay/origin-lifecycle/relay-origin-pool.ts
+  h_851b282587dcc2 15,200,283
+src/main/runtime/mobile-cloud-relay/origin-lifecycle/relay-origin-warnings.ts
+  h_851b282587dcc2 1-17
+src/main/runtime/mobile-cloud-relay/region-selection/relay-region-probe-log.ts
+  h_851b282587dcc2 3,52
+src/main/startup/cloud-startup/main-process-relay-status.ts
+  h_851b282587dcc2 2,17
+src/renderer/src/components/mobile/pairing/MobilePairingConnectionOptions.tsx
+  h_851b282587dcc2 11,36
+src/renderer/src/components/settings/AccountServiceSource.tsx
+  h_851b282587dcc2 2,6,10
+src/renderer/src/components/settings/runtime-environments/server-rows/relay-display-surfaces.test.tsx
+  h_851b282587dcc2 1-166
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-path-diagnostics.tsx
+  h_851b282587dcc2 7,22-24,37,115-119
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-path-speed-test.tsx
+  h_851b282587dcc2 5,67
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-row-details.tsx
+  h_851b282587dcc2 5-8,68-69,106
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-row-presentation.ts
+  h_851b282587dcc2 13-16,171
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-row.tsx
+  h_851b282587dcc2 3,137
+src/renderer/src/components/status-bar/RuntimeHostStatusMenuRow.tsx
+  h_851b282587dcc2 9,24-27,82-84
+src/renderer/src/components/status-bar/host-connections/RuntimeHostStatusRow.tsx
+  h_851b282587dcc2 20,231,233-235
+src/shared/remote-runtime/connection/runtime-path-diagnostics.ts
+  h_851b282587dcc2 2,15,20-23
+src/shared/remote-runtime/control/remote-runtime-shared-control-diagnostics-log.ts
+  h_851b282587dcc2 6,26-32
+src/shared/remote-runtime/pairing/remote-pairing-address.ts
+  h_851b282587dcc2 5,204
+src/shared/remote-runtime/pairing/runtime-relay-endpoint.ts
+  h_851b282587dcc2 7,96
+src/shared/remote-runtime/relay/mobile-relay-status.ts
+  h_851b282587dcc2 1-2,34-36
+src/shared/remote-runtime/relay/relay-display-host.test.ts
+  h_851b282587dcc2 1-153
+src/shared/remote-runtime/relay/relay-display-host.ts
+  h_851b282587dcc2 1-111
+src/shared/remote-runtime/remote-runtime-connect-bound.ts
+  h_851b282587dcc2 2,45-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5155487a647baf0f8e7963ddb8ef3cb0ab16199d",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

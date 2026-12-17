@@ -1,0 +1,18 @@
+src/cli/hosts/environment-format.ts
+  h_851b282587dcc2 26
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-row-details.tsx
+  h_851b282587dcc2 102,104
+src/renderer/src/web/pairing/WebConnect.tsx
+  h_851b282587dcc2 394,396
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fa0ee91b5282da2f1e03142a14db3f19228ee7a1",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+mobile/src/diagnostics/connection/socket-event-debug.ts
+  h_851b282587dcc2 1-2,38-39
+mobile/src/transport/hosts/host-endpoint.ts
+  h_851b282587dcc2 1-4,35-37
+src/cli/hosts/environment-format.ts
+  h_851b282587dcc2 2,13-17,30-31
+src/main/startup/cloud-startup/main-process-relay-status.ts
+  h_851b282587dcc2 2,15,18
+src/renderer/src/components/dots/computers/dots-computer-types.ts
+  h_851b282587dcc2 7,202-204
+src/renderer/src/components/mobile/pairing/MobilePairingConnectionOptions.tsx
+  h_851b282587dcc2 10,37-38
+src/renderer/src/components/settings/AccountServiceSource.tsx
+  h_851b282587dcc2 2,6,10
+src/renderer/src/components/settings/mobile/pairing/MobilePairingQrSection.tsx
+  h_851b282587dcc2 6,123-127,210-212
+src/renderer/src/components/settings/runtime-environments/catalog/runtime-environment-dialogs.tsx
+  h_851b282587dcc2 3,124-126
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-row-details.tsx
+  h_851b282587dcc2 5-8,68,105-107
+src/renderer/src/components/settings/runtime-environments/server-rows/runtime-server-row-presentation.ts
+  h_851b282587dcc2 12-15,172-173,175
+src/renderer/src/web/pairing/WebConnect.tsx
+  h_851b282587dcc2 3,378,394-396
+src/shared/remote-runtime/connection/runtime-path-diagnostics.ts
+  h_851b282587dcc2 2,19-20
+src/shared/remote-runtime/pairing/remote-pairing-address.ts
+  h_851b282587dcc2 1,204
+src/shared/remote-runtime/relay/public-relay-display.test.ts
+  h_851b282587dcc2 1-52
+src/shared/remote-runtime/relay/public-relay-display.ts
+  h_851b282587dcc2 1-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "cca9f6c0fd20f44a30ef75dc4c03869e6a2d0b5b",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

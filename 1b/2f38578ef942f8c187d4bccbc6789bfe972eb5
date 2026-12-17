@@ -1,0 +1,27 @@
+src/main/usage/terminal-skill-hook-usage.ts
+  h_851b282587dcc2 1,137,139-141,249
+src/shared/group-chat/group-conversation-request.ts
+  h_851b282587dcc2 170
+src/main/usage/session-context-journal-cost.ts
+  h_851b282587dcc2 13,101-109
+src/main/usage/baymax-cli-failure.ts
+  h_851b282587dcc2 1-88
+src/main/usage/terminal-skill-hook-usage.test.ts
+  h_851b282587dcc2 614-627
+src/main/usage/session-context-journal-cost.test.ts
+  h_851b282587dcc2 256-306,308-334
+  h_851b282587dcc2 307
+vendor/jdme-robot
+  h_851b282587dcc2 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1b2f38578ef942f8c187d4bccbc6789bfe972eb5",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

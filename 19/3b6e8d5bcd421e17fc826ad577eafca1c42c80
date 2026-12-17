@@ -1,0 +1,51 @@
+mobile/src/diagnostics/relay-display.test.ts
+  s_e7ea0686d9d556::t_5c0f29f6f00af9 6-7,9-10,25-37
+src/cli/server/pair-offer-format.test.ts
+  s_e7ea0686d9d556::t_f4fb4d5804283b 3,20-61
+src/renderer/src/components/settings/runtime-environments/server-rows/relay-display-surfaces.test.tsx
+  s_e7ea0686d9d556::t_8f192218e3da00 1-167
+src/shared/remote-runtime/relay/relay-display.test.ts
+  s_e7ea0686d9d556::t_026b1fa466326d 5-7,9-13,61-82
+mobile/src/components/host-connection/ConnectionLog.tsx
+  s_e7ea0686d9d556::t_7ac7671e8f8cbe 11,88,93
+mobile/src/diagnostics/connection/mobile-relay-diagnostic-log.ts
+  s_e7ea0686d9d556::t_738ad00fa06e45 5,69-70
+mobile/src/diagnostics/connection/pairing-relay-log.ts
+  s_e7ea0686d9d556::t_2d61bac7e58b0a 2,28-29
+mobile/src/diagnostics/connection/socket-event-debug.ts
+  s_e7ea0686d9d556::t_1c686fd73c1473 13-21,23-29
+src/cli/hosts/host-live-probe.ts
+  s_e7ea0686d9d556::t_b36c95c4c0b41f 12,68,71,74
+src/main/orca-profiles/cloud-auth/profile-cloud-auth-status.ts
+  s_e7ea0686d9d556::t_8bdee87315a645 11,37-39
+src/main/runtime/mobile-cloud-relay/region-selection/relay-region-probe-log.ts
+  s_e7ea0686d9d556::t_9f793f51bfcda9 3,52
+src/main/startup/cloud-startup/main-process-relay-status.ts
+  s_e7ea0686d9d556::t_a9f27cc1cd71e7 2,17
+src/renderer/src/components/settings/AccountServiceSource.tsx
+  s_e7ea0686d9d556::t_73acd5e6434c81 2,9-11
+src/renderer/src/components/status-bar/host-connections/RuntimeHostStatusRow.tsx
+  s_e7ea0686d9d556::t_262855afd827d1 20,231,233,244
+src/shared/remote-runtime/pairing/runtime-relay-endpoint.ts
+  s_e7ea0686d9d556::t_aec14803940c4b 7,96
+src/shared/remote-runtime/relay/mobile-relay-status.ts
+  s_e7ea0686d9d556::t_7267ede897a467 1-2,34-36
+src/shared/remote-runtime/remote-runtime-connect-bound.ts
+  s_e7ea0686d9d556::t_c961aa6c32283d 2,45-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "193b6e8d5bcd421e17fc826ad577eafca1c42c80",
+  "prompts": {},
+  "sessions": {
+    "s_e7ea0686d9d556": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27daf-1033-7fd3-b411-8920f4d96966",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

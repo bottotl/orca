@@ -1,0 +1,23 @@
+src/renderer/src/components/dots/computers/dots-computer-types.ts
+  s_7539ae66f96d25::t_61d2e8309d980d 7,202-204
+src/renderer/src/components/settings/mobile/pairing/MobilePairingQrSection.tsx
+  s_7539ae66f96d25::t_7ff795d12f5ffe 6,123-127,210-212
+src/shared/remote-runtime/connection/runtime-path-diagnostics.ts
+  s_7539ae66f96d25::t_d2ce35b9ec2dd6 19-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7a4f9f8460b628af6a86e96d7e376629ab76af91",
+  "prompts": {},
+  "sessions": {
+    "s_7539ae66f96d25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282e9-7db3-71a0-8e8d-2a0df90ce9d2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

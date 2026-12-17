@@ -1,0 +1,24 @@
+mobile/src/home/bots/home-bot-rows.ts
+  s_4aa5abb274bd33::t_fb4c590a68c4ee 149-151,153-154
+mobile/src/session/native-chat/composer/attachments/use-mobile-native-chat-image-upload.ts
+  s_4aa5abb274bd33::t_fb4c590a68c4ee 12,218-225,267-285
+  s_4aa5abb274bd33::t_e9c42b143b44df 286
+mobile/src/home/tabs/MobileHomeBotsTab.tsx
+  s_4aa5abb274bd33::t_fb4c590a68c4ee 7,61,251-261,299,326-350
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "73c7fa23192e216d0b223ea268b6ab143315b2ab",
+  "prompts": {},
+  "sessions": {
+    "s_4aa5abb274bd33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a281d3-17b3-7de1-809a-fc93907ce83f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

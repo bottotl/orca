@@ -1,0 +1,19 @@
+src/cli/hosts/host-live-list.ts
+  s_e7ea0686d9d556::t_d28fe6b0205b2e 21-24,32-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "84680b21733f50c18ef59b07f8db57b49ad3974e",
+  "prompts": {},
+  "sessions": {
+    "s_e7ea0686d9d556": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27daf-1033-7fd3-b411-8920f4d96966",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

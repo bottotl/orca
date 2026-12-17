@@ -1,0 +1,20 @@
+src/main/native-chat/agent-session-journal/database/journal-checkpoint-pinned-reader.test.ts
+  s_7539ae66f96d25::t_0ef58e36cdccd8 85-91
+  s_7539ae66f96d25::t_4eae335f7b9a3e 33,48,52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "974ea60336eaa3e43d7eccb2145ae2b098f3fe48",
+  "prompts": {},
+  "sessions": {
+    "s_7539ae66f96d25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282e9-7db3-71a0-8e8d-2a0df90ce9d2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,224 @@
+src/main/lib/worktree-background-fs-semaphore.ts
+  s_7539ae66f96d25::t_cf9099003398f9 2
+src/main/startup/quit/main-process-quit.ts
+  s_7539ae66f96d25::t_7c162bf2a330f6 165
+baymax-release/jenkins/rollout-baymax-docker.py
+  s_7539ae66f96d25::t_cf9099003398f9 267,270,409-413,484-488
+config/jenkins/baymax/windows_release_baseline.py
+  s_7539ae66f96d25::t_cf9099003398f9 55-61
+baymax-release/jenkins/readback-269.mjs
+  s_7539ae66f96d25::t_cf9099003398f9 1-62
+config/jenkins/baymax/deploy-personal-cloud.sh
+  s_7539ae66f96d25::t_cf9099003398f9 94,208-209,254-258
+mobile/src/transport/relay/mobile-preferred-relay-dial.ts
+  s_7539ae66f96d25::t_cf9099003398f9 1-127
+baymax-release/jenkins/verify-baymax-release.py
+  s_7539ae66f96d25::t_cf9099003398f9 241-243,248-255,261
+src/main/runtime/mobile-cloud-relay/demand/relay-demand-ledger.ts
+  s_7539ae66f96d25::t_cf9099003398f9 46,59-65,67-70,80-81
+baymax-release/jenkins/register-baymax-docker-release.sh
+  s_7539ae66f96d25::t_cf9099003398f9 51,65,164-165
+config/scripts/build/mobile-web-app/mobile-web-app-chunk-grouping.mjs
+  s_7539ae66f96d25::t_cf9099003398f9 67-71
+baymax-release/jenkins/recover_linux_226.py
+  s_7539ae66f96d25::t_cf9099003398f9 81,94,96,108
+src/main/ipc/runtime-environments/connectivity/runtime-environment-manual-disconnect.ts
+  s_7539ae66f96d25::t_cf9099003398f9 4
+baymax-release/README.md
+  s_7539ae66f96d25::t_cf9099003398f9 110-131
+config/jenkins/baymax/release_all.py
+  s_7539ae66f96d25::t_cf9099003398f9 3,12,29-61,72-105,107,114-117,126-128,146-159,163,165-168,174-175,177-179,182-185,194-203,209-211,225-227,229-232,257-262,269-275
+src/main/runtime/push/push-live-activity-receipt.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 127
+src/main/runtime/mobile-cloud-relay/relay-host-pairing-provider.ts
+  s_7539ae66f96d25::t_cf9099003398f9 7,13,22,24,26,51-100,123-124,127,161-164,175,182
+src/main/runtime/rpc/transports/relay-transport.ts
+  s_7539ae66f96d25::t_cf9099003398f9 50,74,93,189
+src/main/runtime/rpc/methods/plugin-packages.ts
+  s_7539ae66f96d25::t_cf9099003398f9 3
+src/main/startup/cloud-startup/main-process-connector-startup.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 170
+src/main/bmkb-bridge/bmkb-bridge.ts
+  s_7539ae66f96d25::t_cf9099003398f9 25-27,152
+src/main/runtime/rpc/server/runtime-rpc-pairing.ts
+  s_7539ae66f96d25::t_cf9099003398f9 1,193-194
+src/renderer/src/components/bots/WindowScopedBotsSection.tsx
+  s_7539ae66f96d25::t_cf9099003398f9 9,85,198-199,205,231,234,246,263,268
+baymax-release/jenkins/recover_278.py
+  s_7539ae66f96d25::t_cf9099003398f9 1-116
+src/renderer/src/components/dots/DotsPage.tsx
+  s_7539ae66f96d25::t_cf9099003398f9 7,45-46,49
+docs/readme/linux-runtime-release.md
+  s_7539ae66f96d25::t_cf9099003398f9 11
+mobile/src/host-credentials/mobile-relay-credential-bundle.ts
+  s_7539ae66f96d25::t_cf9099003398f9 11,148
+src/shared/coding/coding-process.ts
+  s_7539ae66f96d25::t_cf9099003398f9 1,5,47-51,53,55,58-59,62-64,74-167
+src/main/workspaces/space-analysis/workspace-reclaimable-bytes.ts
+  s_7539ae66f96d25::t_cf9099003398f9 5
+src/main/daemon/server/daemon-handover-requests.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 232,272-273
+src/main/ipc/browser/desktop-browser-bridge-control.ts
+  s_7539ae66f96d25::t_cf9099003398f9 1-37
+src/main/native-chat/chat-files/agent-home-session-file-ownership.ts
+  s_7539ae66f96d25::t_cf9099003398f9 12-13,66
+src/main/runtime/rpc/mobile/mobile-socket-wiring-types.ts
+  s_7539ae66f96d25::t_cf9099003398f9 21
+config/whole-hot-map-selector-baseline.txt
+  s_7539ae66f96d25::t_cf9099003398f9 62
+src/main/runtime/mobile-cloud-relay/pairing/relay-pairing-authorization.ts
+  s_7539ae66f96d25::t_cf9099003398f9 4-9,41-72
+  s_7539ae66f96d25::t_7bb84701c325ab 73
+src/renderer/src/components/status-bar/JdToolsCodingTokenForm.tsx
+  s_7539ae66f96d25::t_cf9099003398f9 58-59,62,79,95
+src/main/runtime/rpc/methods/plugin-command-review.ts
+  s_7539ae66f96d25::t_cf9099003398f9 10
+src/main/git/worktrees/catalog/canonical-worktree-path.ts
+  s_7539ae66f96d25::t_cf9099003398f9 1-75
+mobile/packages/expo-two-way-audio/ios/ExpoTwoWayAudioModule.swift
+  s_7539ae66f96d25::t_cf9099003398f9 129,138
+src/main/preflight/agent-picker-stale-refresh.performance.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 103-121
+src/main/ipc/wsl/wsl-move-new-host-wiring.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 123-124
+src/main/runtime/mobile-cloud-relay/desktop-relay-service-guards.ts
+  s_7539ae66f96d25::t_cf9099003398f9 10-15
+src/main/ipc/browser/desktop-browser-bridge-reconcile.ts
+  s_7539ae66f96d25::t_cf9099003398f9 1-8
+src/main/runtime/mobile-cloud-relay/origin-lifecycle/relay-control-origin.ts
+  s_7539ae66f96d25::t_cf9099003398f9 2,65
+src/main/ipc/ssh/ssh-renderer-broadcast.ts
+  s_7539ae66f96d25::t_cf9099003398f9 27
+package.json
+  s_7539ae66f96d25::t_cf9099003398f9 3
+src/main/node-runtime/managed-tool-install.ts
+  s_7539ae66f96d25::t_cf9099003398f9 18,133,198-203
+mobile/plugins/ios-scene-lifecycle.js
+  s_7539ae66f96d25::t_cf9099003398f9 3-15,20-26,29-33,35-36,39,41-43,45-49,51,55,59-60
+src/renderer/src/components/integrations/source-control/BitbucketTokenDocsLink.tsx
+  s_7539ae66f96d25::t_cf9099003398f9 1,11
+src/renderer/src/components/status-bar/JdToolsHealthWindow.tsx
+  s_7539ae66f96d25::t_cf9099003398f9 108,281-286
+  s_7539ae66f96d25::t_5fa89490d0ad73 7,29
+src/shared/coding/coding-o2-sso.ts
+  s_7539ae66f96d25::t_cf9099003398f9 4-5,27-30,40
+src/shared/jd-npm-packages.ts
+  s_7539ae66f96d25::t_cf9099003398f9 10-13,28,39-46
+  s_7539ae66f96d25::t_ce784e997f8bbc 47
+mobile/src/transport/relay/mobile-alternate-relay-enrollment.ts
+  s_7539ae66f96d25::t_cf9099003398f9 1-182
+mobile/app.json
+  s_7539ae66f96d25::t_cf9099003398f9 5,23,82
+src/main/native-chat/agent-session-journal/database/journal-checkpoint-pinned-reader.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 32-33,35-43,58,62,75,91-92,95-98
+mobile/scripts/ios-scene-lifecycle.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 1,3,6,11,13-15,20-28,31-32,35,37,39,41,44,47-48,50-51,54-75
+mobile/src/transport/connection/mobile-endpoint-lifecycle.ts
+  s_7539ae66f96d25::t_cf9099003398f9 33-37,60-78,92,101,109,114,135-137,154-156,221-225
+mobile/src/transport/connection/mobile-endpoint-supervisor-contract.ts
+  s_7539ae66f96d25::t_cf9099003398f9 11,29-30
+mobile/src/pairing/mobile-relay-physical-client.ts
+  s_7539ae66f96d25::t_cf9099003398f9 12,23,41
+baymax-release/AGENTS.md
+  s_7539ae66f96d25::t_cf9099003398f9 278-285
+src/main/runtime/rpc/mobile/mobile-socket-device-key.ts
+  s_7539ae66f96d25::t_cf9099003398f9 10,20-43,73-75
+src/main/runtime/rpc/mobile/mobile-device-auth-resolvers.ts
+  s_7539ae66f96d25::t_cf9099003398f9 4-8,25-29
+electron.vite.config.ts
+  s_7539ae66f96d25::t_cf9099003398f9 242
+src/main/runtime/agent-session/records/agent-session-record-store-serving.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 21-24,58-64,66-70,144,146-147
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-usage-limit-queue-recovery.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 113-114,510-513
+src/main/runtime/rpc/server/pairing/alternate-relay-binding.ts
+  s_7539ae66f96d25::t_cf9099003398f9 1-62
+baymax-release/jenkins/windows-release.md
+  s_7539ae66f96d25::t_cf9099003398f9 85-90
+config/jenkins/baymax/Release.Jenkinsfile
+  s_7539ae66f96d25::t_cf9099003398f9 13,16
+config/scripts/baymax-coding-release.mjs
+  s_7539ae66f96d25::t_cf9099003398f9 107,120-127,181-185
+src/main/runtime/rpc/server/pairing/device-entry.ts
+  s_7539ae66f96d25::t_cf9099003398f9 38
+src/main/runtime/rpc/server/runtime-rpc-mobile-devices.ts
+  s_7539ae66f96d25::t_cf9099003398f9 1,137-142,302-309
+  s_7539ae66f96d25::t_017fceb757e876 310-311
+src/renderer/src/components/feature-wall/setup/FeatureWallSetupChecklist.tsx
+  s_7539ae66f96d25::t_cf9099003398f9 1
+config/jenkins/baymax/test_recovery_269.py
+  s_7539ae66f96d25::t_cf9099003398f9 1-45
+src/main/startup/quit/cancelled-quit-usage.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 29
+mobile/src/host-catalog/host-store.ts
+  s_7539ae66f96d25::t_cf9099003398f9 30,211
+src/main/telegram/telegram-reply-drain.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 574,621-622
+src/main/git/worktrees/catalog/worktree-path-comparison.ts
+  s_7539ae66f96d25::t_cf9099003398f9 6,8
+src/main/node-runtime/jd-tool-setup.ts
+  s_7539ae66f96d25::t_cf9099003398f9 10-15,246,250-256
+  s_7539ae66f96d25::t_2e7af8579a65a9 257
+mobile/src/transport/connection/mobile-endpoint-recovery-dial.ts
+  s_7539ae66f96d25::t_cf9099003398f9 1,49,133-136,159-166
+baymax-release/jenkins/windows-release-share-studio.mjs
+  s_7539ae66f96d25::t_cf9099003398f9 225,328-339,363,389
+config/jenkins/baymax/wait_release.py
+  s_7539ae66f96d25::t_cf9099003398f9 91-106,125-127,233,267,282,288-289,300-325
+  s_7539ae66f96d25::t_7659266749659a 326-327
+mobile/src/transport/connection/mobile-endpoint-supervisor-relay-credential.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 6,28-88,105-111,120,129-134
+src/main/runtime/mobile-cloud-relay/desktop-relay-service.ts
+  s_7539ae66f96d25::t_cf9099003398f9 27,184-192,264
+baymax-release/jenkins/release-windows.py
+  s_7539ae66f96d25::t_cf9099003398f9 271-272,304-306,334-348,352-365,372,379-380,398
+mobile/src/transport/relay/mobile-relay-session-establisher.ts
+  s_7539ae66f96d25::t_cf9099003398f9 24-27,57-60,77-91,105
+src/main/runtime/rpc/methods/plugin-issue-command.ts
+  s_7539ae66f96d25::t_cf9099003398f9 4
+src/shared/remote-runtime/relay/mobile-relay-credential-contract.ts
+  s_7539ae66f96d25::t_cf9099003398f9 34-35,110,116-120
+  s_7539ae66f96d25::t_fae6296faaf4d1 121
+src/main/jd-sso/jd-tool-sso-regression.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 156-158
+src/main/external-conversations/local-connector-paused-notice.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 23
+src/renderer/src/web/preload-api/browser/web-browser-api.ts
+  s_7539ae66f96d25::t_cf9099003398f9 16
+src/shared/work-items/task-source-context.ts
+  s_7539ae66f96d25::t_cf9099003398f9 16,191
+src/main/telegram/telegram-prompt-cards.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 203-210,256-263
+config/jenkins/baymax/run_full_release.py
+  s_7539ae66f96d25::t_cf9099003398f9 33,42,331,373-381,431,434,449-451,491-492,496,837-866,1681-1682,1738-1739,1743-1746,1749-1750,1772,1991-1996,2013-2035,2043-2067,2079,2090
+config/jenkins/baymax/test_mobile_release.py
+  s_7539ae66f96d25::t_cf9099003398f9 149,258,261
+baymax-release/jenkins/recover_269.py
+  s_7539ae66f96d25::t_cf9099003398f9 1-263
+src/main/runtime/rpc/server/pairing/device-registry.ts
+  s_7539ae66f96d25::t_cf9099003398f9 1,197,200
+src/main/window/ownership/secondary-window-quit-close.test.ts
+  s_7539ae66f96d25::t_cf9099003398f9 144
+src/main/runtime/rpc/server/pairing/device-registry-row-validation.ts
+  s_7539ae66f96d25::t_cf9099003398f9 99-102
+baymax-release/jenkins/recover_274.py
+  s_7539ae66f96d25::t_cf9099003398f9 1-224
+mobile/src/host-credentials/mobile-alternate-relay-store.ts
+  s_7539ae66f96d25::t_cf9099003398f9 1-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d87a977a7ab380bcc74547c365b9fa0a15f18c17",
+  "prompts": {},
+  "sessions": {
+    "s_7539ae66f96d25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282e9-7db3-71a0-8e8d-2a0df90ce9d2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

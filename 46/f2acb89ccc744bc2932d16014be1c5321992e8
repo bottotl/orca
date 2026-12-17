@@ -1,0 +1,46 @@
+baymax-release/README.md
+  s_7539ae66f96d25::t_63b89496dd35c6 34
+  s_7539ae66f96d25::t_f32f24c58b13e3 111-112
+src/packages/dots-light-home/management.md
+  s_7539ae66f96d25::t_63b89496dd35c6 16
+src/renderer/src/components/bots/settings-view/HomeBotResources.tsx
+  s_7539ae66f96d25::t_63b89496dd35c6 15,246,266,282-301,342-347,349
+src/renderer/src/components/bots/settings-view/use-home-bot-resources.ts
+  s_7539ae66f96d25::t_63b89496dd35c6 38
+src/packages/dots-light-home/src/schedules/prompt-schedules.ts
+  s_7539ae66f96d25::t_63b89496dd35c6 34-37,42-43,48-50,53-54,82,135,177-180
+src/packages/dots-light-home/src/schedules/prompt-schedules.test.ts
+  s_7539ae66f96d25::t_63b89496dd35c6 1,23-41
+baymax-release/AGENTS.md
+  s_7539ae66f96d25::t_63b89496dd35c6 7-15,93,125,127
+src/renderer/src/components/dots/dots-bot-runtime.ts
+  s_7539ae66f96d25::t_63b89496dd35c6 172,175
+src/packages/dots-light-home/src/service/manage-resources.ts
+  s_7539ae66f96d25::t_63b89496dd35c6 104,122
+vendor/jdme-robot
+  s_63456d1368384a::t_ba69957cc48d31 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "46f2acb89ccc744bc2932d16014be1c5321992e8",
+  "prompts": {},
+  "sessions": {
+    "s_63456d1368384a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0c-0f06-7293-88a6-88096ce3a5a2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_7539ae66f96d25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282e9-7db3-71a0-8e8d-2a0df90ce9d2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

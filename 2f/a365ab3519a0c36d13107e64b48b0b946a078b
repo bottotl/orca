@@ -1,0 +1,22 @@
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-usage-limit-queue-recovery.test.ts
+  s_7539ae66f96d25::t_14b626df270dcc 80-81
+src/main/runtime/agent-session/records/agent-session-record-store-serving.test.ts
+  s_7539ae66f96d25::t_14b626df270dcc 63
+  s_7539ae66f96d25::t_fad89193f1b1a2 58,60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2fa365ab3519a0c36d13107e64b48b0b946a078b",
+  "prompts": {},
+  "sessions": {
+    "s_7539ae66f96d25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282e9-7db3-71a0-8e8d-2a0df90ce9d2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

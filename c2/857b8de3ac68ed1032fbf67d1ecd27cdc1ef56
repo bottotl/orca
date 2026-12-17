@@ -1,0 +1,20 @@
+src/renderer/src/components/status-bar/JdToolsHealthWindow.test.tsx
+  s_7539ae66f96d25::t_bcd06c1c9f8355 12-18
+  s_7539ae66f96d25::t_14f64c0d4d785c 19-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c2857b8de3ac68ed1032fbf67d1ecd27cdc1ef56",
+  "prompts": {},
+  "sessions": {
+    "s_7539ae66f96d25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282e9-7db3-71a0-8e8d-2a0df90ce9d2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

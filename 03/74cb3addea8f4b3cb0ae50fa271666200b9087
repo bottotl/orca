@@ -1,0 +1,60 @@
+src/main/runtime/mobile-cloud-relay/relay-host-install.ts
+  s_e7ea0686d9d556::t_5afe7119a06a1b 101-111,141-142,151
+  s_e7ea0686d9d556::t_c260018bbaa130 1
+  s_e7ea0686d9d556::t_21e5d16ad810e7 149-150,152-164
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant-request.ts
+  s_e7ea0686d9d556::t_b4d281c92e144f 1-42
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant.test.ts
+  s_e7ea0686d9d556::t_b4d281c92e144f 239-256
+  s_e7ea0686d9d556::t_90f76c8c05da56 236-238,257-285
+src/main/runtime/mobile-cloud-relay/desktop-relay-service-options.ts
+  s_e7ea0686d9d556::t_c260018bbaa130 14
+  s_e7ea0686d9d556::t_b4d281c92e144f 1,13
+src/main/runtime/mobile-cloud-relay/desktop-relay-service.ts
+  s_e7ea0686d9d556::t_5afe7119a06a1b 78
+  s_e7ea0686d9d556::t_b4d281c92e144f 54-56,61,63-64,66-67,81
+  s_e7ea0686d9d556::t_ce2c68d802b50b 77
+  s_e7ea0686d9d556::t_c260018bbaa130 79
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant.ts
+  s_e7ea0686d9d556::t_b4d281c92e144f 1,207,271,296
+  s_e7ea0686d9d556::t_c260018bbaa130 2,63,120,157,175,195-202,204-206,208-224,234-256
+  s_e7ea0686d9d556::t_5afe7119a06a1b 173-174,176-179,184-186,203,225-233,257-260
+src/main/runtime/mobile-cloud-relay/account-relay-discovery-contract.ts
+  s_e7ea0686d9d556::t_aa396403011153 22-24
+src/main/runtime/mobile-cloud-relay/account-relay-offer.ts
+  s_e7ea0686d9d556::t_aa396403011153 54
+src/main/runtime/mobile-cloud-relay/public-account-relay-peers.ts
+  s_e7ea0686d9d556::t_aa396403011153 1-3,34,73,92,116,128,159-198
+  s_e7ea0686d9d556::t_5afe7119a06a1b 19-32,35-47,50-54,57,59-66,69-72,80-82,85-91,93-102,104,109-115,117-119,123-125,129-131,134-137,140-142,146-158,200
+  s_e7ea0686d9d556::t_0e9f05a5e5f78c 7-16,18,33,48-49,55-56,58,67-68,74-79,83-84,103,105-108,201
+  s_e7ea0686d9d556::t_6f20d8927dded4 4-6,17,120-122,126-127,132-133,138-139,143-145,199
+src/main/runtime/mobile-cloud-relay/account-relay-peers.ts
+  s_e7ea0686d9d556::t_6f20d8927dded4 49,115,146
+  s_e7ea0686d9d556::t_aa396403011153 1-5,102,109,126-127,145,199-204
+  s_e7ea0686d9d556::t_5afe7119a06a1b 50,116-125,147
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-proof.ts
+  s_e7ea0686d9d556::t_0e9f05a5e5f78c 1-11,20-30,38,40-42,46-47,67-69,77-78,81
+  s_e7ea0686d9d556::t_5afe7119a06a1b 12-19,31-37,39,44-45,48-66,70-76,79-80
+  s_e7ea0686d9d556::t_dfb503320577da 43
+src/main/runtime/mobile-cloud-relay/public-account-relay-peers.test.ts
+  s_e7ea0686d9d556::t_dfb503320577da 2-7,10-90,92-125
+  s_e7ea0686d9d556::t_635316d5778047 1
+  s_e7ea0686d9d556::t_9afa9671f8f2ad 8-9
+  s_e7ea0686d9d556::t_364427fca2e582 91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0374cb3addea8f4b3cb0ae50fa271666200b9087",
+  "prompts": {},
+  "sessions": {
+    "s_e7ea0686d9d556": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27daf-1033-7fd3-b411-8920f4d96966",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

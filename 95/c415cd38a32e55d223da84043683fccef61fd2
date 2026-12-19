@@ -1,0 +1,38 @@
+src/renderer/src/components/group-chat/bot-group-memberships-store.ts
+  h_851b282587dcc2 1-308
+src/renderer/src/components/group-chat/bot-group-memberships.test.ts
+  h_851b282587dcc2 3-8,79-137
+src/renderer/src/components/group-chat/bot-group-memberships.ts
+  h_851b282587dcc2 1-4,9-15,20,28-96
+src/renderer/src/components/native-chat/BotGroupLink.test.tsx
+  h_851b282587dcc2 1-290
+src/renderer/src/components/native-chat/BotGroupLink.tsx
+  h_851b282587dcc2 1,10-20,28-41,52-53,55-56,58,62-76,78-80,82-90,93,97-99,102-115,118-124,139-140,143,149
+src/renderer/src/components/native-chat/BotJmeGroupDialog.tsx
+  h_851b282587dcc2 16,169,247
+src/renderer/src/components/tab-bar/TabBar.bot-group-badge.test.tsx
+  h_851b282587dcc2 1-305
+src/renderer/src/components/tab-bar/model/TabBarItemRow.tsx
+  h_851b282587dcc2 41,122,286,294-300
+src/renderer/src/components/tab-bar/model/bot-chat-tab-presentation.ts
+  h_851b282587dcc2 1-58
+src/renderer/src/components/tab-bar/strip/PinnedHomeTabSlot.tsx
+  h_851b282587dcc2 27
+src/renderer/src/components/tab-bar/terminal-tabs/SortableTab.tsx
+  h_851b282587dcc2 19,81-82,195-199,288-290,339-341,343
+src/renderer/src/components/tab-bar/terminal-tabs/SortableTabGroupBadge.tsx
+  h_851b282587dcc2 1-29
+src/renderer/src/components/tab-bar/terminal-tabs/sortable-tab-props.ts
+  h_851b282587dcc2 64-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "95c415cd38a32e55d223da84043683fccef61fd2",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+src/renderer/src/components/native-chat/BotJmeGroupDialog.test.tsx
+  h_851b282587dcc2 74,88,92-177,187-188,194,209,212-213,216-221,223-229,231-244,248-262,267,275,349,354-355,365-368
+src/renderer/src/components/native-chat/BotJmeGroupDialog.tsx
+  h_851b282587dcc2 1-2,5-35,50-95,97-123,126-131,133-155,157-159,161-193,199,204,206-221,223-378
+src/renderer/src/components/native-chat/BotJmeGroupSetupForm.tsx
+  h_851b282587dcc2 1-202
+src/renderer/src/components/native-chat/use-bot-jme-group-client.ts
+  h_851b282587dcc2 1-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "07fa742b3176e3a4583fd3d6aaf63a435bc83cfe",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

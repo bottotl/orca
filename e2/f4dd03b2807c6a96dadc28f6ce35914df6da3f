@@ -1,0 +1,39 @@
+src/main/skills/cloud/platform-skill-usage-reporter.ts
+  s_c12e8354950c83::t_d232dc146584ed 121-123
+src/main/usage/observed-skill-lookup.ts
+  s_70610140f174a9::t_bb42ceaed7308b 18,55,107,226,272-292,308-309
+src/main/usage/session-context-journal-cost.test.ts
+  s_5d39780cf6ae98::t_c0a17ab3298595 3,576-643
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e2f4dd03b2807c6a96dadc28f6ce35914df6da3f",
+  "prompts": {},
+  "sessions": {
+    "s_5d39780cf6ae98": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28dc7-8d2e-7a13-a320-9e8de2fdfb02",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_70610140f174a9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28dc5-1d46-78c1-bc0e-773c84d72bff",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_c12e8354950c83": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d46-6527-75d3-81a9-a4306b97c43b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

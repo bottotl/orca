@@ -1,0 +1,45 @@
+src/renderer/src/components/native-chat/BotJmeBindGroupSection.tsx
+  s_6d508674b91ffe::t_7b82ba00d667e1 1-172
+src/renderer/src/components/native-chat/BotJmeContactsPanel.tsx
+  s_6d508674b91ffe::t_ea5b86eeb9ef90 1-278
+src/renderer/src/components/native-chat/BotJmeGroupDialog.test.tsx
+  s_c12e8354950c83::t_7e50d38359a325 11,14-15,18,25,29,79,84,91,96-109,115-121,127-128,130-134,164-232,235-243,246-258,261-262,289-301
+src/renderer/src/components/native-chat/BotJmeGroupDialog.tsx
+  s_c12e8354950c83::t_e4fd9f265154c3 9-14,72-76,102-117,155-157,159,164,166,176,401-412
+src/renderer/src/components/native-chat/bot-jme-contacts-book.test.ts
+  s_c12e8354950c83::t_edf335a04870e2 1-258
+src/renderer/src/components/native-chat/bot-jme-contacts-book.ts
+  s_c12e8354950c83::t_ccef21ebad282e 1-319
+src/renderer/src/components/native-chat/bot-jme-contacts-storage.ts
+  s_c12e8354950c83::t_1530e1eed8ca5a 1-321
+src/renderer/src/components/native-chat/use-bot-jme-contacts-directory.ts
+  s_c12e8354950c83::t_8c5e4f02ae3510 1-137
+src/renderer/src/components/native-chat/BotJmeGroupSetupForm.tsx
+  s_6d508674b91ffe::t_4c0b0bb095b237 1,4,11-24,36-37,46,49-54,60-61,64,67-77,82-121,130-132,137-138,140-163,165,169-170,178-183,186-187,195-200,203,208,214,220,222-234,236-240,242-262,266-282,286-287,292,296,298-299,301,304-309
+src/renderer/src/components/native-chat/use-bot-jme-group-client.ts
+  s_6d508674b91ffe::t_c70b52b466c969 156,163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "719073d0c00252fa9eebe0388f36afbe7a26fdef",
+  "prompts": {},
+  "sessions": {
+    "s_6d508674b91ffe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28e70-15f8-72b2-b4fd-87afd6f1c0d3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_c12e8354950c83": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d46-6527-75d3-81a9-a4306b97c43b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

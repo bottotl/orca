@@ -1,0 +1,27 @@
+src/main/node-runtime/jingme-bot-bridge.test.ts
+  s_c12e8354950c83::t_fd2c09557370bf 7
+src/main/node-runtime/jingme-bot-bridge.ts
+  s_c12e8354950c83::t_e92f08da36bd8c 74
+src/main/runtime/rpc/methods/bots-jdme.ts
+  s_c12e8354950c83::t_9678ac63e5dff2 103
+src/main/work-steward/__tests__/work-steward-jdme-access.test.ts
+  s_c12e8354950c83::t_c0dc5ee727dc14 2,12-15,42,47
+src/main/work-steward/work-steward-jdme-access.ts
+  s_c12e8354950c83::t_c9acf3593c8726 9,22-23,42,50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8876476cc2d7fb021ad323e8dec437a48dd15470",
+  "prompts": {},
+  "sessions": {
+    "s_c12e8354950c83": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d46-6527-75d3-81a9-a4306b97c43b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+src/renderer/src/components/native-chat/BotJmeContactsPanel.tsx
+  s_e4c9e23d9f636e::t_39635c99b1f920 25-26,29,32,37
+src/renderer/src/components/native-chat/BotJmeGroupDialog.test.tsx
+  s_e4c9e23d9f636e::t_97858f5f0dcf19 14,19,30,86,141,143-145,147-148,179-180,182-193,195-228,230-231,233-262,268-271,347-348
+src/renderer/src/components/native-chat/BotJmeGroupSetupForm.tsx
+  s_e4c9e23d9f636e::t_79aed255cd540f 19-22,68,74-75,91,109,126-128,232-237,239-261,276,294
+src/renderer/src/components/native-chat/bot-jme-contacts-book.test.ts
+  s_e4c9e23d9f636e::t_1907931df3bbb9 2,6,13-17,264-454
+src/renderer/src/components/native-chat/bot-jme-contacts-book.ts
+  s_c12e8354950c83::t_05ee969a5aea88 3-9,26-29,142-143,146,224,228-229,232
+src/renderer/src/components/native-chat/bot-jme-space-conversations.ts
+  s_c12e8354950c83::t_54826b99a8463a 1-131
+src/renderer/src/components/native-chat/use-bot-jme-contacts-directory.ts
+  s_e4c9e23d9f636e::t_052d296f8c690e 7,9-10,12,22-92,175,178,182-191,207-208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "297d8a4235c5f29389e4a5f4378913e501294f2f",
+  "prompts": {},
+  "sessions": {
+    "s_c12e8354950c83": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d46-6527-75d3-81a9-a4306b97c43b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e4c9e23d9f636e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28eb2-1e83-7632-aa19-94b8531c3038",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

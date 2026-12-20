@@ -1,0 +1,38 @@
+src/renderer/src/components/native-chat/NativeChatWorkReport.tsx
+  s_289666e6410474::t_07307dc355e73e 1,160
+  s_289666e6410474::t_58989e44a6c10e 161-162
+src/renderer/src/components/native-chat/NativeChatWorkReport.test.tsx
+  s_289666e6410474::t_8632bcfdd5e0aa 2-3,6,48-85
+  s_289666e6410474::t_8e40029ff2257e 86
+src/cli/bots/bot-work.ts
+  s_289666e6410474::t_a126a980edf05e 142-144
+src/renderer/src/components/native-chat/NativeChatWorkProposal.tsx
+  s_289666e6410474::t_07307dc355e73e 1-57,59-63,67-75,77-92,94-108,111-183,185-209
+  s_289666e6410474::t_aa63ef763abcc5 58,64-66,76,93,109-110,184,210-211
+src/cli/bots/work-briefing-tree.test.ts
+  s_289666e6410474::t_8632bcfdd5e0aa 319-346
+src/cli/specs/bot-work.ts
+  s_289666e6410474::t_a126a980edf05e 7
+src/renderer/src/components/native-chat/NativeChatWorkProposal.fixture.tsx
+  s_289666e6410474::t_8f05eb70b8aff0 1-36
+vendor/jdme-robot
+  s_289666e6410474::t_17b2f3aef0c23b 1
+vendor/jft0m-plugin-jd
+  s_289666e6410474::t_2e9627ffa7720e 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "82b98e415f65093c3c5ec39ee6a35063e7f6d82b",
+  "prompts": {},
+  "sessions": {
+    "s_289666e6410474": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d41-740f-7f32-b60d-5d68ba75100c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

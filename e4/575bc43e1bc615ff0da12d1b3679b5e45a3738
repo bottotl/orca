@@ -1,0 +1,19 @@
+src/renderer/src/components/native-chat/NativeChatWorkProposal.tsx
+  s_289666e6410474::t_de4c77cfb324cc 57-58,113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e4575bc43e1bc615ff0da12d1b3679b5e45a3738",
+  "prompts": {},
+  "sessions": {
+    "s_289666e6410474": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d41-740f-7f32-b60d-5d68ba75100c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

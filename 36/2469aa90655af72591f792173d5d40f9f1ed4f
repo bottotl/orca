@@ -1,0 +1,23 @@
+vendor/jft0m-plugin-jd
+  s_c12e8354950c83::t_629a36b86bd4d2 1
+src/cli/bots/work-briefing-tree.test.ts
+  s_c12e8354950c83::t_00f3953be46fab 2,172-188,257-260,262,270
+src/main/runtime/rpc/methods/oxygense-execution.test.ts
+  s_c12e8354950c83::t_8250c0c215fd0f 10-11,30-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "362469aa90655af72591f792173d5d40f9f1ed4f",
+  "prompts": {},
+  "sessions": {
+    "s_c12e8354950c83": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d46-6527-75d3-81a9-a4306b97c43b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

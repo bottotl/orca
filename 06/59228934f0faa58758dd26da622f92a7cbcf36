@@ -1,0 +1,21 @@
+src/renderer/src/components/native-chat/NativeChatWorkProposal.tsx
+  s_289666e6410474::t_ff2ff71191f99c 83,107-157,254-272
+src/renderer/src/components/native-chat/NativeChatWorkReport.test.tsx
+  s_289666e6410474::t_07be796b171437 78-80,87-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0659228934f0faa58758dd26da622f92a7cbcf36",
+  "prompts": {},
+  "sessions": {
+    "s_289666e6410474": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d41-740f-7f32-b60d-5d68ba75100c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

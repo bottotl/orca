@@ -1,0 +1,23 @@
+src/main/bots/jdme/jdme-bot-connector.ts
+  s_289666e6410474::t_6ff2a56b053b86 28-29,177-179,251,269-270
+src/main/work-steward/work-steward-jdme.ts
+  s_289666e6410474::t_92ddafa1d9a64f 1-2,142,146,149,193-224
+tests/tools/jdme-native-bot-routing.test.mjs
+  s_289666e6410474::t_c5025fd8d0df9c 126-137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "29b34f1ce296c5411d9e543ee561f9ae92ae9d2c",
+  "prompts": {},
+  "sessions": {
+    "s_289666e6410474": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d41-740f-7f32-b60d-5d68ba75100c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

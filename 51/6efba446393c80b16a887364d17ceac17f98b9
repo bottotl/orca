@@ -1,0 +1,21 @@
+src/renderer/src/components/bots/BotSidebarEntry.tsx
+  s_289666e6410474::t_15467036a39d26 24-25,79-80,95-96,207,228-229,243-244,265,280-284,290-291,307,311
+src/renderer/src/components/bots/SidebarBotsSection.tsx
+  s_289666e6410474::t_8bf1edc1d52e25 55-56,101,111-112,324-326,356,390
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "516efba446393c80b16a887364d17ceac17f98b9",
+  "prompts": {},
+  "sessions": {
+    "s_289666e6410474": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d41-740f-7f32-b60d-5d68ba75100c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

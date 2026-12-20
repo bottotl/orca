@@ -1,0 +1,27 @@
+skills/baymax-work-intent/SKILL.md
+  s_289666e6410474::t_5cc68bbac931d9 30-31
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_289666e6410474::t_5cc68bbac931d9 19
+resources/skills/current-manifest.json
+  s_289666e6410474::t_a9283adb03061e 93,97,100-102
+resources/skills/released-digests.json
+  s_289666e6410474::t_faa15b7a221946 79
+vendor/jft0m-plugin-jd
+  s_289666e6410474::t_febbfa051d79f2 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "63aa2c9e1ea3b6b5b13012f830f50cd8f00f04da",
+  "prompts": {},
+  "sessions": {
+    "s_289666e6410474": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d41-740f-7f32-b60d-5d68ba75100c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

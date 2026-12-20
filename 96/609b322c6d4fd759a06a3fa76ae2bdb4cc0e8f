@@ -1,0 +1,19 @@
+config/whole-hot-map-selector-baseline.txt
+  s_309806c6c93d91::t_95379a0ac21f6f 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "96609b322c6d4fd759a06a3fa76ae2bdb4cc0e8f",
+  "prompts": {},
+  "sessions": {
+    "s_309806c6c93d91": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29372-dae3-7cf2-8416-730f46e58e12",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

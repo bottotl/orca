@@ -1,0 +1,43 @@
+src/main/oxygense/oxygense-assignment-targets.ts
+  s_289666e6410474::t_ab332242ccd1c3 8,14-18,22-27
+src/cli/workspaces/oxygense-bots.ts
+  s_289666e6410474::t_f82bc178b41dba 1,11,70-71
+  s_289666e6410474::t_4f34f3acc86242 2-10,12-15,17,21,25-26,33-34,45-49,51-52,58,60-61,67-69
+  s_289666e6410474::t_58de228bc2a2f5 16,18-20,22-24,27-32,35-44,50,53-57,59,62-66
+src/cli/workspaces/oxygense.ts
+  s_289666e6410474::t_58de228bc2a2f5 46-48,88-91
+  s_289666e6410474::t_4f34f3acc86242 1,49-60,79
+src/cli/specs/oxygense.ts
+  s_289666e6410474::t_58de228bc2a2f5 41-43
+  s_289666e6410474::t_4f34f3acc86242 19,26,32,38-40
+src/main/bots/bot-template-skills/oxygense-dispatch.ts
+  s_289666e6410474::t_58de228bc2a2f5 5-6,9,14,33-37
+  s_289666e6410474::t_1d095efde4c138 38
+src/cli/workspaces/oxygense.test.ts
+  s_289666e6410474::t_e2195d3c1661b8 1,21-30,93-151
+skills/baymax-work-intent/SKILL.md
+  s_289666e6410474::t_678c4147a9fee6 27
+  s_289666e6410474::t_58de228bc2a2f5 24-26,28-30
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_289666e6410474::t_84157c519f2595 18,28
+resources/skills/current-manifest.json
+  s_289666e6410474::t_765d06749155c3 76,80,83-85,242,246,249-251
+resources/skills/released-digests.json
+  s_289666e6410474::t_6326e76349ee92 86,192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1a91ebdc4887a74a5a9e860f1952beac7ae9fb16",
+  "prompts": {},
+  "sessions": {
+    "s_289666e6410474": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d41-740f-7f32-b60d-5d68ba75100c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}

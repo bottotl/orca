@@ -1,0 +1,25 @@
+.zcode/plans/plan-sess_4fb6fc9b-2f7b-41ed-9b55-74e8a0eb2ccf.md
+  s_289666e6410474::t_74c03bceb08aab 1-67
+src/main/zcode/structured/zcode-direct-spawn.ts
+  s_289666e6410474::t_48ab9941ae452c 1-81
+src/main/zcode/structured/zcode-protocol-connection.ts
+  s_289666e6410474::t_52c17959265d0e 9-11,32-36,166-169
+src/main/zcode/structured/zcode-structured-session-adapter.ts
+  s_289666e6410474::t_484d96f60777fd 25,59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bc4504c60a6add66f5ae15a779ef16630ae2b0ae",
+  "prompts": {},
+  "sessions": {
+    "s_289666e6410474": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d41-740f-7f32-b60d-5d68ba75100c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

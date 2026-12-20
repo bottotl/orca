@@ -1,0 +1,21 @@
+src/renderer/src/components/native-chat/NativeChatWorkReport.test.tsx
+  s_c12e8354950c83::t_dc4ed27b5fa000 1-46
+vendor/jft0m-plugin-jd
+  s_c12e8354950c83::t_bb26018817e21f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "da416201322bcad890859d47a672f730d2deb0f9",
+  "prompts": {},
+  "sessions": {
+    "s_c12e8354950c83": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d46-6527-75d3-81a9-a4306b97c43b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

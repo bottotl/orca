@@ -1,0 +1,23 @@
+src/renderer/src/components/bots/settings-view/BotSettingsRoot.tsx
+  s_c12e8354950c83::t_53e3ec7825bffe 31
+  s_c12e8354950c83::t_e48d15d2bd17f6 388
+src/renderer/src/components/bots/bot-batch-menu-policy.ts
+  s_c12e8354950c83::t_53e3ec7825bffe 3
+  s_c12e8354950c83::t_0781ac33404ea9 111-113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c4c658644763f5a9808409b0394e77cfad945bdf",
+  "prompts": {},
+  "sessions": {
+    "s_c12e8354950c83": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d46-6527-75d3-81a9-a4306b97c43b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

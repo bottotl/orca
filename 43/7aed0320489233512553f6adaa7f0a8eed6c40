@@ -1,0 +1,61 @@
+src/main/bots/bot-digital-avatar-dismissal.ts
+  s_667d2d5cbd962b::t_78163d02780aa0 1-28
+src/main/bots/bot-digital-avatar-jdme-groups.ts
+  s_6f3bce3eccd058::t_dd9404ec399186 170-195,249-262,265-266
+src/main/runtime/rpc/methods/bots.ts
+  s_6f3bce3eccd058::t_a7661aa56e1e2e 9,42-44,170-177,179,182-189
+src/renderer/src/components/bots/BotCreationMenu.tsx
+  s_6f3bce3eccd058::t_50aaa5815f1361 3-12,40,55-56,133-138
+src/renderer/src/components/bots/BotRowContextMenu.tsx
+  s_6f3bce3eccd058::t_59c21cbd0a2360 220,232-234
+src/renderer/src/components/bots/DeleteDigitalAvatarFacts.tsx
+  s_667d2d5cbd962b::t_483912bc2e7a92 1-41
+src/renderer/src/components/bots/SidebarBotsSection.tsx
+  s_6f3bce3eccd058::t_95f812f8ef4883 10-11,292-294
+src/renderer/src/components/bots/create-digital-avatar.ts
+  s_6f3bce3eccd058::t_47506c36c2dea2 1-33
+src/renderer/src/components/bots/settings-view/BotSettingsRoot.tsx
+  s_6f3bce3eccd058::t_b9eb92d49037f4 390
+src/renderer/src/components/bots/use-delete-bot.ts
+  s_667d2d5cbd962b::t_052c6dfb310750 13,72-96
+src/renderer/src/i18n/locales/en.json
+  s_6f3bce3eccd058::t_2b9f23cc57370e 35236-35243,35407-35409
+src/renderer/src/i18n/locales/zh.json
+  s_6f3bce3eccd058::t_2ff403925a1c22 31849-31856,33693-33695
+src/shared/bots/bot-digital-avatar.ts
+  s_6244a6d92843ba::t_b55403325e68b5 24-25
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_6244a6d92843ba::t_7bd75c1a05f103 619,1968
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "437aed0320489233512553f6adaa7f0a8eed6c40",
+  "prompts": {},
+  "sessions": {
+    "s_6244a6d92843ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a296ba-bda2-7720-bf25-049f46c44b10",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_667d2d5cbd962b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a296b6-32c0-7513-a2bc-f1deaf4761f1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_6f3bce3eccd058": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2968b-2fca-79e1-97b6-e372159f69f2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

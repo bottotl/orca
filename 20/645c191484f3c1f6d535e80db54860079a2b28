@@ -1,0 +1,35 @@
+src/main/skills/dong/dong-development-cli.ts
+  s_2f474b15334e8f::t_76481fc46b0c43 38,127-130,187,221-222
+src/main/skills/dong/dong-development.test.ts
+  s_4d97f9260a5444::t_f275a9220b0d0a 23-28,223,228-236,239,246
+src/main/skills/dong/dong-development.ts
+  s_2f474b15334e8f::t_eec2a85836c96e 7,17,23,68,89,97,102,132-133,226,235
+src/main/work-steward/__tests__/work-turn.test.ts
+  s_2f474b15334e8f::t_e63bff87c2fcc7 187-188,201,207
+src/main/work-steward/work-turn-hook.ts
+  s_2f474b15334e8f::t_36ea4c51dfe637 62-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "20645c191484f3c1f6d535e80db54860079a2b28",
+  "prompts": {},
+  "sessions": {
+    "s_2f474b15334e8f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29828-eb9e-7810-9b90-63c8d3201d8c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_4d97f9260a5444": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2989c-cf6d-7430-b673-0c57c2bc4b18",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

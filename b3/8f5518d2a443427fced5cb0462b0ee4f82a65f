@@ -1,0 +1,27 @@
+src/main/work-steward/work-turn-runtime.ts
+  s_85ed95b6bb11f8::t_4b10805211d04c 1-43
+src/main/core-desktop/desktop-core-composition.ts
+  s_85ed95b6bb11f8::t_4b10805211d04c 1,241
+src/main/core-desktop/desktop-core-shutdown.ts
+  s_85ed95b6bb11f8::t_4b10805211d04c 1,64
+src/main/work-steward/work-steward-worker.ts
+  s_85ed95b6bb11f8::t_4b10805211d04c 69
+src/main/work-steward/work-steward-runtime.ts
+  s_85ed95b6bb11f8::t_4b10805211d04c 1,29,115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b38f5518d2a443427fced5cb0462b0ee4f82a65f",
+  "prompts": {},
+  "sessions": {
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

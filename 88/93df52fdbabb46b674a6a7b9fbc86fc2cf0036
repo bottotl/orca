@@ -1,0 +1,24 @@
+src/packages/dots-light-home/src/joycode/fake-joycode-app-server.test-support.mjs
+  s_0146dc6e5d6c58::t_2501b08adf1adc 92-94,196
+src/packages/dots-light-home/src/joycode/joycode-turn-driver.test.ts
+  s_0146dc6e5d6c58::t_2501b08adf1adc 1-2,172,174-180,183,186,190,194-218
+  s_0146dc6e5d6c58::t_84d35ecec1c767 219
+src/packages/dots-light-home/src/joycode/fake-joycode-launch.test-support.ts
+  s_0146dc6e5d6c58::t_2501b08adf1adc 27-28,64,67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8893df52fdbabb46b674a6a7b9fbc86fc2cf0036",
+  "prompts": {},
+  "sessions": {
+    "s_0146dc6e5d6c58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a297e4-7f0b-77c0-bf8f-0417864f70ea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

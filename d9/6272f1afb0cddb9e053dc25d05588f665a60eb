@@ -1,0 +1,37 @@
+src/renderer/src/components/status-bar/InboxCreateSteward.tsx
+  s_051e808af66db8::t_5b0f29b856f0e0 84
+  s_051e808af66db8::t_48d9ba9de89162 1-7,22,27-48,50-55,58-65,68
+  s_051e808af66db8::t_2d85ea630ed7f1 23-26,49,67,79-83
+  s_051e808af66db8::t_4e2c42d8d2bde2 66
+src/renderer/src/components/bots/settings-view/BotWorkStewardSettingsGroup.tsx
+  s_051e808af66db8::t_48d9ba9de89162 63-66,68-69,73,81,190-208
+  s_051e808af66db8::t_e781a27f6a9a11 67
+src/renderer/src/i18n/locales/zh.json
+  s_051e808af66db8::t_48d9ba9de89162 36121-36123
+src/renderer/src/components/bots/BotWorkStewardDialog.tsx
+  s_051e808af66db8::t_48d9ba9de89162 5,9-11,13-14,21,34
+src/renderer/src/components/status-bar/StatusBarInbox.tsx
+  s_051e808af66db8::t_9681ef1d1dadb1 34-36,40-44
+src/renderer/src/components/bots/NewBotDialog.test.tsx
+  s_051e808af66db8::t_b4a0364fadceff 772-814
+src/renderer/src/i18n/locales/en.json
+  s_051e808af66db8::t_48d9ba9de89162 40947-40949
+src/renderer/src/components/bots/templates/TemplateCreateDialog.tsx
+  s_051e808af66db8::t_48d9ba9de89162 13,25,66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d96272f1afb0cddb9e053dc25d05588f665a60eb",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}

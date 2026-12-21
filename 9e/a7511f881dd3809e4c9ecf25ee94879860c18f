@@ -1,0 +1,50 @@
+src/shared/inbox-history.ts
+  s_051e808af66db8::t_20dcffb97825ce 69,97-98
+src/renderer/src/components/status-bar/StatusBarInbox.tsx
+  s_051e808af66db8::t_5b0f29b856f0e0 16,22,26-28,30-31,34-38,42-45,49-62,66,68-80,96-101,103-107,111-115,119-120,122,124-126,128-131,133-139,141,143-150,153-232,234-252
+  s_051e808af66db8::t_01f7a8edecaf1d 23-25,39-41,46-48,108-110,127,132
+  s_051e808af66db8::t_e1ed22c859b1fd 1-2,5,7,9-12,14-15,21,32-33
+src/renderer/src/components/status-bar/use-inbox.ts
+  s_051e808af66db8::t_5b0f29b856f0e0 51-57,59,126-128,153-159,208-209
+  s_051e808af66db8::t_01f7a8edecaf1d 177-179
+  s_051e808af66db8::t_20dcffb97825ce 125,176,180-181,183
+src/renderer/src/components/status-bar/inbox-preview.ts
+  s_051e808af66db8::t_5b0f29b856f0e0 4-6,10-12,16-17
+  s_051e808af66db8::t_e1ed22c859b1fd 1-3,18
+  s_051e808af66db8::t_01f7a8edecaf1d 7-9,13-15
+src/renderer/src/i18n/locales/en.json
+  s_051e808af66db8::t_20dcffb97825ce 40942-40947
+src/renderer/src/components/status-bar/InboxSteward.tsx
+  s_051e808af66db8::t_5b0f29b856f0e0 1-19,23-24,28-37,41-53,57-65
+  s_051e808af66db8::t_01f7a8edecaf1d 20-22,25-27,38-40,54-56
+src/renderer/src/i18n/locales/zh.json
+  s_051e808af66db8::t_20dcffb97825ce 36116-36121
+src/shared/inbox-history.test.ts
+  s_051e808af66db8::t_20dcffb97825ce 9,18,21,42,62
+src/renderer/src/components/status-bar/InboxPanel.tsx
+  s_051e808af66db8::t_5b0f29b856f0e0 19-21,32-36,124-131
+  s_051e808af66db8::t_20dcffb97825ce 1-18,22-31,37-123,132-295
+src/renderer/src/components/status-bar/StatusBarInbox.test.tsx
+  s_051e808af66db8::t_d5bb7196580a7f 3-7,10-24,26-57
+  s_051e808af66db8::t_06df4cc9da598a 1-2,8-9,25
+src/renderer/src/components/status-bar/InboxCreateSteward.tsx
+  s_051e808af66db8::t_5b0f29b856f0e0 1-27
+src/renderer/src/components/bots/NewBotDialog.test.tsx
+  s_051e808af66db8::t_f60ef20797639d 25,64-66,743-771
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9ea7511f881dd3809e4c9ecf25ee94879860c18f",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+src/packages/dots-light-home/src/toolbox-skills.ts
+  s_0146dc6e5d6c58::t_a7072b1da0ae38 78-87
+src/shared/dots-native-session.ts
+  s_0146dc6e5d6c58::t_a7072b1da0ae38 158-159
+src/renderer/src/components/dots/use-dots-native-composer.ts
+  s_0146dc6e5d6c58::t_a7072b1da0ae38 198-202,205-208
+  s_0146dc6e5d6c58::t_676dd7b2bbb087 209-211
+  s_0146dc6e5d6c58::t_83dbfd9df683ea 212-221
+src/renderer/src/components/dots/DotsCloudBotConversation.tsx
+  s_0146dc6e5d6c58::t_a7072b1da0ae38 77
+src/packages/dots-light-home/src/control/home.ts
+  s_0146dc6e5d6c58::t_a7072b1da0ae38 17,117
+src/packages/dots-light-home/src/conversation/conversation-session.ts
+  s_0146dc6e5d6c58::t_7edf56ce0b710a 182-184
+  s_0146dc6e5d6c58::t_abb0bfe6919bce 7,53-54,88,94,331
+src/packages/dots-light-home/src/conversation/conversation-events.ts
+  s_0146dc6e5d6c58::t_3b432e8b452914 96
+  s_0146dc6e5d6c58::t_ad0b23a59c3b5f 103-107
+src/packages/dots-light-home/src/light-home.ts
+  s_0146dc6e5d6c58::t_a7072b1da0ae38 31
+  s_0146dc6e5d6c58::t_3b432e8b452914 263-266
+src/renderer/src/components/dots/DotsNativeChat.tsx
+  s_0146dc6e5d6c58::t_a7072b1da0ae38 148
+src/packages/dots-light-home/src/service/dots-light-service.ts
+  s_0146dc6e5d6c58::t_3b432e8b452914 30,128-129,290
+src/packages/dots-light-home/src/light-home.test.ts
+  s_0146dc6e5d6c58::t_fd2c0f8819cb02 260-269
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6f39cb2af3e8f25763c9ef95407909b6deeacea1",
+  "prompts": {},
+  "sessions": {
+    "s_0146dc6e5d6c58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a297e4-7f0b-77c0-bf8f-0417864f70ea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+src/packages/dots-light-home/image/Dockerfile.connected
+  s_0146dc6e5d6c58::t_5a73fdd054e436 4-6
+baymax-release/jenkins/build-connected.sh
+  s_0146dc6e5d6c58::t_5a73fdd054e436 34-36,40
+vendor/jdme-robot
+  s_0146dc6e5d6c58::t_bc3b2ccc848907 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0eb6d9b2adbe1a2bdbfef37fd63a704299ad62c5",
+  "prompts": {},
+  "sessions": {
+    "s_0146dc6e5d6c58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a297e4-7f0b-77c0-bf8f-0417864f70ea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

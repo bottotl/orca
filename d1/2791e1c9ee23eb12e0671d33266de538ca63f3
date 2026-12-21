@@ -1,0 +1,21 @@
+config/jenkins/baymax/connected-release.json
+  s_97b9b3d244d731::t_b1f7cbeae6e9ba 7
+vendor/jdme-robot
+  s_97b9b3d244d731::t_b1c569db1a7619 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d12791e1c9ee23eb12e0671d33266de538ca63f3",
+  "prompts": {},
+  "sessions": {
+    "s_97b9b3d244d731": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2990e-cb7d-7fa2-95bc-8dc5deeee11b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+src/packages/dots-light-home/src/service/home-listeners.ts
+  s_97b9b3d244d731::t_02d376aa7ba130 56-60
+src/packages/dots-light-home/src/service/home-maintenance.test.ts
+  s_97b9b3d244d731::t_02d376aa7ba130 1-80
+src/packages/dots-light-home/src/service/home-maintenance.ts
+  s_97b9b3d244d731::t_02d376aa7ba130 29-30,45,50,70-98
+vendor/jdme-robot
+  s_97b9b3d244d731::t_f897647069f4a4 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "da3a24434ee01999ceb7390f20b828ad28ef888a",
+  "prompts": {},
+  "sessions": {
+    "s_97b9b3d244d731": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2990e-cb7d-7fa2-95bc-8dc5deeee11b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

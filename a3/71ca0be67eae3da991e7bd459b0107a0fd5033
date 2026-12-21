@@ -1,0 +1,29 @@
+src/main/ipc/pa/inbox-business.ts
+  s_051e808af66db8::t_5ce2eb3071ce92 6-9,18-21,34-43,61-81,101
+src/main/node-runtime/jingme-unread-summary.ts
+  s_051e808af66db8::t_b48ca681af17fd 71-79,82-92,95,97,111-123,126-127
+src/renderer/src/components/status-bar/StatusBarInbox.tsx
+  s_051e808af66db8::t_85e8ecfda0075f 105,108,122-124,245,254-277
+src/renderer/src/components/status-bar/use-inbox.ts
+  s_051e808af66db8::t_4284465586016b 1,76-84
+src/renderer/src/i18n/locales/en.json
+  s_051e808af66db8::t_53cd6b29dfb9fa 40936-40938,40943-40944
+src/renderer/src/i18n/locales/zh.json
+  s_051e808af66db8::t_377e08708a35f5 36110-36112,36117-36118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a371ca0be67eae3da991e7bd459b0107a0fd5033",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

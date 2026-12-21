@@ -1,0 +1,21 @@
+src/main/node-runtime/jingme-unread-summary.ts
+  s_051e808af66db8::t_8659998edcfc19 56-58,60,74,81-85
+src/renderer/src/components/status-bar/use-jd-tools-health.ts
+  s_051e808af66db8::t_035c52f11bb4ad 83-84,87-88,131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d9cb08b9a3f634b11216c3018aab0da9a5549c89",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

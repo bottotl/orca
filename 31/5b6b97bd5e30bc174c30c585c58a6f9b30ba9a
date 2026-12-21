@@ -1,0 +1,22 @@
+src/shared/inbox-history.test.ts
+  s_051e808af66db8::t_f2a2b8b7ed91ec 70-81
+  s_051e808af66db8::t_6d798904c22407 82-86
+src/shared/inbox-history.ts
+  s_051e808af66db8::t_f2a2b8b7ed91ec 12,27-31,33,104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "315b6b97bd5e30bc174c30c585c58a6f9b30ba9a",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

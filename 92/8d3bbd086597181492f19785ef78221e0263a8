@@ -1,0 +1,19 @@
+src/main/menu/app-menu-selection-item.ts
+  s_b3ff7257cf8c9c::t_b6bca51d33d8ce 5,17-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "928d3bbd086597181492f19785ef78221e0263a8",
+  "prompts": {},
+  "sessions": {
+    "s_b3ff7257cf8c9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2988d-7c2e-7a52-bf72-78ea8d128945",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

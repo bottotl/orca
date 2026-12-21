@@ -1,0 +1,55 @@
+docs/design/jdme-summary-source.md
+  s_97b9b3d244d731::t_5d92790f2a81b0 21,23
+resources/skills/current-manifest.json
+  s_051e808af66db8::t_fcea3e3e397b16 343,347,350-352
+resources/skills/released-digests.json
+  s_051e808af66db8::t_336972e956eed1 238-239
+skills/joyme-bridge/SKILL.md
+  s_97b9b3d244d731::t_0680683da018d7 4-5,16,34-37,142-156,160,162,345-348,398-402,433
+src/main/node-runtime/jd-tool-setup.ts
+  s_051e808af66db8::t_92bae104d34dba 4,153
+src/main/node-runtime/jingme-bot-bridge.ts
+  s_051e808af66db8::t_9d78cb4cc24e46 84
+src/main/node-runtime/jingme-python.ts
+  s_051e808af66db8::t_9a289afe2eee2c 20
+src/main/node-runtime/jingme-unread-summary.ts
+  s_051e808af66db8::t_b58f239e217113 4,18,20-26,31-35,42,109,129,152,164,167-178
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_051e808af66db8::t_a6d44a488a16f6 34
+src/packages/dots-light-home/image/Dockerfile.tools
+  s_051e808af66db8::t_68642e35ccdee7 10-12
+src/packages/dots-light-home/image/baymax
+  s_051e808af66db8::t_d77920fa43d280 6
+src/renderer/src/components/status-bar/StatusBarInbox.tsx
+  s_051e808af66db8::t_0eb9fd264cc2e8 107
+src/renderer/src/i18n/locales/en.json
+  s_051e808af66db8::t_3e243b0f50e1d7 40943
+src/renderer/src/i18n/locales/zh.json
+  s_051e808af66db8::t_adf3b3c04db150 36117
+vendor/jft0m-plugin-jd
+  s_051e808af66db8::t_763d0144b59eac 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8d21abc3b2c51fc9c383952fa020defa7a66082b",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_97b9b3d244d731": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2990e-cb7d-7fa2-95bc-8dc5deeee11b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

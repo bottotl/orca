@@ -1,0 +1,25 @@
+src/packages/dots-light-home/src/service/home-maintenance.ts
+  s_97b9b3d244d731::t_3f9371e5e85b91 29,71-73,93
+  s_97b9b3d244d731::t_950e55e53f7ae8 30,45,50,70,74-92,94-96
+src/packages/dots-light-home/src/service/home-listeners.ts
+  s_97b9b3d244d731::t_950e55e53f7ae8 56-60
+src/packages/dots-light-home/src/service/home-maintenance.test.ts
+  s_97b9b3d244d731::t_3f9371e5e85b91 72
+  s_97b9b3d244d731::t_4ea39c825ace26 1-71,73-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "758d8b0c576b39ec1a6a73008254c83c620c170a",
+  "prompts": {},
+  "sessions": {
+    "s_97b9b3d244d731": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2990e-cb7d-7fa2-95bc-8dc5deeee11b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+src/renderer/src/web/CloudSkillWorkshopShell.device-leaderboard.test.tsx
+  s_4d97f9260a5444::t_f58d8d3ae992d4 44,58,143-152,156-162
+src/renderer/src/web/SkillOpsOverview.tsx
+  s_4d97f9260a5444::t_1cab612eda245c 1-11,33,44,54-55,160,166-179,300-328
+src/shared/rpc-contract/skills/skill-workshop-cloud-params.ts
+  s_4d97f9260a5444::t_252df41afe5ef8 120-122
+src/renderer/src/i18n/locales/en.json
+  s_0146dc6e5d6c58::t_c06099dfd2e729 44201-44202
+src/renderer/src/i18n/locales/zh.json
+  s_0146dc6e5d6c58::t_3ab3421f6e23f8 38869-38870
+src/renderer/src/web/WorkshopBoard.tsx
+  s_0146dc6e5d6c58::t_f2a57baec94ca6 228
+src/renderer/src/web/use-workshop-usage.ts
+  s_0146dc6e5d6c58::t_0936f63266b835 22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a6af50feeb7cca981a5a7a4efd274ceb48a74557",
+  "prompts": {},
+  "sessions": {
+    "s_0146dc6e5d6c58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a297e4-7f0b-77c0-bf8f-0417864f70ea",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_4d97f9260a5444": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2989c-cf6d-7430-b673-0c57c2bc4b18",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

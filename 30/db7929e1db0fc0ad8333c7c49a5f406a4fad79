@@ -1,0 +1,35 @@
+src/renderer/src/components/bots/SidebarBotsSection.tsx
+  s_051e808af66db8::t_26f6848a9cfeb5 1-2,100,251,320,324,392
+src/main/work-steward/steward-identity.ts
+  s_662a454577f44e::t_f64769d1fa2aef 31,33,35,79,82,84
+src/renderer/src/components/dots/use-dots-light-bots.ts
+  s_662a454577f44e::t_7d46119d20300f 47-49,53,134,138,224
+src/renderer/src/components/bots/AccountSteward.tsx
+  s_662a454577f44e::t_949f272dc72be1 2-10,15-17,19-20,23,29,63-93
+src/preload/api/jd-sso-api.ts
+  s_662a454577f44e::t_81e823ac25cc4a 10-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "30db7929e1db0fc0ad8333c7c49a5f406a4fad79",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_662a454577f44e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2988d-65ad-7c90-bc0d-3cb7e7904ddf",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

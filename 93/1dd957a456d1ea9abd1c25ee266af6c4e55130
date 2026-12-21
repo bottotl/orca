@@ -1,0 +1,21 @@
+src/renderer/src/components/dots/light-home-catalog.ts
+  s_051e808af66db8::t_3a90e6b01e7ee1 71-73,82,87
+src/renderer/src/components/dots/use-dots-light-bots.ts
+  s_051e808af66db8::t_16e6098025032f 18,50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "931dd957a456d1ea9abd1c25ee266af6c4e55130",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

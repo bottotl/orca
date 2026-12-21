@@ -1,0 +1,52 @@
+src/cli/skills/skill-dong-command.ts
+  s_85ed95b6bb11f8::t_0b77f5a7c7cc68 36-77,97-146,148,171,179
+  s_85ed95b6bb11f8::t_4c7671d1c9823c 33-35
+  s_85ed95b6bb11f8::t_9d3ccbc6bff27a 78-80,94-96
+  s_85ed95b6bb11f8::t_259df45d2769e4 147
+  s_85ed95b6bb11f8::t_71277bdfc685e5 149-151,168-170
+  s_85ed95b6bb11f8::t_280c31be878d42 172-174,176-178
+  s_85ed95b6bb11f8::t_5c5c90df92655b 180
+  s_85ed95b6bb11f8::t_a8a39a7f4899e8 1-32,81-93,152-167,175
+src/main/skills/dong/dong-managed-call.ts
+  s_85ed95b6bb11f8::t_0b77f5a7c7cc68 21-23,26-28,31-33,38-40
+  s_85ed95b6bb11f8::t_a761cb569c745a 1-20,24-25,29-30,34-37,41-50
+  s_85ed95b6bb11f8::t_822b0952e5df9f 51
+src/cli/skills/skills.ts
+  s_85ed95b6bb11f8::t_a761cb569c745a 18
+src/main/skills/dong/dong-skill-usage.ts
+  s_85ed95b6bb11f8::t_a761cb569c745a 24
+  s_85ed95b6bb11f8::t_0b77f5a7c7cc68 67-69
+src/cli/dispatch/handler-group-manifest.ts
+  s_85ed95b6bb11f8::t_a761cb569c745a 272
+src/main/codex/structured/acquisition/codex-structured-acquisition-notification.ts
+  s_85ed95b6bb11f8::t_a761cb569c745a 44
+src/cli/skills/skill-dong-command.test.ts
+  s_85ed95b6bb11f8::t_0b77f5a7c7cc68 32,34-67,70
+  s_85ed95b6bb11f8::t_6e1bcf13575e15 29-31
+  s_85ed95b6bb11f8::t_897650d54b181c 33
+  s_85ed95b6bb11f8::t_ca1baa0260a15a 68-69
+  s_85ed95b6bb11f8::t_29615b2b5b16bc 71-73
+  s_85ed95b6bb11f8::t_434337b71251d9 1-28,74-91
+src/cli/specs/skills.ts
+  s_85ed95b6bb11f8::t_a761cb569c745a 17-35
+src/main/skills/dong/dong-skill-runtime-reporter.ts
+  s_85ed95b6bb11f8::t_a761cb569c745a 1,50-51,56
+src/main/native-chat/native-chat-skill-roots.ts
+  s_85ed95b6bb11f8::t_11905ad33ec619 70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "087a565746b0498c0fdca1eab6e17544f91b9a4a",
+  "prompts": {},
+  "sessions": {
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

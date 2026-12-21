@@ -1,0 +1,25 @@
+src/cli/skills/bundled-skill-guides.ts
+  s_85ed95b6bb11f8::t_cca47fb4239b37 3884-3889,3941-3943
+src/cli/skills/guides/baymax-work-intent.md
+  s_85ed95b6bb11f8::t_cca47fb4239b37 28-33,85-87
+skills/baymax-work-intent/SKILL.md
+  s_85ed95b6bb11f8::t_cca47fb4239b37 28-33,85-87
+src/shared/bundled-skill-install-projections.ts
+  s_85ed95b6bb11f8::t_cca47fb4239b37 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bef3be68489c5df5dc9a042dbad3f873d11845c0",
+  "prompts": {},
+  "sessions": {
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

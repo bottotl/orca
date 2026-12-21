@@ -1,0 +1,49 @@
+src/renderer/src/components/dots/use-dots-local-source.ts
+  s_0146dc6e5d6c58::t_616197dfaf1f64 2-3,5,19,47,50-68,73-74,83,87-90
+  s_0146dc6e5d6c58::t_9b31176684f410 14
+  s_0146dc6e5d6c58::t_1f753ac0fb563f 1,48-49
+src/renderer/src/components/dots/sidebar/DotsLocalSourceList.tsx
+  s_0146dc6e5d6c58::t_9b31176684f410 93-101
+  s_0146dc6e5d6c58::t_1f753ac0fb563f 1,73-90
+  s_0146dc6e5d6c58::t_616197dfaf1f64 2-4,14,22,40,42-44,65-69,71-72,92,102-116
+src/renderer/src/dabai-dots.tsx
+  s_0146dc6e5d6c58::t_4d3e937123035a 307
+  s_0146dc6e5d6c58::t_616197dfaf1f64 129-134,265
+src/renderer/src/components/bots/bot-avatar-status-badge.tsx
+  s_0146dc6e5d6c58::t_bfd6ade172b290 38,51
+  s_0146dc6e5d6c58::t_a7999c4b0b5354 37,47,90,100
+src/renderer/src/components/bots/BotRow.tsx
+  s_0146dc6e5d6c58::t_e53a397d40e1ca 109-112,116-118,355-357
+  s_0146dc6e5d6c58::t_906cbf4f63bb70 62,113-115
+src/renderer/src/components/dots/DotsLocalBotConversation.tsx
+  s_0146dc6e5d6c58::t_616197dfaf1f64 1,26,57,63-68
+src/renderer/src/components/bots/AccountSteward.tsx
+  s_0146dc6e5d6c58::t_9b31176684f410 1,55-60,64,70,105,110,116
+  s_0146dc6e5d6c58::t_616197dfaf1f64 102-104,106-109,111-112,114-115,117-123
+src/renderer/src/components/bots/BotSearchResultRow.tsx
+  s_0146dc6e5d6c58::t_aae3056762be13 32,283
+src/renderer/src/lib/bot-catalog-sidebar-visibility.ts
+  s_0146dc6e5d6c58::t_e53a397d40e1ca 1,14-26
+src/renderer/src/components/bots/bot-avatar-status-badge.fixture.tsx
+  s_0146dc6e5d6c58::t_a7999c4b0b5354 9-17,25
+src/renderer/src/components/bots/BotSidebarRow.tsx
+  s_0146dc6e5d6c58::t_bfd6ade172b290 17
+src/renderer/src/lib/bot-host-listing.ts
+  s_0146dc6e5d6c58::t_47ac48739f99a6 1,300-302
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "54c8e126ca89d113c3c9722e291b53c59815e911",
+  "prompts": {},
+  "sessions": {
+    "s_0146dc6e5d6c58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a297e4-7f0b-77c0-bf8f-0417864f70ea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

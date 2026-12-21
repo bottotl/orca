@@ -1,0 +1,31 @@
+src/main/work-steward/__tests__/work-turn.test.ts
+  s_034cb21546cae0::t_3cc7e5028eea3a 245-257
+  s_034cb21546cae0::t_5ef529df09c2ad 258-260
+  s_85ed95b6bb11f8::t_341c2414d301c4 1,261-280
+src/main/skills/dong/dong-development-cli.ts
+  s_85ed95b6bb11f8::t_c517e5082a37c1 2,81-83,103-117,119-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c6ae68d386c662154d61dcc5b432ab476ec61439",
+  "prompts": {},
+  "sessions": {
+    "s_034cb21546cae0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e7c8db14-2908-4d2d-aa50-e50441c04a28",
+        "model": "glm-5.3"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

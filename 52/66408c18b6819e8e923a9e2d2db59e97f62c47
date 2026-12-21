@@ -1,0 +1,39 @@
+src/main/ipc/pa/home-pa-ipc.ts
+  s_662a454577f44e::t_fb5201feab07eb 26-27
+src/main/ipc/pa/inbox-business.ts
+  s_662a454577f44e::t_f2d7828a68214b 11-14,24-32,39-47
+src/main/node-runtime/jingme-unread-summary.ts
+  s_4d97f9260a5444::t_98c770e6d0191e 2-3,76-85,105-106
+src/renderer/src/components/status-bar/StatusBarInbox.tsx
+  s_662a454577f44e::t_06f247568df778 105-108,113,123-127,266
+src/renderer/src/components/status-bar/use-inbox.ts
+  s_662a454577f44e::t_9804016e97e029 1,57,76-85,91-94,98,127,130
+src/renderer/src/i18n/locales/en.json
+  s_662a454577f44e::t_d7a84507cdcf15 40943,40945
+src/renderer/src/i18n/locales/zh.json
+  s_662a454577f44e::t_3ae877da5aaae5 36117,36119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5266408c18b6819e8e923a9e2d2db59e97f62c47",
+  "prompts": {},
+  "sessions": {
+    "s_4d97f9260a5444": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2989c-cf6d-7430-b673-0c57c2bc4b18",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_662a454577f44e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2988d-65ad-7c90-bc0d-3cb7e7904ddf",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

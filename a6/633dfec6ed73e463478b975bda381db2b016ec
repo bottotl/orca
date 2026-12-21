@@ -1,0 +1,39 @@
+src/shared/bundled-skill-install-projections.ts
+  s_85ed95b6bb11f8::t_cca47fb4239b37 23
+src/cli/skills/bundled-skill-guides.ts
+  s_85ed95b6bb11f8::t_cca47fb4239b37 3884-3889,3941-3943
+src/cli/skills/guides/baymax-work-intent.md
+  s_85ed95b6bb11f8::t_cca47fb4239b37 28-33,85-87
+skills/baymax-work-intent/SKILL.md
+  s_85ed95b6bb11f8::t_cca47fb4239b37 28-33,85-87
+resources/skills/current-manifest.json
+  s_289666e6410474::t_a9283adb03061e 93,97,100-102
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_289666e6410474::t_5cc68bbac931d9 19
+resources/skills/released-digests.json
+  s_85ed95b6bb11f8::t_bacdbd791b3a11 87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a6633dfec6ed73e463478b975bda381db2b016ec",
+  "prompts": {},
+  "sessions": {
+    "s_289666e6410474": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d41-740f-7f32-b60d-5d68ba75100c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+src/main/bots/bot-own-skills-turn-sync.test.ts
+  s_53549e9b1339d1::t_88a15c98a39cd9 199-209,212-214
+  s_53549e9b1339d1::t_ca9bda8ad95a30 210-211
+  s_53549e9b1339d1::t_e788e21e2c3d8f 215-217
+src/main/bots/bot-own-skills-turn-sync.ts
+  s_53549e9b1339d1::t_2f3951dc4cd00c 8,249
+src/main/bots/bot-own-skills.ts
+  s_85ed95b6bb11f8::t_04b59cbf452fbf 180-184,189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4e6dbeab0a627e7105456d2fb20b5f2c42d6992c",
+  "prompts": {},
+  "sessions": {
+    "s_53549e9b1339d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29870-6efc-7c01-920d-84c5dd3d7c81",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

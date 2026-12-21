@@ -1,0 +1,29 @@
+src/main/ipc/pa/inbox-business.ts
+  s_051e808af66db8::t_9cabda4749b887 11,22-23,71,75
+src/main/xingyun/local-xingyun-cli.ts
+  s_662a454577f44e::t_bc8656d167f601 1-2,11-18,20-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ecb994e0a0edb2518a1d2537388503c2f8299e45",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_662a454577f44e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2988d-65ad-7c90-bc0d-3cb7e7904ddf",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

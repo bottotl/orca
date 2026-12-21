@@ -1,0 +1,33 @@
+src/main/skills/dong/dong-development.ts
+  s_85ed95b6bb11f8::t_1f7fdaea339c22 16,18,81-85,87-101,130-135,179,182,185-191,203,206,226-228,235
+  s_85ed95b6bb11f8::t_c90e624b6f99ba 21,86,102-103,115,178,204-205
+src/main/usage/session-usage-hooks.ts
+  s_85ed95b6bb11f8::t_1f7fdaea339c22 62-64
+src/main/work-steward/work-turn-hook.ts
+  s_85ed95b6bb11f8::t_c90e624b6f99ba 83-86
+  s_85ed95b6bb11f8::t_1f7fdaea339c22 73-82,87-95,117,127-135
+src/main/skills/dong/dong-development.test.ts
+  s_85ed95b6bb11f8::t_144524ba656ea6 49,51-53,57-63,186,190-192,224-226
+  s_85ed95b6bb11f8::t_1f7fdaea339c22 174-185,187-189,193-223,227-265
+src/main/work-steward/work-turn.ts
+  s_85ed95b6bb11f8::t_1f7fdaea339c22 149,153-164
+  s_85ed95b6bb11f8::t_c90e624b6f99ba 150-152
+src/main/skills/dong/dong-development-cli.ts
+  s_85ed95b6bb11f8::t_1f7fdaea339c22 7,118-141,149-154,175-177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "39049e56b2612deb648616406cce82f8ba33f53e",
+  "prompts": {},
+  "sessions": {
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/renderer/src/components/bots/AccountSteward.tsx
+  s_2d99617799b4b5::t_fe427c137fbdb2 30-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3ab0e62c1756294887f7b0318c3e2fa990b1dd42",
+  "prompts": {},
+  "sessions": {
+    "s_2d99617799b4b5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a296aa-a721-7631-b7be-91f5d2a87ba2",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

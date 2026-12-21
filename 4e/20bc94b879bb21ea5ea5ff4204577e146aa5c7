@@ -1,0 +1,23 @@
+src/packages/dots-light-home/image/Dockerfile.connected
+  s_289666e6410474::t_5112ca464a9dba 7-8
+baymax-release/jenkins/build-connected.sh
+  s_289666e6410474::t_5112ca464a9dba 37
+src/packages/dots-light-home/image/baymax-jd
+  s_289666e6410474::t_5112ca464a9dba 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4e20bc94b879bb21ea5ea5ff4204577e146aa5c7",
+  "prompts": {},
+  "sessions": {
+    "s_289666e6410474": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d41-740f-7f32-b60d-5d68ba75100c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

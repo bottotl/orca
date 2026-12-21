@@ -1,0 +1,75 @@
+src/renderer/src/components/native-chat/composer/pickers/use-native-chat-composer-command-picker.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 64-65,68
+  s_0146dc6e5d6c58::t_d0b3e1f7ed2749 105
+src/renderer/src/components/dots/DotsCloudBotConversation.tsx
+  s_0146dc6e5d6c58::t_57dbbc3391786b 7,37,39,64-79
+  s_0146dc6e5d6c58::t_3196fd25638316 80
+src/renderer/src/components/dots/use-dots-bot-commands.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 1-73,80-125,127-130,132-197
+  s_0146dc6e5d6c58::t_d0b3e1f7ed2749 126
+  s_0146dc6e5d6c58::t_cac3cab76c710d 74-79,131
+src/packages/dots-light-home/src/conversation/home-conversation-engine.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 1,119-130,237
+src/packages/dots-light-home/src/service/home-model-catalog.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 1-41
+src/renderer/src/components/native-chat/composer/pickers/use-native-chat-composer-catalog.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 31-32,64-74,103-104
+src/renderer/src/components/native-chat/composer/pickers/use-native-chat-resume-command.ts
+  s_0146dc6e5d6c58::t_d0b3e1f7ed2749 212-218
+src/renderer/src/components/native-chat/composer/submit/native-chat-structured-composer-transport.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 31
+src/renderer/src/components/native-chat/composer/pickers/use-native-chat-side-chat-command.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 61,101-102
+src/packages/dots-light-home/src/joycode/joycode-turn-driver.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 53,93,146-150,296-312
+src/shared/dots-native-session.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 38-43,164-166
+src/packages/dots-light-home/src/service/dots-light-service.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 1-2,6,29,125-137,139-140
+src/renderer/src/components/native-chat/composer/NativeChatComposerPane.tsx
+  s_0146dc6e5d6c58::t_57dbbc3391786b 233
+src/renderer/src/components/native-chat/messages/actions/use-native-chat-side-chat.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 136
+src/packages/dots-light-home/src/joycode/joycode-thread-command.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 1-64
+src/packages/dots-light-home/src/service/session-command.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 1-57
+src/packages/dots-light-home/src/conversation/conversation-submissions.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 1,101-114
+src/renderer/src/components/dots/DotsNativeChat.tsx
+  s_0146dc6e5d6c58::t_57dbbc3391786b 144-145
+src/packages/dots-light-home/src/conversation/conversation-session.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 28-31,100-102,245,247
+src/packages/dots-light-home/src/light-home.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 263
+src/packages/dots-light-home/src/joycode/fake-joycode-app-server.test-support.mjs
+  s_0146dc6e5d6c58::t_57dbbc3391786b 65-73
+src/shared/agent-session/options/permissions/agent-session-interaction-mode.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 19-27,35,41
+src/packages/dots-light-home/src/conversation/conversation-events.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 38
+src/packages/dots-light-home/src/conversation/turn-queue.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 30-49
+src/packages/dots-light-home/src/light-home.test.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 257-264,278-286
+src/renderer/src/components/native-chat/composer/pickers/use-native-chat-picker-state.ts
+  s_0146dc6e5d6c58::t_d0b3e1f7ed2749 63,89,106,161-169
+src/renderer/src/components/dots/use-dots-native-composer.ts
+  s_0146dc6e5d6c58::t_57dbbc3391786b 1,32-33,43-44,98,190-203,244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "14c6cd421b663c8a22f9aeb644a1801a6d2bf3c2",
+  "prompts": {},
+  "sessions": {
+    "s_0146dc6e5d6c58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a297e4-7f0b-77c0-bf8f-0417864f70ea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

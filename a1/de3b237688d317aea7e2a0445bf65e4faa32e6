@@ -1,0 +1,21 @@
+src/main/bots/bot-own-skills-turn-sync.test.ts
+  s_85ed95b6bb11f8::t_c752eeb42a9cbf 120,166,201-224
+src/main/bots/fixtures/baymax-work-intent-2bc84382.txt
+  s_85ed95b6bb11f8::t_6bfe55b5d1da9f 1-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a1de3b237688d317aea7e2a0445bf65e4faa32e6",
+  "prompts": {},
+  "sessions": {
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

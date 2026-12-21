@@ -1,0 +1,18 @@
+src/main/bots/bot-digital-avatar.test.ts
+  h_851b282587dcc2 39,59
+src/renderer/src/components/bots/DeleteDigitalAvatarFacts.tsx
+  h_851b282587dcc2 1,5,9,12,18-20,23
+src/renderer/src/components/bots/SidebarBotsSection.digital-avatar.test.tsx
+  h_851b282587dcc2 4-7,38,83-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "703059c447aa70cd21e0599afdbf61a9a3a03629",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

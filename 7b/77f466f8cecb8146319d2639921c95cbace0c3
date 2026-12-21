@@ -1,0 +1,21 @@
+src/main/jd-sso/jd-tool-sso-regression.test.ts
+  s_051e808af66db8::t_2f9ba9fb27f8f6 383-411
+src/main/node-runtime/jingme-unread-summary.ts
+  s_051e808af66db8::t_de7fed66c766da 1,18-29,31-53,137-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7b77f466f8cecb8146319d2639921c95cbace0c3",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

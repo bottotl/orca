@@ -1,0 +1,49 @@
+src/renderer/src/components/dots/light-home-catalog.test.ts
+  s_209439bfce72f6::t_b28f8d69e41a68 1-175
+src/renderer/src/components/dots/light-home-catalog.ts
+  s_2f474b15334e8f::t_6bd3ff77c643d1 1-221
+src/renderer/src/dabai-dots.tsx
+  s_4d97f9260a5444::t_56377dd13a0f33 29-33,121-129,142-147,154-155,162-165,167-170,172,219-241,244,247,259-289,359-370,372-373
+src/renderer/src/components/dots/use-dots-light-bots.ts
+  s_b3ff7257cf8c9c::t_ffac00b1f58df1 1,4-11,13-22,24-30,33-38,43-44,46-54,56-59,61-62,66-69,72,85-95,97-102,104,106-107,121-122,126-128,131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b4ddde1b1c78ff3eb549dd0988576427afc4896e",
+  "prompts": {},
+  "sessions": {
+    "s_209439bfce72f6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2989b-234c-7691-b75d-802efbc46b6c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_2f474b15334e8f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29828-eb9e-7810-9b90-63c8d3201d8c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_4d97f9260a5444": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2989c-cf6d-7430-b673-0c57c2bc4b18",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b3ff7257cf8c9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2988d-7c2e-7a52-bf72-78ea8d128945",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

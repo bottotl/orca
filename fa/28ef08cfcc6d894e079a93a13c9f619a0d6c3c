@@ -1,0 +1,29 @@
+src/renderer/src/components/status-bar/StatusBarInbox.test.tsx
+  s_051e808af66db8::t_cefecdc72bf9b3 58-66
+src/renderer/src/components/status-bar/StatusBarInbox.tsx
+  s_289666e6410474::t_d2fd2b9367a429 160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fa28ef08cfcc6d894e079a93a13c9f619a0d6c3c",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_289666e6410474": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d41-740f-7f32-b60d-5d68ba75100c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

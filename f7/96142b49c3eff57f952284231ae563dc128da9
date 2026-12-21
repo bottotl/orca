@@ -1,0 +1,83 @@
+src/renderer/src/i18n/locales/en.json
+  s_051e808af66db8::t_2795b4cd2502de 40936-40944
+  s_051e808af66db8::t_88cbabedd223cf 40935
+  s_051e808af66db8::t_4d2fa9ea04efc1 40945-40947
+  s_0146dc6e5d6c58::t_0c1226eda61ff8 40948-40960,40964
+src/shared/message-inbox.test.ts
+  s_051e808af66db8::t_0b38a6c6b826dc 1-12
+  s_051e808af66db8::t_9861e526302eae 13
+src/renderer/src/components/status-bar/use-inbox.ts
+  s_051e808af66db8::t_0b38a6c6b826dc 1-45,48-53,57-79,86-99,101-116
+  s_051e808af66db8::t_2795b4cd2502de 46-47,80-85,100
+  s_051e808af66db8::t_231ee87c2b3e04 54-56
+src/main/external-conversations/inbox-deliveries.ts
+  s_051e808af66db8::t_2795b4cd2502de 4-7,23-25
+  s_051e808af66db8::t_0b38a6c6b826dc 9-22,26-39
+  s_051e808af66db8::t_2980686005ad77 1-3
+  s_051e808af66db8::t_28932338ac7707 8
+  s_051e808af66db8::t_8c69a6f175653a 40
+src/main/ipc/pa/home-pa-ipc.ts
+  s_051e808af66db8::t_0b38a6c6b826dc 1,11-27
+  s_051e808af66db8::t_09628d73259211 28-29
+src/renderer/src/components/status-bar/StatusBarInbox.tsx
+  s_051e808af66db8::t_0b38a6c6b826dc 1-2,4-13,15-18,25-28,30-78,81-91,118-168,170-199,209-227,230-263
+  s_051e808af66db8::t_2795b4cd2502de 79-80,92-117,200-208,228-229
+src/renderer/src/i18n/locales/zh.json
+  s_051e808af66db8::t_2795b4cd2502de 36110-36118
+  s_051e808af66db8::t_a46d78a4b9c1a0 36109
+  s_051e808af66db8::t_b5231a678fdae3 36119-36121
+  s_0146dc6e5d6c58::t_7ba08752d5b34a 36122-36134,36138
+src/preload/api/home-pa-api.ts
+  s_051e808af66db8::t_0b38a6c6b826dc 1,21
+  s_0146dc6e5d6c58::t_f2619f96f60c8e 11
+src/main/external-conversations/external-conversation-chat-delivery.ts
+  s_051e808af66db8::t_0b38a6c6b826dc 281-287
+  s_051e808af66db8::t_b3fb2e426b23a4 278-280
+  s_051e808af66db8::t_7a151aca68c793 288
+  s_0146dc6e5d6c58::t_825e658cb14705 2
+src/main/ipc/pa/inbox-events.ts
+  s_051e808af66db8::t_0b38a6c6b826dc 1,4-49,51-54,56-61,64-68,81-85
+  s_051e808af66db8::t_2795b4cd2502de 3,50,55,62-63,69-80
+  s_051e808af66db8::t_1bcb3574a53b52 2
+  s_051e808af66db8::t_ac4b74c4493b2f 86
+src/shared/message-inbox.ts
+  s_051e808af66db8::t_2795b4cd2502de 9-10
+  s_051e808af66db8::t_0b38a6c6b826dc 2-8,13-27
+  s_051e808af66db8::t_4b7a6e4edeb3ae 1
+  s_051e808af66db8::t_5c8201d7aad835 11-12
+  s_051e808af66db8::t_5dbedf332ac18e 28
+src/main/ipc/pa/inbox-business.ts
+  s_051e808af66db8::t_0b38a6c6b826dc 2-11,39-40,42-76,80-114
+  s_051e808af66db8::t_2795b4cd2502de 13-36,77-79
+  s_051e808af66db8::t_1782ff75002b31 1
+  s_051e808af66db8::t_9fd66ef6ff0d1a 37-38
+  s_051e808af66db8::t_6111daca08a6cf 41
+src/main/ipc/register-core-handlers/register-core-handlers.ts
+  s_0146dc6e5d6c58::t_438a8e1e4a36b3 208
+src/renderer/src/components/task-page/TaskPage.tsx
+  s_0146dc6e5d6c58::t_619a6db4cc4426 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f796142b49c3eff57f952284231ae563dc128da9",
+  "prompts": {},
+  "sessions": {
+    "s_0146dc6e5d6c58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a297e4-7f0b-77c0-bf8f-0417864f70ea",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

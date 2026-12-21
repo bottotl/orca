@@ -1,0 +1,53 @@
+src/renderer/src/components/onex/use-onex-messages.ts
+  s_051e808af66db8::t_f16522a3ee53f7 22
+  s_051e808af66db8::t_1ad5c49cb1beb0 17-18
+  s_051e808af66db8::t_e1085efc470d09 1-16,19-21,23-31
+src/renderer/src/components/status-bar/StatusBarInbox.tsx
+  s_051e808af66db8::t_446f9c142913f7 1-39
+src/renderer/src/store/slices/ui/ui-slice-contract-core.ts
+  s_051e808af66db8::t_352ad4d89c874e 83
+src/renderer/src/components/status-bar/StatusBarSurface.tsx
+  s_051e808af66db8::t_352ad4d89c874e 6,174
+src/renderer/src/i18n/locales/zh.json
+  s_051e808af66db8::t_7e17f69c38897a 36110-36118
+src/shared/onex-inbox.ts
+  s_051e808af66db8::t_352ad4d89c874e 52-54
+src/preload/api/projects/repos-bridge.ts
+  s_051e808af66db8::t_352ad4d89c874e 13
+src/preload/api/projects/repository-api.ts
+  s_051e808af66db8::t_352ad4d89c874e 16,63
+src/renderer/src/store/slices/ui/ui-slice-task-actions.ts
+  s_051e808af66db8::t_930e89b5478471 172-174
+src/main/onex/onex-inbox.ts
+  s_051e808af66db8::t_352ad4d89c874e 6-11,25-30,32-36,38-42,49-54,131,133-139
+  s_051e808af66db8::t_dd5c98ebbd51bd 31,37
+src/renderer/src/components/task-page/TaskMessageInbox.tsx
+  s_051e808af66db8::t_1ad5c49cb1beb0 1,46
+  s_051e808af66db8::t_e113118b13678a 2-45,47-79
+src/main/ipc/onex-import.ts
+  s_051e808af66db8::t_352ad4d89c874e 3,15-16
+src/renderer/src/i18n/locales/en.json
+  s_051e808af66db8::t_b87923d71eb79d 40936-40944
+src/renderer/src/components/task-page/TaskPage.tsx
+  s_051e808af66db8::t_73effd65e134bc 44,48-50,96
+  s_051e808af66db8::t_352ad4d89c874e 45,51-55
+src/main/onex/onex-inbox.test.ts
+  s_051e808af66db8::t_352ad4d89c874e 31-42,46-50,53-55
+  s_051e808af66db8::t_059212f2d10147 43-45,51-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f20d7c4ae4d6a5da449448e6592f04934adc722f",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}

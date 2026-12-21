@@ -1,0 +1,560 @@
+src/cli/skills-mcp-server.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 16-19,29-34
+src/main/usage/skill-catalog-usage.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 284-295
+src/main/work-steward/work-turn-hook.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 62-63
+src/renderer/src/components/status-bar/use-jd-tool-install-phases.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-3,190-193
+src/packages/dots-light-home/src/dots-light-skill-cli.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-23
+src/renderer/src/components/settings/JdToolInstallGuides.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 135
+src/main/skills/cloud/platform-skill-usage-reporter.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 273-274,284
+src/main/skills/tool-center/official-git-skill-store.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-65
+src/shared/bots/bot-chat-tree-schema.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 89
+src/main/runtime/multica/team-doc-directory.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 2,23
+src/main/o2/o2-skill-client.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 41-49,178-216
+  s_97b9b3d244d731::t_8495065a240ee6 217-218
+src/main/usage/skill-papercuts.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 17,21-26,40-41,77-90,95-96,157-158,209-210,222-224
+src/renderer/src/components/bots/SidebarBotsSection.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-2,100,251,320,324,392
+src/renderer/src/dabai-dots.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 24,29-33,121-129,142-147,154-155,162,165,169-170,172,192,196-207,219-289,359-363,365-370,372-373
+mobile/modules/orca-bot-live-activity/widget/BotLiveActivityWidget.swift
+  s_97b9b3d244d731::t_e92d3be931c4b2 187,207-208,362,382,452-454,536-537
+  s_97b9b3d244d731::t_e052e547215724 538
+src/main/ipc/pa/inbox-business.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-116
+src/main/skills/cloud/skill-workshop-maintenance.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-57
+src/main/skills/bundled-skill-install/bundled-skill-plan-execution.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 108-113
+src/main/skills/tool-center/o2-federated-catalog.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-284
+mobile/src/bots/items/live-activity/sync-live-activity-tokens.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 71-86
+src/renderer/src/components/oxygense/use-oxygense-connection.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 35,38-43,182
+src/main/o2/o2-skill-service.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 3-7,20,23-27,73,80,91,94,136,139-143,148-149,161-165,212-213
+src/cli/discovery/root-help-text-primary.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 60
+src/cli/handlers/tool-center-skills.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 13,41-43,197-198
+src/main/skills/dong/dong-development.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 7,17,23,68,89,97,102,132-133,226,235
+src/cli/handlers/tool-catalog.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 27,41-43,59-64,94-96
+  s_97b9b3d244d731::t_aba1416025e0d5 97-98
+src/shared/message-inbox.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-13
+docs/reference/baymax-tool-center-acceptance.md
+  s_97b9b3d244d731::t_e92d3be931c4b2 79-81,219-224
+src/main/o2/oxygen-cli-install.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 13,82-84
+src/shared/rpc-contract/skill-catalog-usage-params.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 97
+src/main/o2/o2-skill-release-check.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 177-192
+src/shared/skills/execution/run-managed-skill-script.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-38
+src/renderer/src/components/status-bar/InboxSourceChecks.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-83
+src/renderer/src/web/CloudSkillWorkshopShell.device-leaderboard.test.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 44,58,73,144-153,157-163
+src/shared/skills/installation/skill-install-contract.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,161
+src/shared/inbox-history.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-86
+src/renderer/src/components/status-bar/use-jd-tools-health.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 83-84,87-88,131
+src/main/runtime/rpc/methods/skills/tool-center-catalog-cli.integration.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,223-238
+src/renderer/src/web/skill-workshop-usage.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,38-39,47,50-54,75-77,110-139
+src/renderer/src/runtime/runtime-managed-tool-install.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-2,31-33,43-55
+mobile/modules/orca-bot-live-activity/ios/BotLiveActivityAttributes.swift
+  s_97b9b3d244d731::t_e92d3be931c4b2 29-32
+src/main/usage/skill-papercut-ledger.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-95
+src/main/host-login/official-store-access.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 5-12,24,31-32
+src/main/skills/cloud/skill-workshop-personal-drafts.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-89
+src/main/skills/cloud/platform-skill-usage-reporter.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 17-21,184-201
+  s_97b9b3d244d731::t_959bf93225ff85 202-203
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 34
+src/renderer/src/components/multica/connected-host-issue-loading.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-2,11-12,18,30
+src/shared/jd-tools-health-window.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,4,6,77
+src/main/node-runtime/managed-node-tool-install.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,62,64
+src/main/runtime/rpc/server/pairing/device-registry-row-validation.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 123-127
+src/renderer/src/components/dots/light-home-catalog.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-225
+src/renderer/src/i18n/locales/zh.json
+  s_97b9b3d244d731::t_e92d3be931c4b2 36109-36151,36155,36192-36194,38239,38889-38890,39420-39421,39490
+cloud/apps/push/src/http/live-activity-send.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 4,7,93-106
+  s_97b9b3d244d731::t_d8b300c9eb14f7 107-109
+src/main/onex/onex-build-observation.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 4,125
+src/main/oxygense/oxygense-cli-command.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-7,23,50-61,65-66,72,76-77,79-82,84-88,92
+src/shared/bots/bot-chat-tree.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 73
+src/main/skills/tool-center/resolve-managed-skill-script.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-24
+tests/e2e/tool-center-plugin-desktop.spec.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 2,191
+src/renderer/src/components/status-bar/inbox-webhooks.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-44
+src/renderer/src/components/status-bar/JdToolsCodingTokenForm.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-2,22-23,37-59,64,112,121-140
+config/build-plugins/main-chunk-entry-groups.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 121,155
+mobile/app/work-activity.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-101
+src/renderer/src/components/dots/light-home-catalog.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-175
+src/shared/skills/installation/skill-removal-baseline.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-12
+src/main/runtime/rpc/methods/skills/tool-center-skill-operation-access.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 2,4-8,52-77
+src/main/node-runtime/jingme-python.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 20
+src/packages/dots-light-home/src/service/home-only-actions.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 17-28
+src/main/preflight/jd-tool-status.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 4,21,23,25,32
+tests/e2e/tool-center-bot-catalog-desktop.spec.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-120
+src/main/node-runtime/jingme-bot-bridge.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 84
+src/main/xingyun/xingyun-source-operation.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-5,9,21-22,26,29,31,33,46
+mobile/src/i18n/locales/en.json
+  s_97b9b3d244d731::t_e92d3be931c4b2 7214-7222
+mobile/src/bots/items/live-activity/MobileBotWorkActivity.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-70
+src/main/runtime/rpc/methods/skills/tool-center-o2-skill-operations.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 26,34,56-63,80,89-90,104,106-107,119-134
+  s_97b9b3d244d731::t_81ee41d1363d6f 135
+src/main/skills/install/skill-install-transaction.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 270-275
+src/main/jd-sso/jdme-o2-device-approval.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,4-18,29,31,55,59
+src/renderer/src/components/settings/JdIosCliCard.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 13,16,68-69
+src/main/runtime/rpc/methods/skills/tool-center-cli-remove.integration.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-113
+src/main/ipc/pa/home-pa-ipc.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,11-30
+src/preload/api/home-pa-api.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,11,21
+src/shared/rpc-contract/skills/skill-workshop-draft-params.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-28
+src/renderer/src/web/use-workshop-usage.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 22
+src/main/usage/skill-catalog-usage.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 39-47,69-74
+src/cli/specs/diagnostics.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 68,79,83,96-102,154,165-166,168,171,175-187
+  s_97b9b3d244d731::t_38e0af65d2a8db 188
+src/renderer/src/components/multica/issue-source-controls.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-2,9-10,17-18,49
+src/shared/managed-tool-failure.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-16
+src/renderer/src/components/dots/sidebar/DotsLocalSourceList.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 2
+config/skill-workshop/repository-maintainers.json
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-13
+src/main/skills/skill-delete/skill-deletion.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 168,214-215,227,237,243
+src/cli/discovery/command-scoped-flag-help.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 21-24,225-226
+mobile/app/_layout.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 45,308,328
+src/main/usage/skill-install-usage.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 14-15,24,42
+src/main/xteam/xteam-skill-client.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 167-183
+src/main/skills/cloud/skill-workshop-cloud.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 19-20,36-37,45-67
+src/main/runtime/rpc/server/pairing/device-entry.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 49
+src/main/skills/cloud/platform-skill-account.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 17-19
+src/renderer/src/components/settings/bots/BotToolCenterSkills.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 33,35,37-38,42-48,55-63,68-70,72-87,91,97,131,200,280-297
+src/shared/oxygense-tool-recovery.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-8
+config/build-plugins/main-chunk-graph-sets.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 14-15
+src/packages/dots-light-home/src/service/dots-light-service.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 25-27,198-202
+  s_97b9b3d244d731::t_ebe8912097e545 203
+src/main/menu/app-menu-selection-item.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 5,17-18
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 250
+tests/e2e/playwright.tool-center-candidate.config.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 15
+tests/e2e/tool-center-opencli-desktop.spec.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 2,62
+cloud/apps/push/src/http/live-activity-send.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 25-26
+src/main/ipc/jd-tools-window.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-2,14,55,59-66,72-76,87,93,129,145-150
+src/main/runtime/push/push-gateway-client.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 91-92,94,174-176
+src/main/external-conversations/inbox-deliveries.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-43
+src/shared/rpc-contract/skills/skill-workshop-cloud-params.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 4,121-123,125-134,141
+config/build-plugins/main-chunk-groups.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 201-214
+src/renderer/src/components/skills/SkillsPage.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 292,399-402
+src/renderer/src/components/status-bar/inbox-storage.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-30
+src/main/skills/cloud/skill-workshop-plugin-inventory.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-145
+src/cli/skills/load-managed-skill-command.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 10
+src/renderer/src/web/WorkshopBoard.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 97-101,134-139,179,181,183-184,239
+mobile/modules/orca-bot-live-activity/ios/OrcaBotLiveActivityModule.swift
+  s_97b9b3d244d731::t_e92d3be931c4b2 61-63,78,142-169,196-216
+src/packages/dots-light-home/src/service/home-maintenance.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-80
+src/renderer/src/web/workshop-source-caption.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 28,31-34
+src/main/skills/dong/dong-development.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 23-28,223,228-236,239,246
+src/packages/dots-light-home/src/service/home-maintenance.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 29-30,45,50,70-98
+src/main/runtime/rpc/methods/skills/tool-center-o2-cli.live.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,104-110,115-162
+src/main/node-runtime/jd-tool-setup.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 4,153
+src/renderer/src/components/dots/use-dots-light-bots.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,4-12,14-24,26-32,35-40,45-46,48-56,58-61,63-64,68-71,73-84,88-89,91-105,107,109-110,124-125,129-131,134
+mobile/app/h/[hostId]/work-activity.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 1
+src/main/bots/bot-chat-tree-rows.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 43
+src/main/runtime/push/bot-global-work-delivery.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-260
+src/main/skills/cloud/tool-catalog-cloud.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 48-55
+src/packages/dots-light-home/src/service/bot-skill-install.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-145
+src/renderer/src/components/skills/catalog/ToolCenterCatalogStatus.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 4-5,12,18,32-58
+  s_97b9b3d244d731::t_af766a8a1ad55d 59-60
+src/cli/discovery/install-command-flag-help.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 18-22
+src/shared/bots/bot-work-activity.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-80
+src/renderer/src/components/dots/container/DotsHomeScreens.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-67
+src/main/skills/cloud/skill-workshop-market-ownership.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-53
+src/main/skills/dong/dong-development-cli.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 2,38,81-83,103-117,119-123,127-130,187,221-222
+src/main/oxygense/oxygense-jd-prepare.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 7-13,38,96,98,136-173
+  s_97b9b3d244d731::t_3cfcc67ffc3240 174
+docs/design/jdme-summary-source.md
+  s_97b9b3d244d731::t_e92d3be931c4b2 21,23
+src/main/runtime/push/bot-live-activity-push-starts.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 30-32,79
+mobile/src/bots/items/live-activity/MobileBotLiveActivitySync.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,67-69
+src/main/skills/tool-center/load-skill-prerequisite.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 10-11
+src/renderer/src/components/bots/AccountSteward.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 7-9,11-12,15,21,55-99,117
+src/renderer/src/web/WorkshopDraft.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-2,22,32,61-75,196-204
+src/packages/dots-light-home/src/service/home-listeners.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 56-60
+src/main/oxygense/oxygense-cli-reader.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-23
+src/main/xteam/xteam-skill-client.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 26-27,143-148
+  s_97b9b3d244d731::t_8c55bb45af88ef 149-150
+src/preload/api/skills/skills-bridge.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 2-4,81-84
+  s_97b9b3d244d731::t_229976d3c22298 1
+src/main/external-conversations/external-conversation-chat-delivery.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 2,278-288
+docs/reference/baymax-skills-48-acceptance.md
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-73
+skills/joyme-bridge/SKILL.md
+  s_97b9b3d244d731::t_e92d3be931c4b2 4-5,16,34-37,142-156,160,162,345-348,398-402,433
+src/main/runtime/push/linked-push-anchor.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 21-26,392-514
+  s_97b9b3d244d731::t_feecfcf9023add 515
+src/main/bots/bot-own-skills.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 180-184,189
+src/shared/skills/packages/skill-package-file-read.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-37
+src/main/ipc/skills/skills.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 3,124-125,128-132
+src/main/usage/skill-usage-observations.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 50
+src/main/jd-sso/jd-tool-sso-regression.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 3,118-123,383-411,787-836
+src/main/runtime/push/bot-global-work-snapshot.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-28
+src/main/bots/bot-chat-tree-overlay.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 27,34-35
+src/packages/dots-light-home/src/conversation/conversation-session.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 6-7,101-103,105
+src/main/skills/package-archive/skill-package-file-read.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1
+src/main/coding/external-cli-discovery.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 4-5,9-15
+src/main/runtime/rpc/methods/oxygense.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,88
+src/main/skills/install/skill-install-update-baseline.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 53-55
+mobile/src/bots/items/live-activity/bot-live-activity-native.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 24
+src/main/skills/install/skill-install-request.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 109-110
+src/main/codex/trust/project-trust/codex-project-trust-worker-processor.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-45
+src/shared/xingyun/xingyun-source-auth-recovery.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-11
+src/main/runtime/rpc/methods/skills/tool-center-official-git-cli.integration.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 135
+src/renderer/src/components/task-page/TaskPage.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 44
+src/packages/dots-light-home/src/dots-light-command-specs.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 3-12,23-30,129-154
+src/main/skills/managed-remove/skill-remove-transaction.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 8,43,50,60,106-117,219-224
+src/main/usage/tool-center-skill-discovery.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 64-67,91-97
+src/packages/dots-light-home/image/Dockerfile.tools
+  s_97b9b3d244d731::t_e92d3be931c4b2 10-12
+src/main/xingyun/local-xingyun-cli.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-2,11-18,20-22
+src/main/work-steward/steward-identity.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 31,33,35,79,82,84
+src/renderer/src/components/multica/issue-source-authorization.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-10
+src/shared/bots/bot-work-activity.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-97
+src/main/skills/tool-center/xteam-market-catalog.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-41
+src/renderer/src/components/status-bar/StatusBarInbox.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-2,4-13,15-20,27-30,32-149,151-341
+src/shared/bots/bot-global-work-activity.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-35
+src/preload/api/skills/agent-skill-api.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 2-4,80-82
+  s_97b9b3d244d731::t_4e5e9ee1b1abe6 1
+src/renderer/src/components/skills/catalog/ToolCenterCatalog.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 5,47,56,97-99,146-150,284
+src/renderer/src/i18n/locales/en.json
+  s_97b9b3d244d731::t_e92d3be931c4b2 40935-40977,40981,41018-41020,43323,44221-44222,44660-44661,44730
+src/main/o2/o2-auth-status.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 48-52,61-62
+src/main/skills/tool-center/official-git-skill-store.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,5,9-12,22,34-84,100-110,128-131,140-147,161-162,169-170
+src/main/skills/skill-package-file-read.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-2
+src/renderer/src/web/WorkshopUsageLeaderboard.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 263-266
+src/main/jd-sso/jdme-o2-login.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 3-9,38-44,46,48-54,59,65-74,76-79,81-91,97,100,117,155,161,167,177-178,191-199,202-204
+src/shared/dots-history-native-chat-projection.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 9,34,39
+src/shared/session-usage/session-turn-usage.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 48-51
+src/main/skills/tool-center/o2-federated-catalog.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-132
+src/main/oxygense/oxygense-connection-prepare.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,24
+src/renderer/src/web/skill-workshop-usage.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-28
+src/packages/dots-light-home/src/bots/bot-instructions.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 54-59
+tests/e2e/tool-center-xteam-desktop.spec.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 2,87
+config/build-plugins/main-chunk-classification.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 51-54,66,96-98,229-231
+src/renderer/src/components/skills/catalog/SkillCatalogDetail.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 40,52,165-177
+src/renderer/src/runtime/managed-tool-failure-copy.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-20
+src/renderer/src/components/multica/connected-host-issue-detail.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 191,266-267
+src/renderer/src/components/multica/use-issue-deletion-notice.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,34
+src/renderer/src/web/WorkshopDraftSaveButton.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-71
+src/renderer/src/components/skills/workshop/DesktopSkillWorkshop.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 4,21,25-44
+src/main/bots/bot-own-skills-turn-sync.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 8,249
+src/renderer/src/components/settings/bots/BotToolCenterSkills.test.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 16-36,39,43-48
+src/main/skills/managed-remove/skill-managed-remove-request.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 44
+src/main/skills/package-archive/skill-package-identity.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1
+src/main/usage/local-skill-identity.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 4
+src/preload/api/window-ui/jd-tools-window-bridge.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 7,25
+src/renderer/src/components/missions/oxygense-board-notice.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 65,78,115-121
+src/main/ipc/register-core-handlers/register-core-handlers.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 208
+src/renderer/src/components/status-bar/JdToolsHealthWindow.test.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 8,42-66,218-240
+src/main/skills/tool-center/load-managed-skill.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 4-5
+src/renderer/src/components/status-bar/JdToolsHealthWindow.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 32,51-55,58-75,168,214-217
+  s_97b9b3d244d731::t_2c0066f1bb7a04 218
+src/main/skills/cloud/skill-cloud-auth.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 112-116,137
+mobile/src/i18n/locales/zh.json
+  s_97b9b3d244d731::t_e92d3be931c4b2 7811-7819
+src/main/xingyun/xingyun-source-operation.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-65
+src/packages/dots-light-home/image/baymax
+  s_97b9b3d244d731::t_e92d3be931c4b2 6
+src/renderer/src/components/settings/O2AccountStatusCard.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 3,10,18-19,23-25,84-99
+src/main/codex/trust/project-trust/codex-project-trust-worker.test-fixture.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 3
+src/shared/notifications/bot-live-activity-push.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 15-16,68-69
+src/cli/handlers/tool-center-skill-removal.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-89
+src/packages/dots-light-home/src/light-home.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 30,265
+src/main/oxygense/oxygense-projection-reader.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 6-7,31,39-43
+src/cli/handlers/diagnostics.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 68-73
+tests/e2e/tool-center-desktop.spec.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 2,52,165,297,305,434
+src/shared/managed-tool-failure.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-32
+src/main/runtime/rpc/methods/skills/tool-center-skill-operations.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 20
+src/main/skills/tool-center/project-host-bound-skill.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 7
+src/main/bots/bot-own-skills-turn-sync.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 120,166,201-242
+  s_97b9b3d244d731::t_8801f3f49936eb 243
+src/main/skills/tool-center/verified-guide-identity.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 7
+src/main/skills/install/skill-install-transaction.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 116-117
+src/packages/dots-light-home/src/dots-light-cli.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,21,32-34,36,113-114
+src/main/codex/history/cleanup/codex-rollout-history-references-worker-entry.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 3,17-18,21,23-24,27-31
+src/main/work-steward/__tests__/work-turn.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,187-188,201,207,248-280
+  s_97b9b3d244d731::t_2adceb73d72308 281-283
+src/main/ipc/skills/lazy-skills-handlers.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 10
+src/main/node-runtime/jingme-unread-summary.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,3,18-50,52-64,95,105-113,116-126,129,131,146-158,161-162,164,167-178
+src/renderer/src/components/status-bar/use-inbox.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-214
+src/cli/core-handler-groups.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 80
+src/main/runtime/rpc/server/pairing/device-registry-store.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 207-208,213-219
+  s_97b9b3d244d731::t_f014812d137dde 220-221
+src/main/ipc/pa/inbox-events.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-87
+src/main/bots/fixtures/baymax-work-intent-2bc84382.txt
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-78
+src/main/codex/trust/project-trust/codex-project-trust-worker-entry.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 3-4,10,12-13
+src/main/o2/o2-skill-package.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 2-7,34-61
+src/main/runtime/push/bot-live-activity-push-service.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-3,5,83,108,134-143,145-146,148-151,186-197,201-203,214,221
+src/main/skills/tool-center/o2-market-catalog.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-52
+src/main/skills/tool-center/load-skill-prerequisite.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 6-7
+cloud/apps/push/src/providers/apns/apns-client.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 99
+src/renderer/src/web/SkillOpsOverview.tsx
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-11,33,44,54-55,160,166-179,300-328
+src/shared/inbox-history.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-126
+src/main/o2/o2-skill-service.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 19-22
+src/shared/message-inbox.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-33
+src/main/coding/external-cli-discovery.test.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-37
+src/main/skills/tool-center/execution-host-tool-catalog.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 18,24,26-128,165-170,184-198,217,228-235,237-238,245,247,255,266-269
+  s_97b9b3d244d731::t_51ccf93e054edb 270
+src/shared/rpc-contract/skills/tool-center-skill-operation.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 3,42-46,48-54
+tests/e2e/support/tool-center-catalog-advanced.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-8
+src/preload/api/jd-sso-api.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 10-14
+src/main/o2/o2-windows-execution-policy.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-30
+src/shared/tool-center/tool-center-contract.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 82-85,91,108
+src/main/runtime/rpc/methods/skills/tool-center-catalog.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1,38-39,43-46,89-93
+mobile/src/bots/items/live-activity/bot-work-feed.ts
+  s_97b9b3d244d731::t_e92d3be931c4b2 1-123
+resources/skills/current-manifest.json
+  s_97b9b3d244d731::t_23ea18ecbd83d7 343,347,350-352
+resources/skills/released-digests.json
+  s_97b9b3d244d731::t_d1652891c199ff 238-240
+vendor/jdme-robot
+  s_97b9b3d244d731::t_7074e773179ab3 1
+vendor/jft0m-plugin-jd
+  s_97b9b3d244d731::t_ade7d6e397a8d8 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "249d71e037a919bce98046bc2f7a46d09ee6f3a6",
+  "prompts": {},
+  "sessions": {
+    "s_97b9b3d244d731": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2990e-cb7d-7fa2-95bc-8dc5deeee11b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

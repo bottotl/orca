@@ -1,0 +1,36 @@
+src/main/o2/o2-auth-status.ts
+  s_6b43c4f39ddfa2::t_bd138f7aea9253 4-6,24-27,29,36-42
+src/shared/o2-auth-status.ts
+  s_6b43c4f39ddfa2::t_fb653e7a0f0e86 36-49,54-55
+  s_6b43c4f39ddfa2::t_262558bb1b0d25 50-53
+src/renderer/src/components/status-bar/JdToolsHealthSegment.tsx
+  s_289666e6410474::t_6b804318119f06 11,81,215,242-268
+src/renderer/src/components/status-bar/composition/use-usage-row-widths.ts
+  s_289666e6410474::t_fd16192b48c767 24,41-44,71-72
+vendor/jft0m-plugin-jd
+  s_289666e6410474::t_1ee5e43bf41cc5 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ca814c3aa76b3d80c6b847de480f0ec56b818efb",
+  "prompts": {},
+  "sessions": {
+    "s_289666e6410474": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d41-740f-7f32-b60d-5d68ba75100c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_6b43c4f39ddfa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2968a-7d7e-72f2-9745-63d20e651d0f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

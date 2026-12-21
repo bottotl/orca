@@ -1,0 +1,21 @@
+src/main/skills/dong/dong-development.test.ts
+  s_85ed95b6bb11f8::t_d33b5d174af423 47-53
+src/main/skills/dong/dong-development.ts
+  s_85ed95b6bb11f8::t_d33b5d174af423 1,49-50,53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6d5968778cb6cb90d8bab60ffd2587f15ff265ad",
+  "prompts": {},
+  "sessions": {
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

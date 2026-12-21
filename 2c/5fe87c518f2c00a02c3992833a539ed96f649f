@@ -1,0 +1,19 @@
+vendor/jdme-robot
+  s_97b9b3d244d731::t_b01bc0621cd031 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2c5fe87c518f2c00a02c3992833a539ed96f649f",
+  "prompts": {},
+  "sessions": {
+    "s_97b9b3d244d731": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2990e-cb7d-7fa2-95bc-8dc5deeee11b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

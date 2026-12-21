@@ -1,0 +1,21 @@
+src/packages/dots-light-home/src/service/home-maintenance.test.ts
+  s_97b9b3d244d731::t_88d15d8725bc3f 35,64,66,70
+src/packages/dots-light-home/src/service/home-maintenance.ts
+  s_97b9b3d244d731::t_a02561f1334b9d 77-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "360d953fc42a88607b74973795c456da31721d9e",
+  "prompts": {},
+  "sessions": {
+    "s_97b9b3d244d731": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2990e-cb7d-7fa2-95bc-8dc5deeee11b",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

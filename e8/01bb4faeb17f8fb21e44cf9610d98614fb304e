@@ -1,0 +1,27 @@
+src/main/core-desktop/desktop-core-deferred-maintenance.ts
+  s_1fe9f6ff44b5f9::t_23c3574b46fe2a 85-86,133-139
+src/main/perf-notices/perf-notice-signals.ts
+  s_1fe9f6ff44b5f9::t_23c3574b46fe2a 10-11
+src/main/core-desktop/desktop-ios-validation-cache-maintenance.ts
+  s_1fe9f6ff44b5f9::t_23c3574b46fe2a 1-33
+src/main/perf-notices/perf-notice-disk-space.ts
+  s_1fe9f6ff44b5f9::t_23c3574b46fe2a 1-12
+vendor/jft0m-plugin-jd
+  s_1fe9f6ff44b5f9::t_3b7dd7f5db6e94 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e801bb4faeb17f8fb21e44cf9610d98614fb304e",
+  "prompts": {},
+  "sessions": {
+    "s_1fe9f6ff44b5f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29d9a-91b4-7dc3-b2f0-3d4519587836",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

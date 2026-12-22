@@ -1,0 +1,36 @@
+config/main-sync-fs-baseline.txt
+  s_1becb314ad4496::t_6d660f7439d3b4 279
+src/main/orcad/credentials/orcad-secret-key-record.ts
+  s_1becb314ad4496::t_2c1c7df80a200a 2
+  s_1becb314ad4496::t_49aa927d6930e7 3,188,193,207,209
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant.ts
+  s_1becb314ad4496::t_69a2b9799b84ef 71-72,131
+src/main/startup/cloud-startup/main-process-relay-startup.ts
+  s_1becb314ad4496::t_69a2b9799b84ef 2,4,45
+  s_1becb314ad4496::t_9c264d52f8fe39 32-44,46
+  s_1becb314ad4496::t_f22de677985af4 3
+src/main/runtime/mobile-cloud-relay/relay-host-install.ts
+  s_1becb314ad4496::t_69a2b9799b84ef 32,137-140
+config/main-blocking-helper-baseline.txt
+  s_1becb314ad4496::t_5588068a0edcf7 938,954
+src/main/orcad/credentials/orcad-secret-store.ts
+  s_1becb314ad4496::t_037f42c77d454f 63
+src/main/runtime/mobile-cloud-relay/authentication/public-relay-grant.test.ts
+  s_1becb314ad4496::t_40ef89358828a0 12,72-76,85-86,109-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "62a27b55e7ceef38dd60f209da4f50807c4a4354",
+  "prompts": {},
+  "sessions": {
+    "s_1becb314ad4496": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29d23-0024-7f72-b43d-97e5b9bd292b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

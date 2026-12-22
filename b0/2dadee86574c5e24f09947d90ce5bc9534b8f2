@@ -1,0 +1,75 @@
+src/renderer/src/components/bots/BotRowContextMenu.tsx
+  s_8b9204da8ae7b8::t_599db66853e894 1,169-173
+src/preload/api/jd-sso-bridge.ts
+  s_8b9204da8ae7b8::t_599db66853e894 13
+src/renderer/src/components/dots/light-bot-catalog-entry.ts
+  s_8b9204da8ae7b8::t_599db66853e894 20-21
+src/renderer/src/components/dots/light-home-catalog.ts
+  s_8b9204da8ae7b8::t_599db66853e894 20-21,226-245
+src/main/ipc/jd-sso-cloud-bot-identities.ts
+  s_8b9204da8ae7b8::t_e52a28e00a76f9 3-13,17,20
+  s_8b9204da8ae7b8::t_a6582b6a3ef6a7 1-2,14-16,18-19,21
+src/main/ipc/register-core-handlers/register-core-handlers.wsl-distro-unregistered.test.ts
+  s_8b9204da8ae7b8::t_4387c3227c26d8 12
+src/main/ipc/jd-sso-handlers.ts
+  s_8b9204da8ae7b8::t_e52a28e00a76f9 1,216
+src/packages/dots-light-home/src/service/dots-light-service.ts
+  s_8b9204da8ae7b8::t_37ccf6deefdbef 173
+  s_8b9204da8ae7b8::t_bdb7dad6ac70f4 195,204-207
+  s_8b9204da8ae7b8::t_f675265d30e5e8 14
+  s_8b9204da8ae7b8::t_6d84d011e4a1ad 1,190-191,193-194,200-203,208-212
+src/renderer/src/components/dots/use-dots-light-bots.ts
+  s_8b9204da8ae7b8::t_599db66853e894 119-120,122,124-125
+src/main/bots/cloud-bot-identities.ts
+  s_8b9204da8ae7b8::t_d31ff8343900e1 60,68
+  s_8b9204da8ae7b8::t_599db66853e894 1,3-7,16,24-59,61-67,69-77
+  s_8b9204da8ae7b8::t_37ccf6deefdbef 2,8-15,17-23
+src/packages/dots-light-home/src/steward-daily.test.ts
+  s_8b9204da8ae7b8::t_cc563c49b22371 75-124
+  s_8b9204da8ae7b8::t_f675265d30e5e8 1
+src/renderer/src/components/bots/CloudBotIdentityMenuItems.tsx
+  s_8b9204da8ae7b8::t_599db66853e894 1-16,20-57
+  s_8b9204da8ae7b8::t_bdb7dad6ac70f4 17-19
+src/renderer/src/components/bots/AccountSteward.tsx
+  s_8b9204da8ae7b8::t_3e0c1241fd0018 113
+src/preload/api/jd-sso-api.ts
+  s_8b9204da8ae7b8::t_599db66853e894 10-14
+src/packages/dots-light-home/src/bots/bot-catalog.ts
+  s_8b9204da8ae7b8::t_b9dccae60eb882 93-95
+  s_8b9204da8ae7b8::t_34ac2d163247ef 42-46,52-53,61-63,74,79-81,90-92,96-110,129,153-156,159-160,162
+src/main/bots/bot-digital-avatar.ts
+  s_8b9204da8ae7b8::t_95cea3c0e5bdc5 141,173,176-178
+  s_8b9204da8ae7b8::t_ef96a7d99809ad 134-135,138-140,142,147
+src/main/bots/bot-digital-avatar-registration.ts
+  s_8b9204da8ae7b8::t_95cea3c0e5bdc5 20-21
+  s_8b9204da8ae7b8::t_599db66853e894 50-57
+  s_8b9204da8ae7b8::t_08b81107208e30 31
+src/main/bots/bot-digital-avatar-jdme-groups.ts
+  s_8b9204da8ae7b8::t_f97c175182b779 79,86-89
+src/packages/dots-light-home/src/bots/bot-catalog.test.ts
+  s_8b9204da8ae7b8::t_38e8dad4f64411 89,93
+src/packages/dots-light-home/src/service/accept-prompt.ts
+  s_8b9204da8ae7b8::t_29dc407831db4e 1-43
+src/packages/dots-light-home/src/service/bot-profile-and-chats.ts
+  s_8b9204da8ae7b8::t_05bc0a6cf4ce5e 19
+src/packages/dots-light-home/src/service/home-only-actions.ts
+  s_8b9204da8ae7b8::t_685b4fcbbea2bc 71-80
+vendor/jdme-robot
+  s_8b9204da8ae7b8::t_d6be1853946c86 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b02dadee86574c5e24f09947d90ce5bc9534b8f2",
+  "prompts": {},
+  "sessions": {
+    "s_8b9204da8ae7b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29cbf-9841-78a1-85e9-21518a6a95ce",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

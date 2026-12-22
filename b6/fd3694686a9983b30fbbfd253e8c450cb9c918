@@ -1,0 +1,33 @@
+src/renderer/src/components/status-bar/inbox-bots.ts
+  s_051e808af66db8::t_a09a1cf38e90d8 10-24
+src/renderer/src/components/status-bar/inbox-preview.ts
+  s_051e808af66db8::t_a09a1cf38e90d8 37
+  s_051e808af66db8::t_707fe06a8c4215 34,36,38
+src/renderer/src/components/status-bar/StatusBarInbox.test.tsx
+  s_051e808af66db8::t_a09a1cf38e90d8 9,120-141
+  s_051e808af66db8::t_29623f7222a881 142
+src/renderer/src/components/bots/NewBotDialog.test.tsx
+  s_051e808af66db8::t_0df8f219b03b78 821,823-845,862-867,869
+src/renderer/src/components/native-chat/composer/ComposerReference.tsx
+  s_051e808af66db8::t_701a837deed554 1
+src/renderer/src/components/native-chat/composer/submit/native-chat-reply-send.test.tsx
+  s_051e808af66db8::t_92da2de1a626d2 2,127
+src/renderer/src/components/status-bar/inbox-bot-handoff.ts
+  s_051e808af66db8::t_610637e1f0ab87 39,93-95,107-113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b6fd3694686a9983b30fbbfd253e8c450cb9c918",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

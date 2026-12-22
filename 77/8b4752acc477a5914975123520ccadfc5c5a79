@@ -1,0 +1,39 @@
+src/shared/my-matters.ts
+  s_9341439cbc56ee::t_7cb00e1722d0b3 9,11-12,19,47-50,64-79
+vendor/jdme-robot
+  s_051e808af66db8::t_728eb9b45db0d2 1
+vendor/jft0m-plugin-jd
+  s_81201c3ae9f62c::t_a295d90f479edd 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "778b4752acc477a5914975123520ccadfc5c5a79",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_81201c3ae9f62c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e04-e51e-7ed1-bff8-fd4ed8b65ca2",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_9341439cbc56ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c66-ea00-7fd1-b19c-bc57a12cedda",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

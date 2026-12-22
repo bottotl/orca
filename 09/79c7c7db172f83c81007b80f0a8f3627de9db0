@@ -1,0 +1,19 @@
+src/renderer/src/components/bots/settings-view/BotWorkStewardSettingsGroup.tsx
+  s_2a4949bf2b0385::t_691dd40f10c480 15,69,83-84,86,194-195,198,220,229,233,235-237,260-262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0979c7c7db172f83c81007b80f0a8f3627de9db0",
+  "prompts": {},
+  "sessions": {
+    "s_2a4949bf2b0385": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e25-2a16-76a0-8d35-5e6596c54471",
+        "model": "unknown"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+src/shared/remote-runtime/host-store/runtime-environment-store-worker-entry.ts
+  s_8b6e1788c66899::t_3fec5878e4da42 14-32
+  s_8b6e1788c66899::t_d960f868f50a0f 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8072d3ca0372400db7627771e46cfbbc626a2d58",
+  "prompts": {},
+  "sessions": {
+    "s_8b6e1788c66899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29de3-70b6-7e62-a102-e46eb9ba1f70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

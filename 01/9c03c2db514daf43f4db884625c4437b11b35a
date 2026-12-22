@@ -1,0 +1,22 @@
+src/main/node-runtime/jingme-unread-summary.ts
+  h_851b282587dcc2 153-155
+src/renderer/src/components/status-bar/inbox-storage.ts
+  h_851b282587dcc2 4-8,12-33,41-56,59,63-78
+src/renderer/src/components/status-bar/use-inbox.ts
+  h_851b282587dcc2 16,18,59-69,71,166-170,199-202
+src/shared/inbox-history.test.ts
+  h_851b282587dcc2 2-10,101-155
+src/shared/inbox-history.ts
+  h_851b282587dcc2 51-102,130-133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "019c03c2db514daf43f4db884625c4437b11b35a",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

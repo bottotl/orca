@@ -1,0 +1,25 @@
+src/main/orcad/host-runtime/orcad-usage-service.test.ts
+  s_667e764207091e::t_e64d812c15858f 43-54,56,86-88
+  s_667e764207091e::t_5a86d61cf182d6 5-26,33,55,57
+  s_667e764207091e::t_04639ec6880a76 1-4,27-32,34-42,58-85,89-96
+src/main/orcad/host-runtime/orcad-usage-service.ts
+  s_667e764207091e::t_cff27342e672b7 1-2,33-36
+src/main/telemetry/desktop-monitoring.ts
+  s_667e764207091e::t_af9d93c3c264df 6,11-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1f7fa05c589a99622efdbbf44472cce53ec3fda3",
+  "prompts": {},
+  "sessions": {
+    "s_667e764207091e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c96-1169-74c0-844b-1214af70e908",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

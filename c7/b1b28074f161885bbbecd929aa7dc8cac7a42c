@@ -1,0 +1,38 @@
+src/packages/dots-light-home/src/account-work.ts
+  s_2f474b15334e8f::t_a6371e1c9cee04 28,43,98
+  s_2f474b15334e8f::t_24ff610c23b1c2 30-33
+src/packages/dots-light-home/scripts/build-relay-work.mjs
+  s_2f474b15334e8f::t_24ff610c23b1c2 1-6,8-17,20-23
+  s_2f474b15334e8f::t_430ecf3a4483ae 7,18
+  s_2f474b15334e8f::t_b954487f08ec2d 19,24
+src/packages/dots-light-home/scripts/relay-work.ts
+  s_2f474b15334e8f::t_24ff610c23b1c2 9,11-13,16,19,24-29
+  s_2f474b15334e8f::t_a6371e1c9cee04 1-8,18,20-23
+  s_2f474b15334e8f::t_779fe1be74d9f1 10,14-15,17
+vendor/jft0m-plugin-jd
+  s_0146dc6e5d6c58::t_8c01835ebb00ab 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c7b1b28074f161885bbbecd929aa7dc8cac7a42c",
+  "prompts": {},
+  "sessions": {
+    "s_0146dc6e5d6c58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a297e4-7f0b-77c0-bf8f-0417864f70ea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_2f474b15334e8f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29828-eb9e-7810-9b90-63c8d3201d8c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

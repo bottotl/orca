@@ -1,0 +1,23 @@
+src/main/bots/onex/bot-onex-events.test.ts
+  s_8b9204da8ae7b8::t_e8441631e4058f 158-160
+src/main/bots/onex/bot-onex-real-execution.test.ts
+  s_8b9204da8ae7b8::t_d4d8540690f330 1-362
+src/renderer/src/components/status-bar/InboxStewardHeader.tsx
+  s_8b9204da8ae7b8::t_4dd7f4c6b15888 33-70,118-122,125-135,256,271-276,282,365-370
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "00f9e7f4cc076e287c4b264905bb4d9976587733",
+  "prompts": {},
+  "sessions": {
+    "s_8b9204da8ae7b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29cbf-9841-78a1-85e9-21518a6a95ce",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

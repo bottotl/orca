@@ -1,0 +1,19 @@
+config/jenkins/baymax/connected-release.json
+  s_8b9204da8ae7b8::t_bede9b001f9424 3,5-7,9-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d3b133807a23ffe7213daed475f3c18327d4e0aa",
+  "prompts": {},
+  "sessions": {
+    "s_8b9204da8ae7b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29cbf-9841-78a1-85e9-21518a6a95ce",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

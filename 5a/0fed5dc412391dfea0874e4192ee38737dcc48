@@ -1,0 +1,41 @@
+src/packages/dots-light-home/src/account-work.ts
+  s_f2fcac81d3e65d::t_1d0cffa642134e 10,30,49-51
+src/packages/dots-light-home/src/dots-light-command-specs.ts
+  s_f2fcac81d3e65d::t_1d0cffa642134e 66-70
+  s_f2fcac81d3e65d::t_a31708fc7a1f8a 65
+src/main/ipc/pa/my-matters-client.ts
+  s_f2fcac81d3e65d::t_1d0cffa642134e 51-54
+src/packages/dots-light-home/src/dots-light-cli.ts
+  s_f2fcac81d3e65d::t_1d0cffa642134e 123-124
+src/main/ipc/pa/inbox-business.ts
+  s_f2fcac81d3e65d::t_05d399c43bc79c 281-283
+  s_f2fcac81d3e65d::t_1d0cffa642134e 284
+src/main/work-steward/work-steward-runtime.ts
+  s_f2fcac81d3e65d::t_1d0cffa642134e 10-12,38
+src/main/ipc/pa/my-matters-bot-collector.ts
+  s_f2fcac81d3e65d::t_1d0cffa642134e 1-2,74-79
+src/main/runtime/multica/issue-cloud-request.ts
+  s_f2fcac81d3e65d::t_1d0cffa642134e 100
+src/main/work-steward/work-steward-host-sources.ts
+  s_f2fcac81d3e65d::t_05d399c43bc79c 90-95
+vendor/jdme-robot
+  s_f2fcac81d3e65d::t_980a8ee2e0ff15 1
+vendor/jft0m-plugin-jd
+  s_f2fcac81d3e65d::t_8acad2ac4e9fd8 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5a0fed5dc412391dfea0874e4192ee38737dcc48",
+  "prompts": {},
+  "sessions": {
+    "s_f2fcac81d3e65d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29fd6-6c32-7663-b44a-ae102b4397d2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

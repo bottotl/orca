@@ -1,0 +1,111 @@
+src/main/bots/bot-chat-session.ts
+  s_2a4949bf2b0385::t_4b994aeb85fab2 320
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-handover.ts
+  s_8b6e1788c66899::t_05dc73b42f89ab 97-101,104-105
+src/renderer/src/i18n/locales/zh.json
+  s_8b6e1788c66899::t_da34047b146878 33169
+src/main/bots/bot-orca-release-transcript-source.ts
+  s_8b6e1788c66899::t_520305fdca1517 4,15-18,61-65,92,95-96,126-135,176-181,183-185
+  s_8b6e1788c66899::t_d830806c00362e 5,27,30,32,35-36,38-46,50,53,74-78,101-103,105,119-121
+  s_8b6e1788c66899::t_eb493e178c0325 2-3,182,187-213
+  s_8b6e1788c66899::t_65209d3cc17934 1,93-94,186
+config/tsconfig.e2e.json
+  s_8b6e1788c66899::t_b7f20a4805f62b 33-74
+src/main/bots/bot-orca-release-source.ts
+  s_9341439cbc56ee::t_e95ce1680aed33 15,107-108
+src/main/runtime/agent-session/ownership/agent-session-reservation-admission.ts
+  s_2a4949bf2b0385::t_b68be8a3442304 63
+src/renderer/src/i18n/locales/en.json
+  s_8b6e1788c66899::t_faaeca2007400f 38506
+src/main/startup/orca-release-bot-sync-startup.ts
+  s_8b6e1788c66899::t_d7dd397cf73a4c 35-40
+  s_8b6e1788c66899::t_73417f2a8607c1 11-16,20-25
+src/main/runtime/rpc/methods/structured-sessions/creation/structured-agent-session-create.ts
+  s_2a4949bf2b0385::t_f703134c5e4b50 82,197,231
+src/main/bots/bot-orca-release-chat-attachments.ts
+  s_8b6e1788c66899::t_49b64fc0e3e86a 1-85
+src/main/bots/bot-orca-release-chat-import.ts
+  s_8b6e1788c66899::t_852bd0f895468e 1-3,48-62
+  s_2a4949bf2b0385::t_de53e62851f5f1 4-11,16,21,30-35,38-41,45-47,63-71
+  s_8b6e1788c66899::t_520305fdca1517 12-15,17-20,22-29,36-37,42-44
+src/main/bots/bot-orca-release-chat-history.ts
+  s_2a4949bf2b0385::t_32bfaaab585212 7-39
+  s_8b6e1788c66899::t_62307375a405a6 2,53,70,72-85
+  s_8b6e1788c66899::t_520305fdca1517 3-6,40-42,44-48,52,54-60,64
+  s_8b6e1788c66899::t_83946cf30fb867 86-87
+  s_8b6e1788c66899::t_29ae9ce3f9b41e 1,43,49-51,61-63,65-69,71
+src/main/runtime/agent-session/records/agent-session-founding-admission.ts
+  s_8b6e1788c66899::t_72676c21169d2d 66-79
+src/main/bots/bot-orca-release-archive.test.ts
+  s_8b6e1788c66899::t_2cde98e3e6b3e2 105-134,221-229
+  s_8b6e1788c66899::t_2b972e14761e36 1-4,16,18,58-64,94-101,200-220,230-240
+  s_8b6e1788c66899::t_520305fdca1517 189-190
+  s_8b6e1788c66899::t_505b0e152b3a8a 241-244
+  s_91432615ffa115::t_a7b2f35ab599ba 5-15,24-27,34-39,46-57,65-67,147-188,191-195,245,275,277
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-create-options.ts
+  s_2a4949bf2b0385::t_fc5da1695ff226 1,6,25
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-create.ts
+  s_d9d1e073b1c420::t_85598798b9af70 86-87,182
+src/main/foreign-sqlite-readers/orca-release-bots-result.ts
+  s_8b6e1788c66899::t_520305fdca1517 19
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-orca-history.test.ts
+  s_8b6e1788c66899::t_9c3167316dbfe6 1-4,12-37,39-65,67-72,74-78,80-84,86-94,96-109,111-114,116-125,127
+  s_2a4949bf2b0385::t_d0259532ba28d2 5-11,38,66,73,79,85,95,110,115,126
+src/main/bots/bot-orca-release-import.ts
+  s_8b6e1788c66899::t_456beb2b75a281 1-24
+tests/e2e/orca-release-chat-migration.spec.ts
+  s_8b6e1788c66899::t_708124b170f23b 17-21
+  s_8b6e1788c66899::t_35147cf1e2e67c 1-16,22-58,60-77,81-83,87-101
+  s_8b6e1788c66899::t_d9a9b26baf65d8 59
+  s_8b6e1788c66899::t_9bb84de9179589 78-80,84-86
+src/renderer/src/components/bots/settings-view/BotOrcaMigrationDetails.tsx
+  s_8b6e1788c66899::t_7941860764b59e 70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "adc9d2316ab9c940bc6685b3084ba6352944db3f",
+  "prompts": {},
+  "sessions": {
+    "s_2a4949bf2b0385": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e25-2a16-76a0-8d35-5e6596c54471",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_8b6e1788c66899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29de3-70b6-7e62-a102-e46eb9ba1f70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_91432615ffa115": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29dd7-bda4-7b61-b806-f1a579f5dc0c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_9341439cbc56ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c66-ea00-7fd1-b19c-bc57a12cedda",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_d9d1e073b1c420": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-30b6-7a52-9e8c-3d715f2fe64b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

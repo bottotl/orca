@@ -1,0 +1,47 @@
+src/main/bots/bot-digital-avatar-identity.ts
+  s_8b9204da8ae7b8::t_92a704f48269bf 37-48
+src/main/bots/bot-work-steward-registration.ts
+  s_8b9204da8ae7b8::t_2d66db56fb1c13 50-61
+src/main/runtime/rpc/methods/work-steward.ts
+  s_8b9204da8ae7b8::t_aa8a92b5f5c414 108-123
+src/main/work-steward/steward-identity.ts
+  s_8b9204da8ae7b8::t_61912b9f562496 1,68
+src/renderer/src/components/bots/AccountSteward.tsx
+  s_8b9204da8ae7b8::t_c4d39ff6caf94a 1,152-164
+src/renderer/src/components/bots/BotRow.tsx
+  s_8b9204da8ae7b8::t_fd16f3a23b4669 30,153
+src/renderer/src/components/bots/BotSearchResultRow.tsx
+  s_8b9204da8ae7b8::t_2f215e4171a33a 1,212
+src/renderer/src/components/bots/SidebarBotsSection.digital-avatar.test.tsx
+  s_8b9204da8ae7b8::t_4bba1a69f6e505 59-64,128-129,138-155
+src/renderer/src/components/bots/settings-view/BotWorkStewardSettingsGroup.tsx
+  s_8b9204da8ae7b8::t_f8ae61b5dca36f 236-262,271
+src/main/bots/bot-digital-avatar.ts
+  s_8b9204da8ae7b8::t_321e274b1cd44c 4,10-13,229-230,251-254,259-272
+src/main/bots/bot-structured-session-wiring.test.ts
+  s_8b9204da8ae7b8::t_adacede565cc38 1,429-491
+src/main/runtime/rpc/methods/bots.ts
+  s_8b9204da8ae7b8::t_f71ff18fbc93f6 43-47,203-213
+src/renderer/src/components/bots/BotRowContextMenu.tsx
+  s_8b9204da8ae7b8::t_0595ca79ab463e 233
+src/renderer/src/components/bots/SetDigitalAvatarMenuItem.tsx
+  s_8b9204da8ae7b8::t_4f7a6ff1c5c092 99-100,103-123
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_8b9204da8ae7b8::t_d9dfc48dd94ae9 1973
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5b34cf7f55c1a0f4d1926759a8b7b385fec14112",
+  "prompts": {},
+  "sessions": {
+    "s_8b9204da8ae7b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29cbf-9841-78a1-85e9-21518a6a95ce",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

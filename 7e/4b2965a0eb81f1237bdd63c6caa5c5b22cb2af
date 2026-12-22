@@ -1,0 +1,61 @@
+src/main/bots/bot-chat-session.ts
+  s_2a4949bf2b0385::t_4b994aeb85fab2 320
+src/main/runtime/rpc/methods/structured-sessions/creation/structured-agent-session-create.ts
+  s_2a4949bf2b0385::t_f703134c5e4b50 82,197,231
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-create-options.ts
+  s_2a4949bf2b0385::t_fc5da1695ff226 1,6,25
+src/renderer/src/i18n/locales/en.json
+  s_8b6e1788c66899::t_faaeca2007400f 38506
+src/main/bots/bot-orca-release-chat-import.ts
+  s_2a4949bf2b0385::t_de53e62851f5f1 1-39
+src/main/runtime/agent-session/ownership/agent-session-reservation-admission.ts
+  s_2a4949bf2b0385::t_b68be8a3442304 63
+src/main/native-chat/agent-session-wire/delivery/structured-agent-session-handover.ts
+  s_8b6e1788c66899::t_05dc73b42f89ab 97-101,104-105
+src/main/startup/orca-release-bot-sync-startup.ts
+  s_2a4949bf2b0385::t_707f7e16a0acda 44-47
+src/renderer/src/components/bots/settings-view/BotOrcaMigrationDetails.tsx
+  s_8b6e1788c66899::t_7941860764b59e 70
+src/main/runtime/agent-session/records/agent-session-founding-admission.ts
+  s_8b6e1788c66899::t_72676c21169d2d 66-79
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-orca-history.test.ts
+  s_2a4949bf2b0385::t_d0259532ba28d2 1-86
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-create.ts
+  s_d9d1e073b1c420::t_85598798b9af70 86-87,182
+src/main/bots/bot-orca-release-chat-history.ts
+  s_2a4949bf2b0385::t_32bfaaab585212 1-33
+src/renderer/src/i18n/locales/zh.json
+  s_8b6e1788c66899::t_da34047b146878 33169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7e4b2965a0eb81f1237bdd63c6caa5c5b22cb2af",
+  "prompts": {},
+  "sessions": {
+    "s_2a4949bf2b0385": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e25-2a16-76a0-8d35-5e6596c54471",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_8b6e1788c66899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29de3-70b6-7e62-a102-e46eb9ba1f70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_d9d1e073b1c420": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-30b6-7a52-9e8c-3d715f2fe64b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

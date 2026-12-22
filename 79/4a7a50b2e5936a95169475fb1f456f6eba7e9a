@@ -1,0 +1,25 @@
+src/renderer/src/components/status-bar/inbox-list-presentation.ts
+  s_051e808af66db8::t_2e415ed6c584b9 118,122
+src/renderer/src/components/status-bar/InboxSourceIcon.tsx
+  s_051e808af66db8::t_2e415ed6c584b9 25-29
+  s_051e808af66db8::t_768700487ac14f 30-44
+src/renderer/src/components/status-bar/inbox-list-presentation.test.ts
+  s_051e808af66db8::t_2e415ed6c584b9 1-15
+  s_051e808af66db8::t_2d33929522fd74 16-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "794a7a50b2e5936a95169475fb1f456f6eba7e9a",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

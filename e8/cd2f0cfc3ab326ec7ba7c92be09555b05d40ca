@@ -1,0 +1,43 @@
+src/main/bots/bot-digital-avatar.test.ts
+  s_051e808af66db8::t_83074e5efa406e 10,45-50,60,78,121-166
+src/renderer/src/i18n/locales/en.json
+  s_051e808af66db8::t_fabca8a13d2623 35245-35252
+src/renderer/src/i18n/locales/zh.json
+  s_051e808af66db8::t_b2e97494380974 31858-31865
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_b582e9effe3fc8::t_e83c955e231909 619,1970
+src/main/bots/bot-digital-avatar.ts
+  s_051e808af66db8::t_a074104d90c560 109-151
+src/main/runtime/rpc/methods/bots.ts
+  s_051e808af66db8::t_d793ace31782db 9,43,191-198
+src/renderer/src/components/bots/BotRowContextMenu.tsx
+  s_051e808af66db8::t_fa38e073f0acbc 65,169
+src/renderer/src/components/bots/SetDigitalAvatarMenuItem.tsx
+  s_051e808af66db8::t_79e345b8c28c5e 1-106
+src/shared/rpc-contract/bots-params.ts
+  s_051e808af66db8::t_0410f5c92921fa 34-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e8cd2f0cfc3ab326ec7ba7c92be09555b05d40ca",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b582e9effe3fc8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29b71-b156-7ce2-8a67-47a7826e0f0c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

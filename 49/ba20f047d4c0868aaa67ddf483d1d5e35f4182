@@ -1,0 +1,25 @@
+src/packages/dots-light-home/src/conversation/home-conversation-engine.ts
+  s_b582e9effe3fc8::t_e4d439179625c6 203-204,217,219-222
+  s_b582e9effe3fc8::t_c53e85320cc057 55
+src/packages/dots-light-home/src/light-home.ts
+  s_b582e9effe3fc8::t_e4d439179625c6 168
+  s_b582e9effe3fc8::t_7d213500d3a9ea 167,170,175
+src/packages/dots-light-home/src/joycode/joycode-slot-model.ts
+  s_b582e9effe3fc8::t_c7102f89ea9a41 127,131-132,147-152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "49ba20f047d4c0868aaa67ddf483d1d5e35f4182",
+  "prompts": {},
+  "sessions": {
+    "s_b582e9effe3fc8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29b71-b156-7ce2-8a67-47a7826e0f0c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

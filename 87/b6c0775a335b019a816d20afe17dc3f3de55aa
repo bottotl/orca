@@ -1,0 +1,53 @@
+src/preload/api/home-pa-api.ts
+  s_ac0713b47aaf85::t_b928482f75cc42 3-8,22-25,41-45
+src/main/runtime/multica/issue-cloud-request.ts
+  s_8b6e1788c66899::t_9d91a3cc8637a2 98-105
+src/main/ipc/pa/home-pa-ipc.ts
+  s_8b6e1788c66899::t_066a43645c348f 67-101
+src/renderer/src/components/status-bar/InboxStewardHeader.tsx
+  s_ac0713b47aaf85::t_7d43deebdefb3c 14,120,160
+src/renderer/src/components/status-bar/MyMattersCollectorMenu.tsx
+  s_ac0713b47aaf85::t_5a647f34dc7d1f 1-184
+vendor/jdme-robot
+  s_051e808af66db8::t_68e398ea8c5b30 1
+vendor/jft0m-plugin-jd
+  s_051e808af66db8::t_07077a6eaa86fe 1
+src/main/ipc/pa/my-matters-client.test.ts
+  s_8b6e1788c66899::t_6299d7cbd0047c 1-42
+src/main/ipc/pa/my-matters-client.ts
+  s_8b6e1788c66899::t_dc16ee45a31ba0 1-86
+src/shared/my-matters.ts
+  s_8b6e1788c66899::t_831de1b28dd6cf 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "87b6c0775a335b019a816d20afe17dc3f3de55aa",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_8b6e1788c66899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29de3-70b6-7e62-a102-e46eb9ba1f70",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_ac0713b47aaf85": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29de2-3a39-7251-b987-737a11d6057b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

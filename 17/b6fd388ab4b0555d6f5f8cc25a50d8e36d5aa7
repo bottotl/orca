@@ -1,0 +1,28 @@
+src/renderer/src/components/bots/SetDigitalAvatarMenuItem.tsx
+  s_e4176e69268fa9::t_e92ffcc7f677d8 44
+  s_051e808af66db8::t_79e345b8c28c5e 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "17b6fd388ab4b0555d6f5f8cc25a50d8e36d5aa7",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_e4176e69268fa9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c68-2c9e-7443-ad92-af6c4b3f4c11",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

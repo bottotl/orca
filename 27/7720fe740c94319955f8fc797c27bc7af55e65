@@ -1,0 +1,41 @@
+src/main/bots/bot-orca-release-sync.ts
+  s_8b6e1788c66899::t_e4121b02c5da5c 47-61
+  s_8b6e1788c66899::t_5bc6c9c7860790 39-44,74
+  s_8b6e1788c66899::t_1b4da5cb6a51ff 1-38,45-46,62-73,75-84
+src/shared/bots/bot-record-schemas.ts
+  s_8b6e1788c66899::t_e4121b02c5da5c 167-176
+src/main/bots/bot-controller-avatar-revision.test.ts
+  s_8b6e1788c66899::t_e4121b02c5da5c 2,10,76-90,92-111,113-115,146-147
+  s_8b6e1788c66899::t_123cd086cc2d7d 1,91,112,116-145
+  s_8b6e1788c66899::t_1850a705dadc49 148-149
+src/main/startup/main-process-ready-runtime.ts
+  s_8b6e1788c66899::t_f9db8910f4aab3 1-3,272,281-290,293-302,308-315
+  s_8b6e1788c66899::t_e4121b02c5da5c 291-292,303-307
+  s_8b6e1788c66899::t_f29532aa91c1df 316
+src/main/bots/bot-orca-release-source.ts
+  s_8b6e1788c66899::t_e4121b02c5da5c 20-24,32-66
+  s_8b6e1788c66899::t_f9db8910f4aab3 2-3,29
+  s_8b6e1788c66899::t_b06ec4cbfdd9e4 1,4-19,25-28,30-31,67-75
+src/main/bots/bot-controller.ts
+  s_8b6e1788c66899::t_cb729dd8044c5f 1,166-169
+src/main/bots/bot-home-allocation.ts
+  s_8b6e1788c66899::t_c59fb9026c9438 20-21
+src/shared/bots/bot-wake-connection.test.ts
+  s_8b6e1788c66899::t_cdc7e52b44d747 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "277720fe740c94319955f8fc797c27bc7af55e65",
+  "prompts": {},
+  "sessions": {
+    "s_8b6e1788c66899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29de3-70b6-7e62-a102-e46eb9ba1f70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

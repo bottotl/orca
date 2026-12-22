@@ -1,0 +1,29 @@
+src/renderer/src/i18n/locales/en.json
+  s_4d97f9260a5444::t_d941fdc37fd03a 44244-44245
+src/renderer/src/web/WorkshopLoginUsers.tsx
+  s_4d97f9260a5444::t_d941fdc37fd03a 5,8-9,25-26,47
+src/renderer/src/i18n/locales/zh.json
+  s_4d97f9260a5444::t_d941fdc37fd03a 38912-38913
+src/renderer/src/web/WorkshopBoard.tsx
+  s_4d97f9260a5444::t_d941fdc37fd03a 238-239
+src/renderer/src/web/SkillOpsOverview.tsx
+  s_4d97f9260a5444::t_d941fdc37fd03a 10,29,35-36,48-49,60-67,135,173-182,186-187,192,198,203,207-212,317-320
+vendor/jdme-robot
+  s_4d97f9260a5444::t_ebefd43de379cd 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "09e97e9bf84847aff91f4ad0c368c03f1a1a0065",
+  "prompts": {},
+  "sessions": {
+    "s_4d97f9260a5444": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2989c-cf6d-7430-b673-0c57c2bc4b18",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

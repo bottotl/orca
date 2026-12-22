@@ -4,6 +4,34 @@ vendor/jdme-robot
   s_051e808af66db8::t_728eb9b45db0d2 1
 vendor/jft0m-plugin-jd
   s_81201c3ae9f62c::t_de09761fcda70d 1
+src/renderer/src/components/status-bar/InboxPanel.tsx
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 24,69,252,272-277
+src/main/ipc/pa/my-matters-steward-consumer.test.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-242
+src/renderer/src/components/status-bar/use-inbox.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 55,97-99,172-180
+src/main/ipc/pa/my-matters-bot-handoff.test.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-272
+src/renderer/src/components/status-bar/MyMattersSection.tsx
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-180
+src/main/bots/bot-work-steward-wiring.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 6,13,108-112
+src/main/runtime/multica/issue-cloud-request.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 102-104
+src/main/ipc/pa/home-pa-ipc.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 102-135
+src/preload/api/home-pa-api.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 6-7,28-29,50-51
+src/main/ipc/pa/my-matters-bot-handoff.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-208
+src/renderer/src/components/status-bar/MyMatterCard.tsx
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-277
+src/renderer/src/components/status-bar/my-matters-suggestion.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-62
+src/renderer/src/components/status-bar/my-matters-suggestion.test.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-61
+src/main/ipc/pa/my-matters-steward-consumer.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-309
 ---
 {
   "schema_version": "authorship/3.0.0",

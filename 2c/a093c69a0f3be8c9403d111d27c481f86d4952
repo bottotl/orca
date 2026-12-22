@@ -1,0 +1,25 @@
+src/main/xingyun/xingyun-requirement-schedule.ts
+  h_851b282587dcc2 1-136,138,142-221
+  h_851b282587dcc2 137,139-141
+src/main/xingyun/xingyun-inbox-events.ts
+  h_851b282587dcc2 9-17,21-22,35-40,55-59,65,77,80,97-104,114,118,130-152,165-170,176,190-214,246-254,256-274,284,299
+src/main/ipc/pa/inbox-business.ts
+  h_851b282587dcc2 6,31-34,177,195-206,208-216
+src/main/xingyun/xingyun-requirement-risks.ts
+  h_851b282587dcc2 1-120
+src/main/xingyun/xingyun-requirement-schedule.test.ts
+  h_851b282587dcc2 1-100
+src/main/xingyun/xingyun-inbox-events.test.ts
+  h_851b282587dcc2 1,4-5,7,9-14,16-31,33-65,67-68,70-72,74-113,115-122,124-177,179-186,188-231,233-241,243-282,284-293,295-328,330-332,334-337,339-340,343-345,347-367,369-370,372-374,376-399,401-403,405,407,409,411-432,434
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2ca093c69a0f3be8c9403d111d27c481f86d4952",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

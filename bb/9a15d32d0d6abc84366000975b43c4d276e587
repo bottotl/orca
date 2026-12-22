@@ -1,0 +1,23 @@
+src/main/startup/main-process-preflight-phases.ts
+  s_8b6e1788c66899::t_d1dc5540ad8522 14,37-41
+config/build-plugins/main-chunk-classification.ts
+  s_8b6e1788c66899::t_4545ceb1e51493 120,122
+tests/e2e/orca-release-chat-migration.spec.ts
+  s_8b6e1788c66899::t_9bb84de9179589 77-79,83-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bb9a15d32d0d6abc84366000975b43c4d276e587",
+  "prompts": {},
+  "sessions": {
+    "s_8b6e1788c66899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29de3-70b6-7e62-a102-e46eb9ba1f70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

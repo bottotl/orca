@@ -1,0 +1,21 @@
+src/main/bots/bot-orca-release-archive.test.ts
+  s_8b6e1788c66899::t_2cde98e3e6b3e2 105-134,221-229
+src/main/bots/bot-orca-release-transcript-source.ts
+  s_8b6e1788c66899::t_eb493e178c0325 2-3,182,187-213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f77addf1b9cdd71a5843cd25aab2713bc36b60e1",
+  "prompts": {},
+  "sessions": {
+    "s_8b6e1788c66899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29de3-70b6-7e62-a102-e46eb9ba1f70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

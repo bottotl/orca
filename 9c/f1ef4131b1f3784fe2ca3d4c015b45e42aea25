@@ -1,0 +1,60 @@
+src/main/ipc/pa/my-matters-bot-handoff.test.ts
+  s_2a4949bf2b0385::t_0a31c73585197c 20-27,126-128
+src/main/ipc/pa/my-matters-bot-handoff.ts
+  s_2a4949bf2b0385::t_0a31c73585197c 204-221
+  s_2a4949bf2b0385::t_4b4cdd7fc89db9 201-203
+  s_2a4949bf2b0385::t_75066e277c937c 222-224
+src/main/ipc/pa/my-matters-bot-collector.ts
+  s_2a4949bf2b0385::t_0a31c73585197c 2,6,36-43,50,57,96-99,101-103,109-126
+src/main/ipc/pa/my-matters-steward-consumer.test.ts
+  s_2a4949bf2b0385::t_30e322d9487c77 1,244-290
+  s_2a4949bf2b0385::t_5783af71d7d260 291
+src/main/ipc/pa/inbox-steward-state.ts
+  s_2a4949bf2b0385::t_0a31c73585197c 166-172,184-191
+src/main/ipc/pa/my-matters-client.ts
+  s_2a4949bf2b0385::t_0a31c73585197c 95-105
+src/main/ipc/pa/my-matters-steward-agent.ts
+  s_2a4949bf2b0385::t_0a31c73585197c 13-117
+  s_2a4949bf2b0385::t_4cd054f0fa127b 10-12
+  s_2a4949bf2b0385::t_395497dc63279e 118
+vendor/jdme-robot
+  s_2a4949bf2b0385::t_ee6da879790e31 1
+src/main/ipc/pa/home-pa-ipc.ts
+  s_b91e2533f4a82a::t_82068f45f55617 95,117-156
+src/main/text-generation/agent-generation-request.ts
+  s_b91e2533f4a82a::t_37569530203c05 57
+vendor/jft0m-plugin-jd
+  s_81201c3ae9f62c::t_de09761fcda70d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9cf1ef4131b1f3784fe2ca3d4c015b45e42aea25",
+  "prompts": {},
+  "sessions": {
+    "s_2a4949bf2b0385": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e25-2a16-76a0-8d35-5e6596c54471",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_81201c3ae9f62c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e04-e51e-7ed1-bff8-fd4ed8b65ca2",
+        "model": "unknown"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_b91e2533f4a82a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e22-7491-7813-9ba8-1d1d39e0fd50",
+        "model": "unknown"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

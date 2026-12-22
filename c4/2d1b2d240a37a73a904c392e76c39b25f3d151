@@ -1,0 +1,82 @@
+src/main/foreign-sqlite-readers/foreign-sqlite-reader-protocol.ts
+  s_8b6e1788c66899::t_5124cfbda6f4eb 1,182
+src/main/bots/bot-orca-release-sync.ts
+  s_8b6e1788c66899::t_e4121b02c5da5c 43-57
+  s_8b6e1788c66899::t_5124cfbda6f4eb 10
+  s_8b6e1788c66899::t_1b4da5cb6a51ff 1-9,11-34,41-42,58-69,71-80
+  s_8b6e1788c66899::t_5bc6c9c7860790 35-40,70
+src/main/bots/bot-controller.ts
+  s_8b6e1788c66899::t_5124cfbda6f4eb 1-2
+  s_8b6e1788c66899::t_cb729dd8044c5f 167-170
+src/main/bots/bot-controller-avatar-revision.test.ts
+  s_8b6e1788c66899::t_e4121b02c5da5c 2,79
+  s_8b6e1788c66899::t_123cd086cc2d7d 1,115-116
+  s_8b6e1788c66899::t_4a2085e335dd3c 10-11,77-78,80-114,117-156
+  s_8b6e1788c66899::t_1850a705dadc49 157-158
+src/main/foreign-sqlite-readers/foreign-sqlite-reader-timing.ts
+  s_8b6e1788c66899::t_5124cfbda6f4eb 13,35
+src/main/bots/bot-home-allocation.ts
+  s_8b6e1788c66899::t_c59fb9026c9438 20-21
+src/main/foreign-sqlite-readers/foreign-sqlite-reader-worker.test-fixture.ts
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 44
+  s_cf6ad9c7d0fe09::t_af9551b72af72f 42-43
+  s_8b6e1788c66899::t_7dee98e149d2a9 1,15,29-31,51
+src/main/bots/bot-orca-release-source.ts
+  s_8b6e1788c66899::t_5124cfbda6f4eb 7-10,16
+  s_8b6e1788c66899::t_f9db8910f4aab3 2-3,28
+  s_8b6e1788c66899::t_b06ec4cbfdd9e4 1,4-6,11-15,17-18,24-27,29-30,66-74
+  s_8b6e1788c66899::t_e4121b02c5da5c 19-23,31-65
+src/main/startup/main-process-ready-runtime.ts
+  s_8b6e1788c66899::t_e4121b02c5da5c 291-292,304-308
+  s_8b6e1788c66899::t_5124cfbda6f4eb 302-303
+  s_8b6e1788c66899::t_f29532aa91c1df 317
+  s_8b6e1788c66899::t_f9db8910f4aab3 1-3,272,281-290,293-301,309-316
+src/main/foreign-sqlite-readers/foreign-sqlite-reader-dispatch.ts
+  s_8b6e1788c66899::t_5124cfbda6f4eb 30-33
+src/main/foreign-sqlite-readers/foreign-sqlite-reader-spawn.ts
+  s_8b6e1788c66899::t_5124cfbda6f4eb 1,63
+  s_cf6ad9c7d0fe09::t_0f199687f42e9a 2
+  s_bc7ce21b83a41b::t_d3b821ef3228f7 64-65,68
+  s_bc7ce21b83a41b::t_fac307cc27e27b 66-67
+src/shared/bots/bot-record-schemas.ts
+  s_8b6e1788c66899::t_e4121b02c5da5c 167-176
+src/shared/bots/bot-wake-connection.test.ts
+  s_8b6e1788c66899::t_cdc7e52b44d747 69
+src/main/foreign-sqlite-readers/orca-release-bots-result.ts
+  s_8b6e1788c66899::t_4a2085e335dd3c 2,6-15
+  s_8b6e1788c66899::t_5124cfbda6f4eb 1,3-5,16-24
+src/main/foreign-sqlite-readers/orca-release-bots-reader.ts
+  s_8b6e1788c66899::t_c13ed1d917ed43 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c42d1b2d240a37a73a904c392e76c39b25f3d151",
+  "prompts": {},
+  "sessions": {
+    "s_8b6e1788c66899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29de3-70b6-7e62-a102-e46eb9ba1f70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_bc7ce21b83a41b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edbf-1460-7320-b30d-eb43777d2f84",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_cf6ad9c7d0fe09": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21662-5245-72b2-8023-3acff970d86c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "於林涛 <yulintao3@jd.com>"
+    }
+  }
+}

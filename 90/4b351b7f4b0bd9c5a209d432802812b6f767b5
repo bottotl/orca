@@ -1,0 +1,55 @@
+src/main/ipc/pa/home-pa-ipc.ts
+  s_2a4949bf2b0385::t_7e4e9721c3a263 23-32,81,88-95
+  s_9341439cbc56ee::t_6fdb842642c7f0 98-99,102
+src/main/ipc/pa/my-matters-bot-collector.ts
+  s_2a4949bf2b0385::t_7e4e9721c3a263 21,27-122
+  s_2a4949bf2b0385::t_7f95e9eed19c92 18-20
+  s_2a4949bf2b0385::t_8d1cff9854f850 22-26
+src/main/ipc/pa/my-matters-bot-handoff.test.ts
+  s_2a4949bf2b0385::t_7e4e9721c3a263 11-12
+  s_2a4949bf2b0385::t_43cce76760b037 13-15
+src/main/ipc/pa/inbox-business.ts
+  s_9341439cbc56ee::t_39f8c9723925f2 141-204,221,236,281
+src/main/ipc/pa/my-matters-client.ts
+  s_9341439cbc56ee::t_4bd65e845d843f 24-31
+src/renderer/src/components/status-bar/InboxPanel.tsx
+  s_9341439cbc56ee::t_7fa7ee50f5278c 29
+src/renderer/src/components/status-bar/inbox-list-presentation.ts
+  s_9341439cbc56ee::t_599dca7fb99ec5 137-144
+vendor/jdme-robot
+  s_2a4949bf2b0385::t_f32c5d717a991e 1
+vendor/jft0m-plugin-jd
+  s_81201c3ae9f62c::t_21756a96a05bc2 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "904b351b7f4b0bd9c5a209d432802812b6f767b5",
+  "prompts": {},
+  "sessions": {
+    "s_2a4949bf2b0385": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e25-2a16-76a0-8d35-5e6596c54471",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_81201c3ae9f62c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e04-e51e-7ed1-bff8-fd4ed8b65ca2",
+        "model": "unknown"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_9341439cbc56ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c66-ea00-7fd1-b19c-bc57a12cedda",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+baymax-release/AGENTS.md
+  s_b582e9effe3fc8::t_3b713dbe10e83e 305-320
+baymax-release/README.md
+  s_b582e9effe3fc8::t_3b713dbe10e83e 148-157
+baymax-release/jenkins/linux-work-area.sh
+  s_b582e9effe3fc8::t_3b713dbe10e83e 258-279,290-294
+config/jenkins/baymax/recover_283.py
+  s_b582e9effe3fc8::t_3b713dbe10e83e 1-651
+config/jenkins/baymax/Release.Jenkinsfile
+  s_b582e9effe3fc8::t_3b713dbe10e83e 16
+baymax-release/jenkins/recover-283-readback.mjs
+  s_b582e9effe3fc8::t_3b713dbe10e83e 1-96
+baymax-release/jenkins/publish-baymax-release-lane.sh
+  s_b582e9effe3fc8::t_3b713dbe10e83e 28,51-58,61,64
+config/jenkins/baymax/wait_release.py
+  s_b582e9effe3fc8::t_3b713dbe10e83e 302,317,326-332
+config/jenkins/baymax/release_all.py
+  s_b582e9effe3fc8::t_3b713dbe10e83e 21,61,108-109,140-147,333,335-345,369-388,430-431
+config/jenkins/baymax/run_full_release.py
+  s_b582e9effe3fc8::t_3b713dbe10e83e 42,195,217-223,331-335,340,369-370,395-398,424-426,489-493,496,508-516,534-540,1558,1560-1562,1571,2013-2081,2156-2160
+config/jenkins/baymax/connected-release.json
+  s_b582e9effe3fc8::t_3b713dbe10e83e 2-12
+baymax-release/jenkins/release-mobile.py
+  s_b582e9effe3fc8::t_3b713dbe10e83e 228-229
+baymax-release/jenkins/package-baymax-linux.sh
+  s_b582e9effe3fc8::t_3b713dbe10e83e 20-25,49,113
+config/jenkins/baymax/test_recover_283.py
+  s_b582e9effe3fc8::t_3b713dbe10e83e 1-212
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "601cb16d621154e1536a8bd372b6909e7e541a39",
+  "prompts": {},
+  "sessions": {
+    "s_b582e9effe3fc8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29b71-b156-7ce2-8a67-47a7826e0f0c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+src/packages/dots-light-home/src/joycode/joycode-slot-model.ts
+  s_97b9b3d244d731::t_6b6744107a250c 3,102-105,131-148
+src/packages/dots-light-home/src/joycode/joycode-slot-model.test.ts
+  s_97b9b3d244d731::t_631041617166a6 196-242
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "010008c15c62ddbf2b5da9e709b19bc1466b2d30",
+  "prompts": {},
+  "sessions": {
+    "s_97b9b3d244d731": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2990e-cb7d-7fa2-95bc-8dc5deeee11b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+docs/reference/dong-document-upload.md
+  s_85ed95b6bb11f8::t_5f60b2093059c8 1-15
+src/main/skills/dong/dong-development-cli.ts
+  s_85ed95b6bb11f8::t_8a9223bc8bab01 9,33-36,38
+src/main/skills/dong/dong-development.ts
+  s_85ed95b6bb11f8::t_f7a9967120ef61 7-8,19-24,26,110,136-140,153-159
+src/main/skills/dong/dong-document-upload.test.ts
+  s_85ed95b6bb11f8::t_8d31cdaaa0df46 1-255
+src/main/skills/dong/dong-document-upload.ts
+  s_85ed95b6bb11f8::t_315b346647ece1 1-242
+src/main/usage/session-usage-hooks.ts
+  s_85ed95b6bb11f8::t_300ce765efb5af 59
+src/main/work-steward/work-turn-hook.ts
+  s_85ed95b6bb11f8::t_38528766de4b4e 16,134
+src/shared/jd-tool-child-path.ts
+  s_85ed95b6bb11f8::t_b05f13237b871e 23-29,32-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8240f64680b34adab1d1b82153059f9fbd82669f",
+  "prompts": {},
+  "sessions": {
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

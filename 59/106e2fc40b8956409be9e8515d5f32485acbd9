@@ -1,0 +1,23 @@
+src/main/ipc/pa/my-matters-bot-handoff.test.ts
+  s_2a4949bf2b0385::t_a300ebb7a85c2a 122-131,135-136,141
+  s_2a4949bf2b0385::t_6e6bf2368cbb6e 5,137-140,142-155
+src/main/ipc/pa/my-matters-bot-handoff.ts
+  s_2a4949bf2b0385::t_a300ebb7a85c2a 201-205,207-222,224-233
+  s_2a4949bf2b0385::t_c96bf0141a61f4 200
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "59106e2fc40b8956409be9e8515d5f32485acbd9",
+  "prompts": {},
+  "sessions": {
+    "s_2a4949bf2b0385": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e25-2a16-76a0-8d35-5e6596c54471",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

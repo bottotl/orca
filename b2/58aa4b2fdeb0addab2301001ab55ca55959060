@@ -1,0 +1,39 @@
+src/main/bots/bot-digital-avatar.ts
+  s_593428215d0aee::t_e26e928036bab2 236,239,249-253,264
+src/main/bots/bot-controller.ts
+  s_593428215d0aee::t_e26e928036bab2 326
+  s_b91e2533f4a82a::t_4f28746f182f85 4,205
+src/main/work-steward/steward-identity.ts
+  s_593428215d0aee::t_e26e928036bab2 64-70
+src/main/runtime/rpc/methods/bots-remote-offers.test.ts
+  s_b91e2533f4a82a::t_2d65929f782ea8 24,39-43,66-67,99,131-135,174-230
+  s_b91e2533f4a82a::t_4f28746f182f85 44-65
+src/main/runtime/rpc/methods/bots-delete-cleanup.ts
+  s_593428215d0aee::t_40e10234682bef 145
+vendor/jdme-robot
+  s_593428215d0aee::t_484849a9c9d00a 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b258aa4b2fdeb0addab2301001ab55ca55959060",
+  "prompts": {},
+  "sessions": {
+    "s_593428215d0aee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29df3-d624-7d60-bf09-e8c74780dd3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_b91e2533f4a82a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e22-7491-7813-9ba8-1d1d39e0fd50",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

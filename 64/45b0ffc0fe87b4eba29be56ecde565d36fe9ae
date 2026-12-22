@@ -1,0 +1,19 @@
+src/main/bots/onex/bot-onex-real-execution.test.ts
+  s_8b9204da8ae7b8::t_f89da531ad7ba3 145-147,264-265
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6445b0ffc0fe87b4eba29be56ecde565d36fe9ae",
+  "prompts": {},
+  "sessions": {
+    "s_8b9204da8ae7b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29cbf-9841-78a1-85e9-21518a6a95ce",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

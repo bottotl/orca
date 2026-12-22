@@ -1,0 +1,21 @@
+src/renderer/src/components/bots/BotLinkedCards.tsx
+  s_85ed95b6bb11f8::t_946eff8bb8e9ea 2,62
+src/renderer/src/components/bots/home-chat/BotRequirement.tsx
+  s_85ed95b6bb11f8::t_fc14018f7383db 2,45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "03b0e32d56bae20584fdb4025f3a3c39638af960",
+  "prompts": {},
+  "sessions": {
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

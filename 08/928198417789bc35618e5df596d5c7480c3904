@@ -1,0 +1,39 @@
+src/main/work-steward/work-steward-worker.ts
+  s_85ed95b6bb11f8::t_4a56168df48097 75-76
+src/main/work-steward/work-steward-worker-entry.ts
+  s_85ed95b6bb11f8::t_411f6fceef09a5 21
+  s_85ed95b6bb11f8::t_4a56168df48097 22
+src/main/work-steward/work-turn-hook.ts
+  s_85ed95b6bb11f8::t_411f6fceef09a5 101
+  s_85ed95b6bb11f8::t_4a56168df48097 14-15,50,52,58,60-63,82,87-100,116-117,178-180,233-238,248-255
+  s_85ed95b6bb11f8::t_f39746c5257359 102,256-258
+src/main/work-steward/development-status.ts
+  s_85ed95b6bb11f8::t_4a56168df48097 1-5,7-40,43-151,153-164
+  s_85ed95b6bb11f8::t_411f6fceef09a5 6,41-42,152,165
+src/main/work-steward/work-steward-db.ts
+  s_85ed95b6bb11f8::t_4a56168df48097 55-63
+  s_85ed95b6bb11f8::t_411f6fceef09a5 17
+src/main/work-steward/work-turn.ts
+  s_85ed95b6bb11f8::t_4a56168df48097 108
+src/main/work-steward/__tests__/development-status.test.ts
+  s_85ed95b6bb11f8::t_4a56168df48097 1-193
+  s_85ed95b6bb11f8::t_ad547f51d49651 194-202
+docs/reference/work-relations.md
+  s_85ed95b6bb11f8::t_5b534b42ed1cbc 19-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "08928198417789bc35618e5df596d5c7480c3904",
+  "prompts": {},
+  "sessions": {
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

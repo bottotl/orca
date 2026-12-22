@@ -1,0 +1,29 @@
+src/renderer/src/components/dots/cloud-bot-tab.ts
+  s_662a454577f44e::t_a943fbe4fb3a06 1-54
+src/renderer/src/components/bots/AccountSteward.tsx
+  s_662a454577f44e::t_a943fbe4fb3a06 1,90
+src/renderer/src/components/dots/CloudBotTab.tsx
+  s_662a454577f44e::t_a943fbe4fb3a06 2-9,11-16,20-29,33-37,45-49,51-64
+  s_662a454577f44e::t_b21102b1392783 1,10,38-43
+  s_662a454577f44e::t_2814515333ee2e 17-19,30-32,44,50
+src/renderer/src/components/native-chat/NativeChatView.tsx
+  s_662a454577f44e::t_2814515333ee2e 24,26-28
+  s_662a454577f44e::t_a943fbe4fb3a06 1-2,16-17,19-23,29
+  s_662a454577f44e::t_b21102b1392783 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f97f820cf9420f38025cc8eb8e485452e7e06025",
+  "prompts": {},
+  "sessions": {
+    "s_662a454577f44e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2988d-65ad-7c90-bc0d-3cb7e7904ddf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

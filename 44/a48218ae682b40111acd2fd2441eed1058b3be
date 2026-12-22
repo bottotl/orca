@@ -1,0 +1,19 @@
+src/main/git/worktrees/removal/worktree-submodule-repositories.ts
+  s_89239480910178::t_3b8b18f26996e2 13,98-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "44a48218ae682b40111acd2fd2441eed1058b3be",
+  "prompts": {},
+  "sessions": {
+    "s_89239480910178": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29d8b-ba8d-7562-8fc7-f8b9ce8ca4b6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

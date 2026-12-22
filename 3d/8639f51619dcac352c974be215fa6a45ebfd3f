@@ -1,0 +1,41 @@
+src/main/ipc/pa/inbox-steward-state.test.ts
+  s_1becb314ad4496::t_9f1dc330c9676b 136-137,147,172
+src/renderer/src/components/status-bar/StatusBarInbox.test.tsx
+  s_1becb314ad4496::t_276030c983f09c 15-16,25,53,93,97,103,111,115
+src/main/onex/onex-inbox-events.test.ts
+  s_85ed95b6bb11f8::t_3b4a98d73fd325 163-183
+src/renderer/src/components/status-bar/InboxPanel.tsx
+  s_6172eca2c645c3::t_206c7c104f66cb 82-84,90-99,115,120-124,126,189,191,235,238
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3d8639f51619dcac352c974be215fa6a45ebfd3f",
+  "prompts": {},
+  "sessions": {
+    "s_1becb314ad4496": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29d23-0024-7f72-b43d-97e5b9bd292b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_6172eca2c645c3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29d47-2ccb-7300-8333-1261ca38c14f",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

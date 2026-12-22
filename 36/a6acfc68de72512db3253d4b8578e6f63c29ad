@@ -1,0 +1,99 @@
+src/renderer/src/components/bots/settings-view/BotWorkStewardSettingsGroup.tsx
+  s_4cc22391234d4d::t_b136c298ff958e 24,255-257,259-262
+src/renderer/src/i18n/locales/en.json
+  s_4cc22391234d4d::t_b136c298ff958e 35270-35326
+  s_593428215d0aee::t_d87482c400da82 35327
+src/renderer/src/i18n/locales/zh.json
+  s_4cc22391234d4d::t_b136c298ff958e 31883-31939
+  s_593428215d0aee::t_c85a6420416dfc 31940
+src/renderer/src/components/bots/CloudBotIdentityMenuItems.tsx
+  s_4cc22391234d4d::t_b136c298ff958e 6,43-46
+src/renderer/src/components/bots/SetDigitalAvatarMenuItem.tsx
+  s_4cc22391234d4d::t_b136c298ff958e 8,67,75-77
+src/renderer/src/App.tsx
+  s_4cc22391234d4d::t_b136c298ff958e 28,256
+src/renderer/src/components/onboarding/OnboardingFooter.tsx
+  s_4cc22391234d4d::t_b136c298ff958e 6-7,22,44-45
+src/main/runtime/rpc/methods/bots-delete-cleanup.ts
+  s_593428215d0aee::t_40e10234682bef 5,146-152
+src/main/runtime/rpc/methods/work-steward.ts
+  s_593428215d0aee::t_079237f4595e28 12,106,116-134
+src/renderer/src/components/bots/BotActivityPanel.tsx
+  s_593428215d0aee::t_356f5511e79074 22,303
+src/renderer/src/components/bots/BotIdentityGuide.tsx
+  s_d82abbfa198c47::t_c243a2d7557611 1-244
+src/renderer/src/components/bots/BotIdentityGuideButton.tsx
+  s_d82abbfa198c47::t_06fdddc34c2875 1-36
+src/renderer/src/components/bots/BotIdentityGuideStepBody.tsx
+  s_d82abbfa198c47::t_f814e7349cb5b6 1-105
+src/renderer/src/components/bots/BotIdentityGuideSurface.tsx
+  s_89239480910178::t_f5c25f4e4f74b2 1-31
+src/renderer/src/components/bots/BotPanelHeader.tsx
+  s_593428215d0aee::t_0ac8705ab140f9 161-162,177-178,231,235
+src/renderer/src/components/bots/bot-identity-guide-request.ts
+  s_c46247194c9d84::t_abf1f14bd47824 1-42
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_593428215d0aee::t_bdbfd126992ff5 1649,3419
+src/shared/work-steward/work-steward-rpc-params.ts
+  s_593428215d0aee::t_08a29703af3d54 5-8
+src/renderer/src/assets/identity-guide/README.md
+  s_81201c3ae9f62c::t_8aa0d9f6493337 1-12
+src/renderer/src/components/bots/bot-identity-guide-steps.ts
+  s_593428215d0aee::t_40830449dca7a8 1-172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "36a6acfc68de72512db3253d4b8578e6f63c29ad",
+  "prompts": {},
+  "sessions": {
+    "s_4cc22391234d4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29dcb-2562-7573-9f45-b1161540fc5a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_593428215d0aee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29df3-d624-7d60-bf09-e8c74780dd3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_81201c3ae9f62c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e04-e51e-7ed1-bff8-fd4ed8b65ca2",
+        "model": "unknown"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_89239480910178": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29d8b-ba8d-7562-8fc7-f8b9ce8ca4b6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_c46247194c9d84": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29d96-4888-7173-8396-ff00c74fb98e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_d82abbfa198c47": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29df2-c16d-7080-badb-a6d6d8238de3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

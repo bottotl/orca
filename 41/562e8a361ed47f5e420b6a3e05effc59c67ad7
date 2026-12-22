@@ -1,0 +1,34 @@
+src/main/runtime/multica/issue-cloud-request.ts
+  s_2a4949bf2b0385::t_c3db172f5600f6 100
+src/main/ipc/pa/my-matters-client.ts
+  s_2a4949bf2b0385::t_c3db172f5600f6 1,51,53-55,87-88,93-96
+  s_2a4949bf2b0385::t_23f823f7aaaa84 97-100
+src/main/ipc/pa/my-matters-steward-agent.ts
+  s_2a4949bf2b0385::t_c3db172f5600f6 1,31-35,48,59-64,92
+  s_2a4949bf2b0385::t_5beaaf452aa2c9 49-51
+src/main/runtime/multica/issue-cloud-host-service.ts
+  s_2a4949bf2b0385::t_22e84ece793533 134-136
+  s_2a4949bf2b0385::t_58b91174435fa8 1,120,130-133,137-141
+src/main/ipc/pa/my-matters-bot-collector.ts
+  s_2a4949bf2b0385::t_19f6bb7fec5e55 119
+src/main/runtime/multica/my-matters-subscription.ts
+  s_2a4949bf2b0385::t_a34731beb8e9a6 1-33
+vendor/jdme-robot
+  s_2a4949bf2b0385::t_92f72cafbdcc48 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "41562e8a361ed47f5e420b6a3e05effc59c67ad7",
+  "prompts": {},
+  "sessions": {
+    "s_2a4949bf2b0385": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e25-2a16-76a0-8d35-5e6596c54471",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

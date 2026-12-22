@@ -1,0 +1,103 @@
+src/main/work-steward/work-relations.ts
+  s_85ed95b6bb11f8::t_5df448c59496a0 1,12-13,28-30,33-37,69-73,80-81,102,135
+  s_85ed95b6bb11f8::t_54f7f5e3524bbd 25,105,186-187
+  s_85ed95b6bb11f8::t_f63dbf7afade22 3-4,7,198
+  s_85ed95b6bb11f8::t_4535bb02bc1ed8 5-6,8-11,14-15,17-24,26,39-44,46-50,54-55,59-60,64,106,108-115,118-129,153-185
+  s_85ed95b6bb11f8::t_a318e93d6d44f6 2,16,27,31-32,38,45,51-53,56-58,61-63,65-67,74-79,82-101,103-104,107,116-117,131-134,136-152,188-197
+  s_85ed95b6bb11f8::t_36d1b25cdf4879 68
+  s_85ed95b6bb11f8::t_7af416f7028650 130
+src/cli/bots/bot-handler-groups.ts
+  s_85ed95b6bb11f8::t_f63dbf7afade22 45
+src/main/skills/dong/dong-document-upload.ts
+  s_85ed95b6bb11f8::t_38221e77deb20e 1
+src/main/work-steward/work-steward-db.ts
+  s_85ed95b6bb11f8::t_5df448c59496a0 1,67-72
+  s_85ed95b6bb11f8::t_a318e93d6d44f6 2,54,58-60,62,64,80
+  s_85ed95b6bb11f8::t_36d1b25cdf4879 10-11,13
+  s_85ed95b6bb11f8::t_38221e77deb20e 14-17
+  s_85ed95b6bb11f8::t_4535bb02bc1ed8 55-57,61,66,73
+  s_85ed95b6bb11f8::t_4e4528daf21b90 3,65,74
+  s_85ed95b6bb11f8::t_067e458a9153ac 20,63,78
+src/renderer/src/components/bots/home-chat/bot-home-banner.css
+  s_85ed95b6bb11f8::t_cc27b9a93c46b6 43,84,96,103-105,112-113,119,124
+  s_85ed95b6bb11f8::t_a318e93d6d44f6 72-83,85-95,97-101
+  s_85ed95b6bb11f8::t_5df448c59496a0 102,106-111,114-118
+  s_85ed95b6bb11f8::t_9dc4a6475e3927 120-123
+src/renderer/src/components/native-chat/pane/actions/NativeChatPaneHeader.tsx
+  s_85ed95b6bb11f8::t_a318e93d6d44f6 1,114-126
+src/renderer/src/components/bots/home-chat/BotRequirement.test.tsx
+  s_85ed95b6bb11f8::t_5df448c59496a0 2-32
+  s_85ed95b6bb11f8::t_e13b6c37e5608b 1,33
+src/main/work-steward/work-steward-worker-entry.ts
+  s_85ed95b6bb11f8::t_38221e77deb20e 15,17
+  s_85ed95b6bb11f8::t_a318e93d6d44f6 20
+  s_85ed95b6bb11f8::t_4535bb02bc1ed8 16,18
+  s_85ed95b6bb11f8::t_4e4528daf21b90 19
+src/main/work-steward/__tests__/work-relations.test.ts
+  s_85ed95b6bb11f8::t_5df448c59496a0 1-39,41-188,190-200
+  s_85ed95b6bb11f8::t_d0c86bf528a263 40,189
+src/main/work-steward/work-turn.ts
+  s_85ed95b6bb11f8::t_54f7f5e3524bbd 101
+  s_85ed95b6bb11f8::t_38221e77deb20e 129
+  s_85ed95b6bb11f8::t_a318e93d6d44f6 1,103
+  s_85ed95b6bb11f8::t_4535bb02bc1ed8 24-26,99-100,102,104-107,121-123,134
+  s_85ed95b6bb11f8::t_5e4e7a269bbf0a 133,147
+src/cli/specs/bot-work.ts
+  s_85ed95b6bb11f8::t_4535bb02bc1ed8 55-59
+  s_85ed95b6bb11f8::t_ed906f686f27bf 54
+src/main/runtime/rpc/methods/work-steward.ts
+  s_85ed95b6bb11f8::t_54f7f5e3524bbd 135-136,153-168,172,187
+  s_85ed95b6bb11f8::t_a318e93d6d44f6 137-152,169-171,173-186
+  s_85ed95b6bb11f8::t_f63dbf7afade22 1
+src/main/work-steward/card-review.ts
+  s_85ed95b6bb11f8::t_a318e93d6d44f6 1-4,6-15,17-59
+  s_85ed95b6bb11f8::t_4e4528daf21b90 5,16,60
+src/main/skills/dong/dong-development.ts
+  s_85ed95b6bb11f8::t_38221e77deb20e 1-2
+src/main/work-steward/work-operation.ts
+  s_85ed95b6bb11f8::t_a318e93d6d44f6 14-16,18-20,36-41,45-47
+  s_85ed95b6bb11f8::t_38221e77deb20e 2-3,52-123
+  s_85ed95b6bb11f8::t_4535bb02bc1ed8 4-13,17,21-35,42-44,48-51
+  s_85ed95b6bb11f8::t_fce6527672fc38 1
+src/renderer/src/components/bots/home-chat/BotRequirement.tsx
+  s_85ed95b6bb11f8::t_a318e93d6d44f6 1-56
+src/main/work-steward/work-journal-history.ts
+  s_85ed95b6bb11f8::t_5df448c59496a0 1-2,4-5,9-20,27-57
+  s_85ed95b6bb11f8::t_36d1b25cdf4879 3,6-8,21-26,58
+src/main/work-steward/work-steward-worker.ts
+  s_85ed95b6bb11f8::t_a318e93d6d44f6 74
+  s_85ed95b6bb11f8::t_4535bb02bc1ed8 70-73
+src/main/work-steward/work-turn-hook.ts
+  s_85ed95b6bb11f8::t_4535bb02bc1ed8 10-12,17-19,46-56,71-75,81-85,89-93,132-144,146-148,152,193-195,197-200
+  s_85ed95b6bb11f8::t_a318e93d6d44f6 78-80,86-87,149-151
+  s_85ed95b6bb11f8::t_5e4e7a269bbf0a 6-8,36,88
+  s_85ed95b6bb11f8::t_8302f40c380953 13-16,76-77,130-131,145
+src/cli/bots/bot-work.ts
+  s_85ed95b6bb11f8::t_4535bb02bc1ed8 161-167
+docs/reference/work-relations.md
+  s_85ed95b6bb11f8::t_51f98d73a658d1 1-18
+skills/baymax-work-intent/SKILL.md
+  s_85ed95b6bb11f8::t_520d1cc748a4ad 34-36
+src/cli/skills/bundled-skill-guides.ts
+  s_85ed95b6bb11f8::t_4e682cec038e27 3890-3892
+src/cli/skills/guides/baymax-work-intent.md
+  s_85ed95b6bb11f8::t_fb1d3c369e5f87 34-36
+src/shared/bundled-skill-install-projections.ts
+  s_85ed95b6bb11f8::t_aaf4d1e45aa576 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "48602169adf97c0efb8a311f9bc7d11ad0a9e296",
+  "prompts": {},
+  "sessions": {
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

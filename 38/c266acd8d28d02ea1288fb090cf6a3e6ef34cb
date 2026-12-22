@@ -1,0 +1,81 @@
+src/cli/workspaces/workspace-cleanup-format.ts
+  s_593428215d0aee::t_e7c6e8c5286df5 25,140-183
+src/renderer/src/i18n/locales/zh.json
+  s_4cc22391234d4d::t_b136c298ff958e 25427,25433
+  s_593428215d0aee::t_50ee41edae7233 25428-25432
+src/cli/workspaces/workspace-cleanup.ts
+  s_593428215d0aee::t_27eabc39ab720b 6,8,13,25-30,70-88,108-114
+src/renderer/src/components/settings/workspace-cleanup/WorkspaceCleanupSettingsPane.tsx
+  s_593428215d0aee::t_5e5b083f289604 2,4,20
+  s_4cc22391234d4d::t_c72ff650d252bf 233
+  s_4cc22391234d4d::t_670c5220ce739f 206
+  s_4cc22391234d4d::t_b136c298ff958e 207-232
+src/shared/rpc-contract/workspace-cleanup/workspace-cleanup-runner-params.ts
+  s_593428215d0aee::t_ea1df6cb831165 34-43
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_593428215d0aee::t_f7ae4f12ab9544 1551,3428,3435
+src/main/workspaces/cleanup/workspace-cleanup-named-removal.ts
+  s_593428215d0aee::t_944c0ed012bf37 1-225
+src/cli/discovery/workspace-cleanup-help.ts
+  s_593428215d0aee::t_e247255aeeb822 5-6
+src/main/runtime/rpc/methods/workspaces/workspace-cleanup-runner-methods.ts
+  s_593428215d0aee::t_2ad89646d918e0 7,94-109
+src/renderer/src/i18n/locales/en.json
+  s_4cc22391234d4d::t_b136c298ff958e 30594,30600
+  s_593428215d0aee::t_c24d233fd0df38 30595-30599
+src/main/workspaces/cleanup/workspace-cleanup-checked-deletion.ts
+  s_593428215d0aee::t_84ccea2c4ded87 112-113,204-205,214,244
+src/main/workspaces/cleanup/workspace-cleanup-failure-evidence.ts
+  s_593428215d0aee::t_0405353277903e 55
+  s_593428215d0aee::t_e014d9cedfe810 1-54,56-124
+src/main/workspaces/cleanup/workspace-cleanup-preview.ts
+  s_81201c3ae9f62c::t_20293fb2abaa0f 1-36
+src/shared/workspace-cleanup/workspace-cleanup-failures.ts
+  s_593428215d0aee::t_faabede427bb90 1-73
+src/renderer/src/components/settings/workspace-cleanup/workspace-cleanup-agent-handover.ts
+  s_593428215d0aee::t_3e82ce44e0fb46 1-54
+src/main/workspaces/cleanup/workspace-cleanup-failure-memory.ts
+  s_593428215d0aee::t_12fe53db66b782 1-45,50,52
+  s_593428215d0aee::t_0405353277903e 46-49,51
+src/renderer/src/components/settings/workspace-cleanup/workspace-cleanup-activity-section.tsx
+  s_593428215d0aee::t_24eb94410c93d1 1,3,11-13,16-18,40-50
+src/cli/specs/workspace-cleanup.ts
+  s_593428215d0aee::t_135d71916114a4 56-59,63-83,85
+src/main/workspaces/cleanup/workspace-cleanup-runner.ts
+  s_593428215d0aee::t_89098b3c4ebc84 24-25,147-157,317
+  s_4cc22391234d4d::t_b136c298ff958e 20
+  s_4cc22391234d4d::t_fae76e893a63e2 21-23
+  s_4cc22391234d4d::t_e65ea48bb3d0d3 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "38c266acd8d28d02ea1288fb090cf6a3e6ef34cb",
+  "prompts": {},
+  "sessions": {
+    "s_4cc22391234d4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29dcb-2562-7573-9f45-b1161540fc5a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_593428215d0aee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29df3-d624-7d60-bf09-e8c74780dd3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_81201c3ae9f62c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e04-e51e-7ed1-bff8-fd4ed8b65ca2",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

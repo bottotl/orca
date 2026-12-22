@@ -1,0 +1,45 @@
+src/main/bots/onex/bot-onex-events.ts
+  s_1becb314ad4496::t_45c1d9b576d082 18,88-90
+src/main/ipc/pa/inbox-business.ts
+  s_1becb314ad4496::t_cf09570ad27510 1-5,7-8,14-15,21,23-25,27-49,83-104,107-112,114-116,118-119,121-128,158-159,161-164,166-167,169-171,174-181,187-188,190,200-206,216,219,223,230
+src/main/onex/onex-dong-deliveries.ts
+  s_1becb314ad4496::t_00e82cc6e585dd 22-23,33,35,39,259-261,265-267,271-291
+src/main/onex/onex-dong-schemas.ts
+  s_1becb314ad4496::t_5686a904751d29 49-55,64-66,68-74,86,94,113
+src/main/onex/onex-inbox-events.test.ts
+  s_1becb314ad4496::t_c31d3022a195a3 1-223
+src/main/onex/onex-inbox-events.ts
+  s_1becb314ad4496::t_536b1eccc91b3b 1-274
+src/main/xingyun/xingyun-inbox-events.test.ts
+  s_1becb314ad4496::t_fee9eb6c027370 1-96
+src/main/xingyun/xingyun-inbox-events.ts
+  s_1becb314ad4496::t_2db02f31ea6126 1-185
+src/renderer/src/components/status-bar/InboxMessageDetail.tsx
+  s_1becb314ad4496::t_492267122398a2 71-73
+src/renderer/src/components/status-bar/InboxPanel.tsx
+  s_1becb314ad4496::t_8bf31f7ad946dc 273-274
+src/renderer/src/components/status-bar/InboxStewardHeader.tsx
+  s_1becb314ad4496::t_fee66291d5ac8f 2,5,8-13,44-49,52-54,82-87,90-92,94-99,103,105-106,108-128,132-138,141-142,144,149-189
+src/renderer/src/components/status-bar/InboxStewardMenus.tsx
+  s_1becb314ad4496::t_cad44953f82085 1-295
+src/shared/inbox-history.ts
+  s_1becb314ad4496::t_23cb0b3f1e363e 92-93
+src/shared/message-inbox.ts
+  s_1becb314ad4496::t_a5a150d0e9e9ea 11-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "577c7a361e172b725c68cbf27a9e50c61936c17e",
+  "prompts": {},
+  "sessions": {
+    "s_1becb314ad4496": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29d23-0024-7f72-b43d-97e5b9bd292b",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

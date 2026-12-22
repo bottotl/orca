@@ -1,0 +1,453 @@
+docs/reference/baymax-skills-48-acceptance.md
+  s_8b9204da8ae7b8::t_524fa725810cf2 3,7-56,144-309
+docs/reference/dong-document-upload.md
+  s_8b9204da8ae7b8::t_100d08bee0b68a 1-14
+docs/reference/work-relations.md
+  s_8b9204da8ae7b8::t_ec655c289e321f 1-18
+resources/skills/current-manifest.json
+  s_8b9204da8ae7b8::t_b378e12c9ab582 93,97,100-102
+resources/skills/released-digests.json
+  s_8b9204da8ae7b8::t_b7b5f2064f8f9c 92
+skills/baymax-work-intent/SKILL.md
+  s_8b9204da8ae7b8::t_581e974949a755 34-36
+src/cli/bots/bot-handler-groups.ts
+  s_8b9204da8ae7b8::t_7cd97d9c524986 45
+src/cli/bots/bot-work.ts
+  s_8b9204da8ae7b8::t_7631e0bfd9d614 161-167
+src/cli/skills/bundled-skill-guides.ts
+  s_8b9204da8ae7b8::t_002a8fe658b51f 3890-3892
+src/cli/skills/guides/baymax-work-intent.md
+  s_8b9204da8ae7b8::t_0e1ca3637b0fae 34-36
+src/cli/specs/bot-work.ts
+  s_8b9204da8ae7b8::t_a77e725d69594e 54-59
+src/main/agent-hooks/server/server-row-ownership.ts
+  s_8b9204da8ae7b8::t_4301995749ec87 1,178-180
+src/main/automations/launch/automation-chat-agent-launch.ts
+  s_8b9204da8ae7b8::t_655ce6dc42a0d4 112
+src/main/automations/launch/automation-terminal-launch.ts
+  s_8b9204da8ae7b8::t_469b4bf171c6c8 95,147
+src/main/bots/bot-chat-session.ts
+  s_8b9204da8ae7b8::t_9b9c8b9d451bb4 4-5,261-265
+src/main/bots/bot-digital-avatar-identity.ts
+  s_8b9204da8ae7b8::t_d5250f5cfa9024 37-48
+src/main/bots/bot-digital-avatar-jdme-groups.ts
+  s_8b9204da8ae7b8::t_d5aa023cfadabb 21-25,79-84,86-93
+src/main/bots/bot-digital-avatar-registration.ts
+  s_8b9204da8ae7b8::t_369e2ffbbf5810 1-2,20-21,31-34,45-57
+src/main/bots/bot-digital-avatar.test.ts
+  s_8b9204da8ae7b8::t_804a9afffe226b 151-157
+src/main/bots/bot-digital-avatar.ts
+  s_8b9204da8ae7b8::t_f038abade0409c 4,10-13,24,124-125,134-135,138-142,147,173,176-178,207,233-279
+src/main/bots/bot-run-chat-naming.test.ts
+  s_8b9204da8ae7b8::t_bc225dc15686e3 18,92-94
+src/main/bots/bot-structured-session-wiring.test.ts
+  s_8b9204da8ae7b8::t_9d473ea18a9006 1,429-491
+src/main/bots/bot-work-steward-registration.ts
+  s_8b9204da8ae7b8::t_aa18c484d8ef32 50-61
+src/main/bots/cloud-bot-identities.ts
+  s_8b9204da8ae7b8::t_0ddca26225e93c 1-77
+src/main/claude/structured/launch/claude-structured-message-options.test.ts
+  s_8b9204da8ae7b8::t_0a7e47df044363 54,120,141-142,378-389
+src/main/claude/structured/lifecycle/claude-structured-owner-identity.ts
+  s_8b9204da8ae7b8::t_e40d88799bc668 1-3,35,62-93
+src/main/claude/structured/lifecycle/claude-structured-session-acquisition.ts
+  s_8b9204da8ae7b8::t_7ec2f3fbe7e670 13,235-238
+src/main/ipc/jd-sso-cloud-bot-identities.ts
+  s_8b9204da8ae7b8::t_992aa062491469 1-21
+src/main/ipc/jd-sso-handlers.ts
+  s_8b9204da8ae7b8::t_62f3f808470f77 1,216
+src/main/ipc/pa/inbox-business.ts
+  s_8b9204da8ae7b8::t_3c0067e5aa3759 111
+src/main/ipc/product-analytics.ts
+  s_8b9204da8ae7b8::t_b5cda62b74c1a8 1-2,48-51,71,101
+src/main/ipc/pty/pty-spawn-cwd-fallback.test.ts
+  s_8b9204da8ae7b8::t_cc29ef5e969d85 6,68-91
+src/main/ipc/pty/spawn/spawn-commit-publication.ts
+  s_8b9204da8ae7b8::t_ac96cebd921ce8 1,115-122,124-135
+src/main/ipc/register-core-handlers/register-core-handlers.wsl-distro-unregistered.test.ts
+  s_8b9204da8ae7b8::t_04f75732f06938 12
+src/main/ipc/runtime-environments/requests/runtime-environment-call-failure.test.ts
+  s_8b9204da8ae7b8::t_75ecf1fc0746f4 1-39
+src/main/ipc/runtime-environments/requests/runtime-environment-call-failure.ts
+  s_8b9204da8ae7b8::t_f7940a41c084e4 25-48,50,60-63,67-71
+src/main/ipc/runtime-environments/requests/runtime-environment-subscription-routing.ts
+  s_8b9204da8ae7b8::t_39713bbbf41d8a 1-2,67,110-136,148-149,232
+src/main/ipc/runtime-environments/requests/runtime-environment-support-routing.background-stream.test.ts
+  s_8b9204da8ae7b8::t_af762d47010ea7 35,85-89
+src/main/ipc/runtime-environments/requests/runtime-environment-support-routing.ts
+  s_8b9204da8ae7b8::t_82a29e77c2afea 63-66,68-69
+src/main/ipc/runtime-environments/runtime-environment-transport-subscription.ts
+  s_8b9204da8ae7b8::t_9621a355426b07 83
+src/main/ipc/runtime-environments/subscriptions/remote-product-start-delivery.ts
+  s_8b9204da8ae7b8::t_1070291b070b55 1-34
+src/main/ipc/runtime-environments/subscriptions/runtime-environment-subscription-events.ts
+  s_8b9204da8ae7b8::t_68e2f6909c5082 3,10-14,24-37,53-54
+src/main/ipc/skills/skills.ts
+  s_8b9204da8ae7b8::t_c8d74c48aca153 118
+src/main/native-chat/agent-session-wire/acquisition/structured-agent-session-acquisition.ts
+  s_8b9204da8ae7b8::t_7633524c88e8bf 15-19,104,115,126-142,177-179
+src/main/native-chat/agent-session-wire/publication/subscribers/agent-session-subscriber-frame-capture.ts
+  s_8b9204da8ae7b8::t_3204462e952750 108-111
+src/main/native-chat/agent-session-wire/publication/subscribers/testing/agent-session-subscriber-catch-up-reconcile.test.ts
+  s_8b9204da8ae7b8::t_8f1c12b482f2f3 3,268-369
+src/main/onex/onex-inbox.ts
+  s_8b9204da8ae7b8::t_89d61ab58a4c73 31,34
+src/main/orcad/host-runtime/orcad-usage-service.test.ts
+  s_8b9204da8ae7b8::t_c4d8f1a56e34ad 1-96
+src/main/orcad/host-runtime/orcad-usage-service.ts
+  s_8b9204da8ae7b8::t_21c10faeff2543 1-2,33-36
+src/main/pty/process-retirement/local-agent-executable-proof.test.ts
+  s_8b9204da8ae7b8::t_f6350f1c90df64 1-66
+src/main/pty/process-retirement/local-agent-executable-proof.ts
+  s_8b9204da8ae7b8::t_2da7ac2997c0c6 1-99
+src/main/runtime/agent-session/installation/structured-agent-session-host-assembly.ts
+  s_8b9204da8ae7b8::t_5c2504d5c1d92e 237-238
+src/main/runtime/integrations/skill/runtime-skill-install-queries.ts
+  s_8b9204da8ae7b8::t_996d238316008d 8-13,89-93,105-134
+src/main/runtime/mobile-cloud-relay/public-account-relay-peers.test.ts
+  s_8b9204da8ae7b8::t_5f40617d7d331d 5-10,49-66
+src/main/runtime/mobile-cloud-relay/public-account-relay-peers.ts
+  s_8b9204da8ae7b8::t_27f8f08c8fdacb 163-176,203
+src/main/runtime/rpc/callers/teammate-method-classes.json
+  s_8b9204da8ae7b8::t_480a95548c3a82 1599
+src/main/runtime/rpc/methods/agent-launch/agent-launch-host-context.ts
+  s_8b9204da8ae7b8::t_41f47a59a45ec6 1-3,15,33-45
+src/main/runtime/rpc/methods/agent-launch/agent-launch-surfaces.ts
+  s_8b9204da8ae7b8::t_4d173e4f751b24 40,95
+src/main/runtime/rpc/methods/bots-delete-cleanup.ts
+  s_8b9204da8ae7b8::t_eca80a99c283cc 3-4,144-146
+src/main/runtime/rpc/methods/bots.ts
+  s_8b9204da8ae7b8::t_5ab51e4ad5fbb6 43-47,203-213
+src/main/runtime/rpc/methods/client-events/client-events.ts
+  s_8b9204da8ae7b8::t_36a7a877cbfd34 1,11-12,17-20,42-51,155-171,173,177-181,183-187,202,238-240,290-302
+src/main/runtime/rpc/methods/skills/skill-discovery-rpc.ts
+  s_8b9204da8ae7b8::t_e4507e9793fbd9 7-10,86-97,100,106-110,112
+src/main/runtime/rpc/methods/skills/tool-center-catalog.ts
+  s_8b9204da8ae7b8::t_afef3392e3c887 65-68
+src/main/runtime/rpc/methods/skills/tool-center-cli-remove.integration.test.ts
+  s_8b9204da8ae7b8::t_8743ede457f7ec 1,12-16,119-174
+src/main/runtime/rpc/methods/skills/tool-center-inventory-paired.integration.test.ts
+  s_8b9204da8ae7b8::t_c695cac1fcbf87 1-62
+src/main/runtime/rpc/methods/work-steward.ts
+  s_8b9204da8ae7b8::t_75234d910d7b13 1,108-123,151-205
+src/main/runtime/terminal/launch/terminal-create-deduplication.ts
+  s_8b9204da8ae7b8::t_dec5b0d1ae2a68 214,243
+src/main/runtime/terminal/launch/terminal-create-product-launch.ts
+  s_8b9204da8ae7b8::t_63c7e516159238 1-69
+src/main/runtime/terminal/launch/terminal-create-team-allocation.ts
+  s_8b9204da8ae7b8::t_94fa6423f102c9 1,15-33,36-37,39-60
+src/main/runtime/terminal/launch/terminal-create.ts
+  s_8b9204da8ae7b8::t_04ae11a395a73b 1,103-109,242-250,291
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_8b9204da8ae7b8::t_8aefac07c56b54 19
+src/main/skills/dong/dong-development-cli.ts
+  s_8b9204da8ae7b8::t_60b44569770546 9,33-36,38
+src/main/skills/dong/dong-development.ts
+  s_8b9204da8ae7b8::t_3298df9992eb9f 1-2,8-9,20-25,27,76,102-106,119-125
+src/main/skills/dong/dong-document-upload.test.ts
+  s_8b9204da8ae7b8::t_9f4977362fdb69 1-308
+src/main/skills/dong/dong-document-upload.ts
+  s_8b9204da8ae7b8::t_073bb3353e7e4d 1-257
+src/main/skills/dong/dong-skill-runtime-reporter.ts
+  s_8b9204da8ae7b8::t_770768d6262902 18
+src/main/skills/tool-center/execution-host-tool-catalog.test.ts
+  s_8b9204da8ae7b8::t_bcef3e07f2297c 1-26
+src/main/skills/tool-center/execution-host-tool-catalog.ts
+  s_8b9204da8ae7b8::t_9ef5e866621008 1,13,15,137-150,155,295
+src/main/skills/tool-center/host-skill-inventory.test.ts
+  s_8b9204da8ae7b8::t_6f8eecc7644561 48-53,73-86
+src/main/skills/tool-center/host-skill-inventory.ts
+  s_8b9204da8ae7b8::t_fd0f0c090d110d 49-55,61
+src/main/skills/tool-center/official-git-catalog-page.ts
+  s_8b9204da8ae7b8::t_8897e3396daaec 1-45
+src/main/startup/main-process-observers.ts
+  s_8b9204da8ae7b8::t_25750bc4c58dfc 14,285-286
+src/main/startup/main-process-usage-backend-role.test.ts
+  s_8b9204da8ae7b8::t_4f04d82a193da6 6,8-9,12-19,40,45-46
+src/main/telemetry/desktop-monitoring.ts
+  s_8b9204da8ae7b8::t_20a5a35734370c 6,11-17
+src/main/telemetry/product-agent-launch.ts
+  s_8b9204da8ae7b8::t_7f406d324da5c6 1-25
+src/main/telemetry/product-analytics.test.ts
+  s_8b9204da8ae7b8::t_ae49908d105301 178-229
+src/main/telemetry/product-analytics.ts
+  s_8b9204da8ae7b8::t_97ebb38fc8c6f6 16,101-110,140,165,192-193
+src/main/telemetry/product-terminal-agent-launch.test.ts
+  s_8b9204da8ae7b8::t_34b2bd6f6874d8 1-158
+src/main/telemetry/product-terminal-agent-launch.ts
+  s_8b9204da8ae7b8::t_4a39dda39faef5 1-183
+src/main/telemetry/remote-product-start-outbox.test.ts
+  s_8b9204da8ae7b8::t_b1e5bafaea4894 1-43
+src/main/telemetry/remote-product-start-outbox.ts
+  s_8b9204da8ae7b8::t_8d6a8b9edad6ae 1-114
+src/main/telemetry/structured-chat-dispatch.ts
+  s_8b9204da8ae7b8::t_3c70484da00f12 1-2,8-9,21-44,46,54-68,105-106,134-173,179-181,185-196,198-200,202-207,213-261
+src/main/telemetry/structured-chat-product-start.test.ts
+  s_8b9204da8ae7b8::t_e74f6fe2f6261e 1-74
+src/main/usage/journal-skill-attribution.ts
+  s_8b9204da8ae7b8::t_236a08f6f8aeef 33-34,44,47-50
+src/main/usage/journal-skill-tool-following.ts
+  s_8b9204da8ae7b8::t_d078c21cd779b3 38-48
+src/main/usage/joycode-skill-rollout.test.ts
+  s_8b9204da8ae7b8::t_2ec634470451de 1-215
+src/main/usage/joycode-skill-rollout.ts
+  s_8b9204da8ae7b8::t_e72d88d12fa01a 1-219
+src/main/usage/session-context-cost.ts
+  s_8b9204da8ae7b8::t_4347039e086efb 1,255-256,294,297
+src/main/usage/session-context-journal-cost.ts
+  s_8b9204da8ae7b8::t_32cd44435b2972 1-2,23,34-35,43,72-78,152,155-157,280
+src/main/usage/session-usage-hooks.ts
+  s_8b9204da8ae7b8::t_f1d6c324a85c03 59
+src/main/usage/skill-usage-event.test.ts
+  s_8b9204da8ae7b8::t_8bb1cf02634a5c 1-3,5-6,8,129-163
+src/main/usage/skill-usage-event.ts
+  s_8b9204da8ae7b8::t_e9c89036a434f7 115-119,187
+src/main/usage/tool-center-skill-discovery.test.ts
+  s_8b9204da8ae7b8::t_589825a721bd73 75-111,294-310
+src/main/usage/tool-center-skill-discovery.ts
+  s_8b9204da8ae7b8::t_ec335921a94bf4 85-89,91,110,145,169-172,183-188,194-204,206
+src/main/window/inbox-window.ts
+  s_8b9204da8ae7b8::t_ff97b5d573d699 78-83
+src/main/work-steward/__tests__/work-relations.test.ts
+  s_8b9204da8ae7b8::t_7d19ea7d01f3f6 1-258
+src/main/work-steward/card-review.ts
+  s_8b9204da8ae7b8::t_8e52694a80aa61 1-60
+src/main/work-steward/steward-identity.ts
+  s_8b9204da8ae7b8::t_c4f3500f3eb414 1,68
+src/main/work-steward/work-journal-history.ts
+  s_8b9204da8ae7b8::t_78d33d23de15e9 1-59
+src/main/work-steward/work-operation.ts
+  s_8b9204da8ae7b8::t_5d28c2eae5960e 1-123
+src/main/work-steward/work-relations.ts
+  s_8b9204da8ae7b8::t_7ddb605be27352 1-198
+src/main/work-steward/work-steward-db.ts
+  s_8b9204da8ae7b8::t_01d409167e2c38 1-3,10-11,13-17,20,54-98,102,104
+src/main/work-steward/work-steward-worker-entry.ts
+  s_8b9204da8ae7b8::t_cc5e8451197492 15-20
+src/main/work-steward/work-steward-worker.ts
+  s_8b9204da8ae7b8::t_5eeae930fa734d 70-74
+src/main/work-steward/work-turn-hook.ts
+  s_8b9204da8ae7b8::t_e47fdc821d1c00 6-8,10-19,28,36,46-56,71-93,130-152,193-195,197-200,207
+src/main/work-steward/work-turn.ts
+  s_8b9204da8ae7b8::t_700a5ec926df49 1,24-26,99-107,121-123,129,133-134,147
+src/packages/dots-light-home/src/bots/bot-catalog.test.ts
+  s_8b9204da8ae7b8::t_40456ded6d2ea1 89,93
+src/packages/dots-light-home/src/bots/bot-catalog.ts
+  s_8b9204da8ae7b8::t_bd78c5b10ef1b9 42-46,52-53,61-63,74,79-81,90-110,129,153-156,159-160,162
+src/packages/dots-light-home/src/dots-light-command-specs.ts
+  s_8b9204da8ae7b8::t_b0f69af7fd2915 36-39
+src/packages/dots-light-home/src/service/accept-prompt.ts
+  s_8b9204da8ae7b8::t_876ef7e1c08a04 1-43
+src/packages/dots-light-home/src/service/bot-profile-and-chats.ts
+  s_8b9204da8ae7b8::t_8d7485eef85b20 19
+src/packages/dots-light-home/src/service/dots-light-service.ts
+  s_8b9204da8ae7b8::t_389ec64744e6d1 1,14,173,190-191,193-195,200-212
+src/packages/dots-light-home/src/service/home-only-actions.ts
+  s_8b9204da8ae7b8::t_0636a281ff8a5e 71-80
+src/packages/dots-light-home/src/steward-daily.test.ts
+  s_8b9204da8ae7b8::t_443f974388493c 1,75-124
+src/preload/api/jd-sso-api.ts
+  s_8b9204da8ae7b8::t_a2e66a645980b6 10-14
+src/preload/api/jd-sso-bridge.ts
+  s_8b9204da8ae7b8::t_8e2b007bdb1d7a 13
+src/renderer/src/app-shell/AppRootSurfaces.tsx
+  s_8b9204da8ae7b8::t_6eb0eeda3af2af 14,393
+src/renderer/src/components/bots/AccountSteward.tsx
+  s_8b9204da8ae7b8::t_fbcb6df968a228 1,12,80-81,113,152-164
+src/renderer/src/components/bots/BotActivityPanel.tsx
+  s_8b9204da8ae7b8::t_83afde94f94c76 13,379
+src/renderer/src/components/bots/BotLinkedCards.test.tsx
+  s_8b9204da8ae7b8::t_4b14b0edfdcde3 1-54
+src/renderer/src/components/bots/BotLinkedCards.tsx
+  s_8b9204da8ae7b8::t_a254222627fdf0 1-85
+src/renderer/src/components/bots/BotRow.tsx
+  s_8b9204da8ae7b8::t_234b09330cf336 30,153
+src/renderer/src/components/bots/BotRowContextMenu.tsx
+  s_8b9204da8ae7b8::t_9287a1b63fe987 1,169-173,238
+src/renderer/src/components/bots/BotSearchResultRow.tsx
+  s_8b9204da8ae7b8::t_aebbbe4f05b80a 1,212
+src/renderer/src/components/bots/CloudBotIdentityMenuItems.tsx
+  s_8b9204da8ae7b8::t_4d1341c78e0f82 1-57
+src/renderer/src/components/bots/NewBotDialog.test.tsx
+  s_8b9204da8ae7b8::t_7dbad899fc0c4a 820-873
+src/renderer/src/components/bots/SetDigitalAvatarMenuItem.tsx
+  s_8b9204da8ae7b8::t_a1cb926a97a76c 42,44,99-100,103-123
+src/renderer/src/components/bots/SidebarBotsSection.digital-avatar.test.tsx
+  s_8b9204da8ae7b8::t_d27d4f31daf21d 59-64,128-129,138-155
+src/renderer/src/components/bots/home-chat/BotRequirement.test.tsx
+  s_8b9204da8ae7b8::t_1612d25915f90e 1-33
+src/renderer/src/components/bots/home-chat/BotRequirement.tsx
+  s_8b9204da8ae7b8::t_54dec45170977f 1-56
+src/renderer/src/components/bots/home-chat/bot-home-banner.css
+  s_8b9204da8ae7b8::t_2cd45bd4e83017 43,72-124
+src/renderer/src/components/bots/settings-view/BotWorkStewardSettingsGroup.tsx
+  s_8b9204da8ae7b8::t_c8b9badccb3554 236-262,271
+src/renderer/src/components/dots/cloud-bot-home.ts
+  s_8b9204da8ae7b8::t_116665655ae47f 1-74
+src/renderer/src/components/dots/cloud-bot-tab.test.ts
+  s_8b9204da8ae7b8::t_c63d3a5a8bfc01 1-70
+src/renderer/src/components/dots/cloud-bot-tab.ts
+  s_8b9204da8ae7b8::t_1da6e5b225aee7 4-5,13-14,17-18,20-21,34-42,58
+src/renderer/src/components/dots/light-bot-catalog-entry.ts
+  s_8b9204da8ae7b8::t_7b624da40e976d 20-21
+src/renderer/src/components/dots/light-home-catalog.ts
+  s_8b9204da8ae7b8::t_28bc59c7a4000c 20-21,226-245
+src/renderer/src/components/dots/use-dots-light-bots.ts
+  s_8b9204da8ae7b8::t_1136946eb82ecb 119-120,122,124-125
+src/renderer/src/components/editor/external-changes/watching/editor-external-watch-target-rows.ts
+  s_8b9204da8ae7b8::t_819d54d37e71e9 13,26-28,62-65,78
+src/renderer/src/components/editor/external-changes/watching/editor-external-watch-targets.test.ts
+  s_8b9204da8ae7b8::t_210bcf44221fe5 3-5,112-135
+src/renderer/src/components/editor/external-changes/watching/editor-external-watch-targets.ts
+  s_8b9204da8ae7b8::t_02e8e91dc8b90d 303
+src/renderer/src/components/native-chat/composer/ComposerReference.tsx
+  s_8b9204da8ae7b8::t_c90adcf96c8bfc 1-124
+src/renderer/src/components/native-chat/composer/NativeChatComposer.tsx
+  s_8b9204da8ae7b8::t_c073d6e275a604 2-4,15-18,20-22
+src/renderer/src/components/native-chat/composer/submit/native-chat-reply-send.test.tsx
+  s_8b9204da8ae7b8::t_c478ee44d99e29 2,124-141
+src/renderer/src/components/native-chat/links/actions/use-native-chat-link-actions.ts
+  s_8b9204da8ae7b8::t_4a0c60c1357ba1 131-151,153
+src/renderer/src/components/native-chat/pane/actions/NativeChatPaneHeader.tsx
+  s_8b9204da8ae7b8::t_87a60f077d1396 1,110-113,117-129
+src/renderer/src/components/new-workspace/source-search/smart-workspace-localized-options.tsx
+  s_8b9204da8ae7b8::t_572f547a56d333 1,3,67
+src/renderer/src/components/new-workspace/source-search/smart-workspace-source-row-content.tsx
+  s_8b9204da8ae7b8::t_6043eb5e84eff0 1,29,70
+src/renderer/src/components/right-sidebar/right-sidebar-panel-content.tsx
+  s_8b9204da8ae7b8::t_c46d750854f9c8 1-3,34-37,69-78
+src/renderer/src/components/settings/tasks/TasksPane.tsx
+  s_8b9204da8ae7b8::t_58ff7cda18363c 1,4,59
+src/renderer/src/components/sidebar/chrome/SidebarTaskNavButton.tsx
+  s_8b9204da8ae7b8::t_367d0f9714709e 1,4,246
+src/renderer/src/components/sidebar/threads/SidebarThreads.tsx
+  s_8b9204da8ae7b8::t_32fb097e65e9d4 13,113-114,123,132
+src/renderer/src/components/sidebar/workspace-card/review/WorktreeReferenceStack.tsx
+  s_8b9204da8ae7b8::t_495405da0e9297 1,3,57
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.test.tsx
+  s_8b9204da8ae7b8::t_a8fefa09acee11 50-57,82-93,107,113,124-129,177-184
+src/renderer/src/components/skills/catalog/ToolCenterCatalogRows.tsx
+  s_8b9204da8ae7b8::t_70cba34429b0d7 16,28-31,64,72,78,84,86,123-142,149,236,244,249
+src/renderer/src/components/skills/catalog/ToolCenterSkillsShInstall.tsx
+  s_8b9204da8ae7b8::t_fbf563779226f6 22-24,30-31,34,51-75,78-83,89,149
+src/renderer/src/components/skills/installation/PublicSkillsShReviewDialogHost.tsx
+  s_8b9204da8ae7b8::t_e3093d7485a3ef 1-69
+src/renderer/src/components/status-bar/InboxBotPicker.tsx
+  s_8b9204da8ae7b8::t_5e743c08610b3c 1-174
+src/renderer/src/components/status-bar/InboxCreateSteward.tsx
+  s_8b9204da8ae7b8::t_08a7674d744c36 14,18,51-54
+src/renderer/src/components/status-bar/InboxMessageDetail.tsx
+  s_8b9204da8ae7b8::t_40d178f8b5ef86 1-192
+src/renderer/src/components/status-bar/InboxPanel.tsx
+  s_8b9204da8ae7b8::t_cf785fab04d004 2,10,15-16,18-24,27-34,36-38,62,105-120,126,130-159,161-164,166,169-172,174-179,182,195-216,218-238,252-283,285-340
+src/renderer/src/components/status-bar/InboxSourceChecks.tsx
+  s_8b9204da8ae7b8::t_de3a716d7f46c2 36,38,41,49-56,58-59,64,77
+src/renderer/src/components/status-bar/InboxSourceIcon.tsx
+  s_8b9204da8ae7b8::t_0227c0eff57255 1-48
+src/renderer/src/components/status-bar/InboxSteward.tsx
+  s_8b9204da8ae7b8::t_86bda4a13ad674 1,11-16,29,34,56,58-62,67-75
+src/renderer/src/components/status-bar/StatusBarInbox.test.tsx
+  s_8b9204da8ae7b8::t_339ed7f994595b 2,5-6,9,72-142
+src/renderer/src/components/status-bar/StatusBarInbox.tsx
+  s_8b9204da8ae7b8::t_02248444bfcf83 2,12-20,45,55,88,90-98,125,168,171,175-214,223-235,238,240-257
+src/renderer/src/components/status-bar/inbox-bot-handoff.ts
+  s_8b9204da8ae7b8::t_473abdb51491d5 1-114
+src/renderer/src/components/status-bar/inbox-bots.ts
+  s_8b9204da8ae7b8::t_2f6d157ac15e14 1-66
+src/renderer/src/components/status-bar/inbox-list-presentation.test.ts
+  s_8b9204da8ae7b8::t_97ae727d282017 1-47
+src/renderer/src/components/status-bar/inbox-list-presentation.ts
+  s_8b9204da8ae7b8::t_1181c54f729bd6 1-136
+src/renderer/src/components/status-bar/inbox-preview.ts
+  s_8b9204da8ae7b8::t_4d27a323e5f44f 19-41
+src/renderer/src/components/status-bar/use-inbox-window.ts
+  s_8b9204da8ae7b8::t_a1e3fb0bc6c2cd 5,8,13-14,28,66-85,108
+src/renderer/src/components/status-bar/use-inbox.ts
+  s_8b9204da8ae7b8::t_6f00420f2b30cc 8,33,203
+src/renderer/src/components/task-page/task-page-localized-options.tsx
+  s_8b9204da8ae7b8::t_0e2cd1987e24ac 1,4,134
+src/renderer/src/components/xingyun/XingyunIcon.tsx
+  s_8b9204da8ae7b8::t_e3bd165aca64e0 1-5
+src/renderer/src/i18n/locales/en.json
+  s_8b9204da8ae7b8::t_1587a73f987f51 32380,35192,40957-40984,44303-44305
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_8b9204da8ae7b8::t_f64d0e0d3aa4df 28783
+src/renderer/src/i18n/locales/zh.json
+  s_8b9204da8ae7b8::t_4407a3ee99565a 27921,30837,36131-36158,38971-38973
+src/renderer/src/lib/bot-home-port.ts
+  s_8b9204da8ae7b8::t_669979f69cf1f6 29-30,32-36
+src/renderer/src/lib/workspace-ports/workspace-port-hosts.ts
+  s_8b9204da8ae7b8::t_60359fa47b504c 30,108-113
+src/renderer/src/lib/workspace/ownership/resolve-owner.ts
+  s_8b9204da8ae7b8::t_5e5f5a921e6e44 48,286-298
+src/renderer/src/runtime/web-session-tabs-sync/workspace-selection/mirrored-workspace-owner.test.ts
+  s_8b9204da8ae7b8::t_613f05f61bb471 1-60
+src/renderer/src/runtime/web-session-tabs-sync/workspace-selection/mirrored-workspace-owner.ts
+  s_8b9204da8ae7b8::t_1526e2b72806df 1,3-4,6,9
+src/renderer/src/web/SkillOpsOverview.tsx
+  s_8b9204da8ae7b8::t_4e8726a04702ca 35,49,62-65,97-99,192,221,225-227,229-242,254-262,346-348
+src/renderer/src/web/WorkshopBoard.tsx
+  s_8b9204da8ae7b8::t_4548260ab8287e 239-241
+src/renderer/src/web/WorkshopLoginUsers.tsx
+  s_8b9204da8ae7b8::t_a86b3ca0d756a6 5,9,51-55,65,68-69
+src/renderer/src/web/use-workshop-usage.ts
+  s_8b9204da8ae7b8::t_c1ea6eb4df9622 22
+src/shared/agent-session/requests/structured-chat-dispatch-telemetry.ts
+  s_8b9204da8ae7b8::t_fa99a61e50165a 24-37,41
+src/shared/analytics/agent-launch-events-v2.ts
+  s_8b9204da8ae7b8::t_9e85f40a30b1e4 1-47
+src/shared/analytics/events-v2.ts
+  s_8b9204da8ae7b8::t_89a578925c0930 1,47,120
+src/shared/bundled-skill-install-projections.ts
+  s_8b9204da8ae7b8::t_35ae2d7c8639a6 23
+src/shared/inbox-history.ts
+  s_8b9204da8ae7b8::t_3afac88b2eb511 2,74-76,81
+src/shared/inbox-window.ts
+  s_8b9204da8ae7b8::t_8e68e915f6747a 1-2,6-11,23,36-37
+src/shared/inbox-xingyun-state.test.ts
+  s_8b9204da8ae7b8::t_2181b6ebf393fe 1-217
+src/shared/inbox-xingyun-state.ts
+  s_8b9204da8ae7b8::t_fc040f5fa2bba1 1-171
+src/shared/jd-tool-child-path.ts
+  s_8b9204da8ae7b8::t_187ab84655e0e0 23-29,32-33
+src/shared/message-inbox.ts
+  s_8b9204da8ae7b8::t_cc2d3fc1d8a77d 7
+src/shared/onex-inbox.ts
+  s_8b9204da8ae7b8::t_8a0ea8e2a19428 53
+src/shared/remote-runtime/control/remote-runtime-shared-control-connection.ts
+  s_8b9204da8ae7b8::t_7dccb3844d1ef0 131-132,135
+src/shared/remote-runtime/control/remote-runtime-shared-control-protocol.ts
+  s_8b9204da8ae7b8::t_cd3df974edadc7 1,27-29
+src/shared/remote-runtime/control/remote-runtime-shared-control-relayed-stream.test.ts
+  s_8b9204da8ae7b8::t_432de9b92d8dd4 5-6,84-128
+src/shared/remote-runtime/control/remote-runtime-shared-control-socket-close.ts
+  s_8b9204da8ae7b8::t_78e2943d16e466 45-47,59-66,69-70,73-74,76,80
+src/shared/remote-runtime/protocol/electron-remote-runtime-client-capabilities.ts
+  s_8b9204da8ae7b8::t_854c8e518845f7 106,211
+src/shared/rpc-contract/client-ui/client-events-params.ts
+  s_8b9204da8ae7b8::t_2a599b53d33ba0 7-8,28-31
+src/shared/rpc-contract/rpc-params-catalog.generated.ts
+  s_8b9204da8ae7b8::t_f02d1ec0ea3029 758-759,1973,3154
+src/shared/rpc-contract/skills/skill-workshop-cloud-params.ts
+  s_8b9204da8ae7b8::t_286e4612eb0224 121,127
+src/shared/telemetry/schemas/telemetry-property-schemas.ts
+  s_8b9204da8ae7b8::t_79dafb4384ab4b 158
+src/shared/tool-center/tool-center-install-link.ts
+  s_8b9204da8ae7b8::t_6ea1976f1c9c9f 1,12,16-21,28-30,44-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0d37458573887a0e0865dba9100fd72ed449fc3e",
+  "prompts": {},
+  "sessions": {
+    "s_8b9204da8ae7b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29cbf-9841-78a1-85e9-21518a6a95ce",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+src/main/ipc/pa/my-matters-bot-handoff.ts
+  s_2a4949bf2b0385::t_cd0a57ed4e4d73 1,164-184,188-190,192,217
+src/renderer/src/components/status-bar/inbox-list-presentation.ts
+  s_2a4949bf2b0385::t_cd0a57ed4e4d73 137-144
+src/main/ipc/pa/my-matters-bot-collector.ts
+  s_2a4949bf2b0385::t_cd0a57ed4e4d73 1-122
+src/main/ipc/pa/home-pa-ipc.ts
+  s_2a4949bf2b0385::t_cd0a57ed4e4d73 23-32,81,88-95,98-99,102
+src/main/ipc/pa/inbox-business.ts
+  s_2a4949bf2b0385::t_cd0a57ed4e4d73 141-204,221,236,281
+src/main/ipc/pa/my-matters-bot-handoff.test.ts
+  s_2a4949bf2b0385::t_cd0a57ed4e4d73 11-15,48,58,64,67,73,125-131,227
+src/main/ipc/pa/my-matters-client.ts
+  s_2a4949bf2b0385::t_cd0a57ed4e4d73 24-31
+src/renderer/src/components/status-bar/InboxPanel.tsx
+  s_2a4949bf2b0385::t_cd0a57ed4e4d73 29
+vendor/jdme-robot
+  s_2a4949bf2b0385::t_c90290b6ba3589 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "67c46d515fbf330b54315af32a8700d8cc2d9ee2",
+  "prompts": {},
+  "sessions": {
+    "s_2a4949bf2b0385": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e25-2a16-76a0-8d35-5e6596c54471",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

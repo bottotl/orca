@@ -1,0 +1,26 @@
+src/main/work-steward/__tests__/development-status.test.ts
+  s_85ed95b6bb11f8::t_fac075e4b41653 65,196-200,210-211
+  s_85ed95b6bb11f8::t_ba75520372edc2 189-195,209
+  s_85ed95b6bb11f8::t_6dbfbbfb5d33cf 63-64,188,208
+src/main/work-steward/development-status.ts
+  s_85ed95b6bb11f8::t_fac075e4b41653 169-181,190,193
+  s_85ed95b6bb11f8::t_f7019cc95228a1 129,137-141,145-149,188-189,191-192
+docs/reference/work-relations.md
+  s_85ed95b6bb11f8::t_18f75d385d7d3b 25-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6cd7fca9f95350bb1067f1b6937e55d5ae39adfc",
+  "prompts": {},
+  "sessions": {
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

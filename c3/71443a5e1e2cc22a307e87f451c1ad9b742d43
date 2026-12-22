@@ -1,0 +1,35 @@
+src/renderer/src/components/sidebar/chrome/HelpMenuItems.tsx
+  s_4cc22391234d4d::t_4cf39c15bdfb17 26,172
+src/renderer/src/components/sidebar/SidebarSettingsHelpMenu.tsx
+  s_4cc22391234d4d::t_3e91861ba79bf8 13
+  s_4cc22391234d4d::t_4cf39c15bdfb17 238
+  s_4cc22391234d4d::t_0398a6ce233a26 17-19,82-83
+src/renderer/src/i18n/locales/en.json
+  s_4cc22391234d4d::t_4cf39c15bdfb17 10389-10390
+src/renderer/src/lib/jdme-feedback-group-open.ts
+  s_4cc22391234d4d::t_3e91861ba79bf8 29-30
+  s_4cc22391234d4d::t_4cf39c15bdfb17 2,11-15,17,22-23,25-28,31-32
+src/renderer/src/components/sidebar/chrome/JdmeOfficialGroupMenuItem.tsx
+  s_4cc22391234d4d::t_3e91861ba79bf8 13-15
+  s_4cc22391234d4d::t_4cf39c15bdfb17 1-12,16-18
+src/renderer/src/i18n/locales/zh.json
+  s_4cc22391234d4d::t_4cf39c15bdfb17 9196-9197
+src/shared/jdme-feedback-group.ts
+  s_4cc22391234d4d::t_4cf39c15bdfb17 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c371443a5e1e2cc22a307e87f451c1ad9b742d43",
+  "prompts": {},
+  "sessions": {
+    "s_4cc22391234d4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29dcb-2562-7573-9f45-b1161540fc5a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

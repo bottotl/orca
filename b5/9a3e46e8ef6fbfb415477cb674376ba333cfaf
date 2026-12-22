@@ -1,0 +1,31 @@
+src/renderer/src/components/status-bar/InboxBotPicker.tsx
+  s_051e808af66db8::t_df979996cc46a7 10
+src/renderer/src/components/status-bar/InboxMessageDetail.tsx
+  s_051e808af66db8::t_ad78974bb0ecc6 10,34,91,93-95
+src/renderer/src/components/status-bar/InboxPanel.tsx
+  s_051e808af66db8::t_43b761817473e5 2,15,19-23,26-33,104-105,130-151,158,160-163,165,168-171,173-178,181,217-236,254-258,267-268,275-277,280,284-327
+src/renderer/src/components/status-bar/InboxSourceIcon.tsx
+  s_051e808af66db8::t_620725ee526bfd 6-12,14-20,26
+src/renderer/src/components/status-bar/inbox-list-presentation.ts
+  s_051e808af66db8::t_8aa201888810bd 1-136
+src/renderer/src/i18n/locales/en.json
+  s_051e808af66db8::t_81a393508302d1 40975-40977
+src/renderer/src/i18n/locales/zh.json
+  s_051e808af66db8::t_c866151b199ff1 36149-36151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b59a3e46e8ef6fbfb415477cb674376ba333cfaf",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

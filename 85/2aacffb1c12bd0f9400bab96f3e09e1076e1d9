@@ -1,0 +1,39 @@
+resources/skills/current-manifest.json
+  s_91432615ffa115::t_2178d76a6909c8 258-259,263,266-268
+resources/skills/released-digests.json
+  s_91432615ffa115::t_73e5ef2e5c657a 192
+src/cli/skills/bundled-skill-guides.ts
+  s_91432615ffa115::t_c08ebfa4948913 4210,4360-4368
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_91432615ffa115::t_295310d7b2ea54 29
+src/shared/bundled-skill-install-projections.ts
+  s_91432615ffa115::t_bfb1af76fd700a 39
+skills/jd-business-tools/SKILL.md
+  s_2a4949bf2b0385::t_28982496db3ef9 13,163-178
+src/cli/skills/guides/jd-business-tools.md
+  s_2a4949bf2b0385::t_672c1d03199953 13,151-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "852aacffb1c12bd0f9400bab96f3e09e1076e1d9",
+  "prompts": {},
+  "sessions": {
+    "s_2a4949bf2b0385": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e25-2a16-76a0-8d35-5e6596c54471",
+        "model": "unknown"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_91432615ffa115": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29dd7-bda4-7b61-b806-f1a579f5dc0c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

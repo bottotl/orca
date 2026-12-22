@@ -1,0 +1,71 @@
+src/main/onex/onex-dong-deliveries.ts
+  s_8b9204da8ae7b8::t_cf7c12017dff8f 1-280
+src/main/automations/bot-automation-service-wiring.ts
+  s_8b9204da8ae7b8::t_c32c8a3448a618 11,107
+src/shared/bots/bot-automation-rows.ts
+  s_8b9204da8ae7b8::t_6ca345e06c5477 89-90
+src/main/ipc/pa/home-pa-ipc.ts
+  s_8b9204da8ae7b8::t_591c26cb1339ef 25-27
+src/main/bots/onex/bot-onex-events.test.ts
+  s_8b9204da8ae7b8::t_9ccaeeda195171 1-298
+src/main/bots/bot-work-steward-wiring.ts
+  s_8b9204da8ae7b8::t_a97120f10c4c73 1-202
+src/renderer/src/components/native-chat/automation-run/automation-run-wording.ts
+  s_8b9204da8ae7b8::t_b1343cf9cdeaba 130
+src/main/runtime/rpc/google-rules-for-client.ts
+  s_8b9204da8ae7b8::t_8cf83d6a617313 14,24
+src/main/work-steward/work-steward-runtime.ts
+  s_8b9204da8ae7b8::t_f325c466c2d899 15,44,53,66
+src/shared/rpc-contract/automation-bot-params.ts
+  s_8b9204da8ae7b8::t_87a4de1a60715f 109-115
+src/main/onex/onex-dong-schemas.ts
+  s_8b9204da8ae7b8::t_361253a8f53f91 1-133
+src/preload/api/home-pa-api.ts
+  s_0146dc6e5d6c58::t_f2619f96f60c8e 11
+src/main/bots/onex/bot-onex-events.ts
+  s_8b9204da8ae7b8::t_2c62d0358ba3ed 1-198
+src/shared/automations/automation-run-row-copy.ts
+  s_8b9204da8ae7b8::t_46426486f0afff 112-113
+src/main/ipc/pa/inbox-business.ts
+  s_8b9204da8ae7b8::t_1dba577848fee4 21-25,123-212
+src/main/onex/onex-dong-deliveries.test.ts
+  s_8b9204da8ae7b8::t_4fb73eeafd979e 1-176
+src/shared/bot-event-sources.ts
+  s_8b9204da8ae7b8::t_ac40a7e9b9dd31 60,78
+src/cli/automations/automation-event-words.ts
+  s_8b9204da8ae7b8::t_9e2e35a64eff19 67-69
+src/shared/automation-event-triggers.ts
+  s_8b9204da8ae7b8::t_86e8b150f4e5f2 48,101-107,120
+src/shared/automations/automation-runtime-capabilities.ts
+  s_8b9204da8ae7b8::t_391f05bce0b1a6 30,38,56
+src/shared/bots/bot-business-connector-settings.ts
+  s_8b9204da8ae7b8::t_16ef2da27651d9 19-20
+src/main/runtime/rpc/methods/work-steward.ts
+  s_8b9204da8ae7b8::t_5092cd5a9739fe 19,101,106-110,124-126
+src/renderer/src/components/status-bar/use-inbox.ts
+  s_8b9204da8ae7b8::t_7fb8050ad2dd16 25-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fe87ba723527c96dfcefafbeda763becd9060c53",
+  "prompts": {},
+  "sessions": {
+    "s_0146dc6e5d6c58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a297e4-7f0b-77c0-bf8f-0417864f70ea",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_8b9204da8ae7b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29cbf-9841-78a1-85e9-21518a6a95ce",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+src/renderer/src/components/native-chat/native-chat-session-history-scope.ts
+  s_0146dc6e5d6c58::t_4adca924c19ae3 9-10
+src/renderer/src/components/dots/DotsCloudBotConversation.tsx
+  s_0146dc6e5d6c58::t_4adca924c19ae3 1,44,119,134,147-148,168-170
+  s_0146dc6e5d6c58::t_4a338da3b2ff53 2-8,120-133,135-140,142-146,149-167
+  s_0146dc6e5d6c58::t_977c3326b03c29 171-174
+src/renderer/src/components/native-chat/composer/pickers/native-chat-picked-skill-origin.test.tsx
+  s_0146dc6e5d6c58::t_4a338da3b2ff53 2-5,59,140-150,434-446
+  s_0146dc6e5d6c58::t_aaa794f8b1dd54 447
+src/renderer/src/components/native-chat/composer/pickers/use-native-chat-composer-catalog.ts
+  s_0146dc6e5d6c58::t_4adca924c19ae3 3-4,32,68,105
+src/renderer/src/components/native-chat/composer/pickers/use-native-chat-resume-command.ts
+  s_0146dc6e5d6c58::t_4a338da3b2ff53 23-26,234
+  s_0146dc6e5d6c58::t_4adca924c19ae3 106,162-169,211,225-226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f82778effea4b0cdbc3a4aee89ef32ea048981a4",
+  "prompts": {},
+  "sessions": {
+    "s_0146dc6e5d6c58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a297e4-7f0b-77c0-bf8f-0417864f70ea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+src/main/bots/bot-orca-release-chat-import.ts
+  s_8b6e1788c66899::t_520305fdca1517 12-15,17-20,22-29,36-37,42-44
+  s_8b6e1788c66899::t_852bd0f895468e 1-3,48-62
+src/main/bots/bot-orca-release-chat-history.ts
+  s_8b6e1788c66899::t_62307375a405a6 2,53,70,72-85
+  s_8b6e1788c66899::t_520305fdca1517 3-6,40-42,44-48,52,54-60,64
+  s_8b6e1788c66899::t_29ae9ce3f9b41e 1,43,49-51,61-63,65-69,71
+src/main/bots/bot-orca-release-archive.test.ts
+  s_8b6e1788c66899::t_520305fdca1517 159-160
+  s_8b6e1788c66899::t_2b972e14761e36 1-4,16,18,58-64,94-101,170-202
+src/main/bots/bot-orca-release-transcript-source.ts
+  s_8b6e1788c66899::t_520305fdca1517 2-3,14-17,60-64,91,94-95,125-134,175-184
+  s_8b6e1788c66899::t_65209d3cc17934 1,92-93,185
+src/main/foreign-sqlite-readers/orca-release-bots-result.ts
+  s_8b6e1788c66899::t_520305fdca1517 19
+src/main/bots/bot-orca-release-chat-attachments.ts
+  s_8b6e1788c66899::t_49b64fc0e3e86a 1-85
+src/main/bots/bot-orca-release-import.ts
+  s_8b6e1788c66899::t_456beb2b75a281 1-24
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-orca-history.test.ts
+  s_8b6e1788c66899::t_9c3167316dbfe6 1-4,12-37,39-65,67-72,74-78,80-84,86-94,96-109,111-114,116-125,127
+src/main/startup/orca-release-bot-sync-startup.ts
+  s_8b6e1788c66899::t_d7dd397cf73a4c 29-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "eb749b3554f34238fdcb1c1ed3bfafb199d56278",
+  "prompts": {},
+  "sessions": {
+    "s_8b6e1788c66899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29de3-70b6-7e62-a102-e46eb9ba1f70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

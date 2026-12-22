@@ -1,0 +1,39 @@
+resources/skills/current-manifest.json
+  s_8b6e1788c66899::t_cdf1faada403a8 258-259,263,266-268
+resources/skills/released-digests.json
+  s_8b6e1788c66899::t_62841c7a4bc623 205
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_8b6e1788c66899::t_27b42cead95438 29
+skills/jd-business-tools/SKILL.md
+  s_91432615ffa115::t_fcffa57f554334 11,13,155-166
+src/cli/skills/bundled-skill-guides.ts
+  s_91432615ffa115::t_d51a273daf39a2 4208,4210,4352-4363,9251
+src/cli/skills/guides/jd-business-tools.md
+  s_91432615ffa115::t_d402c8bb64c5c3 11,13,143-154
+src/shared/bundled-skill-install-projections.ts
+  s_91432615ffa115::t_417146f7abf1f3 39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "cc36d29f20471349c6092aaa9584821c34cc2b5a",
+  "prompts": {},
+  "sessions": {
+    "s_8b6e1788c66899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29de3-70b6-7e62-a102-e46eb9ba1f70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_91432615ffa115": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29dd7-bda4-7b61-b806-f1a579f5dc0c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

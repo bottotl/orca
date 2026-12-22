@@ -1,0 +1,27 @@
+resources/skills/current-manifest.json
+  s_91432615ffa115::t_507d31863eebad 259,263,266-268
+resources/skills/released-digests.json
+  s_91432615ffa115::t_e95539bd816b36 203
+src/cli/skills/bundled-skill-guides.ts
+  s_91432615ffa115::t_ccf76c099fb51e 4365-4372
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_91432615ffa115::t_a2dca7d415542f 29
+src/shared/bundled-skill-install-projections.ts
+  s_91432615ffa115::t_ca32920ba6a28e 39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "da5a1e8b8448a5847b0b4f2e6cc12e42d5d633f4",
+  "prompts": {},
+  "sessions": {
+    "s_91432615ffa115": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29dd7-bda4-7b61-b806-f1a579f5dc0c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

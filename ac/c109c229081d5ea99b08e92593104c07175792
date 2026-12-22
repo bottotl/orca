@@ -1,0 +1,19 @@
+vendor/jft0m-plugin-jd
+  s_91432615ffa115::t_4eedab0734edf3 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "acc109c229081d5ea99b08e92593104c07175792",
+  "prompts": {},
+  "sessions": {
+    "s_91432615ffa115": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29dd7-bda4-7b61-b806-f1a579f5dc0c",
+        "model": "unknown"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

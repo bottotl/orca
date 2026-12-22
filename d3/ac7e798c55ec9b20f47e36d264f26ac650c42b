@@ -1,0 +1,172 @@
+src/main/bots/bot-orca-release-schedules.ts
+  s_8b6e1788c66899::t_20ab075cba2422 1-48
+src/renderer/src/components/bots/settings-view/BotOrcaMigrationDetails.tsx
+  s_8b6e1788c66899::t_8bb0ded5727675 1-79,81-88
+  s_8b6e1788c66899::t_24c243b8fabc7a 80
+src/main/bots/bot-orca-release-archive.test.ts
+  s_8b6e1788c66899::t_e8c5108a32ff27 1-24,26-63,65-72,75-78,100,103-106
+  s_8b6e1788c66899::t_24c243b8fabc7a 25,64,79-99,101
+  s_8b6e1788c66899::t_eef0e2cc393757 102
+  s_8b6e1788c66899::t_2b666c400b6bb3 73-74
+src/main/bots/bot-orca-release-tool-source.ts
+  s_8b6e1788c66899::t_c2a0316d1db0d4 1,3,5-20,22-23,25-29,36-39,53,68,79,81
+  s_8b6e1788c66899::t_e8c5108a32ff27 21,24,30-35
+  s_8b6e1788c66899::t_47e5a07c1b5902 2
+  s_8b6e1788c66899::t_7ab3157311ba26 4
+  s_8b6e1788c66899::t_4c92eb8c6dc1b5 40-42,50-52
+  s_8b6e1788c66899::t_b510627caf6b0d 54-56,65-67
+  s_8b6e1788c66899::t_a057815aad370c 69-71,76-78
+  s_8b6e1788c66899::t_7bacdd6ace4631 80
+  s_593428215d0aee::t_5bf5e0ba4be7ba 43-49,57-64,72-75
+src/renderer/src/components/settings/bots/bot-home-file-open.ts
+  s_8b6e1788c66899::t_24c243b8fabc7a 13-18,35-36
+src/main/bots/bot-orca-release-sync.ts
+  s_8b6e1788c66899::t_8bb0ded5727675 124-130,144-145,149,153,158-160,169
+  s_8b6e1788c66899::t_20ab075cba2422 6,173-175
+  s_8b6e1788c66899::t_220f2c2f0d51e4 2
+  s_8b6e1788c66899::t_c0f369d0778d06 3-4,10,26-31,35-36,38-53,164
+  s_8b6e1788c66899::t_9851bb139e1a33 8,17,20-25,32-34,37,54-71,82-87,90-93,95-98,101-102,104,108-113,115-119,123,131-143,146-148,150-152,154-157,161-163,176-182,186-187
+  s_8b6e1788c66899::t_eef0e2cc393757 168
+  s_8b6e1788c66899::t_c2a0316d1db0d4 5,165,167,170-172
+  s_8b6e1788c66899::t_1d5367ee0e74ea 1
+  s_8b6e1788c66899::t_b96da50cb99a65 120-122
+  s_8b6e1788c66899::t_2571b835597698 166
+src/main/bots/bot-orca-release-picture-source.ts
+  s_8b6e1788c66899::t_c0f369d0778d06 2-20,22
+  s_8b6e1788c66899::t_9df9042c9fc698 1
+  s_8b6e1788c66899::t_e8343bbaa9ecb2 21
+src/renderer/src/i18n/locales/zh.json
+  s_8b6e1788c66899::t_24c243b8fabc7a 33097-33105
+src/main/bots/bot-controller.ts
+  s_8b6e1788c66899::t_c92fcd2574971f 68
+src/main/bots/bot-orca-release-source.ts
+  s_8b6e1788c66899::t_c2a0316d1db0d4 6-7,10,20,28,126-127
+  s_8b6e1788c66899::t_20ab075cba2422 11,48,67,78-80,125,136-153,156-163
+  s_8b6e1788c66899::t_c0f369d0778d06 5,128
+  s_8b6e1788c66899::t_0885cdb4350e93 12-13,106,111,117,130-131
+  s_8b6e1788c66899::t_220f2c2f0d51e4 3,49-51,56-62,68-70,81-83,129
+  s_8b6e1788c66899::t_3173142541ddd5 110,124
+  s_8b6e1788c66899::t_9851bb139e1a33 112-116
+  s_8b6e1788c66899::t_c92fcd2574971f 4,15
+  s_8b6e1788c66899::t_ced0cf4d5daa39 2,107-109
+  s_8b6e1788c66899::t_24c243b8fabc7a 118-123
+  s_8b6e1788c66899::t_d0f35c7553adc4 1
+  s_8b6e1788c66899::t_633a81c4f18b8e 8-9
+  s_8b6e1788c66899::t_d4edbc242c2b33 21-23
+  s_8b6e1788c66899::t_efebaf91c1f77b 29-31
+  s_8b6e1788c66899::t_2dfd8170489283 154-155
+  s_8b6e1788c66899::t_0d017fadd27ea9 164
+src/main/bots/bot-orca-release-work-source.ts
+  s_8b6e1788c66899::t_8bb0ded5727675 3-4,10,28,33
+  s_8b6e1788c66899::t_ced0cf4d5daa39 2,5-7,9,11-25,27,30-32,34-37,54,56,58-79,81
+  s_8b6e1788c66899::t_3173142541ddd5 1,26,29,38-53,55,57,80
+  s_8b6e1788c66899::t_fdd2b6074ade34 8
+src/main/bots/bot-orca-release-project-source.ts
+  s_8b6e1788c66899::t_220f2c2f0d51e4 1-30
+src/main/bots/bot-orca-release-home-source.ts
+  s_8b6e1788c66899::t_0885cdb4350e93 1-47
+src/shared/bots/bot-record-schemas.ts
+  s_8b6e1788c66899::t_8bb0ded5727675 182-183
+  s_8b6e1788c66899::t_c2a0316d1db0d4 178-179
+  s_8b6e1788c66899::t_eef0e2cc393757 184-185
+  s_8b6e1788c66899::t_0885cdb4350e93 173-176
+  s_8b6e1788c66899::t_20ab075cba2422 177
+  s_8b6e1788c66899::t_220f2c2f0d51e4 180-181
+src/main/bots/bot-orca-release-tools.ts
+  s_8b6e1788c66899::t_c2a0316d1db0d4 3-4,9-18,24,26-84
+  s_8b6e1788c66899::t_603e1e88aafa39 1-2
+  s_8b6e1788c66899::t_dbd424d8b68e95 5-8
+  s_8b6e1788c66899::t_a4d711d1062e8c 19-23
+  s_8b6e1788c66899::t_699872bedde411 25
+src/main/bots/bot-orca-release-transcript-source.ts
+  s_8b6e1788c66899::t_ced0cf4d5daa39 14
+  s_8b6e1788c66899::t_220f2c2f0d51e4 54
+  s_8b6e1788c66899::t_c92fcd2574971f 6-13,15-23,25-27,29-53,55-60,62,64,134
+  s_8b6e1788c66899::t_24c243b8fabc7a 1-2,24,63,65-88,90,93-101,103-108,112,114-133
+  s_8b6e1788c66899::t_79ab940d01b7db 3-5
+  s_8b6e1788c66899::t_c2aa835de2a801 28
+  s_8b6e1788c66899::t_807454722ea25d 61
+  s_8b6e1788c66899::t_44c64a8402e1bc 89
+  s_8b6e1788c66899::t_7409ca1471d577 91-92
+  s_8b6e1788c66899::t_233649a3403fe7 102
+  s_8b6e1788c66899::t_c80c18d0febcf2 109-111
+  s_8b6e1788c66899::t_04fe969b94d554 113
+src/main/bots/bot-orca-release-projects.ts
+  s_8b6e1788c66899::t_24c243b8fabc7a 57
+  s_8b6e1788c66899::t_eef0e2cc393757 1-3,10,15-25,27-56,58,62-64,81,93
+  s_8b6e1788c66899::t_220f2c2f0d51e4 4-9,11-14,26,59-61,65-80,82-92,94-95
+src/main/bots/bot-orca-release-home.ts
+  s_8b6e1788c66899::t_ef9f91eac1088f 2-5,7-15,20,24-30,34-44,48-60
+  s_8b6e1788c66899::t_9851bb139e1a33 16-19,45-47
+  s_8b6e1788c66899::t_20ab075cba2422 21-23,31-33
+  s_8b6e1788c66899::t_0885cdb4350e93 1,6
+src/main/foreign-sqlite-readers/orca-release-bots-result.ts
+  s_8b6e1788c66899::t_c92fcd2574971f 14,17-19
+  s_8b6e1788c66899::t_ced0cf4d5daa39 15
+  s_8b6e1788c66899::t_220f2c2f0d51e4 78-79
+  s_8b6e1788c66899::t_20ab075cba2422 30-40,73-74
+  s_8b6e1788c66899::t_c2a0316d1db0d4 41-47,76-77
+  s_8b6e1788c66899::t_9851bb139e1a33 10-13,20-23,82-88
+  s_8b6e1788c66899::t_3173142541ddd5 1,48-55,57-64,75
+  s_8b6e1788c66899::t_0885cdb4350e93 2,8-9,24-29,72,80
+  s_8b6e1788c66899::t_c0f369d0778d06 81
+  s_8b6e1788c66899::t_49270da8e67651 16
+  s_8b6e1788c66899::t_e586230bd859d1 56
+src/renderer/src/components/bots/settings-view/BotSettingsView.tsx
+  s_8b6e1788c66899::t_8bb0ded5727675 1,352
+src/main/bots/bot-items-edits.ts
+  s_8b6e1788c66899::t_3173142541ddd5 4-8,43,45
+src/renderer/src/i18n/locales/en.json
+  s_8b6e1788c66899::t_24c243b8fabc7a 38433-38441
+src/main/bots/bot-controller-avatar-revision.test.ts
+  s_8b6e1788c66899::t_e8c5108a32ff27 123,158-160
+  s_8b6e1788c66899::t_9851bb139e1a33 104-106,129,156-157,168-193,215,219,232
+  s_8b6e1788c66899::t_df5265b52c32dd 107-109,120-122
+  s_8b6e1788c66899::t_1ed3f1854f6887 124-128
+  s_8b6e1788c66899::t_4e99499889cdc6 161-163,165-167
+  s_8b6e1788c66899::t_e9b3442ea6f17b 229-231
+  s_593428215d0aee::t_39ba6aa757303c 13,88-90,97,110-119,131-134,164,228
+src/main/bots/bot-orca-release-item-import.ts
+  s_8b6e1788c66899::t_24c243b8fabc7a 1-42
+  s_8b6e1788c66899::t_c0df46a6318248 43-44
+src/main/bots/bot-controller-store.ts
+  s_8b6e1788c66899::t_54c1fd6ff7696e 78
+src/main/bots/bot-item-dispatch-link-refs.ts
+  s_593428215d0aee::t_bbd789d4c8b06f 57
+src/main/bots/bot-item-write-revisions.ts
+  s_593428215d0aee::t_cd305047057d47 78
+src/main/bots/bot-items-ops.ts
+  s_593428215d0aee::t_486bd08447e1ee 42
+src/main/bots/bot-items-store.ts
+  s_593428215d0aee::t_d7f6d3587c45c4 1-2,63-117
+src/main/bots/bot-orca-release-transcript-name.ts
+  s_593428215d0aee::t_bd85f3e073f169 1-5
+src/main/startup/main-process-ready-runtime.ts
+  s_593428215d0aee::t_b05f9765187c84 1
+src/main/startup/orca-release-bot-sync-startup.ts
+  s_593428215d0aee::t_95f2ad3a99bf61 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d3ac7e798c55ec9b20f47e36d264f26ac650c42b",
+  "prompts": {},
+  "sessions": {
+    "s_593428215d0aee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29df3-d624-7d60-bf09-e8c74780dd3b",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_8b6e1788c66899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29de3-70b6-7e62-a102-e46eb9ba1f70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

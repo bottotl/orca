@@ -1,0 +1,33 @@
+src/renderer/src/web/SkillOpsOverview.tsx
+  s_4d97f9260a5444::t_7f59d29a93e182 190
+src/renderer/src/i18n/locales/en.json
+  s_4d97f9260a5444::t_7f59d29a93e182 44244-44246
+src/renderer/src/web/WorkshopBoard.tsx
+  s_4d97f9260a5444::t_7f59d29a93e182 10,234
+src/renderer/src/web/use-workshop-usage.ts
+  s_4d97f9260a5444::t_7f59d29a93e182 22
+src/shared/rpc-contract/skills/skill-workshop-cloud-params.ts
+  s_4d97f9260a5444::t_7f59d29a93e182 121
+src/renderer/src/web/WorkshopLoginUsers.tsx
+  s_4d97f9260a5444::t_7f59d29a93e182 1-66
+src/renderer/src/i18n/locales/zh.json
+  s_4d97f9260a5444::t_7f59d29a93e182 38912-38914
+vendor/jdme-robot
+  s_4d97f9260a5444::t_fe128a47de177b 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e51ace3848aa0b78be7d019b78904c67848fa380",
+  "prompts": {},
+  "sessions": {
+    "s_4d97f9260a5444": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2989c-cf6d-7430-b673-0c57c2bc4b18",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

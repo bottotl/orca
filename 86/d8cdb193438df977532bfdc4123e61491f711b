@@ -1,0 +1,42 @@
+src/renderer/src/i18n/locales/zh.json
+  s_9f525b83b1f103::t_b30a0791bf35c3 36270-36272
+src/renderer/src/components/status-bar/InboxPanel.tsx
+  s_9f525b83b1f103::t_b30a0791bf35c3 44,63,82,94,113,172,248,341-349,357
+  s_9f525b83b1f103::t_3697587574a6f2 19,359-361
+src/renderer/src/components/status-bar/StatusBarInbox.test.tsx
+  s_9f525b83b1f103::t_b30a0791bf35c3 25,100,147
+  s_9f525b83b1f103::t_4e0f1f2c089a57 159-161,165-166
+src/renderer/src/components/status-bar/use-inbox.ts
+  s_9f525b83b1f103::t_b30a0791bf35c3 23,212,216,218-219,233,240
+src/renderer/src/components/status-bar/InboxRowActions.tsx
+  s_9f525b83b1f103::t_b30a0791bf35c3 1,4,7,10-11,16,19-50
+src/renderer/src/i18n/locales/en.json
+  s_9f525b83b1f103::t_b30a0791bf35c3 41105-41107
+src/shared/inbox-window.ts
+  s_9f525b83b1f103::t_b30a0791bf35c3 3,19,31
+src/shared/inbox-history.ts
+  s_9f525b83b1f103::t_b30a0791bf35c3 6,128-129,187,195-200
+src/renderer/src/components/status-bar/use-inbox-window.ts
+  s_9f525b83b1f103::t_b30a0791bf35c3 32,40,54,61-62
+  s_9f525b83b1f103::t_89cf29ce21b9f0 82,92,103
+src/renderer/src/components/status-bar/InboxViewTabs.tsx
+  s_9f525b83b1f103::t_4a8ebd288d3865 1-40
+src/shared/inbox-history.test.ts
+  s_9f525b83b1f103::t_c3341083bd1dcd 173-189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "86d8cdb193438df977532bfdc4123e61491f711b",
+  "prompts": {},
+  "sessions": {
+    "s_9f525b83b1f103": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a0da-b23c-72e3-b554-8831dcd70ece",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

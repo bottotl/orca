@@ -1,0 +1,21 @@
+src/main/agent-hooks/installation/agent-hook-host-settings.ts
+  s_ed21623cc854c9::t_9499028adc269f 120
+src/main/oxygense/oxygense-runtime-setup.ts
+  s_ed21623cc854c9::t_9499028adc269f 215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "76e1b7804e4620c01f180fa40ed4446217881500",
+  "prompts": {},
+  "sessions": {
+    "s_ed21623cc854c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a309-1b50-7563-8072-92e3a0f35393",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+src/main/ipc/pa/inbox-steward-state.ts
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 128
+src/renderer/src/components/bots/BotRowContextMenu.tsx
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 222
+src/renderer/src/components/bots/SidebarBotsSection.digital-avatar.test.tsx
+  s_3ab72a3288711f::t_b66261ce741835 168
+  s_3ab72a3288711f::t_3ccc611c3e99ba 2,18-19,26,44-45,124,130,145,183,230,232-234,236,240
+  s_3ab72a3288711f::t_c835c996602ddf 153-167,169-179,189-192
+src/renderer/src/components/bots/BotGroupMembersDialog.tsx
+  s_3ab72a3288711f::t_c835c996602ddf 83
+src/renderer/src/components/group-chat/GroupAgentReply.tsx
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 55
+src/renderer/src/components/bots/settings-view/BotSettingsRoot.tsx
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 389
+src/renderer/src/components/dots/dots-cloud-directory.ts
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 16
+src/shared/rpc-contract/bots-superagent-params.ts
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 7
+src/cli/specs/bot.ts
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 280
+src/renderer/src/components/group-chat/export/chat-export-avatars.tsx
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 90,110
+src/renderer/src/lib/bot-catalog-snapshot.known-no-bot.test.ts
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 19
+src/main/runtime/rpc/methods/bots-remote-offers.test.ts
+  s_3ab72a3288711f::t_c835c996602ddf 231-245
+src/main/superagent/attachment-registry.ts
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 37,40
+src/renderer/src/components/native-chat/conversation/turns/NativeChatWorkingStatus.tsx
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 92-97
+src/main/runtime/rpc/methods/bots.ts
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 38
+src/renderer/src/components/status-bar/inbox-bots.ts
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 45
+src/main/bots/bot-orca-release-source.ts
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 91
+src/renderer/src/components/dots/use-dots-local-source.ts
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 66
+src/main/persistence/bots-skip-setting-load.test.ts
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 74
+src/renderer/src/components/dots/container/dots-phase1-acceptance.test.ts
+  s_3ab72a3288711f::t_7b6aae5cd5c1af 49,55,59-62
+src/renderer/src/components/bots/use-bot-chat-identity.ts
+  s_3ab72a3288711f::t_c835c996602ddf 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "dcb8d222967d5a699c5ac66aecc1edcad9901347",
+  "prompts": {},
+  "sessions": {
+    "s_3ab72a3288711f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a10e-a34a-7473-a13d-d83e84c8be33",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

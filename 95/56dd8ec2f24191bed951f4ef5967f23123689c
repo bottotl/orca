@@ -1,0 +1,19 @@
+vendor/jdme-robot
+  s_593428215d0aee::t_1761fb9e7ee991 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9556dd8ec2f24191bed951f4ef5967f23123689c",
+  "prompts": {},
+  "sessions": {
+    "s_593428215d0aee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29df3-d624-7d60-bf09-e8c74780dd3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

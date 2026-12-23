@@ -1,0 +1,29 @@
+src/renderer/src/components/settings/bots/BotConnectorsSection.tsx
+  s_a24d6a9c4b37a9::t_67e24f45edb134 178-185,260-262
+src/renderer/src/components/bots/apps/BotBusinessAppStep.tsx
+  s_4860813e494121::t_95f2dd9f54b579 100-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ae0ed198c41adc9aac27f0667ae25d2e3d89093f",
+  "prompts": {},
+  "sessions": {
+    "s_4860813e494121": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a1d9-d0b7-77e3-9c2d-22e418e9d168",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_a24d6a9c4b37a9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a1dd-5360-7c50-a671-c3e1aed94609",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+src/main/bots/apm/bot-apm-events.ts
+  s_2cae5bd7182bb5::t_42e7028f1e0702 73-77
+src/main/runtime/rpc/methods/work-steward-monitoring.ts
+  s_2cae5bd7182bb5::t_9ceaeb1ff6a40d 21,179,194-197,209-212
+src/renderer/src/components/bots/settings-view/StewardMonitoringCard.tsx
+  s_2cae5bd7182bb5::t_944f7350681061 232-241
+src/renderer/src/components/native-chat/NativeChatBotHomeScope.tsx
+  s_2cae5bd7182bb5::t_e0e6f326ea0660 2-3,92-94,132-141
+src/shared/work-steward/steward-monitoring.ts
+  s_2cae5bd7182bb5::t_dbab0d7d7f1c55 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "656c7981123234c39edf5f39cca8ed54e6e26e64",
+  "prompts": {},
+  "sessions": {
+    "s_2cae5bd7182bb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a129-9247-79d3-ab7f-e2fb636630f2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

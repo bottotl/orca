@@ -1,0 +1,27 @@
+src/main/runtime/rpc/methods/oxygense-execution.ts
+  s_9332de11ed9b8b::t_98653f06100a12 1-4,98-99,103-105
+  s_9332de11ed9b8b::t_32d153592f33c8 14,100
+src/main/runtime/rpc/methods/oxygense-execution.test.ts
+  s_9332de11ed9b8b::t_98653f06100a12 213-214,252
+src/main/oxygense/oxygense-bot-recovery.ts
+  s_9332de11ed9b8b::t_572b87aff4ac18 12-16,58-86,89,134-136
+src/main/oxygense/oxygense-task-context.ts
+  s_9332de11ed9b8b::t_32d153592f33c8 115-119,123,128-129
+  s_9332de11ed9b8b::t_98653f06100a12 120-122,124-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "97032bf6a433c588a91299481d4373026a714c38",
+  "prompts": {},
+  "sessions": {
+    "s_9332de11ed9b8b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4d4-31ea-7c00-8813-980e2b12ef27",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

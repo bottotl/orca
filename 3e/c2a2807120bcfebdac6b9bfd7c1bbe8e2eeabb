@@ -1,0 +1,49 @@
+src/main/webhooks/webhook-call-runs.ts
+  s_2cae5bd7182bb5::t_00ea3b5e266bf9 241
+src/main/ipc/pa/inbox-steward-state.ts
+  s_2cae5bd7182bb5::t_00ea3b5e266bf9 1,80-84
+src/renderer/src/i18n/locales/en.json
+  s_2cae5bd7182bb5::t_bad1e6ba8b2ef0 38151
+src/renderer/src/components/bots/settings-view/StewardApmWebhookSetup.tsx
+  s_2cae5bd7182bb5::t_00ea3b5e266bf9 58
+src/renderer/src/i18n/locales/zh.json
+  s_2cae5bd7182bb5::t_bad1e6ba8b2ef0 31812
+src/shared/message-inbox.test.ts
+  s_2cae5bd7182bb5::t_bad1e6ba8b2ef0 5-12,21-37
+  s_2cae5bd7182bb5::t_69667b47c4ab1e 38
+src/renderer/src/components/bots/apps/bot-business-apps.ts
+  s_2cae5bd7182bb5::t_bad1e6ba8b2ef0 19
+src/main/runtime/rpc/methods/work-steward-monitoring.ts
+  s_2cae5bd7182bb5::t_00ea3b5e266bf9 92-95
+src/renderer/src/components/bots/apps/BotBusinessAppStep.tsx
+  s_2cae5bd7182bb5::t_00ea3b5e266bf9 1,125-130
+src/renderer/src/components/status-bar/inbox-webhooks.ts
+  s_2cae5bd7182bb5::t_00ea3b5e266bf9 16
+src/shared/message-inbox.ts
+  s_2cae5bd7182bb5::t_00ea3b5e266bf9 19-23,25-27,32-37
+  s_2cae5bd7182bb5::t_905daef7e1a4c2 24
+src/renderer/src/components/settings/bots/BotAlertInboxConnectorRow.tsx
+  s_2cae5bd7182bb5::t_bad1e6ba8b2ef0 50
+src/main/ipc/pa/inbox-events.ts
+  s_2cae5bd7182bb5::t_00ea3b5e266bf9 2,16
+src/main/bots/bot-work-steward-wiring.ts
+  s_2cae5bd7182bb5::t_0aac446e563e17 74,154,156
+src/main/ipc/pa/home-pa-ipc.ts
+  s_2cae5bd7182bb5::t_a8ab044243a895 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3ec2a2807120bcfebdac6b9bfd7c1bbe8e2eeabb",
+  "prompts": {},
+  "sessions": {
+    "s_2cae5bd7182bb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a129-9247-79d3-ab7f-e2fb636630f2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

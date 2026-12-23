@@ -1,0 +1,19 @@
+config/scripts/skills/bundle-generation/generate-bot-template-poteto-files.mjs
+  s_f22eea659e479e::t_79d75160071063 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f65c0f2f30b81f38e7fa22798adae241bf9a3c70",
+  "prompts": {},
+  "sessions": {
+    "s_f22eea659e479e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a312-9414-7ed0-8238-5ce8be67a65d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

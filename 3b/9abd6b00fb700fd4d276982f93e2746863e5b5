@@ -1,0 +1,62 @@
+src/renderer/src/components/status-bar/MyMattersSection.tsx
+  s_9341439cbc56ee::t_339581fde3c02a 39,46,48,53,57,60,64-67
+  s_9341439cbc56ee::t_02265e6430addb 87,209
+  s_9341439cbc56ee::t_7c502d719dd260 33-34,49-52,72,76-79,81-85,92,97-103,106
+  s_9341439cbc56ee::t_853858e878a03c 68-69,86,88-90,104,107-108,164,210-214
+src/renderer/src/components/status-bar/my-matters-suggestion.ts
+  s_9341439cbc56ee::t_ade1e3c0d5a202 43-52
+src/main/ipc/pa/my-matters-steward-consumer.test.ts
+  s_9341439cbc56ee::t_554d36841cb3db 259-266,282-284,294-299
+src/renderer/src/components/status-bar/MyMatterCard.tsx
+  s_9341439cbc56ee::t_339581fde3c02a 50-51
+  s_9341439cbc56ee::t_7c502d719dd260 52,80-82,184-189
+  s_9341439cbc56ee::t_27a4a5091622ac 190-191,204,212
+src/main/ipc/pa/my-matters-steward-agent.ts
+  s_9341439cbc56ee::t_98fe039c75d430 29-30,36-40
+  s_9341439cbc56ee::t_7c502d719dd260 31-35,81-83,123-124,144
+  s_9341439cbc56ee::t_5281a62ccc3ac7 41-44,95
+src/main/runtime/rpc/methods/work-steward.ts
+  s_9341439cbc56ee::t_9873603ff9d148 116-120,154-158
+src/main/runtime/multica/my-matters-subscription.ts
+  s_9341439cbc56ee::t_248f7e573b16b4 42,44
+  s_9341439cbc56ee::t_339581fde3c02a 1,10-11
+  s_9341439cbc56ee::t_98fe039c75d430 4,30-41
+src/main/ipc/pa/inbox-steward-state.ts
+  s_9341439cbc56ee::t_72438596d794b2 167,179,185-205
+src/main/bots/xingyun/bot-xingyun-events.ts
+  s_9341439cbc56ee::t_98fe039c75d430 24,75,81
+  s_9341439cbc56ee::t_b7700566091e6d 82-88,132-135,144-149
+src/main/ipc/pa/home-pa-ipc.ts
+  s_9341439cbc56ee::t_339581fde3c02a 1,33-37
+src/renderer/src/components/status-bar/my-matters-suggestion.test.ts
+  s_9341439cbc56ee::t_47606210d04b43 62-84
+src/preload/api/home-pa-api.ts
+  s_9341439cbc56ee::t_339581fde3c02a 31,54-58
+src/main/bots/bot-work-steward-wiring.ts
+  s_9341439cbc56ee::t_8e5ed462655d18 117-120
+  s_9341439cbc56ee::t_98fe039c75d430 13,116
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_9341439cbc56ee::t_7c502d719dd260 145-157,230,294-299
+  s_9341439cbc56ee::t_339581fde3c02a 2,144
+  s_9341439cbc56ee::t_8c6deb7789439d 158,227
+src/main/bots/xingyun/bot-xingyun-events.test.ts
+  s_9341439cbc56ee::t_5470a11a60b1e4 1-61
+src/renderer/src/components/status-bar/MyMattersSection.test.tsx
+  s_9341439cbc56ee::t_c40ed98b1f1e3e 1-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3b9abd6b00fb700fd4d276982f93e2746863e5b5",
+  "prompts": {},
+  "sessions": {
+    "s_9341439cbc56ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c66-ea00-7fd1-b19c-bc57a12cedda",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}

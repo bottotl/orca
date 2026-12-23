@@ -1,0 +1,23 @@
+src/main/opencli/mount-jd-opencli-adapters.test.ts
+  s_f0165dcf56f99a::t_cd2ebc6ac49669 158-164
+  s_f0165dcf56f99a::t_612ad6696f4323 121-157,165-178
+src/main/opencli/mount-jd-opencli-adapters.ts
+  s_f0165dcf56f99a::t_630408cf92b8b6 39-43
+  s_f0165dcf56f99a::t_b3fbe1a0e871e3 71-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "35277663324f2c585127403f556b229da07f01de",
+  "prompts": {},
+  "sessions": {
+    "s_f0165dcf56f99a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e77ea1a1-828d-44a0-bd66-95050e1d2ccd",
+        "model": "DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

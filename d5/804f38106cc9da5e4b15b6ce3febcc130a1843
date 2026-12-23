@@ -1,0 +1,52 @@
+src/preload/api/window-ui/jd-tools-window-bridge.ts
+  s_f0165dcf56f99a::t_a60bef6e786936 21-22
+src/renderer/src/components/status-bar/JdToolsQuickSetup.test.tsx
+  s_f0165dcf56f99a::t_19c23d31710c4b 65-76
+src/renderer/src/components/status-bar/JdToolsQuickSetup.tsx
+  s_f0165dcf56f99a::t_4494ea663fa917 116-117,119
+  s_f0165dcf56f99a::t_65273f6b96396c 19,28-32,34-35,37,41
+  s_f0165dcf56f99a::t_91e9337d874df0 75,79
+  s_f0165dcf56f99a::t_fa8739503c10f3 115,118,120-123,145-146
+  s_f0165dcf56f99a::t_adb8b10ead4722 76
+  s_f0165dcf56f99a::t_70594c882373e4 218-225,230-234,243
+  s_f0165dcf56f99a::t_0032f71fef0335 20,33,36,38-40,42-45
+  s_fa1f7ace7ec431::t_4b5c959075c8df 46
+  s_f0165dcf56f99a::t_8a6f806de454d4 61
+src/main/coding/coding-token-account-sync.ts
+  s_f0165dcf56f99a::t_e7550326fded59 26,29
+  s_f0165dcf56f99a::t_0d97f425975e0b 10-13
+  s_f0165dcf56f99a::t_787d8742688e33 1-9,14-25,27-28,30-49
+src/renderer/src/components/status-bar/OpenCliBusinessHealth.fixture.tsx
+  s_f0165dcf56f99a::t_acd0a1d92a349b 104
+src/main/ipc/jd-tools-window.ts
+  s_f0165dcf56f99a::t_17c2facd701b56 64-74
+  s_f0165dcf56f99a::t_249c480e75b6a1 167-169,171-183,214,240-251
+  s_f0165dcf56f99a::t_5147394aab66ce 31
+  s_f0165dcf56f99a::t_9ed94f6a1c0647 17
+config/main-blocking-helper-baseline.txt
+  s_f0165dcf56f99a::t_cda04b02c63adf 338
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d5804f38106cc9da5e4b15b6ce3febcc130a1843",
+  "prompts": {},
+  "sessions": {
+    "s_f0165dcf56f99a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e77ea1a1-828d-44a0-bd66-95050e1d2ccd",
+        "model": "DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": null
+    },
+    "s_fa1f7ace7ec431": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c7d-66c5-7cf0-a7a8-928b95f0c851",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

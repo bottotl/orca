@@ -1,0 +1,36 @@
+src/main/bots/bot-onex-soul-migration.test.ts
+  s_c602b56321613d::t_e1ed195e5386d0 1-47
+src/main/bots/bot-session-instructions.ts
+  s_c602b56321613d::t_e1ed195e5386d0 14
+  s_c602b56321613d::t_84151e8bafc138 1,96
+src/main/bots/bot-preamble-home-files.ts
+  s_c602b56321613d::t_84151e8bafc138 2,7-9,11-13,15,17,20-26
+src/main/bots/bot-turn-context.ts
+  s_c602b56321613d::t_84151e8bafc138 190,237
+src/shared/bots/bot-template-catalog/baymax.ts
+  s_c602b56321613d::t_84151e8bafc138 5,100
+  s_c602b56321613d::t_ba501c0b194f24 4
+src/main/bots/bot-onex-soul-migration.ts
+  s_c602b56321613d::t_e1ed195e5386d0 5,11
+  s_c602b56321613d::t_84151e8bafc138 1-4,6-10,12
+src/main/bots/bot-preamble.ts
+  s_c602b56321613d::t_84151e8bafc138 15-18,217,222,246
+  s_c602b56321613d::t_e1ed195e5386d0 30
+  s_c602b56321613d::t_db529efc6cd472 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "548dbbfc48a5f1641fea70c8c66a24a4338274ee",
+  "prompts": {},
+  "sessions": {
+    "s_c602b56321613d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a207-8c56-7ab0-9ba0-be56632edcbb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

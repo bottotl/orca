@@ -1,0 +1,19 @@
+src/renderer/src/components/bots/SetWorkStewardMenuItem.tsx
+  s_9341439cbc56ee::t_2694db4c25d9fc 10,22,32-41,43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ea6ed27523e2084a7bd09ee62a862bfa237aaee9",
+  "prompts": {},
+  "sessions": {
+    "s_9341439cbc56ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c66-ea00-7fd1-b19c-bc57a12cedda",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

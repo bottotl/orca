@@ -1,0 +1,19 @@
+vendor/jdme-robot
+  s_c8c96b58d8acc3::t_ab491ac11b47ae 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4e98381673a823f5d8d7063976fbce4d2c0dedf7",
+  "prompts": {},
+  "sessions": {
+    "s_c8c96b58d8acc3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a0e8-90fc-75a2-b6f9-e4417afededf",
+        "model": "unknown"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

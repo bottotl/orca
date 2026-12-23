@@ -1,0 +1,53 @@
+src/main/ipc/pa/my-matters-steward-agent.ts
+  s_9341439cbc56ee::t_98fe039c75d430 29-40,81
+  s_9341439cbc56ee::t_5281a62ccc3ac7 41-44,82-83,95,123-124,144
+src/preload/api/home-pa-api.ts
+  s_9341439cbc56ee::t_339581fde3c02a 31,54-58
+src/main/bots/xingyun/bot-xingyun-events.ts
+  s_9341439cbc56ee::t_98fe039c75d430 24,75,81
+  s_9341439cbc56ee::t_b7700566091e6d 82-88,132-135,144-149
+src/main/ipc/pa/home-pa-ipc.ts
+  s_9341439cbc56ee::t_339581fde3c02a 1,33-37
+src/main/bots/bot-work-steward-wiring.ts
+  s_9341439cbc56ee::t_98fe039c75d430 13,116
+  s_9341439cbc56ee::t_8e5ed462655d18 117-120
+src/main/runtime/multica/my-matters-subscription.ts
+  s_9341439cbc56ee::t_339581fde3c02a 1,10-11
+  s_9341439cbc56ee::t_98fe039c75d430 4,30-41
+  s_9341439cbc56ee::t_248f7e573b16b4 42,44
+src/renderer/src/components/status-bar/MyMattersSection.tsx
+  s_9341439cbc56ee::t_339581fde3c02a 33-34,39,46,48-53,57,60,64,67,71-74,76-81
+  s_9341439cbc56ee::t_02265e6430addb 82-85,87,92-99,101-103,159,204-209
+src/renderer/src/components/status-bar/MyMatterCard.tsx
+  s_9341439cbc56ee::t_339581fde3c02a 50-52,182-183
+  s_9341439cbc56ee::t_41bb4db2d5260e 184-189,202,210
+src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
+  s_9341439cbc56ee::t_339581fde3c02a 2,144-148
+  s_9341439cbc56ee::t_8c6deb7789439d 149-158,227,230,294-299
+src/main/ipc/pa/inbox-steward-state.ts
+  s_9341439cbc56ee::t_72438596d794b2 167,179,185-205
+src/main/ipc/pa/my-matters-steward-consumer.test.ts
+  s_9341439cbc56ee::t_554d36841cb3db 259-266,282-284,294-299
+src/main/runtime/rpc/methods/work-steward.ts
+  s_9341439cbc56ee::t_9873603ff9d148 116-120,154-158
+src/renderer/src/components/status-bar/my-matters-suggestion.test.ts
+  s_9341439cbc56ee::t_47606210d04b43 62-84
+src/renderer/src/components/status-bar/my-matters-suggestion.ts
+  s_9341439cbc56ee::t_ade1e3c0d5a202 43-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c9412878a3b961c82f88688de2f5af8b277a690b",
+  "prompts": {},
+  "sessions": {
+    "s_9341439cbc56ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c66-ea00-7fd1-b19c-bc57a12cedda",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

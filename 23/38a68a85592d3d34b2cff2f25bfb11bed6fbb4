@@ -1,0 +1,45 @@
+src/main/runtime/multica/my-matters-subscription.ts
+  s_9341439cbc56ee::t_1a249ba5114d4a 6,24,33-35,47
+src/main/ipc/pa/my-matters-steward-consumer.test.ts
+  s_9341439cbc56ee::t_1a249ba5114d4a 233-237,262-266
+  s_9341439cbc56ee::t_2a9e52b365d009 81-83
+  s_9341439cbc56ee::t_50863768ef3621 1,89,118,128,142,163,179,190,201,209,212,221,230,232,268
+src/main/runtime/rpc/methods/bots-connectors.ts
+  s_9341439cbc56ee::t_2a9e52b365d009 137-144,216-218
+src/renderer/src/components/status-bar/MyMattersSection.tsx
+  s_9341439cbc56ee::t_1a249ba5114d4a 162
+src/renderer/src/components/settings/bots/BotConnectorsSection.tsx
+  s_9341439cbc56ee::t_3c159358c4d8e4 107
+src/main/bots/bot-work-steward-wiring.ts
+  s_9341439cbc56ee::t_1a249ba5114d4a 97-101
+src/renderer/src/components/bots/apps/BotBusinessAppStep.tsx
+  s_9341439cbc56ee::t_3c159358c4d8e4 8,125
+  s_9341439cbc56ee::t_1a249ba5114d4a 126-131
+src/main/ipc/pa/my-matters-steward-agent.ts
+  s_9341439cbc56ee::t_1a249ba5114d4a 8-9,39-41,44,46,48-58,60-87
+  s_9341439cbc56ee::t_9fe0d21ad60c32 88-91
+src/main/ipc/pa/my-matters-steward-consumer.ts
+  s_9341439cbc56ee::t_1a249ba5114d4a 224,259,265
+  s_9341439cbc56ee::t_2a9e52b365d009 4,222,266-267
+src/renderer/src/components/bots/apps/bot-business-apps.ts
+  s_9341439cbc56ee::t_3c159358c4d8e4 1,13-14,58
+src/renderer/src/components/status-bar/MyMatterCard.tsx
+  s_9341439cbc56ee::t_1a249ba5114d4a 27
+  s_9341439cbc56ee::t_3c159358c4d8e4 35,44,168,281
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2338a68a85592d3d34b2cff2f25bfb11bed6fbb4",
+  "prompts": {},
+  "sessions": {
+    "s_9341439cbc56ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c66-ea00-7fd1-b19c-bc57a12cedda",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+src/main/ipc/pa/inbox-steward-state.ts
+  s_9341439cbc56ee::t_866e88f98ce7ae 41,43,48-50,111
+src/renderer/src/components/status-bar/MyMattersSection.test.tsx
+  s_9341439cbc56ee::t_866e88f98ce7ae 28,51-58,92-97
+  s_9341439cbc56ee::t_972c36882aab1f 98
+src/main/ipc/pa/inbox-steward-state.test.ts
+  s_9341439cbc56ee::t_866e88f98ce7ae 170,173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "87c1b3129561bf28c35d9b93849730d0afe096c5",
+  "prompts": {},
+  "sessions": {
+    "s_9341439cbc56ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c66-ea00-7fd1-b19c-bc57a12cedda",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+src/renderer/src/components/group-chat/group-execution-hosts.test.ts
+  s_9341439cbc56ee::t_ffbc940f459360 1-15
+src/renderer/src/components/group-chat/group-execution-hosts.ts
+  s_9341439cbc56ee::t_f00f610ac219ff 1-44
+src/renderer/src/components/group-chat/use-group-execution.ts
+  s_9341439cbc56ee::t_f3254f73fcedc3 1,57,79-84,87-89,111-117,159-161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "dc2012e932c1e26f6d596606bbab09a736bfd306",
+  "prompts": {},
+  "sessions": {
+    "s_9341439cbc56ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c66-ea00-7fd1-b19c-bc57a12cedda",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

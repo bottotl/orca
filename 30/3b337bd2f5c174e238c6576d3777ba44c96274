@@ -1,0 +1,41 @@
+docs/reference/dong-document-upload.md
+  s_237535c21e580f::t_531cf2be5a467b 21-24
+src/main/skills/dong/dong-team-document-upload.ts
+  s_85ed95b6bb11f8::t_6e05a133b4441e 1
+  s_237535c21e580f::t_c983f1720113b4 47-49
+src/main/skills/dong/dong-document-upload.test.ts
+  s_237535c21e580f::t_f3b48abb85fdd2 131-137,481,505-554
+src/main/skills/dong/dong-team-trd.ts
+  s_85ed95b6bb11f8::t_a2a88fd9bdc8aa 86-88
+  s_237535c21e580f::t_b109ad3e54b139 89-108
+  s_85ed95b6bb11f8::t_6e05a133b4441e 1-80,84-85
+  s_85ed95b6bb11f8::t_f52ab26e28cda0 81-83
+src/main/skills/dong/dong-development-cli.ts
+  s_85ed95b6bb11f8::t_6e05a133b4441e 33-34
+src/main/skills/dong/dong-document-upload.ts
+  s_237535c21e580f::t_59e30616d0d63d 197-198,200
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "303b337bd2f5c174e238c6576d3777ba44c96274",
+  "prompts": {},
+  "sessions": {
+    "s_237535c21e580f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a118-a4bd-7342-b44f-13e3df6945fd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_85ed95b6bb11f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-d07d-7b83-ba29-0c0aee048aea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

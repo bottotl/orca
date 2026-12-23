@@ -1,0 +1,33 @@
+src/main/oxygense/oxygense-daemon-transition.test.ts
+  s_f0165dcf56f99a::t_126ff787498f55 59
+  s_f0165dcf56f99a::t_6915bfd816a7d6 60-62
+  s_f0165dcf56f99a::t_f70da934e98d6c 49
+src/main/opencli/mount-jd-opencli-adapters.ts
+  s_f0165dcf56f99a::t_5af3b6db3369ff 34,37-38
+  s_f0165dcf56f99a::t_8b18c226018418 1
+  s_f0165dcf56f99a::t_3b15f416a645b1 29-33,39
+src/main/oxygense/oxygense-cli-command.ts
+  s_f0165dcf56f99a::t_28073f211c906b 54-55
+src/main/opencli/mount-jd-opencli-adapters.test.ts
+  s_f0165dcf56f99a::t_c6a3acee082024 1-31,35-42,47-50,53-55,60-75,77-103,114-121
+  s_f0165dcf56f99a::t_3f67f69dd449a4 104-113
+  s_f0165dcf56f99a::t_1a2fc4f343ae2e 76
+  s_f0165dcf56f99a::t_bd5a952df407fd 51-52
+  s_f0165dcf56f99a::t_c7d29b9e7baa38 32-34,43-46,56-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "350e5f214279e2945ed06b8cee618a7b49eb9449",
+  "prompts": {},
+  "sessions": {
+    "s_f0165dcf56f99a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e77ea1a1-828d-44a0-bd66-95050e1d2ccd",
+        "model": "DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "hujiawen.7 <hujiawen.7@jd.com>"
+    }
+  }
+}

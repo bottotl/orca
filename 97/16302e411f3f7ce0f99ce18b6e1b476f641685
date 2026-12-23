@@ -1,0 +1,23 @@
+src/main/skills/tool-center/verified-guide-identity.ts
+  s_c8c96b58d8acc3::t_94846bf72d1988 1,18-22,27-28
+src/main/usage/skill-papercuts.test.ts
+  s_c8c96b58d8acc3::t_7c697e343f3438 104-110
+src/main/work-steward/__tests__/work-steward.test.ts
+  s_c8c96b58d8acc3::t_d39d2930d6ec6b 13,156-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9716302e411f3f7ce0f99ce18b6e1b476f641685",
+  "prompts": {},
+  "sessions": {
+    "s_c8c96b58d8acc3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a0e8-90fc-75a2-b6f9-e4417afededf",
+        "model": "unknown"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

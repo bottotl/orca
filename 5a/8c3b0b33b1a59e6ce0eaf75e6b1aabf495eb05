@@ -1,0 +1,23 @@
+src/main/bots/bot-preamble.ts
+  s_ed21623cc854c9::t_9f2ef8683f6b10 98
+src/main/bots/bot-template-skills/oxygense-dispatch.ts
+  s_ed21623cc854c9::t_9f2ef8683f6b10 6,9,29-32,34-35
+  s_ed21623cc854c9::t_342d47850efb9f 33
+  s_ed21623cc854c9::t_84e4490ad45431 36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5a8c3b0b33b1a59e6ce0eaf75e6b1aabf495eb05",
+  "prompts": {},
+  "sessions": {
+    "s_ed21623cc854c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a309-1b50-7563-8072-92e3a0f35393",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

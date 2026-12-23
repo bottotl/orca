@@ -1,0 +1,19 @@
+src/main/runtime/rpc/methods/oxygense-execution.test.ts
+  s_9332de11ed9b8b::t_4a737a251979f1 280-351
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "84fb4e0fb89191cae6846982a88cc7e15fcd9d6a",
+  "prompts": {},
+  "sessions": {
+    "s_9332de11ed9b8b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4d4-31ea-7c00-8813-980e2b12ef27",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/main/bots/bot-template-skills/oxygense-dispatch.ts
+  s_ed21623cc854c9::t_2c2124bd1862fb 39-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f1b2609eda6efc59a3e15b7947507773c4434b84",
+  "prompts": {},
+  "sessions": {
+    "s_ed21623cc854c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a309-1b50-7563-8072-92e3a0f35393",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

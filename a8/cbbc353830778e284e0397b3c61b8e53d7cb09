@@ -1,0 +1,48 @@
+src/renderer/src/i18n/locales/zh.json
+  s_9341439cbc56ee::t_caa15e2b4b31f3 36268-36269
+src/renderer/src/components/status-bar/InboxPanel.tsx
+  s_9f525b83b1f103::t_62ccbbf114513c 19,44,53,284-288,290-297,299-301,303-315,317-321,323,325-333,335-336,338-354,358-360
+  s_9f525b83b1f103::t_9472758de2c624 289
+src/shared/inbox-history.test.ts
+  s_9341439cbc56ee::t_0492eb8bc590a4 9-10,157-172
+src/shared/inbox-window.ts
+  s_9341439cbc56ee::t_1e52a7eca055a5 3,30
+src/renderer/src/i18n/locales/en.json
+  s_9341439cbc56ee::t_5cd361b449e9c5 41103-41104
+src/renderer/src/components/status-bar/use-inbox.ts
+  s_9341439cbc56ee::t_b8b72d52b66098 20,23,216-219,239-241
+src/shared/inbox-history.ts
+  s_9341439cbc56ee::t_f27203a07a1173 6-12,182-197
+src/renderer/src/components/status-bar/StatusBarInbox.test.tsx
+  s_9341439cbc56ee::t_c3b7e808c3840c 121-162
+src/renderer/src/components/status-bar/InboxRowActions.tsx
+  s_9341439cbc56ee::t_dc1ba7f6f98e0b 1-36
+src/renderer/src/components/status-bar/InboxWindow.tsx
+  s_9341439cbc56ee::t_7104fb211a4594 44-46
+src/renderer/src/components/status-bar/use-inbox-window.ts
+  s_9341439cbc56ee::t_3b39fb0b8e8423 57-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a8cbbc353830778e284e0397b3c61b8e53d7cb09",
+  "prompts": {},
+  "sessions": {
+    "s_9341439cbc56ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c66-ea00-7fd1-b19c-bc57a12cedda",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_9f525b83b1f103": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a0da-b23c-72e3-b554-8831dcd70ece",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

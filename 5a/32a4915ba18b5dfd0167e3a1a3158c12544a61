@@ -1,0 +1,23 @@
+src/main/phone-account-access/phone-sign-out.test.ts
+  s_237535c21e580f::t_ccfd3fedd2c183 109
+src/shared/cloud-deployment.ts
+  s_237535c21e580f::t_ccfd3fedd2c183 6
+src/main/connector-cloud/connector-origin.ts
+  s_237535c21e580f::t_ccfd3fedd2c183 1,8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5a32a4915ba18b5dfd0167e3a1a3158c12544a61",
+  "prompts": {},
+  "sessions": {
+    "s_237535c21e580f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a118-a4bd-7342-b44f-13e3df6945fd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+docs/upstream-sync-prompt.md
+  s_2cae5bd7182bb5::t_5e5681b389d7a0 11,17,23-25,37,41-42,47-59,63-64,66,76,78,87,95,97-99,101-104,112,115-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b75c807650ac8385b9168dae647786bfedd0a8c3",
+  "prompts": {},
+  "sessions": {
+    "s_2cae5bd7182bb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a129-9247-79d3-ab7f-e2fb636630f2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

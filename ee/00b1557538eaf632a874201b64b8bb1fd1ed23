@@ -1,0 +1,31 @@
+src/cli/skills/bundled-skill-guides.ts
+  s_4860813e494121::t_f20035114dbbbe 2317
+src/cli/skills/guides/baymax-cli/references/issue-handoff.md
+  s_4860813e494121::t_d4d617e521a5f1 3
+src/main/bots/bot-template-create.ts
+  s_4860813e494121::t_d4d617e521a5f1 126-128
+src/main/bots/sharing/bot-share-create.test.ts
+  s_4860813e494121::t_d4d617e521a5f1 3,25,447,449-460
+src/shared/bots/bot-templates.ts
+  s_4860813e494121::t_d4d617e521a5f1 20
+src/shared/bots/bot-xingyun-kickoff.ts
+  s_4860813e494121::t_d4d617e521a5f1 2
+src/renderer/src/components/bots/templates/bot-template-portrait.test.ts
+  s_4860813e494121::t_d4d617e521a5f1 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ee00b1557538eaf632a874201b64b8bb1fd1ed23",
+  "prompts": {},
+  "sessions": {
+    "s_4860813e494121": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a1d9-d0b7-77e3-9c2d-22e418e9d168",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

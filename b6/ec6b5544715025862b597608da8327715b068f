@@ -1,0 +1,31 @@
+src/main/ipc/pa/my-matters-steward-items.ts
+  s_f766e4406d03e7::t_15a47e0d6852c2 2-12,15-37,40-59,61-69,74-113,116-150,155-160,163-164,168-169,177-179,181,183,185-188,190-198
+  s_f766e4406d03e7::t_468f4dc0054efe 1,13-14,38-39,60,70-73,114-115,151-154,161-162,165-167,170-176,180,182,184,189,199-201
+src/main/ipc/pa/my-matters-steward-agent.ts
+  s_f766e4406d03e7::t_92fb15f563c827 6-8,76,78,82-83,86-94,96-103,106-107
+  s_f766e4406d03e7::t_ccff12604cbdec 12,75,77,79-81,84-85,95,104-105
+src/main/ipc/pa/my-matters-steward-consumer.test.ts
+  s_f766e4406d03e7::t_92fb15f563c827 230-232,248,257-260
+src/main/bots/bot-turn-ended.ts
+  s_f766e4406d03e7::t_ccff12604cbdec 13,188-195
+src/main/ipc/pa/my-matters-bot-handoff.test.ts
+  s_f766e4406d03e7::t_3b94a5bf33fcd6 11-14,309-316,318-325,336-344,350-355
+  s_f766e4406d03e7::t_bf2d5a811c4fb1 15-19,67,76-77,303-308,317,326-335,345-349,356-367
+  s_f766e4406d03e7::t_f5385c55573ce9 368-369
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b6ec6b5544715025862b597608da8327715b068f",
+  "prompts": {},
+  "sessions": {
+    "s_f766e4406d03e7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a340-2bb4-73d1-87d2-5fa8f6cb9179",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

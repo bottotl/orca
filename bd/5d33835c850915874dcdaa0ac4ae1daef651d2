@@ -1,0 +1,21 @@
+src/main/webhooks/steward-apm-webhook.test.ts
+  s_2cae5bd7182bb5::t_ebc0d164715117 28
+src/main/webhooks/steward-apm-webhook.ts
+  s_2cae5bd7182bb5::t_ebc0d164715117 11-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bd5d33835c850915874dcdaa0ac4ae1daef651d2",
+  "prompts": {},
+  "sessions": {
+    "s_2cae5bd7182bb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a129-9247-79d3-ab7f-e2fb636630f2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

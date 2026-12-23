@@ -1,0 +1,19 @@
+src/renderer/src/components/bots/settings-view/StewardMonitoringCard.tsx
+  s_2cae5bd7182bb5::t_b06a99043a9fe2 92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4653d9aa28f464c9a386b02904dbbca7a086cdea",
+  "prompts": {},
+  "sessions": {
+    "s_2cae5bd7182bb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a129-9247-79d3-ab7f-e2fb636630f2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

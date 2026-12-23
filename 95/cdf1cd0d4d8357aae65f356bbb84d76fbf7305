@@ -1,0 +1,21 @@
+src/renderer/src/components/skills/SkillsPage.tsx
+  s_2cae5bd7182bb5::t_ca274480c445ae 280
+src/renderer/src/components/skills/catalog/SkillsPageHeader.tsx
+  s_2cae5bd7182bb5::t_302537c3b82902 22,40-41,86-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "95cdf1cd0d4d8357aae65f356bbb84d76fbf7305",
+  "prompts": {},
+  "sessions": {
+    "s_2cae5bd7182bb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a129-9247-79d3-ab7f-e2fb636630f2",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

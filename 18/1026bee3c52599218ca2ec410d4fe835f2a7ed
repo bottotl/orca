@@ -1,0 +1,31 @@
+src/main/bots/jdme/jdme-item-question.ts
+  s_f22eea659e479e::t_6369879cf92282 9,17-26,28-32
+src/main/oxygense/oxygense-cli-command.ts
+  s_ed21623cc854c9::t_d43fc2749a08e2 12,15-27
+src/main/oxygense/oxygense-runtime-setup.ts
+  s_ed21623cc854c9::t_c25dcf98511c16 188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "181026bee3c52599218ca2ec410d4fe835f2a7ed",
+  "prompts": {},
+  "sessions": {
+    "s_ed21623cc854c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a309-1b50-7563-8072-92e3a0f35393",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_f22eea659e479e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a312-9414-7ed0-8238-5ce8be67a65d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

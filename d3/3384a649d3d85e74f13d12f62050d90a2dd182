@@ -1,0 +1,21 @@
+src/renderer/src/components/settings/accounts/claude/accounts-pane-claude-section.tsx
+  s_2cae5bd7182bb5::t_6e291d3716d73e 1,44,115-116
+src/renderer/src/components/settings/accounts/codex/accounts-pane-codex-section.tsx
+  s_2cae5bd7182bb5::t_a4b6ade4b3e90c 1,36,80-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d33384a649d3d85e74f13d12f62050d90a2dd182",
+  "prompts": {},
+  "sessions": {
+    "s_2cae5bd7182bb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a129-9247-79d3-ab7f-e2fb636630f2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

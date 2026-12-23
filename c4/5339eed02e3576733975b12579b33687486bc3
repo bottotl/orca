@@ -1,0 +1,23 @@
+baymax-release/jenkins/mobile-release.test.mjs
+  s_2f474b15334e8f::t_14a291d599bbd5 94-117
+  s_2f474b15334e8f::t_0a1ec67cb472eb 118-119
+config/scripts/baymax-jss-publisher.mjs
+  s_2f474b15334e8f::t_14a291d599bbd5 240-252
+  s_2f474b15334e8f::t_97c2fdd5016523 239,256,305,342
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c45339eed02e3576733975b12579b33687486bc3",
+  "prompts": {},
+  "sessions": {
+    "s_2f474b15334e8f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29828-eb9e-7810-9b90-63c8d3201d8c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

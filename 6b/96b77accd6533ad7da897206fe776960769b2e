@@ -1,0 +1,25 @@
+src/main/oxygense/oxygense-profile-runtime.ts
+  s_f22eea659e479e::t_088a5015e100eb 1-46
+src/main/oxygense/oxygense-connection.ts
+  s_f22eea659e479e::t_3c46985fffba45 1-2
+src/main/oxygense/oxygense-experts.ts
+  s_f22eea659e479e::t_b85083ca8319e7 1
+src/main/oxygense/oxygense-runtime-setup.ts
+  s_f22eea659e479e::t_4c9c18e1a30252 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6b96b77accd6533ad7da897206fe776960769b2e",
+  "prompts": {},
+  "sessions": {
+    "s_f22eea659e479e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a312-9414-7ed0-8238-5ce8be67a65d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

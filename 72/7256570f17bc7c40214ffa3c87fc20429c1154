@@ -1,0 +1,19 @@
+src/main/bots/bot-preamble.ts
+  s_86ffab5c955bb3::t_6ef2dd37e0d285 83-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "727256570f17bc7c40214ffa3c87fc20429c1154",
+  "prompts": {},
+  "sessions": {
+    "s_86ffab5c955bb3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5cc-31c4-7c20-821a-06303b2d109f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

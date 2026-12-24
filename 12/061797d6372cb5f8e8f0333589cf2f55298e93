@@ -1,0 +1,25 @@
+src/renderer/src/web/pairing/my-bots-peer-offer.ts
+  s_2158fa4a01e128::t_2ea28098046147 1-80
+src/renderer/src/web/CloudMyBotsShell.tsx
+  s_2158fa4a01e128::t_9d2ba0f06baf56 13,15-22,36-37,64-68,70,74-89,92-94,108,111-115,117-122,125,127,141-145,169-170,179,195-198,205,208-217,253,267,269-275,282-293,295-297
+src/renderer/src/web/my-bots-remembered-hosts.ts
+  s_2158fa4a01e128::t_27c5f4a7e44a22 1-42
+src/renderer/src/web/pairing/web-account-peer-pairing.ts
+  s_2158fa4a01e128::t_90f0ece3285e78 43-44,52-53,78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "12061797d6372cb5f8e8f0333589cf2f55298e93",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

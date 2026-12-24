@@ -1,0 +1,35 @@
+src/renderer/src/web/CloudGroupChatShell.tsx
+  s_86ffab5c955bb3::t_8be22f17e8e42b 87
+src/renderer/src/web/CloudIssuesShell.tsx
+  s_86ffab5c955bb3::t_69da954bede4f5 126
+src/renderer/src/web/CloudSkillWorkshopShell.tsx
+  s_86ffab5c955bb3::t_f2b58e187d8e7d 63
+src/renderer/src/web/CloudWorkbench.tsx
+  s_6fd38bbb0c8c62::t_a8017369ce601d 376
+src/renderer/src/web/CloudWorkbenchComputer.tsx
+  s_6fd38bbb0c8c62::t_4cb4cdf15ec916 318
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "51c621eb5ec7bc27c651803863e5838c9d5c614b",
+  "prompts": {},
+  "sessions": {
+    "s_6fd38bbb0c8c62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a11e-b41d-7303-9dcc-5d871636a708",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "t <t@t>"
+    },
+    "s_86ffab5c955bb3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5cc-31c4-7c20-821a-06303b2d109f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

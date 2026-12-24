@@ -1,0 +1,21 @@
+src/main/bots/bot-preamble.ts
+  s_86ffab5c955bb3::t_e4589bd3b2dd6b 84
+src/packages/dots-light-home/src/bots/bot-instructions.ts
+  s_86ffab5c955bb3::t_d9df501f835ebb 6,20-21,54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "aef92860751f416d56cc27d937b495fc82e3865d",
+  "prompts": {},
+  "sessions": {
+    "s_86ffab5c955bb3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5cc-31c4-7c20-821a-06303b2d109f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

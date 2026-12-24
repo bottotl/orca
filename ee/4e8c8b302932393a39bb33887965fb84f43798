@@ -1,0 +1,29 @@
+src/renderer/src/components/team/TeamPage.tsx
+  s_fa14d9394960e1::t_079e45178efb5c 346
+src/renderer/src/components/app-rail/AppRail.tsx
+  s_fa14d9394960e1::t_079e45178efb5c 365-367
+src/renderer/src/components/team/TeamViewNavigation.tsx
+  s_fa14d9394960e1::t_079e45178efb5c 18,25,44
+src/renderer/src/components/group-chat/GroupSpacePicker.tsx
+  s_fa14d9394960e1::t_5dfdd2b09632f5 127-145
+src/renderer/src/components/group-chat/use-group-conversation-list.ts
+  s_fa14d9394960e1::t_ca235c6a6bba1d 10-26,50,115
+src/renderer/src/components/group-chat/use-group-conversation.ts
+  s_fa14d9394960e1::t_1f419a7508cbd7 1,118-119,121-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ee4e8c8b302932393a39bb33887965fb84f43798",
+  "prompts": {},
+  "sessions": {
+    "s_fa14d9394960e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6b2-43f3-79d3-bf01-dc9b47155880",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

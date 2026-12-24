@@ -1,0 +1,235 @@
+src/cli/oxygense/codex-protocol.ts
+  s_3b1772dba090d9::t_dfc2c02ba98915 29-31,33,228
+src/main/runtime/background-jobs/background-group-result.test.ts
+  s_3b1772dba090d9::t_dfc2c02ba98915 5-9,19-35,101-196,198
+  s_3b1772dba090d9::t_a161d4742f6fcd 197,199
+src/main/runtime/background-jobs/background-job-onex-watch.ts
+  s_3b1772dba090d9::t_dfc2c02ba98915 12-61,73,82-83
+  s_3b1772dba090d9::t_033cf742d745ad 1-5,7-8,11,62-72,74-81
+src/main/runtime/background-jobs/background-job-service.ts
+  s_3b1772dba090d9::t_fae161cc4fc6c2 10-15,203-209
+  s_3b1772dba090d9::t_dfc2c02ba98915 16
+  s_3b1772dba090d9::t_a4d81f3ed51a5a 18,52,55-85,92,99-100,286-289,292
+src/main/runtime/multica/builtin-jd-roles/roles/jd-onex.json
+  s_3b1772dba090d9::t_4478510f83d745 6
+src/main/runtime/rpc/methods/background-jobs-onex.test.ts
+  s_3b1772dba090d9::t_dfc2c02ba98915 1-186
+src/main/runtime/multica/builtin-jd-roles/manifest.json
+  s_3b1772dba090d9::t_dfc2c02ba98915 4,10
+src/main/runtime/rpc/methods/background-jobs.ts
+  s_3b1772dba090d9::t_dfc2c02ba98915 11-15,44-83,92,97-101
+src/main/runtime/background-jobs/background-job-spawn.ts
+  s_3b1772dba090d9::t_fae161cc4fc6c2 143-174
+src/main/runtime/multica/builtin-jd-roles/mission-profile-pack.json
+  s_3b1772dba090d9::t_dfc2c02ba98915 761
+src/main/runtime/multica/builtin-jd-roles/installed-skills.json
+  s_3b1772dba090d9::t_dfc2c02ba98915 6,17,22,32,47,52,57,67,75-79,82,87,105,110,116
+docs/readme/issue-mission-demo.md
+  s_3b1772dba090d9::t_c4f0a353d85efb 3-4
+docs/readme/mission-core-acceptance.md
+  s_3b1772dba090d9::t_96141dea99510b 3-4
+mobile/src/i18n/locales/en.json
+  s_3b1772dba090d9::t_e7ec62510d44c2 8836
+resources/skills/current-manifest.json
+  s_3b1772dba090d9::t_f3b3f1d6045207 207-208,212,215-217,259,263,266-268
+resources/skills/released-digests.json
+  s_3b1772dba090d9::t_05f2fc866f426b 165,169,174,176-177,204
+skills/find-skills/SKILL.md
+  s_3b1772dba090d9::t_df707ef4814975 5,13,43
+skills/jd-business-tools/SKILL.md
+  s_3b1772dba090d9::t_a7606fa4db11c3 157
+src/cli/discovery/install-command-flag-help.ts
+  s_3b1772dba090d9::t_a1c7812415901a 8
+src/cli/handlers/tool-center-skills.ts
+  s_3b1772dba090d9::t_29b80c071f3f94 47,90,176
+src/cli/oxygense/executor-setup.ts
+  s_3b1772dba090d9::t_08fc95f3bbccf9 46,81,124
+src/cli/oxygense/managed-daemon.test.ts
+  s_3b1772dba090d9::t_86075f0d83f513 49-62,64-75
+src/cli/oxygense/managed-daemon.ts
+  s_3b1772dba090d9::t_9b5147f56539a4 228
+src/cli/oxygense/managed-expert.ts
+  s_3b1772dba090d9::t_4642b988d586cf 39
+src/cli/oxygense/native-task.ts
+  s_3b1772dba090d9::t_7964b7e58d4c12 13,17,53-57,110,112-123,139
+src/cli/oxygense/provider-turn.ts
+  s_3b1772dba090d9::t_efbb53a8db9330 36
+src/cli/skills/bundled-skill-guides.ts
+  s_3b1772dba090d9::t_39771fb5cc4c6b 4587
+src/cli/skills/guides/jd-business-tools.md
+  s_3b1772dba090d9::t_dbb321e8ba7115 145
+src/cli/specs/diagnostics.ts
+  s_3b1772dba090d9::t_51411b73b4f29a 8,16,23,25,124,127
+src/cli/specs/group-chat.ts
+  s_3b1772dba090d9::t_c0439e4daa9e17 23,25-26,31,55
+src/cli/specs/oxygense.ts
+  s_3b1772dba090d9::t_60331932a683d7 74
+src/cli/specs/session.ts
+  s_3b1772dba090d9::t_adf0e05606ff5a 171,185
+src/cli/workspaces/group-chat.ts
+  s_3b1772dba090d9::t_1b75f9eaee0791 6-7,67,132-137,139-140,148
+src/cli/workspaces/oxygense.ts
+  s_3b1772dba090d9::t_8795bd60142702 118,124
+src/main/automations/onex-package-watch-return.ts
+  s_3b1772dba090d9::t_0efb273bdc49b1 86-90,146-150
+src/main/bots/bot-preamble-tools.ts
+  s_3b1772dba090d9::t_baab310665d93f 18
+src/main/bots/bot-template-create.ts
+  s_3b1772dba090d9::t_0d5bdc0bfd3962 43
+src/main/bots/bot-template-skill-update.ts
+  s_3b1772dba090d9::t_14bd5c593fa6e8 1-13,15-39,41-42,44-53,55-63,65-68,70-71,73-74,77-101,103-125,130-137,139-142,144-167,170-175,177-192,194-195,197-198,200-201,203,206
+src/main/ipc/jd-tools-window.ts
+  s_3b1772dba090d9::t_a3dd34591fe2cd 1-5,41-65
+src/main/ipc/register-core-handlers/register-core-handlers.ts
+  s_3b1772dba090d9::t_6cc68bdec64f96 234
+src/main/oxygense/oxygense-connection-agents.ts
+  s_3b1772dba090d9::t_ccbff9acfaa1a0 88,91,114-116,122,127,170,221-224
+src/main/oxygense/oxygense-connection.test.ts
+  s_3b1772dba090d9::t_9aa4113998711a 2,28-29,31-33,47-53,72,124-134,143,147,255,262-285,295
+src/main/oxygense/oxygense-connection.ts
+  s_3b1772dba090d9::t_067e4fbd0847f8 45,57-58,103,107,133,136-137,139,142,150-152,158,165,171,190-191,197,200-202,204,208,218
+src/main/oxygense/oxygense-executor-selection.ts
+  s_3b1772dba090d9::t_78aa0a899c8b37 36,38-55
+src/main/oxygense/oxygense-jd-prepare.test.ts
+  s_3b1772dba090d9::t_e4c486a45032ff 125,142,160
+src/main/oxygense/oxygense-managed-runtime.test.ts
+  s_3b1772dba090d9::t_c006ff43261713 86,162
+src/main/oxygense/oxygense-registration-status.ts
+  s_3b1772dba090d9::t_9143f9a952f149 51-56,61-62
+src/main/oxygense/oxygense-sessions.ts
+  s_3b1772dba090d9::t_a821420a8bcb0a 56
+src/main/runtime/background-jobs/background-job-polling.test.ts
+  s_3b1772dba090d9::t_e9fed659107369 82-149
+src/main/runtime/background-jobs/background-job-types.ts
+  s_3b1772dba090d9::t_89ca6d5871458a 33-34
+src/main/runtime/group-chat/group-bot-lifecycle.test.ts
+  s_3b1772dba090d9::t_4302bd6b78c962 2,14,318,325-339,353-369,375-382,406-425
+src/main/runtime/group-chat/group-conversation-delivery.ts
+  s_3b1772dba090d9::t_f457524fea322d 16,27,38,44-45,60-62,66-69,71-75,77,84
+src/main/runtime/group-chat/group-conversation-squad-drain.ts
+  s_3b1772dba090d9::t_e279bf0e5ad605 55,64,79-81,84,90-93,95-98,100-102,118
+src/main/runtime/group-chat/group-conversation-squad-session.ts
+  s_3b1772dba090d9::t_57c6e18840f325 13,27,38,41,44-48
+src/main/runtime/group-chat/group-conversation-squad-task.ts
+  s_3b1772dba090d9::t_318172171a2b68 16,25,28,40
+src/main/runtime/group-chat/group-delivery-bot.ts
+  s_3b1772dba090d9::t_6f9c5dd198a36c 178
+src/main/runtime/group-chat/group-session-context.ts
+  s_3b1772dba090d9::t_8106e84360523e 239-240,243
+src/main/runtime/mission/README.md
+  s_3b1772dba090d9::t_7e4d118be61f9b 3-4
+src/main/runtime/onex-package-return-host.ts
+  s_3b1772dba090d9::t_10cd3b6bd73744 4-7,89-96
+src/main/runtime/onex-package-return-ports.ts
+  s_3b1772dba090d9::t_52c4dc71a791d4 10-11,22-33
+src/main/runtime/repositories/runtime-domain-org-prepare.ts
+  s_3b1772dba090d9::t_2ed41f6cc3ffe8 281
+src/main/runtime/rpc/methods/oxygense.ts
+  s_3b1772dba090d9::t_0019243f073b0d 140,142-143,150-155,157
+src/main/runtime/rpc/methods/skills/tool-center-bundled-cli.integration.test.ts
+  s_3b1772dba090d9::t_d5ced4389775e1 115-119
+src/main/runtime/rpc/methods/skills/tool-center-bundled-skill-operations.ts
+  s_3b1772dba090d9::t_a350726b25d9e3 99
+src/main/runtime/rpc/methods/skills/tool-center-install-destination.ts
+  s_3b1772dba090d9::t_0d444f68355e90 1-4,6-17,19-22,24-26,28-29,31-36
+src/main/runtime/rpc/methods/skills/tool-center-o2-skill-operations.ts
+  s_3b1772dba090d9::t_4ad1a8eb88492c 1,23-24,73,77,85,102
+src/main/runtime/rpc/methods/skills/tool-center-official-git-install.ts
+  s_3b1772dba090d9::t_a7478721160636 1,20-21,33-34,39,47
+src/main/runtime/rpc/methods/skills/tool-center-reviewed-skill.ts
+  s_3b1772dba090d9::t_e18e11c7f34772 1,38-49
+src/main/runtime/rpc/methods/skills/tool-center-skill-operation-access.test.ts
+  s_3b1772dba090d9::t_9573eec9bc48b9 8,75-83
+src/main/runtime/rpc/methods/skills/tool-center-skill-operation-access.ts
+  s_3b1772dba090d9::t_3d32c451b9c8d2 4-5,57
+src/main/runtime/rpc/methods/skills/tool-center-skill-operations.ts
+  s_3b1772dba090d9::t_f4d8dfafc6173e 1,41-42,63,67,72,87
+src/main/runtime/rpc/methods/skills/tool-center-xteam-skill-operations.ts
+  s_3b1772dba090d9::t_eadf186a913497 1,23-24,57,59,67,72-73,82-83
+src/main/runtime/workspaces/creation/runtime-branch-reuse-real-git.test.ts
+  s_3b1772dba090d9::t_b152fce07095c8 9,60,86,118-135
+src/main/runtime/workspaces/creation/runtime-local-worktree-create-candidate-resolver.ts
+  s_3b1772dba090d9::t_16783a27a2ac7d 57-60,63-64,66
+src/main/runtime/workspaces/creation/runtime-managed-worktree-create-types.ts
+  s_3b1772dba090d9::t_616923d90abd6f 31-32
+src/main/skills/bundled-skill-install/bundled-skill-sources.ts
+  s_3b1772dba090d9::t_47e4bf861e7809 26,29
+src/preload/api/window-ui/jd-tools-window-bridge.ts
+  s_3b1772dba090d9::t_16deddbe79af24 1,15-16
+src/renderer/src/components/group-chat/GroupConversationEmptyState.tsx
+  s_3b1772dba090d9::t_86332e4d5a40b0 10
+src/renderer/src/components/group-chat/GroupConversationMember.test.tsx
+  s_3b1772dba090d9::t_f36d7fa4aaaf3e 169,190,197-230
+src/renderer/src/components/group-chat/GroupConversationMembersList.tsx
+  s_3b1772dba090d9::t_6242fb8b961907 75
+src/renderer/src/components/group-chat/group-conversation-role-selection.ts
+  s_3b1772dba090d9::t_4a7322667bd816 1,4
+src/renderer/src/components/group-chat/squad-task-view-model.ts
+  s_3b1772dba090d9::t_7cf778a18541aa 41,43-44
+src/renderer/src/components/group-chat/use-group-execution.ts
+  s_3b1772dba090d9::t_57c144bcaa9d68 91
+src/renderer/src/components/oxygense/OxygenSeBotConnection.tsx
+  s_3b1772dba090d9::t_05ed99a20b9ce3 43
+src/renderer/src/components/oxygense/OxygenSeConnection.tsx
+  s_3b1772dba090d9::t_a1defd49804be8 27-29,37,39,45-46,57,60,68,70,74,81,85-86,115-116,176-181,195-196,203-204,210,218,221,229,235,249-250
+src/renderer/src/components/oxygense/use-oxygense-connection.test.tsx
+  s_3b1772dba090d9::t_0cd65d73c164f2 59-61
+src/renderer/src/components/oxygense/use-oxygense-connection.ts
+  s_3b1772dba090d9::t_98fcd2b59938a4 23,30,45,79,99,189-190
+src/renderer/src/components/status-bar/JdToolsBotTemplateSkills.test.tsx
+  s_3b1772dba090d9::t_3d5b3ac584bcfc 1-5,7-10,12-17,19-46
+src/renderer/src/components/status-bar/JdToolsBotTemplateSkills.tsx
+  s_86ffab5c955bb3::t_6e37f2ac2fd390 1,3,5-17,19,21-23,26-27,30-33,35,39-57,60-93
+src/renderer/src/components/status-bar/JdToolsHealthWindow.tsx
+  s_3b1772dba090d9::t_a9d67e30655f58 1,191,382-384
+src/renderer/src/components/status-bar/OpenCliBusinessHealth.fixture.tsx
+  s_3b1772dba090d9::t_2cbb7d92b631ba 103
+src/renderer/src/i18n/en-runtime-required.json
+  s_3b1772dba090d9::t_4b36fc6283e534 5-7,24,34-35,38-40,51-61,65,70-72,78-83,91-92,95-97,106-110,112-113,120-125,146-147,150,156-157,165-166,176-178,212-243,245-294,296-308,310,320-335,344,357-358,371-378,381-394,396,404-408,421-424,430-434,463-466,468-470,487-488,498-503,512-513,580-638,651-657,669-671,673-677,686,691-694,706-717,720-727,755-761,782-806,808-817,821-824,830-831,833-844,847-848,853-874,882-888,905-955,969-982,997-998,1002,1035-1086,1088-1091,1094,1110,1117,1123,1140-1141,1145,1273-1286,1307,1309,1325-1383,1385-1420,1422-1484,1487-1490,1498-1629,1631,1633-1677,1696-1698,1704-1710,1726-1731,1733,1741-1743,1748,1751-1753,1756,1758-1760,1765-1828,1837-1844,1847,1850,1852-1873,1879,1888-1889,1901-1902,1904-1917,1919-1921,1923-2035,2038-2110,2115-2282,2284,2289,2292,2294-2345,2361-2367,2371,2374,2377,2384-2417,2423,2441-2446,2448-2457,2459-2468,2470-2471,2473-2475,2477-2483,2485-2487,2489-2507,2530-2535,2558-2559,2583-2593,2598-2601,2616-2620,2643-2644,2647-2678,2688-2690,2695,2730-2731,2736-2737,2742-2743,2757-2767,2787-2788,2794,2802-2808,2824-2839,2860-2862,2868-2869,2895-2896,2900,2905,2928-2943,2953-2958,2994-3003,3019,3027,3036-3053,3070-3079,3082-3121,3123-3126,3128-3130,3132-3144,3146-3149,3153-3156,3158-3161,3163-3165,3168-3184,3186-3188,3191-3208,3212-3226,3228-3235,3237-3249,3253-3280,3311-3313,3326-3330,3339-3348,3354-3355,3366,3389-3393,3476-3485,3487-3489,3494-3497,3504-3507,3514-3515,3517-3521,3764-3772,3789-3790,3815,3881,3885,3888-3902,3975-3976,3982,3997-4004,4006-4023,4056,4064,4068-4086,4088-4089,4099-4111,4114,4116-4121,4161-4162,4166,4221-4241,4243-4247,4259-4260,4264-4276,4278-4297,4299-4310,4312-4318,4320-4334,4336-4337,4339-4343,4345-4353,4355-4361,4363-4394,4396-4406,4408-4410,4412-4417,4419-4421,4423-4425,4427-4434,4436-4441,4443-4449,4451-4456,4458-4474,4476-4488,4490-4503,4505-4510,4512-4516,4518-4536,4538-4545,4547-4554,4556-4558,4560-4566,4568-4587,4589-4728,4730-4733,4735-4746,4748-4749,4751-4752,4754-4758,4760-4762,4764-4766,4768-4770,4772-4797,4799-4816,4818-4821,4823-4827,4829-4845,4847-4928,4930-4947,4949-4960,4962-4963,4965-5003,5005-5011,5013-5015,5017-5019,5021-5023,5025-5037,5039-5047,5051-5057,5061-5066,5118-5120,5130-5139,5141,5144,5147,5150-5159,5179-5182,5184-5185,5189-5192,5194-5195,5197-5201,5205-5211,5290-5296,5298-5311,5317-5335,5382-5383,5599-5603,5615,5618,5630-5633,5646,5729,5778-5782,5795-5818,5832-5834,5852-5854,5902-5906,5914,5921-5924,6004-6005,6033,6040-6043,6117-6127,6129-6131,6136-6137,6140,6156-6157,6170-6171,6174-6175,6209-6213,6266,6284-6295,6306-6315,6319-6415,6432-6433,6441-6444,6449,6460-6465,6467-6469,6475-6483,6496-6500,6506-6510,6521-6529,6533,6539-6541,6555-6570,6628-6848,6882-6885,6921-6930,6950-6957,6959-6960,6964-7015,7050,7061-7121,7126-7129,7140-7170,7181-7287,7354-7366,7385,7393-7394,7396-7471,7475-7481,7485-7486,7502-7509,7511-7523,7528-7529,7535-7587,7590-7595,7599-7601,7603,7611-7612,7615-7616,7622-7623,7626-7627,7634,7636-7641,7663,7665-7666,7676-7682,7686,7691-7692,7695-7699,7702-7743,7769-7802,7826-7828,7837,7840-7844,7886-7888,7899-7906,7923-7947,7956-7962,8022-8027,8040-8041,8072-8077,8101,8103-8105,8107-8122,8124-8126,8128-8179,8182-8187,8189-8207,8209-8213,8215-8335,8338-8346,8348-8364,8366-8376,8378-8391,8484-8485,8525,8549-8585,8588-8591,8594-8597,8618,8620,8624,8627,8629-8634,8642-8644,8648-8665,8668-8669,8675,8679,8681-8682,8686,8689,8691,8696-8697,8706,8711,8713-8714,8732-8733,8741-8743,8756-8862,8866-8930
+src/renderer/src/i18n/locales/en.json
+  s_3b1772dba090d9::t_858a45e79b5680 39091
+src/shared/bots/bot-template-skill-update.ts
+  s_3b1772dba090d9::t_3348d1d8b37c2f 1-13
+src/shared/bundled-skill-install-projections.ts
+  s_3b1772dba090d9::t_dd4c2f63f5616a 39
+src/shared/group-chat/group-conversation-request.test.ts
+  s_3b1772dba090d9::t_217a68f2bf340e 512-541
+src/shared/group-chat/group-conversation-request.ts
+  s_86ffab5c955bb3::t_f33f3ffaba2bb2 1,269
+src/shared/group-chat/group-squad-task-create.ts
+  s_86ffab5c955bb3::t_696620e1a97494 1-3,5-23,25-29
+src/shared/group-chat/squad-captain-dispatch-prompt.ts
+  s_3b1772dba090d9::t_14c1d5fa2043d8 13
+src/shared/oxygense-managed.test.ts
+  s_3b1772dba090d9::t_9434fb94bd51f0 19,21
+src/shared/oxygense-managed.ts
+  s_3b1772dba090d9::t_256f8d89dc836f 77-78,82
+src/shared/rpc-contract/skills/tool-center-skill-operation.ts
+  s_3b1772dba090d9::t_cc74d3fca5066b 42,99-100,104,207
+vendor/jft0m-plugin-jd
+  s_3b1772dba090d9::t_2bc04a41e9ef5c 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "224df574bed27e94fa3b10ca4c71e2d040ba7269",
+  "prompts": {},
+  "sessions": {
+    "s_3b1772dba090d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a84e-8739-7992-a5ec-321abdd713d6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    },
+    "s_86ffab5c955bb3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5cc-31c4-7c20-821a-06303b2d109f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

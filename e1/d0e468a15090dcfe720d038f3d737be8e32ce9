@@ -1,0 +1,23 @@
+src/main/ipc/pa/my-matters-steward-agent.ts
+  s_41f525e00f4541::t_e7899a600327ec 51-85,87-103
+src/main/ipc/pa/my-matters-steward-consumer.test.ts
+  s_41f525e00f4541::t_1589becf641eae 217,220,234-235,243,248-256,262-265,267-268,276
+src/main/runtime/multica/my-matters-subscription.ts
+  s_41f525e00f4541::t_e7899a600327ec 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e1d0e468a15090dcfe720d038f3d737be8e32ce9",
+  "prompts": {},
+  "sessions": {
+    "s_41f525e00f4541": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5dc-aa0c-7d50-8b29-01f880bfe483",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

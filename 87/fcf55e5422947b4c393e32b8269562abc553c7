@@ -1,0 +1,57 @@
+src/main/bots/jdme/jdme-item-action.ts
+  s_b37d1e2606d1a3::t_7f79e466347d29 63-66
+  s_b37d1e2606d1a3::t_578a69da9cac66 67-70
+src/renderer/src/components/settings/advanced/ExperimentalPane.tsx
+  s_b37d1e2606d1a3::t_7f79e466347d29 359-361,366
+  s_b37d1e2606d1a3::t_ac7d75a3f850b0 85-94,341-343,345-358,362-365,367-370
+src/main/persistence/applying-settings/jdme-question-cards.test.ts
+  s_b37d1e2606d1a3::t_7f79e466347d29 7,35-63,66
+  s_b37d1e2606d1a3::t_a40c9638b9d5ec 64-65,67-70
+src/shared/settings/host-owned-settings.ts
+  s_b37d1e2606d1a3::t_7f79e466347d29 280-283
+  s_b37d1e2606d1a3::t_01a38028915dfc 16-17,175,278-279,284-285
+src/main/bots/bot-items-runtime.ts
+  s_b37d1e2606d1a3::t_f78b7992ce8c07 64,76
+src/main/bots/jdme/jdme-bot-host.ts
+  s_b37d1e2606d1a3::t_ef198f8c7eb943 16,62,64-73,297
+src/main/bots/jdme/jdme-item-completion.ts
+  s_b37d1e2606d1a3::t_e962cc605c1d92 1-48
+src/main/persistence/applying-settings/settings-update.ts
+  s_2158fa4a01e128::t_12b01158019e9e 65-72
+src/main/runtime/construction/runtime-store-settings.ts
+  s_2158fa4a01e128::t_f46ae81ba390ed 153
+src/main/runtime/rpc/methods/bots-items-owner-methods.ts
+  s_2158fa4a01e128::t_e3e89b5bfe82b0 120-124
+src/main/runtime/rpc/methods/bots-items-write-support.ts
+  s_2158fa4a01e128::t_08377ec9bf2388 93-95
+src/renderer/src/components/settings/advanced/experimental-search.ts
+  s_2158fa4a01e128::t_bfab38953f7ff3 197,199-200,202
+src/shared/settings/global-settings-base.ts
+  s_2158fa4a01e128::t_b2676026b766f9 158
+src/shared/settings/host-owned-setting-defaults.ts
+  s_b37d1e2606d1a3::t_0e94467697c829 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "87fcf55e5422947b4c393e32b8269562abc553c7",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    },
+    "s_b37d1e2606d1a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a705-5cae-7d11-9b77-bf5ce99d22f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+src/renderer/src/components/group-chat/use-avatar-group-chat-tab.ts
+  s_b74f252f670535::t_ca8d7739b1fc10 1-7,9-14,16-43,45-115,117
+  s_b74f252f670535::t_d663b475e48ef4 8,15,44,116
+src/renderer/src/i18n/locales/en.json
+  s_86ffab5c955bb3::t_f3a1558927abe5 38488
+src/main/runtime/group-chat/group-session-context.ts
+  s_86ffab5c955bb3::t_5ac44371187c29 96
+src/renderer/src/components/group-chat/GroupConversationsPage.tsx
+  s_b74f252f670535::t_7976ba33a59608 77
+src/renderer/src/i18n/locales/zh.json
+  s_86ffab5c955bb3::t_ed5c9390de5969 32518
+src/renderer/src/components/group-chat/GroupConversationTabChat.tsx
+  s_b74f252f670535::t_ca8d7739b1fc10 41
+src/renderer/src/components/group-chat/GroupBotSessionLink.tsx
+  s_86ffab5c955bb3::t_741f3393555d92 53
+  s_b74f252f670535::t_ca8d7739b1fc10 13-14,43-44,47,52
+src/renderer/src/components/tab-bar/model/bot-chat-tab-presentation.ts
+  s_86ffab5c955bb3::t_41d62e13b3bfbe 47-49
+  s_b74f252f670535::t_382761b6af782a 1
+src/renderer/src/components/group-chat/GroupConversationNativeChat.tsx
+  s_b74f252f670535::t_ca8d7739b1fc10 25,64
+src/main/bots/bot-preamble.ts
+  s_b74f252f670535::t_73c89c99e295b3 83-84
+src/renderer/src/components/group-chat/GroupBotSessionLink.integration.test.tsx
+  s_b74f252f670535::t_389c7ab4a0a3af 6-10,30-33,35-42,94-95,97,112-121,124,139,182
+  s_b74f252f670535::t_38384ade2d1198 1,3-5,11-29,43-93,96,98-111,122-123,125-129,140-181,183-188
+  s_b74f252f670535::t_ac00b349c1290f 2,130-134,138
+  s_b74f252f670535::t_8c201b143ee67e 34,135-137
+  s_86ffab5c955bb3::t_600ad402ebca93 189-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4ad62c9454a85fc0c3cb8d0e3271e7dcfee812a6",
+  "prompts": {},
+  "sessions": {
+    "s_86ffab5c955bb3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5cc-31c4-7c20-821a-06303b2d109f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "t <t@t>"
+    },
+    "s_b74f252f670535": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a788-f9ab-7990-81da-42d9c9d29fdc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

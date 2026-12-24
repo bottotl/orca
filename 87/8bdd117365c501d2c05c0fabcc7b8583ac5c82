@@ -1,0 +1,23 @@
+src/main/bots/bot-jd-cli-rules.ts
+  s_b74f252f670535::t_7100a137d5e4db 1-4
+src/main/bots/bot-preamble.ts
+  s_b74f252f670535::t_8004e9ad0b9a08 1,104
+src/main/runtime/group-chat/group-session-context.ts
+  s_b74f252f670535::t_dfa7ca21f2a7cf 1,109-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "878bdd117365c501d2c05c0fabcc7b8583ac5c82",
+  "prompts": {},
+  "sessions": {
+    "s_b74f252f670535": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a788-f9ab-7990-81da-42d9c9d29fdc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

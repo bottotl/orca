@@ -1,0 +1,37 @@
+docs/reference/group-chat-session-behavior.md
+  s_41b8350d2881e9::t_69ad75dbdd9c0c 170-173
+src/renderer/src/components/group-chat/GroupJmeMirrorDialog.tsx
+  s_41b8350d2881e9::t_c5c606d7c8815e 47-78,98
+src/renderer/src/i18n/locales/en.json
+  s_2158fa4a01e128::t_8c3fa931df4661 42317,42320-42323
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_2158fa4a01e128::t_51d79552284e1c 33672,33675-33678
+src/renderer/src/i18n/locales/zh.json
+  s_2158fa4a01e128::t_df8c64fb8d5d74 37495,37498-37501
+vendor/jdme-robot
+  s_41b8350d2881e9::t_4036ad8ad15063 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "884ff4e7b13dc3715e6424ec282d6c407af6851c",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    },
+    "s_41b8350d2881e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6ff-75dc-7602-9a2c-66350d41b2a5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

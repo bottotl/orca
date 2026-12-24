@@ -1,0 +1,23 @@
+src/renderer/src/web/pairing/my-bots-peer-offer.ts
+  s_2158fa4a01e128::t_7291b36602d807 75-77
+src/renderer/src/web/runtime/security/web-device-key-store.ts
+  s_2158fa4a01e128::t_e3e37dfc963c70 100-101
+src/renderer/src/web/runtime/security/web-runtime-credential-source.test.ts
+  s_2158fa4a01e128::t_b79ef228e1cf78 10-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6f335d3de51e7fda62f8bf5c6bcb448ded07e622",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "unknown"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+cloud/apps/push/src/http/live-activity-send.test.ts
+  s_43bb747701c4bc::t_e27a37a5bc5835 93,105,110,117-118,120-121,133-140
+cloud/apps/push/src/http/live-activity-send.ts
+  s_43bb747701c4bc::t_6e8126fe9e361d 18-19,22-23
+cloud/apps/push/src/providers/apns/apns-client.ts
+  s_43bb747701c4bc::t_b901781b4c6bd1 99
+mobile/modules/orca-bot-live-activity/ios/BotLiveActivityAttributes.swift
+  s_43bb747701c4bc::t_ce70692fef53d6 10-11,14-15
+mobile/modules/orca-bot-live-activity/ios/OrcaBotLiveActivityModule.swift
+  s_43bb747701c4bc::t_b1a5a83035c59e 21-22,25-26,38-39,42-43,116,209-211,213-234,239-247,250,301
+mobile/modules/orca-bot-live-activity/widget/BotLiveActivityWidget.swift
+  s_43bb747701c4bc::t_a10d39738a3709 3,53-65,67-74,78-87,89-93,194-208,216,220-224,229,234,237,242,244-246,249-250,252-280,286,291,293-320,329-366,369,371-374,377-379,382-415,417-418,420-432,434-442,444,478,482,500-501,504-517,522-524,528-530,534,536,541,543-544,547-548,557,559-568,573-577,584,596-597,600-605,629-640,647-651,653-656,659,661,664,676-678,680-686,693-700,702,718-725
+mobile/modules/orca-bot-live-activity/widget/Info.plist
+  s_43bb747701c4bc::t_f052dd395e06f4 7-12
+mobile/plugins/ios-bot-live-activity.js
+  s_43bb747701c4bc::t_02b4114269e260 1,8-10,12-105,121,123-124,136,145
+mobile/src/bots/items/live-activity/MobileBotLiveActivitySync.tsx
+  s_43bb747701c4bc::t_f8027111985aee 8-10,101-105
+mobile/src/bots/items/live-activity/bot-work-feed.ts
+  s_43bb747701c4bc::t_d00b6b773937dd 5,85
+mobile/src/bots/items/live-activity/serve-bot-live-activity.ts
+  s_43bb747701c4bc::t_f330bce2982580 14,84-87
+mobile/src/i18n/locales/en.json
+  s_43bb747701c4bc::t_5311075f61ef0a 8631,10267-10268,10273,10275-10276,10278-10279
+mobile/src/i18n/locales/zh.json
+  s_43bb747701c4bc::t_494dc75e351e15 8952,10657-10658,10663,10665-10666,10668-10669
+src/main/runtime/push/bot-global-work-delivery.ts
+  s_43bb747701c4bc::t_220b070ca2b672 1-4,241-246,250-251,259-260,263-264,266-268
+src/main/runtime/push/bot-global-work-snapshot.ts
+  s_43bb747701c4bc::t_171ce56b02e33a 5,24
+src/main/runtime/push/bot-live-activity-push-starts.ts
+  s_43bb747701c4bc::t_8ffc96c57d43f5 5-8,61,69-70
+src/main/runtime/push/linked-push-anchor.test.ts
+  s_43bb747701c4bc::t_34b3aefbdd01b9 311-321,342-343,373-374
+src/main/runtime/push/push-gateway-client.ts
+  s_43bb747701c4bc::t_0d0b770aafda8d 84-85,88-89
+src/main/runtime/push/push-live-activity-receipt.test.ts
+  s_43bb747701c4bc::t_0c3a00fb7b745a 147-148,150-151
+src/renderer/src/i18n/locales/en.json
+  s_43bb747701c4bc::t_e3a4f457e05d88 38870,38886-38896
+src/renderer/src/i18n/locales/zh.json
+  s_43bb747701c4bc::t_a729b2b65f94be 32312,32326-32336
+src/shared/bots/bot-global-work-activity.test.ts
+  s_43bb747701c4bc::t_808329fa46d26d 1-221
+src/shared/bots/bot-global-work-activity.ts
+  s_43bb747701c4bc::t_1f64408e386e37 1-11,17-43,61-143,145-148,150-155
+src/shared/bots/bot-live-activity-state.test.ts
+  s_43bb747701c4bc::t_4c17203532ecc1 158-181
+src/shared/bots/bot-live-activity-state.ts
+  s_43bb747701c4bc::t_36ac57dc3a6625 1,23-24,27-28,34-35,40,51-80,169-172,184
+src/shared/bots/bot-work-activity.ts
+  s_43bb747701c4bc::t_fe80346553e72c 9-10,21,32,41,89
+src/shared/notifications/bot-live-activity-push.ts
+  s_43bb747701c4bc::t_c9cbdd8ff1d5ef 58-59,62-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2b95041b8313e5a6b0968d21ac1c6e82d70d5a19",
+  "prompts": {},
+  "sessions": {
+    "s_43bb747701c4bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a61a-3dc1-72b3-b5c5-9f3410b02d24",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+src/renderer/src/components/status-bar/JdToolsQuickSetup.test.tsx
+  s_0064b1c33b1b2f::t_429fd17ec86ed2 18,23-37,63
+src/renderer/src/components/native-chat/NativeChatBotTeamOffer.tsx
+  s_0064b1c33b1b2f::t_218a7f4a034782 3,10,52-53,66-70,118,148,155,166,199,220
+  s_0064b1c33b1b2f::t_429fd17ec86ed2 48-51,54-65,126-127
+  s_0064b1c33b1b2f::t_df5619e12f3f7b 128
+src/shared/bots/bot-team-proposal.ts
+  s_0064b1c33b1b2f::t_218a7f4a034782 116-119,137
+src/renderer/src/components/native-chat/NativeChatBotTeamOffer.test.tsx
+  s_0064b1c33b1b2f::t_429fd17ec86ed2 10-15,38-39,142-173
+  s_0064b1c33b1b2f::t_f385fd03e3bf67 174
+src/renderer/src/components/status-bar/JdToolsQuickSetup.tsx
+  s_0064b1c33b1b2f::t_429fd17ec86ed2 87-88,91-92
+  s_0064b1c33b1b2f::t_218a7f4a034782 2,84-86,89-90,93-96,99-100,109-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fd9e05c17b12a8e3d7972f00c521227a9ca56138",
+  "prompts": {},
+  "sessions": {
+    "s_0064b1c33b1b2f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a614-bfc1-7bd0-834a-e691fa8041ab",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

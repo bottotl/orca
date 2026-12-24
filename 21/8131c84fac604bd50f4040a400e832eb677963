@@ -1,0 +1,19 @@
+vendor/jft0m-plugin-jd
+  s_0146dc6e5d6c58::t_3aae36567a82d7 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "218131c84fac604bd50f4040a400e832eb677963",
+  "prompts": {},
+  "sessions": {
+    "s_0146dc6e5d6c58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a297e4-7f0b-77c0-bf8f-0417864f70ea",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

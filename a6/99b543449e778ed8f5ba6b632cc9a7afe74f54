@@ -1,0 +1,29 @@
+src/main/claude/hooks/claude-managed-hook-events.ts
+  s_43bb747701c4bc::t_29b4b355621ac4 1,4-5,112-113,120-154
+  s_43bb747701c4bc::t_928df1efbc5c00 155
+src/main/claude/hook-service.ts
+  s_43bb747701c4bc::t_29b4b355621ac4 68,147-148,157
+src/main/agent-hooks/installation/configuration/blank-hook-config-installers.test.ts
+  s_43bb747701c4bc::t_9be0aef4af097a 34,108-129
+  s_43bb747701c4bc::t_e8b7c669d41796 130-131
+src/main/claude/hooks/hook-settings.ts
+  s_43bb747701c4bc::t_4e7d48a1230605 27-28,232
+src/main/joycode/hook-service.ts
+  s_43bb747701c4bc::t_959aa4901fd86a 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a699b543449e778ed8f5ba6b632cc9a7afe74f54",
+  "prompts": {},
+  "sessions": {
+    "s_43bb747701c4bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a61a-3dc1-72b3-b5c5-9f3410b02d24",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

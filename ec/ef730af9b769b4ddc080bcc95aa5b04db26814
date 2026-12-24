@@ -1,0 +1,38 @@
+src/renderer/src/web/runtime/client/web-runtime-credentials.ts
+  s_3c36036b047a9b::t_82818a71d6e6a9 14,19-38,71-72,75,82-83,94,99-102,104
+  s_2158fa4a01e128::t_15ea541422330b 9,84-93,95-98,103,105
+src/renderer/src/web/pairing/WebConnect.tsx
+  s_2158fa4a01e128::t_bc3a64472cdbce 21-22,40-41,60,157-165,189
+src/renderer/src/web/runtime/client/web-runtime-session.ts
+  s_2158fa4a01e128::t_698de9d2984f1a 10,20,77,114,133-161
+src/renderer/src/web/runtime/security/web-device-key-store.ts
+  s_2158fa4a01e128::t_60c7d742808ef5 20-21,31-44,97-103,125-129
+src/renderer/src/web/runtime/security/web-runtime-credential-source.test.ts
+  s_2158fa4a01e128::t_2e5a4629acb0e3 1-128
+src/renderer/src/web/runtime/security/web-runtime-credential-source.ts
+  s_2158fa4a01e128::t_705a42dd65ccf9 63-74,91,117-124,156-158,182,198-200,211-215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ecef730af9b769b4ddc080bcc95aa5b04db26814",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    },
+    "s_3c36036b047a9b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6a5-78c4-7bc0-9030-79ae24462397",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

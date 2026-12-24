@@ -1,0 +1,23 @@
+src/renderer/src/web/CloudMyBotsShell.tsx
+  s_43bb747701c4bc::t_58bcaffa871c02 208-214
+src/renderer/src/web/CloudWorkbench.tsx
+  s_43bb747701c4bc::t_db54c8cd1dcd10 283-284
+src/renderer/src/web/pairing/WebConnect.tsx
+  s_43bb747701c4bc::t_2616962691ca2c 37-38,56,178,231
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b5994fba1bd58c621bba4c7def00e7fd9eb0db00",
+  "prompts": {},
+  "sessions": {
+    "s_43bb747701c4bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a61a-3dc1-72b3-b5c5-9f3410b02d24",
+        "model": "unknown"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

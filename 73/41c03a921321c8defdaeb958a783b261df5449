@@ -1,0 +1,21 @@
+src/main/usage/skill-guide-load-command.ts
+  s_43bb747701c4bc::t_03aff637f25c28 141-154,169-172,185-186
+src/main/usage/terminal-development-hook.test.ts
+  s_43bb747701c4bc::t_79534a2a9a1636 88-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7341c03a921321c8defdaeb958a783b261df5449",
+  "prompts": {},
+  "sessions": {
+    "s_43bb747701c4bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a61a-3dc1-72b3-b5c5-9f3410b02d24",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

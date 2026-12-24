@@ -1,0 +1,60 @@
+src/renderer/src/components/status-bar/JdToolsActivity.tsx
+  s_2158fa4a01e128::t_ecf6474fac3670 1-62
+src/renderer/src/components/status-bar/JdToolsPackages.tsx
+  s_2158fa4a01e128::t_ecf6474fac3670 4-8
+  s_2158fa4a01e128::t_8ae18671d1c1f3 44-48,64-69,106-107,110,181-182,184,187-189,254-261,267,279
+  s_2158fa4a01e128::t_d65a58e4c4485d 9,14-21,24,27-29,49-57,70-77,81-100,104,109,111-120,122-129,131-132,136-143,146,158,163,172-173,237,242,248-249,264,268-278
+  s_2158fa4a01e128::t_c708915cc6702e 1-3,10-13,22,26,30-37,39-43,59-63,79-80,105,121,133-135,144-145,147-150,152-157,159-162,164-170,174-178,180,185-186,190-192,194-201,211-236,238-241,243-247,250-253,262-263,265-266,280-285
+  s_2158fa4a01e128::t_245a550a404202 23,25,108,151
+  s_2158fa4a01e128::t_bd4afd7bc8fe62 202-210
+  s_2158fa4a01e128::t_49871c65641c49 38,58,78,101-103,130,171,179,183,193
+src/main/window/jd-tools-window.ts
+  s_2158fa4a01e128::t_8ae18671d1c1f3 30-31
+src/renderer/src/components/status-bar/JdToolsHealthSegment.tsx
+  s_2158fa4a01e128::t_8ae18671d1c1f3 340-342,348-352
+src/renderer/src/components/status-bar/JdToolsQuickSetup.tsx
+  s_2158fa4a01e128::t_8ae18671d1c1f3 2,26-38,40,44,137-148,151-167,198-205
+  s_2158fa4a01e128::t_0405b87b25954e 1,210
+src/preload/api/window-ui/jd-tools-window-bridge.ts
+  s_2158fa4a01e128::t_d65a58e4c4485d 29
+  s_2158fa4a01e128::t_245a550a404202 7,30
+src/shared/jd-tools-health-window.ts
+  s_2158fa4a01e128::t_d65a58e4c4485d 5-10
+  s_2158fa4a01e128::t_245a550a404202 1,11
+  s_2158fa4a01e128::t_96be2ed5bcc632 12
+src/renderer/src/components/status-bar/use-jd-package-checks.ts
+  s_2158fa4a01e128::t_d65a58e4c4485d 1-47
+src/renderer/src/components/status-bar/JdPackageConnectors.tsx
+  s_2158fa4a01e128::t_0405b87b25954e 1-67
+src/renderer/src/components/status-bar/JdToolsPackages.test.ts
+  s_2158fa4a01e128::t_0405b87b25954e 1-17
+src/renderer/src/components/status-bar/OpenCliBusinessHealth.fixture.tsx
+  s_2158fa4a01e128::t_d65a58e4c4485d 110
+src/renderer/src/components/status-bar/JdToolsHealthWindow.tsx
+  s_2158fa4a01e128::t_ecf6474fac3670 8,17
+  s_2158fa4a01e128::t_d65a58e4c4485d 30,45,99,183,218
+  s_2158fa4a01e128::t_bd4afd7bc8fe62 167
+  s_2158fa4a01e128::t_8ae18671d1c1f3 49-53,140-147,150-159,163-165,168-169,181-182,184-189,191-192,196-200,217,219-221
+  s_2158fa4a01e128::t_c708915cc6702e 1-7,47,58,100,136-139,148-149,160-162,170,174-176,180,193-194
+  s_2158fa4a01e128::t_d7eeca1f8dad07 46,101,166,190,207-216,222
+src/main/ipc/jd-tools-window.ts
+  s_2158fa4a01e128::t_245a550a404202 4,12,18-21,67-68,70,84-85
+  s_2158fa4a01e128::t_d65a58e4c4485d 69,71-76,78-83
+  s_2158fa4a01e128::t_9a6fb47a55e96b 77,86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "94b48164f41885391d80617e729f6162605a9a4c",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

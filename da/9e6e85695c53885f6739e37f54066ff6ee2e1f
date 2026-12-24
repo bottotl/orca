@@ -1,0 +1,23 @@
+src/main/usage/terminal-skill-hook-usage.ts
+  s_43bb747701c4bc::t_4f363dd3a18ee3 39,133,135,138,160-161,220-221
+src/main/usage/terminal-development-hook.test.ts
+  s_43bb747701c4bc::t_de8f123ee58172 72-81,83-85,94-99,119
+src/main/usage/terminal-hook-tool-pairing.ts
+  s_43bb747701c4bc::t_4f363dd3a18ee3 1-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "da9e6e85695c53885f6739e37f54066ff6ee2e1f",
+  "prompts": {},
+  "sessions": {
+    "s_43bb747701c4bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a61a-3dc1-72b3-b5c5-9f3410b02d24",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

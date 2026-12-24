@@ -1,0 +1,23 @@
+src/main/usage/terminal-skill-hook-usage.ts
+  s_43bb747701c4bc::t_92ac78c2af1ced 1,191
+src/main/work-steward/work-operation.ts
+  s_43bb747701c4bc::t_fbd83e3577b836 1,54-66
+src/main/usage/terminal-development-hook.test.ts
+  s_43bb747701c4bc::t_ae5c38bd5c6d69 79-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3a48bc0d74929ef4e9ba2f77b358d761b19844f7",
+  "prompts": {},
+  "sessions": {
+    "s_43bb747701c4bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a61a-3dc1-72b3-b5c5-9f3410b02d24",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+src/main/agent-hooks/server/server-stop-transcript-reply.ts
+  s_43bb747701c4bc::t_ea8034b9bfce01 78,81,86-95
+src/main/skills/dong/dong-development.ts
+  s_43bb747701c4bc::t_8d0a4f4a7756b0 99-100
+src/main/usage/terminal-development-hook.test.ts
+  s_43bb747701c4bc::t_af36da4ae8cb28 1-123
+src/main/usage/terminal-skill-hook-payload.ts
+  s_43bb747701c4bc::t_6313a6a234646f 259-260
+src/main/usage/terminal-skill-hook-usage.ts
+  s_43bb747701c4bc::t_e7b199ec8b63ca 89-90,130-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2e21cf5c8fca1f35a1dae7f9d1aaee52d6570a8a",
+  "prompts": {},
+  "sessions": {
+    "s_43bb747701c4bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a61a-3dc1-72b3-b5c5-9f3410b02d24",
+        "model": "unknown"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

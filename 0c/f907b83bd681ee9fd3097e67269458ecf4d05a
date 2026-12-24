@@ -1,0 +1,39 @@
+src/renderer/src/components/native-chat/NativeChatBotCardSurface.tsx
+  s_0064b1c33b1b2f::t_d28f0fb61aa480 7,58
+src/renderer/src/components/native-chat/messages/notices/NativeChatNoticeRow.tsx
+  s_0064b1c33b1b2f::t_d28f0fb61aa480 149-152
+src/shared/native-chat/transcript/bot-chat/native-chat-bot-update-line.ts
+  s_0064b1c33b1b2f::t_d28f0fb61aa480 72
+src/shared/native-chat/transcript/notices/native-chat-notice.ts
+  s_0064b1c33b1b2f::t_d28f0fb61aa480 126
+src/shared/native-chat/bot-cards/native-chat-bot-card-fields.ts
+  s_0064b1c33b1b2f::t_d28f0fb61aa480 29,36
+src/shared/native-chat/transcript/bot-chat/native-chat-bot-chat-rows.ts
+  s_0064b1c33b1b2f::t_d28f0fb61aa480 35
+src/shared/native-chat/bot-cards/native-chat-bot-card-kind.ts
+  s_0064b1c33b1b2f::t_d28f0fb61aa480 88-89
+src/renderer/src/components/status-bar/JdToolsHealthSegment.tsx
+  s_0064b1c33b1b2f::t_d28f0fb61aa480 346
+mobile/src/session/native-chat/transcript/bot-cards/mobile-native-chat-bot-cards.tsx
+  s_0064b1c33b1b2f::t_d28f0fb61aa480 63
+src/main/native-chat/agent-session-journal/journal-bot-create-offer-agent.test.ts
+  s_0064b1c33b1b2f::t_0b65ec946b21d4 129-150
+src/renderer/src/components/native-chat/NativeChatBotTeamOffer.test.tsx
+  s_0064b1c33b1b2f::t_c330ae23e90a5c 5-7,45-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0cf907b83bd681ee9fd3097e67269458ecf4d05a",
+  "prompts": {},
+  "sessions": {
+    "s_0064b1c33b1b2f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a614-bfc1-7bd0-834a-e691fa8041ab",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+src/main/bots/jdme/jdme-item-question.ts
+  s_f9e1529d63c3b6::t_7e9b89f0ee6ad9 6,26-29,39,105-106,129-136,140,156-158,182,186-192,194-200,212-215,217-223,225-229,235,237-256
+  s_f9e1529d63c3b6::t_f8a7b9f51f140f 257
+src/main/bots/jdme/jdme-item-action.ts
+  s_f9e1529d63c3b6::t_7e9b89f0ee6ad9 1-93
+src/main/bots/bot-items-passive-wakes.test.ts
+  s_f9e1529d63c3b6::t_f547f6c987a81b 4,525-558
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "58aff824c95626fe999fbeb2630e5a89d7f56e44",
+  "prompts": {},
+  "sessions": {
+    "s_f9e1529d63c3b6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5fb-3a67-7082-b720-c1feba3ca424",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

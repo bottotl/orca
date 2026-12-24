@@ -1,0 +1,19 @@
+src/renderer/src/web/pairing/web-account-peer-pairing.ts
+  s_43bb747701c4bc::t_9851388ef2f462 19,30,42-43,50,53-55,74-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "cf284d0afbbe5120fd53863bfad5e98185588ca9",
+  "prompts": {},
+  "sessions": {
+    "s_43bb747701c4bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a61a-3dc1-72b3-b5c5-9f3410b02d24",
+        "model": "unknown"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

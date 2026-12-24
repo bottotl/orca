@@ -1,0 +1,37 @@
+src/main/oxygense/oxygense-runtime-recovery.ts
+  s_34ad09605a1a70::t_4232c5c1c3c747 19-21,68-80,83,86-98
+src/renderer/src/components/status-bar/use-jd-tools-health.ts
+  s_34ad09605a1a70::t_c39512ae9df454 93
+src/renderer/src/components/oxygense/OseBotRegistration.tsx
+  s_34ad09605a1a70::t_2cb3146adf6dfe 138
+  s_34ad09605a1a70::t_c39512ae9df454 100,103-120,140-142
+src/main/oxygense/oxygense-connection.test.ts
+  s_34ad09605a1a70::t_4232c5c1c3c747 65,170-176
+src/main/oxygense/oxygense-cli-command.ts
+  s_34ad09605a1a70::t_c39512ae9df454 39,46-54
+src/main/oxygense/oxygense-sessions.ts
+  s_34ad09605a1a70::t_c39512ae9df454 61
+src/main/oxygense/oxygense-runtime-setup.ts
+  s_34ad09605a1a70::t_c39512ae9df454 19,39,103,129-131,139-140
+  s_34ad09605a1a70::t_4232c5c1c3c747 8,86-91
+src/main/oxygense/oxygense-managed-runtime.test.ts
+  s_34ad09605a1a70::t_2cb3146adf6dfe 118-139
+src/main/oxygense/oxygense-connection.ts
+  s_34ad09605a1a70::t_4232c5c1c3c747 295
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3aea836cd8e5a44a7010f501af2664ed72251a53",
+  "prompts": {},
+  "sessions": {
+    "s_34ad09605a1a70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a824-cdfd-79a1-a041-83031a833d99",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+src/main/ipc/jd-package-install.test.ts
+  s_2158fa4a01e128::t_6c4beb846a8b0a 4,37-49
+  s_2158fa4a01e128::t_b258b6d859b1d7 34
+  s_2158fa4a01e128::t_18edf13c2cc9ec 35-36
+src/renderer/src/components/status-bar/JdToolsPackages.test.ts
+  s_2158fa4a01e128::t_b258b6d859b1d7 92,102
+  s_2158fa4a01e128::t_85e0536cfaec1c 84
+src/main/ipc/jd-appcli-install.ts
+  s_2158fa4a01e128::t_88d66fa263fb66 3-15,17-25,27-37,39-80,82-108,112-113,116,118,126,129,132-135,141-145,167-169
+  s_b37d1e2606d1a3::t_6dfcc56c4129a6 1-2,16,26,38,81,109-111,114-115,117,119-125,127-128,130-131,136-140,146-166
+src/main/ipc/jd-package-install.ts
+  s_2158fa4a01e128::t_88d66fa263fb66 9,28-29,32,34,36,47-48,51-55,57,73-75,79-80
+  s_b37d1e2606d1a3::t_baa81557dc4151 3,8,19-27,60-67,69-72
+src/main/ipc/jd-tools-window.ts
+  s_2158fa4a01e128::t_b258b6d859b1d7 1,84,100-103,115-117
+  s_41b8350d2881e9::t_ee38c58f61f638 119
+src/shared/jd-package-install.ts
+  s_2158fa4a01e128::t_b258b6d859b1d7 65
+  s_41b8350d2881e9::t_e509ac955cf4ae 3-4
+src/main/ipc/jd-lightboat-install.ts
+  s_2158fa4a01e128::t_88d66fa263fb66 1-2,4-17,19-38,40-45,49-50,52-59,61-63,65-72,75,77-79,85-92,95-107,109-110,113,116-143
+  s_2158fa4a01e128::t_e3781210cd50bc 3,18,39,46-48,51,60,64,73-74,76,80-84,93-94,108,111-112,114-115
+src/renderer/src/components/status-bar/JdToolsPackages.tsx
+  s_2158fa4a01e128::t_b258b6d859b1d7 236
+src/renderer/src/components/status-bar/JdPackageInstallDialog.tsx
+  s_2158fa4a01e128::t_b258b6d859b1d7 98,100-102,115
+  s_41b8350d2881e9::t_d22fc86c43fa33 10-14,35-36,49,103,119-142,156-159
+src/main/ipc/jd-appcli-portal.ts
+  s_2158fa4a01e128::t_fd601b54580c72 1-47
+src/main/node-runtime/managed-node-tool-install.ts
+  s_2158fa4a01e128::t_29eaf064dc576d 20
+src/main/node-runtime/managed-tool-node-runtime.ts
+  s_2158fa4a01e128::t_f9e27c07dba75c 20-24,77-79
+src/preload/api/window-ui/jd-tools-window-bridge.ts
+  s_41b8350d2881e9::t_7f7598d64ee499 1-5,36-41
+src/shared/managed-tool-paths.ts
+  s_2158fa4a01e128::t_fc31622063a884 31-33
+src/main/ipc/jd-appcli-portal-bootstrap.ts
+  s_2158fa4a01e128::t_595e7dd78c2409 1-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7711e08b63e1dbe3314279792d824a9bf82eb8bf",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    },
+    "s_41b8350d2881e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6ff-75dc-7602-9a2c-66350d41b2a5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    },
+    "s_b37d1e2606d1a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a705-5cae-7d11-9b77-bf5ce99d22f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

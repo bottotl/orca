@@ -1,0 +1,54 @@
+src/renderer/src/components/status-bar/JdToolsHealthWindow.tsx
+  s_2158fa4a01e128::t_822554dfd2759b 363
+  s_2158fa4a01e128::t_43c52614981a4f 1,189,205,209,214
+src/renderer/src/components/status-bar/JdToolsPackages.test.ts
+  s_2158fa4a01e128::t_48ad702ea7cdc0 105
+  s_2158fa4a01e128::t_73c1240df15a65 2,4,58,83-104,106-108
+src/main/ipc/jd-package-install.ts
+  s_2158fa4a01e128::t_ed01bb43340602 70,74-75,79,86-89
+  s_2158fa4a01e128::t_5a178f78eaf53b 1-3,9-36,46,60-63,68-69,82-85,91-99,103,108-116,124-126
+  s_2158fa4a01e128::t_d1341767ecbc70 4-8,37-45,47-51,54-59,67,72-73,77,80-81,100-102,104-107
+  s_2158fa4a01e128::t_4ea1cb4aa43f64 52-53,64-66,71,76,78,90,117-123
+src/main/ipc/jd-package-install.test.ts
+  s_2158fa4a01e128::t_d1341767ecbc70 2-15,36
+  s_2158fa4a01e128::t_ed01bb43340602 33-35
+  s_2158fa4a01e128::t_39cfa6b8831585 1,16-32
+src/renderer/src/components/status-bar/JdPackageInstallDialog.tsx
+  s_2158fa4a01e128::t_822554dfd2759b 1-15,19-28,30-40,42,49-52,56-72,74-91,93-100,102-131
+  s_2158fa4a01e128::t_7c067e99649d77 16-18,29,41,43-48,53-55,73,92,101
+src/renderer/src/components/status-bar/JdToolsPackages.tsx
+  s_2158fa4a01e128::t_822554dfd2759b 16,230,233
+  s_2158fa4a01e128::t_5a178f78eaf53b 1-2,6-8,28,41,54,67
+  s_2158fa4a01e128::t_ed01bb43340602 4,178-182,203-221,227-228,231-232,234,244-254
+  s_2158fa4a01e128::t_6f7e5c34702624 3,5,157-159,165-167
+src/shared/jd-package-install.ts
+  s_2158fa4a01e128::t_ed01bb43340602 60-81
+  s_2158fa4a01e128::t_5a178f78eaf53b 1-57,82
+  s_2158fa4a01e128::t_c4246c784f9605 58-59
+src/main/ipc/jd-tools-window.ts
+  s_2158fa4a01e128::t_ce428cdca489ae 1,81-102
+src/main/node-runtime/managed-tool-install.ts
+  s_2158fa4a01e128::t_0d7cd2d7026da8 155,170,178-183,248,268-272,275
+src/preload/api/window-ui/jd-tools-window-bridge.ts
+  s_2158fa4a01e128::t_5b0b0b807b001c 1,32-33
+src/renderer/src/components/status-bar/JdPackageInstallCenter.tsx
+  s_2158fa4a01e128::t_c74b5d24c90e2e 1-81
+src/renderer/src/components/status-bar/OpenCliBusinessHealth.fixture.tsx
+  s_2158fa4a01e128::t_b28c386a5b6648 111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1020602465f2f09f3a2a576144b11f6535ad07bc",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

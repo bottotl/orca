@@ -1,0 +1,19 @@
+src/renderer/src/web/pairing/my-bots-peer-offer.ts
+  s_fa14d9394960e1::t_2783e0a804701f 75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ac8dc62436619b421541461e1f2787a35b49b008",
+  "prompts": {},
+  "sessions": {
+    "s_fa14d9394960e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6b2-43f3-79d3-bf01-dc9b47155880",
+        "model": "unknown"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

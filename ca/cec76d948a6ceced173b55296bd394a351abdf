@@ -1,0 +1,25 @@
+src/main/ipc/jd-package-install.ts
+  s_2158fa4a01e128::t_e2adb3310e5ada 79
+src/renderer/src/components/status-bar/JdPackageInstallDialog.tsx
+  s_2158fa4a01e128::t_f3c56a87344493 1,58-59,83-85,96-98,100-104,112,118-129
+src/renderer/src/components/status-bar/JdToolsPackages.test.ts
+  s_2158fa4a01e128::t_62b42c1bc45351 102-103
+src/renderer/src/components/status-bar/JdToolsPackages.tsx
+  s_2158fa4a01e128::t_05024738d7758c 183,211-213,237-245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "cacec76d948a6ceced173b55296bd394a351abdf",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

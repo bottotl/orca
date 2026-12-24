@@ -1,0 +1,33 @@
+src/renderer/src/components/status-bar/JdPackageInstallCenter.tsx
+  s_2158fa4a01e128::t_13851b4fcb449d 27,57-77,84,92-94,96
+src/main/ipc/jd-appcli-install.ts
+  s_2158fa4a01e128::t_e272e75b481819 80,83-100,103,149,151-152
+src/main/ipc/jd-lightboat-install.ts
+  s_2158fa4a01e128::t_a2d3927fc49b6e 105,107
+src/main/ipc/jd-package-install.test.ts
+  s_2158fa4a01e128::t_a3ae83f8e7b662 12,14,16,44-47
+src/main/ipc/jd-package-install.ts
+  s_2158fa4a01e128::t_68d7ddb3246196 1,47,49,52-53,55-58
+src/main/ipc/jd-tools-window.ts
+  s_2158fa4a01e128::t_616240c5b837c8 82-90,93-98
+src/preload/api/window-ui/jd-tools-window-bridge.ts
+  s_2158fa4a01e128::t_1f53dd8483e8b6 1,32-33
+src/renderer/src/components/status-bar/JdPackageInstallDialog.tsx
+  s_2158fa4a01e128::t_463c285aa9b073 9-12,18-20,22,25-27,29,42-50,59-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2f61e42c0f3e61b076a57237139b25de428b122a",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

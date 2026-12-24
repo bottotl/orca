@@ -1,0 +1,19 @@
+src/renderer/src/components/status-bar/JdPackageInstallCenter.tsx
+  s_2158fa4a01e128::t_6698167c809df2 62-64,66-73,75-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ffe9a7836a7e02221be7c16a9051e02c651ac24a",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+src/renderer/src/web/runtime/client/web-runtime-binary-channels.ts
+  s_a74414df1abc63::t_10d1f8104ca6b9 1-116
+src/renderer/src/web/runtime/client/web-runtime-dedicated-subscription.ts
+  s_a74414df1abc63::t_7ab510a1fe0e1b 7,85-86,98-99,109-116,123-124,142-146,149-151
+src/renderer/src/web/web-runtime-binary-channels.test.ts
+  s_a74414df1abc63::t_72cc727fbd8158 1-249
+src/renderer/src/web/runtime/client/web-runtime-client.ts
+  s_a74414df1abc63::t_786dd46ef6ef1c 15,117-135,175-176,204-205
+src/renderer/src/web/runtime/client/web-runtime-connection-frame-router.ts
+  s_a74414df1abc63::t_c9f6a068d991c5 11,36-39,126-129,131-133,180-182,186-191
+src/renderer/src/web/runtime/client/web-runtime-connection-transport.ts
+  s_a74414df1abc63::t_658da795a71c6a 29-33,43-44,75,101-114,121,132-135,186,188
+src/renderer/src/web/runtime/client/web-runtime-subscription-contract.ts
+  s_a74414df1abc63::t_10b59c26d96159 24-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "718394a8714bf415a23b5dc2bc3b0ece8e8aab87",
+  "prompts": {},
+  "sessions": {
+    "s_a74414df1abc63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a79e-3f3f-7480-9959-854129c333ab",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

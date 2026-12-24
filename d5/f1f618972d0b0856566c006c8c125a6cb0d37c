@@ -1,0 +1,85 @@
+config/scripts/sync-jd-onex-installed-skills.mjs
+  s_dab68dc0ba3f72::t_5b695e8d0169ab 9-10,21-25,104-155,180-181,183-184,186-188,191,196
+resources/bot-template-skills/client/jd-client-development-workflow/SKILL.md
+  s_dab68dc0ba3f72::t_a7b624bb5a349c 1-24
+resources/bot-template-skills/client/jd-client-development-workflow/references/delivery.md
+  s_dab68dc0ba3f72::t_630e86cdaf2077 1-17
+resources/bot-template-skills/client/jd-client-development-workflow/references/implementation.md
+  s_dab68dc0ba3f72::t_c5d6d7a1c5132f 1-10
+resources/bot-template-skills/client/jd-client-development-workflow/references/intake.md
+  s_dab68dc0ba3f72::t_40079c1c0ed52d 1-10
+resources/bot-template-skills/client/jd-client-development-workflow/references/local-validation.md
+  s_dab68dc0ba3f72::t_60bd505be747f3 1-19
+resources/bot-template-skills/client/jd-client-development-workflow/references/technical-design.md
+  s_dab68dc0ba3f72::t_d489f946bc129a 1-10
+resources/bot-template-skills/client/release-hub/SKILL.md
+  s_dab68dc0ba3f72::t_2df678d6f2116f 13-14,184,193
+resources/bot-template-skills/client/release-hub/capabilities/onex-taro/README.md
+  s_dab68dc0ba3f72::t_d2c91f034ab719 19-22
+src/main/bots/bot-onex-soul-migration.test.ts
+  s_dab68dc0ba3f72::t_3a9cf706db6e3d 5,41-43
+src/main/bots/bot-onex-work-rules.ts
+  s_dab68dc0ba3f72::t_89e97fa499c7e4 4,6,9
+src/main/bots/bot-template-client-files.generated.ts
+  s_dab68dc0ba3f72::t_93b5af4ea3d1a1 5-10,25,27
+src/main/bots/sharing/bot-share-create.test.ts
+  s_dab68dc0ba3f72::t_af109d6578e0ea 493-495,582-591,600-631
+src/main/runtime/multica/builtin-jd-role-pack.ts
+  s_dab68dc0ba3f72::t_86951d816a6185 1-2,138,142-143,150-174
+src/main/runtime/multica/builtin-jd-roles/manifest.json
+  s_dab68dc0ba3f72::t_cfe0e24a38d076 3-4
+src/main/runtime/multica/builtin-jd-roles/mission-profile-pack.json
+  s_dab68dc0ba3f72::t_e94fe15298dd0d 761,792-868,881-882,887-888,891-892,896-897,901-912,917-922,926-927,929-933
+src/main/runtime/multica/builtin-jd-roles/roles/jd-onex.json
+  s_dab68dc0ba3f72::t_8aff6fc441ae57 6,15
+src/main/runtime/multica/role-builtin-skills.test.ts
+  s_dab68dc0ba3f72::t_1a2cd895c0fff3 1-78
+src/main/runtime/multica/role-skill-launch.ts
+  s_dab68dc0ba3f72::t_c46915e41d8ffa 37-38,193-198
+src/main/runtime/multica/role-skill-refresh.ts
+  s_dab68dc0ba3f72::t_61267e384b6900 10,58-62
+src/main/runtime/role-provider-launch.test.ts
+  s_dab68dc0ba3f72::t_493180f2e21ea3 26-66
+src/main/runtime/structured-agent-launch-context.ts
+  s_dab68dc0ba3f72::t_4c7b465a60915b 13-15,46
+src/renderer/src/components/native-chat/NativeChatResultCard.tsx
+  s_dab68dc0ba3f72::t_eb3525b329b836 16,84,91,159
+src/renderer/src/components/native-chat/OnexWorkGuide.test.tsx
+  s_dab68dc0ba3f72::t_c8e3eb3015ee5a 2,5-10,55-182
+src/renderer/src/components/native-chat/OnexWorkGuide.tsx
+  s_dab68dc0ba3f72::t_d767a1ed476796 20,217
+src/renderer/src/components/native-chat/PotetoWorkGuide.tsx
+  s_dab68dc0ba3f72::t_4eabca8eb4c24e 234
+src/renderer/src/components/native-chat/onex-work-modes.test.ts
+  s_dab68dc0ba3f72::t_f15c9b99e8e281 63-68
+src/renderer/src/components/native-chat/onex-work-modes.ts
+  s_dab68dc0ba3f72::t_23077185aaa2e0 1,21,29,54,81,86,91,117,238
+src/renderer/src/components/native-chat/use-chat-skill.test.ts
+  s_dab68dc0ba3f72::t_0f9cf94344d190 1-19
+src/renderer/src/components/native-chat/use-chat-skill.ts
+  s_dab68dc0ba3f72::t_38855522097200 6,16-27,37
+src/shared/bots/bot-template-catalog/baymax.ts
+  s_dab68dc0ba3f72::t_7faa6d90af5f20 125,128
+src/shared/bots/bot-template-view.ts
+  s_dab68dc0ba3f72::t_c18e53b8127764 54,57-58
+src/shared/bots/bot-templates.ts
+  s_dab68dc0ba3f72::t_19c8891e34214e 69,72-73
+vendor/jft0m-plugin-jd
+  s_dab68dc0ba3f72::t_8477a853b8059a 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d5f1f618972d0b0856566c006c8c125a6cb0d37c",
+  "prompts": {},
+  "sessions": {
+    "s_dab68dc0ba3f72": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a842-71cd-77f0-92f4-b0479f0182c6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

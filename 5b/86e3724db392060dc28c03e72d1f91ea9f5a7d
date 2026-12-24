@@ -1,0 +1,31 @@
+src/main/runtime/group-chat/group-bot-lifecycle.test.ts
+  s_92d09884614a62::t_ef0f13506039dd 18,20,90-112,114-115,155-171
+src/main/runtime/group-chat/group-delivery-bot.ts
+  s_86ffab5c955bb3::t_d13812e3082fe0 16,176-179,186,224,233-241,250
+src/main/runtime/group-chat/group-delivery-turn-body.ts
+  s_86ffab5c955bb3::t_2a5a49026111fa 59-85,149-150,154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5b86e3724db392060dc28c03e72d1f91ea9f5a7d",
+  "prompts": {},
+  "sessions": {
+    "s_86ffab5c955bb3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5cc-31c4-7c20-821a-06303b2d109f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "t <t@t>"
+    },
+    "s_92d09884614a62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a720-2fd3-7401-9fee-2d0eb013e8fb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

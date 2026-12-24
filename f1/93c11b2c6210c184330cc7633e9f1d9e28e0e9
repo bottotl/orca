@@ -1,0 +1,19 @@
+vendor/jdme-robot
+  s_178aa99a35f5b5::t_45047ded54bde3 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f193c11b2c6210c184330cc7633e9f1d9e28e0e9",
+  "prompts": {},
+  "sessions": {
+    "s_178aa99a35f5b5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7f2-f8e0-7140-995e-b012744f86a4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

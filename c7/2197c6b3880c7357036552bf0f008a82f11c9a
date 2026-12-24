@@ -1,0 +1,14 @@
+src/shared/project/catalog/project-compatibility-host-merge.test.ts
+  h_b6c176dcd2512d 11,22,38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c72197c6b3880c7357036552bf0f008a82f11c9a",
+  "prompts": {},
+  "humans": {
+    "h_b6c176dcd2512d": {
+      "author": "t <t@t>"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+src/main/bots/bot-preamble.ts
+  s_b74f252f670535::t_8004e9ad0b9a08 1,104
+src/main/bots/bot-jd-cli-rules.ts
+  s_b74f252f670535::t_7100a137d5e4db 1
+  s_b74f252f670535::t_f38481489fbfeb 2
+src/main/runtime/group-chat/group-session-context.ts
+  s_b74f252f670535::t_dfa7ca21f2a7cf 1,109
+  s_a176eb684dece1::t_6e45e3f9333f62 110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "521ff351733fbceb27991f1cbb109fbde99464d3",
+  "prompts": {},
+  "sessions": {
+    "s_a176eb684dece1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2546d-e677-79e3-ba79-a49f5deef65c",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b74f252f670535": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a788-f9ab-7990-81da-42d9c9d29fdc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

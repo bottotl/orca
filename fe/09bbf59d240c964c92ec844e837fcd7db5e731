@@ -1,0 +1,39 @@
+src/renderer/src/web/CloudMyBotsShell.tsx
+  s_41b8350d2881e9::t_6645a41f2f4ddd 21-24,74,134,141-154,161,182-190,213
+src/renderer/src/web/pairing/my-bots-peer-offer.ts
+  s_41b8350d2881e9::t_bbee15c38e9a2c 22-23,31-32,39-40
+src/renderer/src/web/pairing/web-account-peer-pairing.test.ts
+  s_41b8350d2881e9::t_fd3157b58e4bd9 1-81
+src/renderer/src/web/runtime/client/web-runtime-credentials.ts
+  s_2158fa4a01e128::t_cf88d4fe33b663 9,40-54
+src/renderer/src/web/runtime/security/web-device-key-store.ts
+  s_2158fa4a01e128::t_cd15f232e9c829 20-21,81-87,107-108,115-118,134-135
+src/renderer/src/web/runtime/security/web-runtime-credential-source.ts
+  s_2158fa4a01e128::t_2d3a968b655249 77-81
+src/renderer/src/web/pairing/web-account-peer-pairing.ts
+  s_41b8350d2881e9::t_9d03523ac61039 44-45,55-59,65-66,71,83-86,89,100-103,114-117,123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fe09bbf59d240c964c92ec844e837fcd7db5e731",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    },
+    "s_41b8350d2881e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6ff-75dc-7602-9a2c-66350d41b2a5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

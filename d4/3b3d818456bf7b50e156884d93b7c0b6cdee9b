@@ -1,0 +1,43 @@
+src/renderer/src/web/CloudMyBotsShell.tsx
+  s_2158fa4a01e128::t_b3f033f30a6ac8 74,154,182-183,189-192,218-222
+src/renderer/src/web/pairing/WebConnect.tsx
+  s_2158fa4a01e128::t_85ef800ba24af8 19,21,35-36,59,159-161,164-169,173,183,187,190,196,198
+src/renderer/src/web/pairing/web-pairing-probe.ts
+  s_fa14d9394960e1::t_dde211d1a9d490 1-71
+src/renderer/src/web/runtime/client/web-runtime-client-error.ts
+  s_92d09884614a62::t_ed41d2331fb33b 86-98
+src/renderer/src/web/runtime/client/web-runtime-session.ts
+  s_92d09884614a62::t_d2260f31ecd3e6 142-147,156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d43b3d818456bf7b50e156884d93b7c0b6cdee9b",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    },
+    "s_92d09884614a62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a720-2fd3-7401-9fee-2d0eb013e8fb",
+        "model": "unknown"
+      },
+      "human_author": "t <t@t>"
+    },
+    "s_fa14d9394960e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6b2-43f3-79d3-bf01-dc9b47155880",
+        "model": "unknown"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

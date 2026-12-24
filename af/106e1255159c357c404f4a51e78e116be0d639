@@ -1,0 +1,84 @@
+src/renderer/src/components/baymax-doctor/BaymaxDoctorButton.tsx
+  s_178aa99a35f5b5::t_4b81e0f3970359 59-62,84-92
+src/main/magpie/inference-gateway.test.ts
+  s_178aa99a35f5b5::t_8ec2c81000eb64 4,20,283-293
+  s_178aa99a35f5b5::t_8f88601be429ca 294
+src/main/acp/joycode-app-server-launch.ts
+  s_178aa99a35f5b5::t_340435dd63d952 1,95-99
+src/main/orcad/orcad-cloud-inference-defaults.ts
+  s_178aa99a35f5b5::t_340435dd63d952 230-234
+  s_178aa99a35f5b5::t_95df778f4ee3ba 1,184-186
+src/main/usage/bundled-papercut-evaluation.ts
+  s_178aa99a35f5b5::t_6d76067b5fd6b7 5
+src/main/bots/bot-start-options.ts
+  s_178aa99a35f5b5::t_340435dd63d952 1,48
+src/main/codex/structured/launch/codex-structured-launch-resolution.ts
+  s_178aa99a35f5b5::t_340435dd63d952 1,130
+src/main/native-chat/agent-session-wire/options/structured-agent-session-message-options.ts
+  s_178aa99a35f5b5::t_6d76067b5fd6b7 1,127-131
+src/main/node-runtime/jd-tool-runtime-assets.ts
+  s_178aa99a35f5b5::t_6d76067b5fd6b7 1,201
+src/main/runtime/terminal/launch/runtime-agent-terminal-magpie-launch.ts
+  s_178aa99a35f5b5::t_4b81e0f3970359 1,19-21
+src/main/magpie/inference-gateway.ts
+  s_178aa99a35f5b5::t_95df778f4ee3ba 17-19,35
+  s_178aa99a35f5b5::t_340435dd63d952 1-9
+  s_178aa99a35f5b5::t_cccfb07f713b23 34,36
+  s_178aa99a35f5b5::t_fcf7480309f802 37-38
+src/main/magpie/magpie-setup.ts
+  s_178aa99a35f5b5::t_340435dd63d952 1-5
+  s_178aa99a35f5b5::t_95df778f4ee3ba 24-26,56-58,134
+src/shared/agent-launch/choices/environment-default-inference-route.ts
+  s_178aa99a35f5b5::t_340435dd63d952 104
+src/main/magpie/native-config-availability.test.ts
+  s_178aa99a35f5b5::t_4b81e0f3970359 1-29
+src/main/codex/structured/acquisition/codex-structured-session-acquire.ts
+  s_178aa99a35f5b5::t_4b81e0f3970359 1,273-275
+src/main/magpie/inference-launch.ts
+  s_178aa99a35f5b5::t_340435dd63d952 53-54
+  s_178aa99a35f5b5::t_95df778f4ee3ba 1
+src/shared/rpc-contract/baymax-doctor-params.ts
+  s_178aa99a35f5b5::t_4b81e0f3970359 17
+src/main/skills/tool-center/official-skill-test-model-reply.ts
+  s_178aa99a35f5b5::t_6d76067b5fd6b7 6
+src/main/magpie/product-availability.ts
+  s_178aa99a35f5b5::t_95df778f4ee3ba 1-12
+src/main/magpie/native-config-availability.ts
+  s_178aa99a35f5b5::t_3491043e95a28b 1-36,41-52,56-76
+  s_178aa99a35f5b5::t_340435dd63d952 37-40,53-55
+src/main/bots/bot-controller.ts
+  s_178aa99a35f5b5::t_340435dd63d952 1-2,198-200
+src/main/baymax-doctor/baymax-doctor.ts
+  s_178aa99a35f5b5::t_4b81e0f3970359 72
+  s_178aa99a35f5b5::t_95df778f4ee3ba 1,37,71,73
+src/main/runtime/rpc/methods/magpie-gateways.ts
+  s_178aa99a35f5b5::t_6d76067b5fd6b7 69,88,94-95,102-104,110-113,119
+src/main/claude/structured/lifecycle/claude-structured-session-acquisition.ts
+  s_178aa99a35f5b5::t_c42f75c5f4bf06 1,170
+src/main/jd-sso/jd-tool-sso-regression.test.ts
+  s_178aa99a35f5b5::t_3303e15cde8104 287
+src/main/magpie/oxygen-model-connection.test.ts
+  s_178aa99a35f5b5::t_358060cfb712df 46
+src/main/native-chat/agent-session-wire/operations/structured-agent-session-send-preparation.ts
+  s_178aa99a35f5b5::t_a647c806b93bff 1-6,234,241-253
+src/main/native-chat/agent-session-wire/structured-agent-session-inference-switch.test.ts
+  s_178aa99a35f5b5::t_ad942a1ec76df8 27,42-45,183-208
+src/renderer/src/components/dots/NativeAssistantWorkModel.tsx
+  s_178aa99a35f5b5::t_94e151f965e612 26-27,41,65-68,151,158,272
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "af106e1255159c357c404f4a51e78e116be0d639",
+  "prompts": {},
+  "sessions": {
+    "s_178aa99a35f5b5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7f2-f8e0-7140-995e-b012744f86a4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

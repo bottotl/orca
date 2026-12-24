@@ -1,0 +1,25 @@
+src/main/runtime/multica/builtin-jd-roles/mission-profile-pack.json
+  s_c937c4111798bb::t_a839548dc57678 752,799
+src/main/runtime/multica/builtin-jd-roles/manifest.json
+  s_c937c4111798bb::t_12fa4e85b8df0e 4
+config/scripts/sync-jd-coding-mr.mjs
+  s_c937c4111798bb::t_b00a48f4d3a001 1-42
+vendor/jft0m-plugin-jd
+  s_c937c4111798bb::t_a1f86f99864442 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5f1f40284d4c13bee37290ed45bdfa63a22789fd",
+  "prompts": {},
+  "sessions": {
+    "s_c937c4111798bb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a82c-e9f2-7932-a0e0-7c41308450df",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

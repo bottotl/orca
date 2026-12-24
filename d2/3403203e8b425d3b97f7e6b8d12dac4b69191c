@@ -1,0 +1,21 @@
+src/renderer/src/components/team/TeamPage.tsx
+  s_2158fa4a01e128::t_d3973ec52b991a 349
+src/renderer/src/components/team/TeamViewNavigation.tsx
+  s_2158fa4a01e128::t_8ad4fe472cad7e 1-3,20-21,27,30-31,40,47-56,99,109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d23403203e8b425d3b97f7e6b8d12dac4b69191c",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "unknown"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

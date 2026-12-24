@@ -1,0 +1,23 @@
+src/main/usage/terminal-development-hook.test.ts
+  s_43bb747701c4bc::t_8591a27527686b 77-82,85-94,96-102
+src/main/usage/skill-guide-load-command.ts
+  s_43bb747701c4bc::t_884bbf372bae1c 1-2,64-69,140-177
+src/main/usage/terminal-skill-hook-usage.ts
+  s_43bb747701c4bc::t_884bbf372bae1c 22,176
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ccffabb80df4e1b85960313c6f1fe8c9db3a6ad0",
+  "prompts": {},
+  "sessions": {
+    "s_43bb747701c4bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a61a-3dc1-72b3-b5c5-9f3410b02d24",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

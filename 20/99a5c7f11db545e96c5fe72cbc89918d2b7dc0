@@ -1,0 +1,42 @@
+src/renderer/src/components/group-chat/GroupConversationNavigation.tsx
+  s_fa14d9394960e1::t_fd5948f7ac6ddf 180-189
+  s_fa14d9394960e1::t_ad8abd626cbc6a 1,213
+src/renderer/src/components/app-rail/AppRailButton.tsx
+  s_fa14d9394960e1::t_00c4c99eca7679 1,34,48,94,99-103
+src/renderer/src/components/app-rail/AppRail.tsx
+  s_fa14d9394960e1::t_00c4c99eca7679 1,132,365
+src/renderer/src/components/group-chat/GroupSpacePicker.tsx
+  s_2158fa4a01e128::t_1ffbe2ef959977 1,47,129-154
+src/renderer/src/components/group-chat/GroupUnreadBadge.tsx
+  s_2158fa4a01e128::t_dee4de15d9d8c6 1-41
+src/renderer/src/components/group-chat/use-group-conversation.ts
+  s_fa14d9394960e1::t_7d4d9fdd772548 117
+src/shared/group-chat/group-conversation.ts
+  s_fa14d9394960e1::t_3b5e3192b11656 92
+vendor/jdme-robot
+  s_fa14d9394960e1::t_e65359283ec853 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2099a5c7f11db545e96c5fe72cbc89918d2b7dc0",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    },
+    "s_fa14d9394960e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6b2-43f3-79d3-bf01-dc9b47155880",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

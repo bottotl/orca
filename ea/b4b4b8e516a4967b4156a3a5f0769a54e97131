@@ -1,0 +1,21 @@
+src/main/runtime/mobile-cloud-relay/account-relay-discovery-contract.ts
+  s_2158fa4a01e128::t_6a28a84b7011ff 15-17
+src/main/runtime/mobile-cloud-relay/account-relay-peers.test.ts
+  s_2158fa4a01e128::t_184cc04eb772c1 64,419-456
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "eab4b4b8e516a4967b4156a3a5f0769a54e97131",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "unknown"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

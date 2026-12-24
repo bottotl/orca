@@ -1,0 +1,25 @@
+src/renderer/src/components/status-bar/JdToolsHealthWindow.tsx
+  s_2158fa4a01e128::t_d5adbf7d7a7e9e 6,47-48,146,176-178,185-193,198-222,228,234-332,334-358,361-378,380-393
+src/renderer/src/components/status-bar/JdToolsPackages.test.ts
+  s_2158fa4a01e128::t_f50ffd0dafdf41 25
+src/renderer/src/components/status-bar/JdToolsPackages.tsx
+  s_2158fa4a01e128::t_044cc0041080f2 108-111,313,324,336,343-346,351,356-371
+src/renderer/src/components/status-bar/JdToolsQuickSetup.tsx
+  s_2158fa4a01e128::t_f65eba19d82f73 2,49,54,169-176
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6cf590d2cb8584f2b95165e3cd6c6ec264d4d258",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

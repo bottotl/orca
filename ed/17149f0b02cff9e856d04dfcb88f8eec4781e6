@@ -1,0 +1,18 @@
+src/shared/collections/catalog-row-reconcile.ts
+  h_b6c176dcd2512d 27-59
+src/shared/project/catalog/project-compatibility-host-merge.test.ts
+  h_b6c176dcd2512d 1-100
+src/shared/project/catalog/project-compatibility-host-merge.ts
+  h_b6c176dcd2512d 3,210-220,225,230-234
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ed17149f0b02cff9e856d04dfcb88f8eec4781e6",
+  "prompts": {},
+  "humans": {
+    "h_b6c176dcd2512d": {
+      "author": "t <t@t>"
+    }
+  }
+}

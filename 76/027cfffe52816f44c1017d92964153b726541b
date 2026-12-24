@@ -1,0 +1,33 @@
+src/renderer/src/components/bots/apps/bot-business-apps.ts
+  s_41f525e00f4541::t_096f56a45702a0 14
+src/shared/bots/bot-template-catalog/baymax.ts
+  s_41f525e00f4541::t_096f56a45702a0 108
+src/main/bots/onex/bot-onex-events.test.ts
+  s_41f525e00f4541::t_096f56a45702a0 49-50,133-135,142
+src/main/bots/sharing/bot-share-create.test.ts
+  s_41f525e00f4541::t_096f56a45702a0 581
+src/main/work-steward/work-steward-runtime.ts
+  s_41f525e00f4541::t_e7fdfa59c6bdc3 1,35-41,54,62,74
+src/main/runtime/rpc/methods/bots-connectors.ts
+  s_41f525e00f4541::t_096f56a45702a0 217
+src/renderer/src/components/bots/apps/BotBusinessAppStep.tsx
+  s_41f525e00f4541::t_096f56a45702a0 138
+src/main/bots/bot-template-create.ts
+  s_41f525e00f4541::t_6407bff29a04b6 174-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "76027cfffe52816f44c1017d92964153b726541b",
+  "prompts": {},
+  "sessions": {
+    "s_41f525e00f4541": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5dc-aa0c-7d50-8b29-01f880bfe483",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "t <t@t>"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+src/renderer/src/components/status-bar/JdToolsHealthWindow.test.tsx
+  s_2158fa4a01e128::t_a1e627dc4c3377 306,318
+  s_2158fa4a01e128::t_49e973f06c91ca 357
+src/shared/jd-tools-health-window.ts
+  s_2158fa4a01e128::t_d351377c29e4a9 21,23-25
+  s_2158fa4a01e128::t_a1e627dc4c3377 1,22
+src/renderer/src/components/status-bar/JdToolsPackages.tsx
+  s_2158fa4a01e128::t_a1e627dc4c3377 2,384
+src/preload/api/window-ui/jd-tools-window-bridge.ts
+  s_2158fa4a01e128::t_d351377c29e4a9 9,44-45
+src/main/opencli/jd-adapter-availability.ts
+  s_2158fa4a01e128::t_d351377c29e4a9 1-19,21,27-28
+  s_2158fa4a01e128::t_a1e627dc4c3377 20,22-26
+src/renderer/src/components/status-bar/JdToolsHealthWindow.tsx
+  s_2158fa4a01e128::t_49e973f06c91ca 49-50,66
+src/main/ipc/jd-tools-window.ts
+  s_2158fa4a01e128::t_d351377c29e4a9 1,120-125
+src/renderer/src/components/status-bar/jd-tool-inventory-status.ts
+  s_2158fa4a01e128::t_a1e627dc4c3377 1,39-49
+  s_2158fa4a01e128::t_aa4a63f96dd188 50
+src/renderer/src/components/status-bar/use-jd-package-checks.ts
+  s_2158fa4a01e128::t_a1e627dc4c3377 19,23
+  s_2158fa4a01e128::t_d351377c29e4a9 3,10-11,30,36-37
+  s_2158fa4a01e128::t_49e973f06c91ca 14-17,45
+src/main/opencli/jd-adapter-availability.test.ts
+  s_2158fa4a01e128::t_37ba703bd6f21a 1-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5b1b5b57fc0709e5ede04dccea56966baf0a2c06",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

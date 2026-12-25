@@ -1,0 +1,19 @@
+src/renderer/src/components/status-bar/use-jd-package-checks.ts
+  s_2158fa4a01e128::t_dac3be1a65c2d8 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "94672236634dba6e49e6a1c62c6d8294d09509f0",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

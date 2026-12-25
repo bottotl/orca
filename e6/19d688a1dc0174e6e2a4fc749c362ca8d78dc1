@@ -1,0 +1,40 @@
+src/renderer/src/components/status-bar/jd-tool-inventory-status.ts
+  s_2158fa4a01e128::t_3b1cc326f53f6d 37
+src/renderer/src/components/status-bar/JdToolsPackages.test.ts
+  s_2158fa4a01e128::t_3b1cc326f53f6d 124
+src/renderer/src/components/status-bar/JdToolsHealthWindow.tsx
+  s_2158fa4a01e128::t_7c037d4c58118a 251-260,262-317,319-327,330-339,342-343,348-370
+src/renderer/src/components/status-bar/jd-diagnostics-rows.tsx
+  s_2158fa4a01e128::t_3b1cc326f53f6d 88-101
+  s_d0d64192a03f45::t_8c8a6f6443e62b 26
+src/renderer/src/components/status-bar/JdToolsHealthSegment.tsx
+  s_2158fa4a01e128::t_3b1cc326f53f6d 218-225,265
+src/renderer/src/components/status-bar/JdToolsHealthWindow.test.tsx
+  s_d0d64192a03f45::t_4c365f1c8621ed 160-161,166,168,356-359,361-363
+src/renderer/src/components/status-bar/jd-tools-health-panel.tsx
+  s_d0d64192a03f45::t_63ba0496c675c0 205-206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e619d688a1dc0174e6e2a4fc749c362ca8d78dc1",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_d0d64192a03f45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab33-b4e0-7fa2-aaaa-7fe034659fef",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

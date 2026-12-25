@@ -1,0 +1,23 @@
+src/main/skills/session-config/resolve-baymax-session-skills.ts
+  s_301f86bad86baf::t_60c61995d91ad6 1,6,45
+  s_301f86bad86baf::t_b7d40d01e94618 46-51,53
+src/main/skills/session-config/baymax-configured-chat-skills.test.ts
+  s_301f86bad86baf::t_b7d40d01e94618 55-61,101,203-207
+  s_301f86bad86baf::t_60c61995d91ad6 31,176,194,199,209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b30829240e927d725422d17841e99a03a64e25ff",
+  "prompts": {},
+  "sessions": {
+    "s_301f86bad86baf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac4b-242e-7850-a3c2-53ee018f3cd0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

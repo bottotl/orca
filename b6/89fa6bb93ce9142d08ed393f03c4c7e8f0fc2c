@@ -1,0 +1,26 @@
+src/main/runtime/group-chat/group-bot-turn-result.test.ts
+  h_851b282587dcc2 1-41
+src/main/runtime/group-chat/group-bot-turn-result.ts
+  h_851b282587dcc2 18-29,36
+src/main/runtime/group-chat/group-conversation-reply.test.ts
+  h_851b282587dcc2 1-53
+src/main/runtime/group-chat/group-conversation-reply.ts
+  h_851b282587dcc2 7,24-25,110,135,137,139-147
+src/main/runtime/group-chat/group-conversation-squad-drain.ts
+  h_851b282587dcc2 235,249
+src/main/runtime/group-chat/group-worker-reply.test.ts
+  h_851b282587dcc2 256-274
+src/main/runtime/group-chat/group-worker-reply.ts
+  h_851b282587dcc2 98-101,119-120,127,137-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b689fa6bb93ce9142d08ed393f03c4c7e8f0fc2c",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+src/main/opencli/jd-adapter-availability.ts
+  s_2158fa4a01e128::t_19e2289c1d4e53 1,16,18-19,23
+src/main/opencli/jd-doctor-authorization.ts
+  s_2158fa4a01e128::t_19e2289c1d4e53 1-16,22-24,27-48
+  s_2158fa4a01e128::t_3eb131fbee1d0d 17-21,25-26
+src/renderer/src/components/status-bar/JdToolsHealthWindow.test.tsx
+  s_2158fa4a01e128::t_3eb131fbee1d0d 357
+src/main/opencli/jd-doctor-authorization.test.ts
+  s_2158fa4a01e128::t_3eb131fbee1d0d 1-15
+src/renderer/src/components/status-bar/use-jd-package-checks.ts
+  s_2158fa4a01e128::t_19e2289c1d4e53 12,20-21,40-41,49
+src/shared/jd-tools-health-window.ts
+  s_2158fa4a01e128::t_19e2289c1d4e53 21-22,24
+src/renderer/src/components/status-bar/JdToolsPackages.tsx
+  s_2158fa4a01e128::t_3eb131fbee1d0d 343-345
+  s_2158fa4a01e128::t_19e2289c1d4e53 3
+src/main/opencli/jd-adapter-availability.test.ts
+  s_2158fa4a01e128::t_3eb131fbee1d0d 7
+src/renderer/src/components/status-bar/jd-diagnostics-rows.tsx
+  s_2158fa4a01e128::t_3eb131fbee1d0d 1,3,63-64,66,69,71-73,82-87
+  s_2158fa4a01e128::t_ad76cd26ad460e 88-92
+src/renderer/src/components/status-bar/JdToolsHealthWindow.tsx
+  s_2158fa4a01e128::t_2d4303db106505 85-86,268-273
+src/renderer/src/components/status-bar/JdToolsPackages.test.ts
+  s_2158fa4a01e128::t_db189bf9dd24e0 121
+src/renderer/src/components/status-bar/jd-tool-inventory-status.ts
+  s_2158fa4a01e128::t_f0c339703958be 37,51-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "50c9a96ff37f3cf89830916b5652786d87ce7e44",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

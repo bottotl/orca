@@ -1,0 +1,20 @@
+src/renderer/src/components/native-chat/BotGroupLink.test.tsx
+  h_851b282587dcc2 5,25,41,64,67-68,193,218-253,310
+src/renderer/src/components/native-chat/BotGroupLink.tsx
+  h_851b282587dcc2 4,12,46,50,54,131-138,140-144,153
+src/renderer/src/components/native-chat/use-native-chat-ose.tsx
+  h_851b282587dcc2 74
+src/renderer/src/components/tab-bar/TabBar.bot-group-badge.test.tsx
+  h_851b282587dcc2 270
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "359de002fe2a4a32a21503a18cc62851fb1d9698",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

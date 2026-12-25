@@ -1,0 +1,41 @@
+src/main/codex/configuration/settings/codex-reserved-model-provider-rewrite.ts
+  s_2158fa4a01e128::t_36968dfe67bb95 1
+src/main/codex/configuration/settings/codex-runtime-config-readiness.ts
+  s_2158fa4a01e128::t_1ed01135f6b073 11
+src/main/codex/structured/launch/codex-reserved-model-provider-ids.ts
+  s_178aa99a35f5b5::t_4e5e8065be4d08 1-10
+src/main/codex/structured/launch/codex-structured-launch-args.ts
+  s_d0d64192a03f45::t_f8b79980d7f509 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2cb1b3dcf6ccda688d4d32c8aaec880b4634b7c5",
+  "prompts": {},
+  "sessions": {
+    "s_178aa99a35f5b5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7f2-f8e0-7140-995e-b012744f86a4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_d0d64192a03f45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab33-b4e0-7fa2-aaaa-7fe034659fef",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+src/main/bots/bot-work-steward-registration.ts
+  h_851b282587dcc2 36-40,43-44,50
+src/main/bots/bot-work-steward-wiring.ts
+  h_851b282587dcc2 19-30,79,81-82,97-100
+src/main/ipc/pa/inbox-steward-state.ts
+  h_851b282587dcc2 151-152
+src/main/runtime/rpc/methods/work-steward-enable.test.ts
+  h_851b282587dcc2 34,73,75-76,83
+src/main/runtime/rpc/methods/work-steward.ts
+  h_851b282587dcc2 29,112-121
+src/main/work-steward/steward-identity.ts
+  h_851b282587dcc2 25-26,30-34,48-57,59-63,73-74
+src/main/work-steward/work-steward-runtime.ts
+  h_851b282587dcc2 18-23,58,142-156
+src/renderer/src/components/bots/SetWorkStewardMenuItem.tsx
+  h_851b282587dcc2 6,13-34,40-41,47
+src/renderer/src/components/status-bar/JdToolsQuickSetup.test.tsx
+  h_851b282587dcc2 21-23,37-42,71-82,85-88
+src/renderer/src/components/status-bar/JdToolsQuickSetup.tsx
+  h_851b282587dcc2 29,42-43,160,184-185,210-214,270-272,274,354-356,358
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ac3d3a2510bda50f9b8ec809fbfc0421236c4001",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

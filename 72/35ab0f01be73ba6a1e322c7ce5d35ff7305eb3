@@ -1,0 +1,19 @@
+src/renderer/src/components/dots/NativeAssistantWorkModel.tsx
+  s_178aa99a35f5b5::t_0119d91610ef79 26-27,41,148,155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7235ab0f01be73ba6a1e322c7ce5d35ff7305eb3",
+  "prompts": {},
+  "sessions": {
+    "s_178aa99a35f5b5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7f2-f8e0-7140-995e-b012744f86a4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+config/jenkins/baymax/verify-joycode-inference.mjs
+  s_178aa99a35f5b5::t_8f51443a324d52 1,33,42-43,45
+src/main/baymax-doctor/magpie-inference-check.test.ts
+  s_178aa99a35f5b5::t_d2ebac81655430 12-20,24-25,41
+src/main/baymax-doctor/magpie-inference-check.ts
+  s_178aa99a35f5b5::t_c892c9d8ed1241 1,74,95-102,104-117
+src/shared/joycode-inference-sse.mjs
+  s_178aa99a35f5b5::t_d8f746b6ea601f 1-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2281aa22938d0a2593cf3b45e3d7dad3ea033e38",
+  "prompts": {},
+  "sessions": {
+    "s_178aa99a35f5b5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7f2-f8e0-7140-995e-b012744f86a4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

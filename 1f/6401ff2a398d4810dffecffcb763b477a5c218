@@ -1,0 +1,53 @@
+src/main/ipc/jd-business-resource-handlers.ts
+  s_d17f7ba6018f7b::t_cff62d75d5ea21 1,60-61,64,94-102,116
+src/main/opencli/mount-jd-opencli-adapters.test.ts
+  s_d0d64192a03f45::t_dac2954f2d35a2 122-151
+src/main/opencli/mount-jd-opencli-adapters.ts
+  s_d17f7ba6018f7b::t_34afd26996f434 10-14,25-28,30-32,40,75-79
+src/renderer/src/components/status-bar/JdInventoryInstallAction.tsx
+  s_d17f7ba6018f7b::t_1527b647327c65 1-62
+src/renderer/src/components/status-bar/JdPackageInstallCenter.tsx
+  s_86ffab5c955bb3::t_a4c23c24e1bf14 93
+src/renderer/src/components/status-bar/JdPackageInstallDialog.tsx
+  s_86ffab5c955bb3::t_af39a82815f9b5 44,56
+src/renderer/src/components/status-bar/JdToolsHealthWindow.tsx
+  s_86ffab5c955bb3::t_c4d3b8f2cfcb19 153
+src/renderer/src/components/status-bar/JdToolsPackages.test.ts
+  s_d0d64192a03f45::t_662ee7bb82b40e 2,27-30,129-145
+src/renderer/src/components/status-bar/JdToolsPackages.tsx
+  s_d17f7ba6018f7b::t_2efae95209c36c 1,251,325-331
+src/renderer/src/components/status-bar/jd-diagnostics-rows.tsx
+  s_d0d64192a03f45::t_8ff24c92434201 87-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1f6401ff2a398d4810dffecffcb763b477a5c218",
+  "prompts": {},
+  "sessions": {
+    "s_86ffab5c955bb3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5cc-31c4-7c20-821a-06303b2d109f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_d0d64192a03f45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab33-b4e0-7fa2-aaaa-7fe034659fef",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_d17f7ba6018f7b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab49-9ae7-7330-9a6b-e6ffae7849ba",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/main/ipc/settings/shared-settings-handlers.ts
+  s_2158fa4a01e128::t_e9bf997a35bdad 1,108-114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9284f177653d77ab054d12c20a149cd886534bd4",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

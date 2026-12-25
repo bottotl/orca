@@ -1,0 +1,27 @@
+src/main/skills/dong/dong-managed-call.ts
+  s_43bb747701c4bc::t_afc1ef5b8e455f 31-38
+src/cli/skills/bundled-skill-guides.ts
+  s_43bb747701c4bc::t_fea2588ee22d1c 38-39
+src/cli/skills/guides/baymax-cli.md
+  s_43bb747701c4bc::t_fea2588ee22d1c 21-22
+src/main/native-chat/native-chat-skill-roots.ts
+  s_43bb747701c4bc::t_fea2588ee22d1c 72-73
+src/cli/skills/skill-dong-command.test.ts
+  s_43bb747701c4bc::t_6376547f9a6cb4 1,8,93-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a0e4c7073e6c0aca83a037170afb12db4e4ad02a",
+  "prompts": {},
+  "sessions": {
+    "s_43bb747701c4bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a61a-3dc1-72b3-b5c5-9f3410b02d24",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

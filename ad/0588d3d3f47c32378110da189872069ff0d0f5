@@ -1,0 +1,57 @@
+src/shared/jd-tools-health-window.ts
+  s_2158fa4a01e128::t_345979a22df20f 69
+src/renderer/src/components/status-bar/jd-tools-health-details.tsx
+  s_2158fa4a01e128::t_345979a22df20f 99
+src/renderer/src/components/status-bar/jd-tools-health-doctor.ts
+  s_2158fa4a01e128::t_345979a22df20f 14,16,40-50,55-56
+  s_2158fa4a01e128::t_dec27bfbbb1554 15,37-39
+  s_2158fa4a01e128::t_87d9f6b490e312 51-54,59-60
+src/main/o2/integration-diagnostics.ts
+  s_2158fa4a01e128::t_87d9f6b490e312 92-95
+  s_2158fa4a01e128::t_becdfa0dcfce61 91,96,99
+src/renderer/src/components/status-bar/jd-tools-health-build.ts
+  s_2158fa4a01e128::t_becdfa0dcfce61 43-50
+src/shared/managed-tool-install.ts
+  s_2158fa4a01e128::t_345979a22df20f 5-6
+src/main/runtime/rpc/methods/host-management/diagnostics.ts
+  s_2158fa4a01e128::t_345979a22df20f 62-64
+src/renderer/src/components/status-bar/jd-diagnostics-rows.tsx
+  s_2158fa4a01e128::t_345979a22df20f 30
+src/renderer/src/components/status-bar/use-jd-tools-health.ts
+  s_2158fa4a01e128::t_becdfa0dcfce61 1-2,48-49,157,163,183,214-234
+  s_2158fa4a01e128::t_345979a22df20f 56-60,67,82-99,110,112-123,125-129
+  s_2158fa4a01e128::t_1b74020d1be5c3 101-109,124
+  s_2158fa4a01e128::t_a730ddcf7a3245 235-236
+src/renderer/src/components/status-bar/CliDoctorStatusRow.tsx
+  s_2158fa4a01e128::t_345979a22df20f 16,24,60,66,80
+src/renderer/src/components/status-bar/jd-tools-health-model.ts
+  s_2158fa4a01e128::t_7efda1ff34d75c 3,37
+src/main/ipc/jd-lightboat-install.ts
+  s_2158fa4a01e128::t_345979a22df20f 191-196
+src/renderer/src/components/status-bar/jd-tools-health-doctor.test.ts
+  s_2158fa4a01e128::t_87d9f6b490e312 17,26-33
+  s_2158fa4a01e128::t_345979a22df20f 3,18-25,34-35
+src/main/ipc/jd-lightboat-transaction.ts
+  s_2158fa4a01e128::t_345979a22df20f 12-13,43-45,49-52,56-60,85-122,139-144,147-148,158,190,194-197
+src/main/node-runtime/jd-business-tool-maintenance.ts
+  s_2158fa4a01e128::t_345979a22df20f 69-80
+src/renderer/src/components/status-bar/cli-doctor-auto-repair.ts
+  s_2158fa4a01e128::t_345979a22df20f 1-2,27-30,47-49
+  s_2158fa4a01e128::t_dec27bfbbb1554 25-26,31-46,56-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ad0588d3d3f47c32378110da189872069ff0d0f5",
+  "prompts": {},
+  "sessions": {
+    "s_2158fa4a01e128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a68e-0c93-7f43-a53a-7615fdf11e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

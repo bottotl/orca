@@ -6,7 +6,7 @@ config/scripts/skills/bundle-generation/generate-bundled-skill-guides.mjs
 src/cli/specs/index.ts
   s_289666e6410474::t_f4ff799750c6d4 4,87
 src/cli/bots/executor-directory.test.ts
-  s_289666e6410474::t_b3b6599e0d9f2e 1-78
+  s_289666e6410474::t_b3b6599e0d9f2e 1-78,1,3-25,39,47-48,51-78
 resources/skills/current-manifest.json
   s_289666e6410474::t_427143f012bd17 21-37,93,97,100-102
 src/cli/specs/executor.ts

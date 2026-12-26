@@ -3,7 +3,7 @@ src/main/o2/o2-auth-status.ts
 config/zod-prefer-lazy-baseline.txt
   s_6b43c4f39ddfa2::t_d40d11e2c8a662 498
 src/shared/o2-auth-status.ts
-  s_6b43c4f39ddfa2::t_fb653e7a0f0e86 36-49,54-55
+  s_6b43c4f39ddfa2::t_fb653e7a0f0e86 36-49,36-44,44,54-55
   s_6b43c4f39ddfa2::t_262558bb1b0d25 50-53
 src/renderer/src/components/status-bar/JdToolsHealthSegment.tsx
   s_289666e6410474::t_6b804318119f06 11,81,215,242-268
@@ -11,6 +11,9 @@ src/renderer/src/components/status-bar/composition/use-usage-row-widths.ts
   s_289666e6410474::t_fd16192b48c767 24,41-44,71-72
 vendor/jft0m-plugin-jd
   s_289666e6410474::t_631b5dae176a8e 1
+  s_289666e6410474::t_1ee5e43bf41cc5 1
+  s_289666e6410474::t_64dfd8980b1894 1
+  s_289666e6410474::t_76100984922ea1 1
 ---
 {
   "schema_version": "authorship/3.0.0",

@@ -1,0 +1,27 @@
+src/cli/emulator/emulator-label-commands.ts
+  s_04bd4a4530dbeb::t_ebe3e7b8c2559d 29-33,53-56
+src/cli/emulator/emulator-label-wait.ts
+  s_04bd4a4530dbeb::t_3333037e9067c7 10,14,23,37
+src/main/emulator/serve-sim-accessibility-tree.ts
+  s_04bd4a4530dbeb::t_7ca5439cd055b0 6-7
+src/main/emulator/serve-sim-ax-normalization.ts
+  s_04bd4a4530dbeb::t_008f62646189dc 49-69,133-135
+src/main/emulator/serve-sim-ax-tap-point.ts
+  s_04bd4a4530dbeb::t_e0e7af765e61db 3,33-36,46-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5697392a544f65c81c94d260710b437b8f69f7a3",
+  "prompts": {},
+  "sessions": {
+    "s_04bd4a4530dbeb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b2fd-1835-7460-9047-944722461e9d",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

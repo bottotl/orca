@@ -1,0 +1,32 @@
+src/cli/workspaces/oxygense.ts
+  h_851b282587dcc2 55,66-73,76,85
+src/main/bots/bot-template-skills/oxygense-dispatch.ts
+  h_851b282587dcc2 76
+src/main/oxygense/oxygense-chat-issue-receipt.ts
+  h_851b282587dcc2 16-21,47,55-56,58,61-63
+src/main/oxygense/oxygense-cli-command.test.ts
+  h_851b282587dcc2 1-28
+src/main/oxygense/oxygense-cli-command.ts
+  h_851b282587dcc2 10,42-57
+src/main/oxygense/oxygense-registered-assignment.test.ts
+  h_851b282587dcc2 1-97
+src/main/oxygense/oxygense-registered-assignment.ts
+  h_851b282587dcc2 1-93
+src/main/oxygense/oxygense-runtime-setup.ts
+  h_851b282587dcc2 45
+src/main/runtime/rpc/methods/oxygense-chat-dispatch.ts
+  h_851b282587dcc2 6,34,39-44,102-103
+src/main/runtime/rpc/methods/oxygense.ts
+  h_851b282587dcc2 7,80-84,251-261,267-268,273-286
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1e31e7d2e97f7cbf4e07dd08bf9d498af2544d94",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

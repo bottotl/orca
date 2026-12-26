@@ -10,7 +10,7 @@ src/shared/group-chat/group-conversation-request.ts
   s_a2cb6f0fe375ec::t_9b74b97d24130f 215
   s_a2cb6f0fe375ec::t_a0f8887ba81778 2,216-218
 src/renderer/src/components/group-chat/GroupCloudProcessDialog.tsx
-  s_a2cb6f0fe375ec::t_d1acde53cdc835 1,9,23-26,29-54,60,62-63,81,83-96,98-99,108-122,147-160
+  s_a2cb6f0fe375ec::t_d1acde53cdc835 1,9,23-26,29-54,60,62-63,81,83-96,83-95,96,98-99,108-122,147-160
   s_a2cb6f0fe375ec::t_2ce09cb7ebbc3b 5,161
   s_a2cb6f0fe375ec::t_3bc8d5112744a0 7-8,100-101,107,123-137
   s_a2cb6f0fe375ec::t_b57a15d6f2337b 97
@@ -32,7 +32,7 @@ src/renderer/src/components/group-chat/GroupConversationsPage.test.tsx
   s_a2cb6f0fe375ec::t_18555bbd67bb30 474-476
   s_a2cb6f0fe375ec::t_a8ce281b8831f1 478-480
   s_a2cb6f0fe375ec::t_4205acb75bdcf6 482-486,522
-  s_a2cb6f0fe375ec::t_bd7674bea3d59f 490-512,519
+  s_a2cb6f0fe375ec::t_bd7674bea3d59f 490-512,490-492,510-512,519
   s_a2cb6f0fe375ec::t_b5924bf185a679 515-517
   s_a2cb6f0fe375ec::t_d22fe34b6c1edc 380-426,477,481,487-489,513-514,523
   s_a2cb6f0fe375ec::t_9e1b900f20893a 427-429
@@ -224,6 +224,14 @@ src/renderer/src/i18n/locales/zh.json
         "model": "gpt-6.2-sol"
       },
       "human_author": null
+    },
+    "s_fa4116361866a1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2368a-cb93-7090-9742-be487a1adf72",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
     }
   }
 }

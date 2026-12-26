@@ -1,0 +1,39 @@
+src/main/emulator/serve-sim-ax-tap-point.ts
+  s_04bd4a4530dbeb::t_78d1435d26281b 3,33-36,46-55
+  s_86ffab5c955bb3::t_705003278fe085 56-58
+src/main/emulator/serve-sim-ax-normalization.ts
+  s_04bd4a4530dbeb::t_8d9e8dabf79e0d 49-64
+  s_86ffab5c955bb3::t_0be3c810817008 65-69,133-135
+src/cli/emulator/emulator-label-wait.ts
+  s_04bd4a4530dbeb::t_013285c314d2e2 10,14,23,37
+src/main/emulator/serve-sim-accessibility-tree.ts
+  s_04bd4a4530dbeb::t_78d1435d26281b 6-7
+src/cli/emulator/emulator-label-commands.ts
+  s_04bd4a4530dbeb::t_78d1435d26281b 31
+  s_04bd4a4530dbeb::t_013285c314d2e2 29-30,32-33,53
+  s_86ffab5c955bb3::t_cf5894995ab7a8 54-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ca544dd1a48b25853f17223f975abb5e249a3e8d",
+  "prompts": {},
+  "sessions": {
+    "s_04bd4a4530dbeb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b2fd-1835-7460-9047-944722461e9d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_86ffab5c955bb3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5cc-31c4-7c20-821a-06303b2d109f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

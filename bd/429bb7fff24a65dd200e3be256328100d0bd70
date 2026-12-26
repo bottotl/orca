@@ -1,0 +1,19 @@
+src/renderer/src/components/bots/BotIdentityGuide.tsx
+  s_8b6e1788c66899::t_9ab6bc82f69b96 65-72,96-102,108-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bd429bb7fff24a65dd200e3be256328100d0bd70",
+  "prompts": {},
+  "sessions": {
+    "s_8b6e1788c66899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29de3-70b6-7e62-a102-e46eb9ba1f70",
+        "model": "unknown"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

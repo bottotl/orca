@@ -1,0 +1,29 @@
+src/main/ipc/pa/home-pa-ipc.ts
+  s_d9d1e073b1c420::t_d01b9f6bb57cad 60
+src/main/ipc/pa/inbox-steward-state.ts
+  s_d9d1e073b1c420::t_bcb7df107ed22e 21,123-127,157,168,181
+src/main/ipc/pa/my-matters-bot-handoff.test.ts
+  s_d9d1e073b1c420::t_e0f08f582f6630 16-19,56,61,157,179-182,184
+src/main/ipc/pa/my-matters-bot-handoff.ts
+  s_d9d1e073b1c420::t_bce09457b744ed 11,90-94,123,156-159,213
+src/renderer/src/components/status-bar/MyMatterCard.tsx
+  s_d9d1e073b1c420::t_4921b75ae362e8 106
+src/shared/inbox-steward-receipts.ts
+  s_d9d1e073b1c420::t_1ca3202bf37a73 39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "26c74bf310af24781d526c1806fe2bfe59069396",
+  "prompts": {},
+  "sessions": {
+    "s_d9d1e073b1c420": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-30b6-7a52-9e8c-3d715f2fe64b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

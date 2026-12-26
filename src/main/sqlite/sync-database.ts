@@ -224,7 +224,8 @@ class SyncDatabase {
         // Ignore when database is not in WAL mode or cannot checkpoint.
       }
     }
-    if ('bun' in process.versions) {
+    // Linux closes the file at once, and a full collection per read costs more than the read itself.
+    if ('bun' in process.versions && !(this.readOnly && process.platform === 'linux')) {
       // Under Bun's node:sqlite, un-finalized StatementSync wrappers keep sqlite3_close() deferred
       // until GC, causing macOS SQLITE_IOERR_VNODE (6922) if the file is immediately linked/removed.
       runBunSyncGc()

@@ -3,7 +3,7 @@ src/shared/bots/bot-business-connector-settings.ts
 src/renderer/src/components/status-bar/use-inbox.ts
   s_8b9204da8ae7b8::t_7fb8050ad2dd16 25-30
 src/main/bots/onex/bot-onex-events.ts
-  s_8b9204da8ae7b8::t_2c62d0358ba3ed 1-198
+  s_8b9204da8ae7b8::t_2c62d0358ba3ed 1-198,1-3,5-22,40,47-198
 src/renderer/src/components/native-chat/automation-run/automation-run-wording.ts
   s_8b9204da8ae7b8::t_b1343cf9cdeaba 130
 src/shared/automation-event-triggers.ts
@@ -23,13 +23,13 @@ src/main/onex/onex-dong-deliveries.ts
 src/shared/rpc-contract/automation-bot-params.ts
   s_8b9204da8ae7b8::t_87a4de1a60715f 109-115
 src/main/bots/onex/bot-onex-events.test.ts
-  s_8b9204da8ae7b8::t_9ccaeeda195171 1-284
+  s_8b9204da8ae7b8::t_9ccaeeda195171 1-284,1-6,8-9,11,14-46,48,49-50,51-53,56,57-58,59,61-75,77-79,81,83-88,91,97,107-109,111,115-116,118-126,128-133,135-143,145-237,239-266,268-284
 src/main/onex/onex-dong-schemas.ts
-  s_8b9204da8ae7b8::t_361253a8f53f91 1-133
+  s_8b9204da8ae7b8::t_361253a8f53f91 1-133,1,3,12,19,32,48,88-133
 src/main/bots/bot-work-steward-wiring.ts
-  s_8b9204da8ae7b8::t_a97120f10c4c73 1-203
+  s_8b9204da8ae7b8::t_a97120f10c4c73 1-203,1-21,23-25,34-41,45-48,56-60,62,65-69,70-76,78-156,158-162,167-170,172,174,175-203
 src/main/ipc/pa/inbox-business.ts
-  s_8b9204da8ae7b8::t_1dba577848fee4 21-25,123-212
+  s_8b9204da8ae7b8::t_1dba577848fee4 21-25,22-24,123-212
 src/shared/bots/bot-automation-rows.ts
   s_8b9204da8ae7b8::t_6ca345e06c5477 89-90
 src/main/ipc/pa/home-pa-ipc.ts

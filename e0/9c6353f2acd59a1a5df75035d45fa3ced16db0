@@ -10,9 +10,9 @@ src/renderer/src/components/status-bar/inbox-list-presentation.test.ts
   s_051e808af66db8::t_2d33929522fd74 20,27
   s_667e764207091e::t_7ec63423a252c5 18
 src/shared/inbox-xingyun-state.ts
-  s_667e764207091e::t_33fcde16589b32 1-162
+  s_667e764207091e::t_33fcde16589b32 1-162,1-10,40-51,52,54,56-57,59-63,64-66,67-82,85-87,92-93,105-138,140-162
 src/shared/inbox-xingyun-state.test.ts
-  s_667e764207091e::t_4a69fc05bda5f6 1-171
+  s_667e764207091e::t_4a69fc05bda5f6 1-171,1-10,70-73,75-83,85-171
 src/shared/inbox-history.ts
   s_667e764207091e::t_29b13d175f58e9 2,74-76,81-83
 src/shared/message-inbox.ts

@@ -1,0 +1,25 @@
+src/renderer/src/components/bots/MainBotsSection.tsx
+  s_86ffab5c955bb3::t_22cc6586274269 7-8,10-11,43,138-150,152,166-167,175,201,295,304,308,312-313,315-330,332-335,339-358,360-363,365-369,371
+src/renderer/src/components/bots/use-bots-section-arrangement.ts
+  s_86ffab5c955bb3::t_7743a65f787a40 30,37-40
+src/renderer/src/components/bots/use-bots-section-folders.ts
+  s_86ffab5c955bb3::t_2c46298d42452d 1-84
+src/renderer/src/components/bots/use-bots-section-header-drag.ts
+  s_86ffab5c955bb3::t_4de7015269a922 1-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "579345c763923f0071b12e408e39884aeb8295cc",
+  "prompts": {},
+  "sessions": {
+    "s_86ffab5c955bb3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5cc-31c4-7c20-821a-06303b2d109f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

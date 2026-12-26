@@ -1,13 +1,14 @@
 src/main/o2/o2-auth-status.ts
   s_6b43c4f39ddfa2::t_bd138f7aea9253 4-6,24-27,29,36-42
 src/shared/o2-auth-status.ts
-  s_6b43c4f39ddfa2::t_fb653e7a0f0e86 36-44,48
+  s_6b43c4f39ddfa2::t_fb653e7a0f0e86 36-44,44,48
 src/renderer/src/components/status-bar/composition/use-usage-row-widths.ts
   s_289666e6410474::t_fd16192b48c767 24,41-44,71-72
 src/renderer/src/components/status-bar/JdToolsHealthSegment.tsx
   s_289666e6410474::t_6b804318119f06 11,81,215,242-268
 vendor/jft0m-plugin-jd
   s_289666e6410474::t_64dfd8980b1894 1
+  s_289666e6410474::t_76100984922ea1 1
 ---
 {
   "schema_version": "authorship/3.0.0",

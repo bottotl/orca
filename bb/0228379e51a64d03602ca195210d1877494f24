@@ -1,0 +1,21 @@
+src/renderer/src/web/WorkshopReproduction.tsx
+  s_e2d2836c63db0f::t_b7b3ed4b8f7283 110-112,217-231
+vendor/jdme-robot
+  s_e2d2836c63db0f::t_d4e4161e66e811 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bb0228379e51a64d03602ca195210d1877494f24",
+  "prompts": {},
+  "sessions": {
+    "s_e2d2836c63db0f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b2c6-86fc-7920-aeef-ffafa1c6a83f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

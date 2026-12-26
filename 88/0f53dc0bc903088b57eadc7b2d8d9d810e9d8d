@@ -1,0 +1,97 @@
+src/shared/my-matters.ts
+  s_9341439cbc56ee::t_7cb00e1722d0b3 9,11-12,19,47-50,64-79
+vendor/jft0m-plugin-jd
+  s_81201c3ae9f62c::t_de09761fcda70d 1
+src/renderer/src/components/status-bar/InboxPanel.tsx
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 24,69,252,272-277
+src/main/ipc/pa/my-matters-steward-consumer.test.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-242
+src/renderer/src/components/status-bar/use-inbox.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 55,97-99,172-180
+src/main/ipc/pa/my-matters-bot-handoff.test.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-272
+src/renderer/src/components/status-bar/MyMattersSection.tsx
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-180
+src/main/bots/bot-work-steward-wiring.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 6,13,108-112
+src/main/runtime/multica/issue-cloud-request.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 102-104
+src/main/ipc/pa/home-pa-ipc.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 102-135
+src/preload/api/home-pa-api.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 6-7,28-29,50-51
+src/main/ipc/pa/my-matters-bot-handoff.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-208
+src/renderer/src/components/status-bar/MyMatterCard.tsx
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-277
+src/renderer/src/components/status-bar/my-matters-suggestion.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-62
+src/renderer/src/components/status-bar/my-matters-suggestion.test.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-61
+src/main/ipc/pa/my-matters-steward-consumer.ts
+  s_2a4949bf2b0385::t_dd6dffc38f05f4 1-309
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "880f53dc0bc903088b57eadc7b2d8d9d810e9d8d",
+  "prompts": {},
+  "sessions": {
+    "s_051e808af66db8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29851-af26-7db1-9721-00332c936601",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_2a4949bf2b0385": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e25-2a16-76a0-8d35-5e6596c54471",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_81201c3ae9f62c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e04-e51e-7ed1-bff8-fd4ed8b65ca2",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_8b6e1788c66899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29de3-70b6-7e62-a102-e46eb9ba1f70",
+        "model": "unknown"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_9341439cbc56ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c66-ea00-7fd1-b19c-bc57a12cedda",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_b91e2533f4a82a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e22-7491-7813-9ba8-1d1d39e0fd50",
+        "model": "unknown"
+      },
+      "human_author": "Test <test@example.com>"
+    },
+    "s_d9d1e073b1c420": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2977d-30b6-7a52-9e8c-3d715f2fe64b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Test <test@example.com>"
+    }
+  }
+}

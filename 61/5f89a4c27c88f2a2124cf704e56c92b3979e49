@@ -1,0 +1,27 @@
+src/cli/emulator/emulator-label-commands.ts
+  s_04bd4a4530dbeb::t_80cb35dd9f5457 29-33,53-56
+src/cli/emulator/emulator-label-wait.ts
+  s_04bd4a4530dbeb::t_d3bf2c27ac8bbb 10,14,23,37
+src/main/emulator/serve-sim-accessibility-tree.ts
+  s_04bd4a4530dbeb::t_e1e7a78fa96ac4 6-7
+src/main/emulator/serve-sim-ax-normalization.ts
+  s_04bd4a4530dbeb::t_7f35898f670fe2 49-69,133-135
+src/main/emulator/serve-sim-ax-tap-point.ts
+  s_04bd4a4530dbeb::t_fb13e19654d197 3,33-36,46-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "615f89a4c27c88f2a2124cf704e56c92b3979e49",
+  "prompts": {},
+  "sessions": {
+    "s_04bd4a4530dbeb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b2fd-1835-7460-9047-944722461e9d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

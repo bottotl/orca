@@ -1,0 +1,21 @@
+src/main/bots/bot-preamble.ts
+  s_fe6aee1a3baf80::t_7b7a4ecdd667bd 111
+src/main/bots/bot-session-resume.test.ts
+  s_fe6aee1a3baf80::t_7b7a4ecdd667bd 146-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5d2ba7a24817dadd52b45fb47d4c7742db888a27",
+  "prompts": {},
+  "sessions": {
+    "s_fe6aee1a3baf80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b07c-677c-7c73-acb2-01cc4e213dfe",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

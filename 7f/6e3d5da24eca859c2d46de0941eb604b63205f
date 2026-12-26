@@ -1,0 +1,89 @@
+docs/reference/baymax-skills-48-acceptance.md
+  s_1ec2b2105ea974::t_e77e8b78b5430e 5-17
+src/cli/skills/skill-cloud-papercuts.ts
+  s_04bd4a4530dbeb::t_d0c207d1cf6c9b 26-28,64-69
+src/main/skills/cloud/skill-workshop-cloud.ts
+  s_04bd4a4530dbeb::t_3dcdda8ffa2ebe 46-48
+src/main/skills/cloud/skill-workshop-market-ownership.ts
+  s_04bd4a4530dbeb::t_8e7757ff1b475c 27-30,39
+src/main/skills/tool-center/official-skill-maintenance.ts
+  s_04bd4a4530dbeb::t_4a920ec8713218 164
+src/main/skills/tool-center/official-skill-test-judge.test.ts
+  s_04bd4a4530dbeb::t_be08498c3a798a 10,33-34
+src/main/skills/tool-center/official-skill-test-judge.ts
+  s_04bd4a4530dbeb::t_fb85cd7ca4cf1b 19,41-44,48,51-53,71,86-87
+src/main/skills/tool-center/official-skill-test-model-reply.ts
+  s_04bd4a4530dbeb::t_711971afde6951 12-13,18
+src/renderer/src/components/skills/maintenance/SkillStudioWorkspace.tsx
+  s_04bd4a4530dbeb::t_e079b378ecbc9d 11-12,66-69,142-149,216,218-221,226,281-307
+src/renderer/src/components/skills/workshop/DesktopSkillWorkshop.tsx
+  s_04bd4a4530dbeb::t_05b226dd067149 11-12,19,51-52,118-133,135-142,167-199
+src/renderer/src/i18n/locales/en.json
+  s_1ec2b2105ea974::t_345b1bf3647fe9 44561-44565,44591,44682,44974-44975,45444-45445
+src/renderer/src/i18n/locales/zh.json
+  s_1ec2b2105ea974::t_f51570878c937f 39284-39288,39314,39428,39668-39669,40156-40157
+src/renderer/src/web/SkillOpsOverview.tsx
+  s_1ec2b2105ea974::t_2cca9e0581362e 1,42,56,72,90-91,118-125,158-161,270-278,375
+src/renderer/src/web/WorkshopBoard.tsx
+  s_04bd4a4530dbeb::t_98701c0f8dec83 142-145,239
+src/renderer/src/web/WorkshopImprove.tsx
+  s_04bd4a4530dbeb::t_1554060517982c 3,151-162
+src/renderer/src/web/WorkshopReproduction.tsx
+  s_1ec2b2105ea974::t_cc3f82b293b628 117
+src/renderer/src/web/WorkshopUsageCoverage.tsx
+  s_1ec2b2105ea974::t_d141ec57fc73d4 1-55
+src/shared/rpc-contract/skills/official-skill-maintenance.ts
+  s_04bd4a4530dbeb::t_f4676c5f2fc87a 40
+src/shared/rpc-contract/skills/skill-workshop-cloud-params.ts
+  s_04bd4a4530dbeb::t_46671b2c67ff0f 16
+vendor/jft0m-plugin-jd
+  s_c937c4111798bb::t_b1a303ba562896 1
+docs/design/baymax-skill-landing-plan.md
+  s_3acf7c2f2fff09::t_0eef6eec75a629 11
+docs/reference/vskill-skill-studio-vendoring.md
+  s_3acf7c2f2fff09::t_f61ae0a35e84f0 31-32
+docs/skill-workshop-evals.md
+  s_3acf7c2f2fff09::t_f164b374323e4f 5-6,21
+src/main/skills/tool-center/official-skill-test-run.ts
+  s_3acf7c2f2fff09::t_b826bfa42dbb33 51,65-75,94,137,154,161,166-167,172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7f6e3d5da24eca859c2d46de0941eb604b63205f",
+  "prompts": {},
+  "sessions": {
+    "s_04bd4a4530dbeb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b2fd-1835-7460-9047-944722461e9d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_1ec2b2105ea974": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b101-250a-76a3-ae16-a4f466bee496",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_3acf7c2f2fff09": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b2c7-9a5d-7983-a626-f99f31573efe",
+        "model": "unknown"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    },
+    "s_c937c4111798bb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a82c-e9f2-7932-a0e0-7c41308450df",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

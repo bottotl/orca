@@ -1,0 +1,20 @@
+src/main/emulator/simctl-device-actions.ts
+  s_04bd4a4530dbeb::t_10924433ac33ac 30-31,33-37,40-61
+  s_04bd4a4530dbeb::t_90786eccbaadea 25-29,32,62-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c39a9ad84d0e05872de4d5ebc4cfc444e0c3c16c",
+  "prompts": {},
+  "sessions": {
+    "s_04bd4a4530dbeb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b2fd-1835-7460-9047-944722461e9d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

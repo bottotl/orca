@@ -1,0 +1,31 @@
+resources/darwin/bin/orca
+  s_17a25c7fdc2e6e::t_8d4c4eb40570ec 159
+resources/darwin/bin/baymax
+  s_17a25c7fdc2e6e::t_8d4c4eb40570ec 65-66,68,70,81
+config/scripts/desktop-distribution/macos/verify-mac-cli.sh
+  s_17a25c7fdc2e6e::t_8d4c4eb40570ec 1-23
+baymax-release/jenkins/package-baymax-mac.sh
+  s_17a25c7fdc2e6e::t_ac63334cf3819e 189
+src/cli/background-run-argv.ts
+  s_17a25c7fdc2e6e::t_3685c2ea08605c 3-4
+config/scripts/desktop-distribution/macos/darwin-cli-launcher.test.mjs
+  s_17a25c7fdc2e6e::t_3d81e6e2db6c3f 5,12,15-19,23-28,32,42-44,46,53
+src/cli/args.test.ts
+  s_17a25c7fdc2e6e::t_5645ab33c57f95 1,15-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "07723cf984ddd6f4ec6829c64c3525c6fcc88640",
+  "prompts": {},
+  "sessions": {
+    "s_17a25c7fdc2e6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b07c-6890-7ba3-836e-8e5eeb10a48a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

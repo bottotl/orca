@@ -1,6 +1,6 @@
 src/renderer/src/components/status-bar/MyMattersSection.tsx
-  s_9341439cbc56ee::t_339581fde3c02a 39,46,48,53,57,60,64-67
-  s_9341439cbc56ee::t_02265e6430addb 87,209
+  s_9341439cbc56ee::t_339581fde3c02a 33-34,39,46,48,48-53,53,57,60,64-67,72,76-79,81-86
+  s_9341439cbc56ee::t_02265e6430addb 87,87-90,92,97-104,106-108,164,209,209-214
   s_9341439cbc56ee::t_7c502d719dd260 33-34,49-52,72,76-79,81-85,92,97-103,106
   s_9341439cbc56ee::t_853858e878a03c 68-69,86,88-90,104,107-108,164,210-214
 src/renderer/src/components/status-bar/my-matters-suggestion.ts
@@ -8,13 +8,14 @@ src/renderer/src/components/status-bar/my-matters-suggestion.ts
 src/main/ipc/pa/my-matters-steward-consumer.test.ts
   s_9341439cbc56ee::t_554d36841cb3db 259-266,282-284,294-299
 src/renderer/src/components/status-bar/MyMatterCard.tsx
-  s_9341439cbc56ee::t_339581fde3c02a 50-51
+  s_9341439cbc56ee::t_339581fde3c02a 50-51,50-52,184-185
   s_9341439cbc56ee::t_7c502d719dd260 52,80-82,184-189
   s_9341439cbc56ee::t_27a4a5091622ac 190-191,204,212
+  s_9341439cbc56ee::t_41bb4db2d5260e 186-191,204,212
 src/main/ipc/pa/my-matters-steward-agent.ts
-  s_9341439cbc56ee::t_98fe039c75d430 29-30,36-40
+  s_9341439cbc56ee::t_98fe039c75d430 29-30,29-40,36-40,81
   s_9341439cbc56ee::t_7c502d719dd260 31-35,81-83,123-124,144
-  s_9341439cbc56ee::t_5281a62ccc3ac7 41-44,95
+  s_9341439cbc56ee::t_5281a62ccc3ac7 41-44,82-83,95,123-124,144
 src/main/runtime/rpc/methods/work-steward.ts
   s_9341439cbc56ee::t_9873603ff9d148 116-120,154-158
 src/main/runtime/multica/my-matters-subscription.ts
@@ -37,8 +38,8 @@ src/main/bots/bot-work-steward-wiring.ts
   s_9341439cbc56ee::t_98fe039c75d430 13,116
 src/renderer/src/components/native-chat/NativeChatStructuredSession.tsx
   s_9341439cbc56ee::t_7c502d719dd260 145-157,230,294-299
-  s_9341439cbc56ee::t_339581fde3c02a 2,144
-  s_9341439cbc56ee::t_8c6deb7789439d 158,227
+  s_9341439cbc56ee::t_339581fde3c02a 2,144,144-148
+  s_9341439cbc56ee::t_8c6deb7789439d 149-158,158,227,230,294-299
 src/main/bots/xingyun/bot-xingyun-events.test.ts
   s_9341439cbc56ee::t_5470a11a60b1e4 1-61
 src/renderer/src/components/status-bar/MyMattersSection.test.tsx

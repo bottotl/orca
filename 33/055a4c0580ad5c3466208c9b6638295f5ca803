@@ -1,0 +1,19 @@
+src/main/oxygense/oxygense-binding-health.ts
+  h_851b282587dcc2 98
+src/main/oxygense/oxygense-disconnect-bindings.ts
+  h_851b282587dcc2 50-61,64-65
+src/main/oxygense/oxygense-managed-runtime.test.ts
+  h_851b282587dcc2 142,154,163-166,253-264
+  h_851b282587dcc2 133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "33055a4c0580ad5c3466208c9b6638295f5ca803",
+  "prompts": {},
+  "humans": {
+    "h_851b282587dcc2": {
+      "author": "yulintao3 <yulintao3@jd.com>"
+    }
+  }
+}

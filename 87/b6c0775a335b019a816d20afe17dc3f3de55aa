@@ -3,15 +3,17 @@ src/preload/api/home-pa-api.ts
 src/main/runtime/multica/issue-cloud-request.ts
   s_8b6e1788c66899::t_9d91a3cc8637a2 98-105
 src/main/ipc/pa/home-pa-ipc.ts
-  s_8b6e1788c66899::t_066a43645c348f 67-101
+  s_8b6e1788c66899::t_066a43645c348f 67-101,67-77,79-84,85,87-98,100-101
 src/renderer/src/components/status-bar/InboxStewardHeader.tsx
   s_ac0713b47aaf85::t_7d43deebdefb3c 14,120,160
 src/renderer/src/components/status-bar/MyMattersCollectorMenu.tsx
-  s_ac0713b47aaf85::t_5a647f34dc7d1f 1-184
+  s_ac0713b47aaf85::t_5a647f34dc7d1f 1-184,1-18,43-71,73-75,81-82,86-184
 vendor/jdme-robot
   s_051e808af66db8::t_68e398ea8c5b30 1
+  s_051e808af66db8::t_033e67ed5f45bf 1
 vendor/jft0m-plugin-jd
   s_051e808af66db8::t_07077a6eaa86fe 1
+  s_051e808af66db8::t_798871f62920fc 1
 src/main/ipc/pa/my-matters-client.test.ts
   s_8b6e1788c66899::t_6299d7cbd0047c 1-42
 src/main/ipc/pa/my-matters-client.ts
